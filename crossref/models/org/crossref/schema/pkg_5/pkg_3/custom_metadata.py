@@ -38,29 +38,26 @@ class CustomMetadata:
             "type": "Element",
         },
     )
-    program: list[FundrefProgram] = field(
-        default_factory=list,
+    program: None | FundrefProgram = field(
+        default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/fundref.xsd",
-            "max_occurs": 2,
         },
     )
-    program_1: list[AccessIndicatorsProgram] = field(
-        default_factory=list,
+    program_1: None | AccessIndicatorsProgram = field(
+        default=None,
         metadata={
             "name": "program",
             "type": "Element",
             "namespace": "http://www.crossref.org/AccessIndicators.xsd",
-            "max_occurs": 3,
         },
     )
-    program_2: list[ClinicaltrialsProgram] = field(
-        default_factory=list,
+    program_2: None | ClinicaltrialsProgram = field(
+        default=None,
         metadata={
             "name": "program",
             "type": "Element",
             "namespace": "http://www.crossref.org/clinicaltrials.xsd",
-            "max_occurs": 3,
         },
     )

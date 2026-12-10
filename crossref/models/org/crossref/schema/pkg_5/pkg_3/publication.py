@@ -33,18 +33,16 @@ class Publication:
             "max_occurs": 10,
         },
     )
-    issn: list[Issn] = field(
-        default_factory=list,
+    issn: None | Issn = field(
+        default=None,
         metadata={
             "type": "Element",
-            "max_occurs": 2,
         },
     )
-    isbn: list[Isbn] = field(
-        default_factory=list,
+    isbn: None | Isbn = field(
+        default=None,
         metadata={
             "type": "Element",
-            "max_occurs": 2,
         },
     )
     doi: None | Doi = field(
