@@ -27,21 +27,19 @@ class AbstractionDefPortConstraintsType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    drive_constraint: list[DriveConstraint] = field(
-        default_factory=list,
+    drive_constraint: None | DriveConstraint = field(
+        default=None,
         metadata={
             "name": "driveConstraint",
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            "max_occurs": 2,
         },
     )
-    load_constraint: list[LoadConstraint] = field(
-        default_factory=list,
+    load_constraint: None | LoadConstraint = field(
+        default=None,
         metadata={
             "name": "loadConstraint",
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            "max_occurs": 3,
         },
     )

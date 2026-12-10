@@ -185,13 +185,12 @@ class PgpdataType:
             "format": "base64",
         },
     )
-    pgpkey_packet: tuple[bytes, ...] = field(
-        default_factory=tuple,
+    pgpkey_packet: None | bytes = field(
+        default=None,
         metadata={
             "name": "PGPKeyPacket",
             "type": "Element",
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
-            "max_occurs": 2,
             "format": "base64",
         },
     )

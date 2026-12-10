@@ -60,25 +60,24 @@ class ProceedingsSeriesMetadata:
             "type": "Element",
         },
     )
-    proceedings_subject: list[ProceedingsSubject] = field(
-        default_factory=list,
+    proceedings_subject: None | ProceedingsSubject = field(
+        default=None,
         metadata={
             "type": "Element",
-            "max_occurs": 2,
         },
     )
     publisher: list[Publisher] = field(
         default_factory=list,
         metadata={
             "type": "Element",
-            "max_occurs": 10,
+            "max_occurs": 5,
         },
     )
     publication_date: list[PublicationDate] = field(
         default_factory=list,
         metadata={
             "type": "Element",
-            "max_occurs": 20,
+            "max_occurs": 10,
         },
     )
     isbn: list[Isbn] = field(
