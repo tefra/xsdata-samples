@@ -23,7 +23,7 @@ class AirScheduleSearchPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        schedule_search_rsp: None | ScheduleSearchRsp = field(
+        schedule_search_rsp: ScheduleSearchRsp | None = field(
             default=None,
             metadata={
                 "name": "ScheduleSearchRsp",
@@ -31,7 +31,7 @@ class AirScheduleSearchPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirScheduleSearchPortTypeServiceOutput.Body.Fault = (
+        fault: AirScheduleSearchPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class AirScheduleSearchPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,7 +63,7 @@ class AirScheduleSearchPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirScheduleSearchPortTypeServiceOutput.Body.Fault.Detail
+                AirScheduleSearchPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -74,7 +74,7 @@ class AirScheduleSearchPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

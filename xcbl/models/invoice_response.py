@@ -63,42 +63,42 @@ class InvoiceResponseDetail:
             "type": "Element",
         }
     )
-    invoice_response_coded: None | InvoiceResponseCoded = field(
+    invoice_response_coded: InvoiceResponseCoded | None = field(
         default=None,
         metadata={
             "name": "InvoiceResponseCoded",
             "type": "Element",
         },
     )
-    invoice_response_coded_other: None | InvoiceResponseCodedOther = field(
+    invoice_response_coded_other: InvoiceResponseCodedOther | None = field(
         default=None,
         metadata={
             "name": "InvoiceResponseCodedOther",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    error_info: None | ErrorInfo = field(
+    error_info: ErrorInfo | None = field(
         default=None,
         metadata={
             "name": "ErrorInfo",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -131,14 +131,14 @@ class InvoiceResponseParty:
             "type": "Element",
         }
     )
-    remit_to_party: None | RemitToParty = field(
+    remit_to_party: RemitToParty | None = field(
         default=None,
         metadata={
             "name": "RemitToParty",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
@@ -173,7 +173,7 @@ class InvoiceResponseHeader:
             "type": "Element",
         }
     )
-    invoice_response_issue_date: None | InvoiceResponseIssueDate = field(
+    invoice_response_issue_date: InvoiceResponseIssueDate | None = field(
         default=None,
         metadata={
             "name": "InvoiceResponseIssueDate",
@@ -198,7 +198,7 @@ class InvoiceResponseHeader:
             "type": "Element",
         }
     )
-    invoice_response_coded_other: None | InvoiceResponseCodedOther = field(
+    invoice_response_coded_other: InvoiceResponseCodedOther | None = field(
         default=None,
         metadata={
             "name": "InvoiceResponseCodedOther",
@@ -211,35 +211,35 @@ class InvoiceResponseHeader:
             "type": "Element",
         }
     )
-    invoice_response_header_note: None | InvoiceResponseHeaderNote = field(
+    invoice_response_header_note: InvoiceResponseHeaderNote | None = field(
         default=None,
         metadata={
             "name": "InvoiceResponseHeaderNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    error_info: None | ErrorInfo = field(
+    error_info: ErrorInfo | None = field(
         default=None,
         metadata={
             "name": "ErrorInfo",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -256,7 +256,7 @@ class InvoiceResponse:
             "type": "Element",
         }
     )
-    list_of_invoice_response_detail: None | ListOfInvoiceResponseDetail = (
+    list_of_invoice_response_detail: ListOfInvoiceResponseDetail | None = (
         field(
             default=None,
             metadata={

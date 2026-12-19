@@ -19,7 +19,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
     class Meta:
         name = "RampEquipment_VersionStructure"
 
-    length: None | Decimal = field(
+    length: Decimal | None = field(
         default=None,
         metadata={
             "name": "Length",
@@ -27,7 +27,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_load: None | Decimal = field(
+    maximum_load: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumLoad",
@@ -35,7 +35,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    gradient: None | int = field(
+    gradient: int | None = field(
         default=None,
         metadata={
             "name": "Gradient",
@@ -43,7 +43,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    gradient_type: None | GradientEnumeration = field(
+    gradient_type: GradientEnumeration | None = field(
         default=None,
         metadata={
             "name": "GradientType",
@@ -51,7 +51,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pedestal: None | bool = field(
+    pedestal: bool | None = field(
         default=None,
         metadata={
             "name": "Pedestal",
@@ -59,7 +59,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    handrail_type: None | HandrailEnumeration = field(
+    handrail_type: HandrailEnumeration | None = field(
         default=None,
         metadata={
             "name": "HandrailType",
@@ -67,7 +67,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    handrail_height: None | Decimal = field(
+    handrail_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "HandrailHeight",
@@ -75,7 +75,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lower_handrail_height: None | Decimal = field(
+    lower_handrail_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "LowerHandrailHeight",
@@ -83,7 +83,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tactile_writing: None | bool = field(
+    tactile_writing: bool | None = field(
         default=None,
         metadata={
             "name": "TactileWriting",
@@ -91,7 +91,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tactile_guidance_strips: None | bool = field(
+    tactile_guidance_strips: bool | None = field(
         default=None,
         metadata={
             "name": "TactileGuidanceStrips",
@@ -99,7 +99,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    visual_guidance_bands: None | bool = field(
+    visual_guidance_bands: bool | None = field(
         default=None,
         metadata={
             "name": "VisualGuidanceBands",
@@ -107,7 +107,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    temporary: None | bool = field(
+    temporary: bool | None = field(
         default=None,
         metadata={
             "name": "Temporary",
@@ -115,7 +115,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    suitable_for_cycles: None | bool = field(
+    suitable_for_cycles: bool | None = field(
         default=None,
         metadata={
             "name": "SuitableForCycles",
@@ -123,7 +123,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rest_stop_distance: None | Decimal = field(
+    rest_stop_distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "RestStopDistance",
@@ -131,7 +131,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    safety_edge: None | SafetyEdgeEnumeration = field(
+    safety_edge: SafetyEdgeEnumeration | None = field(
         default=None,
         metadata={
             "name": "SafetyEdge",
@@ -139,7 +139,7 @@ class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    turning_space: None | RampTurningSpacePositionEnumeration = field(
+    turning_space: RampTurningSpacePositionEnumeration | None = field(
         default=None,
         metadata={
             "name": "TurningSpace",

@@ -19,7 +19,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PricingAmountType(BaseIdentifiedComponentType):
-    premium: None | PricingPremiumType = field(
+    premium: PricingPremiumType | None = field(
         default=None,
         metadata={
             "name": "Premium",
@@ -27,7 +27,7 @@ class PricingAmountType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    actual_commission: None | NumericType = field(
+    actual_commission: NumericType | None = field(
         default=None,
         metadata={
             "name": "ActualCommission",
@@ -35,7 +35,7 @@ class PricingAmountType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    generali_gwp_share: None | NumericType = field(
+    generali_gwp_share: NumericType | None = field(
         default=None,
         metadata={
             "name": "GeneraliGwpShare",

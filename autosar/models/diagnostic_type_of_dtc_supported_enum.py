@@ -31,14 +31,14 @@ class DiagnosticTypeOfDtcSupportedEnum:
         name = "DIAGNOSTIC-TYPE-OF-DTC-SUPPORTED-ENUM"
 
     value: DiagnosticTypeOfDtcSupportedEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -119,7 +119,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | FlexrayNmNode.ShortNameFragments = field(
+    short_name_fragments: FlexrayNmNode.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -127,7 +127,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -167,7 +167,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | FlexrayNmNode.Annotations = field(
+    annotations: FlexrayNmNode.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -175,7 +175,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    controller_ref: None | FlexrayNmNode.ControllerRef = field(
+    controller_ref: FlexrayNmNode.ControllerRef | None = field(
         default=None,
         metadata={
             "name": "CONTROLLER-REF",
@@ -183,7 +183,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    machine_ref: None | FlexrayNmNode.MachineRef = field(
+    machine_ref: FlexrayNmNode.MachineRef | None = field(
         default=None,
         metadata={
             "name": "MACHINE-REF",
@@ -191,7 +191,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_coord_cluster: None | PositiveInteger = field(
+    nm_coord_cluster: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NM-COORD-CLUSTER",
@@ -199,7 +199,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_coordinator_role: None | NmCoordinatorRoleEnum = field(
+    nm_coordinator_role: NmCoordinatorRoleEnum | None = field(
         default=None,
         metadata={
             "name": "NM-COORDINATOR-ROLE",
@@ -207,7 +207,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_if_ecu_ref: None | FlexrayNmNode.NmIfEcuRef = field(
+    nm_if_ecu_ref: FlexrayNmNode.NmIfEcuRef | None = field(
         default=None,
         metadata={
             "name": "NM-IF-ECU-REF",
@@ -215,7 +215,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_node_id: None | Integer = field(
+    nm_node_id: Integer | None = field(
         default=None,
         metadata={
             "name": "NM-NODE-ID",
@@ -223,7 +223,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_passive_mode_enabled: None | Boolean = field(
+    nm_passive_mode_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-PASSIVE-MODE-ENABLED",
@@ -231,7 +231,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rx_nm_pdu_refs: None | FlexrayNmNode.RxNmPduRefs = field(
+    rx_nm_pdu_refs: FlexrayNmNode.RxNmPduRefs | None = field(
         default=None,
         metadata={
             "name": "RX-NM-PDU-REFS",
@@ -239,7 +239,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tx_nm_pdu_refs: None | FlexrayNmNode.TxNmPduRefs = field(
+    tx_nm_pdu_refs: FlexrayNmNode.TxNmPduRefs | None = field(
         default=None,
         metadata={
             "name": "TX-NM-PDU-REFS",
@@ -247,7 +247,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -255,7 +255,7 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_instance_id: None | PositiveInteger = field(
+    nm_instance_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NM-INSTANCE-ID",
@@ -263,14 +263,14 @@ class FlexrayNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -278,7 +278,7 @@ class FlexrayNmNode:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -29,12 +29,12 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
         name = "StopPointInJourneyPattern_DerivedViewStructure"
 
     point_in_journey_pattern_ref: (
-        None
-        | PointInSingleJourneyPathRef
+        PointInSingleJourneyPathRef
         | FarePointInPatternRef
         | StopPointInJourneyPatternRef
         | TimingPointInJourneyPatternRef
         | PointInJourneyPatternRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -68,7 +68,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    visit_number: None | int = field(
+    visit_number: int | None = field(
         default=None,
         metadata={
             "name": "VisitNumber",
@@ -78,10 +78,10 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
         },
     )
     fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point_view: (
-        None
-        | FareScheduledStopPointRef
+        FareScheduledStopPointRef
         | ScheduledStopPointRef
         | ScheduledStopPointView
+        | None
     ) = field(
         default=None,
         metadata={
@@ -105,7 +105,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    onward_timing_link_view: None | OnwardTimingLinkView = field(
+    onward_timing_link_view: OnwardTimingLinkView | None = field(
         default=None,
         metadata={
             "name": "OnwardTimingLinkView",
@@ -114,7 +114,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
         },
     )
     onward_service_link_ref_or_onward_service_link_view: (
-        None | ServiceLinkRefStructure | OnwardServiceLinkView
+        ServiceLinkRefStructure | OnwardServiceLinkView | None
     ) = field(
         default=None,
         metadata={
@@ -133,7 +133,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    timing_point_status: None | TimingPointStatusEnumeration = field(
+    timing_point_status: TimingPointStatusEnumeration | None = field(
         default=None,
         metadata={
             "name": "TimingPointStatus",
@@ -141,7 +141,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_wait_point: None | bool = field(
+    is_wait_point: bool | None = field(
         default=None,
         metadata={
             "name": "IsWaitPoint",
@@ -151,7 +151,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
         },
     )
     time_demand_type_ref_or_timeband_ref: (
-        None | TimeDemandTypeRef | TimebandRef
+        TimeDemandTypeRef | TimebandRef | None
     ) = field(
         default=None,
         metadata={
@@ -170,7 +170,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    wait_time: None | XmlDuration = field(
+    wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "WaitTime",
@@ -178,7 +178,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    scheduled_headway_interval: None | XmlDuration = field(
+    scheduled_headway_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ScheduledHeadwayInterval",
@@ -186,7 +186,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_headway_interval: None | XmlDuration = field(
+    minimum_headway_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumHeadwayInterval",
@@ -194,7 +194,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_headway_interval: None | XmlDuration = field(
+    maximum_headway_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumHeadwayInterval",
@@ -202,7 +202,7 @@ class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

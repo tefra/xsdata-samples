@@ -15,7 +15,7 @@ class TravelerRefNumberType:
         rph: Reference place holder.
     """
 
-    rph: None | str = field(
+    rph: str | None = field(
         default=None,
         metadata={
             "name": "RPH",

@@ -43,7 +43,7 @@ class FareDetailsType:
             "pattern": r"[A-Z0-9]+(/[A-Z0-9]+)?",
         }
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -51,14 +51,14 @@ class FareDetailsType:
             "fraction_digits": 3,
         },
     )
-    vendor: None | str = field(
+    vendor: str | None = field(
         default=None,
         metadata={
             "name": "Vendor",
             "type": "Attribute",
         },
     )
-    source_vendor: None | str = field(
+    source_vendor: str | None = field(
         default=None,
         metadata={
             "name": "SourceVendor",
@@ -66,21 +66,21 @@ class FareDetailsType:
             "pattern": r"[0-9A-Z]{2,3}",
         },
     )
-    tariff: None | str = field(
+    tariff: str | None = field(
         default=None,
         metadata={
             "name": "Tariff",
             "type": "Attribute",
         },
     )
-    rule_number: None | str = field(
+    rule_number: str | None = field(
         default=None,
         metadata={
             "name": "RuleNumber",
             "type": "Attribute",
         },
     )
-    brand_id: None | str = field(
+    brand_id: str | None = field(
         default=None,
         metadata={
             "name": "BrandID",
@@ -88,7 +88,7 @@ class FareDetailsType:
             "min_length": 1,
         },
     )
-    program_id: None | int = field(
+    program_id: int | None = field(
         default=None,
         metadata={
             "name": "ProgramID",

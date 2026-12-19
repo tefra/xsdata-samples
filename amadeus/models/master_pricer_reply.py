@@ -17,7 +17,7 @@ class AdditionalFareQualifierDetailsTypeI:
     :ivar second_rate_class: Second rate class
     """
 
-    rate_class: None | str = field(
+    rate_class: str | None = field(
         default=None,
         metadata={
             "name": "rateClass",
@@ -27,7 +27,7 @@ class AdditionalFareQualifierDetailsTypeI:
             "max_length": 35,
         },
     )
-    ticket_designator: None | str = field(
+    ticket_designator: str | None = field(
         default=None,
         metadata={
             "name": "ticketDesignator",
@@ -37,7 +37,7 @@ class AdditionalFareQualifierDetailsTypeI:
             "max_length": 18,
         },
     )
-    pricing_group: None | str = field(
+    pricing_group: str | None = field(
         default=None,
         metadata={
             "name": "pricingGroup",
@@ -70,7 +70,7 @@ class AdditionalProductDetailsType:
     :ivar location_id: Location places of the stops
     """
 
-    equipment_type: None | str = field(
+    equipment_type: str | None = field(
         default=None,
         metadata={
             "name": "equipmentType",
@@ -80,7 +80,7 @@ class AdditionalProductDetailsType:
             "max_length": 3,
         },
     )
-    operating_day: None | str = field(
+    operating_day: str | None = field(
         default=None,
         metadata={
             "name": "operatingDay",
@@ -90,7 +90,7 @@ class AdditionalProductDetailsType:
             "max_length": 7,
         },
     )
-    tech_stop_number: None | str = field(
+    tech_stop_number: str | None = field(
         default=None,
         metadata={
             "name": "techStopNumber",
@@ -138,7 +138,7 @@ class AttributeInformationType:
     :ivar fee_parameter_description: Reference to company Id.
     """
 
-    fee_parameter_type: None | str = field(
+    fee_parameter_type: str | None = field(
         default=None,
         metadata={
             "name": "feeParameterType",
@@ -148,7 +148,7 @@ class AttributeInformationType:
             "max_length": 3,
         },
     )
-    fee_parameter_description: None | str = field(
+    fee_parameter_description: str | None = field(
         default=None,
         metadata={
             "name": "feeParameterDescription",
@@ -178,7 +178,7 @@ class AttributeInformationTypeU:
             "max_length": 25,
         }
     )
-    attribute_description: None | str = field(
+    attribute_description: str | None = field(
         default=None,
         metadata={
             "name": "attributeDescription",
@@ -211,7 +211,7 @@ class AttributeInformationType97181C:
             "max_length": 25,
         }
     )
-    attribute_description: None | str = field(
+    attribute_description: str | None = field(
         default=None,
         metadata={
             "name": "attributeDescription",
@@ -234,7 +234,7 @@ class BaggageDetailsType:
     :ivar unit_qualifier: Unit qualifier
     """
 
-    free_allowance: None | str = field(
+    free_allowance: str | None = field(
         default=None,
         metadata={
             "name": "freeAllowance",
@@ -243,7 +243,7 @@ class BaggageDetailsType:
             "pattern": r"-?[0-9]{1,15}",
         },
     )
-    quantity_code: None | str = field(
+    quantity_code: str | None = field(
         default=None,
         metadata={
             "name": "quantityCode",
@@ -252,7 +252,7 @@ class BaggageDetailsType:
             "pattern": r"[0-9A-Z]{1,3}",
         },
     )
-    unit_qualifier: None | str = field(
+    unit_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "unitQualifier",
@@ -274,7 +274,7 @@ class BagtagDetailsType:
     :ivar number: Number
     """
 
-    identifier: None | str = field(
+    identifier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -283,7 +283,7 @@ class BagtagDetailsType:
             "max_length": 35,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -300,7 +300,7 @@ class BucketInformationType:
     :ivar name: Name
     """
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -309,7 +309,7 @@ class BucketInformationType:
             "max_length": 3,
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -364,7 +364,7 @@ class CabinProductDetailsType:
             "max_length": 1,
         }
     )
-    booking_modifier: None | str = field(
+    booking_modifier: str | None = field(
         default=None,
         metadata={
             "name": "bookingModifier",
@@ -374,7 +374,7 @@ class CabinProductDetailsType:
             "max_length": 1,
         },
     )
-    cabin: None | str = field(
+    cabin: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -383,7 +383,7 @@ class CabinProductDetailsType:
             "max_length": 1,
         },
     )
-    avl_status: None | str = field(
+    avl_status: str | None = field(
         default=None,
         metadata={
             "name": "avlStatus",
@@ -407,7 +407,7 @@ class CabinProductDetailsType195516C:
     class Meta:
         name = "CabinProductDetailsType_195516C"
 
-    rbd: None | str = field(
+    rbd: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -416,7 +416,7 @@ class CabinProductDetailsType195516C:
             "max_length": 1,
         },
     )
-    booking_modifier: None | str = field(
+    booking_modifier: str | None = field(
         default=None,
         metadata={
             "name": "bookingModifier",
@@ -426,7 +426,7 @@ class CabinProductDetailsType195516C:
             "max_length": 1,
         },
     )
-    cabin: None | str = field(
+    cabin: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -466,7 +466,7 @@ class CabinProductDetailsType205138C:
             "max_length": 1,
         }
     )
-    booking_modifier: None | str = field(
+    booking_modifier: str | None = field(
         default=None,
         metadata={
             "name": "bookingModifier",
@@ -475,7 +475,7 @@ class CabinProductDetailsType205138C:
             "pattern": r"[0-9A-Z]",
         },
     )
-    cabin: None | str = field(
+    cabin: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -484,7 +484,7 @@ class CabinProductDetailsType205138C:
             "max_length": 1,
         },
     )
-    avl_status: None | str = field(
+    avl_status: str | None = field(
         default=None,
         metadata={
             "name": "avlStatus",
@@ -514,7 +514,7 @@ class CabinProductDetailsType229142C:
             "max_length": 1,
         }
     )
-    cabin: None | str = field(
+    cabin: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -523,7 +523,7 @@ class CabinProductDetailsType229142C:
             "max_length": 1,
         },
     )
-    avl_status: None | str = field(
+    avl_status: str | None = field(
         default=None,
         metadata={
             "name": "avlStatus",
@@ -551,7 +551,7 @@ class CategoryDescriptionType:
             "pattern": r"-?[0-9]{1,3}",
         }
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -607,7 +607,7 @@ class CodedAttributeInformationType:
             "max_length": 5,
         }
     )
-    attribute_description: None | str = field(
+    attribute_description: str | None = field(
         default=None,
         metadata={
             "name": "attributeDescription",
@@ -640,7 +640,7 @@ class CodedAttributeInformationType270108C:
             "max_length": 5,
         }
     )
-    attribute_description: None | str = field(
+    attribute_description: str | None = field(
         default=None,
         metadata={
             "name": "attributeDescription",
@@ -661,7 +661,7 @@ class CompanyIdentificationTextType:
     :ivar company_text: Company id free text.
     """
 
-    text_ref_number: None | str = field(
+    text_ref_number: str | None = field(
         default=None,
         metadata={
             "name": "textRefNumber",
@@ -670,7 +670,7 @@ class CompanyIdentificationTextType:
             "pattern": r"-?[0-9]{0,4}",
         },
     )
-    company_text: None | str = field(
+    company_text: str | None = field(
         default=None,
         metadata={
             "name": "companyText",
@@ -699,7 +699,7 @@ class CompanyIdentificationType:
             "max_length": 3,
         }
     )
-    operating_carrier: None | str = field(
+    operating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "operatingCarrier",
@@ -709,7 +709,7 @@ class CompanyIdentificationType:
             "max_length": 3,
         },
     )
-    alliance: None | str = field(
+    alliance: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -730,7 +730,7 @@ class CompanyIdentificationTypeI:
     :ivar other_company: Company
     """
 
-    marketing_company: None | str = field(
+    marketing_company: str | None = field(
         default=None,
         metadata={
             "name": "marketingCompany",
@@ -740,7 +740,7 @@ class CompanyIdentificationTypeI:
             "max_length": 3,
         },
     )
-    operating_company: None | str = field(
+    operating_company: str | None = field(
         default=None,
         metadata={
             "name": "operatingCompany",
@@ -750,7 +750,7 @@ class CompanyIdentificationTypeI:
             "max_length": 3,
         },
     )
-    other_company: None | str = field(
+    other_company: str | None = field(
         default=None,
         metadata={
             "name": "otherCompany",
@@ -773,7 +773,7 @@ class CompanyRoleIdentificationType:
     :ivar flight_number: flight number
     """
 
-    code_share_type: None | str = field(
+    code_share_type: str | None = field(
         default=None,
         metadata={
             "name": "codeShareType",
@@ -783,7 +783,7 @@ class CompanyRoleIdentificationType:
             "max_length": 1,
         },
     )
-    airline_designator: None | str = field(
+    airline_designator: str | None = field(
         default=None,
         metadata={
             "name": "airlineDesignator",
@@ -793,7 +793,7 @@ class CompanyRoleIdentificationType:
             "max_length": 3,
         },
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "flightNumber",
@@ -817,7 +817,7 @@ class CompanyRoleIdentificationType120771C:
     class Meta:
         name = "CompanyRoleIdentificationType_120771C"
 
-    transport_stage_qualifier: None | str = field(
+    transport_stage_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "transportStageQualifier",
@@ -827,7 +827,7 @@ class CompanyRoleIdentificationType120771C:
             "max_length": 3,
         },
     )
-    company: None | str = field(
+    company: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -846,7 +846,7 @@ class ConversionRateDetailsTypeI:
     :ivar amount: amount
     """
 
-    conversion_type: None | str = field(
+    conversion_type: str | None = field(
         default=None,
         metadata={
             "name": "conversionType",
@@ -856,7 +856,7 @@ class ConversionRateDetailsTypeI:
             "max_length": 3,
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -865,7 +865,7 @@ class ConversionRateDetailsTypeI:
             "max_length": 3,
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -890,7 +890,7 @@ class ConversionRateDetailsTypeI179848C:
     class Meta:
         name = "ConversionRateDetailsTypeI_179848C"
 
-    conversion_type: None | str = field(
+    conversion_type: str | None = field(
         default=None,
         metadata={
             "name": "conversionType",
@@ -908,7 +908,7 @@ class ConversionRateDetailsTypeI179848C:
             "max_length": 3,
         }
     )
-    rate: None | str = field(
+    rate: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -917,7 +917,7 @@ class ConversionRateDetailsTypeI179848C:
             "max_length": 18,
         },
     )
-    converted_amount_link: None | str = field(
+    converted_amount_link: str | None = field(
         default=None,
         metadata={
             "name": "convertedAmountLink",
@@ -927,7 +927,7 @@ class ConversionRateDetailsTypeI179848C:
             "max_length": 18,
         },
     )
-    tax_qualifier: None | str = field(
+    tax_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "taxQualifier",
@@ -948,7 +948,7 @@ class CriteriaDetailsType:
     class Meta:
         name = "CriteriaiDetaislType"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -958,7 +958,7 @@ class CriteriaDetailsType:
             "max_length": 3,
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -977,7 +977,7 @@ class DataInformationType:
     :ivar indicator: Ancillary services options
     """
 
-    indicator: None | str = field(
+    indicator: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1008,7 +1008,7 @@ class DataTypeInformationType:
             "max_length": 3,
         }
     )
-    option: None | str = field(
+    option: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1029,7 +1029,7 @@ class DateAndTimeDetailsType:
     :ivar location_id: Place/location identification.
     """
 
-    date_qualifier: None | str = field(
+    date_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "dateQualifier",
@@ -1039,7 +1039,7 @@ class DateAndTimeDetailsType:
             "max_length": 3,
         },
     )
-    date: None | str = field(
+    date: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1047,7 +1047,7 @@ class DateAndTimeDetailsType:
             "pattern": r"(0[1-9]|[1-2][0-9]|3[0-1])(0[1-9]|1[0-2])[0-9]{2}",
         },
     )
-    first_time: None | str = field(
+    first_time: str | None = field(
         default=None,
         metadata={
             "name": "firstTime",
@@ -1056,7 +1056,7 @@ class DateAndTimeDetailsType:
             "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
         },
     )
-    equipement_type: None | str = field(
+    equipement_type: str | None = field(
         default=None,
         metadata={
             "name": "equipementType",
@@ -1066,7 +1066,7 @@ class DateAndTimeDetailsType:
             "max_length": 3,
         },
     )
-    location_id: None | str = field(
+    location_id: str | None = field(
         default=None,
         metadata={
             "name": "locationId",
@@ -1092,7 +1092,7 @@ class DateAndTimeDetailsType256192C:
     class Meta:
         name = "DateAndTimeDetailsType_256192C"
 
-    qualifier: None | str = field(
+    qualifier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1101,7 +1101,7 @@ class DateAndTimeDetailsType256192C:
             "max_length": 3,
         },
     )
-    date: None | str = field(
+    date: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1110,7 +1110,7 @@ class DateAndTimeDetailsType256192C:
             "max_length": 35,
         },
     )
-    time: None | str = field(
+    time: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1118,7 +1118,7 @@ class DateAndTimeDetailsType256192C:
             "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1146,7 +1146,7 @@ class DateTimePeriodDetailsTypeI:
             "max_length": 3,
         }
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1177,7 +1177,7 @@ class DiscountPenaltyInformationType:
             "max_length": 3,
         }
     )
-    rate_category: None | str = field(
+    rate_category: str | None = field(
         default=None,
         metadata={
             "name": "rateCategory",
@@ -1187,14 +1187,14 @@ class DiscountPenaltyInformationType:
             "max_length": 35,
         },
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    percentage: None | Decimal = field(
+    percentage: Decimal | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1216,7 +1216,7 @@ class DiscountPenaltyMonetaryInformationType:
     :ivar fee_currency: Fee currency code.
     """
 
-    fee_type: None | str = field(
+    fee_type: str | None = field(
         default=None,
         metadata={
             "name": "feeType",
@@ -1226,7 +1226,7 @@ class DiscountPenaltyMonetaryInformationType:
             "max_length": 3,
         },
     )
-    fee_amount_type: None | str = field(
+    fee_amount_type: str | None = field(
         default=None,
         metadata={
             "name": "feeAmountType",
@@ -1236,7 +1236,7 @@ class DiscountPenaltyMonetaryInformationType:
             "max_length": 3,
         },
     )
-    fee_amount: None | Decimal = field(
+    fee_amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "feeAmount",
@@ -1244,7 +1244,7 @@ class DiscountPenaltyMonetaryInformationType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    fee_currency: None | str = field(
+    fee_currency: str | None = field(
         default=None,
         metadata={
             "name": "feeCurrency",
@@ -1276,7 +1276,7 @@ class FareCalculationCodeDetailsType:
     :ivar rate: Rate
     """
 
-    qualifier: None | str = field(
+    qualifier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1285,14 +1285,14 @@ class FareCalculationCodeDetailsType:
             "max_length": 3,
         },
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    location_code: None | str = field(
+    location_code: str | None = field(
         default=None,
         metadata={
             "name": "locationCode",
@@ -1302,7 +1302,7 @@ class FareCalculationCodeDetailsType:
             "max_length": 3,
         },
     )
-    other_location_code: None | str = field(
+    other_location_code: str | None = field(
         default=None,
         metadata={
             "name": "otherLocationCode",
@@ -1312,7 +1312,7 @@ class FareCalculationCodeDetailsType:
             "max_length": 3,
         },
     )
-    rate: None | Decimal = field(
+    rate: Decimal | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1360,7 +1360,7 @@ class FareDetailsType:
     :ivar passenger_type_qualifier: Passenger Type qualifier
     """
 
-    passenger_type_qualifier: None | str = field(
+    passenger_type_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "passengerTypeQualifier",
@@ -1383,7 +1383,7 @@ class FareDetailsTypeI:
     :ivar fare_category: Fare category
     """
 
-    qualifier: None | str = field(
+    qualifier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1392,14 +1392,14 @@ class FareDetailsTypeI:
             "max_length": 3,
         },
     )
-    rate: None | Decimal = field(
+    rate: Decimal | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1408,7 +1408,7 @@ class FareDetailsTypeI:
             "max_length": 3,
         },
     )
-    fare_category: None | str = field(
+    fare_category: str | None = field(
         default=None,
         metadata={
             "name": "fareCategory",
@@ -1432,7 +1432,7 @@ class FareDetailsType193037C:
     class Meta:
         name = "FareDetailsType_193037C"
 
-    qualifier: None | str = field(
+    qualifier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1440,7 +1440,7 @@ class FareDetailsType193037C:
             "pattern": r"[0-9A-Z]{1,3}",
         },
     )
-    rate: None | str = field(
+    rate: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1448,7 +1448,7 @@ class FareDetailsType193037C:
             "pattern": r"-?[0-9]{1,8}",
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1457,7 +1457,7 @@ class FareDetailsType193037C:
             "max_length": 3,
         },
     )
-    fare_category: None | str = field(
+    fare_category: str | None = field(
         default=None,
         metadata={
             "name": "fareCategory",
@@ -1496,7 +1496,7 @@ class FareInformationTypeI:
     :ivar value: Value
     """
 
-    value_qualifier: None | str = field(
+    value_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "valueQualifier",
@@ -1506,7 +1506,7 @@ class FareInformationTypeI:
             "max_length": 3,
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1522,7 +1522,7 @@ class FareProductDetailsType:
     :ivar fare_basis: Fare basis code
     """
 
-    fare_basis: None | str = field(
+    fare_basis: str | None = field(
         default=None,
         metadata={
             "name": "fareBasis",
@@ -1545,7 +1545,7 @@ class FareProductDetailsType248552C:
     class Meta:
         name = "FareProductDetailsType_248552C"
 
-    fare_basis: None | str = field(
+    fare_basis: str | None = field(
         default=None,
         metadata={
             "name": "fareBasis",
@@ -1555,7 +1555,7 @@ class FareProductDetailsType248552C:
             "max_length": 18,
         },
     )
-    passenger_type: None | str = field(
+    passenger_type: str | None = field(
         default=None,
         metadata={
             "name": "passengerType",
@@ -1584,7 +1584,7 @@ class FareTypeGroupingInformationType:
     :ivar pricing_group: Pricing Group
     """
 
-    pricing_group: None | str = field(
+    pricing_group: str | None = field(
         default=None,
         metadata={
             "name": "pricingGroup",
@@ -1613,7 +1613,7 @@ class FreeTextQualificationType:
             "max_length": 3,
         }
     )
-    information_type: None | str = field(
+    information_type: str | None = field(
         default=None,
         metadata={
             "name": "informationType",
@@ -1667,7 +1667,7 @@ class FreeTextQualificationType120769C:
             "max_length": 3,
         }
     )
-    information_type: None | str = field(
+    information_type: str | None = field(
         default=None,
         metadata={
             "name": "informationType",
@@ -1677,7 +1677,7 @@ class FreeTextQualificationType120769C:
             "max_length": 4,
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1697,7 +1697,7 @@ class FrequentTravellerIdentificationType:
     :ivar priority_code: For example : priority code
     """
 
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1706,7 +1706,7 @@ class FrequentTravellerIdentificationType:
             "max_length": 35,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1715,7 +1715,7 @@ class FrequentTravellerIdentificationType:
             "max_length": 28,
         },
     )
-    tier_level: None | str = field(
+    tier_level: str | None = field(
         default=None,
         metadata={
             "name": "tierLevel",
@@ -1725,7 +1725,7 @@ class FrequentTravellerIdentificationType:
             "max_length": 35,
         },
     )
-    priority_code: None | str = field(
+    priority_code: str | None = field(
         default=None,
         metadata={
             "name": "priorityCode",
@@ -1748,7 +1748,7 @@ class ItemNumberIdentificationType:
     :ivar responsible_agency: Responsible agency
     """
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1757,7 +1757,7 @@ class ItemNumberIdentificationType:
             "max_length": 4,
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -1767,7 +1767,7 @@ class ItemNumberIdentificationType:
             "max_length": 3,
         },
     )
-    qualifier: None | str = field(
+    qualifier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1776,7 +1776,7 @@ class ItemNumberIdentificationType:
             "max_length": 3,
         },
     )
-    responsible_agency: None | str = field(
+    responsible_agency: str | None = field(
         default=None,
         metadata={
             "name": "responsibleAgency",
@@ -1798,7 +1798,7 @@ class ItemNumberIdentificationType191597C:
     class Meta:
         name = "ItemNumberIdentificationType_191597C"
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1807,7 +1807,7 @@ class ItemNumberIdentificationType191597C:
             "max_length": 6,
         },
     )
-    number_type: None | str = field(
+    number_type: str | None = field(
         default=None,
         metadata={
             "name": "numberType",
@@ -1833,7 +1833,7 @@ class ItemNumberIdentificationType192331C:
     class Meta:
         name = "ItemNumberIdentificationType_192331C"
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1842,7 +1842,7 @@ class ItemNumberIdentificationType192331C:
             "max_length": 6,
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -1852,7 +1852,7 @@ class ItemNumberIdentificationType192331C:
             "max_length": 3,
         },
     )
-    qualifier: None | str = field(
+    qualifier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1861,7 +1861,7 @@ class ItemNumberIdentificationType192331C:
             "max_length": 3,
         },
     )
-    responsible_agency: None | str = field(
+    responsible_agency: str | None = field(
         default=None,
         metadata={
             "name": "responsibleAgency",
@@ -1885,7 +1885,7 @@ class ItemNumberIdentificationType234878C:
     class Meta:
         name = "ItemNumberIdentificationType_234878C"
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1893,7 +1893,7 @@ class ItemNumberIdentificationType234878C:
             "pattern": r"-?[0-9]{1,6}",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -1914,7 +1914,7 @@ class ItemNumberIdentificationType248537C:
     class Meta:
         name = "ItemNumberIdentificationType_248537C"
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1934,7 +1934,7 @@ class ItemReferencesAndVersionsType:
     :ivar ref_number: Unique fee reference.
     """
 
-    reference_type: None | str = field(
+    reference_type: str | None = field(
         default=None,
         metadata={
             "name": "referenceType",
@@ -1944,7 +1944,7 @@ class ItemReferencesAndVersionsType:
             "max_length": 6,
         },
     )
-    ref_number: None | str = field(
+    ref_number: str | None = field(
         default=None,
         metadata={
             "name": "refNumber",
@@ -1967,7 +1967,7 @@ class ItemReferencesAndVersionsType78536S:
     class Meta:
         name = "ItemReferencesAndVersionsType_78536S"
 
-    reference_type: None | str = field(
+    reference_type: str | None = field(
         default=None,
         metadata={
             "name": "referenceType",
@@ -1977,7 +1977,7 @@ class ItemReferencesAndVersionsType78536S:
             "max_length": 3,
         },
     )
-    ref_number: None | str = field(
+    ref_number: str | None = field(
         default=None,
         metadata={
             "name": "refNumber",
@@ -2000,7 +2000,7 @@ class ItemReferencesAndVersionsType78564S:
     class Meta:
         name = "ItemReferencesAndVersionsType_78564S"
 
-    reference_type: None | str = field(
+    reference_type: str | None = field(
         default=None,
         metadata={
             "name": "referenceType",
@@ -2010,7 +2010,7 @@ class ItemReferencesAndVersionsType78564S:
             "max_length": 3,
         },
     )
-    fee_ref_number: None | str = field(
+    fee_ref_number: str | None = field(
         default=None,
         metadata={
             "name": "feeRefNumber",
@@ -2069,7 +2069,7 @@ class LocationIdentificationDetailsType:
             "max_length": 5,
         }
     )
-    airport_city_qualifier: None | str = field(
+    airport_city_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "airportCityQualifier",
@@ -2079,7 +2079,7 @@ class LocationIdentificationDetailsType:
             "max_length": 1,
         },
     )
-    terminal: None | str = field(
+    terminal: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2097,7 +2097,7 @@ class MiniRulesDetailsType:
     :ivar value: Data type coded or value of interpretation
     """
 
-    interpretation: None | str = field(
+    interpretation: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2164,7 +2164,7 @@ class MonetaryInformationDetailsType:
     :ivar currency: ISO currency code
     """
 
-    amount_type: None | str = field(
+    amount_type: str | None = field(
         default=None,
         metadata={
             "name": "amountType",
@@ -2180,7 +2180,7 @@ class MonetaryInformationDetailsType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         }
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2211,7 +2211,7 @@ class MonetaryInformationDetailsTypeI:
             "max_length": 6,
         }
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2220,7 +2220,7 @@ class MonetaryInformationDetailsTypeI:
             "max_length": 35,
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2255,14 +2255,14 @@ class MonetaryInformationDetailsType245528C:
             "max_length": 3,
         }
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2271,7 +2271,7 @@ class MonetaryInformationDetailsType245528C:
             "max_length": 3,
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2290,7 +2290,7 @@ class OnTimePerformanceType:
     :ivar accuracy: Accuracy
     """
 
-    date_time_period: None | str = field(
+    date_time_period: str | None = field(
         default=None,
         metadata={
             "name": "dateTimePeriod",
@@ -2300,14 +2300,14 @@ class OnTimePerformanceType:
             "max_length": 35,
         },
     )
-    percentage: None | Decimal = field(
+    percentage: Decimal | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    accuracy: None | str = field(
+    accuracy: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2350,7 +2350,7 @@ class OriginatorIdentificationDetailsTypeI:
     :ivar other_office: Other Office Name
     """
 
-    office_name: None | str = field(
+    office_name: str | None = field(
         default=None,
         metadata={
             "name": "officeName",
@@ -2359,7 +2359,7 @@ class OriginatorIdentificationDetailsTypeI:
             "pattern": r"-?[0-9]{1,9}",
         },
     )
-    agent_signin: None | str = field(
+    agent_signin: str | None = field(
         default=None,
         metadata={
             "name": "agentSignin",
@@ -2369,7 +2369,7 @@ class OriginatorIdentificationDetailsTypeI:
             "max_length": 9,
         },
     )
-    confidential_office: None | str = field(
+    confidential_office: str | None = field(
         default=None,
         metadata={
             "name": "confidentialOffice",
@@ -2379,7 +2379,7 @@ class OriginatorIdentificationDetailsTypeI:
             "max_length": 9,
         },
     )
-    other_office: None | str = field(
+    other_office: str | None = field(
         default=None,
         metadata={
             "name": "otherOffice",
@@ -2445,7 +2445,7 @@ class ProcessingInformationType:
     :ivar ref_num: Reference number
     """
 
-    action_qualifier: None | str = field(
+    action_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "actionQualifier",
@@ -2455,7 +2455,7 @@ class ProcessingInformationType:
             "max_length": 3,
         },
     )
-    reference_qualifier: None | str = field(
+    reference_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "referenceQualifier",
@@ -2465,7 +2465,7 @@ class ProcessingInformationType:
             "max_length": 3,
         },
     )
-    ref_num: None | str = field(
+    ref_num: str | None = field(
         default=None,
         metadata={
             "name": "refNum",
@@ -2496,7 +2496,7 @@ class ProductDateTimeType:
             "pattern": r"(0[1-9]|[1-2][0-9]|3[0-1])(0[1-9]|1[0-2])[0-9]{2}",
         }
     )
-    time_of_departure: None | str = field(
+    time_of_departure: str | None = field(
         default=None,
         metadata={
             "name": "timeOfDeparture",
@@ -2505,7 +2505,7 @@ class ProductDateTimeType:
             "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
         },
     )
-    date_of_arrival: None | str = field(
+    date_of_arrival: str | None = field(
         default=None,
         metadata={
             "name": "dateOfArrival",
@@ -2514,7 +2514,7 @@ class ProductDateTimeType:
             "pattern": r"(0[1-9]|[1-2][0-9]|3[0-1])(0[1-9]|1[0-2])[0-9]{2}",
         },
     )
-    time_of_arrival: None | str = field(
+    time_of_arrival: str | None = field(
         default=None,
         metadata={
             "name": "timeOfArrival",
@@ -2523,7 +2523,7 @@ class ProductDateTimeType:
             "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
         },
     )
-    date_variation: None | str = field(
+    date_variation: str | None = field(
         default=None,
         metadata={
             "name": "dateVariation",
@@ -2548,7 +2548,7 @@ class ProductDetailsType:
             "max_length": 17,
         }
     )
-    availability_status: None | str = field(
+    availability_status: str | None = field(
         default=None,
         metadata={
             "name": "availabilityStatus",
@@ -2558,7 +2558,7 @@ class ProductDetailsType:
             "max_length": 3,
         },
     )
-    special_service: None | str = field(
+    special_service: str | None = field(
         default=None,
         metadata={
             "name": "specialService",
@@ -2597,7 +2597,7 @@ class ProductFacilitiesType:
         set list)
     """
 
-    last_seat_available: None | str = field(
+    last_seat_available: str | None = field(
         default=None,
         metadata={
             "name": "lastSeatAvailable",
@@ -2607,7 +2607,7 @@ class ProductFacilitiesType:
             "max_length": 1,
         },
     )
-    level_of_access: None | str = field(
+    level_of_access: str | None = field(
         default=None,
         metadata={
             "name": "levelOfAccess",
@@ -2617,7 +2617,7 @@ class ProductFacilitiesType:
             "max_length": 3,
         },
     )
-    electronic_ticketing: None | str = field(
+    electronic_ticketing: str | None = field(
         default=None,
         metadata={
             "name": "electronicTicketing",
@@ -2627,7 +2627,7 @@ class ProductFacilitiesType:
             "max_length": 1,
         },
     )
-    operational_suffix: None | str = field(
+    operational_suffix: str | None = field(
         default=None,
         metadata={
             "name": "operationalSuffix",
@@ -2637,7 +2637,7 @@ class ProductFacilitiesType:
             "max_length": 1,
         },
     )
-    product_detail_qualifier: None | str = field(
+    product_detail_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "productDetailQualifier",
@@ -2713,7 +2713,7 @@ class ProposedSegmentDetailsType:
     :ivar unit_qualifier: Elapse Flying Time
     """
 
-    ref: None | str = field(
+    ref: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2722,7 +2722,7 @@ class ProposedSegmentDetailsType:
             "max_length": 6,
         },
     )
-    unit_qualifier: None | str = field(
+    unit_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "unitQualifier",
@@ -2745,7 +2745,7 @@ class ReferenceType:
     :ivar last_item_identifier: Reference of segment ending range
     """
 
-    ref_of_leg: None | str = field(
+    ref_of_leg: str | None = field(
         default=None,
         metadata={
             "name": "refOfLeg",
@@ -2755,7 +2755,7 @@ class ReferenceType:
             "max_length": 6,
         },
     )
-    first_item_identifier: None | str = field(
+    first_item_identifier: str | None = field(
         default=None,
         metadata={
             "name": "firstItemIdentifier",
@@ -2764,7 +2764,7 @@ class ReferenceType:
             "pattern": r"-?[0-9]{1,3}",
         },
     )
-    last_item_identifier: None | str = field(
+    last_item_identifier: str | None = field(
         default=None,
         metadata={
             "name": "lastItemIdentifier",
@@ -2782,7 +2782,7 @@ class ReferencingDetailsType:
     :ivar ref_number: Requested segment reference
     """
 
-    ref_qualifier: None | str = field(
+    ref_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "refQualifier",
@@ -2814,7 +2814,7 @@ class ReferencingDetailsType191583C:
     class Meta:
         name = "ReferencingDetailsType_191583C"
 
-    ref_qualifier: None | str = field(
+    ref_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "refQualifier",
@@ -2846,7 +2846,7 @@ class ReferencingDetailsType195561C:
     class Meta:
         name = "ReferencingDetailsType_195561C"
 
-    ref_qualifier: None | str = field(
+    ref_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "refQualifier",
@@ -2878,7 +2878,7 @@ class ReferencingDetailsType234704C:
     class Meta:
         name = "ReferencingDetailsType_234704C"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -2888,7 +2888,7 @@ class ReferencingDetailsType234704C:
             "max_length": 10,
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2908,7 +2908,7 @@ class SegmentRepetitionControlDetailsTypeI:
     :ivar number_of_units: range of traveller
     """
 
-    quantity: None | str = field(
+    quantity: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2916,7 +2916,7 @@ class SegmentRepetitionControlDetailsTypeI:
             "pattern": r"-?[0-9]{1,15}",
         },
     )
-    number_of_units: None | str = field(
+    number_of_units: str | None = field(
         default=None,
         metadata={
             "name": "numberOfUnits",
@@ -2945,7 +2945,7 @@ class SelectionDetailsInformationType:
             "max_length": 3,
         }
     )
-    option_information: None | str = field(
+    option_information: str | None = field(
         default=None,
         metadata={
             "name": "optionInformation",
@@ -2974,7 +2974,7 @@ class SequenceInformationTypeU:
             "max_length": 10,
         }
     )
-    identification_code: None | str = field(
+    identification_code: str | None = field(
         default=None,
         metadata={
             "name": "identificationCode",
@@ -2994,7 +2994,7 @@ class ServicesReferences:
     :ivar from_price: Service lowest price
     """
 
-    reference: None | str = field(
+    reference: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3003,7 +3003,7 @@ class ServicesReferences:
             "max_length": 4,
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3012,7 +3012,7 @@ class ServicesReferences:
             "max_length": 3,
         },
     )
-    from_price: None | str = field(
+    from_price: str | None = field(
         default=None,
         metadata={
             "name": "fromPrice",
@@ -3069,7 +3069,7 @@ class SpecialRequirementsTypeDetailsType:
             "max_length": 4,
         }
     )
-    service_status: None | str = field(
+    service_status: str | None = field(
         default=None,
         metadata={
             "name": "serviceStatus",
@@ -3079,7 +3079,7 @@ class SpecialRequirementsTypeDetailsType:
             "max_length": 3,
         },
     )
-    service_number_of_instances: None | str = field(
+    service_number_of_instances: str | None = field(
         default=None,
         metadata={
             "name": "serviceNumberOfInstances",
@@ -3088,7 +3088,7 @@ class SpecialRequirementsTypeDetailsType:
             "pattern": r"-?[0-9]{1,15}",
         },
     )
-    service_marketing_carrier: None | str = field(
+    service_marketing_carrier: str | None = field(
         default=None,
         metadata={
             "name": "serviceMarketingCarrier",
@@ -3098,7 +3098,7 @@ class SpecialRequirementsTypeDetailsType:
             "max_length": 3,
         },
     )
-    service_group: None | str = field(
+    service_group: str | None = field(
         default=None,
         metadata={
             "name": "serviceGroup",
@@ -3108,7 +3108,7 @@ class SpecialRequirementsTypeDetailsType:
             "max_length": 3,
         },
     )
-    service_sub_group: None | str = field(
+    service_sub_group: str | None = field(
         default=None,
         metadata={
             "name": "serviceSubGroup",
@@ -3139,7 +3139,7 @@ class SpecificTravellerDetailsType:
     :ivar reference_number: Reference number
     """
 
-    reference_number: None | str = field(
+    reference_number: str | None = field(
         default=None,
         metadata={
             "name": "referenceNumber",
@@ -3160,7 +3160,7 @@ class StatusDetailsType:
     :ivar description: Capture and trace information
     """
 
-    advisory_type_info: None | str = field(
+    advisory_type_info: str | None = field(
         default=None,
         metadata={
             "name": "advisoryTypeInfo",
@@ -3170,7 +3170,7 @@ class StatusDetailsType:
             "max_length": 3,
         },
     )
-    notification: None | str = field(
+    notification: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3179,7 +3179,7 @@ class StatusDetailsType:
             "max_length": 3,
         },
     )
-    notification2: None | str = field(
+    notification2: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3188,7 +3188,7 @@ class StatusDetailsType:
             "max_length": 3,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3213,7 +3213,7 @@ class StatusDetailsType256255C:
     class Meta:
         name = "StatusDetailsType_256255C"
 
-    indicator: None | str = field(
+    indicator: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3222,7 +3222,7 @@ class StatusDetailsType256255C:
             "max_length": 3,
         },
     )
-    action: None | str = field(
+    action: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3245,7 +3245,7 @@ class TaxDetailsType:
     :ivar indicator: Indicator
     """
 
-    rate: None | str = field(
+    rate: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3254,7 +3254,7 @@ class TaxDetailsType:
             "max_length": 12,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "countryCode",
@@ -3264,7 +3264,7 @@ class TaxDetailsType:
             "max_length": 3,
         },
     )
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "currencyCode",
@@ -3274,7 +3274,7 @@ class TaxDetailsType:
             "max_length": 3,
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -3304,7 +3304,7 @@ class TravellerDetailsType:
     :ivar infant_indicator: Traveller is an infant
     """
 
-    ref: None | str = field(
+    ref: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3312,7 +3312,7 @@ class TravellerDetailsType:
             "pattern": r"-?[0-9]{1,3}",
         },
     )
-    infant_indicator: None | str = field(
+    infant_indicator: str | None = field(
         default=None,
         metadata={
             "name": "infantIndicator",
@@ -3333,7 +3333,7 @@ class ActionDetailsType:
     :ivar last_items_details: Range of segments
     """
 
-    number_of_items_details: None | ProcessingInformationType = field(
+    number_of_items_details: ProcessingInformationType | None = field(
         default=None,
         metadata={
             "name": "numberOfItemsDetails",
@@ -3381,7 +3381,7 @@ class AttributeType:
     :ivar attribute_details: Criteria details
     """
 
-    attribute_qualifier: None | str = field(
+    attribute_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "attributeQualifier",
@@ -3410,7 +3410,7 @@ class AttributeTypeU:
     :ivar attribute_details: provides details for the Attribute
     """
 
-    attribute_function: None | str = field(
+    attribute_function: str | None = field(
         default=None,
         metadata={
             "name": "attributeFunction",
@@ -3467,7 +3467,7 @@ class CategDescrType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         }
     )
-    process_indicator: None | str = field(
+    process_indicator: str | None = field(
         default=None,
         metadata={
             "name": "processIndicator",
@@ -3509,7 +3509,7 @@ class CommercialAgreementsType:
     :ivar other_codeshare_details: Other codeshare details
     """
 
-    codeshare_details: None | CompanyRoleIdentificationType = field(
+    codeshare_details: CompanyRoleIdentificationType | None = field(
         default=None,
         metadata={
             "name": "codeshareDetails",
@@ -3625,7 +3625,7 @@ class DiscountAndPenaltyInformationType:
     :ivar fee_information: Used to specify penalty information
     """
 
-    fee_identification: None | str = field(
+    fee_identification: str | None = field(
         default=None,
         metadata={
             "name": "feeIdentification",
@@ -3635,7 +3635,7 @@ class DiscountAndPenaltyInformationType:
             "max_length": 3,
         },
     )
-    fee_information: None | DiscountPenaltyMonetaryInformationType = field(
+    fee_information: DiscountPenaltyMonetaryInformationType | None = field(
         default=None,
         metadata={
             "name": "feeInformation",
@@ -3652,7 +3652,7 @@ class ExcessBaggageType:
     :ivar bag_tag_details: Free baggage allowance details
     """
 
-    baggage_details: None | BaggageDetailsType = field(
+    baggage_details: BaggageDetailsType | None = field(
         default=None,
         metadata={
             "name": "baggageDetails",
@@ -3695,7 +3695,7 @@ class FareFamilyType:
             "pattern": r"-?[0-9]{1,3}",
         }
     )
-    fare_familyname: None | str = field(
+    fare_familyname: str | None = field(
         default=None,
         metadata={
             "name": "fareFamilyname",
@@ -3705,7 +3705,7 @@ class FareFamilyType:
             "max_length": 10,
         },
     )
-    hierarchy: None | str = field(
+    hierarchy: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3713,7 +3713,7 @@ class FareFamilyType:
             "pattern": r"-?[0-9]{1,4}",
         },
     )
-    cabin: None | str = field(
+    cabin: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3731,7 +3731,7 @@ class FareFamilyType:
             "max_occurs": 20,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3740,7 +3740,7 @@ class FareFamilyType:
             "max_length": 100,
         },
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3770,7 +3770,7 @@ class FareInformationType:
     :ivar rate_category: Rate Category
     """
 
-    value_qualifier: None | str = field(
+    value_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "valueQualifier",
@@ -3779,7 +3779,7 @@ class FareInformationType:
             "pattern": r"[0-9A-Z]{1,3}",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3787,7 +3787,7 @@ class FareInformationType:
             "pattern": r"-?[0-9]{1,15}",
         },
     )
-    fare_details: None | FareDetailsType193037C = field(
+    fare_details: FareDetailsType193037C | None = field(
         default=None,
         metadata={
             "name": "fareDetails",
@@ -3795,7 +3795,7 @@ class FareInformationType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    identity_number: None | str = field(
+    identity_number: str | None = field(
         default=None,
         metadata={
             "name": "identityNumber",
@@ -3805,7 +3805,7 @@ class FareInformationType:
             "max_length": 35,
         },
     )
-    fare_type_grouping: None | FareTypeGroupingInformationType = field(
+    fare_type_grouping: FareTypeGroupingInformationType | None = field(
         default=None,
         metadata={
             "name": "fareTypeGrouping",
@@ -3813,7 +3813,7 @@ class FareInformationType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    rate_category: None | str = field(
+    rate_category: str | None = field(
         default=None,
         metadata={
             "name": "rateCategory",
@@ -3836,7 +3836,7 @@ class FareInformationType80868S:
     class Meta:
         name = "FareInformationType_80868S"
 
-    fare_details: None | FareDetailsType = field(
+    fare_details: FareDetailsType | None = field(
         default=None,
         metadata={
             "name": "fareDetails",
@@ -3858,7 +3858,7 @@ class FareQualifierDetailsType:
     :ivar discount_details: Discount details
     """
 
-    movement_type: None | str = field(
+    movement_type: str | None = field(
         default=None,
         metadata={
             "name": "movementType",
@@ -3868,7 +3868,7 @@ class FareQualifierDetailsType:
             "max_length": 3,
         },
     )
-    fare_categories: None | FareCategoryCodesTypeI = field(
+    fare_categories: FareCategoryCodesTypeI | None = field(
         default=None,
         metadata={
             "name": "fareCategories",
@@ -3876,7 +3876,7 @@ class FareQualifierDetailsType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    fare_details: None | FareDetailsTypeI = field(
+    fare_details: FareDetailsTypeI | None = field(
         default=None,
         metadata={
             "name": "fareDetails",
@@ -3884,7 +3884,7 @@ class FareQualifierDetailsType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    additional_fare_details: None | AdditionalFareQualifierDetailsTypeI = (
+    additional_fare_details: AdditionalFareQualifierDetailsTypeI | None = (
         field(
             default=None,
             metadata={
@@ -3914,7 +3914,7 @@ class FlightCharacteristicsType:
     :ivar in_flight_srv: In flight services
     """
 
-    on_time_performance: None | OnTimePerformanceType = field(
+    on_time_performance: OnTimePerformanceType | None = field(
         default=None,
         metadata={
             "name": "onTimePerformance",
@@ -3953,7 +3953,7 @@ class FlightProductInformationType:
             "max_occurs": 6,
         },
     )
-    context_details: None | ProductTypeDetailsType = field(
+    context_details: ProductTypeDetailsType | None = field(
         default=None,
         metadata={
             "name": "contextDetails",
@@ -3984,7 +3984,7 @@ class FlightProductInformationType141442S:
             "max_occurs": 26,
         },
     )
-    context_details: None | ProductTypeDetailsType205137C = field(
+    context_details: ProductTypeDetailsType205137C | None = field(
         default=None,
         metadata={
             "name": "contextDetails",
@@ -4006,7 +4006,7 @@ class FlightProductInformationType161491S:
     class Meta:
         name = "FlightProductInformationType_161491S"
 
-    cabin_product: None | CabinProductDetailsType229142C = field(
+    cabin_product: CabinProductDetailsType229142C | None = field(
         default=None,
         metadata={
             "name": "cabinProduct",
@@ -4014,7 +4014,7 @@ class FlightProductInformationType161491S:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    fare_product_detail: None | FareProductDetailsType = field(
+    fare_product_detail: FareProductDetailsType | None = field(
         default=None,
         metadata={
             "name": "fareProductDetail",
@@ -4039,7 +4039,7 @@ class FlightProductInformationType176659S:
     class Meta:
         name = "FlightProductInformationType_176659S"
 
-    cabin_product: None | CabinProductDetailsType = field(
+    cabin_product: CabinProductDetailsType | None = field(
         default=None,
         metadata={
             "name": "cabinProduct",
@@ -4047,7 +4047,7 @@ class FlightProductInformationType176659S:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    fare_product_detail: None | FareProductDetailsType248552C = field(
+    fare_product_detail: FareProductDetailsType248552C | None = field(
         default=None,
         metadata={
             "name": "fareProductDetail",
@@ -4066,7 +4066,7 @@ class FlightProductInformationType176659S:
             "max_length": 20,
         },
     )
-    break_point: None | str = field(
+    break_point: str | None = field(
         default=None,
         metadata={
             "name": "breakPoint",
@@ -4076,7 +4076,7 @@ class FlightProductInformationType176659S:
             "max_length": 1,
         },
     )
-    context_details: None | ProductTypeDetailsType = field(
+    context_details: ProductTypeDetailsType | None = field(
         default=None,
         metadata={
             "name": "contextDetails",
@@ -4169,7 +4169,7 @@ class HeaderInformationTypeI:
             "max_length": 3,
         },
     )
-    date_time_period_details: None | DateTimePeriodDetailsTypeI = field(
+    date_time_period_details: DateTimePeriodDetailsTypeI | None = field(
         default=None,
         metadata={
             "name": "dateTimePeriodDetails",
@@ -4177,7 +4177,7 @@ class HeaderInformationTypeI:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    reference_number: None | str = field(
+    reference_number: str | None = field(
         default=None,
         metadata={
             "name": "referenceNumber",
@@ -4209,7 +4209,7 @@ class InteractiveFreeTextType:
     :ivar free_text: Free text
     """
 
-    free_text_qualification: None | FreeTextQualificationTypeI = field(
+    free_text_qualification: FreeTextQualificationTypeI | None = field(
         default=None,
         metadata={
             "name": "freeTextQualification",
@@ -4217,7 +4217,7 @@ class InteractiveFreeTextType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    free_text: None | str = field(
+    free_text: str | None = field(
         default=None,
         metadata={
             "name": "freeText",
@@ -4241,7 +4241,7 @@ class InteractiveFreeTextType78534S:
     class Meta:
         name = "InteractiveFreeTextType_78534S"
 
-    free_text_qualification: None | FreeTextQualificationType = field(
+    free_text_qualification: FreeTextQualificationType | None = field(
         default=None,
         metadata={
             "name": "freeTextQualification",
@@ -4273,7 +4273,7 @@ class InteractiveFreeTextType78544S:
     class Meta:
         name = "InteractiveFreeTextType_78544S"
 
-    free_text_qualification: None | FreeTextQualificationType120769C = field(
+    free_text_qualification: FreeTextQualificationType120769C | None = field(
         default=None,
         metadata={
             "name": "freeTextQualification",
@@ -4305,7 +4305,7 @@ class InteractiveFreeTextType78559S:
     class Meta:
         name = "InteractiveFreeTextType_78559S"
 
-    free_text_qualification: None | FreeTextQualificationType120769C = field(
+    free_text_qualification: FreeTextQualificationType120769C | None = field(
         default=None,
         metadata={
             "name": "freeTextQualification",
@@ -4355,7 +4355,7 @@ class ItemNumberType161497S:
     class Meta:
         name = "ItemNumberType_161497S"
 
-    item_number_id: None | ItemNumberIdentificationType191597C = field(
+    item_number_id: ItemNumberIdentificationType191597C | None = field(
         default=None,
         metadata={
             "name": "itemNumberId",
@@ -4372,7 +4372,7 @@ class ItemNumberType161497S:
             "max_occurs": 6,
         },
     )
-    price_ticketing: None | PricingTicketingInformationType = field(
+    price_ticketing: PricingTicketingInformationType | None = field(
         default=None,
         metadata={
             "name": "priceTicketing",
@@ -4461,7 +4461,7 @@ class MiniRulesType78547S:
     class Meta:
         name = "MiniRulesType_78547S"
 
-    restriction_type: None | str = field(
+    restriction_type: str | None = field(
         default=None,
         metadata={
             "name": "restrictionType",
@@ -4479,7 +4479,7 @@ class MiniRulesType78547S:
             "max_length": 3,
         }
     )
-    indicator: None | MiniRulesIndicatorType = field(
+    indicator: MiniRulesIndicatorType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4671,7 +4671,7 @@ class PricingTicketingSubsequentType193023S:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         }
     )
-    total_tax_amount: None | Decimal = field(
+    total_tax_amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "totalTaxAmount",
@@ -4697,7 +4697,7 @@ class PricingTicketingSubsequentType193023S:
             "max_occurs": 20,
         },
     )
-    pricing_ticketing: None | PricingTicketingInformationType = field(
+    pricing_ticketing: PricingTicketingInformationType | None = field(
         default=None,
         metadata={
             "name": "pricingTicketing",
@@ -4718,7 +4718,7 @@ class ProductInformationType:
     :ivar booking_class_details:
     """
 
-    product_details_qualifier: None | str = field(
+    product_details_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "productDetailsQualifier",
@@ -4759,7 +4759,7 @@ class ProposedSegmentType:
             "max_occurs": 9,
         },
     )
-    flight_characteristic: None | str = field(
+    flight_characteristic: str | None = field(
         default=None,
         metadata={
             "name": "flightCharacteristic",
@@ -4769,7 +4769,7 @@ class ProposedSegmentType:
             "max_length": 3,
         },
     )
-    maj_cabin: None | str = field(
+    maj_cabin: str | None = field(
         default=None,
         metadata={
             "name": "majCabin",
@@ -4958,7 +4958,7 @@ class SequenceDetailsTypeU:
     :ivar sequence_details: Sequence details
     """
 
-    sequence_details: None | SequenceInformationTypeU = field(
+    sequence_details: SequenceInformationTypeU | None = field(
         default=None,
         metadata={
             "name": "sequenceDetails",
@@ -5095,7 +5095,7 @@ class TaxType:
     :ivar tax_details: Tax details
     """
 
-    tax_category: None | str = field(
+    tax_category: str | None = field(
         default=None,
         metadata={
             "name": "taxCategory",
@@ -5125,7 +5125,7 @@ class TransportIdentifierType:
     :ivar company_identification: Company identification
     """
 
-    company_identification: None | CompanyIdentificationTypeI = field(
+    company_identification: CompanyIdentificationTypeI | None = field(
         default=None,
         metadata={
             "name": "companyIdentification",
@@ -5166,7 +5166,7 @@ class TravelProductType:
             "max_occurs": 2,
         },
     )
-    company_id: None | CompanyIdentificationType = field(
+    company_id: CompanyIdentificationType | None = field(
         default=None,
         metadata={
             "name": "companyId",
@@ -5174,7 +5174,7 @@ class TravelProductType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    flight_ortrain_number: None | str = field(
+    flight_ortrain_number: str | None = field(
         default=None,
         metadata={
             "name": "flightOrtrainNumber",
@@ -5184,7 +5184,7 @@ class TravelProductType:
             "max_length": 8,
         },
     )
-    product_detail: None | AdditionalProductDetailsType = field(
+    product_detail: AdditionalProductDetailsType | None = field(
         default=None,
         metadata={
             "name": "productDetail",
@@ -5192,7 +5192,7 @@ class TravelProductType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    add_product_detail: None | ProductFacilitiesType = field(
+    add_product_detail: ProductFacilitiesType | None = field(
         default=None,
         metadata={
             "name": "addProductDetail",
@@ -5252,7 +5252,7 @@ class UserIdentificationType:
         reservation system.
     """
 
-    office_identification: None | OriginatorIdentificationDetailsTypeI = field(
+    office_identification: OriginatorIdentificationDetailsTypeI | None = field(
         default=None,
         metadata={
             "name": "officeIdentification",
@@ -5260,7 +5260,7 @@ class UserIdentificationType:
             "namespace": "http://xml.amadeus.com/FMPTBR_15_3_1A",
         },
     )
-    office_type: None | str = field(
+    office_type: str | None = field(
         default=None,
         metadata={
             "name": "officeType",
@@ -5270,7 +5270,7 @@ class UserIdentificationType:
             "max_length": 1,
         },
     )
-    office_code: None | str = field(
+    office_code: str | None = field(
         default=None,
         metadata={
             "name": "officeCode",
@@ -5288,7 +5288,7 @@ class ValueSearchCriteriaType:
     To specify Criteria with list of parameters.
     """
 
-    ref: None | str = field(
+    ref: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5297,7 +5297,7 @@ class ValueSearchCriteriaType:
             "max_length": 35,
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5350,7 +5350,7 @@ class FareMasterPricerTravelBoardSearchReply:
         name = "Fare_MasterPricerTravelBoardSearchReply"
         namespace = "http://xml.amadeus.com/FMPTBR_15_3_1A"
 
-    reply_status: None | StatusType = field(
+    reply_status: StatusType | None = field(
         default=None,
         metadata={
             "name": "replyStatus",
@@ -5358,7 +5358,7 @@ class FareMasterPricerTravelBoardSearchReply:
         },
     )
     error_message: (
-        None | FareMasterPricerTravelBoardSearchReply.ErrorMessage
+        FareMasterPricerTravelBoardSearchReply.ErrorMessage | None
     ) = field(
         default=None,
         metadata={
@@ -5366,7 +5366,7 @@ class FareMasterPricerTravelBoardSearchReply:
             "type": "Element",
         },
     )
-    conversion_rate: None | ConversionRateTypeI = field(
+    conversion_rate: ConversionRateTypeI | None = field(
         default=None,
         metadata={
             "name": "conversionRate",
@@ -5390,7 +5390,7 @@ class FareMasterPricerTravelBoardSearchReply:
         },
     )
     amount_info_for_all_pax: (
-        None | FareMasterPricerTravelBoardSearchReply.AmountInfoForAllPax
+        FareMasterPricerTravelBoardSearchReply.AmountInfoForAllPax | None
     ) = field(
         default=None,
         metadata={
@@ -5510,7 +5510,7 @@ class FareMasterPricerTravelBoardSearchReply:
             "max_occurs": 100009,
         },
     )
-    mnr_grp: None | FareMasterPricerTravelBoardSearchReply.MnrGrp = field(
+    mnr_grp: FareMasterPricerTravelBoardSearchReply.MnrGrp | None = field(
         default=None,
         metadata={
             "name": "mnrGrp",
@@ -5531,7 +5531,7 @@ class FareMasterPricerTravelBoardSearchReply:
                 "type": "Element",
             }
         )
-        error_message_text: None | InteractiveFreeTextType78544S = field(
+        error_message_text: InteractiveFreeTextType78544S | None = field(
             default=None,
             metadata={
                 "name": "errorMessageText",
@@ -5577,7 +5577,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     "type": "Element",
                 }
             )
-            amounts: None | MonetaryInformationType = field(
+            amounts: MonetaryInformationType | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -5599,7 +5599,7 @@ class FareMasterPricerTravelBoardSearchReply:
                 "type": "Element",
             }
         )
-        pax_attributes: None | FareInformationType80868S = field(
+        pax_attributes: FareInformationType80868S | None = field(
             default=None,
             metadata={
                 "name": "paxAttributes",
@@ -5637,7 +5637,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     "type": "Element",
                 }
             )
-            amounts: None | MonetaryInformationType = field(
+            amounts: MonetaryInformationType | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -5660,21 +5660,21 @@ class FareMasterPricerTravelBoardSearchReply:
                 "type": "Element",
             }
         )
-        fee_information: None | DiscountAndPenaltyInformationType = field(
+        fee_information: DiscountAndPenaltyInformationType | None = field(
             default=None,
             metadata={
                 "name": "feeInformation",
                 "type": "Element",
             },
         )
-        fee_parameters: None | AttributeType78561S = field(
+        fee_parameters: AttributeType78561S | None = field(
             default=None,
             metadata={
                 "name": "feeParameters",
                 "type": "Element",
             },
         )
-        converted_or_original_info: None | ConversionRateTypeI78562S = field(
+        converted_or_original_info: ConversionRateTypeI78562S | None = field(
             default=None,
             metadata={
                 "name": "convertedOrOriginalInfo",
@@ -5793,21 +5793,21 @@ class FareMasterPricerTravelBoardSearchReply:
                         "max_occurs": 5,
                     },
                 )
-                commercial_agreement: None | CommercialAgreementsType = field(
+                commercial_agreement: CommercialAgreementsType | None = field(
                     default=None,
                     metadata={
                         "name": "commercialAgreement",
                         "type": "Element",
                     },
                 )
-                add_info: None | HeaderInformationTypeI = field(
+                add_info: HeaderInformationTypeI | None = field(
                     default=None,
                     metadata={
                         "name": "addInfo",
                         "type": "Element",
                     },
                 )
-                flight_characteristics: None | FlightCharacteristicsType = (
+                flight_characteristics: FlightCharacteristicsType | None = (
                     field(
                         default=None,
                         metadata={
@@ -5857,7 +5857,7 @@ class FareMasterPricerTravelBoardSearchReply:
                 "max_occurs": 4,
             },
         )
-        fare_family_ref: None | ReferenceInfoType133176S = field(
+        fare_family_ref: ReferenceInfoType133176S | None = field(
             default=None,
             metadata={
                 "name": "fareFamilyRef",
@@ -5933,7 +5933,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     "type": "Element",
                 }
             )
-            segment_monetary_information: None | MonetaryInformationType = (
+            segment_monetary_information: MonetaryInformationType | None = (
                 field(
                     default=None,
                     metadata={
@@ -5963,7 +5963,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     "type": "Element",
                 }
             )
-            fee_ref: None | ReferenceInfoType134839S = field(
+            fee_ref: ReferenceInfoType134839S | None = field(
                 default=None,
                 metadata={
                     "name": "feeRef",
@@ -5979,7 +5979,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     "max_occurs": 6,
                 },
             )
-            passenger_tax_details: None | TaxType = field(
+            passenger_tax_details: TaxType | None = field(
                 default=None,
                 metadata={
                     "name": "passengerTaxDetails",
@@ -6021,7 +6021,7 @@ class FareMasterPricerTravelBoardSearchReply:
                         "type": "Element",
                     }
                 )
-                monetary_information: None | MonetaryInformationType185955S = (
+                monetary_information: MonetaryInformationType185955S | None = (
                     field(
                         default=None,
                         metadata={
@@ -6059,7 +6059,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     },
                 )
                 psg_seg_monetary_information: (
-                    None | MonetaryInformationType
+                    MonetaryInformationType | None
                 ) = field(
                     default=None,
                     metadata={
@@ -6105,14 +6105,14 @@ class FareMasterPricerTravelBoardSearchReply:
                             "max_occurs": 9,
                         },
                     )
-                    ticket_infos: None | FareQualifierDetailsType = field(
+                    ticket_infos: FareQualifierDetailsType | None = field(
                         default=None,
                         metadata={
                             "name": "ticketInfos",
                             "type": "Element",
                         },
                     )
-                    fare_families_ref: None | ReferenceInfoType176658S = field(
+                    fare_families_ref: ReferenceInfoType176658S | None = field(
                         default=None,
                         metadata={
                             "name": "fareFamiliesRef",
@@ -6258,7 +6258,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     "type": "Element",
                 }
             )
-            amount: None | MonetaryInformationTypeI = field(
+            amount: MonetaryInformationTypeI | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -6281,13 +6281,13 @@ class FareMasterPricerTravelBoardSearchReply:
                     "type": "Element",
                 }
             )
-            description: None | FareInformationTypeI = field(
+            description: FareInformationTypeI | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            freq_traveller: None | FrequentTravellerIdentificationCodeType = (
+            freq_traveller: FrequentTravellerIdentificationCodeType | None = (
                 field(
                     default=None,
                     metadata={
@@ -6296,13 +6296,13 @@ class FareMasterPricerTravelBoardSearchReply:
                     },
                 )
             )
-            amount: None | MonetaryInformationTypeI = field(
+            amount: MonetaryInformationTypeI | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            fare: None | FlightProductInformationType161491S = field(
+            fare: FlightProductInformationType161491S | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -6490,14 +6490,14 @@ class FareMasterPricerTravelBoardSearchReply:
                         "max_occurs": 6,
                     },
                 )
-                carrier_info: None | TransportIdentifierType = field(
+                carrier_info: TransportIdentifierType | None = field(
                     default=None,
                     metadata={
                         "name": "carrierInfo",
                         "type": "Element",
                     },
                 )
-                ref_info: None | ReferenceInfoType134840S = field(
+                ref_info: ReferenceInfoType134840S | None = field(
                     default=None,
                     metadata={
                         "name": "refInfo",
@@ -6569,14 +6569,14 @@ class FareMasterPricerTravelBoardSearchReply:
                             "type": "Element",
                         }
                     )
-                    pricing_info: None | FareInformationType80868S = field(
+                    pricing_info: FareInformationType80868S | None = field(
                         default=None,
                         metadata={
                             "name": "pricingInfo",
                             "type": "Element",
                         },
                     )
-                    amount_info: None | MonetaryInformationType193024S = field(
+                    amount_info: MonetaryInformationType193024S | None = field(
                         default=None,
                         metadata={
                             "name": "amountInfo",
@@ -6599,8 +6599,8 @@ class FareMasterPricerTravelBoardSearchReply:
                 }
             )
             fee_description_grp: (
-                None
-                | FareMasterPricerTravelBoardSearchReply.ServiceFeesGrp.ServiceDetailsGrp.FeeDescriptionGrp
+                FareMasterPricerTravelBoardSearchReply.ServiceFeesGrp.ServiceDetailsGrp.FeeDescriptionGrp
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6626,7 +6626,7 @@ class FareMasterPricerTravelBoardSearchReply:
                         "type": "Element",
                     }
                 )
-                service_attributes_info: None | AttributeType = field(
+                service_attributes_info: AttributeType | None = field(
                     default=None,
                     metadata={
                         "name": "serviceAttributesInfo",
@@ -6634,7 +6634,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     },
                 )
                 service_description_info: (
-                    None | SpecialRequirementsDetailsType
+                    SpecialRequirementsDetailsType | None
                 ) = field(
                     default=None,
                     metadata={
@@ -6642,7 +6642,7 @@ class FareMasterPricerTravelBoardSearchReply:
                         "type": "Element",
                     },
                 )
-                commercial_name: None | InteractiveFreeTextType = field(
+                commercial_name: InteractiveFreeTextType | None = field(
                     default=None,
                     metadata={
                         "name": "commercialName",
@@ -6664,7 +6664,7 @@ class FareMasterPricerTravelBoardSearchReply:
                     "type": "Element",
                 }
             )
-            item_number_info: None | ItemNumberType166130S = field(
+            item_number_info: ItemNumberType166130S | None = field(
                 default=None,
                 metadata={
                     "name": "itemNumberInfo",
@@ -6737,14 +6737,14 @@ class FareMasterPricerTravelBoardSearchReply:
                         "type": "Element",
                     }
                 )
-                mon_info: None | MonetaryInformationType174241S = field(
+                mon_info: MonetaryInformationType174241S | None = field(
                     default=None,
                     metadata={
                         "name": "monInfo",
                         "type": "Element",
                     },
                 )
-                status_info: None | StatusType182386S = field(
+                status_info: StatusType182386S | None = field(
                     default=None,
                     metadata={
                         "name": "statusInfo",

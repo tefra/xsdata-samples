@@ -28,7 +28,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
-    public_code: None | str = field(
+    public_code: str | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -36,14 +36,14 @@ class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    members: None | StopPlaceRefsRelStructure = field(
+    members: StopPlaceRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_names: None | AlternativeNamesRelStructure = field(
+    alternative_names: AlternativeNamesRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeNames",
@@ -51,7 +51,7 @@ class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    centroid: None | SimplePointVersionStructure = field(
+    centroid: SimplePointVersionStructure | None = field(
         default=None,
         metadata={
             "name": "Centroid",
@@ -59,7 +59,7 @@ class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    polygon: None | Polygon = field(
+    polygon: Polygon | None = field(
         default=None,
         metadata={
             "name": "Polygon",
@@ -67,7 +67,7 @@ class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.opengis.net/gml/3.2",
         },
     )
-    transport_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -76,8 +76,7 @@ class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
         },
     )
     choice: (
-        None
-        | AirSubmode
+        AirSubmode
         | BusSubmode
         | CoachSubmode
         | FunicularSubmode
@@ -87,6 +86,7 @@ class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
         | RailSubmode
         | WaterSubmode
         | SnowAndIceSubmode
+        | None
     ) = field(
         default=None,
         metadata={

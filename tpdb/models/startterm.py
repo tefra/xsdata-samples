@@ -12,20 +12,20 @@ class Startterm:
     class Meta:
         name = "startterm"
 
-    constructor_based: None | ConstructorBased = field(
+    constructor_based: ConstructorBased | None = field(
         default=None,
         metadata={
             "name": "constructor-based",
             "type": "Element",
         },
     )
-    full: None | Full = field(
+    full: Full | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    automaton: None | Automaton = field(
+    automaton: Automaton | None = field(
         default=None,
         metadata={
             "type": "Element",

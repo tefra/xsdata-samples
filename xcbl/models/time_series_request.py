@@ -29,21 +29,21 @@ class KeyFigurePurposeCodedOther:
 
 @dataclass(kw_only=True)
 class KeyFigureData:
-    key_figure_purpose_coded: None | KeyFigurePurposeCoded = field(
+    key_figure_purpose_coded: KeyFigurePurposeCoded | None = field(
         default=None,
         metadata={
             "name": "KeyFigurePurposeCoded",
             "type": "Element",
         },
     )
-    key_figure_purpose_coded_other: None | KeyFigurePurposeCodedOther = field(
+    key_figure_purpose_coded_other: KeyFigurePurposeCodedOther | None = field(
         default=None,
         metadata={
             "name": "KeyFigurePurposeCodedOther",
             "type": "Element",
         },
     )
-    characteristic_combination_id: None | CharacteristicCombinationId = field(
+    characteristic_combination_id: CharacteristicCombinationId | None = field(
         default=None,
         metadata={
             "name": "CharacteristicCombinationID",
@@ -62,7 +62,7 @@ class KeyFigureData:
             "type": "Element",
         }
     )
-    key_figure_notes: None | KeyFigureNotes = field(
+    key_figure_notes: KeyFigureNotes | None = field(
         default=None,
         metadata={
             "name": "KeyFigureNotes",
@@ -106,7 +106,7 @@ class ListOfKeyFigureData:
 @dataclass(kw_only=True)
 class TimeSeriesRequestDetail:
     list_of_characteristic_combinations: (
-        None | ListOfCharacteristicCombinations
+        ListOfCharacteristicCombinations | None
     ) = field(
         default=None,
         metadata={
@@ -114,7 +114,7 @@ class TimeSeriesRequestDetail:
             "type": "Element",
         },
     )
-    list_of_key_figure_data: None | ListOfKeyFigureData = field(
+    list_of_key_figure_data: ListOfKeyFigureData | None = field(
         default=None,
         metadata={
             "name": "ListOfKeyFigureData",

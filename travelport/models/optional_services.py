@@ -33,7 +33,7 @@ class OptionalServices:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    optional_services_total: None | OptionalServices.OptionalServicesTotal = (
+    optional_services_total: OptionalServices.OptionalServicesTotal | None = (
         field(
             default=None,
             metadata={
@@ -122,70 +122,70 @@ class OptionalServices:
                 "max_occurs": 999,
             },
         )
-        total_price: None | str = field(
+        total_price: str | None = field(
             default=None,
             metadata={
                 "name": "TotalPrice",
                 "type": "Attribute",
             },
         )
-        base_price: None | str = field(
+        base_price: str | None = field(
             default=None,
             metadata={
                 "name": "BasePrice",
                 "type": "Attribute",
             },
         )
-        approximate_total_price: None | str = field(
+        approximate_total_price: str | None = field(
             default=None,
             metadata={
                 "name": "ApproximateTotalPrice",
                 "type": "Attribute",
             },
         )
-        approximate_base_price: None | str = field(
+        approximate_base_price: str | None = field(
             default=None,
             metadata={
                 "name": "ApproximateBasePrice",
                 "type": "Attribute",
             },
         )
-        equivalent_base_price: None | str = field(
+        equivalent_base_price: str | None = field(
             default=None,
             metadata={
                 "name": "EquivalentBasePrice",
                 "type": "Attribute",
             },
         )
-        taxes: None | str = field(
+        taxes: str | None = field(
             default=None,
             metadata={
                 "name": "Taxes",
                 "type": "Attribute",
             },
         )
-        fees: None | str = field(
+        fees: str | None = field(
             default=None,
             metadata={
                 "name": "Fees",
                 "type": "Attribute",
             },
         )
-        services: None | str = field(
+        services: str | None = field(
             default=None,
             metadata={
                 "name": "Services",
                 "type": "Attribute",
             },
         )
-        approximate_taxes: None | str = field(
+        approximate_taxes: str | None = field(
             default=None,
             metadata={
                 "name": "ApproximateTaxes",
                 "type": "Attribute",
             },
         )
-        approximate_fees: None | str = field(
+        approximate_fees: str | None = field(
             default=None,
             metadata={
                 "name": "ApproximateFees",

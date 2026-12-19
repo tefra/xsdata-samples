@@ -14,55 +14,55 @@ class Cores(DictMixin):
     class Meta:
         name = "cores"
 
-    core: None | str = field(
+    core: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    flight: None | int = field(
+    flight: int | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    gridfins: None | bool = field(
+    gridfins: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    legs: None | bool = field(
+    legs: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    reused: None | bool = field(
+    reused: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    landing_attempt: None | bool = field(
+    landing_attempt: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    landing_success: None | bool = field(
+    landing_success: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    landing_type: None | str = field(
+    landing_type: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    landpad: None | str = field(
+    landpad: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -81,7 +81,7 @@ class Failures(DictMixin):
             "type": "Element",
         }
     )
-    altitude: None | int = field(
+    altitude: int | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -100,19 +100,19 @@ class Fairings(DictMixin):
     class Meta:
         name = "fairings"
 
-    reused: None | bool = field(
+    reused: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    recovery_attempt: None | bool = field(
+    recovery_attempt: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    recovered: None | bool = field(
+    recovered: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -152,13 +152,13 @@ class Patch(DictMixin):
     class Meta:
         name = "patch"
 
-    small: None | str = field(
+    small: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    large: None | str = field(
+    large: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -172,25 +172,25 @@ class Reddit(DictMixin):
     class Meta:
         name = "reddit"
 
-    campaign: None | str = field(
+    campaign: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    launch: None | str = field(
+    launch: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    media: None | str = field(
+    media: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    recovery: None | str = field(
+    recovery: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -219,31 +219,31 @@ class Links(DictMixin):
             "type": "Element",
         }
     )
-    presskit: None | str = field(
+    presskit: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    webcast: None | str = field(
+    webcast: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    youtube_id: None | str = field(
+    youtube_id: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    article: None | str = field(
+    article: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    wikipedia: None | str = field(
+    wikipedia: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -257,7 +257,7 @@ class Launches(DictMixin):
     class Meta:
         name = "launches"
 
-    fairings: None | Fairings = field(
+    fairings: Fairings | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -268,13 +268,13 @@ class Launches(DictMixin):
             "type": "Element",
         }
     )
-    static_fire_date_utc: None | XmlDateTime = field(
+    static_fire_date_utc: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    static_fire_date_unix: None | int = field(
+    static_fire_date_unix: int | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -290,7 +290,7 @@ class Launches(DictMixin):
             "type": "Element",
         }
     )
-    window: None | int = field(
+    window: int | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -301,13 +301,13 @@ class Launches(DictMixin):
             "type": "Element",
         }
     )
-    success: None | bool = field(
+    success: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    details: None | str = field(
+    details: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -348,7 +348,7 @@ class Launches(DictMixin):
             "type": "Element",
         }
     )
-    launch_library_id: None | str = field(
+    launch_library_id: str | None = field(
         default=None,
         metadata={
             "type": "Element",

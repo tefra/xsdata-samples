@@ -22,7 +22,7 @@ class EndpointReferenceType:
             "namespace": "http://www.w3.org/2005/08/addressing",
         }
     )
-    reference_parameters: None | ReferenceParameters = field(
+    reference_parameters: ReferenceParameters | None = field(
         default=None,
         metadata={
             "name": "ReferenceParameters",
@@ -30,7 +30,7 @@ class EndpointReferenceType:
             "namespace": "http://www.w3.org/2005/08/addressing",
         },
     )
-    metadata: None | Metadata = field(
+    metadata: Metadata | None = field(
         default=None,
         metadata={
             "name": "Metadata",

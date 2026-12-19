@@ -17,7 +17,7 @@ class TransferRestrictionVersionStructure(AssignmentVersionStructure1):
     class Meta:
         name = "TransferRestriction_VersionStructure"
 
-    type_of_transfer_ref: None | TypeOfTransferRef = field(
+    type_of_transfer_ref: TypeOfTransferRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfTransferRef",
@@ -25,7 +25,7 @@ class TransferRestrictionVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    both_ways: None | bool = field(
+    both_ways: bool | None = field(
         default=None,
         metadata={
             "name": "BothWays",
@@ -41,7 +41,7 @@ class TransferRestrictionVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    from_point_ref: None | ScheduledStopPointRefStructure = field(
+    from_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "FromPointRef",
@@ -49,7 +49,7 @@ class TransferRestrictionVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_point_ref: None | ScheduledStopPointRefStructure = field(
+    to_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ToPointRef",

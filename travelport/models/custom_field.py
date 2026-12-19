@@ -58,7 +58,7 @@ class CustomField(TypeCustomField2):
             "max_occurs": 999,
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -78,7 +78,7 @@ class CustomField(TypeCustomField2):
             "type": "Attribute",
         },
     )
-    search_option_display_order: None | int = field(
+    search_option_display_order: int | None = field(
         default=None,
         metadata={
             "name": "SearchOptionDisplayOrder",
@@ -92,14 +92,14 @@ class CustomField(TypeCustomField2):
             "type": "Attribute",
         },
     )
-    min_occurs_override: None | int = field(
+    min_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MinOccursOverride",
             "type": "Attribute",
         },
     )
-    max_occurs_override: None | int = field(
+    max_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccursOverride",
@@ -113,7 +113,7 @@ class CustomField(TypeCustomField2):
             "type": "Attribute",
         },
     )
-    read_only: None | bool = field(
+    read_only: bool | None = field(
         default=None,
         metadata={
             "name": "ReadOnly",

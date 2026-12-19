@@ -149,7 +149,7 @@ class ProvidedSomeipServiceInstance:
         }
     )
     short_name_fragments: (
-        None | ProvidedSomeipServiceInstance.ShortNameFragments
+        ProvidedSomeipServiceInstance.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -158,7 +158,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -166,7 +166,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -174,7 +174,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -182,7 +182,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -190,7 +190,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -198,7 +198,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ProvidedSomeipServiceInstance.Annotations = field(
+    annotations: ProvidedSomeipServiceInstance.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -206,7 +206,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -215,7 +215,7 @@ class ProvidedSomeipServiceInstance:
         },
     )
     e_2_e_event_protection_propss: (
-        None | ProvidedSomeipServiceInstance.E2EEventProtectionPropss
+        ProvidedSomeipServiceInstance.E2EEventProtectionPropss | None
     ) = field(
         default=None,
         metadata={
@@ -225,7 +225,7 @@ class ProvidedSomeipServiceInstance:
         },
     )
     e_2_e_method_protection_propss: (
-        None | ProvidedSomeipServiceInstance.E2EMethodProtectionPropss
+        ProvidedSomeipServiceInstance.E2EMethodProtectionPropss | None
     ) = field(
         default=None,
         metadata={
@@ -235,7 +235,7 @@ class ProvidedSomeipServiceInstance:
         },
     )
     secure_com_configs: (
-        None | ProvidedSomeipServiceInstance.SecureComConfigs
+        ProvidedSomeipServiceInstance.SecureComConfigs | None
     ) = field(
         default=None,
         metadata={
@@ -245,7 +245,7 @@ class ProvidedSomeipServiceInstance:
         },
     )
     service_interface_deployment_ref: (
-        None | ProvidedSomeipServiceInstance.ServiceInterfaceDeploymentRef
+        ProvidedSomeipServiceInstance.ServiceInterfaceDeploymentRef | None
     ) = field(
         default=None,
         metadata={
@@ -255,7 +255,7 @@ class ProvidedSomeipServiceInstance:
         },
     )
     capability_records: (
-        None | ProvidedSomeipServiceInstance.CapabilityRecords
+        ProvidedSomeipServiceInstance.CapabilityRecords | None
     ) = field(
         default=None,
         metadata={
@@ -264,7 +264,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_propss: None | ProvidedSomeipServiceInstance.EventPropss = field(
+    event_propss: ProvidedSomeipServiceInstance.EventPropss | None = field(
         default=None,
         metadata={
             "name": "EVENT-PROPSS",
@@ -272,7 +272,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    load_balancing_priority: None | PositiveInteger = field(
+    load_balancing_priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOAD-BALANCING-PRIORITY",
@@ -280,7 +280,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    load_balancing_weight: None | PositiveInteger = field(
+    load_balancing_weight: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOAD-BALANCING-WEIGHT",
@@ -289,7 +289,7 @@ class ProvidedSomeipServiceInstance:
         },
     )
     method_response_propss: (
-        None | ProvidedSomeipServiceInstance.MethodResponsePropss
+        ProvidedSomeipServiceInstance.MethodResponsePropss | None
     ) = field(
         default=None,
         metadata={
@@ -299,7 +299,7 @@ class ProvidedSomeipServiceInstance:
         },
     )
     provided_event_groups: (
-        None | ProvidedSomeipServiceInstance.ProvidedEventGroups
+        ProvidedSomeipServiceInstance.ProvidedEventGroups | None
     ) = field(
         default=None,
         metadata={
@@ -309,7 +309,7 @@ class ProvidedSomeipServiceInstance:
         },
     )
     sd_server_config_ref: (
-        None | ProvidedSomeipServiceInstance.SdServerConfigRef
+        ProvidedSomeipServiceInstance.SdServerConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -318,7 +318,7 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_instance_id: None | PositiveInteger = field(
+    service_instance_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SERVICE-INSTANCE-ID",
@@ -326,14 +326,14 @@ class ProvidedSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -341,7 +341,7 @@ class ProvidedSomeipServiceInstance:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -25,7 +25,7 @@ class FareRestrictPrefType:
             "type": "Attribute",
         },
     )
-    fare_restriction: None | str = field(
+    fare_restriction: str | None = field(
         default=None,
         metadata={
             "name": "FareRestriction",

@@ -36,7 +36,7 @@ class ExternalReferencing:
             "max_length": 1024,
         }
     )
-    external_referencing_extension: None | ExtensionType = field(
+    external_referencing_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "externalReferencingExtension",

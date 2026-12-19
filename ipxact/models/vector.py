@@ -28,7 +28,7 @@ class Vector:
             "type": "Element",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

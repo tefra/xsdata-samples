@@ -21,7 +21,7 @@ class TemperatureInformation(WeatherData):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    temperature_information_extension: None | ExtensionType = field(
+    temperature_information_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "temperatureInformationExtension",

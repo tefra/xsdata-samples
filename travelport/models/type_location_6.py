@@ -14,7 +14,7 @@ class TypeLocation6:
     class Meta:
         name = "typeLocation"
 
-    airport: None | Airport6 = field(
+    airport: Airport6 | None = field(
         default=None,
         metadata={
             "name": "Airport",
@@ -22,7 +22,7 @@ class TypeLocation6:
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    city: None | City6 = field(
+    city: City6 | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -30,7 +30,7 @@ class TypeLocation6:
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    city_or_airport: None | CityOrAirport6 = field(
+    city_or_airport: CityOrAirport6 | None = field(
         default=None,
         metadata={
             "name": "CityOrAirport",

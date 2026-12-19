@@ -27,7 +27,7 @@ class KilogramsConcentrationValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    kilograms_concentration_value_extension: None | ExtensionType = field(
+    kilograms_concentration_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "kilogramsConcentrationValueExtension",

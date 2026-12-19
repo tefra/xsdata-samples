@@ -10,13 +10,13 @@ class DiagramElement:
     class Meta:
         namespace = "http://www.omg.org/spec/DD/20100524/DI"
 
-    extension: None | DiagramElement.Extension = field(
+    extension: DiagramElement.Extension | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

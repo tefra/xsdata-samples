@@ -294,7 +294,7 @@ obj = PublicationDelivery(
                                                                     12345.76,
                                                                 ]
                                                             ),
-                                                            precision=Decimal('12')
+                                                            precision=Decimal(12)
                                                         )
                                                     ),
                                                     polygon_or_multi_surface=Polygon(
@@ -347,7 +347,7 @@ obj = PublicationDelivery(
                                                                     12345.76,
                                                                 ]
                                                             ),
-                                                            precision=Decimal('12')
+                                                            precision=Decimal(12)
                                                         )
                                                     ),
                                                     polygon_or_multi_surface=Polygon(
@@ -1323,7 +1323,7 @@ obj = PublicationDelivery(
                                                     partial=[
                                                         False,
                                                     ],
-                                                    distance=Decimal('20')
+                                                    distance=Decimal(20)
                                                 ),
                                                 JourneyAccounting(
                                                     id='mytim:sj_24o@01_02',
@@ -1338,7 +1338,7 @@ obj = PublicationDelivery(
                                                     partial=[
                                                         False,
                                                     ],
-                                                    distance=Decimal('20')
+                                                    distance=Decimal(20)
                                                 ),
                                             ]
                                         ),

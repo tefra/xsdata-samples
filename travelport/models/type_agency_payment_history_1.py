@@ -23,7 +23,7 @@ class TypeAgencyPaymentHistory1:
     class Meta:
         name = "typeAgencyPaymentHistory"
 
-    agency_billing_identifier: None | str = field(
+    agency_billing_identifier: str | None = field(
         default=None,
         metadata={
             "name": "AgencyBillingIdentifier",
@@ -31,7 +31,7 @@ class TypeAgencyPaymentHistory1:
             "max_length": 128,
         },
     )
-    agency_billing_number: None | str = field(
+    agency_billing_number: str | None = field(
         default=None,
         metadata={
             "name": "AgencyBillingNumber",
@@ -39,7 +39,7 @@ class TypeAgencyPaymentHistory1:
             "max_length": 128,
         },
     )
-    agency_billing_password: None | str = field(
+    agency_billing_password: str | None = field(
         default=None,
         metadata={
             "name": "AgencyBillingPassword",

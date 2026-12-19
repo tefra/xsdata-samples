@@ -52,7 +52,7 @@ class DeductionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    value_type: None | PremiumValueEnum = field(
+    value_type: PremiumValueEnum | None = field(
         default=None,
         metadata={
             "name": "ValueType",
@@ -67,7 +67,7 @@ class DeductionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    time_applied: None | TimeAppliedEnum = field(
+    time_applied: TimeAppliedEnum | None = field(
         default=None,
         metadata={
             "name": "TimeApplied",
@@ -75,7 +75,7 @@ class DeductionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    applied_deductions: None | AppliedDeductionsType = field(
+    applied_deductions: AppliedDeductionsType | None = field(
         default=None,
         metadata={
             "name": "AppliedDeductions",

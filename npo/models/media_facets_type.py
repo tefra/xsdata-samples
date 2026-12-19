@@ -24,21 +24,21 @@ class MediaFacetsType:
     class Meta:
         name = "mediaFacetsType"
 
-    titles: None | MediaTitleFacetListType = field(
+    titles: MediaTitleFacetListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    types: None | MediaFacetType = field(
+    types: MediaFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    av_types: None | MediaFacetType = field(
+    av_types: MediaFacetType | None = field(
         default=None,
         metadata={
             "name": "avTypes",
@@ -46,7 +46,7 @@ class MediaFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sort_dates: None | DateRangeFacetsType = field(
+    sort_dates: DateRangeFacetsType | None = field(
         default=None,
         metadata={
             "name": "sortDates",
@@ -54,35 +54,35 @@ class MediaFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    broadcasters: None | MediaFacetType = field(
+    broadcasters: MediaFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    genres: None | MediaSearchableTermFacetType = field(
+    genres: MediaSearchableTermFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    tags: None | ExtendedMediaFacetType = field(
+    tags: ExtendedMediaFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    durations: None | DurationRangeFacetsType = field(
+    durations: DurationRangeFacetsType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    descendant_of: None | MemberRefFacetType = field(
+    descendant_of: MemberRefFacetType | None = field(
         default=None,
         metadata={
             "name": "descendantOf",
@@ -90,7 +90,7 @@ class MediaFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    episode_of: None | MemberRefFacetType = field(
+    episode_of: MemberRefFacetType | None = field(
         default=None,
         metadata={
             "name": "episodeOf",
@@ -98,7 +98,7 @@ class MediaFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    member_of: None | MemberRefFacetType = field(
+    member_of: MemberRefFacetType | None = field(
         default=None,
         metadata={
             "name": "memberOf",
@@ -106,14 +106,14 @@ class MediaFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    relations: None | MediaRelationFacetListType = field(
+    relations: MediaRelationFacetListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    age_ratings: None | MediaFacetType = field(
+    age_ratings: MediaFacetType | None = field(
         default=None,
         metadata={
             "name": "ageRatings",
@@ -121,7 +121,7 @@ class MediaFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    content_ratings: None | MediaFacetType = field(
+    content_ratings: MediaFacetType | None = field(
         default=None,
         metadata={
             "name": "contentRatings",
@@ -129,7 +129,7 @@ class MediaFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    geo_locations: None | MediaSearchableTermFacetType = field(
+    geo_locations: MediaSearchableTermFacetType | None = field(
         default=None,
         metadata={
             "name": "geoLocations",
@@ -137,7 +137,7 @@ class MediaFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    filter: None | MediaSearchType = field(
+    filter: MediaSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",

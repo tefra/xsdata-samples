@@ -118,7 +118,7 @@ class AirAdd:
             "max_occurs": 99,
         },
     )
-    delivery_info: None | DeliveryInfo1 = field(
+    delivery_info: DeliveryInfo1 | None = field(
         default=None,
         metadata={
             "name": "DeliveryInfo",
@@ -153,7 +153,7 @@ class AirAdd:
             "max_occurs": 99,
         },
     )
-    auto_seat_assignment: None | AutoSeatAssignment = field(
+    auto_seat_assignment: AutoSeatAssignment | None = field(
         default=None,
         metadata={
             "name": "AutoSeatAssignment",
@@ -208,7 +208,7 @@ class AirAdd:
             },
         )
     )
-    optional_services_info: None | OptionalServicesInfo = field(
+    optional_services_info: OptionalServicesInfo | None = field(
         default=None,
         metadata={
             "name": "OptionalServicesInfo",
@@ -216,7 +216,7 @@ class AirAdd:
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    air_pricing_payment: None | AirPricingPayment = field(
+    air_pricing_payment: AirPricingPayment | None = field(
         default=None,
         metadata={
             "name": "AirPricingPayment",
@@ -278,7 +278,7 @@ class AirAdd:
             "max_occurs": 99,
         },
     )
-    involuntary_change: None | InvoluntaryChange = field(
+    involuntary_change: InvoluntaryChange | None = field(
         default=None,
         metadata={
             "name": "InvoluntaryChange",
@@ -294,7 +294,7 @@ class AirAdd:
             "max_length": 8,
         }
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

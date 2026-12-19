@@ -19,21 +19,21 @@ class BookingAirSegmentReq(BookingBaseReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    add_air_segment: None | AddAirSegment = field(
+    add_air_segment: AddAirSegment | None = field(
         default=None,
         metadata={
             "name": "AddAirSegment",
             "type": "Element",
         },
     )
-    update_air_segment: None | UpdateAirSegment = field(
+    update_air_segment: UpdateAirSegment | None = field(
         default=None,
         metadata={
             "name": "UpdateAirSegment",
             "type": "Element",
         },
     )
-    delete_air_segment: None | DeleteAirSegment = field(
+    delete_air_segment: DeleteAirSegment | None = field(
         default=None,
         metadata={
             "name": "DeleteAirSegment",

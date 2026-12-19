@@ -25,7 +25,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class ClauseType(BaseIdentifiedComponentType):
-    code: None | CodeType = field(
+    code: CodeType | None = field(
         default=None,
         metadata={
             "name": "Code",
@@ -33,7 +33,7 @@ class ClauseType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    wording: None | TextType = field(
+    wording: TextType | None = field(
         default=None,
         metadata={
             "name": "Wording",
@@ -41,7 +41,7 @@ class ClauseType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    limits: None | LimitsType = field(
+    limits: LimitsType | None = field(
         default=None,
         metadata={
             "name": "Limits",
@@ -49,7 +49,7 @@ class ClauseType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductibles: None | DeductiblesType = field(
+    deductibles: DeductiblesType | None = field(
         default=None,
         metadata={
             "name": "Deductibles",
@@ -57,14 +57,14 @@ class ClauseType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    is_included: None | bool = field(
+    is_included: bool | None = field(
         default=None,
         metadata={
             "name": "IsIncluded",
             "type": "Attribute",
         },
     )
-    is_custom: None | bool = field(
+    is_custom: bool | None = field(
         default=None,
         metadata={
             "name": "IsCustom",

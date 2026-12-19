@@ -30,7 +30,7 @@ class TypeRestrictionData:
     class Meta:
         name = "typeRestrictionData"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -38,7 +38,7 @@ class TypeRestrictionData:
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    percentage: None | str = field(
+    percentage: str | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -47,14 +47,14 @@ class TypeRestrictionData:
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    name: None | object = field(
+    name: object | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    value: None | object = field(
+    value: object | None = field(
         default=None,
         metadata={
             "name": "Value",

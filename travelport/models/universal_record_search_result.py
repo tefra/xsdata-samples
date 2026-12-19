@@ -46,28 +46,28 @@ class UniversalRecordSearchResult:
             "max_occurs": 999,
         },
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
             "type": "Attribute",
         },
     )
-    earliest_travel_date: None | str = field(
+    earliest_travel_date: str | None = field(
         default=None,
         metadata={
             "name": "EarliestTravelDate",
             "type": "Attribute",
         },
     )
-    created_date: None | str = field(
+    created_date: str | None = field(
         default=None,
         metadata={
             "name": "CreatedDate",
             "type": "Attribute",
         },
     )
-    saved_trip_locator_code: None | str = field(
+    saved_trip_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "SavedTripLocatorCode",
@@ -76,21 +76,21 @@ class UniversalRecordSearchResult:
             "max_length": 8,
         },
     )
-    ticketed: None | TypeReservationTicketed = field(
+    ticketed: TypeReservationTicketed | None = field(
         default=None,
         metadata={
             "name": "Ticketed",
             "type": "Attribute",
         },
     )
-    record_status: None | TypeRecordStatus = field(
+    record_status: TypeRecordStatus | None = field(
         default=None,
         metadata={
             "name": "RecordStatus",
             "type": "Attribute",
         },
     )
-    ticket_status: None | UrticketStatus = field(
+    ticket_status: UrticketStatus | None = field(
         default=None,
         metadata={
             "name": "TicketStatus",

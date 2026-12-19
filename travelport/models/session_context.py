@@ -26,7 +26,7 @@ class SessionContext:
             "http://www.travelport.com/soa/common/security/SessionContext_v1"
         )
 
-    sess_tok: None | SessionContext.SessTok = field(
+    sess_tok: SessionContext.SessTok | None = field(
         default=None,
         metadata={
             "name": "SessTok",

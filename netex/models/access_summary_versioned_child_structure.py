@@ -28,7 +28,7 @@ class AccessSummaryVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    transition: None | TransitionEnumeration = field(
+    transition: TransitionEnumeration | None = field(
         default=None,
         metadata={
             "name": "Transition",

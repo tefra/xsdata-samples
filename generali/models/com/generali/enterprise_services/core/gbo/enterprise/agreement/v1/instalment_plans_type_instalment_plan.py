@@ -25,7 +25,7 @@ class InstalmentPlansTypeInstalmentPlan:
     class Meta:
         global_type = False
 
-    start_date: None | DateTimeType = field(
+    start_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -33,7 +33,7 @@ class InstalmentPlansTypeInstalmentPlan:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    end_date: None | DateTimeType = field(
+    end_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "EndDate",

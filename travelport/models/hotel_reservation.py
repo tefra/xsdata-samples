@@ -98,7 +98,7 @@ class HotelReservation(BaseReservation1):
             "max_occurs": 999,
         },
     )
-    reservation_name: None | ReservationName1 = field(
+    reservation_name: ReservationName1 | None = field(
         default=None,
         metadata={
             "name": "ReservationName",
@@ -106,7 +106,7 @@ class HotelReservation(BaseReservation1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    third_party_information: None | ThirdPartyInformation1 = field(
+    third_party_information: ThirdPartyInformation1 | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyInformation",
@@ -153,14 +153,14 @@ class HotelReservation(BaseReservation1):
             "type": "Element",
         }
     )
-    hotel_special_request: None | HotelSpecialRequest = field(
+    hotel_special_request: HotelSpecialRequest | None = field(
         default=None,
         metadata={
             "name": "HotelSpecialRequest",
             "type": "Element",
         },
     )
-    guarantee: None | Guarantee1 = field(
+    guarantee: Guarantee1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -168,14 +168,14 @@ class HotelReservation(BaseReservation1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    promotion_code: None | PromotionCode = field(
+    promotion_code: PromotionCode | None = field(
         default=None,
         metadata={
             "name": "PromotionCode",
             "type": "Element",
         },
     )
-    booking_source: None | BookingSource1 = field(
+    booking_source: BookingSource1 | None = field(
         default=None,
         metadata={
             "name": "BookingSource",
@@ -191,7 +191,7 @@ class HotelReservation(BaseReservation1):
             "max_occurs": 4,
         },
     )
-    guest_information: None | GuestInformation = field(
+    guest_information: GuestInformation | None = field(
         default=None,
         metadata={
             "name": "GuestInformation",
@@ -215,21 +215,21 @@ class HotelReservation(BaseReservation1):
             "max_occurs": 999,
         },
     )
-    hotel_commission: None | HotelCommission = field(
+    hotel_commission: HotelCommission | None = field(
         default=None,
         metadata={
             "name": "HotelCommission",
             "type": "Element",
         },
     )
-    cancel_info: None | CancelInfo = field(
+    cancel_info: CancelInfo | None = field(
         default=None,
         metadata={
             "name": "CancelInfo",
             "type": "Element",
         },
     )
-    total_reservation_price: None | HotelReservation.TotalReservationPrice = (
+    total_reservation_price: HotelReservation.TotalReservationPrice | None = (
         field(
             default=None,
             metadata={
@@ -247,7 +247,7 @@ class HotelReservation(BaseReservation1):
         },
     )
     adapted_room_guest_allocation: (
-        None | HotelReservation.AdaptedRoomGuestAllocation
+        HotelReservation.AdaptedRoomGuestAllocation | None
     ) = field(
         default=None,
         metadata={
@@ -261,35 +261,35 @@ class HotelReservation(BaseReservation1):
             "type": "Attribute",
         }
     )
-    booking_confirmation: None | str = field(
+    booking_confirmation: str | None = field(
         default=None,
         metadata={
             "name": "BookingConfirmation",
             "type": "Attribute",
         },
     )
-    cancel_confirmation: None | str = field(
+    cancel_confirmation: str | None = field(
         default=None,
         metadata={
             "name": "CancelConfirmation",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    travel_order: None | int = field(
+    travel_order: int | None = field(
         default=None,
         metadata={
             "name": "TravelOrder",
             "type": "Attribute",
         },
     )
-    provider_segment_order: None | int = field(
+    provider_segment_order: int | None = field(
         default=None,
         metadata={
             "name": "ProviderSegmentOrder",
@@ -297,7 +297,7 @@ class HotelReservation(BaseReservation1):
             "max_inclusive": 999,
         },
     )
-    passive_provider_reservation_info_ref: None | str = field(
+    passive_provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassiveProviderReservationInfoRef",
@@ -327,14 +327,14 @@ class HotelReservation(BaseReservation1):
                 "max_occurs": 99,
             },
         )
-        total_price: None | str = field(
+        total_price: str | None = field(
             default=None,
             metadata={
                 "name": "TotalPrice",
                 "type": "Attribute",
             },
         )
-        approx_total_price: None | str = field(
+        approx_total_price: str | None = field(
             default=None,
             metadata={
                 "name": "ApproxTotalPrice",

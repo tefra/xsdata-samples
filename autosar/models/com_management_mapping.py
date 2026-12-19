@@ -102,7 +102,7 @@ class ComManagementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ComManagementMapping.ShortNameFragments = (
+    short_name_fragments: ComManagementMapping.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -112,7 +112,7 @@ class ComManagementMapping:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class ComManagementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class ComManagementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class ComManagementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class ComManagementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class ComManagementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ComManagementMapping.Annotations = field(
+    annotations: ComManagementMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class ComManagementMapping:
         },
     )
     com_management_group_refs: (
-        None | ComManagementMapping.ComManagementGroupRefs
+        ComManagementMapping.ComManagementGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -171,7 +171,7 @@ class ComManagementMapping:
         },
     )
     com_management_port_group_irefs: (
-        None | ComManagementMapping.ComManagementPortGroupIrefs
+        ComManagementMapping.ComManagementPortGroupIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -180,7 +180,7 @@ class ComManagementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_channel_refs: None | ComManagementMapping.PhysicalChannelRefs = (
+    physical_channel_refs: ComManagementMapping.PhysicalChannelRefs | None = (
         field(
             default=None,
             metadata={
@@ -190,7 +190,7 @@ class ComManagementMapping:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -198,14 +198,14 @@ class ComManagementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -213,7 +213,7 @@ class ComManagementMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

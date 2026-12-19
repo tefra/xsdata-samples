@@ -49,7 +49,7 @@ class LinClusterConditional:
     class Meta:
         name = "LIN-CLUSTER-CONDITIONAL"
 
-    baudrate: None | PositiveUnlimitedInteger = field(
+    baudrate: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "BAUDRATE",
@@ -57,7 +57,7 @@ class LinClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_channels: None | LinClusterConditional.PhysicalChannels = field(
+    physical_channels: LinClusterConditional.PhysicalChannels | None = field(
         default=None,
         metadata={
             "name": "PHYSICAL-CHANNELS",
@@ -65,7 +65,7 @@ class LinClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_name: None | String = field(
+    protocol_name: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-NAME",
@@ -73,7 +73,7 @@ class LinClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_version: None | String = field(
+    protocol_version: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-VERSION",
@@ -81,7 +81,7 @@ class LinClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    speed: None | Integer = field(
+    speed: Integer | None = field(
         default=None,
         metadata={
             "name": "SPEED",
@@ -89,7 +89,7 @@ class LinClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -97,14 +97,14 @@ class LinClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

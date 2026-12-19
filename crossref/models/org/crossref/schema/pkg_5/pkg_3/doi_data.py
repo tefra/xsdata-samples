@@ -27,7 +27,7 @@ class DoiData:
             "type": "Element",
         }
     )
-    timestamp: None | Timestamp = field(
+    timestamp: Timestamp | None = field(
         default=None,
         metadata={
             "type": "Element",

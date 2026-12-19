@@ -17,14 +17,14 @@ class Order:
             "type": "Element",
         }
     )
-    order_detail: None | OrderDetail = field(
+    order_detail: OrderDetail | None = field(
         default=None,
         metadata={
             "name": "OrderDetail",
             "type": "Element",
         },
     )
-    order_summary: None | OrderSummary = field(
+    order_summary: OrderSummary | None = field(
         default=None,
         metadata={
             "name": "OrderSummary",

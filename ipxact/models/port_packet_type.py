@@ -34,7 +34,7 @@ class PortPacketType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -42,7 +42,7 @@ class PortPacketType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
@@ -50,14 +50,14 @@ class PortPacketType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    endianness: None | EndianessType = field(
+    endianness: EndianessType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -71,7 +71,7 @@ class PortPacketType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -79,7 +79,7 @@ class PortPacketType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

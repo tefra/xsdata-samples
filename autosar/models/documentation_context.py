@@ -54,7 +54,7 @@ class DocumentationContext:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DocumentationContext.ShortNameFragments = (
+    short_name_fragments: DocumentationContext.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -64,7 +64,7 @@ class DocumentationContext:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -72,7 +72,7 @@ class DocumentationContext:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    feature_iref: None | AnyInstanceRef = field(
+    feature_iref: AnyInstanceRef | None = field(
         default=None,
         metadata={
             "name": "FEATURE-IREF",
@@ -80,7 +80,7 @@ class DocumentationContext:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    identifiable_ref: None | DocumentationContext.IdentifiableRef = field(
+    identifiable_ref: DocumentationContext.IdentifiableRef | None = field(
         default=None,
         metadata={
             "name": "IDENTIFIABLE-REF",
@@ -88,14 +88,14 @@ class DocumentationContext:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

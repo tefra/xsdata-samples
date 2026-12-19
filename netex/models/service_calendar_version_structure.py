@@ -22,7 +22,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "ServiceCalendar_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -30,7 +30,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -38,7 +38,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    from_date: None | XmlDate = field(
+    from_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "FromDate",
@@ -46,7 +46,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_date: None | XmlDate = field(
+    to_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ToDate",
@@ -54,7 +54,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    earliest_time: None | XmlTime = field(
+    earliest_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EarliestTime",
@@ -63,7 +63,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "empty_value": "00:00:00",
         },
     )
-    day_length: None | XmlDuration = field(
+    day_length: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "DayLength",
@@ -72,7 +72,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "empty_value": "PT24H",
         },
     )
-    day_types: None | DayTypesRelStructure = field(
+    day_types: DayTypesRelStructure | None = field(
         default=None,
         metadata={
             "name": "dayTypes",
@@ -80,14 +80,14 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    timebands: None | TimebandsRelStructure = field(
+    timebands: TimebandsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operating_days: None | OperatingDaysRelStructure = field(
+    operating_days: OperatingDaysRelStructure | None = field(
         default=None,
         metadata={
             "name": "operatingDays",
@@ -95,7 +95,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operating_periods: None | OperatingPeriodsRelStructure = field(
+    operating_periods: OperatingPeriodsRelStructure | None = field(
         default=None,
         metadata={
             "name": "operatingPeriods",
@@ -103,7 +103,7 @@ class ServiceCalendarVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_type_assignments: None | DayTypeAssignmentsRelStructure = field(
+    day_type_assignments: DayTypeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "dayTypeAssignments",

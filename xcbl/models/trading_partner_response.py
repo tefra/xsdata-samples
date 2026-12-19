@@ -96,7 +96,7 @@ class Reference:
             "type": "Element",
         }
     )
-    ref_date: None | RefDate = field(
+    ref_date: RefDate | None = field(
         default=None,
         metadata={
             "name": "RefDate",
@@ -113,28 +113,28 @@ class SecondaryMessageInformation:
             "type": "Element",
         }
     )
-    message_type_coded_other: None | MessageTypeCodedOther = field(
+    message_type_coded_other: MessageTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "MessageTypeCodedOther",
             "type": "Element",
         },
     )
-    message_class: None | MessageType = field(
+    message_class: MessageType | None = field(
         default=None,
         metadata={
             "name": "MessageClass",
             "type": "Element",
         },
     )
-    message_number: None | MessageNumber = field(
+    message_number: MessageNumber | None = field(
         default=None,
         metadata={
             "name": "MessageNumber",
             "type": "Element",
         },
     )
-    message_description: None | MessageDescription = field(
+    message_description: MessageDescription | None = field(
         default=None,
         metadata={
             "name": "MessageDescription",
@@ -180,28 +180,28 @@ class MessageResponseIdentifier:
 
 @dataclass(kw_only=True)
 class ReturnedIdentification:
-    trading_partner_primary_id: None | TradingPartnerPrimaryId = field(
+    trading_partner_primary_id: TradingPartnerPrimaryId | None = field(
         default=None,
         metadata={
             "name": "TradingPartnerPrimaryID",
             "type": "Element",
         },
     )
-    alternate_id: None | AlternateId = field(
+    alternate_id: AlternateId | None = field(
         default=None,
         metadata={
             "name": "AlternateID",
             "type": "Element",
         },
     )
-    user_id: None | UserId = field(
+    user_id: UserId | None = field(
         default=None,
         metadata={
             "name": "UserID",
             "type": "Element",
         },
     )
-    returned_identification_urn: None | ReturnedIdentificationUrn = field(
+    returned_identification_urn: ReturnedIdentificationUrn | None = field(
         default=None,
         metadata={
             "name": "ReturnedIdentificationURN",
@@ -236,7 +236,7 @@ class PrimaryMessageInformation:
             "type": "Element",
         }
     )
-    primary_return_code_description: None | PrimaryReturnCodeDescription = (
+    primary_return_code_description: PrimaryReturnCodeDescription | None = (
         field(
             default=None,
             metadata={
@@ -256,7 +256,7 @@ class ReturnMessageInformation:
         }
     )
     list_of_secondary_message_information: (
-        None | ListOfSecondaryMessageInformation
+        ListOfSecondaryMessageInformation | None
     ) = field(
         default=None,
         metadata={
@@ -274,7 +274,7 @@ class TradingPartnerResponseInfo:
             "type": "Element",
         }
     )
-    list_of_returned_identification: None | ListOfReturnedIdentification = (
+    list_of_returned_identification: ListOfReturnedIdentification | None = (
         field(
             default=None,
             metadata={
@@ -283,14 +283,14 @@ class TradingPartnerResponseInfo:
             },
         )
     )
-    redirect_url: None | RedirectUrl = field(
+    redirect_url: RedirectUrl | None = field(
         default=None,
         metadata={
             "name": "RedirectURL",
             "type": "Element",
         },
     )
-    service_id: None | ServiceId = field(
+    service_id: ServiceId | None = field(
         default=None,
         metadata={
             "name": "ServiceID",

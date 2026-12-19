@@ -23,7 +23,7 @@ class SavedTripRetrieveReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    locator_code: None | str = field(
+    locator_code: str | None = field(
         default=None,
         metadata={
             "name": "LocatorCode",
@@ -32,7 +32,7 @@ class SavedTripRetrieveReq(BaseReq1):
             "max_length": 8,
         },
     )
-    traveler_last_name: None | str = field(
+    traveler_last_name: str | None = field(
         default=None,
         metadata={
             "name": "TravelerLastName",

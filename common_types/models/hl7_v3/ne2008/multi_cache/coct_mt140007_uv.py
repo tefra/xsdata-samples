@@ -30,7 +30,7 @@ class CoctMt140007UvDevice:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -53,14 +53,14 @@ class CoctMt140007UvDevice:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufacturer_model_name: None | Sc = field(
+    manufacturer_model_name: Sc | None = field(
         default=None,
         metadata={
             "name": "manufacturerModelName",
@@ -68,7 +68,7 @@ class CoctMt140007UvDevice:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    software_name: None | Sc = field(
+    software_name: Sc | None = field(
         default=None,
         metadata={
             "name": "softwareName",
@@ -76,7 +76,7 @@ class CoctMt140007UvDevice:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

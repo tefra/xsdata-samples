@@ -466,7 +466,7 @@ obj = PublicationDelivery(
                                         DiscountingRule(
                                             id='tfc:TFC@Common@rate@disabled',
                                             version='any',
-                                            discount_as_percentage=Decimal('1')
+                                            discount_as_percentage=Decimal(1)
                                         ),
                                         DiscountingRule(
                                             id='tfc:TFC@Common@rate@veteran',
@@ -526,7 +526,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='eura:kilometeres'
                                             ),
-                                            maximum_limit_price=Decimal('300')
+                                            maximum_limit_price=Decimal(300)
                                         ),
                                         LimitingRule(
                                             id='tfc:TFC@Common@rate@distance_more than_50km',
@@ -539,7 +539,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='eura:kilometeres'
                                             ),
-                                            minimum_limit_price=Decimal('50')
+                                            minimum_limit_price=Decimal(50)
                                         ),
                                         LimitingRule(
                                             id='tfc:TFC@Common@rate@distance_more than_70km',
@@ -552,7 +552,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='eura:kilometeres'
                                             ),
-                                            minimum_limit_price=Decimal('70')
+                                            minimum_limit_price=Decimal(70)
                                         ),
                                     ]
                                 ),
@@ -615,7 +615,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='eura:km'
                                                     ),
-                                                    number_of_units_or_amount_factor=Decimal('1')
+                                                    number_of_units_or_amount_factor=Decimal(1)
                                                 ),
                                             ]
                                         ),
@@ -632,141 +632,141 @@ obj = PublicationDelivery(
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_001+005',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('1'),
-                                                                end_geographical_value=Decimal('5'),
+                                                                start_geographical_value=Decimal(1),
+                                                                end_geographical_value=Decimal(5),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_001+010',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('1'),
-                                                                end_geographical_value=Decimal('10'),
+                                                                start_geographical_value=Decimal(1),
+                                                                end_geographical_value=Decimal(10),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_006+010',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('6'),
-                                                                end_geographical_value=Decimal('10'),
+                                                                start_geographical_value=Decimal(6),
+                                                                end_geographical_value=Decimal(10),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_011+020',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('11'),
-                                                                end_geographical_value=Decimal('20'),
+                                                                start_geographical_value=Decimal(11),
+                                                                end_geographical_value=Decimal(20),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_021+030',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('21'),
-                                                                end_geographical_value=Decimal('30'),
+                                                                start_geographical_value=Decimal(21),
+                                                                end_geographical_value=Decimal(30),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_031+040',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('31'),
-                                                                end_geographical_value=Decimal('40'),
+                                                                start_geographical_value=Decimal(31),
+                                                                end_geographical_value=Decimal(40),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_041+050',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('41'),
-                                                                end_geographical_value=Decimal('50'),
+                                                                start_geographical_value=Decimal(41),
+                                                                end_geographical_value=Decimal(50),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_051+060',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('51'),
-                                                                end_geographical_value=Decimal('60'),
+                                                                start_geographical_value=Decimal(51),
+                                                                end_geographical_value=Decimal(60),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_061+070',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('61'),
-                                                                end_geographical_value=Decimal('70'),
+                                                                start_geographical_value=Decimal(61),
+                                                                end_geographical_value=Decimal(70),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_071+080',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('71'),
-                                                                end_geographical_value=Decimal('80'),
+                                                                start_geographical_value=Decimal(71),
+                                                                end_geographical_value=Decimal(80),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_081+090',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('81'),
-                                                                end_geographical_value=Decimal('90'),
+                                                                start_geographical_value=Decimal(81),
+                                                                end_geographical_value=Decimal(90),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_091+100',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('91'),
-                                                                end_geographical_value=Decimal('100'),
+                                                                start_geographical_value=Decimal(91),
+                                                                end_geographical_value=Decimal(100),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_101+120',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('101'),
-                                                                end_geographical_value=Decimal('120'),
+                                                                start_geographical_value=Decimal(101),
+                                                                end_geographical_value=Decimal(120),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_121+140',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('121'),
-                                                                end_geographical_value=Decimal('140'),
+                                                                start_geographical_value=Decimal(121),
+                                                                end_geographical_value=Decimal(140),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_141+160',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('141'),
-                                                                end_geographical_value=Decimal('160'),
+                                                                start_geographical_value=Decimal(141),
+                                                                end_geographical_value=Decimal(160),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_161+180',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('161'),
-                                                                end_geographical_value=Decimal('180'),
+                                                                start_geographical_value=Decimal(161),
+                                                                end_geographical_value=Decimal(180),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_181+200',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('1'),
-                                                                end_geographical_value=Decimal('200'),
+                                                                start_geographical_value=Decimal(1),
+                                                                end_geographical_value=Decimal(200),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_201+250',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('201'),
-                                                                end_geographical_value=Decimal('250'),
+                                                                start_geographical_value=Decimal(201),
+                                                                end_geographical_value=Decimal(250),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_251+300',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('251'),
-                                                                end_geographical_value=Decimal('300'),
+                                                                start_geographical_value=Decimal(251),
+                                                                end_geographical_value=Decimal(300),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                             GeographicalInterval(
                                                                 id='tfc:TFC@Tariff@General@geographic_intervals@d_301+350',
                                                                 version='01',
-                                                                start_geographical_value=Decimal('301'),
-                                                                end_geographical_value=Decimal('350'),
+                                                                start_geographical_value=Decimal(301),
+                                                                end_geographical_value=Decimal(350),
                                                                 interval_type=IntervalTypeEnumeration.DISTANCE
                                                             ),
                                                         ]
@@ -2026,10 +2026,10 @@ obj = PublicationDelivery(
                                                                     baggage_type=BaggageTypeEnumeration.HAND_LUGGAGE,
                                                                     luggage_allowance_type=LuggageAllowanceTypeEnumeration.SINGLE_BAG,
                                                                     maximum_number_items=1,
-                                                                    maximum_bag_height=Decimal('1'),
+                                                                    maximum_bag_height=Decimal(1),
                                                                     maximum_bag_width=Decimal('0.5'),
                                                                     maximum_bag_depth=Decimal('0.3'),
-                                                                    total_weight=Decimal('10')
+                                                                    total_weight=Decimal(10)
                                                                 ),
                                                                 LuggageAllowance(
                                                                     id='tfc:TFC@Tariff@General@luggage@check_in',
@@ -2041,10 +2041,10 @@ obj = PublicationDelivery(
                                                                     baggage_type=BaggageTypeEnumeration.SUITCASE,
                                                                     luggage_allowance_type=LuggageAllowanceTypeEnumeration.LIMITED,
                                                                     maximum_number_items=3,
-                                                                    maximum_bag_height=Decimal('2'),
-                                                                    maximum_bag_width=Decimal('1'),
-                                                                    maximum_bag_depth=Decimal('1'),
-                                                                    total_weight=Decimal('30')
+                                                                    maximum_bag_height=Decimal(2),
+                                                                    maximum_bag_width=Decimal(1),
+                                                                    maximum_bag_depth=Decimal(1),
+                                                                    total_weight=Decimal(30)
                                                                 ),
                                                             ]
                                                         )
@@ -15372,7 +15372,7 @@ obj = PublicationDelivery(
                                                                 choice=GeographicalIntervalPrice(
                                                                     id='tfc:Pass@Season@student@1M@C2@Regio-R@201+250',
                                                                     version='01',
-                                                                    amount=Decimal('31100'),
+                                                                    amount=Decimal(31100),
                                                                     geographical_interval_ref=GeographicalIntervalRef(
                                                                         value='',
                                                                         version='01',
@@ -18178,7 +18178,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Bucuresti nord to Peris'
                                                                 ),
-                                                                distance=Decimal('30'),
+                                                                distance=Decimal(30),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18196,7 +18196,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Peris  to   Scrovistea'
                                                                 ),
-                                                                distance=Decimal('5'),
+                                                                distance=Decimal(5),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18214,7 +18214,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Scrovistea  to  Crivina'
                                                                 ),
-                                                                distance=Decimal('4'),
+                                                                distance=Decimal(4),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18232,7 +18232,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Crivina  to Brazi '
                                                                 ),
-                                                                distance=Decimal('12'),
+                                                                distance=Decimal(12),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18250,7 +18250,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Brazi  to Ploiesti vest'
                                                                 ),
-                                                                distance=Decimal('6'),
+                                                                distance=Decimal(6),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18268,7 +18268,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Ploiesti vest  to Ploiesti Sud'
                                                                 ),
-                                                                distance=Decimal('3'),
+                                                                distance=Decimal(3),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18286,7 +18286,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Ploiesti Sud  to Ploiesti Est'
                                                                 ),
-                                                                distance=Decimal('4'),
+                                                                distance=Decimal(4),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18304,7 +18304,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Ploiesti Est  to Muru HC.'
                                                                 ),
-                                                                distance=Decimal('11'),
+                                                                distance=Decimal(11),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18322,7 +18322,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Muru HC. to Cricov HM.'
                                                                 ),
-                                                                distance=Decimal('12'),
+                                                                distance=Decimal(12),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18340,7 +18340,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Cricov HM. to Tomsani HC.'
                                                                 ),
-                                                                distance=Decimal('5'),
+                                                                distance=Decimal(5),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18358,7 +18358,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Tomsani HC.  to Mizil.'
                                                                 ),
-                                                                distance=Decimal('12'),
+                                                                distance=Decimal(12),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18376,7 +18376,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Mizil  to Săhăteni.'
                                                                 ),
-                                                                distance=Decimal('7'),
+                                                                distance=Decimal(7),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18394,7 +18394,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Săhăteni to Ulmeni.'
                                                                 ),
-                                                                distance=Decimal('12'),
+                                                                distance=Decimal(12),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18412,7 +18412,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Ulmeni to Buzau.'
                                                                 ),
-                                                                distance=Decimal('16'),
+                                                                distance=Decimal(16),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18430,7 +18430,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Bucharest to Buzau'
                                                                 ),
-                                                                distance=Decimal('129'),
+                                                                distance=Decimal(129),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18448,7 +18448,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Buzau to Bucharest.'
                                                                 ),
-                                                                distance=Decimal('129'),
+                                                                distance=Decimal(129),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18538,7 +18538,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Ploesti sud  to Slanic'
                                                                 ),
-                                                                distance=Decimal('44'),
+                                                                distance=Decimal(44),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18556,7 +18556,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Bucharest to Slanic'
                                                                 ),
-                                                                distance=Decimal('71'),
+                                                                distance=Decimal(71),
                                                                 choice=FareScheduledStopPointRefStructure(
                                                                     value='',
                                                                     version='01',
@@ -18580,8 +18580,8 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             routing_type=RoutingTypeEnumeration.BOTH,
                                                                             fare_basis=FareBasisEnumeration.DISTANCE,
-                                                                            first_class_distance=Decimal('71'),
-                                                                            second_class_distance=Decimal('71'),
+                                                                            first_class_distance=Decimal(71),
+                                                                            second_class_distance=Decimal(71),
                                                                             fare_points_in_pattern=[
                                                                                 FarePointsInPatternRelStructure(
                                                                                     fare_point_in_pattern_ref_or_fare_point_in_pattern=[
@@ -18646,8 +18646,8 @@ obj = PublicationDelivery(
                                                                                 value='Bucaresti-Nord*Ploiesti-Sud*Slanic'
                                                                             ),
                                                                             fare_basis=FareBasisEnumeration.DISTANCE,
-                                                                            first_class_distance=Decimal('71'),
-                                                                            second_class_distance=Decimal('71'),
+                                                                            first_class_distance=Decimal(71),
+                                                                            second_class_distance=Decimal(71),
                                                                             fare_points_in_pattern=[
                                                                                 FarePointsInPatternRelStructure(
                                                                                     fare_point_in_pattern_ref_or_fare_point_in_pattern=[
@@ -18713,8 +18713,8 @@ obj = PublicationDelivery(
                                                                                 value='Bucaresti-Nord*Targoviste*Ploiesti-Vest*Slanic '
                                                                             ),
                                                                             fare_basis=FareBasisEnumeration.DISTANCE,
-                                                                            first_class_distance=Decimal('110'),
-                                                                            second_class_distance=Decimal('110'),
+                                                                            first_class_distance=Decimal(110),
+                                                                            second_class_distance=Decimal(110),
                                                                             fare_points_in_pattern=[
                                                                                 FarePointsInPatternRelStructure(
                                                                                     fare_point_in_pattern_ref_or_fare_point_in_pattern=[
@@ -19308,7 +19308,7 @@ obj = PublicationDelivery(
                                                                                 value='',
                                                                                 ref='eura:Kilometres'
                                                                             ),
-                                                                            units=Decimal('139'),
+                                                                            units=Decimal(139),
                                                                             payment_method=PaymentMethodEnumeration.CASH,
                                                                             travel_specifications=TravelSpecificationsRelStructure(
                                                                                 travel_specification_ref_or_travel_specification=[
@@ -19339,7 +19339,7 @@ obj = PublicationDelivery(
                                                                                                         value='',
                                                                                                         ref='eura:Kilometres'
                                                                                                     ),
-                                                                                                    units=Decimal('139'),
+                                                                                                    units=Decimal(139),
                                                                                                     adjustment_amount=Decimal('30.50'),
                                                                                                     discounting_rule_ref_or_pricing_rule_ref=PricingRuleRef(
                                                                                                         value='',
@@ -19627,7 +19627,7 @@ obj = PublicationDelivery(
                                                                                 value='',
                                                                                 ref='eura:Kilometres'
                                                                             ),
-                                                                            units=Decimal('139'),
+                                                                            units=Decimal(139),
                                                                             payment_method=PaymentMethodEnumeration.CASH,
                                                                             card_number=PrivateCodeStructure(
                                                                                 value='5245-1234-4567-0099'
@@ -19657,7 +19657,7 @@ obj = PublicationDelivery(
                                                                                                         value='',
                                                                                                         ref='eura:Kilometres'
                                                                                                     ),
-                                                                                                    units=Decimal('129'),
+                                                                                                    units=Decimal(129),
                                                                                                     adjustment_amount=Decimal('408.00'),
                                                                                                     discounting_rule_ref_or_pricing_rule_ref=PricingRuleRef(
                                                                                                         value='',

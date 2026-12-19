@@ -32,7 +32,7 @@ class DataStructureType(DataStructureBaseType):
         Dimensions to the subset required by the Dataflow.
     """
 
-    metadata: None | str = field(
+    metadata: str | None = field(
         default=None,
         metadata={
             "name": "Metadata",

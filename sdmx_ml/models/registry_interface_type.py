@@ -54,8 +54,7 @@ class RegistryInterfaceType:
         }
     )
     choice: (
-        None
-        | SubmitRegistrationsRequestType
+        SubmitRegistrationsRequestType
         | SubmitRegistrationsResponseType
         | QueryRegistrationRequestType
         | QueryRegistrationResponseType
@@ -66,6 +65,7 @@ class RegistryInterfaceType:
         | QuerySubscriptionRequestType
         | QuerySubscriptionResponseType
         | NotifyRegistryEventType
+        | None
     ) = field(
         default=None,
         metadata={
@@ -129,7 +129,7 @@ class RegistryInterfaceType:
             ),
         },
     )
-    footer: None | Footer = field(
+    footer: Footer | None = field(
         default=None,
         metadata={
             "name": "Footer",

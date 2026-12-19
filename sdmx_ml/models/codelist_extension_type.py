@@ -34,9 +34,9 @@ class CodelistExtensionType:
         }
     )
     inclusive_code_selection_or_exclusive_code_selection: (
-        None
-        | CodelistExtensionType.InclusiveCodeSelection
+        CodelistExtensionType.InclusiveCodeSelection
         | CodelistExtensionType.ExclusiveCodeSelection
+        | None
     ) = field(
         default=None,
         metadata={
@@ -59,7 +59,7 @@ class CodelistExtensionType:
             ),
         },
     )
-    prefix: None | str = field(
+    prefix: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

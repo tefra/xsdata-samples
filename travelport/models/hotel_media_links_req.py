@@ -36,7 +36,7 @@ class HotelMediaLinksReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    permitted_providers: None | PermittedProviders1 = field(
+    permitted_providers: PermittedProviders1 | None = field(
         default=None,
         metadata={
             "name": "PermittedProviders",

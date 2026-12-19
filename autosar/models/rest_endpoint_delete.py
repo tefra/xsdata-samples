@@ -103,7 +103,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | RestEndpointDelete.ShortNameFragments = field(
+    short_name_fragments: RestEndpointDelete.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -111,7 +111,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -119,7 +119,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -127,7 +127,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -135,7 +135,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -143,7 +143,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -151,7 +151,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RestEndpointDelete.Annotations = field(
+    annotations: RestEndpointDelete.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -159,7 +159,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | RestEndpointDelete.BlueprintPolicys = field(
+    blueprint_policys: RestEndpointDelete.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -167,7 +167,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -175,7 +175,7 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    arguments: None | RestEndpointDelete.Arguments = field(
+    arguments: RestEndpointDelete.Arguments | None = field(
         default=None,
         metadata={
             "name": "ARGUMENTS",
@@ -183,14 +183,14 @@ class RestEndpointDelete:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -198,7 +198,7 @@ class RestEndpointDelete:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

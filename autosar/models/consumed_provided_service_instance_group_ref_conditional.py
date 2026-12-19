@@ -35,8 +35,8 @@ class ConsumedProvidedServiceInstanceGroupRefConditional:
         name = "CONSUMED-PROVIDED-SERVICE-INSTANCE-GROUP-REF-CONDITIONAL"
 
     consumed_provided_service_instance_group_ref: (
-        None
-        | ConsumedProvidedServiceInstanceGroupRefConditional.ConsumedProvidedServiceInstanceGroupRef
+        ConsumedProvidedServiceInstanceGroupRefConditional.ConsumedProvidedServiceInstanceGroupRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -45,7 +45,7 @@ class ConsumedProvidedServiceInstanceGroupRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -53,14 +53,14 @@ class ConsumedProvidedServiceInstanceGroupRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

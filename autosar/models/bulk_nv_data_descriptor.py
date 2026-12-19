@@ -104,7 +104,7 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BulkNvDataDescriptor.ShortNameFragments = (
+    short_name_fragments: BulkNvDataDescriptor.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -114,7 +114,7 @@ class BulkNvDataDescriptor:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -122,7 +122,7 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -130,7 +130,7 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -138,7 +138,7 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -146,7 +146,7 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -154,7 +154,7 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BulkNvDataDescriptor.Annotations = field(
+    annotations: BulkNvDataDescriptor.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -162,7 +162,7 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bulk_nv_block: None | VariableDataPrototype = field(
+    bulk_nv_block: VariableDataPrototype | None = field(
         default=None,
         metadata={
             "name": "BULK-NV-BLOCK",
@@ -170,7 +170,7 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nv_block_data_mappings: None | BulkNvDataDescriptor.NvBlockDataMappings = (
+    nv_block_data_mappings: BulkNvDataDescriptor.NvBlockDataMappings | None = (
         field(
             default=None,
             metadata={
@@ -180,7 +180,7 @@ class BulkNvDataDescriptor:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -188,14 +188,14 @@ class BulkNvDataDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -203,7 +203,7 @@ class BulkNvDataDescriptor:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

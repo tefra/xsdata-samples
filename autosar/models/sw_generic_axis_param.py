@@ -43,7 +43,7 @@ class SwGenericAxisParam:
         name = "SW-GENERIC-AXIS-PARAM"
 
     sw_generic_axis_param_type_ref: (
-        None | SwGenericAxisParam.SwGenericAxisParamTypeRef
+        SwGenericAxisParam.SwGenericAxisParamTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -60,14 +60,14 @@ class SwGenericAxisParam:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

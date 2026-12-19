@@ -21,7 +21,7 @@ class TypeAgencyGroupInfoHistory1(TypeProfileInfo1):
     class Meta:
         name = "typeAgencyGroupInfoHistory"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",

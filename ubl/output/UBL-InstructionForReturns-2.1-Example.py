@@ -260,7 +260,7 @@ obj = InstructionForReturns(
                 value='1'
             ),
             quantity=Quantity(
-                value=Decimal('20'),
+                value=Decimal(20),
                 unit_code='NAR'
             ),
             item=Item(
@@ -289,7 +289,7 @@ obj = InstructionForReturns(
                 value='2'
             ),
             quantity=Quantity(
-                value=Decimal('5'),
+                value=Decimal(5),
                 unit_code='NAR'
             ),
             item=Item(

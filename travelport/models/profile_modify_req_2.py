@@ -49,21 +49,21 @@ class ProfileModifyReq2(BaseReq5):
         name = "ProfileModifyReq"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    provisioning_code: None | ProfileModifyReq2.ProvisioningCode = field(
+    provisioning_code: ProfileModifyReq2.ProvisioningCode | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
             "type": "Element",
         },
     )
-    unique_profile_id: None | ProfileModifyReq2.UniqueProfileId = field(
+    unique_profile_id: ProfileModifyReq2.UniqueProfileId | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
@@ -153,7 +153,7 @@ class ProfileModifyReq2(BaseReq5):
                 "type": "Attribute",
             }
         )
-        agency_code: None | str = field(
+        agency_code: str | None = field(
             default=None,
             metadata={
                 "name": "AgencyCode",

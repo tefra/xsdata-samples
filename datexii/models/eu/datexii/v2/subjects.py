@@ -30,7 +30,7 @@ class Subjects:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    number_of_subjects: None | int = field(
+    number_of_subjects: int | None = field(
         default=None,
         metadata={
             "name": "numberOfSubjects",
@@ -38,7 +38,7 @@ class Subjects:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    subjects_extension: None | ExtensionType = field(
+    subjects_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "subjectsExtension",

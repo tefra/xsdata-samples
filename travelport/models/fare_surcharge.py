@@ -33,7 +33,7 @@ class FareSurcharge:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -52,28 +52,28 @@ class FareSurcharge:
             "type": "Attribute",
         }
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",
             "type": "Attribute",
         },
     )
-    coupon_ref: None | str = field(
+    coupon_ref: str | None = field(
         default=None,
         metadata={
             "name": "CouponRef",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

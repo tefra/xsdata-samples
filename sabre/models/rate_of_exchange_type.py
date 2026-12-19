@@ -12,7 +12,7 @@ class RateOfExchangeType:
         value: Exchange rate
     """
 
-    value: None | float = field(
+    value: float | None = field(
         default=None,
         metadata={
             "name": "Value",

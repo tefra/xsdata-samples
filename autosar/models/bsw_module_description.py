@@ -209,7 +209,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswModuleDescription.ShortNameFragments = (
+    short_name_fragments: BswModuleDescription.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -219,7 +219,7 @@ class BswModuleDescription:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -227,7 +227,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -235,7 +235,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -243,7 +243,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -251,7 +251,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -259,7 +259,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BswModuleDescription.Annotations = field(
+    annotations: BswModuleDescription.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -267,7 +267,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -275,7 +275,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | BswModuleDescription.BlueprintPolicys = field(
+    blueprint_policys: BswModuleDescription.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -283,7 +283,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -291,7 +291,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    expected_entrys: None | BswModuleDescription.ExpectedEntrys = field(
+    expected_entrys: BswModuleDescription.ExpectedEntrys | None = field(
         default=None,
         metadata={
             "name": "EXPECTED-ENTRYS",
@@ -299,7 +299,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    implemented_entrys: None | BswModuleDescription.ImplementedEntrys = field(
+    implemented_entrys: BswModuleDescription.ImplementedEntrys | None = field(
         default=None,
         metadata={
             "name": "IMPLEMENTED-ENTRYS",
@@ -307,7 +307,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    module_id: None | PositiveInteger = field(
+    module_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MODULE-ID",
@@ -316,7 +316,7 @@ class BswModuleDescription:
         },
     )
     bsw_module_documentations: (
-        None | BswModuleDescription.BswModuleDocumentations
+        BswModuleDescription.BswModuleDocumentations | None
     ) = field(
         default=None,
         metadata={
@@ -325,7 +325,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    provided_entrys: None | BswModuleDescription.ProvidedEntrys = field(
+    provided_entrys: BswModuleDescription.ProvidedEntrys | None = field(
         default=None,
         metadata={
             "name": "PROVIDED-ENTRYS",
@@ -333,7 +333,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    outgoing_callbacks: None | BswModuleDescription.OutgoingCallbacks = field(
+    outgoing_callbacks: BswModuleDescription.OutgoingCallbacks | None = field(
         default=None,
         metadata={
             "name": "OUTGOING-CALLBACKS",
@@ -342,7 +342,7 @@ class BswModuleDescription:
         },
     )
     bsw_module_dependencys: (
-        None | BswModuleDescription.BswModuleDependencys
+        BswModuleDescription.BswModuleDependencys | None
     ) = field(
         default=None,
         metadata={
@@ -351,7 +351,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    provided_mode_groups: None | BswModuleDescription.ProvidedModeGroups = (
+    provided_mode_groups: BswModuleDescription.ProvidedModeGroups | None = (
         field(
             default=None,
             metadata={
@@ -361,7 +361,7 @@ class BswModuleDescription:
             },
         )
     )
-    required_mode_groups: None | BswModuleDescription.RequiredModeGroups = (
+    required_mode_groups: BswModuleDescription.RequiredModeGroups | None = (
         field(
             default=None,
             metadata={
@@ -371,7 +371,7 @@ class BswModuleDescription:
             },
         )
     )
-    released_triggers: None | BswModuleDescription.ReleasedTriggers = field(
+    released_triggers: BswModuleDescription.ReleasedTriggers | None = field(
         default=None,
         metadata={
             "name": "RELEASED-TRIGGERS",
@@ -379,7 +379,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_triggers: None | BswModuleDescription.RequiredTriggers = field(
+    required_triggers: BswModuleDescription.RequiredTriggers | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-TRIGGERS",
@@ -388,7 +388,7 @@ class BswModuleDescription:
         },
     )
     provided_client_server_entrys: (
-        None | BswModuleDescription.ProvidedClientServerEntrys
+        BswModuleDescription.ProvidedClientServerEntrys | None
     ) = field(
         default=None,
         metadata={
@@ -398,7 +398,7 @@ class BswModuleDescription:
         },
     )
     required_client_server_entrys: (
-        None | BswModuleDescription.RequiredClientServerEntrys
+        BswModuleDescription.RequiredClientServerEntrys | None
     ) = field(
         default=None,
         metadata={
@@ -407,7 +407,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    provided_datas: None | BswModuleDescription.ProvidedDatas = field(
+    provided_datas: BswModuleDescription.ProvidedDatas | None = field(
         default=None,
         metadata={
             "name": "PROVIDED-DATAS",
@@ -415,7 +415,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_datas: None | BswModuleDescription.RequiredDatas = field(
+    required_datas: BswModuleDescription.RequiredDatas | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-DATAS",
@@ -423,7 +423,7 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    internal_behaviors: None | BswModuleDescription.InternalBehaviors = field(
+    internal_behaviors: BswModuleDescription.InternalBehaviors | None = field(
         default=None,
         metadata={
             "name": "INTERNAL-BEHAVIORS",
@@ -431,14 +431,14 @@ class BswModuleDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -446,7 +446,7 @@ class BswModuleDescription:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

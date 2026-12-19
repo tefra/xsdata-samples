@@ -32,7 +32,7 @@ class FrGlobalTimeDomainProps:
     class Meta:
         name = "FR-GLOBAL-TIME-DOMAIN-PROPS"
 
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -40,7 +40,7 @@ class FrGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ofs_data_id_lists: None | FrGlobalTimeDomainProps.OfsDataIdLists = field(
+    ofs_data_id_lists: FrGlobalTimeDomainProps.OfsDataIdLists | None = field(
         default=None,
         metadata={
             "name": "OFS-DATA-ID-LISTS",
@@ -48,7 +48,7 @@ class FrGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sync_data_id_lists: None | FrGlobalTimeDomainProps.SyncDataIdLists = field(
+    sync_data_id_lists: FrGlobalTimeDomainProps.SyncDataIdLists | None = field(
         default=None,
         metadata={
             "name": "SYNC-DATA-ID-LISTS",
@@ -56,14 +56,14 @@ class FrGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

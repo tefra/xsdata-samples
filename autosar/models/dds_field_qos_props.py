@@ -36,7 +36,7 @@ class DdsFieldQosProps:
     class Meta:
         name = "DDS-FIELD-QOS-PROPS"
 
-    qos_profile: None | String = field(
+    qos_profile: String | None = field(
         default=None,
         metadata={
             "name": "QOS-PROFILE",
@@ -44,7 +44,7 @@ class DdsFieldQosProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    field_ref: None | DdsFieldQosProps.FieldRef = field(
+    field_ref: DdsFieldQosProps.FieldRef | None = field(
         default=None,
         metadata={
             "name": "FIELD-REF",
@@ -52,14 +52,14 @@ class DdsFieldQosProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

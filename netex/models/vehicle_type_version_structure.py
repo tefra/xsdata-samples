@@ -28,14 +28,14 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
     class Meta:
         name = "VehicleType_VersionStructure"
 
-    capacities: None | PassengerCapacitiesRelStructure = field(
+    capacities: PassengerCapacitiesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    low_floor: None | bool = field(
+    low_floor: bool | None = field(
         default=None,
         metadata={
             "name": "LowFloor",
@@ -43,7 +43,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    has_lift_or_ramp: None | bool = field(
+    has_lift_or_ramp: bool | None = field(
         default=None,
         metadata={
             "name": "HasLiftOrRamp",
@@ -51,7 +51,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    has_hoist: None | bool = field(
+    has_hoist: bool | None = field(
         default=None,
         metadata={
             "name": "HasHoist",
@@ -59,7 +59,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    boarding_height: None | Decimal = field(
+    boarding_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "BoardingHeight",
@@ -67,7 +67,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    gap_to_platform: None | Decimal = field(
+    gap_to_platform: Decimal | None = field(
         default=None,
         metadata={
             "name": "GapToPlatform",
@@ -75,7 +75,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    length: None | Decimal = field(
+    length: Decimal | None = field(
         default=None,
         metadata={
             "name": "Length",
@@ -83,7 +83,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    width: None | Decimal = field(
+    width: Decimal | None = field(
         default=None,
         metadata={
             "name": "Width",
@@ -91,7 +91,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    height: None | Decimal = field(
+    height: Decimal | None = field(
         default=None,
         metadata={
             "name": "Height",
@@ -99,7 +99,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    weight: None | Decimal = field(
+    weight: Decimal | None = field(
         default=None,
         metadata={
             "name": "Weight",
@@ -107,7 +107,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    first_axle_height: None | Decimal = field(
+    first_axle_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "FirstAxleHeight",
@@ -115,7 +115,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    included_in: None | VehicleTypeRefStructure = field(
+    included_in: VehicleTypeRefStructure | None = field(
         default=None,
         metadata={
             "name": "IncludedIn",
@@ -123,7 +123,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    classified_as_ref: None | VehicleModelRefStructure = field(
+    classified_as_ref: VehicleModelRefStructure | None = field(
         default=None,
         metadata={
             "name": "ClassifiedAsRef",
@@ -131,14 +131,14 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    facilities: None | ServiceFacilitySetsRelStructure = field(
+    facilities: ServiceFacilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    can_carry: None | PassengerCarryingRequirementsRelStructure = field(
+    can_carry: PassengerCarryingRequirementsRelStructure | None = field(
         default=None,
         metadata={
             "name": "canCarry",
@@ -146,7 +146,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    can_manoeuvre: None | VehicleManoeuvringRequirementsRelStructure = field(
+    can_manoeuvre: VehicleManoeuvringRequirementsRelStructure | None = field(
         default=None,
         metadata={
             "name": "canManoeuvre",
@@ -155,7 +155,7 @@ class VehicleTypeVersionStructure(TransportTypeVersionStructure):
         },
     )
     satisfies_facility_requirements: (
-        None | FacilityRequirementsRelStructure
+        FacilityRequirementsRelStructure | None
     ) = field(
         default=None,
         metadata={

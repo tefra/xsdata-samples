@@ -22,7 +22,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class VesselType(VehicleType):
-    passenger_capacity: None | NumberType = field(
+    passenger_capacity: NumberType | None = field(
         default=None,
         metadata={
             "name": "PassengerCapacity",
@@ -30,7 +30,7 @@ class VesselType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    primary_port: None | TextType = field(
+    primary_port: TextType | None = field(
         default=None,
         metadata={
             "name": "PrimaryPort",
@@ -38,7 +38,7 @@ class VesselType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    vehicle_capacity: None | NumberType = field(
+    vehicle_capacity: NumberType | None = field(
         default=None,
         metadata={
             "name": "VehicleCapacity",
@@ -46,7 +46,7 @@ class VesselType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    waters_navigated: None | CodeDescriptionType = field(
+    waters_navigated: CodeDescriptionType | None = field(
         default=None,
         metadata={
             "name": "WatersNavigated",

@@ -18,7 +18,7 @@ class PortalType:
             "namespace": "urn:vpro:pages:2013",
         }
     )
-    section: None | SectionType = field(
+    section: SectionType | None = field(
         default=None,
         metadata={
             "type": "Element",

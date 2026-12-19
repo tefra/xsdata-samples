@@ -42,7 +42,7 @@ class FareRestriction:
             "max_occurs": 999,
         },
     )
-    fare_restriction_sale_date: None | FareRestrictionSaleDate = field(
+    fare_restriction_sale_date: FareRestrictionSaleDate | None = field(
         default=None,
         metadata={
             "name": "FareRestrictionSaleDate",
@@ -57,7 +57,7 @@ class FareRestriction:
             "max_occurs": 999,
         },
     )
-    fare_restrictiontype: None | TypeFareRestrictionType = field(
+    fare_restrictiontype: TypeFareRestrictionType | None = field(
         default=None,
         metadata={
             "name": "FareRestrictiontype",

@@ -739,9 +739,9 @@ obj = PublicationDelivery(
                                             version='any',
                                             seating_capacity=7
                                         ),
-                                        length=Decimal('20'),
+                                        length=Decimal(20),
                                         height=Decimal('1.8'),
-                                        weight=Decimal('1000'),
+                                        weight=Decimal(1000),
                                         first_axle_height=Decimal('0.25'),
                                         facilities=ServiceFacilitySetsRelStructure(
                                             service_facility_set_ref_or_service_facility_set=[
@@ -1461,7 +1461,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='gamma_area+alphaville_airport',
                                         version='any',
-                                        distance=Decimal('40'),
+                                        distance=Decimal(40),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -1476,7 +1476,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='alphaville_airport+gamma_area',
                                         version='any',
-                                        distance=Decimal('40'),
+                                        distance=Decimal(40),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -1491,7 +1491,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='gamma_area+alphaville_gare',
                                         version='any',
-                                        distance=Decimal('15'),
+                                        distance=Decimal(15),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -1506,7 +1506,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='alphaville_gare+gamma_area',
                                         version='any',
-                                        distance=Decimal('15'),
+                                        distance=Decimal(15),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -1521,7 +1521,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='alphaville_airport+alphaville_centre',
                                         version='any',
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -1536,7 +1536,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='alphaville_centre+alphaville_airport',
                                         version='any',
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -2299,7 +2299,7 @@ obj = PublicationDelivery(
                                                 DistanceMatrixElementPrice(
                                                     id='gamma_area+alphaville_airport',
                                                     version='any',
-                                                    amount=Decimal('80'),
+                                                    amount=Decimal(80),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
                                                         value='',
                                                         version='any',
@@ -2309,7 +2309,7 @@ obj = PublicationDelivery(
                                                 DistanceMatrixElementPrice(
                                                     id='alphaville_airport+alphaville_centre',
                                                     version='any',
-                                                    amount=Decimal('60'),
+                                                    amount=Decimal(60),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
                                                         value='',
                                                         version='any',
@@ -2319,7 +2319,7 @@ obj = PublicationDelivery(
                                                 DistanceMatrixElementPrice(
                                                     id='gamma_area+alphaville_gare',
                                                     version='any',
-                                                    amount=Decimal('40'),
+                                                    amount=Decimal(40),
                                                     distance_matrix_element_ref_or_group_of_distance_matrix_elements_ref=DistanceMatrixElementRef(
                                                         value='',
                                                         version='any',
@@ -2810,7 +2810,7 @@ obj = PublicationDelivery(
                                                 TimeIntervalPrice(
                                                     id='charter@4H',
                                                     version='any',
-                                                    amount=Decimal('80'),
+                                                    amount=Decimal(80),
                                                     time_interval_ref=TimeIntervalRef(
                                                         value='',
                                                         version='any',
@@ -2820,7 +2820,7 @@ obj = PublicationDelivery(
                                                 TimeIntervalPrice(
                                                     id='charter@2D',
                                                     version='any',
-                                                    amount=Decimal('120'),
+                                                    amount=Decimal(120),
                                                     time_interval_ref=TimeIntervalRef(
                                                         value='',
                                                         version='any',

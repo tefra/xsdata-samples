@@ -13,35 +13,35 @@ class TextFacetType(AbstractFacetType):
     class Meta:
         name = "textFacetType"
 
-    threshold: None | int = field(
+    threshold: int | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    max: None | int = field(
+    max: int | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    include: None | str = field(
+    include: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    script: None | str = field(
+    script: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sort: None | FacetOrderTypeEnum = field(
+    sort: FacetOrderTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",

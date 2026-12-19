@@ -31,7 +31,7 @@ class InputOutputType(AnnotableType):
             "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?",
         }
     )
-    local_id: None | str = field(
+    local_id: str | None = field(
         default=None,
         metadata={
             "name": "localID",

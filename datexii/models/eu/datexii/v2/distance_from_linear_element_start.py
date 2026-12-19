@@ -28,7 +28,7 @@ class DistanceFromLinearElementStart(DistanceAlongLinearElement):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    distance_from_linear_element_start_extension: None | ExtensionType = field(
+    distance_from_linear_element_start_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "distanceFromLinearElementStartExtension",

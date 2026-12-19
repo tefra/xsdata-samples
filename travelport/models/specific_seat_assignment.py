@@ -41,7 +41,7 @@ class SpecificSeatAssignment:
             "type": "Attribute",
         }
     )
-    flight_detail_ref: None | str = field(
+    flight_detail_ref: str | None = field(
         default=None,
         metadata={
             "name": "FlightDetailRef",
@@ -54,7 +54,7 @@ class SpecificSeatAssignment:
             "type": "Attribute",
         }
     )
-    rail_coach_number: None | str = field(
+    rail_coach_number: str | None = field(
         default=None,
         metadata={
             "name": "RailCoachNumber",

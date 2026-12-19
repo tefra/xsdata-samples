@@ -16,7 +16,7 @@ class FacetResultItem:
             "namespace": "urn:vpro:api:2013",
         }
     )
-    selected: None | bool = field(
+    selected: bool | None = field(
         default=None,
         metadata={
             "type": "Element",

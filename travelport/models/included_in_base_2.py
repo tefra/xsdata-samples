@@ -21,7 +21,7 @@ class IncludedInBase2:
         name = "IncludedInBase"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",

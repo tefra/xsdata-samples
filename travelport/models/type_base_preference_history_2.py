@@ -52,21 +52,21 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
     class Meta:
         name = "typeBasePreferenceHistory"
 
-    booking_start_date: None | XmlDate = field(
+    booking_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BookingStartDate",
             "type": "Attribute",
         },
     )
-    booking_end_date: None | XmlDate = field(
+    booking_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BookingEndDate",
             "type": "Attribute",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -74,7 +74,7 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
             "length": 3,
         },
     )
-    departure_geo_political_area_type: None | TypeGeoPoliticalAreaType2 = (
+    departure_geo_political_area_type: TypeGeoPoliticalAreaType2 | None = (
         field(
             default=None,
             metadata={
@@ -83,7 +83,7 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
             },
         )
     )
-    departure_geo_political_area_code: None | str = field(
+    departure_geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "DepartureGeoPoliticalAreaCode",
@@ -91,14 +91,14 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
             "max_length": 6,
         },
     )
-    emphasis: None | bool = field(
+    emphasis: bool | None = field(
         default=None,
         metadata={
             "name": "Emphasis",
             "type": "Attribute",
         },
     )
-    general_preference: None | str = field(
+    general_preference: str | None = field(
         default=None,
         metadata={
             "name": "GeneralPreference",
@@ -107,21 +107,21 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    inclusive: None | bool = field(
+    inclusive: bool | None = field(
         default=None,
         metadata={
             "name": "Inclusive",
             "type": "Attribute",
         },
     )
-    loyalty_program_enrollment_ref: None | str = field(
+    loyalty_program_enrollment_ref: str | None = field(
         default=None,
         metadata={
             "name": "LoyaltyProgramEnrollmentRef",
             "type": "Attribute",
         },
     )
-    other_loyalty_program_number: None | str = field(
+    other_loyalty_program_number: str | None = field(
         default=None,
         metadata={
             "name": "OtherLoyaltyProgramNumber",
@@ -129,14 +129,14 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
             "max_length": 25,
         },
     )
-    payment_details_ref: None | str = field(
+    payment_details_ref: str | None = field(
         default=None,
         metadata={
             "name": "PaymentDetailsRef",
             "type": "Attribute",
         },
     )
-    preference_payment_method: None | str = field(
+    preference_payment_method: str | None = field(
         default=None,
         metadata={
             "name": "PreferencePaymentMethod",
@@ -144,14 +144,14 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
             "max_length": 6,
         },
     )
-    purpose: None | TypePreferencePurpose2 = field(
+    purpose: TypePreferencePurpose2 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -160,7 +160,7 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
             "max_inclusive": 99,
         },
     )
-    supplier: None | str = field(
+    supplier: str | None = field(
         default=None,
         metadata={
             "name": "Supplier",
@@ -168,7 +168,7 @@ class TypeBasePreferenceHistory2(TypeKeyElement2):
             "max_length": 6,
         },
     )
-    trip_approval: None | bool = field(
+    trip_approval: bool | None = field(
         default=None,
         metadata={
             "name": "TripApproval",

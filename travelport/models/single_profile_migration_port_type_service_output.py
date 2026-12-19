@@ -25,7 +25,7 @@ class SingleProfileMigrationPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        single_profile_migration_rsp: None | SingleProfileMigrationRsp1 = (
+        single_profile_migration_rsp: SingleProfileMigrationRsp1 | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class SingleProfileMigrationPortTypeServiceOutput:
             )
         )
         fault: (
-            None | SingleProfileMigrationPortTypeServiceOutput.Body.Fault
+            SingleProfileMigrationPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class SingleProfileMigrationPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class SingleProfileMigrationPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | SingleProfileMigrationPortTypeServiceOutput.Body.Fault.Detail
+                SingleProfileMigrationPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class SingleProfileMigrationPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

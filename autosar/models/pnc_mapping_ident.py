@@ -41,7 +41,7 @@ class PncMappingIdent:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PncMappingIdent.ShortNameFragments = field(
+    short_name_fragments: PncMappingIdent.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -49,14 +49,14 @@ class PncMappingIdent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

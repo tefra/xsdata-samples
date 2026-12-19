@@ -35,7 +35,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "JourneyMeeting_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -43,7 +43,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    at_stop_point_ref: None | ScheduledStopPointRefStructure = field(
+    at_stop_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "AtStopPointRef",
@@ -66,7 +66,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
         }
     )
     from_point_in_journey_pattern_ref: (
-        None | PointInJourneyPatternRefStructure
+        PointInJourneyPatternRefStructure | None
     ) = field(
         default=None,
         metadata={
@@ -76,7 +76,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
         },
     )
     to_point_in_journey_pattern_ref: (
-        None | PointInJourneyPatternRefStructure
+        PointInJourneyPatternRefStructure | None
     ) = field(
         default=None,
         metadata={
@@ -85,7 +85,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -93,7 +93,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    earliest_time: None | XmlTime = field(
+    earliest_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EarliestTime",
@@ -101,7 +101,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    earliest_time_day_offset: None | int = field(
+    earliest_time_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "EarliestTimeDayOffset",
@@ -109,7 +109,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    latest_time: None | XmlTime = field(
+    latest_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "LatestTime",
@@ -117,7 +117,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    latest_time_day_offset: None | int = field(
+    latest_time_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "LatestTimeDayOffset",
@@ -125,7 +125,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    reason: None | ReasonForMeetingEnumeration = field(
+    reason: ReasonForMeetingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Reason",
@@ -133,7 +133,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    connection_ref: None | ConnectionRefStructure = field(
+    connection_ref: ConnectionRefStructure | None = field(
         default=None,
         metadata={
             "name": "ConnectionRef",
@@ -160,8 +160,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
         },
     )
     choice: (
-        None
-        | SingleJourneyRef
+        SingleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -170,6 +169,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
         | DeadRunRef
         | VehicleJourneyRef
         | ConnectingJourneyView
+        | None
     ) = field(
         default=None,
         metadata={
@@ -224,7 +224,7 @@ class JourneyMeetingVersionStructure(DataManagedObjectStructure):
         },
     )
     flexible_line_ref_or_line_ref_or_connecting_line_view: (
-        None | FlexibleLineRef | LineRef | LineDerivedViewStructure
+        FlexibleLineRef | LineRef | LineDerivedViewStructure | None
     ) = field(
         default=None,
         metadata={

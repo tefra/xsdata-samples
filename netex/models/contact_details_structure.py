@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContactDetailsStructure:
-    contact_person: None | MultilingualString = field(
+    contact_person: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ContactPerson",
@@ -17,7 +17,7 @@ class ContactDetailsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    email: None | str = field(
+    email: str | None = field(
         default=None,
         metadata={
             "name": "Email",
@@ -25,7 +25,7 @@ class ContactDetailsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    phone: None | str = field(
+    phone: str | None = field(
         default=None,
         metadata={
             "name": "Phone",
@@ -33,7 +33,7 @@ class ContactDetailsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fax: None | str = field(
+    fax: str | None = field(
         default=None,
         metadata={
             "name": "Fax",
@@ -41,7 +41,7 @@ class ContactDetailsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "Url",
@@ -49,7 +49,7 @@ class ContactDetailsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    further_details: None | MultilingualString = field(
+    further_details: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "FurtherDetails",

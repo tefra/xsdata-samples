@@ -60,7 +60,7 @@ class ProfileLink2:
             "type": "Attribute",
         }
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
@@ -69,7 +69,7 @@ class ProfileLink2:
             "max_length": 128,
         },
     )
-    other_name: None | str = field(
+    other_name: str | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -78,7 +78,7 @@ class ProfileLink2:
             "max_length": 128,
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
@@ -87,7 +87,7 @@ class ProfileLink2:
             "max_length": 128,
         },
     )
-    nickname: None | str = field(
+    nickname: str | None = field(
         default=None,
         metadata={
             "name": "Nickname",
@@ -96,7 +96,7 @@ class ProfileLink2:
             "max_length": 128,
         },
     )
-    electronic_address: None | str = field(
+    electronic_address: str | None = field(
         default=None,
         metadata={
             "name": "ElectronicAddress",

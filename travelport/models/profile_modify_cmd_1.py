@@ -46,70 +46,70 @@ class ProfileModifyCmd1:
         name = "ProfileModifyCmd"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_status_update: None | ProfileStatusUpdate1 = field(
+    profile_status_update: ProfileStatusUpdate1 | None = field(
         default=None,
         metadata={
             "name": "ProfileStatusUpdate",
             "type": "Element",
         },
     )
-    profile_link_add: None | ProfileLinkAdd1 = field(
+    profile_link_add: ProfileLinkAdd1 | None = field(
         default=None,
         metadata={
             "name": "ProfileLinkAdd",
             "type": "Element",
         },
     )
-    profile_link_delete: None | ProfileLinkDelete1 = field(
+    profile_link_delete: ProfileLinkDelete1 | None = field(
         default=None,
         metadata={
             "name": "ProfileLinkDelete",
             "type": "Element",
         },
     )
-    profile_parent_add: None | ProfileParentAdd1 = field(
+    profile_parent_add: ProfileParentAdd1 | None = field(
         default=None,
         metadata={
             "name": "ProfileParentAdd",
             "type": "Element",
         },
     )
-    profile_parent_delete: None | ProfileParentDelete1 = field(
+    profile_parent_delete: ProfileParentDelete1 | None = field(
         default=None,
         metadata={
             "name": "ProfileParentDelete",
             "type": "Element",
         },
     )
-    profile_data_add: None | ProfileDataAdd1 = field(
+    profile_data_add: ProfileDataAdd1 | None = field(
         default=None,
         metadata={
             "name": "ProfileDataAdd",
             "type": "Element",
         },
     )
-    profile_data_update: None | ProfileDataUpdate1 = field(
+    profile_data_update: ProfileDataUpdate1 | None = field(
         default=None,
         metadata={
             "name": "ProfileDataUpdate",
             "type": "Element",
         },
     )
-    profile_data_delete: None | ProfileDataDelete1 = field(
+    profile_data_delete: ProfileDataDelete1 | None = field(
         default=None,
         metadata={
             "name": "ProfileDataDelete",
             "type": "Element",
         },
     )
-    tag_add: None | TagAdd1 = field(
+    tag_add: TagAdd1 | None = field(
         default=None,
         metadata={
             "name": "TagAdd",
             "type": "Element",
         },
     )
-    tag_delete: None | TagDelete1 = field(
+    tag_delete: TagDelete1 | None = field(
         default=None,
         metadata={
             "name": "TagDelete",

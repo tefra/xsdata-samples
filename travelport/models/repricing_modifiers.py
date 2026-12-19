@@ -91,7 +91,7 @@ class RepricingModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    private_fare_options: None | str = field(
+    private_fare_options: str | None = field(
         default=None,
         metadata={
             "name": "PrivateFareOptions",
@@ -107,14 +107,14 @@ class RepricingModifiers:
             "max_occurs": 100,
         },
     )
-    fare_ticket_designator: None | FareTicketDesignator = field(
+    fare_ticket_designator: FareTicketDesignator | None = field(
         default=None,
         metadata={
             "name": "FareTicketDesignator",
             "type": "Element",
         },
     )
-    override_currency: None | RepricingModifiers.OverrideCurrency = field(
+    override_currency: RepricingModifiers.OverrideCurrency | None = field(
         default=None,
         metadata={
             "name": "OverrideCurrency",
@@ -138,21 +138,21 @@ class RepricingModifiers:
             "length": 2,
         },
     )
-    price_class_of_service: None | TypePriceClassOfService = field(
+    price_class_of_service: TypePriceClassOfService | None = field(
         default=None,
         metadata={
             "name": "PriceClassOfService",
             "type": "Attribute",
         },
     )
-    create_date: None | XmlDate = field(
+    create_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "CreateDate",
             "type": "Attribute",
         },
     )
-    reissue_loc_city_code: None | str = field(
+    reissue_loc_city_code: str | None = field(
         default=None,
         metadata={
             "name": "ReissueLocCityCode",
@@ -160,7 +160,7 @@ class RepricingModifiers:
             "length": 3,
         },
     )
-    reissue_loc_country_code: None | str = field(
+    reissue_loc_country_code: str | None = field(
         default=None,
         metadata={
             "name": "ReissueLocCountryCode",
@@ -175,14 +175,14 @@ class RepricingModifiers:
             "type": "Attribute",
         },
     )
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
             "type": "Attribute",
         },
     )
-    penalty_as_tax_code: None | str = field(
+    penalty_as_tax_code: str | None = field(
         default=None,
         metadata={
             "name": "PenaltyAsTaxCode",
@@ -190,14 +190,14 @@ class RepricingModifiers:
             "length": 2,
         },
     )
-    air_pricing_solution_ref: None | str = field(
+    air_pricing_solution_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirPricingSolutionRef",
             "type": "Attribute",
         },
     )
-    penalty_to_fare: None | bool = field(
+    penalty_to_fare: bool | None = field(
         default=None,
         metadata={
             "name": "PenaltyToFare",
@@ -218,7 +218,7 @@ class RepricingModifiers:
             "type": "Attribute",
         },
     )
-    brand_modifier: None | str = field(
+    brand_modifier: str | None = field(
         default=None,
         metadata={
             "name": "BrandModifier",
@@ -232,7 +232,7 @@ class RepricingModifiers:
             "type": "Attribute",
         },
     )
-    time_window: None | int = field(
+    time_window: int | None = field(
         default=None,
         metadata={
             "name": "TimeWindow",
@@ -255,7 +255,7 @@ class RepricingModifiers:
             "type": "Attribute",
         },
     )
-    connection_point: None | str = field(
+    connection_point: str | None = field(
         default=None,
         metadata={
             "name": "ConnectionPoint",
@@ -267,7 +267,7 @@ class RepricingModifiers:
 
     @dataclass(kw_only=True)
     class OverrideCurrency:
-        currency_code: None | str = field(
+        currency_code: str | None = field(
             default=None,
             metadata={
                 "name": "CurrencyCode",
@@ -275,7 +275,7 @@ class RepricingModifiers:
                 "length": 3,
             },
         )
-        country_code: None | str = field(
+        country_code: str | None = field(
             default=None,
             metadata={
                 "name": "CountryCode",

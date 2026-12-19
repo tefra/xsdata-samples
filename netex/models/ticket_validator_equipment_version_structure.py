@@ -28,7 +28,7 @@ class TicketValidatorEquipmentVersionStructure(
             "tokens": True,
         },
     )
-    audio_validation_feedback: None | bool = field(
+    audio_validation_feedback: bool | None = field(
         default=None,
         metadata={
             "name": "AudioValidationFeedback",
@@ -36,7 +36,7 @@ class TicketValidatorEquipmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    visual_validation_feedback: None | bool = field(
+    visual_validation_feedback: bool | None = field(
         default=None,
         metadata={
             "name": "VisualValidationFeedback",
@@ -44,7 +44,7 @@ class TicketValidatorEquipmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tactile_validation_feedback: None | bool = field(
+    tactile_validation_feedback: bool | None = field(
         default=None,
         metadata={
             "name": "TactileValidationFeedback",
@@ -52,7 +52,7 @@ class TicketValidatorEquipmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    validation_guidance: None | MultilingualString = field(
+    validation_guidance: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ValidationGuidance",

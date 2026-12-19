@@ -42,7 +42,7 @@ class PostBuildVariantCondition:
         name = "POST-BUILD-VARIANT-CONDITION"
 
     matching_criterion_ref: (
-        None | PostBuildVariantCondition.MatchingCriterionRef
+        PostBuildVariantCondition.MatchingCriterionRef | None
     ) = field(
         default=None,
         metadata={
@@ -51,7 +51,7 @@ class PostBuildVariantCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value: None | IntegerValueVariationPoint = field(
+    value: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "VALUE",
@@ -59,14 +59,14 @@ class PostBuildVariantCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

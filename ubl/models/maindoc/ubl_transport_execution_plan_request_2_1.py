@@ -48,7 +48,7 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:TransportExecution
 
 @dataclass(frozen=True, kw_only=True)
 class TransportExecutionPlanRequestType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -56,7 +56,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -64,7 +64,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -72,7 +72,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -80,7 +80,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -95,7 +95,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    version_id: None | VersionId = field(
+    version_id: VersionId | None = field(
         default=None,
         metadata={
             "name": "VersionID",
@@ -103,7 +103,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -111,7 +111,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -119,7 +119,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -127,7 +127,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -135,7 +135,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_status_code: None | DocumentStatusCode = field(
+    document_status_code: DocumentStatusCode | None = field(
         default=None,
         metadata={
             "name": "DocumentStatusCode",
@@ -143,7 +143,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_status_reason_code: None | DocumentStatusReasonCode = field(
+    document_status_reason_code: DocumentStatusReasonCode | None = field(
         default=None,
         metadata={
             "name": "DocumentStatusReasonCode",
@@ -177,7 +177,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    sender_party: None | SenderParty = field(
+    sender_party: SenderParty | None = field(
         default=None,
         metadata={
             "name": "SenderParty",
@@ -185,7 +185,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    receiver_party: None | ReceiverParty = field(
+    receiver_party: ReceiverParty | None = field(
         default=None,
         metadata={
             "name": "ReceiverParty",
@@ -207,7 +207,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    payee_party: None | PayeeParty = field(
+    payee_party: PayeeParty | None = field(
         default=None,
         metadata={
             "name": "PayeeParty",
@@ -224,7 +224,7 @@ class TransportExecutionPlanRequestType:
         },
     )
     transport_execution_plan_document_reference: (
-        None | TransportExecutionPlanDocumentReference
+        TransportExecutionPlanDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -234,7 +234,7 @@ class TransportExecutionPlanRequestType:
         },
     )
     transport_service_description_document_reference: (
-        None | TransportServiceDescriptionDocumentReference
+        TransportServiceDescriptionDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -253,7 +253,7 @@ class TransportExecutionPlanRequestType:
             },
         )
     )
-    transport_contract: None | TransportContract = field(
+    transport_contract: TransportContract | None = field(
         default=None,
         metadata={
             "name": "TransportContract",
@@ -271,7 +271,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    main_transportation_service: None | MainTransportationService = field(
+    main_transportation_service: MainTransportationService | None = field(
         default=None,
         metadata={
             "name": "MainTransportationService",
@@ -289,7 +289,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    service_start_time_period: None | ServiceStartTimePeriod = field(
+    service_start_time_period: ServiceStartTimePeriod | None = field(
         default=None,
         metadata={
             "name": "ServiceStartTimePeriod",
@@ -297,7 +297,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    service_end_time_period: None | ServiceEndTimePeriod = field(
+    service_end_time_period: ServiceEndTimePeriod | None = field(
         default=None,
         metadata={
             "name": "ServiceEndTimePeriod",
@@ -305,7 +305,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    from_location: None | FromLocation = field(
+    from_location: FromLocation | None = field(
         default=None,
         metadata={
             "name": "FromLocation",
@@ -313,7 +313,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    to_location: None | ToLocation = field(
+    to_location: ToLocation | None = field(
         default=None,
         metadata={
             "name": "ToLocation",
@@ -321,7 +321,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    at_location: None | AtLocation = field(
+    at_location: AtLocation | None = field(
         default=None,
         metadata={
             "name": "AtLocation",
@@ -329,7 +329,7 @@ class TransportExecutionPlanRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_execution_terms: None | TransportExecutionTerms = field(
+    transport_execution_terms: TransportExecutionTerms | None = field(
         default=None,
         metadata={
             "name": "TransportExecutionTerms",

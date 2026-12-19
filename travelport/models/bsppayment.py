@@ -29,7 +29,7 @@ class Bsppayment:
             "max_length": 128,
         }
     )
-    bsppassword: None | str = field(
+    bsppassword: str | None = field(
         default=None,
         metadata={
             "name": "BSPPassword",

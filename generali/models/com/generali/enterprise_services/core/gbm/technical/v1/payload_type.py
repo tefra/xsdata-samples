@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbm/technical/v1"
 
 @dataclass(kw_only=True)
 class PayloadType:
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

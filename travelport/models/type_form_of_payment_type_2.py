@@ -59,7 +59,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
     class Meta:
         name = "typeFormOfPaymentType"
 
-    credit_card: None | CreditCard6 = field(
+    credit_card: CreditCard6 | None = field(
         default=None,
         metadata={
             "name": "CreditCard",
@@ -67,7 +67,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    debit_card: None | TypePaymentCard5 = field(
+    debit_card: TypePaymentCard5 | None = field(
         default=None,
         metadata={
             "name": "DebitCard",
@@ -75,7 +75,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    certificate: None | Certificate5 = field(
+    certificate: Certificate5 | None = field(
         default=None,
         metadata={
             "name": "Certificate",
@@ -83,7 +83,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    ticket_number: None | TicketNumber5 = field(
+    ticket_number: TicketNumber5 | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
@@ -91,7 +91,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    check: None | Check5 = field(
+    check: Check5 | None = field(
         default=None,
         metadata={
             "name": "Check",
@@ -99,7 +99,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    requisition: None | Requisition5 = field(
+    requisition: Requisition5 | None = field(
         default=None,
         metadata={
             "name": "Requisition",
@@ -107,7 +107,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    misc_form_of_payment: None | MiscFormOfPayment5 = field(
+    misc_form_of_payment: MiscFormOfPayment5 | None = field(
         default=None,
         metadata={
             "name": "MiscFormOfPayment",
@@ -115,7 +115,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    agency_payment: None | AgencyPayment5 = field(
+    agency_payment: AgencyPayment5 | None = field(
         default=None,
         metadata={
             "name": "AgencyPayment",
@@ -123,7 +123,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    united_nations: None | UnitedNations5 = field(
+    united_nations: UnitedNations5 | None = field(
         default=None,
         metadata={
             "name": "UnitedNations",
@@ -131,7 +131,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    direct_payment: None | DirectPayment5 = field(
+    direct_payment: DirectPayment5 | None = field(
         default=None,
         metadata={
             "name": "DirectPayment",
@@ -139,7 +139,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    agent_voucher: None | AgentVoucher5 = field(
+    agent_voucher: AgentVoucher5 | None = field(
         default=None,
         metadata={
             "name": "AgentVoucher",
@@ -147,7 +147,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    payment_advice: None | PaymentAdvice5 = field(
+    payment_advice: PaymentAdvice5 | None = field(
         default=None,
         metadata={
             "name": "PaymentAdvice",
@@ -155,7 +155,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    guarantee: None | TypeGuaranteeInformation5 = field(
+    guarantee: TypeGuaranteeInformation5 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -163,7 +163,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    voucher: None | TypeVoucherInformation5 = field(
+    voucher: TypeVoucherInformation5 | None = field(
         default=None,
         metadata={
             "name": "Voucher",
@@ -171,7 +171,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    cash: None | str = field(
+    cash: str | None = field(
         default=None,
         metadata={
             "name": "Cash",
@@ -179,14 +179,14 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    type_value: None | object = field(
+    type_value: object | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -195,7 +195,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -204,7 +204,7 @@ class TypeFormOfPaymentType2(TypeKeyTaggedElement2):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

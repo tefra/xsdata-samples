@@ -30,7 +30,7 @@ class TypeProprietaryDataHistory1(TypeKeyElement1):
         name = "typeProprietaryDataHistory"
 
     proprietary_data_type: (
-        None | TypeProprietaryDataHistoryProprietaryDataType1
+        TypeProprietaryDataHistoryProprietaryDataType1 | None
     ) = field(
         default=None,
         metadata={
@@ -38,7 +38,7 @@ class TypeProprietaryDataHistory1(TypeKeyElement1):
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -47,7 +47,7 @@ class TypeProprietaryDataHistory1(TypeKeyElement1):
             "max_length": 255,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

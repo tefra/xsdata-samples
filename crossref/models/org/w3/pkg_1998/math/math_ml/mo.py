@@ -54,13 +54,13 @@ class Mo:
         name = "mo"
         namespace = "http://www.w3.org/1998/Math/MathML"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    xref: None | object = field(
+    xref: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -74,19 +74,19 @@ class Mo:
             "tokens": True,
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    other: None | object = field(
+    other: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -99,218 +99,218 @@ class Mo:
             "namespace": "##other",
         },
     )
-    mathcolor: None | str = field(
+    mathcolor: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathbackground: None | str | MoValue = field(
+    mathbackground: str | MoValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathvariant: None | MoMathvariant = field(
+    mathvariant: MoMathvariant | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mathsize: None | str | MoValue = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
-        },
-    )
-    dir: None | MoDir = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    fontfamily: None | object = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    fontweight: None | MoFontweight = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    fontstyle: None | MoFontstyle = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    fontsize: None | str = field(
+    mathsize: str | MoValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    color: None | str = field(
+    dir: MoDir | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    fontfamily: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    fontweight: MoFontweight | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    fontstyle: MoFontstyle | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    fontsize: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+        },
+    )
+    color: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    background: None | str | MoValue = field(
+    background: str | MoValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    form: None | MoForm = field(
+    form: MoForm | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    fence: None | MoFence = field(
+    fence: MoFence | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    separator: None | MoSeparator = field(
+    separator: MoSeparator | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lspace: None | str = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
-        },
-    )
-    rspace: None | str = field(
+    lspace: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    stretchy: None | MoStretchy = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    symmetric: None | MoSymmetric = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    maxsize: None | str | MoValue = field(
+    rspace: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    minsize: None | str = field(
+    stretchy: MoStretchy | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    symmetric: MoSymmetric | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    maxsize: str | MoValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    largeop: None | MoLargeop = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    movablelimits: None | MoMovablelimits = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    accent: None | MoAccent = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    linebreak: None | MoLinebreak = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    lineleading: None | str = field(
+    minsize: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    linebreakstyle: None | MoLinebreakstyle = field(
+    largeop: MoLargeop | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    linebreakmultchar: None | object = field(
+    movablelimits: MoMovablelimits | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentalign: None | MoIndentalign = field(
+    accent: MoAccent | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentshift: None | str = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
-        },
-    )
-    indenttarget: None | object = field(
+    linebreak: MoLinebreak | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentalignfirst: None | MoIndentalignfirst = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    indentshiftfirst: None | str | MoValue = field(
+    lineleading: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    indentalignlast: None | MoIndentalignlast = field(
+    linebreakstyle: MoLinebreakstyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentshiftlast: None | str | MoValue = field(
+    linebreakmultchar: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    indentalign: MoIndentalign | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    indentshift: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+        },
+    )
+    indenttarget: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    indentalignfirst: MoIndentalignfirst | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    indentshiftfirst: str | MoValue | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+        },
+    )
+    indentalignlast: MoIndentalignlast | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    indentshiftlast: str | MoValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

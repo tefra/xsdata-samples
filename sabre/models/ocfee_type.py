@@ -33,7 +33,7 @@ class OcfeeType:
             "fraction_digits": 3,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -71,7 +71,7 @@ class OcfeeType:
             "pattern": r"[A-Za-z0-9]{2,3}",
         }
     )
-    date: None | str = field(
+    date: str | None = field(
         default=None,
         metadata={
             "name": "Date",

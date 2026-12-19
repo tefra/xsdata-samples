@@ -26,8 +26,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class DeadRunEndpointStructure:
     choice: (
-        None
-        | VehicleMeetingPointRef
+        VehicleMeetingPointRef
         | WirePointRef
         | RoadPointRef
         | RailwayPointRef
@@ -43,6 +42,7 @@ class DeadRunEndpointStructure:
         | TimingPointRef
         | RoutePointRef
         | PointRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -131,7 +131,7 @@ class DeadRunEndpointStructure:
             ),
         },
     )
-    type_of_point_ref: None | TypeOfPointRef = field(
+    type_of_point_ref: TypeOfPointRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfPointRef",

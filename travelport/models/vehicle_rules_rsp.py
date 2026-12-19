@@ -66,14 +66,14 @@ class VehicleRulesRsp(BaseSearchRsp1):
             "max_occurs": 2,
         },
     )
-    start_end_times: None | VehicleRulesRsp.StartEndTimes = field(
+    start_end_times: VehicleRulesRsp.StartEndTimes | None = field(
         default=None,
         metadata={
             "name": "StartEndTimes",
             "type": "Element",
         },
     )
-    rental_period_rules: None | VehicleRulesRsp.RentalPeriodRules = field(
+    rental_period_rules: VehicleRulesRsp.RentalPeriodRules | None = field(
         default=None,
         metadata={
             "name": "RentalPeriodRules",
@@ -113,7 +113,7 @@ class VehicleRulesRsp(BaseSearchRsp1):
             "max_occurs": 999,
         },
     )
-    marketing_information: None | MarketingInformation1 = field(
+    marketing_information: MarketingInformation1 | None = field(
         default=None,
         metadata={
             "name": "MarketingInformation",
@@ -129,14 +129,14 @@ class VehicleRulesRsp(BaseSearchRsp1):
             "max_occurs": 999,
         },
     )
-    pickup_location_information: None | TypeVehicleLocationInformation = field(
+    pickup_location_information: TypeVehicleLocationInformation | None = field(
         default=None,
         metadata={
             "name": "PickupLocationInformation",
             "type": "Element",
         },
     )
-    return_location_information: None | TypeVehicleLocationInformation = field(
+    return_location_information: TypeVehicleLocationInformation | None = field(
         default=None,
         metadata={
             "name": "ReturnLocationInformation",
@@ -157,21 +157,21 @@ class VehicleRulesRsp(BaseSearchRsp1):
             The latest a vehicle may be dropped off.
         """
 
-        earliest_start: None | TypeStartEndTime = field(
+        earliest_start: TypeStartEndTime | None = field(
             default=None,
             metadata={
                 "name": "EarliestStart",
                 "type": "Element",
             },
         )
-        latest_start: None | TypeStartEndTime = field(
+        latest_start: TypeStartEndTime | None = field(
             default=None,
             metadata={
                 "name": "LatestStart",
                 "type": "Element",
             },
         )
-        latest_end: None | TypeStartEndTime = field(
+        latest_end: TypeStartEndTime | None = field(
             default=None,
             metadata={
                 "name": "LatestEnd",
@@ -192,21 +192,21 @@ class VehicleRulesRsp(BaseSearchRsp1):
             The absolute maximum rental period for this rate.
         """
 
-        max_rental: None | TypeRentalPeriod = field(
+        max_rental: TypeRentalPeriod | None = field(
             default=None,
             metadata={
                 "name": "MaxRental",
                 "type": "Element",
             },
         )
-        min_rental: None | TypeRentalPeriod = field(
+        min_rental: TypeRentalPeriod | None = field(
             default=None,
             metadata={
                 "name": "MinRental",
                 "type": "Element",
             },
         )
-        absolute_max: None | TypeRentalPeriod = field(
+        absolute_max: TypeRentalPeriod | None = field(
             default=None,
             metadata={
                 "name": "AbsoluteMax",
@@ -240,28 +240,28 @@ class VehicleRulesRsp(BaseSearchRsp1):
                 "type": "Attribute",
             }
         )
-        amount: None | str = field(
+        amount: str | None = field(
             default=None,
             metadata={
                 "name": "Amount",
                 "type": "Attribute",
             },
         )
-        percent: None | int = field(
+        percent: int | None = field(
             default=None,
             metadata={
                 "name": "Percent",
                 "type": "Attribute",
             },
         )
-        number_of_days_hours: None | int = field(
+        number_of_days_hours: int | None = field(
             default=None,
             metadata={
                 "name": "NumberOfDaysHours",
                 "type": "Attribute",
             },
         )
-        rental_days: None | int = field(
+        rental_days: int | None = field(
             default=None,
             metadata={
                 "name": "RentalDays",

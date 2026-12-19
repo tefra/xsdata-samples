@@ -37,28 +37,28 @@ class VehicleUpsellOfferSearchCriteria:
             "type": "Attribute",
         }
     )
-    category: None | TypeVehicleCategory = field(
+    category: TypeVehicleCategory | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    air_conditioning: None | bool = field(
+    air_conditioning: bool | None = field(
         default=None,
         metadata={
             "name": "AirConditioning",
             "type": "Attribute",
         },
     )
-    transmission_type: None | TypeVehicleTransmission = field(
+    transmission_type: TypeVehicleTransmission | None = field(
         default=None,
         metadata={
             "name": "TransmissionType",
             "type": "Attribute",
         },
     )
-    door_count: None | TypeDoorCount = field(
+    door_count: TypeDoorCount | None = field(
         default=None,
         metadata={
             "name": "DoorCount",

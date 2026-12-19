@@ -54,47 +54,47 @@ class ExecutableImage:
             "type": "Element",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    language_tools: None | ExecutableImage.LanguageTools = field(
+    language_tools: ExecutableImage.LanguageTools | None = field(
         default=None,
         metadata={
             "name": "languageTools",
             "type": "Element",
         },
     )
-    file_set_ref_group: None | ExecutableImage.FileSetRefGroup = field(
+    file_set_ref_group: ExecutableImage.FileSetRefGroup | None = field(
         default=None,
         metadata={
             "name": "fileSetRefGroup",
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -107,14 +107,14 @@ class ExecutableImage:
             "type": "Attribute",
         }
     )
-    image_type: None | str = field(
+    image_type: str | None = field(
         default=None,
         metadata={
             "name": "imageType",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -141,20 +141,20 @@ class ExecutableImage:
                 "type": "Element",
             },
         )
-        linker: None | StringExpression = field(
+        linker: StringExpression | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        linker_flags: None | StringExpression = field(
+        linker_flags: StringExpression | None = field(
             default=None,
             metadata={
                 "name": "linkerFlags",
                 "type": "Element",
             },
         )
-        linker_command_file: None | LinkerCommandFile = field(
+        linker_command_file: LinkerCommandFile | None = field(
             default=None,
             metadata={
                 "name": "linkerCommandFile",
@@ -191,27 +191,27 @@ class ExecutableImage:
                     "type": "Element",
                 }
             )
-            flags: None | StringExpression = field(
+            flags: StringExpression | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            replace_default_flags: None | UnsignedBitExpression = field(
+            replace_default_flags: UnsignedBitExpression | None = field(
                 default=None,
                 metadata={
                     "name": "replaceDefaultFlags",
                     "type": "Element",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
                     "type": "Element",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

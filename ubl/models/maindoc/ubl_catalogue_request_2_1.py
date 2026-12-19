@@ -43,7 +43,7 @@ __NAMESPACE__ = (
 
 @dataclass(frozen=True, kw_only=True)
 class CatalogueRequestType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -51,7 +51,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -59,7 +59,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -67,7 +67,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -75,7 +75,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -90,7 +90,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -98,7 +98,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -113,7 +113,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -137,7 +137,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pricing_update_request_indicator: None | PricingUpdateRequestIndicator = (
+    pricing_update_request_indicator: PricingUpdateRequestIndicator | None = (
         field(
             default=None,
             metadata={
@@ -147,7 +147,7 @@ class CatalogueRequestType:
             },
         )
     )
-    item_update_request_indicator: None | ItemUpdateRequestIndicator = field(
+    item_update_request_indicator: ItemUpdateRequestIndicator | None = field(
         default=None,
         metadata={
             "name": "ItemUpdateRequestIndicator",
@@ -155,7 +155,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_count_numeric: None | LineCountNumeric = field(
+    line_count_numeric: LineCountNumeric | None = field(
         default=None,
         metadata={
             "name": "LineCountNumeric",
@@ -193,7 +193,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -201,7 +201,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contractor_customer_party: None | ContractorCustomerParty = field(
+    contractor_customer_party: ContractorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "ContractorCustomerParty",
@@ -209,7 +209,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    requested_catalogue_reference: None | RequestedCatalogueReference = field(
+    requested_catalogue_reference: RequestedCatalogueReference | None = field(
         default=None,
         metadata={
             "name": "RequestedCatalogueReference",
@@ -225,7 +225,7 @@ class CatalogueRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    trading_terms: None | TradingTerms = field(
+    trading_terms: TradingTerms | None = field(
         default=None,
         metadata={
             "name": "TradingTerms",
@@ -251,7 +251,7 @@ class CatalogueRequestType:
             },
         )
     )
-    requested_language: None | RequestedLanguage = field(
+    requested_language: RequestedLanguage | None = field(
         default=None,
         metadata={
             "name": "RequestedLanguage",

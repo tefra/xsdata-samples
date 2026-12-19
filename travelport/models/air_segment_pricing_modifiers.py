@@ -43,7 +43,7 @@ class AirSegmentPricingModifiers:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
     permitted_booking_codes: (
-        None | AirSegmentPricingModifiers.PermittedBookingCodes
+        AirSegmentPricingModifiers.PermittedBookingCodes | None
     ) = field(
         default=None,
         metadata={
@@ -51,21 +51,21 @@ class AirSegmentPricingModifiers:
             "type": "Element",
         },
     )
-    air_segment_ref: None | str = field(
+    air_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirSegmentRef",
             "type": "Attribute",
         },
     )
-    cabin_class: None | str = field(
+    cabin_class: str | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
             "type": "Attribute",
         },
     )
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
@@ -93,28 +93,28 @@ class AirSegmentPricingModifiers:
             "type": "Attribute",
         },
     )
-    fare_basis_code: None | str = field(
+    fare_basis_code: str | None = field(
         default=None,
         metadata={
             "name": "FareBasisCode",
             "type": "Attribute",
         },
     )
-    fare_break: None | TypeFareBreak = field(
+    fare_break: TypeFareBreak | None = field(
         default=None,
         metadata={
             "name": "FareBreak",
             "type": "Attribute",
         },
     )
-    connection_indicator: None | TypeConnectionIndicator = field(
+    connection_indicator: TypeConnectionIndicator | None = field(
         default=None,
         metadata={
             "name": "ConnectionIndicator",
             "type": "Attribute",
         },
     )
-    brand_tier: None | str = field(
+    brand_tier: str | None = field(
         default=None,
         metadata={
             "name": "BrandTier",

@@ -12,7 +12,7 @@ class MultilingualStringValue:
             "max_length": 1024,
         }
     )
-    lang: None | str = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

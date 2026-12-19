@@ -12,7 +12,7 @@ class TCategoryValue(TBaseElement):
     class Meta:
         name = "tCategoryValue"
 
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

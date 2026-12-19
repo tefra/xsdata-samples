@@ -85,7 +85,7 @@ class ActualVehicleEquipmentVersionStructure(
     class Meta:
         name = "ActualVehicleEquipment_VersionStructure"
 
-    units: None | int = field(
+    units: int | None = field(
         default=None,
         metadata={
             "name": "Units",
@@ -93,7 +93,7 @@ class ActualVehicleEquipmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_type_ref: None | CompoundTrainRef | TrainRef | VehicleTypeRef = (
+    vehicle_type_ref: CompoundTrainRef | TrainRef | VehicleTypeRef | None = (
         field(
             default=None,
             metadata={
@@ -119,8 +119,7 @@ class ActualVehicleEquipmentVersionStructure(
         )
     )
     choice: (
-        None
-        | RetailDeviceRef
+        RetailDeviceRef
         | OnlineServiceRef
         | VehicleRentalServiceRef
         | VehicleSharingServiceRef
@@ -183,6 +182,7 @@ class ActualVehicleEquipmentVersionStructure(
         | VehicleEquipmentRef
         | PassengerEquipmentRef
         | EquipmentRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -506,7 +506,7 @@ class ActualVehicleEquipmentVersionStructure(
             ),
         },
     )
-    accessibility_assessment: None | AccessibilityAssessment = field(
+    accessibility_assessment: AccessibilityAssessment | None = field(
         default=None,
         metadata={
             "name": "AccessibilityAssessment",

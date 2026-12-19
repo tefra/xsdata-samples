@@ -24,7 +24,7 @@ class CreateTerminalSessionReq(BaseReq4):
     class Meta:
         namespace = "http://www.travelport.com/schema/terminal_v33_0"
 
-    host: None | str = field(
+    host: str | None = field(
         default=None,
         metadata={
             "name": "Host",
@@ -33,7 +33,7 @@ class CreateTerminalSessionReq(BaseReq4):
             "max_length": 5,
         },
     )
-    session_timeout: None | int = field(
+    session_timeout: int | None = field(
         default=None,
         metadata={
             "name": "SessionTimeout",

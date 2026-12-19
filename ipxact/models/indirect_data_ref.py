@@ -24,21 +24,21 @@ class IndirectDataRef:
         name = "indirectDataRef"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    address_space_ref: None | IndirectDataRef.AddressSpaceRef = field(
+    address_space_ref: IndirectDataRef.AddressSpaceRef | None = field(
         default=None,
         metadata={
             "name": "addressSpaceRef",
             "type": "Element",
         },
     )
-    memory_map_ref: None | IndirectDataRef.MemoryMapRef = field(
+    memory_map_ref: IndirectDataRef.MemoryMapRef | None = field(
         default=None,
         metadata={
             "name": "memoryMapRef",
             "type": "Element",
         },
     )
-    memory_remap_ref: None | MemoryRemapRef = field(
+    memory_remap_ref: MemoryRemapRef | None = field(
         default=None,
         metadata={
             "name": "memoryRemapRef",
@@ -52,7 +52,7 @@ class IndirectDataRef:
             "type": "Element",
         },
     )
-    address_block_ref: None | AddressBlockRef = field(
+    address_block_ref: AddressBlockRef | None = field(
         default=None,
         metadata={
             "name": "addressBlockRef",
@@ -66,14 +66,14 @@ class IndirectDataRef:
             "type": "Element",
         },
     )
-    register_ref: None | RegisterRef = field(
+    register_ref: RegisterRef | None = field(
         default=None,
         metadata={
             "name": "registerRef",
             "type": "Element",
         },
     )
-    alternate_register_ref: None | AlternateRegisterRef = field(
+    alternate_register_ref: AlternateRegisterRef | None = field(
         default=None,
         metadata={
             "name": "alternateRegisterRef",

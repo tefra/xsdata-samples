@@ -24,7 +24,7 @@ class VersionFrameVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "VersionFrame_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -32,7 +32,7 @@ class VersionFrameVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -40,7 +40,7 @@ class VersionFrameVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_frame_ref: None | TypeOfFrameRef = field(
+    type_of_frame_ref: TypeOfFrameRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfFrameRef",
@@ -48,7 +48,7 @@ class VersionFrameVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    baseline_version_frame_ref: None | VersionRefStructure = field(
+    baseline_version_frame_ref: VersionRefStructure | None = field(
         default=None,
         metadata={
             "name": "BaselineVersionFrameRef",
@@ -56,14 +56,14 @@ class VersionFrameVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    codespaces: None | CodespacesRelStructure = field(
+    codespaces: CodespacesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    frame_defaults: None | VersionFrameDefaultsStructure = field(
+    frame_defaults: VersionFrameDefaultsStructure | None = field(
         default=None,
         metadata={
             "name": "FrameDefaults",
@@ -71,28 +71,28 @@ class VersionFrameVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    versions: None | VersionsRelStructure = field(
+    versions: VersionsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prerequisites: None | VersionFrameRefsRelStructure = field(
+    prerequisites: VersionFrameRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    traces: None | TracesRelStructure = field(
+    traces: TracesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    content_validity_conditions: None | ValidityConditionsRelStructure = field(
+    content_validity_conditions: ValidityConditionsRelStructure | None = field(
         default=None,
         metadata={
             "name": "contentValidityConditions",
@@ -100,7 +100,7 @@ class VersionFrameVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    layers: None | LayerRefsRelStructure = field(
+    layers: LayerRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

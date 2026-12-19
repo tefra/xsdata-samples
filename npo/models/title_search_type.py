@@ -16,27 +16,27 @@ class TitleSearchType:
         name = "titleSearchType"
 
     value: str = field()
-    owner: None | OwnerTypeEnum = field(
+    owner: OwnerTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | TextualTypeEnum = field(
+    type_value: TextualTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    match_type: None | StandardMatchType = field(
+    match_type: StandardMatchType | None = field(
         default=None,
         metadata={
             "name": "matchType",
             "type": "Attribute",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

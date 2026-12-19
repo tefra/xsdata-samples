@@ -35,7 +35,7 @@ class AddressType:
             (CLT).
     """
 
-    street_nmbr: None | StreetNmbrType = field(
+    street_nmbr: StreetNmbrType | None = field(
         default=None,
         metadata={
             "name": "StreetNmbr",
@@ -43,7 +43,7 @@ class AddressType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    bldg_room: None | str = field(
+    bldg_room: str | None = field(
         default=None,
         metadata={
             "name": "BldgRoom",
@@ -64,7 +64,7 @@ class AddressType:
             "max_length": 64,
         },
     )
-    city_name: None | str = field(
+    city_name: str | None = field(
         default=None,
         metadata={
             "name": "CityName",
@@ -74,7 +74,7 @@ class AddressType:
             "max_length": 64,
         },
     )
-    postal_code: None | str = field(
+    postal_code: str | None = field(
         default=None,
         metadata={
             "name": "PostalCode",
@@ -84,7 +84,7 @@ class AddressType:
             "max_length": 16,
         },
     )
-    county: None | str = field(
+    county: str | None = field(
         default=None,
         metadata={
             "name": "County",
@@ -94,7 +94,7 @@ class AddressType:
             "max_length": 32,
         },
     )
-    state_prov: None | StateProvType = field(
+    state_prov: StateProvType | None = field(
         default=None,
         metadata={
             "name": "StateProv",
@@ -102,7 +102,7 @@ class AddressType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    country_name: None | CountryNameType = field(
+    country_name: CountryNameType | None = field(
         default=None,
         metadata={
             "name": "CountryName",
@@ -117,21 +117,21 @@ class AddressType:
             "type": "Attribute",
         },
     )
-    share_synch_ind: None | AddressTypeShareSynchInd = field(
+    share_synch_ind: AddressTypeShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: None | AddressTypeShareMarketInd = field(
+    share_market_ind: AddressTypeShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

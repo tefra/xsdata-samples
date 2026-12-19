@@ -42,7 +42,7 @@ class HotelUpsellQualify:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    corporate_discount_id: None | CorporateDiscountId1 = field(
+    corporate_discount_id: CorporateDiscountId1 | None = field(
         default=None,
         metadata={
             "name": "CorporateDiscountID",
@@ -57,7 +57,7 @@ class HotelUpsellQualify:
             "length": 2,
         }
     )
-    hotel_code: None | str = field(
+    hotel_code: str | None = field(
         default=None,
         metadata={
             "name": "HotelCode",
@@ -65,7 +65,7 @@ class HotelUpsellQualify:
             "max_length": 32,
         },
     )
-    hotel_location: None | str = field(
+    hotel_location: str | None = field(
         default=None,
         metadata={
             "name": "HotelLocation",
@@ -74,7 +74,7 @@ class HotelUpsellQualify:
             "white_space": "collapse",
         },
     )
-    rate_plan_type: None | str = field(
+    rate_plan_type: str | None = field(
         default=None,
         metadata={
             "name": "RatePlanType",
@@ -95,28 +95,28 @@ class HotelUpsellQualify:
             "pattern": r"[^:Z].*",
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    offer_ref: None | str = field(
+    offer_ref: str | None = field(
         default=None,
         metadata={
             "name": "OfferRef",

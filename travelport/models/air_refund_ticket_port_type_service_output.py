@@ -23,7 +23,7 @@ class AirRefundTicketPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_refund_rsp: None | AirRefundRsp = field(
+        air_refund_rsp: AirRefundRsp | None = field(
             default=None,
             metadata={
                 "name": "AirRefundRsp",
@@ -31,7 +31,7 @@ class AirRefundTicketPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirRefundTicketPortTypeServiceOutput.Body.Fault = field(
+        fault: AirRefundTicketPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class AirRefundTicketPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class AirRefundTicketPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirRefundTicketPortTypeServiceOutput.Body.Fault.Detail
+                AirRefundTicketPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class AirRefundTicketPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

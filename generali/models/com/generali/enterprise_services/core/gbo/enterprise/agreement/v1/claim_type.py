@@ -54,7 +54,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    interest: None | str = field(
+    interest: str | None = field(
         default=None,
         metadata={
             "name": "Interest",
@@ -76,7 +76,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    date_of_loss: None | DateTimeType = field(
+    date_of_loss: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "DateOfLoss",
@@ -84,7 +84,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    date_reported: None | DateTimeType = field(
+    date_reported: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "DateReported",
@@ -106,7 +106,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    adjuster: None | str = field(
+    adjuster: str | None = field(
         default=None,
         metadata={
             "name": "Adjuster",
@@ -114,7 +114,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    comments: None | str = field(
+    comments: str | None = field(
         default=None,
         metadata={
             "name": "Comments",
@@ -122,7 +122,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    cause_of_loss: None | str = field(
+    cause_of_loss: str | None = field(
         default=None,
         metadata={
             "name": "CauseOfLoss",
@@ -130,7 +130,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    loss_description: None | str = field(
+    loss_description: str | None = field(
         default=None,
         metadata={
             "name": "LossDescription",
@@ -138,7 +138,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    location_key: None | str = field(
+    location_key: str | None = field(
         default=None,
         metadata={
             "name": "LocationKey",
@@ -146,7 +146,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    address: None | AddressType = field(
+    address: AddressType | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -182,7 +182,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    recovery_reserve: None | AmountType = field(
+    recovery_reserve: AmountType | None = field(
         default=None,
         metadata={
             "name": "RecoveryReserve",
@@ -204,7 +204,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    total_incurred: None | AmountType = field(
+    total_incurred: AmountType | None = field(
         default=None,
         metadata={
             "name": "TotalIncurred",
@@ -212,7 +212,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    producing_office_contact: None | str = field(
+    producing_office_contact: str | None = field(
         default=None,
         metadata={
             "name": "ProducingOfficeContact",
@@ -220,7 +220,7 @@ class ClaimType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    fronting_office_contact: None | str = field(
+    fronting_office_contact: str | None = field(
         default=None,
         metadata={
             "name": "FrontingOfficeContact",

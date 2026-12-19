@@ -43,42 +43,42 @@ class Apisrequirements:
             "max_occurs": 999,
         },
     )
-    key: None | object = field(
+    key: object | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    level: None | str = field(
+    level: str | None = field(
         default=None,
         metadata={
             "name": "Level",
             "type": "Attribute",
         },
     )
-    gender_required: None | bool = field(
+    gender_required: bool | None = field(
         default=None,
         metadata={
             "name": "GenderRequired",
             "type": "Attribute",
         },
     )
-    date_of_birth_required: None | bool = field(
+    date_of_birth_required: bool | None = field(
         default=None,
         metadata={
             "name": "DateOfBirthRequired",
             "type": "Attribute",
         },
     )
-    required_documents: None | str = field(
+    required_documents: str | None = field(
         default=None,
         metadata={
             "name": "RequiredDocuments",
             "type": "Attribute",
         },
     )
-    nationality_required: None | bool = field(
+    nationality_required: bool | None = field(
         default=None,
         metadata={
             "name": "NationalityRequired",

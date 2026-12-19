@@ -191,56 +191,56 @@ class Asndates:
     class Meta:
         name = "ASNDates"
 
-    delivery_date: None | DeliveryDate = field(
+    delivery_date: DeliveryDate | None = field(
         default=None,
         metadata={
             "name": "DeliveryDate",
             "type": "Element",
         },
     )
-    shipped_date: None | ShippedDate = field(
+    shipped_date: ShippedDate | None = field(
         default=None,
         metadata={
             "name": "ShippedDate",
             "type": "Element",
         },
     )
-    earliest_delivery_date: None | EarliestDeliveryDate = field(
+    earliest_delivery_date: EarliestDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "EarliestDeliveryDate",
             "type": "Element",
         },
     )
-    latest_delivery_date: None | LatestDeliveryDate = field(
+    latest_delivery_date: LatestDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "LatestDeliveryDate",
             "type": "Element",
         },
     )
-    collection_date_of_cargo: None | CollectionDateOfCargo = field(
+    collection_date_of_cargo: CollectionDateOfCargo | None = field(
         default=None,
         metadata={
             "name": "CollectionDateOfCargo",
             "type": "Element",
         },
     )
-    schedule_delivery_date_after: None | ScheduleDeliveryDateAfter = field(
+    schedule_delivery_date_after: ScheduleDeliveryDateAfter | None = field(
         default=None,
         metadata={
             "name": "ScheduleDeliveryDateAfter",
             "type": "Element",
         },
     )
-    schedule_delivery_date_before: None | ScheduleDeliveryDateBefore = field(
+    schedule_delivery_date_before: ScheduleDeliveryDateBefore | None = field(
         default=None,
         metadata={
             "name": "ScheduleDeliveryDateBefore",
             "type": "Element",
         },
     )
-    list_of_date_coded: None | ListOfDateCoded = field(
+    list_of_date_coded: ListOfDateCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfDateCoded",
@@ -351,7 +351,7 @@ class Asnpurpose:
             "type": "Element",
         }
     )
-    asnpurpose_coded_other: None | AsnpurposeCodedOther = field(
+    asnpurpose_coded_other: AsnpurposeCodedOther | None = field(
         default=None,
         metadata={
             "name": "ASNPurposeCodedOther",
@@ -371,7 +371,7 @@ class Asnstatus:
             "type": "Element",
         }
     )
-    asnstatus_coded_other: None | AsnstatusCodedOther = field(
+    asnstatus_coded_other: AsnstatusCodedOther | None = field(
         default=None,
         metadata={
             "name": "ASNStatusCodedOther",
@@ -385,21 +385,21 @@ class Asnsummary:
     class Meta:
         name = "ASNSummary"
 
-    number_of_lines: None | NumberOfLines = field(
+    number_of_lines: NumberOfLines | None = field(
         default=None,
         metadata={
             "name": "NumberOfLines",
             "type": "Element",
         },
     )
-    transport_packaging_totals: None | TransportPackagingTotals = field(
+    transport_packaging_totals: TransportPackagingTotals | None = field(
         default=None,
         metadata={
             "name": "TransportPackagingTotals",
             "type": "Element",
         },
     )
-    summary_note: None | SummaryNote = field(
+    summary_note: SummaryNote | None = field(
         default=None,
         metadata={
             "name": "SummaryNote",
@@ -432,7 +432,7 @@ class Asntype:
             "type": "Element",
         }
     )
-    asntype_coded_other: None | AsntypeCodedOther = field(
+    asntype_coded_other: AsntypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "ASNTypeCodedOther",
@@ -472,154 +472,154 @@ class AsnbaseItemDetail:
             "type": "Element",
         }
     )
-    line_item_type: None | LineItemType = field(
+    line_item_type: LineItemType | None = field(
         default=None,
         metadata={
             "name": "LineItemType",
             "type": "Element",
         },
     )
-    parent_item_number: None | ParentItemNumber = field(
+    parent_item_number: ParentItemNumber | None = field(
         default=None,
         metadata={
             "name": "ParentItemNumber",
             "type": "Element",
         },
     )
-    item_identifiers: None | ItemIdentifiers = field(
+    item_identifiers: ItemIdentifiers | None = field(
         default=None,
         metadata={
             "name": "ItemIdentifiers",
             "type": "Element",
         },
     )
-    list_of_dimension: None | ListOfDimension = field(
+    list_of_dimension: ListOfDimension | None = field(
         default=None,
         metadata={
             "name": "ListOfDimension",
             "type": "Element",
         },
     )
-    total_quantity: None | TotalQuantity = field(
+    total_quantity: TotalQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalQuantity",
             "type": "Element",
         },
     )
-    max_back_order_quantity: None | MaxBackOrderQuantity = field(
+    max_back_order_quantity: MaxBackOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MaxBackOrderQuantity",
             "type": "Element",
         },
     )
-    list_of_quantity_coded: None | ListOfQuantityCoded = field(
+    list_of_quantity_coded: ListOfQuantityCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfQuantityCoded",
             "type": "Element",
         },
     )
-    off_catalog_flag: None | OffCatalogFlag = field(
+    off_catalog_flag: OffCatalogFlag | None = field(
         default=None,
         metadata={
             "name": "OffCatalogFlag",
             "type": "Element",
         },
     )
-    catalog_reference: None | CatalogReference = field(
+    catalog_reference: CatalogReference | None = field(
         default=None,
         metadata={
             "name": "CatalogReference",
             "type": "Element",
         },
     )
-    item_contract_references: None | ItemContractReferences = field(
+    item_contract_references: ItemContractReferences | None = field(
         default=None,
         metadata={
             "name": "ItemContractReferences",
             "type": "Element",
         },
     )
-    list_of_item_references: None | ListOfItemReferences = field(
+    list_of_item_references: ListOfItemReferences | None = field(
         default=None,
         metadata={
             "name": "ListOfItemReferences",
             "type": "Element",
         },
     )
-    country_of_origin: None | CountryOfOrigin = field(
+    country_of_origin: CountryOfOrigin | None = field(
         default=None,
         metadata={
             "name": "CountryOfOrigin",
             "type": "Element",
         },
     )
-    country_of_destination: None | CountryOfDestination = field(
+    country_of_destination: CountryOfDestination | None = field(
         default=None,
         metadata={
             "name": "CountryOfDestination",
             "type": "Element",
         },
     )
-    final_recipient: None | FinalRecipient = field(
+    final_recipient: FinalRecipient | None = field(
         default=None,
         metadata={
             "name": "FinalRecipient",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
             "type": "Element",
         },
     )
-    conditions_of_sale: None | ConditionsOfSale = field(
+    conditions_of_sale: ConditionsOfSale | None = field(
         default=None,
         metadata={
             "name": "ConditionsOfSale",
             "type": "Element",
         },
     )
-    hazardous_materials: None | HazardousMaterials = field(
+    hazardous_materials: HazardousMaterials | None = field(
         default=None,
         metadata={
             "name": "HazardousMaterials",
             "type": "Element",
         },
     )
-    detail_response_coded: None | DetailResponseCoded = field(
+    detail_response_coded: DetailResponseCoded | None = field(
         default=None,
         metadata={
             "name": "DetailResponseCoded",
             "type": "Element",
         },
     )
-    detail_response_coded_other: None | DetailResponseCodedOther = field(
+    detail_response_coded_other: DetailResponseCodedOther | None = field(
         default=None,
         metadata={
             "name": "DetailResponseCodedOther",
             "type": "Element",
         },
     )
-    line_item_order_reference: None | LineItemOrderReference = field(
+    line_item_order_reference: LineItemOrderReference | None = field(
         default=None,
         metadata={
             "name": "LineItemOrderReference",
             "type": "Element",
         },
     )
-    asnline_item_references: None | AsnlineItemReferences = field(
+    asnline_item_references: AsnlineItemReferences | None = field(
         default=None,
         metadata={
             "name": "ASNLineItemReferences",
             "type": "Element",
         },
     )
-    exception_quantities: None | ExceptionQuantities = field(
+    exception_quantities: ExceptionQuantities | None = field(
         default=None,
         metadata={
             "name": "ExceptionQuantities",
@@ -633,42 +633,42 @@ class AsnbaseItemDetail:
             "type": "Element",
         },
     )
-    list_of_destination_ref: None | ListOfDestinationRef = field(
+    list_of_destination_ref: ListOfDestinationRef | None = field(
         default=None,
         metadata={
             "name": "ListOfDestinationRef",
             "type": "Element",
         },
     )
-    requested_delivery_date: None | RequestedDeliveryDate = field(
+    requested_delivery_date: RequestedDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "RequestedDeliveryDate",
             "type": "Element",
         },
     )
-    ship_by_date: None | ShipByDate = field(
+    ship_by_date: ShipByDate | None = field(
         default=None,
         metadata={
             "name": "ShipByDate",
             "type": "Element",
         },
     )
-    other_item_dates: None | OtherItemDates = field(
+    other_item_dates: OtherItemDates | None = field(
         default=None,
         metadata={
             "name": "OtherItemDates",
             "type": "Element",
         },
     )
-    item_ship_to_party: None | ItemShipToParty = field(
+    item_ship_to_party: ItemShipToParty | None = field(
         default=None,
         metadata={
             "name": "ItemShipToParty",
             "type": "Element",
         },
     )
-    item_ship_from_party: None | ItemShipFromParty = field(
+    item_ship_from_party: ItemShipFromParty | None = field(
         default=None,
         metadata={
             "name": "ItemShipFromParty",
@@ -702,7 +702,7 @@ class Asnheader:
             "min_occurs": 1,
         },
     )
-    asnreferences: None | Asnreferences = field(
+    asnreferences: Asnreferences | None = field(
         default=None,
         metadata={
             "name": "ASNReferences",
@@ -715,28 +715,28 @@ class Asnheader:
             "type": "Element",
         }
     )
-    asntype: None | Asntype = field(
+    asntype: Asntype | None = field(
         default=None,
         metadata={
             "name": "ASNType",
             "type": "Element",
         },
     )
-    asnstatus: None | Asnstatus = field(
+    asnstatus: Asnstatus | None = field(
         default=None,
         metadata={
             "name": "ASNStatus",
             "type": "Element",
         },
     )
-    asncurrency: None | Asncurrency = field(
+    asncurrency: Asncurrency | None = field(
         default=None,
         metadata={
             "name": "ASNCurrency",
             "type": "Element",
         },
     )
-    asnlanguage: None | Asnlanguage = field(
+    asnlanguage: Asnlanguage | None = field(
         default=None,
         metadata={
             "name": "ASNLanguage",
@@ -755,56 +755,56 @@ class Asnheader:
             "type": "Element",
         }
     )
-    list_of_transport_routing: None | ListOfTransportRouting = field(
+    list_of_transport_routing: ListOfTransportRouting | None = field(
         default=None,
         metadata={
             "name": "ListOfTransportRouting",
             "type": "Element",
         },
     )
-    asnterms_of_delivery: None | AsntermsOfDelivery = field(
+    asnterms_of_delivery: AsntermsOfDelivery | None = field(
         default=None,
         metadata={
             "name": "ASNTermsOfDelivery",
             "type": "Element",
         },
     )
-    asnpayment_instructions: None | AsnpaymentInstructions = field(
+    asnpayment_instructions: AsnpaymentInstructions | None = field(
         default=None,
         metadata={
             "name": "ASNPaymentInstructions",
             "type": "Element",
         },
     )
-    asnallowances_or_charges: None | AsnallowancesOrCharges = field(
+    asnallowances_or_charges: AsnallowancesOrCharges | None = field(
         default=None,
         metadata={
             "name": "ASNAllowancesOrCharges",
             "type": "Element",
         },
     )
-    asnheader_note: None | AsnheaderNote = field(
+    asnheader_note: AsnheaderNote | None = field(
         default=None,
         metadata={
             "name": "ASNHeaderNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    asnheader_attachments: None | AsnheaderAttachments = field(
+    asnheader_attachments: AsnheaderAttachments | None = field(
         default=None,
         metadata={
             "name": "ASNHeaderAttachments",
@@ -840,7 +840,7 @@ class AsnitemDetail:
         }
     )
     asnline_item_list_of_allow_or_charge: (
-        None | AsnlineItemListOfAllowOrCharge
+        AsnlineItemListOfAllowOrCharge | None
     ) = field(
         default=None,
         metadata={
@@ -848,28 +848,28 @@ class AsnitemDetail:
             "type": "Element",
         },
     )
-    line_item_note: None | LineItemNote = field(
+    line_item_note: LineItemNote | None = field(
         default=None,
         metadata={
             "name": "LineItemNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    line_item_attachment: None | LineItemAttachment = field(
+    line_item_attachment: LineItemAttachment | None = field(
         default=None,
         metadata={
             "name": "LineItemAttachment",
@@ -904,7 +904,7 @@ class Asndetail:
             "type": "Element",
         }
     )
-    list_of_asnpackage_detail: None | ListOfAsnpackageDetail = field(
+    list_of_asnpackage_detail: ListOfAsnpackageDetail | None = field(
         default=None,
         metadata={
             "name": "ListOfASNPackageDetail",
@@ -921,14 +921,14 @@ class AdvanceShipmentNotice:
             "type": "Element",
         }
     )
-    asndetail: None | Asndetail = field(
+    asndetail: Asndetail | None = field(
         default=None,
         metadata={
             "name": "ASNDetail",
             "type": "Element",
         },
     )
-    asnsummary: None | Asnsummary = field(
+    asnsummary: Asnsummary | None = field(
         default=None,
         metadata={
             "name": "ASNSummary",

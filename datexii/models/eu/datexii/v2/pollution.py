@@ -29,7 +29,7 @@ class Pollution:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    pollutant_concentration: None | MicrogramsConcentrationValue = field(
+    pollutant_concentration: MicrogramsConcentrationValue | None = field(
         default=None,
         metadata={
             "name": "pollutantConcentration",
@@ -37,7 +37,7 @@ class Pollution:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    pollution_extension: None | ExtensionType = field(
+    pollution_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "pollutionExtension",

@@ -122,7 +122,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ObdMonitorServiceNeeds.ShortNameFragments = (
+    short_name_fragments: ObdMonitorServiceNeeds.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -132,7 +132,7 @@ class ObdMonitorServiceNeeds:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -140,7 +140,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -148,7 +148,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -156,7 +156,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -164,7 +164,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -172,7 +172,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ObdMonitorServiceNeeds.Annotations = field(
+    annotations: ObdMonitorServiceNeeds.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -180,7 +180,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    audiences: None | ObdMonitorServiceNeeds.Audiences = field(
+    audiences: ObdMonitorServiceNeeds.Audiences | None = field(
         default=None,
         metadata={
             "name": "AUDIENCES",
@@ -188,7 +188,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diag_requirement: None | DiagRequirementIdString = field(
+    diag_requirement: DiagRequirementIdString | None = field(
         default=None,
         metadata={
             "name": "DIAG-REQUIREMENT",
@@ -196,7 +196,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    security_access_level: None | PositiveInteger = field(
+    security_access_level: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SECURITY-ACCESS-LEVEL",
@@ -205,7 +205,7 @@ class ObdMonitorServiceNeeds:
         },
     )
     application_data_type_ref: (
-        None | ObdMonitorServiceNeeds.ApplicationDataTypeRef
+        ObdMonitorServiceNeeds.ApplicationDataTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -214,7 +214,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_needs_ref: None | ObdMonitorServiceNeeds.EventNeedsRef = field(
+    event_needs_ref: ObdMonitorServiceNeeds.EventNeedsRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-NEEDS-REF",
@@ -222,7 +222,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    on_board_monitor_id: None | PositiveInteger = field(
+    on_board_monitor_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "ON-BOARD-MONITOR-ID",
@@ -230,7 +230,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    test_id: None | PositiveInteger = field(
+    test_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TEST-ID",
@@ -238,7 +238,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unit_and_scaling_id: None | PositiveInteger = field(
+    unit_and_scaling_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UNIT-AND-SCALING-ID",
@@ -246,7 +246,7 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    update_kind: None | DiagnosticMonitorUpdateKindEnum = field(
+    update_kind: DiagnosticMonitorUpdateKindEnum | None = field(
         default=None,
         metadata={
             "name": "UPDATE-KIND",
@@ -254,14 +254,14 @@ class ObdMonitorServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -269,7 +269,7 @@ class ObdMonitorServiceNeeds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

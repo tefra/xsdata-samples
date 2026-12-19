@@ -31,7 +31,7 @@ class TriggerMapping:
     class Meta:
         name = "TRIGGER-MAPPING"
 
-    first_trigger_ref: None | TriggerMapping.FirstTriggerRef = field(
+    first_trigger_ref: TriggerMapping.FirstTriggerRef | None = field(
         default=None,
         metadata={
             "name": "FIRST-TRIGGER-REF",
@@ -39,7 +39,7 @@ class TriggerMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    second_trigger_ref: None | TriggerMapping.SecondTriggerRef = field(
+    second_trigger_ref: TriggerMapping.SecondTriggerRef | None = field(
         default=None,
         metadata={
             "name": "SECOND-TRIGGER-REF",
@@ -47,14 +47,14 @@ class TriggerMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

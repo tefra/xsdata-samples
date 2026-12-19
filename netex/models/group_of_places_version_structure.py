@@ -17,14 +17,14 @@ class GroupOfPlacesVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "GroupOfPlaces_VersionStructure"
 
-    members: None | PlaceRefsRelStructure = field(
+    members: PlaceRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    country_ref: None | CountryRef = field(
+    country_ref: CountryRef | None = field(
         default=None,
         metadata={
             "name": "CountryRef",
@@ -32,7 +32,7 @@ class GroupOfPlacesVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    main_place_ref: None | PlaceRefStructure = field(
+    main_place_ref: PlaceRefStructure | None = field(
         default=None,
         metadata={
             "name": "MainPlaceRef",

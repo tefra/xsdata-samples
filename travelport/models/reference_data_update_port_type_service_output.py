@@ -23,7 +23,7 @@ class ReferenceDataUpdatePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        reference_data_update_rsp: None | ReferenceDataUpdateRsp = field(
+        reference_data_update_rsp: ReferenceDataUpdateRsp | None = field(
             default=None,
             metadata={
                 "name": "ReferenceDataUpdateRsp",
@@ -31,7 +31,7 @@ class ReferenceDataUpdatePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | ReferenceDataUpdatePortTypeServiceOutput.Body.Fault = (
+        fault: ReferenceDataUpdatePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class ReferenceDataUpdatePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class ReferenceDataUpdatePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ReferenceDataUpdatePortTypeServiceOutput.Body.Fault.Detail
+                ReferenceDataUpdatePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class ReferenceDataUpdatePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

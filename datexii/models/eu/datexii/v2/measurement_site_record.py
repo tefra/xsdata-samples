@@ -55,7 +55,7 @@ class MeasurementSiteRecord:
     :ivar version:
     """
 
-    measurement_site_record_version_time: None | XmlDateTime = field(
+    measurement_site_record_version_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "measurementSiteRecordVersionTime",
@@ -63,7 +63,7 @@ class MeasurementSiteRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    computation_method: None | ComputationMethodEnum = field(
+    computation_method: ComputationMethodEnum | None = field(
         default=None,
         metadata={
             "name": "computationMethod",
@@ -71,7 +71,7 @@ class MeasurementSiteRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    measurement_equipment_reference: None | str = field(
+    measurement_equipment_reference: str | None = field(
         default=None,
         metadata={
             "name": "measurementEquipmentReference",
@@ -80,7 +80,7 @@ class MeasurementSiteRecord:
             "max_length": 1024,
         },
     )
-    measurement_equipment_type_used: None | MultilingualString = field(
+    measurement_equipment_type_used: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "measurementEquipmentTypeUsed",
@@ -88,7 +88,7 @@ class MeasurementSiteRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    measurement_site_name: None | MultilingualString = field(
+    measurement_site_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "measurementSiteName",
@@ -96,7 +96,7 @@ class MeasurementSiteRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    measurement_site_number_of_lanes: None | int = field(
+    measurement_site_number_of_lanes: int | None = field(
         default=None,
         metadata={
             "name": "measurementSiteNumberOfLanes",
@@ -104,7 +104,7 @@ class MeasurementSiteRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    measurement_site_identification: None | str = field(
+    measurement_site_identification: str | None = field(
         default=None,
         metadata={
             "name": "measurementSiteIdentification",
@@ -113,7 +113,7 @@ class MeasurementSiteRecord:
             "max_length": 1024,
         },
     )
-    measurement_side: None | DirectionEnum = field(
+    measurement_side: DirectionEnum | None = field(
         default=None,
         metadata={
             "name": "measurementSide",
@@ -138,7 +138,7 @@ class MeasurementSiteRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    measurement_site_record_extension: None | ExtensionType = field(
+    measurement_site_record_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "measurementSiteRecordExtension",

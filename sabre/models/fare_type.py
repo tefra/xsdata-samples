@@ -57,7 +57,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    non_refundable_base_fare: None | CurrencyAmountType = field(
+    non_refundable_base_fare: CurrencyAmountType | None = field(
         default=None,
         metadata={
             "name": "NonRefundableBaseFare",
@@ -65,7 +65,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    fare_construction: None | CurrencyAmountType = field(
+    fare_construction: CurrencyAmountType | None = field(
         default=None,
         metadata={
             "name": "FareConstruction",
@@ -73,7 +73,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    equiv_fare: None | FareType.EquivFare = field(
+    equiv_fare: FareType.EquivFare | None = field(
         default=None,
         metadata={
             "name": "EquivFare",
@@ -81,7 +81,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    taxes: None | FareType.Taxes = field(
+    taxes: FareType.Taxes | None = field(
         default=None,
         metadata={
             "name": "Taxes",
@@ -89,7 +89,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    fees: None | FareType.Fees = field(
+    fees: FareType.Fees | None = field(
         default=None,
         metadata={
             "name": "Fees",
@@ -97,7 +97,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    obfees: None | FareType.Obfees = field(
+    obfees: FareType.Obfees | None = field(
         default=None,
         metadata={
             "name": "OBFees",
@@ -105,7 +105,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    rate_of_exchange: None | RateOfExchangeType = field(
+    rate_of_exchange: RateOfExchangeType | None = field(
         default=None,
         metadata={
             "name": "RateOfExchange",
@@ -113,7 +113,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    currency_conversions: None | CurrencyConversionsType = field(
+    currency_conversions: CurrencyConversionsType | None = field(
         default=None,
         metadata={
             "name": "CurrencyConversions",
@@ -128,7 +128,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    reissue_info_list: None | FareType.ReissueInfoList = field(
+    reissue_info_list: FareType.ReissueInfoList | None = field(
         default=None,
         metadata={
             "name": "ReissueInfoList",
@@ -136,7 +136,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    penalties_info: None | FareType.PenaltiesInfo = field(
+    penalties_info: FareType.PenaltiesInfo | None = field(
         default=None,
         metadata={
             "name": "PenaltiesInfo",
@@ -144,7 +144,7 @@ class FareType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    tpa_extensions: None | FareType.TpaExtensions = field(
+    tpa_extensions: FareType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -159,7 +159,7 @@ class FareType:
             "type": "Attribute",
         },
     )
-    negotiated_fare_code: None | str = field(
+    negotiated_fare_code: str | None = field(
         default=None,
         metadata={
             "name": "NegotiatedFareCode",
@@ -174,7 +174,7 @@ class FareType:
             effective_price_deviation: Effective Price Deviation
         """
 
-        effective_price_deviation: None | Decimal = field(
+        effective_price_deviation: Decimal | None = field(
             default=None,
             metadata={
                 "name": "EffectivePriceDeviation",
@@ -193,7 +193,7 @@ class FareType:
             total_tax: Total (summary) of taxes applied to the fare
         """
 
-        fare_components_taxes: None | FareType.Taxes.FareComponentsTaxes = (
+        fare_components_taxes: FareType.Taxes.FareComponentsTaxes | None = (
             field(
                 default=None,
                 metadata={
@@ -203,7 +203,7 @@ class FareType:
                 },
             )
         )
-        legs_taxes: None | FareType.Taxes.LegsTaxes = field(
+        legs_taxes: FareType.Taxes.LegsTaxes | None = field(
             default=None,
             metadata={
                 "name": "LegsTaxes",
@@ -221,7 +221,7 @@ class FareType:
                 "max_occurs": 99,
             },
         )
-        total_tax: None | CurrencyAmountType = field(
+        total_tax: CurrencyAmountType | None = field(
             default=None,
             metadata={
                 "name": "TotalTax",
@@ -274,7 +274,7 @@ class FareType:
                         "max_occurs": 99,
                     },
                 )
-                number: None | int = field(
+                number: int | None = field(
                     default=None,
                     metadata={
                         "name": "Number",
@@ -317,7 +317,7 @@ class FareType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        ttype_amount: None | Decimal = field(
+        ttype_amount: Decimal | None = field(
             default=None,
             metadata={
                 "name": "TTypeAmount",
@@ -388,28 +388,28 @@ class FareType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            type_value: None | PenaltyType = field(
+            type_value: PenaltyType | None = field(
                 default=None,
                 metadata={
                     "name": "Type",
                     "type": "Attribute",
                 },
             )
-            applicability: None | PenaltyApplicability = field(
+            applicability: PenaltyApplicability | None = field(
                 default=None,
                 metadata={
                     "name": "Applicability",
                     "type": "Attribute",
                 },
             )
-            refundable: None | bool = field(
+            refundable: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Refundable",
                     "type": "Attribute",
                 },
             )
-            changeable: None | bool = field(
+            changeable: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Changeable",
@@ -423,7 +423,7 @@ class FareType:
                     "type": "Attribute",
                 },
             )
-            amount: None | Decimal = field(
+            amount: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "Amount",
@@ -431,7 +431,7 @@ class FareType:
                     "fraction_digits": 3,
                 },
             )
-            currency_code: None | str = field(
+            currency_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "CurrencyCode",
@@ -439,7 +439,7 @@ class FareType:
                     "pattern": r"[a-zA-Z]{3}",
                 },
             )
-            decimal_places: None | int = field(
+            decimal_places: int | None = field(
                 default=None,
                 metadata={
                     "name": "DecimalPlaces",
@@ -500,7 +500,7 @@ class FareType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        legs: None | FareType.TpaExtensions.Legs = field(
+        legs: FareType.TpaExtensions.Legs | None = field(
             default=None,
             metadata={
                 "name": "Legs",
@@ -508,7 +508,7 @@ class FareType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        fare_components: None | FareType.TpaExtensions.FareComponents = field(
+        fare_components: FareType.TpaExtensions.FareComponents | None = field(
             default=None,
             metadata={
                 "name": "FareComponents",
@@ -516,7 +516,7 @@ class FareType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        messages: None | FareMessagesType = field(
+        messages: FareMessagesType | None = field(
             default=None,
             metadata={
                 "name": "Messages",
@@ -524,7 +524,7 @@ class FareType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        baggage_information_list: None | BaggageInformationListType = field(
+        baggage_information_list: BaggageInformationListType | None = field(
             default=None,
             metadata={
                 "name": "BaggageInformationList",
@@ -533,7 +533,7 @@ class FareType:
             },
         )
         selling_fare_data_list: (
-            None | FareType.TpaExtensions.SellingFareDataList
+            FareType.TpaExtensions.SellingFareDataList | None
         ) = field(
             default=None,
             metadata={
@@ -542,7 +542,7 @@ class FareType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        commission_data: None | FareType.TpaExtensions.CommissionData = field(
+        commission_data: FareType.TpaExtensions.CommissionData | None = field(
             default=None,
             metadata={
                 "name": "CommissionData",
@@ -596,7 +596,7 @@ class FareType:
                     }
                 )
                 equiv_fare: (
-                    None | FareType.TpaExtensions.Legs.Leg.EquivFare
+                    FareType.TpaExtensions.Legs.Leg.EquivFare | None
                 ) = field(
                     default=None,
                     metadata={
@@ -605,7 +605,7 @@ class FareType:
                         "namespace": "http://www.opentravel.org/OTA/2003/05",
                     },
                 )
-                taxes: None | FareType.TpaExtensions.Legs.Leg.Taxes = field(
+                taxes: FareType.TpaExtensions.Legs.Leg.Taxes | None = field(
                     default=None,
                     metadata={
                         "name": "Taxes",
@@ -621,7 +621,7 @@ class FareType:
                     }
                 )
                 total_mileage: (
-                    None | FareType.TpaExtensions.Legs.Leg.TotalMileage
+                    FareType.TpaExtensions.Legs.Leg.TotalMileage | None
                 ) = field(
                     default=None,
                     metadata={
@@ -630,14 +630,14 @@ class FareType:
                         "namespace": "http://www.opentravel.org/OTA/2003/05",
                     },
                 )
-                number: None | int = field(
+                number: int | None = field(
                     default=None,
                     metadata={
                         "name": "Number",
                         "type": "Attribute",
                     },
                 )
-                fare_status: None | str = field(
+                fare_status: str | None = field(
                     default=None,
                     metadata={
                         "name": "FareStatus",
@@ -653,7 +653,7 @@ class FareType:
                             Deviation
                     """
 
-                    effective_price_deviation: None | Decimal = field(
+                    effective_price_deviation: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "EffectivePriceDeviation",
@@ -730,7 +730,7 @@ class FareType:
                     brand_name: Used to indicate brand name
                 """
 
-                base_fare: None | CurrencyAmountType = field(
+                base_fare: CurrencyAmountType | None = field(
                     default=None,
                     metadata={
                         "name": "BaseFare",
@@ -739,8 +739,8 @@ class FareType:
                     },
                 )
                 equiv_fare: (
-                    None
-                    | FareType.TpaExtensions.FareComponents.FareComponent.EquivFare
+                    FareType.TpaExtensions.FareComponents.FareComponent.EquivFare
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -750,8 +750,8 @@ class FareType:
                     },
                 )
                 taxes: (
-                    None
-                    | FareType.TpaExtensions.FareComponents.FareComponent.Taxes
+                    FareType.TpaExtensions.FareComponents.FareComponent.Taxes
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -760,7 +760,7 @@ class FareType:
                         "namespace": "http://www.opentravel.org/OTA/2003/05",
                     },
                 )
-                total_fare: None | CurrencyAmountType = field(
+                total_fare: CurrencyAmountType | None = field(
                     default=None,
                     metadata={
                         "name": "TotalFare",
@@ -798,35 +798,35 @@ class FareType:
                         "namespace": "http://www.opentravel.org/OTA/2003/05",
                     },
                 )
-                program_id: None | str = field(
+                program_id: str | None = field(
                     default=None,
                     metadata={
                         "name": "ProgramID",
                         "type": "Attribute",
                     },
                 )
-                program_description: None | str = field(
+                program_description: str | None = field(
                     default=None,
                     metadata={
                         "name": "ProgramDescription",
                         "type": "Attribute",
                     },
                 )
-                program_system_code: None | str = field(
+                program_system_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "ProgramSystemCode",
                         "type": "Attribute",
                     },
                 )
-                brand_id: None | str = field(
+                brand_id: str | None = field(
                     default=None,
                     metadata={
                         "name": "BrandID",
                         "type": "Attribute",
                     },
                 )
-                brand_name: None | str = field(
+                brand_name: str | None = field(
                     default=None,
                     metadata={
                         "name": "BrandName",
@@ -842,7 +842,7 @@ class FareType:
                             Deviation
                     """
 
-                    effective_price_deviation: None | Decimal = field(
+                    effective_price_deviation: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "EffectivePriceDeviation",
@@ -905,21 +905,21 @@ class FareType:
                         markup_rule_item_number: Markup Rule Item Number
                     """
 
-                    markup_handling_fee_app_id: None | str = field(
+                    markup_handling_fee_app_id: str | None = field(
                         default=None,
                         metadata={
                             "name": "MarkupHandlingFeeAppID",
                             "type": "Attribute",
                         },
                     )
-                    markup_type_code: None | str = field(
+                    markup_type_code: str | None = field(
                         default=None,
                         metadata={
                             "name": "MarkupTypeCode",
                             "type": "Attribute",
                         },
                     )
-                    fare_amount_after_markup: None | Decimal = field(
+                    fare_amount_after_markup: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "FareAmountAfterMarkup",
@@ -927,7 +927,7 @@ class FareType:
                             "fraction_digits": 3,
                         },
                     )
-                    markup_amount: None | Decimal = field(
+                    markup_amount: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "MarkupAmount",
@@ -935,7 +935,7 @@ class FareType:
                             "fraction_digits": 3,
                         },
                     )
-                    amount_currency: None | str = field(
+                    amount_currency: str | None = field(
                         default=None,
                         metadata={
                             "name": "AmountCurrency",
@@ -943,7 +943,7 @@ class FareType:
                             "pattern": r"[a-zA-Z]{3}",
                         },
                     )
-                    markup_rule_source_pcc: None | str = field(
+                    markup_rule_source_pcc: str | None = field(
                         default=None,
                         metadata={
                             "name": "MarkupRuleSourcePCC",
@@ -951,7 +951,7 @@ class FareType:
                             "pattern": r"[0-9A-Z]{3,4}",
                         },
                     )
-                    markup_rule_item_number: None | int = field(
+                    markup_rule_item_number: int | None = field(
                         default=None,
                         metadata={
                             "name": "MarkupRuleItemNumber",
@@ -1020,35 +1020,35 @@ class FareType:
                     "max_occurs": 23,
                 },
             )
-            cat35_commission_percentage: None | Decimal = field(
+            cat35_commission_percentage: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "Cat35CommissionPercentage",
                     "type": "Attribute",
                 },
             )
-            cat35_commission_amount: None | Decimal = field(
+            cat35_commission_amount: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "Cat35CommissionAmount",
                     "type": "Attribute",
                 },
             )
-            cat35_markup_amount: None | Decimal = field(
+            cat35_markup_amount: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "Cat35MarkupAmount",
                     "type": "Attribute",
                 },
             )
-            commission_amount_in_equivalent: None | Decimal = field(
+            commission_amount_in_equivalent: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "CommissionAmountInEquivalent",
                     "type": "Attribute",
                 },
             )
-            commission_source: None | str = field(
+            commission_source: str | None = field(
                 default=None,
                 metadata={
                     "name": "CommissionSource",

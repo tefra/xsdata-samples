@@ -19,7 +19,7 @@ class PointVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Point_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -27,7 +27,7 @@ class PointVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    location: None | LocationStructure2 = field(
+    location: LocationStructure2 | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -35,7 +35,7 @@ class PointVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    point_number: None | str = field(
+    point_number: str | None = field(
         default=None,
         metadata={
             "name": "PointNumber",
@@ -43,21 +43,21 @@ class PointVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    types: None | TypeOfPointRefsRelStructure = field(
+    types: TypeOfPointRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    projections: None | ProjectionsRelStructure = field(
+    projections: ProjectionsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    group_memberships: None | GroupMembershipRefsRelStructure = field(
+    group_memberships: GroupMembershipRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "groupMemberships",

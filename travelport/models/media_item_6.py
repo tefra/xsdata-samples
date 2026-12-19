@@ -17,44 +17,44 @@ class MediaItem6:
         name = "MediaItem"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    caption: None | str = field(
+    caption: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    height: None | int = field(
+    height: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    width: None | int = field(
+    width: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    icon: None | str = field(
+    icon: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    size_code: None | TypeResponseImageSize6 = field(
+    size_code: TypeResponseImageSize6 | None = field(
         default=None,
         metadata={
             "name": "sizeCode",

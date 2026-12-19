@@ -52,21 +52,21 @@ class PhoneNumber2:
             "type": "Element",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    type_value: None | PhoneNumberType2 = field(
+    type_value: PhoneNumberType2 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -74,7 +74,7 @@ class PhoneNumber2:
             "max_length": 10,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
@@ -82,7 +82,7 @@ class PhoneNumber2:
             "max_length": 5,
         },
     )
-    area_code: None | str = field(
+    area_code: str | None = field(
         default=None,
         metadata={
             "name": "AreaCode",
@@ -98,7 +98,7 @@ class PhoneNumber2:
             "max_length": 83,
         }
     )
-    extension: None | str = field(
+    extension: str | None = field(
         default=None,
         metadata={
             "name": "Extension",
@@ -106,7 +106,7 @@ class PhoneNumber2:
             "max_length": 10,
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",
@@ -114,14 +114,14 @@ class PhoneNumber2:
             "max_length": 1024,
         },
     )
-    el_stat: None | TypeElementStatus2 = field(
+    el_stat: TypeElementStatus2 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

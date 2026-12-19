@@ -23,7 +23,7 @@ class AnnotationUrltype:
         name = "AnnotationURLType"
 
     value: str = field()
-    lang: None | str = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

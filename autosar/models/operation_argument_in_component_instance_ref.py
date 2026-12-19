@@ -47,7 +47,7 @@ class OperationArgumentInComponentInstanceRef:
     class Meta:
         name = "OPERATION-ARGUMENT-IN-COMPONENT-INSTANCE-REF"
 
-    base_ref: None | OperationArgumentInComponentInstanceRef.BaseRef = field(
+    base_ref: OperationArgumentInComponentInstanceRef.BaseRef | None = field(
         default=None,
         metadata={
             "name": "BASE-REF",
@@ -66,7 +66,7 @@ class OperationArgumentInComponentInstanceRef:
         },
     )
     context_port_prototype_ref: (
-        None | OperationArgumentInComponentInstanceRef.ContextPortPrototypeRef
+        OperationArgumentInComponentInstanceRef.ContextPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -76,7 +76,7 @@ class OperationArgumentInComponentInstanceRef:
         },
     )
     context_operation_ref: (
-        None | OperationArgumentInComponentInstanceRef.ContextOperationRef
+        OperationArgumentInComponentInstanceRef.ContextOperationRef | None
     ) = field(
         default=None,
         metadata={
@@ -86,8 +86,8 @@ class OperationArgumentInComponentInstanceRef:
         },
     )
     root_argument_data_prototype_ref: (
-        None
-        | OperationArgumentInComponentInstanceRef.RootArgumentDataPrototypeRef
+        OperationArgumentInComponentInstanceRef.RootArgumentDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -107,7 +107,7 @@ class OperationArgumentInComponentInstanceRef:
         },
     )
     target_data_prototype_ref: (
-        None | OperationArgumentInComponentInstanceRef.TargetDataPrototypeRef
+        OperationArgumentInComponentInstanceRef.TargetDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -116,14 +116,14 @@ class OperationArgumentInComponentInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

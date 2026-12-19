@@ -24,7 +24,7 @@ class LineShapeStructure2(DataManagedObjectStructure):
     class Meta:
         name = "LineShapeStructure"
 
-    formula: None | str = field(
+    formula: str | None = field(
         default=None,
         metadata={
             "name": "Formula",
@@ -32,7 +32,7 @@ class LineShapeStructure2(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -41,8 +41,7 @@ class LineShapeStructure2(DataManagedObjectStructure):
         },
     )
     link_ref_or_infrastructure_link_ref: (
-        None
-        | OnwardVehicleMeetingLinkRef
+        OnwardVehicleMeetingLinkRef
         | VehicleMeetingLinkRef
         | ServiceLinkRef
         | LineLinkRef
@@ -53,6 +52,7 @@ class LineShapeStructure2(DataManagedObjectStructure):
         | ActivationLinkRef
         | PathLinkRef
         | RouteLinkRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -116,7 +116,7 @@ class LineShapeStructure2(DataManagedObjectStructure):
             ),
         },
     )
-    locating_system_ref: None | str = field(
+    locating_system_ref: str | None = field(
         default=None,
         metadata={
             "name": "LocatingSystemRef",

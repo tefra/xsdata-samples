@@ -79,28 +79,28 @@ class RegistrationType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[A-Za-z0-9_@$\-]+",
         },
     )
-    valid_from: None | XmlDateTime = field(
+    valid_from: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "validFrom",
             "type": "Attribute",
         },
     )
-    valid_to: None | XmlDateTime = field(
+    valid_to: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "validTo",
             "type": "Attribute",
         },
     )
-    last_updated: None | XmlDateTime = field(
+    last_updated: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "lastUpdated",

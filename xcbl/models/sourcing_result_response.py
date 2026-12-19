@@ -60,7 +60,7 @@ class Purpose:
             "type": "Element",
         }
     )
-    purpose_coded_other: None | PurposeCodedOther = field(
+    purpose_coded_other: PurposeCodedOther | None = field(
         default=None,
         metadata={
             "name": "PurposeCodedOther",
@@ -131,7 +131,7 @@ class SourcingResultResponse:
             "type": "Element",
         }
     )
-    sourcing_result_reference: None | SourcingResultReference = field(
+    sourcing_result_reference: SourcingResultReference | None = field(
         default=None,
         metadata={
             "name": "SourcingResultReference",
@@ -145,7 +145,7 @@ class SourcingResultResponse:
         }
     )
     sourcing_result_response_coded_other: (
-        None | SourcingResultResponseCodedOther
+        SourcingResultResponseCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -159,7 +159,7 @@ class SourcingResultResponse:
             "type": "Element",
         }
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",

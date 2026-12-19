@@ -114,7 +114,7 @@ class DiagEventDebounceCounterBased:
         }
     )
     short_name_fragments: (
-        None | DiagEventDebounceCounterBased.ShortNameFragments
+        DiagEventDebounceCounterBased.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -123,7 +123,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -131,7 +131,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -139,7 +139,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -147,7 +147,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -155,7 +155,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -163,7 +163,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagEventDebounceCounterBased.Annotations = field(
+    annotations: DiagEventDebounceCounterBased.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -171,7 +171,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_based_fdc_threshold_storage_value: None | Integer = field(
+    counter_based_fdc_threshold_storage_value: Integer | None = field(
         default=None,
         metadata={
             "name": "COUNTER-BASED-FDC-THRESHOLD-STORAGE-VALUE",
@@ -179,7 +179,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_decrement_step_size: None | IntegerValueVariationPoint = field(
+    counter_decrement_step_size: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "COUNTER-DECREMENT-STEP-SIZE",
@@ -187,7 +187,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_failed_threshold: None | IntegerValueVariationPoint = field(
+    counter_failed_threshold: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "COUNTER-FAILED-THRESHOLD",
@@ -195,7 +195,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_increment_step_size: None | IntegerValueVariationPoint = field(
+    counter_increment_step_size: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "COUNTER-INCREMENT-STEP-SIZE",
@@ -203,7 +203,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_jump_down: None | BooleanValueVariationPoint = field(
+    counter_jump_down: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "COUNTER-JUMP-DOWN",
@@ -211,7 +211,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_jump_down_value: None | IntegerValueVariationPoint = field(
+    counter_jump_down_value: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "COUNTER-JUMP-DOWN-VALUE",
@@ -219,7 +219,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_jump_up: None | BooleanValueVariationPoint = field(
+    counter_jump_up: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "COUNTER-JUMP-UP",
@@ -227,7 +227,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_jump_up_value: None | IntegerValueVariationPoint = field(
+    counter_jump_up_value: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "COUNTER-JUMP-UP-VALUE",
@@ -235,7 +235,7 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    counter_passed_threshold: None | IntegerValueVariationPoint = field(
+    counter_passed_threshold: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "COUNTER-PASSED-THRESHOLD",
@@ -243,14 +243,14 @@ class DiagEventDebounceCounterBased:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -258,7 +258,7 @@ class DiagEventDebounceCounterBased:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

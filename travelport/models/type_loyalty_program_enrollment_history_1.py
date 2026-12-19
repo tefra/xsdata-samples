@@ -35,14 +35,14 @@ class TypeLoyaltyProgramEnrollmentHistory1(TypeKeyElement1):
     class Meta:
         name = "typeLoyaltyProgramEnrollmentHistory"
 
-    supplier_type: None | TypeSupplierType1 = field(
+    supplier_type: TypeSupplierType1 | None = field(
         default=None,
         metadata={
             "name": "SupplierType",
             "type": "Attribute",
         },
     )
-    supplier: None | str = field(
+    supplier: str | None = field(
         default=None,
         metadata={
             "name": "Supplier",
@@ -50,7 +50,7 @@ class TypeLoyaltyProgramEnrollmentHistory1(TypeKeyElement1):
             "max_length": 6,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -59,7 +59,7 @@ class TypeLoyaltyProgramEnrollmentHistory1(TypeKeyElement1):
             "max_length": 255,
         },
     )
-    program_name: None | str = field(
+    program_name: str | None = field(
         default=None,
         metadata={
             "name": "ProgramName",
@@ -68,7 +68,7 @@ class TypeLoyaltyProgramEnrollmentHistory1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -77,7 +77,7 @@ class TypeLoyaltyProgramEnrollmentHistory1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

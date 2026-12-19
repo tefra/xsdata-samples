@@ -28,7 +28,7 @@ class RailSearchModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    preferred_suppliers: None | RailSearchModifiers.PreferredSuppliers = field(
+    preferred_suppliers: RailSearchModifiers.PreferredSuppliers | None = field(
         default=None,
         metadata={
             "name": "PreferredSuppliers",
@@ -44,14 +44,14 @@ class RailSearchModifiers:
             "max_inclusive": 3,
         },
     )
-    direction: None | TypeRailDirection = field(
+    direction: TypeRailDirection | None = field(
         default=None,
         metadata={
             "name": "Direction",
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "Class",

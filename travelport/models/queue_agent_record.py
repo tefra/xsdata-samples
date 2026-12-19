@@ -73,14 +73,14 @@ class QueueAgentRecord:
             "max_length": 25,
         }
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    date_range: None | str = field(
+    date_range: str | None = field(
         default=None,
         metadata={
             "name": "DateRange",

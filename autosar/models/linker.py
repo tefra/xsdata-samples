@@ -91,7 +91,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | Linker.ShortNameFragments = field(
+    short_name_fragments: Linker.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -99,7 +99,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -107,7 +107,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -115,7 +115,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -123,7 +123,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -131,7 +131,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -139,7 +139,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | Linker.Annotations = field(
+    annotations: Linker.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -147,7 +147,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    name: None | String = field(
+    name: String | None = field(
         default=None,
         metadata={
             "name": "NAME",
@@ -155,7 +155,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    options: None | String = field(
+    options: String | None = field(
         default=None,
         metadata={
             "name": "OPTIONS",
@@ -163,7 +163,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vendor: None | String = field(
+    vendor: String | None = field(
         default=None,
         metadata={
             "name": "VENDOR",
@@ -171,7 +171,7 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    version: None | String = field(
+    version: String | None = field(
         default=None,
         metadata={
             "name": "VERSION",
@@ -179,14 +179,14 @@ class Linker:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -194,7 +194,7 @@ class Linker:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

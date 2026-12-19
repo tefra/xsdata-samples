@@ -25,21 +25,21 @@ class PassengerInfo2:
         name = "PassengerInfo"
         namespace = "http://www.travelport.com/schema/common_v32_0"
 
-    name: None | Name2 = field(
+    name: Name2 | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Element",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
             "type": "Attribute",
         },
     )
-    passenger_type: None | str = field(
+    passenger_type: str | None = field(
         default=None,
         metadata={
             "name": "PassengerType",

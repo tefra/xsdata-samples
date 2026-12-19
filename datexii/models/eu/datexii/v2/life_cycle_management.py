@@ -22,21 +22,21 @@ class LifeCycleManagement:
     :ivar life_cycle_management_extension:
     """
 
-    cancel: None | bool = field(
+    cancel: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    end: None | bool = field(
+    end: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    life_cycle_management_extension: None | ExtensionType = field(
+    life_cycle_management_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "lifeCycleManagementExtension",

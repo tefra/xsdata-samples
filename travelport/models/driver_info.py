@@ -18,7 +18,7 @@ class DriverInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",

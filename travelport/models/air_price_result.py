@@ -45,14 +45,14 @@ class AirPriceResult:
             "max_occurs": 999,
         },
     )
-    air_price_error: None | TypeResultMessage1 = field(
+    air_price_error: TypeResultMessage1 | None = field(
         default=None,
         metadata={
             "name": "AirPriceError",
             "type": "Element",
         },
     )
-    command_key: None | str = field(
+    command_key: str | None = field(
         default=None,
         metadata={
             "name": "CommandKey",

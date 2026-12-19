@@ -41,7 +41,7 @@ class ParkingVMS:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    parking_vmsextension: None | ExtensionType = field(
+    parking_vmsextension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingVMSExtension",

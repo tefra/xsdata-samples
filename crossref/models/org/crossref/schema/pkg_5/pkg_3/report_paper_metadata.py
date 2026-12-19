@@ -68,7 +68,7 @@ class ReportPaperMetadata:
         name = "report-paper_metadata"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -79,7 +79,7 @@ class ReportPaperMetadata:
             "type": "Element",
         }
     )
-    edition_number: None | EditionNumber = field(
+    edition_number: EditionNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -114,7 +114,7 @@ class ReportPaperMetadata:
             "max_occurs": 6,
         },
     )
-    publisher: None | Publisher = field(
+    publisher: Publisher | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -127,32 +127,32 @@ class ReportPaperMetadata:
             "max_occurs": 5,
         },
     )
-    publisher_item: None | PublisherItem = field(
+    publisher_item: PublisherItem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    contract_number: None | ContractNumber = field(
+    contract_number: ContractNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    crossmark: None | Crossmark = field(
+    crossmark: Crossmark | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    program: None | FundrefProgram = field(
+    program: FundrefProgram | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/fundref.xsd",
         },
     )
-    program_1: None | AccessIndicatorsProgram = field(
+    program_1: AccessIndicatorsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -160,7 +160,7 @@ class ReportPaperMetadata:
             "namespace": "http://www.crossref.org/AccessIndicators.xsd",
         },
     )
-    program_2: None | RelationsProgram = field(
+    program_2: RelationsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -168,31 +168,31 @@ class ReportPaperMetadata:
             "namespace": "http://www.crossref.org/relations.xsd",
         },
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    scn_policies: None | ScnPolicies = field(
+    scn_policies: ScnPolicies | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    citation_list: None | CitationList = field(
+    citation_list: CitationList | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    language: None | ReportPaperMetadataLanguage = field(
+    language: ReportPaperMetadataLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

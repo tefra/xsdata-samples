@@ -123,7 +123,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ISignalGroup.ShortNameFragments = field(
+    short_name_fragments: ISignalGroup.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -131,7 +131,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -139,7 +139,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -147,7 +147,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -155,7 +155,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -163,7 +163,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -171,7 +171,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ISignalGroup.Annotations = field(
+    annotations: ISignalGroup.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -179,7 +179,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -188,7 +188,7 @@ class ISignalGroup:
         },
     )
     com_based_signal_group_transformations: (
-        None | ISignalGroup.ComBasedSignalGroupTransformations
+        ISignalGroup.ComBasedSignalGroupTransformations | None
     ) = field(
         default=None,
         metadata={
@@ -197,7 +197,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_signal_refs: None | ISignalGroup.ISignalRefs = field(
+    i_signal_refs: ISignalGroup.ISignalRefs | None = field(
         default=None,
         metadata={
             "name": "I-SIGNAL-REFS",
@@ -205,7 +205,7 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    system_signal_group_ref: None | ISignalGroup.SystemSignalGroupRef = field(
+    system_signal_group_ref: ISignalGroup.SystemSignalGroupRef | None = field(
         default=None,
         metadata={
             "name": "SYSTEM-SIGNAL-GROUP-REF",
@@ -214,7 +214,7 @@ class ISignalGroup:
         },
     )
     transformation_i_signal_propss: (
-        None | ISignalGroup.TransformationISignalPropss
+        ISignalGroup.TransformationISignalPropss | None
     ) = field(
         default=None,
         metadata={
@@ -223,14 +223,14 @@ class ISignalGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -238,7 +238,7 @@ class ISignalGroup:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

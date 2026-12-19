@@ -12,14 +12,14 @@ class SpecificTimeTable:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    flight_origin: None | SpecificTimeTable.FlightOrigin = field(
+    flight_origin: SpecificTimeTable.FlightOrigin | None = field(
         default=None,
         metadata={
             "name": "FlightOrigin",
             "type": "Element",
         },
     )
-    flight_destination: None | SpecificTimeTable.FlightDestination = field(
+    flight_destination: SpecificTimeTable.FlightDestination | None = field(
         default=None,
         metadata={
             "name": "FlightDestination",

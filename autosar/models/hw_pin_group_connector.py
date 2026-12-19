@@ -59,7 +59,7 @@ class HwPinGroupConnector:
     class Meta:
         name = "HW-PIN-GROUP-CONNECTOR"
 
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -67,7 +67,7 @@ class HwPinGroupConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -75,7 +75,7 @@ class HwPinGroupConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -83,7 +83,7 @@ class HwPinGroupConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -91,7 +91,7 @@ class HwPinGroupConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_pin_connections: None | HwPinGroupConnector.HwPinConnections = field(
+    hw_pin_connections: HwPinGroupConnector.HwPinConnections | None = field(
         default=None,
         metadata={
             "name": "HW-PIN-CONNECTIONS",
@@ -99,7 +99,7 @@ class HwPinGroupConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_pin_group_refs: None | HwPinGroupConnector.HwPinGroupRefs = field(
+    hw_pin_group_refs: HwPinGroupConnector.HwPinGroupRefs | None = field(
         default=None,
         metadata={
             "name": "HW-PIN-GROUP-REFS",
@@ -107,7 +107,7 @@ class HwPinGroupConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -115,14 +115,14 @@ class HwPinGroupConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

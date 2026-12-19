@@ -26,14 +26,14 @@ class TravelerCriteria3(TypeAccountTypeProfileSearchCriteria2):
         name = "TravelerCriteria"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
             "type": "Attribute",
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",

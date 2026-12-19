@@ -54,7 +54,7 @@ class VlanMembership:
     class Meta:
         name = "VLAN-MEMBERSHIP"
 
-    default_priority: None | PositiveInteger = field(
+    default_priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-PRIORITY",
@@ -62,7 +62,7 @@ class VlanMembership:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dhcp_address_assignment: None | DhcpServerConfiguration = field(
+    dhcp_address_assignment: DhcpServerConfiguration | None = field(
         default=None,
         metadata={
             "name": "DHCP-ADDRESS-ASSIGNMENT",
@@ -70,7 +70,7 @@ class VlanMembership:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    send_activity: None | EthernetSwitchVlanEgressTaggingEnum = field(
+    send_activity: EthernetSwitchVlanEgressTaggingEnum | None = field(
         default=None,
         metadata={
             "name": "SEND-ACTIVITY",
@@ -78,7 +78,7 @@ class VlanMembership:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vlan_ref: None | VlanMembership.VlanRef = field(
+    vlan_ref: VlanMembership.VlanRef | None = field(
         default=None,
         metadata={
             "name": "VLAN-REF",
@@ -86,14 +86,14 @@ class VlanMembership:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

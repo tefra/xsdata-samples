@@ -46,7 +46,7 @@ class McciMt000200Uv01AcknowledgementDetail:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -62,14 +62,14 @@ class McciMt000200Uv01AcknowledgementDetail:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -83,14 +83,14 @@ class McciMt000200Uv01AcknowledgementDetail:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
             "type": "Attribute",
         },
     )
-    type_code: None | AcknowledgementDetailType = field(
+    type_code: AcknowledgementDetailType | None = field(
         default=None,
         metadata={
             "name": "typeCode",
@@ -112,7 +112,7 @@ class McciMt000200Uv01AttentionLine:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -128,7 +128,7 @@ class McciMt000200Uv01AttentionLine:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    key_word_text: None | Sc = field(
+    key_word_text: Sc | None = field(
         default=None,
         metadata={
             "name": "keyWordText",
@@ -136,14 +136,14 @@ class McciMt000200Uv01AttentionLine:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: None | AnyType = field(
+    value: AnyType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -165,7 +165,7 @@ class McciMt000200Uv01EntityRsp:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -201,7 +201,7 @@ class McciMt000200Uv01EntityRsp:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -238,7 +238,7 @@ class McciMt000200Uv01Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -276,7 +276,7 @@ class McciMt000200Uv01Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    notification_party: None | CoctMt040203Uv01NotificationParty = field(
+    notification_party: CoctMt040203Uv01NotificationParty | None = field(
         default=None,
         metadata={
             "name": "notificationParty",
@@ -285,7 +285,7 @@ class McciMt000200Uv01Organization:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -322,7 +322,7 @@ class McciMt000200Uv01Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -360,7 +360,7 @@ class McciMt000200Uv01Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -397,7 +397,7 @@ class McciMt000200Uv01TargetMessage:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -419,7 +419,7 @@ class McciMt000200Uv01TargetMessage:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -441,7 +441,7 @@ class McciMt000200Uv01Acknowledgement:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -464,7 +464,7 @@ class McciMt000200Uv01Acknowledgement:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    expected_sequence_number: None | Int = field(
+    expected_sequence_number: Int | None = field(
         default=None,
         metadata={
             "name": "expectedSequenceNumber",
@@ -472,7 +472,7 @@ class McciMt000200Uv01Acknowledgement:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    message_waiting_number: None | Int = field(
+    message_waiting_number: Int | None = field(
         default=None,
         metadata={
             "name": "messageWaitingNumber",
@@ -480,7 +480,7 @@ class McciMt000200Uv01Acknowledgement:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    message_waiting_priority_code: None | Ce = field(
+    message_waiting_priority_code: Ce | None = field(
         default=None,
         metadata={
             "name": "messageWaitingPriorityCode",
@@ -488,7 +488,7 @@ class McciMt000200Uv01Acknowledgement:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    target_message: None | McciMt000200Uv01TargetMessage = field(
+    target_message: McciMt000200Uv01TargetMessage | None = field(
         metadata={
             "name": "targetMessage",
             "type": "Element",
@@ -497,7 +497,7 @@ class McciMt000200Uv01Acknowledgement:
         }
     )
     acknowledgement_detail: list[
-        None | McciMt000200Uv01AcknowledgementDetail
+        McciMt000200Uv01AcknowledgementDetail | None
     ] = field(
         default_factory=list,
         metadata={
@@ -507,7 +507,7 @@ class McciMt000200Uv01Acknowledgement:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -529,7 +529,7 @@ class McciMt000200Uv01Agent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -545,7 +545,7 @@ class McciMt000200Uv01Agent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    represented_organization: None | McciMt000200Uv01Organization = field(
+    represented_organization: McciMt000200Uv01Organization | None = field(
         default=None,
         metadata={
             "name": "representedOrganization",
@@ -554,7 +554,7 @@ class McciMt000200Uv01Agent:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -582,7 +582,7 @@ class McciMt000200Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -598,7 +598,7 @@ class McciMt000200Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    location: None | McciMt000200Uv01Place = field(
+    location: McciMt000200Uv01Place | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -606,7 +606,7 @@ class McciMt000200Uv01LocatedEntity:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -634,7 +634,7 @@ class McciMt000200Uv01RespondTo:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -650,14 +650,14 @@ class McciMt000200Uv01RespondTo:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    telecom: None | TelExplicit = field(
+    telecom: TelExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    entity_rsp: list[None | McciMt000200Uv01EntityRsp] = field(
+    entity_rsp: list[McciMt000200Uv01EntityRsp | None] = field(
         default_factory=list,
         metadata={
             "name": "entityRsp",
@@ -667,7 +667,7 @@ class McciMt000200Uv01RespondTo:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -695,7 +695,7 @@ class McciMt000200Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -726,14 +726,14 @@ class McciMt000200Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    existence_time: None | IvlTsExplicit = field(
+    existence_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "existenceTime",
@@ -748,7 +748,7 @@ class McciMt000200Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufacturer_model_name: None | Sc = field(
+    manufacturer_model_name: Sc | None = field(
         default=None,
         metadata={
             "name": "manufacturerModelName",
@@ -756,7 +756,7 @@ class McciMt000200Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    software_name: None | Sc = field(
+    software_name: Sc | None = field(
         default=None,
         metadata={
             "name": "softwareName",
@@ -764,7 +764,7 @@ class McciMt000200Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    as_agent: None | McciMt000200Uv01Agent = field(
+    as_agent: McciMt000200Uv01Agent | None = field(
         default=None,
         metadata={
             "name": "asAgent",
@@ -773,7 +773,7 @@ class McciMt000200Uv01Device:
             "nillable": True,
         },
     )
-    as_located_entity: list[None | McciMt000200Uv01LocatedEntity] = field(
+    as_located_entity: list[McciMt000200Uv01LocatedEntity | None] = field(
         default_factory=list,
         metadata={
             "name": "asLocatedEntity",
@@ -782,7 +782,7 @@ class McciMt000200Uv01Device:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -819,7 +819,7 @@ class McciMt000200Uv01Receiver:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -835,7 +835,7 @@ class McciMt000200Uv01Receiver:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    telecom: None | TelExplicit = field(
+    telecom: TelExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -848,7 +848,7 @@ class McciMt000200Uv01Receiver:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -876,7 +876,7 @@ class McciMt000200Uv01Sender:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -892,7 +892,7 @@ class McciMt000200Uv01Sender:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    telecom: None | TelExplicit = field(
+    telecom: TelExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -905,7 +905,7 @@ class McciMt000200Uv01Sender:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -933,7 +933,7 @@ class McciMt000200Uv01Message:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -962,7 +962,7 @@ class McciMt000200Uv01Message:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    security_text: None | St = field(
+    security_text: St | None = field(
         default=None,
         metadata={
             "name": "securityText",
@@ -970,7 +970,7 @@ class McciMt000200Uv01Message:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    version_code: None | Cs = field(
+    version_code: Cs | None = field(
         default=None,
         metadata={
             "name": "versionCode",
@@ -1030,7 +1030,7 @@ class McciMt000200Uv01Message:
             "min_occurs": 1,
         },
     )
-    respond_to: list[None | McciMt000200Uv01RespondTo] = field(
+    respond_to: list[McciMt000200Uv01RespondTo | None] = field(
         default_factory=list,
         metadata={
             "name": "respondTo",
@@ -1045,7 +1045,7 @@ class McciMt000200Uv01Message:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    attention_line: list[None | McciMt000200Uv01AttentionLine] = field(
+    attention_line: list[McciMt000200Uv01AttentionLine | None] = field(
         default_factory=list,
         metadata={
             "name": "attentionLine",
@@ -1054,7 +1054,7 @@ class McciMt000200Uv01Message:
             "nillable": True,
         },
     )
-    acknowledgement: list[None | McciMt000200Uv01Acknowledgement] = field(
+    acknowledgement: list[McciMt000200Uv01Acknowledgement | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -1062,7 +1062,7 @@ class McciMt000200Uv01Message:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

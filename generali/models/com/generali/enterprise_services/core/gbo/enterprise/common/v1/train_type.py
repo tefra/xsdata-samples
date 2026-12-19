@@ -22,7 +22,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class TrainType(VehicleType):
-    number_of_carriages: None | NumberType = field(
+    number_of_carriages: NumberType | None = field(
         default=None,
         metadata={
             "name": "NumberOfCarriages",
@@ -30,7 +30,7 @@ class TrainType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    primary_depot: None | TextType = field(
+    primary_depot: TextType | None = field(
         default=None,
         metadata={
             "name": "PrimaryDepot",
@@ -38,7 +38,7 @@ class TrainType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    seated_capacity: None | NumericType = field(
+    seated_capacity: NumericType | None = field(
         default=None,
         metadata={
             "name": "SeatedCapacity",
@@ -46,7 +46,7 @@ class TrainType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    standing_capacity: None | NumberType = field(
+    standing_capacity: NumberType | None = field(
         default=None,
         metadata={
             "name": "StandingCapacity",
@@ -54,7 +54,7 @@ class TrainType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    total_capacity: None | NumberType = field(
+    total_capacity: NumberType | None = field(
         default=None,
         metadata={
             "name": "TotalCapacity",

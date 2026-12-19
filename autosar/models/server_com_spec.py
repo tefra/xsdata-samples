@@ -60,7 +60,7 @@ class ServerComSpec:
     class Meta:
         name = "SERVER-COM-SPEC"
 
-    getter_ref: None | ServerComSpec.GetterRef = field(
+    getter_ref: ServerComSpec.GetterRef | None = field(
         default=None,
         metadata={
             "name": "GETTER-REF",
@@ -68,7 +68,7 @@ class ServerComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    operation_ref: None | ServerComSpec.OperationRef = field(
+    operation_ref: ServerComSpec.OperationRef | None = field(
         default=None,
         metadata={
             "name": "OPERATION-REF",
@@ -76,7 +76,7 @@ class ServerComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    queue_length: None | PositiveInteger = field(
+    queue_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "QUEUE-LENGTH",
@@ -84,7 +84,7 @@ class ServerComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    setter_ref: None | ServerComSpec.SetterRef = field(
+    setter_ref: ServerComSpec.SetterRef | None = field(
         default=None,
         metadata={
             "name": "SETTER-REF",
@@ -93,7 +93,7 @@ class ServerComSpec:
         },
     )
     transformation_com_spec_propss: (
-        None | ServerComSpec.TransformationComSpecPropss
+        ServerComSpec.TransformationComSpecPropss | None
     ) = field(
         default=None,
         metadata={
@@ -102,14 +102,14 @@ class ServerComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

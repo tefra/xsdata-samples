@@ -13,7 +13,7 @@ class MediaFacetType(TextFacetType):
     class Meta:
         name = "mediaFacetType"
 
-    filter: None | MediaSearchType = field(
+    filter: MediaSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",

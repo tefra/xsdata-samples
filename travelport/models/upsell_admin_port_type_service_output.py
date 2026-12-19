@@ -23,7 +23,7 @@ class UpsellAdminPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        upsell_admin_rsp: None | UpsellAdminRsp = field(
+        upsell_admin_rsp: UpsellAdminRsp | None = field(
             default=None,
             metadata={
                 "name": "UpsellAdminRsp",
@@ -31,7 +31,7 @@ class UpsellAdminPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | UpsellAdminPortTypeServiceOutput.Body.Fault = field(
+        fault: UpsellAdminPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class UpsellAdminPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class UpsellAdminPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | UpsellAdminPortTypeServiceOutput.Body.Fault.Detail
+                UpsellAdminPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class UpsellAdminPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

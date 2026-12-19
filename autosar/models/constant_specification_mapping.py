@@ -42,7 +42,7 @@ class ConstantSpecificationMapping:
     class Meta:
         name = "CONSTANT-SPECIFICATION-MAPPING"
 
-    appl_constant_ref: None | ConstantSpecificationMapping.ApplConstantRef = (
+    appl_constant_ref: ConstantSpecificationMapping.ApplConstantRef | None = (
         field(
             default=None,
             metadata={
@@ -52,7 +52,7 @@ class ConstantSpecificationMapping:
             },
         )
     )
-    impl_constant_ref: None | ConstantSpecificationMapping.ImplConstantRef = (
+    impl_constant_ref: ConstantSpecificationMapping.ImplConstantRef | None = (
         field(
             default=None,
             metadata={
@@ -62,14 +62,14 @@ class ConstantSpecificationMapping:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

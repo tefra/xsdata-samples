@@ -27,7 +27,7 @@ class ParkingUsageScenarioStatus:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    parking_usage_scenario_status_extension: None | ExtensionType = field(
+    parking_usage_scenario_status_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingUsageScenarioStatusExtension",

@@ -54,20 +54,20 @@ class JournalTitleGroup:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

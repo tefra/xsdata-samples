@@ -15,7 +15,7 @@ class SeatingEquipmentVersionStructure(WaitingEquipmentVersionStructure):
     class Meta:
         name = "SeatingEquipment_VersionStructure"
 
-    arm_rest: None | bool = field(
+    arm_rest: bool | None = field(
         default=None,
         metadata={
             "name": "ArmRest",
@@ -23,7 +23,7 @@ class SeatingEquipmentVersionStructure(WaitingEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    back_rest: None | bool = field(
+    back_rest: bool | None = field(
         default=None,
         metadata={
             "name": "BackRest",
@@ -32,7 +32,7 @@ class SeatingEquipmentVersionStructure(WaitingEquipmentVersionStructure):
             "empty_value": "true",
         },
     )
-    seat_height: None | Decimal = field(
+    seat_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "SeatHeight",

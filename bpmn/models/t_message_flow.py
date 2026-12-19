@@ -13,7 +13,7 @@ class TMessageFlow(TBaseElement):
     class Meta:
         name = "tMessageFlow"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -31,7 +31,7 @@ class TMessageFlow(TBaseElement):
             "type": "Attribute",
         }
     )
-    message_ref: None | QName = field(
+    message_ref: QName | None = field(
         default=None,
         metadata={
             "name": "messageRef",

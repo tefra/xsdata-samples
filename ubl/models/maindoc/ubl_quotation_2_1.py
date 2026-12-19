@@ -42,7 +42,7 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:Quotation-2"
 
 @dataclass(frozen=True, kw_only=True)
 class QuotationType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -50,7 +50,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -58,7 +58,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -66,7 +66,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -74,7 +74,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -82,7 +82,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -90,7 +90,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -98,7 +98,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -113,7 +113,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -129,7 +129,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pricing_currency_code: None | PricingCurrencyCode = field(
+    pricing_currency_code: PricingCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "PricingCurrencyCode",
@@ -137,7 +137,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_count_numeric: None | LineCountNumeric = field(
+    line_count_numeric: LineCountNumeric | None = field(
         default=None,
         metadata={
             "name": "LineCountNumeric",
@@ -145,7 +145,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validity_period: None | ValidityPeriod = field(
+    validity_period: ValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "ValidityPeriod",
@@ -154,7 +154,7 @@ class QuotationType:
         },
     )
     request_for_quotation_document_reference: (
-        None | RequestForQuotationDocumentReference
+        RequestForQuotationDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -196,7 +196,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    buyer_customer_party: None | BuyerCustomerParty = field(
+    buyer_customer_party: BuyerCustomerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerCustomerParty",
@@ -204,7 +204,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    originator_customer_party: None | OriginatorCustomerParty = field(
+    originator_customer_party: OriginatorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "OriginatorCustomerParty",
@@ -220,7 +220,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery_terms: None | DeliveryTerms = field(
+    delivery_terms: DeliveryTerms | None = field(
         default=None,
         metadata={
             "name": "DeliveryTerms",
@@ -228,7 +228,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payment_means: None | PaymentMeans = field(
+    payment_means: PaymentMeans | None = field(
         default=None,
         metadata={
             "name": "PaymentMeans",
@@ -236,7 +236,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transaction_conditions: None | TransactionConditions = field(
+    transaction_conditions: TransactionConditions | None = field(
         default=None,
         metadata={
             "name": "TransactionConditions",
@@ -252,7 +252,7 @@ class QuotationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    destination_country: None | DestinationCountry = field(
+    destination_country: DestinationCountry | None = field(
         default=None,
         metadata={
             "name": "DestinationCountry",

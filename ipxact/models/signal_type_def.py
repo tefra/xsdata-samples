@@ -52,7 +52,7 @@ class SignalTypeDef:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -63,7 +63,7 @@ class SignalTypeDef:
     @dataclass(kw_only=True)
     class ViewRef:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

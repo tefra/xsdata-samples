@@ -13,7 +13,7 @@ class NaturalLanguagePlaceNameStructure:
             "pattern": r"[^,\[\]\{\}\?$%\^=@#;:]+",
         }
     )
-    lang: None | str = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

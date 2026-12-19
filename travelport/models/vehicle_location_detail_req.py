@@ -39,7 +39,7 @@ class VehicleLocationDetailReq(BaseReq1):
             "type": "Element",
         }
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",
@@ -47,7 +47,7 @@ class VehicleLocationDetailReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    policy_reference: None | str = field(
+    policy_reference: str | None = field(
         default=None,
         metadata={
             "name": "PolicyReference",

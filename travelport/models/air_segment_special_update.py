@@ -15,7 +15,7 @@ class AirSegmentSpecialUpdate:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    air_segment: None | AirSegment = field(
+    air_segment: AirSegment | None = field(
         default=None,
         metadata={
             "name": "AirSegment",

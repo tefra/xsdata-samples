@@ -100,7 +100,7 @@ class SecureCommunicationProps:
     class Meta:
         name = "SECURE-COMMUNICATION-PROPS"
 
-    auth_algorithm: None | String = field(
+    auth_algorithm: String | None = field(
         default=None,
         metadata={
             "name": "AUTH-ALGORITHM",
@@ -108,7 +108,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auth_data_freshness_length: None | PositiveInteger = field(
+    auth_data_freshness_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "AUTH-DATA-FRESHNESS-LENGTH",
@@ -116,7 +116,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auth_data_freshness_start_position: None | PositiveInteger = field(
+    auth_data_freshness_start_position: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "AUTH-DATA-FRESHNESS-START-POSITION",
@@ -124,7 +124,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auth_info_tx_length: None | PositiveInteger = field(
+    auth_info_tx_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "AUTH-INFO-TX-LENGTH",
@@ -132,7 +132,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    authentication_build_attempts: None | PositiveInteger = field(
+    authentication_build_attempts: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "AUTHENTICATION-BUILD-ATTEMPTS",
@@ -140,7 +140,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    authentication_retries: None | PositiveInteger = field(
+    authentication_retries: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "AUTHENTICATION-RETRIES",
@@ -148,7 +148,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_id: None | PositiveInteger = field(
+    data_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DATA-ID",
@@ -156,7 +156,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freshness_counter_sync_attempts: None | PositiveInteger = field(
+    freshness_counter_sync_attempts: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FRESHNESS-COUNTER-SYNC-ATTEMPTS",
@@ -164,7 +164,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freshness_timestamp_time_period_factor: None | PositiveInteger = field(
+    freshness_timestamp_time_period_factor: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FRESHNESS-TIMESTAMP-TIME-PERIOD-FACTOR",
@@ -172,7 +172,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freshness_value_id: None | PositiveInteger = field(
+    freshness_value_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FRESHNESS-VALUE-ID",
@@ -180,7 +180,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freshness_value_length: None | PositiveInteger = field(
+    freshness_value_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FRESHNESS-VALUE-LENGTH",
@@ -188,7 +188,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freshness_value_tx_length: None | PositiveInteger = field(
+    freshness_value_tx_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FRESHNESS-VALUE-TX-LENGTH",
@@ -196,7 +196,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    message_link_length: None | PositiveInteger = field(
+    message_link_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MESSAGE-LINK-LENGTH",
@@ -204,7 +204,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    message_link_position: None | PositiveInteger = field(
+    message_link_position: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MESSAGE-LINK-POSITION",
@@ -212,7 +212,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secondary_freshness_value_id: None | PositiveInteger = field(
+    secondary_freshness_value_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SECONDARY-FRESHNESS-VALUE-ID",
@@ -220,7 +220,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secured_area_length: None | PositiveInteger = field(
+    secured_area_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SECURED-AREA-LENGTH",
@@ -228,7 +228,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secured_area_offset: None | PositiveInteger = field(
+    secured_area_offset: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SECURED-AREA-OFFSET",
@@ -236,7 +236,7 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    use_freshness_timestamp: None | Boolean = field(
+    use_freshness_timestamp: Boolean | None = field(
         default=None,
         metadata={
             "name": "USE-FRESHNESS-TIMESTAMP",
@@ -244,14 +244,14 @@ class SecureCommunicationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

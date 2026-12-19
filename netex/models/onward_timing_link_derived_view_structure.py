@@ -19,7 +19,7 @@ class OnwardTimingLinkDerivedViewStructure(DerivedViewStructure):
         name = "OnwardTimingLink_DerivedViewStructure"
 
     timing_link_in_journey_pattern_ref: (
-        None | TimingLinkInJourneyPatternRef
+        TimingLinkInJourneyPatternRef | None
     ) = field(
         default=None,
         metadata={
@@ -28,7 +28,7 @@ class OnwardTimingLinkDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    timing_link_ref: None | TimingLinkRef = field(
+    timing_link_ref: TimingLinkRef | None = field(
         default=None,
         metadata={
             "name": "TimingLinkRef",
@@ -36,7 +36,7 @@ class OnwardTimingLinkDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_point_ref: None | TimingPointRefStructure = field(
+    to_point_ref: TimingPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ToPointRef",
@@ -44,7 +44,7 @@ class OnwardTimingLinkDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distance: None | Decimal = field(
+    distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -52,7 +52,7 @@ class OnwardTimingLinkDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    run_time: None | XmlDuration = field(
+    run_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "RunTime",

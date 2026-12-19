@@ -18,7 +18,7 @@ class TurnaroundTimeLimitTimeVersionedChildStructure(
     class Meta:
         name = "TurnaroundTimeLimitTime_VersionedChildStructure"
 
-    minimum_duration: None | XmlDuration = field(
+    minimum_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumDuration",
@@ -26,7 +26,7 @@ class TurnaroundTimeLimitTimeVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_duration: None | XmlDuration = field(
+    maximum_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumDuration",

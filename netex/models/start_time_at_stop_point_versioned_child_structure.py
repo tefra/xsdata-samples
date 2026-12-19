@@ -17,7 +17,7 @@ class StartTimeAtStopPointVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "StartTimeAtStopPoint_VersionedChildStructure"
 
-    fare_demand_factor_ref: None | FareDemandFactorRef = field(
+    fare_demand_factor_ref: FareDemandFactorRef | None = field(
         default=None,
         metadata={
             "name": "FareDemandFactorRef",
@@ -26,7 +26,7 @@ class StartTimeAtStopPointVersionedChildStructure(VersionedChildStructure):
         },
     )
     scheduled_stop_point_ref: (
-        None | FareScheduledStopPointRef | ScheduledStopPointRef
+        FareScheduledStopPointRef | ScheduledStopPointRef | None
     ) = field(
         default=None,
         metadata={
@@ -45,7 +45,7 @@ class StartTimeAtStopPointVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    start_time: None | XmlTime = field(
+    start_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "StartTime",
@@ -53,7 +53,7 @@ class StartTimeAtStopPointVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_time: None | XmlTime = field(
+    end_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EndTime",
@@ -61,7 +61,7 @@ class StartTimeAtStopPointVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_offset: None | int = field(
+    day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DayOffset",

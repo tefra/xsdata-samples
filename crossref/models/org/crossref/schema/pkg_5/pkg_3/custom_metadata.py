@@ -38,14 +38,14 @@ class CustomMetadata:
             "type": "Element",
         },
     )
-    program: None | FundrefProgram = field(
+    program: FundrefProgram | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/fundref.xsd",
         },
     )
-    program_1: None | AccessIndicatorsProgram = field(
+    program_1: AccessIndicatorsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -53,7 +53,7 @@ class CustomMetadata:
             "namespace": "http://www.crossref.org/AccessIndicators.xsd",
         },
     )
-    program_2: None | ClinicaltrialsProgram = field(
+    program_2: ClinicaltrialsProgram | None = field(
         default=None,
         metadata={
             "name": "program",

@@ -19,14 +19,14 @@ class PassiveRemark:
     class Meta:
         namespace = "http://www.travelport.com/schema/passive_v52_0"
 
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",
             "type": "Element",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

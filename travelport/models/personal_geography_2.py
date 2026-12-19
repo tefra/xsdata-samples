@@ -24,7 +24,7 @@ class PersonalGeography2:
         name = "PersonalGeography"
         namespace = "http://www.travelport.com/schema/common_v32_0"
 
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
@@ -32,7 +32,7 @@ class PersonalGeography2:
             "length": 2,
         },
     )
-    state_province_code: None | str = field(
+    state_province_code: str | None = field(
         default=None,
         metadata={
             "name": "StateProvinceCode",
@@ -40,7 +40,7 @@ class PersonalGeography2:
             "max_length": 6,
         },
     )
-    city_code: None | str = field(
+    city_code: str | None = field(
         default=None,
         metadata={
             "name": "CityCode",

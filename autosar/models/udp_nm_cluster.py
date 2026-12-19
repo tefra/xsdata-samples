@@ -179,7 +179,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | UdpNmCluster.ShortNameFragments = field(
+    short_name_fragments: UdpNmCluster.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -187,7 +187,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -195,7 +195,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -203,7 +203,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -211,7 +211,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -219,7 +219,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -227,7 +227,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | UdpNmCluster.Annotations = field(
+    annotations: UdpNmCluster.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -235,7 +235,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    communication_cluster_ref: None | UdpNmCluster.CommunicationClusterRef = (
+    communication_cluster_ref: UdpNmCluster.CommunicationClusterRef | None = (
         field(
             default=None,
             metadata={
@@ -245,7 +245,7 @@ class UdpNmCluster:
             },
         )
     )
-    nm_channel_id: None | PositiveInteger = field(
+    nm_channel_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NM-CHANNEL-ID",
@@ -253,7 +253,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_channel_sleep_master: None | Boolean = field(
+    nm_channel_sleep_master: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-CHANNEL-SLEEP-MASTER",
@@ -261,7 +261,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_nodes: None | UdpNmCluster.NmNodes = field(
+    nm_nodes: UdpNmCluster.NmNodes | None = field(
         default=None,
         metadata={
             "name": "NM-NODES",
@@ -269,7 +269,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_node_detection_enabled: None | Boolean = field(
+    nm_node_detection_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-NODE-DETECTION-ENABLED",
@@ -277,7 +277,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_node_id_enabled: None | Boolean = field(
+    nm_node_id_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-NODE-ID-ENABLED",
@@ -285,7 +285,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_pnc_participation: None | Boolean = field(
+    nm_pnc_participation: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-PNC-PARTICIPATION",
@@ -293,7 +293,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_repeat_msg_ind_enabled: None | Boolean = field(
+    nm_repeat_msg_ind_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-REPEAT-MSG-IND-ENABLED",
@@ -301,7 +301,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_synchronizing_network: None | Boolean = field(
+    nm_synchronizing_network: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-SYNCHRONIZING-NETWORK",
@@ -309,7 +309,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -317,7 +317,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_configuration: None | UdpNmNetworkConfiguration = field(
+    network_configuration: UdpNmNetworkConfiguration | None = field(
         default=None,
         metadata={
             "name": "NETWORK-CONFIGURATION",
@@ -325,7 +325,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_cbv_position: None | Integer = field(
+    nm_cbv_position: Integer | None = field(
         default=None,
         metadata={
             "name": "NM-CBV-POSITION",
@@ -333,7 +333,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_channel_active: None | Boolean = field(
+    nm_channel_active: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-CHANNEL-ACTIVE",
@@ -341,7 +341,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_immediate_nm_cycle_time: None | TimeValue = field(
+    nm_immediate_nm_cycle_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-IMMEDIATE-NM-CYCLE-TIME",
@@ -349,7 +349,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_immediate_nm_transmissions: None | PositiveInteger = field(
+    nm_immediate_nm_transmissions: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NM-IMMEDIATE-NM-TRANSMISSIONS",
@@ -357,7 +357,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_message_timeout_time: None | TimeValue = field(
+    nm_message_timeout_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-MESSAGE-TIMEOUT-TIME",
@@ -365,7 +365,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_msg_cycle_time: None | TimeValue = field(
+    nm_msg_cycle_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-MSG-CYCLE-TIME",
@@ -373,7 +373,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_network_timeout: None | TimeValue = field(
+    nm_network_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-NETWORK-TIMEOUT",
@@ -381,7 +381,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_nid_position: None | Integer = field(
+    nm_nid_position: Integer | None = field(
         default=None,
         metadata={
             "name": "NM-NID-POSITION",
@@ -389,7 +389,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_remote_sleep_indication_time: None | TimeValue = field(
+    nm_remote_sleep_indication_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-REMOTE-SLEEP-INDICATION-TIME",
@@ -397,7 +397,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_repeat_message_time: None | TimeValue = field(
+    nm_repeat_message_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-REPEAT-MESSAGE-TIME",
@@ -405,7 +405,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_user_data_length: None | Integer = field(
+    nm_user_data_length: Integer | None = field(
         default=None,
         metadata={
             "name": "NM-USER-DATA-LENGTH",
@@ -413,7 +413,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_user_data_offset: None | PositiveInteger = field(
+    nm_user_data_offset: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NM-USER-DATA-OFFSET",
@@ -421,7 +421,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_wait_bus_sleep_time: None | TimeValue = field(
+    nm_wait_bus_sleep_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-WAIT-BUS-SLEEP-TIME",
@@ -429,7 +429,7 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vlan_ref: None | UdpNmCluster.VlanRef = field(
+    vlan_ref: UdpNmCluster.VlanRef | None = field(
         default=None,
         metadata={
             "name": "VLAN-REF",
@@ -437,14 +437,14 @@ class UdpNmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -452,7 +452,7 @@ class UdpNmCluster:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

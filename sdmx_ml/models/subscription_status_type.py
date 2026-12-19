@@ -24,7 +24,7 @@ class SubscriptionStatusType:
         information.
     """
 
-    subscription_urn: None | str = field(
+    subscription_urn: str | None = field(
         default=None,
         metadata={
             "name": "SubscriptionURN",
@@ -32,7 +32,7 @@ class SubscriptionStatusType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
         },
     )
-    subscriber_assigned_id: None | str = field(
+    subscriber_assigned_id: str | None = field(
         default=None,
         metadata={
             "name": "SubscriberAssignedID",

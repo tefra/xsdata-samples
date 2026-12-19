@@ -191,7 +191,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswCalledEntity.ShortNameFragments = field(
+    short_name_fragments: BswCalledEntity.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -199,7 +199,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -207,7 +207,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -215,7 +215,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -223,7 +223,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -231,7 +231,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -239,7 +239,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BswCalledEntity.Annotations = field(
+    annotations: BswCalledEntity.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -247,7 +247,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    activation_reasons: None | BswCalledEntity.ActivationReasons = field(
+    activation_reasons: BswCalledEntity.ActivationReasons | None = field(
         default=None,
         metadata={
             "name": "ACTIVATION-REASONS",
@@ -256,7 +256,7 @@ class BswCalledEntity:
         },
     )
     can_enter_exclusive_area_refs: (
-        None | BswCalledEntity.CanEnterExclusiveAreaRefs
+        BswCalledEntity.CanEnterExclusiveAreaRefs | None
     ) = field(
         default=None,
         metadata={
@@ -266,7 +266,7 @@ class BswCalledEntity:
         },
     )
     exclusive_area_nesting_order_refs: (
-        None | BswCalledEntity.ExclusiveAreaNestingOrderRefs
+        BswCalledEntity.ExclusiveAreaNestingOrderRefs | None
     ) = field(
         default=None,
         metadata={
@@ -275,7 +275,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_start_interval: None | TimeValue = field(
+    minimum_start_interval: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-START-INTERVAL",
@@ -283,7 +283,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reentrancy_level: None | ReentrancyLevelEnum = field(
+    reentrancy_level: ReentrancyLevelEnum | None = field(
         default=None,
         metadata={
             "name": "REENTRANCY-LEVEL",
@@ -292,7 +292,7 @@ class BswCalledEntity:
         },
     )
     runs_inside_exclusive_area_refs: (
-        None | BswCalledEntity.RunsInsideExclusiveAreaRefs
+        BswCalledEntity.RunsInsideExclusiveAreaRefs | None
     ) = field(
         default=None,
         metadata={
@@ -301,7 +301,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_addr_method_ref: None | BswCalledEntity.SwAddrMethodRef = field(
+    sw_addr_method_ref: BswCalledEntity.SwAddrMethodRef | None = field(
         default=None,
         metadata={
             "name": "SW-ADDR-METHOD-REF",
@@ -309,7 +309,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    accessed_mode_groups: None | BswCalledEntity.AccessedModeGroups = field(
+    accessed_mode_groups: BswCalledEntity.AccessedModeGroups | None = field(
         default=None,
         metadata={
             "name": "ACCESSED-MODE-GROUPS",
@@ -317,7 +317,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    activation_points: None | BswCalledEntity.ActivationPoints = field(
+    activation_points: BswCalledEntity.ActivationPoints | None = field(
         default=None,
         metadata={
             "name": "ACTIVATION-POINTS",
@@ -325,7 +325,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    call_points: None | BswCalledEntity.CallPoints = field(
+    call_points: BswCalledEntity.CallPoints | None = field(
         default=None,
         metadata={
             "name": "CALL-POINTS",
@@ -333,7 +333,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    called_entrys: None | BswCalledEntity.CalledEntrys = field(
+    called_entrys: BswCalledEntity.CalledEntrys | None = field(
         default=None,
         metadata={
             "name": "CALLED-ENTRYS",
@@ -341,7 +341,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_receive_points: None | BswCalledEntity.DataReceivePoints = field(
+    data_receive_points: BswCalledEntity.DataReceivePoints | None = field(
         default=None,
         metadata={
             "name": "DATA-RECEIVE-POINTS",
@@ -349,7 +349,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_send_points: None | BswCalledEntity.DataSendPoints = field(
+    data_send_points: BswCalledEntity.DataSendPoints | None = field(
         default=None,
         metadata={
             "name": "DATA-SEND-POINTS",
@@ -357,7 +357,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    implemented_entry_ref: None | BswCalledEntity.ImplementedEntryRef = field(
+    implemented_entry_ref: BswCalledEntity.ImplementedEntryRef | None = field(
         default=None,
         metadata={
             "name": "IMPLEMENTED-ENTRY-REF",
@@ -365,7 +365,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    issued_triggers: None | BswCalledEntity.IssuedTriggers = field(
+    issued_triggers: BswCalledEntity.IssuedTriggers | None = field(
         default=None,
         metadata={
             "name": "ISSUED-TRIGGERS",
@@ -373,7 +373,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    managed_mode_groups: None | BswCalledEntity.ManagedModeGroups = field(
+    managed_mode_groups: BswCalledEntity.ManagedModeGroups | None = field(
         default=None,
         metadata={
             "name": "MANAGED-MODE-GROUPS",
@@ -382,7 +382,7 @@ class BswCalledEntity:
         },
     )
     scheduler_name_prefix_ref: (
-        None | BswCalledEntity.SchedulerNamePrefixRef
+        BswCalledEntity.SchedulerNamePrefixRef | None
     ) = field(
         default=None,
         metadata={
@@ -391,7 +391,7 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -399,14 +399,14 @@ class BswCalledEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -414,7 +414,7 @@ class BswCalledEntity:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -26,7 +26,7 @@ class Apiprovider5:
         name = "APIProvider"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    transaction_type: None | TransactionType5 = field(
+    transaction_type: TransactionType5 | None = field(
         default=None,
         metadata={
             "name": "TransactionType",
@@ -51,7 +51,7 @@ class Apiprovider5:
             "max_length": 5,
         }
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -60,7 +60,7 @@ class Apiprovider5:
             "max_length": 5,
         },
     )
-    iatacode: None | str = field(
+    iatacode: str | None = field(
         default=None,
         metadata={
             "name": "IATACode",
@@ -78,7 +78,7 @@ class Apiprovider5:
             The PseudoCityCode used to connect to the host.
         """
 
-        pseudo_city_code: None | str = field(
+        pseudo_city_code: str | None = field(
             default=None,
             metadata={
                 "name": "PseudoCityCode",

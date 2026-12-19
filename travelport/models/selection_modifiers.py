@@ -49,7 +49,7 @@ class SelectionModifiers:
             "max_occurs": 999,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -57,7 +57,7 @@ class SelectionModifiers:
             "length": 2,
         },
     )
-    rfic: None | str = field(
+    rfic: str | None = field(
         default=None,
         metadata={
             "name": "RFIC",

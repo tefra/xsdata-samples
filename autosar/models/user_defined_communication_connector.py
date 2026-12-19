@@ -122,7 +122,7 @@ class UserDefinedCommunicationConnector:
         }
     )
     short_name_fragments: (
-        None | UserDefinedCommunicationConnector.ShortNameFragments
+        UserDefinedCommunicationConnector.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -131,7 +131,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -139,7 +139,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -147,7 +147,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -155,7 +155,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -163,7 +163,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -171,7 +171,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | UserDefinedCommunicationConnector.Annotations = field(
+    annotations: UserDefinedCommunicationConnector.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -180,7 +180,7 @@ class UserDefinedCommunicationConnector:
         },
     )
     comm_controller_ref: (
-        None | UserDefinedCommunicationConnector.CommControllerRef
+        UserDefinedCommunicationConnector.CommControllerRef | None
     ) = field(
         default=None,
         metadata={
@@ -189,7 +189,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    create_ecu_wakeup_source: None | Boolean = field(
+    create_ecu_wakeup_source: Boolean | None = field(
         default=None,
         metadata={
             "name": "CREATE-ECU-WAKEUP-SOURCE",
@@ -197,7 +197,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dynamic_pnc_to_channel_mapping_enabled: None | Boolean = field(
+    dynamic_pnc_to_channel_mapping_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "DYNAMIC-PNC-TO-CHANNEL-MAPPING-ENABLED",
@@ -206,7 +206,7 @@ class UserDefinedCommunicationConnector:
         },
     )
     ecu_comm_port_instances: (
-        None | UserDefinedCommunicationConnector.EcuCommPortInstances
+        UserDefinedCommunicationConnector.EcuCommPortInstances | None
     ) = field(
         default=None,
         metadata={
@@ -215,7 +215,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_gateway_type: None | PncGatewayTypeEnum = field(
+    pnc_gateway_type: PncGatewayTypeEnum | None = field(
         default=None,
         metadata={
             "name": "PNC-GATEWAY-TYPE",
@@ -223,7 +223,7 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -231,14 +231,14 @@ class UserDefinedCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -246,7 +246,7 @@ class UserDefinedCommunicationConnector:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

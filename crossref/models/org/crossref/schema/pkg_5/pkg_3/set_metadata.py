@@ -46,37 +46,37 @@ class SetMetadata:
             "max_occurs": 6,
         },
     )
-    noisbn: None | Noisbn = field(
+    noisbn: Noisbn | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    part_number: None | PartNumber = field(
+    part_number: PartNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    publisher_item: None | PublisherItem = field(
+    publisher_item: PublisherItem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",

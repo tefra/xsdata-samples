@@ -121,7 +121,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | FlexrayTpConfig.ShortNameFragments = field(
+    short_name_fragments: FlexrayTpConfig.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -129,7 +129,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -137,7 +137,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -145,7 +145,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -153,7 +153,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -161,7 +161,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -169,7 +169,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | FlexrayTpConfig.Annotations = field(
+    annotations: FlexrayTpConfig.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -177,7 +177,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -186,7 +186,7 @@ class FlexrayTpConfig:
         },
     )
     communication_cluster_ref: (
-        None | FlexrayTpConfig.CommunicationClusterRef
+        FlexrayTpConfig.CommunicationClusterRef | None
     ) = field(
         default=None,
         metadata={
@@ -195,7 +195,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_pools: None | FlexrayTpConfig.PduPools = field(
+    pdu_pools: FlexrayTpConfig.PduPools | None = field(
         default=None,
         metadata={
             "name": "PDU-POOLS",
@@ -203,7 +203,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_addresss: None | FlexrayTpConfig.TpAddresss = field(
+    tp_addresss: FlexrayTpConfig.TpAddresss | None = field(
         default=None,
         metadata={
             "name": "TP-ADDRESSS",
@@ -211,7 +211,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_connections: None | FlexrayTpConfig.TpConnections = field(
+    tp_connections: FlexrayTpConfig.TpConnections | None = field(
         default=None,
         metadata={
             "name": "TP-CONNECTIONS",
@@ -219,7 +219,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_connection_controls: None | FlexrayTpConfig.TpConnectionControls = (
+    tp_connection_controls: FlexrayTpConfig.TpConnectionControls | None = (
         field(
             default=None,
             metadata={
@@ -229,7 +229,7 @@ class FlexrayTpConfig:
             },
         )
     )
-    tp_ecus: None | FlexrayTpConfig.TpEcus = field(
+    tp_ecus: FlexrayTpConfig.TpEcus | None = field(
         default=None,
         metadata={
             "name": "TP-ECUS",
@@ -237,7 +237,7 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_nodes: None | FlexrayTpConfig.TpNodes = field(
+    tp_nodes: FlexrayTpConfig.TpNodes | None = field(
         default=None,
         metadata={
             "name": "TP-NODES",
@@ -245,14 +245,14 @@ class FlexrayTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -260,7 +260,7 @@ class FlexrayTpConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

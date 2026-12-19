@@ -32,7 +32,7 @@ class ConferenceDate:
             "max_length": 100,
         }
     )
-    start_day: None | int = field(
+    start_day: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -41,7 +41,7 @@ class ConferenceDate:
             "total_digits": 2,
         },
     )
-    start_month: None | int = field(
+    start_month: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -50,7 +50,7 @@ class ConferenceDate:
             "total_digits": 2,
         },
     )
-    start_year: None | int = field(
+    start_year: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -59,7 +59,7 @@ class ConferenceDate:
             "total_digits": 4,
         },
     )
-    end_day: None | int = field(
+    end_day: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -68,7 +68,7 @@ class ConferenceDate:
             "total_digits": 2,
         },
     )
-    end_month: None | int = field(
+    end_month: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -77,7 +77,7 @@ class ConferenceDate:
             "total_digits": 2,
         },
     )
-    end_year: None | int = field(
+    end_year: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

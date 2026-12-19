@@ -25,7 +25,7 @@ class UniversalRecordCancelServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        universal_record_cancel_rsp: None | UniversalRecordCancelRsp = field(
+        universal_record_cancel_rsp: UniversalRecordCancelRsp | None = field(
             default=None,
             metadata={
                 "name": "UniversalRecordCancelRsp",
@@ -34,7 +34,7 @@ class UniversalRecordCancelServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | UniversalRecordCancelServicePortTypeServiceOutput.Body.Fault
+            UniversalRecordCancelServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class UniversalRecordCancelServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class UniversalRecordCancelServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | UniversalRecordCancelServicePortTypeServiceOutput.Body.Fault.Detail
+                UniversalRecordCancelServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class UniversalRecordCancelServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

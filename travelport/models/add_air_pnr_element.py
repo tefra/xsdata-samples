@@ -89,7 +89,7 @@ class AddAirPnrElement:
             "max_occurs": 99,
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

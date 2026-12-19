@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FixedStartWindowStructure:
-    maximum_services_before: None | int = field(
+    maximum_services_before: int | None = field(
         default=None,
         metadata={
             "name": "MaximumServicesBefore",
@@ -17,7 +17,7 @@ class FixedStartWindowStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_period_before: None | XmlDuration = field(
+    flexible_period_before: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "FlexiblePeriodBefore",
@@ -25,7 +25,7 @@ class FixedStartWindowStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_services_after: None | int = field(
+    maximum_services_after: int | None = field(
         default=None,
         metadata={
             "name": "MaximumServicesAfter",
@@ -33,7 +33,7 @@ class FixedStartWindowStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_period_after: None | XmlDuration = field(
+    flexible_period_after: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "FlexiblePeriodAfter",

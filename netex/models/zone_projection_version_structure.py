@@ -22,7 +22,7 @@ class ZoneProjectionVersionStructure(ProjectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    project_to_zone_ref: None | ZoneRefStructure = field(
+    project_to_zone_ref: ZoneRefStructure | None = field(
         default=None,
         metadata={
             "name": "ProjectToZoneRef",
@@ -30,7 +30,7 @@ class ZoneProjectionVersionStructure(ProjectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    project_to_point_ref: None | PointRefStructure = field(
+    project_to_point_ref: PointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ProjectToPointRef",
@@ -38,7 +38,7 @@ class ZoneProjectionVersionStructure(ProjectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    points: None | PointRefsRelStructure = field(
+    points: PointRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -13,7 +13,7 @@ class PageFacetType(TextFacetType):
     class Meta:
         name = "pageFacetType"
 
-    filter: None | PagesSearchType = field(
+    filter: PagesSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",

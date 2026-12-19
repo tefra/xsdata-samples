@@ -38,14 +38,14 @@ class Equipment:
             "type": "Attribute",
         }
     )
-    quantity: None | int = field(
+    quantity: int | None = field(
         default=None,
         metadata={
             "name": "Quantity",
             "type": "Attribute",
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",

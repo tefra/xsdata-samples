@@ -66,7 +66,7 @@ class AgentAction1:
             "type": "Attribute",
         }
     )
-    agent_sine: None | str = field(
+    agent_sine: str | None = field(
         default=None,
         metadata={
             "name": "AgentSine",
@@ -79,7 +79,7 @@ class AgentAction1:
             "type": "Attribute",
         }
     )
-    agent_override: None | str = field(
+    agent_override: str | None = field(
         default=None,
         metadata={
             "name": "AgentOverride",

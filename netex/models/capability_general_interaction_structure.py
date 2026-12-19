@@ -53,7 +53,7 @@ class CapabilityGeneralInteractionStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    visit_numberis_order: None | bool = field(
+    visit_numberis_order: bool | None = field(
         default=None,
         metadata={
             "name": "VisitNumberisOrder",

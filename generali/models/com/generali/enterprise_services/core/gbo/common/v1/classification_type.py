@@ -31,7 +31,7 @@ class ClassificationType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    description: None | TextType = field(
+    description: TextType | None = field(
         default=None,
         metadata={
             "name": "Description",

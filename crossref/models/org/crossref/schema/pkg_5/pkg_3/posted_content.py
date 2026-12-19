@@ -58,13 +58,13 @@ class PostedContent:
         name = "posted_content"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    group_title: None | GroupTitle = field(
+    group_title: GroupTitle | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -80,7 +80,7 @@ class PostedContent:
             "type": "Element",
         }
     )
-    acceptance_date: None | AcceptanceDate = field(
+    acceptance_date: AcceptanceDate | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -107,14 +107,14 @@ class PostedContent:
             "namespace": "http://www.ncbi.nlm.nih.gov/JATS1",
         },
     )
-    program: None | FundrefProgram = field(
+    program: FundrefProgram | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/fundref.xsd",
         },
     )
-    program_1: None | AccessIndicatorsProgram = field(
+    program_1: AccessIndicatorsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -122,7 +122,7 @@ class PostedContent:
             "namespace": "http://www.crossref.org/AccessIndicators.xsd",
         },
     )
-    program_2: None | RelationsProgram = field(
+    program_2: RelationsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -130,7 +130,7 @@ class PostedContent:
             "namespace": "http://www.crossref.org/relations.xsd",
         },
     )
-    scn_policies: None | ScnPolicies = field(
+    scn_policies: ScnPolicies | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -141,7 +141,7 @@ class PostedContent:
             "type": "Element",
         }
     )
-    citation_list: None | CitationList = field(
+    citation_list: CitationList | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -154,7 +154,7 @@ class PostedContent:
             "type": "Attribute",
         },
     )
-    language: None | PostedContentLanguage = field(
+    language: PostedContentLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

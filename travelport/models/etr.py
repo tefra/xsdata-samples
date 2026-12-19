@@ -112,14 +112,14 @@ class Etr:
         name = "ETR"
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    air_reservation_locator_code: None | AirReservationLocatorCode = field(
+    air_reservation_locator_code: AirReservationLocatorCode | None = field(
         default=None,
         metadata={
             "name": "AirReservationLocatorCode",
             "type": "Element",
         },
     )
-    agency_info: None | AgencyInfo1 = field(
+    agency_info: AgencyInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyInfo",
@@ -194,14 +194,14 @@ class Etr:
             "max_occurs": 999,
         },
     )
-    air_pricing_info: None | AirPricingInfo = field(
+    air_pricing_info: AirPricingInfo | None = field(
         default=None,
         metadata={
             "name": "AirPricingInfo",
             "type": "Element",
         },
     )
-    audit_data: None | AuditData = field(
+    audit_data: AuditData | None = field(
         default=None,
         metadata={
             "name": "AuditData",
@@ -217,112 +217,112 @@ class Etr:
             "max_occurs": 999,
         },
     )
-    waiver_code: None | WaiverCode = field(
+    waiver_code: WaiverCode | None = field(
         default=None,
         metadata={
             "name": "WaiverCode",
             "type": "Element",
         },
     )
-    baggage_allowances: None | BaggageAllowances = field(
+    baggage_allowances: BaggageAllowances | None = field(
         default=None,
         metadata={
             "name": "BaggageAllowances",
             "type": "Element",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    total_price: None | str = field(
+    total_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalPrice",
             "type": "Attribute",
         },
     )
-    base_price: None | str = field(
+    base_price: str | None = field(
         default=None,
         metadata={
             "name": "BasePrice",
             "type": "Attribute",
         },
     )
-    approximate_total_price: None | str = field(
+    approximate_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotalPrice",
             "type": "Attribute",
         },
     )
-    approximate_base_price: None | str = field(
+    approximate_base_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBasePrice",
             "type": "Attribute",
         },
     )
-    equivalent_base_price: None | str = field(
+    equivalent_base_price: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentBasePrice",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    fees: None | str = field(
+    fees: str | None = field(
         default=None,
         metadata={
             "name": "Fees",
             "type": "Attribute",
         },
     )
-    services: None | str = field(
+    services: str | None = field(
         default=None,
         metadata={
             "name": "Services",
             "type": "Attribute",
         },
     )
-    approximate_taxes: None | str = field(
+    approximate_taxes: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTaxes",
             "type": "Attribute",
         },
     )
-    approximate_fees: None | str = field(
+    approximate_fees: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateFees",
             "type": "Attribute",
         },
     )
-    refundable: None | bool = field(
+    refundable: bool | None = field(
         default=None,
         metadata={
             "name": "Refundable",
             "type": "Attribute",
         },
     )
-    exchangeable: None | bool = field(
+    exchangeable: bool | None = field(
         default=None,
         metadata={
             "name": "Exchangeable",
             "type": "Attribute",
         },
     )
-    tour_code: None | str = field(
+    tour_code: str | None = field(
         default=None,
         metadata={
             "name": "TourCode",
@@ -336,14 +336,14 @@ class Etr:
             "type": "Attribute",
         }
     )
-    bulk_ticket: None | bool = field(
+    bulk_ticket: bool | None = field(
         default=None,
         metadata={
             "name": "BulkTicket",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -352,7 +352,7 @@ class Etr:
             "max_length": 5,
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
@@ -360,7 +360,7 @@ class Etr:
             "max_length": 15,
         },
     )
-    iatanumber: None | str = field(
+    iatanumber: str | None = field(
         default=None,
         metadata={
             "name": "IATANumber",
@@ -368,7 +368,7 @@ class Etr:
             "max_length": 8,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -377,7 +377,7 @@ class Etr:
             "max_length": 10,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
@@ -385,7 +385,7 @@ class Etr:
             "length": 2,
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",
@@ -393,14 +393,14 @@ class Etr:
             "length": 2,
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

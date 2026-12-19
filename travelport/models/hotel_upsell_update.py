@@ -17,14 +17,14 @@ class HotelUpsellUpdate:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    hotel_upsell_qualify: None | HotelUpsellQualify = field(
+    hotel_upsell_qualify: HotelUpsellQualify | None = field(
         default=None,
         metadata={
             "name": "HotelUpsellQualify",
             "type": "Element",
         },
     )
-    hotel_upsell_offer: None | HotelUpsellOffer = field(
+    hotel_upsell_offer: HotelUpsellOffer | None = field(
         default=None,
         metadata={
             "name": "HotelUpsellOffer",

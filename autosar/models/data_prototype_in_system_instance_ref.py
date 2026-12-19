@@ -44,7 +44,7 @@ class DataPrototypeInSystemInstanceRef:
         name = "DATA-PROTOTYPE-IN-SYSTEM-INSTANCE-REF"
 
     context_root_composition_ref: (
-        None | DataPrototypeInSystemInstanceRef.ContextRootCompositionRef
+        DataPrototypeInSystemInstanceRef.ContextRootCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -64,7 +64,7 @@ class DataPrototypeInSystemInstanceRef:
         },
     )
     context_port_ref: (
-        None | DataPrototypeInSystemInstanceRef.ContextPortRef
+        DataPrototypeInSystemInstanceRef.ContextPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -84,7 +84,7 @@ class DataPrototypeInSystemInstanceRef:
         },
     )
     target_data_prototype_ref: (
-        None | DataPrototypeInSystemInstanceRef.TargetDataPrototypeRef
+        DataPrototypeInSystemInstanceRef.TargetDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -93,14 +93,14 @@ class DataPrototypeInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

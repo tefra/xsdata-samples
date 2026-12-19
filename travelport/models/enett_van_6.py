@@ -40,7 +40,7 @@ class EnettVan6:
         name = "EnettVan"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    min_percentage: None | int = field(
+    min_percentage: int | None = field(
         default=None,
         metadata={
             "name": "MinPercentage",
@@ -49,7 +49,7 @@ class EnettVan6:
             "max_inclusive": 100,
         },
     )
-    max_percentage: None | int = field(
+    max_percentage: int | None = field(
         default=None,
         metadata={
             "name": "MaxPercentage",
@@ -58,7 +58,7 @@ class EnettVan6:
             "max_inclusive": 100,
         },
     )
-    expiry_days: None | XmlDuration = field(
+    expiry_days: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ExpiryDays",

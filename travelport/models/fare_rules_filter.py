@@ -41,49 +41,49 @@ class FareRulesFilter:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    refundability: None | FareRulesFilter.Refundability = field(
+    refundability: FareRulesFilter.Refundability | None = field(
         default=None,
         metadata={
             "name": "Refundability",
             "type": "Element",
         },
     )
-    latest_ticketing_time: None | XmlDateTime = field(
+    latest_ticketing_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "LatestTicketingTime",
             "type": "Element",
         },
     )
-    chg: None | Chgtype = field(
+    chg: Chgtype | None = field(
         default=None,
         metadata={
             "name": "CHG",
             "type": "Element",
         },
     )
-    min: None | Mintype = field(
+    min: Mintype | None = field(
         default=None,
         metadata={
             "name": "MIN",
             "type": "Element",
         },
     )
-    max: None | Maxtype = field(
+    max: Maxtype | None = field(
         default=None,
         metadata={
             "name": "MAX",
             "type": "Element",
         },
     )
-    adv: None | Advtype = field(
+    adv: Advtype | None = field(
         default=None,
         metadata={
             "name": "ADV",
             "type": "Element",
         },
     )
-    oth: None | Othtype = field(
+    oth: Othtype | None = field(
         default=None,
         metadata={
             "name": "OTH",

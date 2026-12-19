@@ -25,7 +25,7 @@ class VehicleStoppingPlaceVersionStructure(StopPlaceSpaceVersionStructure):
         name = "VehicleStoppingPlace_VersionStructure"
 
     infrastructure_link_ref: (
-        None | WireLinkRef | RoadLinkRef | RailwayLinkRef
+        WireLinkRef | RoadLinkRef | RailwayLinkRef | None
     ) = field(
         default=None,
         metadata={
@@ -50,7 +50,7 @@ class VehicleStoppingPlaceVersionStructure(StopPlaceSpaceVersionStructure):
         },
     )
     infrastructure_point_ref: (
-        None | WirePointRef | RoadPointRef | RailwayPointRef
+        WirePointRef | RoadPointRef | RailwayPointRef | None
     ) = field(
         default=None,
         metadata={
@@ -74,7 +74,7 @@ class VehicleStoppingPlaceVersionStructure(StopPlaceSpaceVersionStructure):
             ),
         },
     )
-    vehicle_stopping_positions: None | VehicleStoppingPositionsRelStructure = (
+    vehicle_stopping_positions: VehicleStoppingPositionsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -84,7 +84,7 @@ class VehicleStoppingPlaceVersionStructure(StopPlaceSpaceVersionStructure):
             },
         )
     )
-    quay_alignments: None | VehicleQuayAlignmentsRelStructure = field(
+    quay_alignments: VehicleQuayAlignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "quayAlignments",

@@ -30,7 +30,7 @@ class DisturbanceActivity(Activity):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    disturbance_activity_extension: None | ExtensionType = field(
+    disturbance_activity_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "disturbanceActivityExtension",

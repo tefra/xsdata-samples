@@ -11,14 +11,14 @@ __NAMESPACE__ = (
 @dataclass(frozen=True, kw_only=True)
 class AmountType:
     value: Decimal = field()
-    currency_id: None | str = field(
+    currency_id: str | None = field(
         default=None,
         metadata={
             "name": "currencyID",
             "type": "Attribute",
         },
     )
-    currency_code_list_version_id: None | str = field(
+    currency_code_list_version_id: str | None = field(
         default=None,
         metadata={
             "name": "currencyCodeListVersionID",
@@ -34,40 +34,40 @@ class BinaryObjectType:
             "format": "base64",
         }
     )
-    format: None | str = field(
+    format: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mime_code: None | str = field(
+    mime_code: str | None = field(
         default=None,
         metadata={
             "name": "mimeCode",
             "type": "Attribute",
         },
     )
-    encoding_code: None | str = field(
+    encoding_code: str | None = field(
         default=None,
         metadata={
             "name": "encodingCode",
             "type": "Attribute",
         },
     )
-    character_set_code: None | str = field(
+    character_set_code: str | None = field(
         default=None,
         metadata={
             "name": "characterSetCode",
             "type": "Attribute",
         },
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    filename: None | str = field(
+    filename: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -78,62 +78,62 @@ class BinaryObjectType:
 @dataclass(frozen=True, kw_only=True)
 class CodeType:
     value: str = field()
-    list_id: None | str = field(
+    list_id: str | None = field(
         default=None,
         metadata={
             "name": "listID",
             "type": "Attribute",
         },
     )
-    list_agency_id: None | str = field(
+    list_agency_id: str | None = field(
         default=None,
         metadata={
             "name": "listAgencyID",
             "type": "Attribute",
         },
     )
-    list_agency_name: None | str = field(
+    list_agency_name: str | None = field(
         default=None,
         metadata={
             "name": "listAgencyName",
             "type": "Attribute",
         },
     )
-    list_name: None | str = field(
+    list_name: str | None = field(
         default=None,
         metadata={
             "name": "listName",
             "type": "Attribute",
         },
     )
-    list_version_id: None | str = field(
+    list_version_id: str | None = field(
         default=None,
         metadata={
             "name": "listVersionID",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    language_id: None | str = field(
+    language_id: str | None = field(
         default=None,
         metadata={
             "name": "languageID",
             "type": "Attribute",
         },
     )
-    list_uri: None | str = field(
+    list_uri: str | None = field(
         default=None,
         metadata={
             "name": "listURI",
             "type": "Attribute",
         },
     )
-    list_scheme_uri: None | str = field(
+    list_scheme_uri: str | None = field(
         default=None,
         metadata={
             "name": "listSchemeURI",
@@ -145,7 +145,7 @@ class CodeType:
 @dataclass(frozen=True, kw_only=True)
 class DateTimeType:
     value: str = field()
-    format: None | str = field(
+    format: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -156,49 +156,49 @@ class DateTimeType:
 @dataclass(frozen=True, kw_only=True)
 class IdentifierType:
     value: str = field()
-    scheme_id: None | str = field(
+    scheme_id: str | None = field(
         default=None,
         metadata={
             "name": "schemeID",
             "type": "Attribute",
         },
     )
-    scheme_name: None | str = field(
+    scheme_name: str | None = field(
         default=None,
         metadata={
             "name": "schemeName",
             "type": "Attribute",
         },
     )
-    scheme_agency_id: None | str = field(
+    scheme_agency_id: str | None = field(
         default=None,
         metadata={
             "name": "schemeAgencyID",
             "type": "Attribute",
         },
     )
-    scheme_agency_name: None | str = field(
+    scheme_agency_name: str | None = field(
         default=None,
         metadata={
             "name": "schemeAgencyName",
             "type": "Attribute",
         },
     )
-    scheme_version_id: None | str = field(
+    scheme_version_id: str | None = field(
         default=None,
         metadata={
             "name": "schemeVersionID",
             "type": "Attribute",
         },
     )
-    scheme_data_uri: None | str = field(
+    scheme_data_uri: str | None = field(
         default=None,
         metadata={
             "name": "schemeDataURI",
             "type": "Attribute",
         },
     )
-    scheme_uri: None | str = field(
+    scheme_uri: str | None = field(
         default=None,
         metadata={
             "name": "schemeURI",
@@ -210,7 +210,7 @@ class IdentifierType:
 @dataclass(frozen=True, kw_only=True)
 class IndicatorType:
     value: str = field()
-    format: None | str = field(
+    format: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -221,14 +221,14 @@ class IndicatorType:
 @dataclass(frozen=True, kw_only=True)
 class MeasureType:
     value: Decimal = field()
-    unit_code: None | str = field(
+    unit_code: str | None = field(
         default=None,
         metadata={
             "name": "unitCode",
             "type": "Attribute",
         },
     )
-    unit_code_list_version_id: None | str = field(
+    unit_code_list_version_id: str | None = field(
         default=None,
         metadata={
             "name": "unitCodeListVersionID",
@@ -240,7 +240,7 @@ class MeasureType:
 @dataclass(frozen=True, kw_only=True)
 class NumericType:
     value: Decimal = field()
-    format: None | str = field(
+    format: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -251,28 +251,28 @@ class NumericType:
 @dataclass(frozen=True, kw_only=True)
 class QuantityType:
     value: Decimal = field()
-    unit_code: None | str = field(
+    unit_code: str | None = field(
         default=None,
         metadata={
             "name": "unitCode",
             "type": "Attribute",
         },
     )
-    unit_code_list_id: None | str = field(
+    unit_code_list_id: str | None = field(
         default=None,
         metadata={
             "name": "unitCodeListID",
             "type": "Attribute",
         },
     )
-    unit_code_list_agency_id: None | str = field(
+    unit_code_list_agency_id: str | None = field(
         default=None,
         metadata={
             "name": "unitCodeListAgencyID",
             "type": "Attribute",
         },
     )
-    unit_code_list_agency_name: None | str = field(
+    unit_code_list_agency_name: str | None = field(
         default=None,
         metadata={
             "name": "unitCodeListAgencyName",
@@ -284,14 +284,14 @@ class QuantityType:
 @dataclass(frozen=True, kw_only=True)
 class TextType:
     value: str = field()
-    language_id: None | str = field(
+    language_id: str | None = field(
         default=None,
         metadata={
             "name": "languageID",
             "type": "Attribute",
         },
     )
-    language_locale_id: None | str = field(
+    language_locale_id: str | None = field(
         default=None,
         metadata={
             "name": "languageLocaleID",

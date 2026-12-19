@@ -25,7 +25,7 @@ class DetailedBillingInformation:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    form_of_payment_ref: None | FormOfPaymentRef1 = field(
+    form_of_payment_ref: FormOfPaymentRef1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",

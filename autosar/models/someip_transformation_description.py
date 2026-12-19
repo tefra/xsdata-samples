@@ -60,7 +60,7 @@ class SomeipTransformationDescription:
     class Meta:
         name = "SOMEIP-TRANSFORMATION-DESCRIPTION"
 
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -68,7 +68,7 @@ class SomeipTransformationDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -76,7 +76,7 @@ class SomeipTransformationDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -84,7 +84,7 @@ class SomeipTransformationDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -92,7 +92,7 @@ class SomeipTransformationDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -100,7 +100,7 @@ class SomeipTransformationDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alignment: None | PositiveInteger = field(
+    alignment: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "ALIGNMENT",
@@ -108,7 +108,7 @@ class SomeipTransformationDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    byte_order: None | ByteOrderEnum = field(
+    byte_order: ByteOrderEnum | None = field(
         default=None,
         metadata={
             "name": "BYTE-ORDER",
@@ -116,7 +116,7 @@ class SomeipTransformationDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    interface_version: None | PositiveInteger = field(
+    interface_version: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "INTERFACE-VERSION",
@@ -124,14 +124,14 @@ class SomeipTransformationDescription:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

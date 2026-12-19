@@ -109,7 +109,7 @@ class BusMirrorChannelMappingUserDefined:
         }
     )
     short_name_fragments: (
-        None | BusMirrorChannelMappingUserDefined.ShortNameFragments
+        BusMirrorChannelMappingUserDefined.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -118,7 +118,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -126,7 +126,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -134,7 +134,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -142,7 +142,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -150,7 +150,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -158,7 +158,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BusMirrorChannelMappingUserDefined.Annotations = field(
+    annotations: BusMirrorChannelMappingUserDefined.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -166,7 +166,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -174,7 +174,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_channel: None | BusMirrorChannel = field(
+    source_channel: BusMirrorChannel | None = field(
         default=None,
         metadata={
             "name": "SOURCE-CHANNEL",
@@ -182,7 +182,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_channel: None | BusMirrorChannel = field(
+    target_channel: BusMirrorChannel | None = field(
         default=None,
         metadata={
             "name": "TARGET-CHANNEL",
@@ -191,7 +191,7 @@ class BusMirrorChannelMappingUserDefined:
         },
     )
     target_pdu_triggerings: (
-        None | BusMirrorChannelMappingUserDefined.TargetPduTriggerings
+        BusMirrorChannelMappingUserDefined.TargetPduTriggerings | None
     ) = field(
         default=None,
         metadata={
@@ -200,7 +200,7 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmission_deadline: None | TimeValue = field(
+    transmission_deadline: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TRANSMISSION-DEADLINE",
@@ -208,14 +208,14 @@ class BusMirrorChannelMappingUserDefined:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -223,7 +223,7 @@ class BusMirrorChannelMappingUserDefined:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -48,7 +48,7 @@ class TimeSyncCorrection:
     class Meta:
         name = "TIME-SYNC-CORRECTION"
 
-    allow_provider_rate_correction: None | Boolean = field(
+    allow_provider_rate_correction: Boolean | None = field(
         default=None,
         metadata={
             "name": "ALLOW-PROVIDER-RATE-CORRECTION",
@@ -56,7 +56,7 @@ class TimeSyncCorrection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    offset_correction_adaption_interval: None | TimeValue = field(
+    offset_correction_adaption_interval: TimeValue | None = field(
         default=None,
         metadata={
             "name": "OFFSET-CORRECTION-ADAPTION-INTERVAL",
@@ -64,7 +64,7 @@ class TimeSyncCorrection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    offset_correction_jump_threshold: None | TimeValue = field(
+    offset_correction_jump_threshold: TimeValue | None = field(
         default=None,
         metadata={
             "name": "OFFSET-CORRECTION-JUMP-THRESHOLD",
@@ -72,7 +72,7 @@ class TimeSyncCorrection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rate_corrections_per_measurement_duration: None | PositiveInteger = field(
+    rate_corrections_per_measurement_duration: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "RATE-CORRECTIONS-PER-MEASUREMENT-DURATION",
@@ -80,7 +80,7 @@ class TimeSyncCorrection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rate_deviation_measurement_duration: None | TimeValue = field(
+    rate_deviation_measurement_duration: TimeValue | None = field(
         default=None,
         metadata={
             "name": "RATE-DEVIATION-MEASUREMENT-DURATION",
@@ -88,14 +88,14 @@ class TimeSyncCorrection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

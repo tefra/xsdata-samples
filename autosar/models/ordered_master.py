@@ -35,7 +35,7 @@ class OrderedMaster:
     class Meta:
         name = "ORDERED-MASTER"
 
-    index: None | PositiveInteger = field(
+    index: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "INDEX",
@@ -43,7 +43,7 @@ class OrderedMaster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_sync_server_ref: None | OrderedMaster.TimeSyncServerRef = field(
+    time_sync_server_ref: OrderedMaster.TimeSyncServerRef | None = field(
         default=None,
         metadata={
             "name": "TIME-SYNC-SERVER-REF",
@@ -51,14 +51,14 @@ class OrderedMaster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

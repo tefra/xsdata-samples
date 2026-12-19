@@ -65,13 +65,13 @@ class ReportPaperSeriesMetadata:
             "type": "Element",
         }
     )
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    titles: None | Titles = field(
+    titles: Titles | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -84,13 +84,13 @@ class ReportPaperSeriesMetadata:
             "namespace": "http://www.ncbi.nlm.nih.gov/JATS1",
         },
     )
-    volume: None | Volume = field(
+    volume: Volume | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    edition_number: None | EditionNumber = field(
+    edition_number: EditionNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -118,7 +118,7 @@ class ReportPaperSeriesMetadata:
             "max_occurs": 6,
         },
     )
-    publisher: None | Publisher = field(
+    publisher: Publisher | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -131,44 +131,44 @@ class ReportPaperSeriesMetadata:
             "max_occurs": 5,
         },
     )
-    publisher_item: None | PublisherItem = field(
+    publisher_item: PublisherItem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    contract_number: None | ContractNumber = field(
+    contract_number: ContractNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    citation_list: None | CitationList = field(
+    citation_list: CitationList | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    program: None | Program = field(
+    program: Program | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/relations.xsd",
         },
     )
-    language: None | ReportPaperSeriesMetadataLanguage = field(
+    language: ReportPaperSeriesMetadataLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

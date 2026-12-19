@@ -39,7 +39,7 @@ class BaseAirExchangeMultiQuoteReq(BaseCoreReq1):
         },
     )
     provider_reservation_info: (
-        None | BaseAirExchangeMultiQuoteReq.ProviderReservationInfo
+        BaseAirExchangeMultiQuoteReq.ProviderReservationInfo | None
     ) = field(
         default=None,
         metadata={
@@ -57,7 +57,7 @@ class BaseAirExchangeMultiQuoteReq(BaseCoreReq1):
             "max_occurs": 2,
         },
     )
-    repricing_modifiers: None | RepricingModifiers = field(
+    repricing_modifiers: RepricingModifiers | None = field(
         default=None,
         metadata={
             "name": "RepricingModifiers",
@@ -65,7 +65,7 @@ class BaseAirExchangeMultiQuoteReq(BaseCoreReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    original_itinerary_details: None | OriginalItineraryDetails = field(
+    original_itinerary_details: OriginalItineraryDetails | None = field(
         default=None,
         metadata={
             "name": "OriginalItineraryDetails",
@@ -73,7 +73,7 @@ class BaseAirExchangeMultiQuoteReq(BaseCoreReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    override_pcc: None | OverridePcc1 = field(
+    override_pcc: OverridePcc1 | None = field(
         default=None,
         metadata={
             "name": "OverridePCC",
@@ -108,7 +108,7 @@ class BaseAirExchangeMultiQuoteReq(BaseCoreReq1):
                 "max_length": 15,
             }
         )
-        supplier_code: None | str = field(
+        supplier_code: str | None = field(
             default=None,
             metadata={
                 "name": "SupplierCode",

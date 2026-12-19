@@ -15,7 +15,7 @@ class RoadAddressVersionStructure(AddressVersionStructure):
     class Meta:
         name = "RoadAddress_VersionStructure"
 
-    gis_feature_ref: None | str = field(
+    gis_feature_ref: str | None = field(
         default=None,
         metadata={
             "name": "GisFeatureRef",
@@ -23,7 +23,7 @@ class RoadAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    road_number: None | str = field(
+    road_number: str | None = field(
         default=None,
         metadata={
             "name": "RoadNumber",
@@ -31,7 +31,7 @@ class RoadAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    road_name: None | MultilingualString = field(
+    road_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "RoadName",
@@ -39,7 +39,7 @@ class RoadAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    bearing_compass: None | CompassBearing16Enumeration = field(
+    bearing_compass: CompassBearing16Enumeration | None = field(
         default=None,
         metadata={
             "name": "BearingCompass",
@@ -47,7 +47,7 @@ class RoadAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    bearing_degrees: None | int = field(
+    bearing_degrees: int | None = field(
         default=None,
         metadata={
             "name": "BearingDegrees",
@@ -55,7 +55,7 @@ class RoadAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    odd_number_range: None | RoadNumberRangeStructure = field(
+    odd_number_range: RoadNumberRangeStructure | None = field(
         default=None,
         metadata={
             "name": "OddNumberRange",
@@ -63,7 +63,7 @@ class RoadAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    even_number_range: None | RoadNumberRangeStructure = field(
+    even_number_range: RoadNumberRangeStructure | None = field(
         default=None,
         metadata={
             "name": "EvenNumberRange",

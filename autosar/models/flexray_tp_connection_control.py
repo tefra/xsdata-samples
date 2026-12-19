@@ -153,7 +153,7 @@ class FlexrayTpConnectionControl:
         }
     )
     short_name_fragments: (
-        None | FlexrayTpConnectionControl.ShortNameFragments
+        FlexrayTpConnectionControl.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -162,7 +162,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -170,7 +170,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -178,7 +178,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -186,7 +186,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -194,7 +194,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -202,7 +202,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | FlexrayTpConnectionControl.Annotations = field(
+    annotations: FlexrayTpConnectionControl.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -210,7 +210,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ack_type: None | TpAckType = field(
+    ack_type: TpAckType | None = field(
         default=None,
         metadata={
             "name": "ACK-TYPE",
@@ -218,7 +218,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_ar: None | Integer = field(
+    max_ar: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-AR",
@@ -226,7 +226,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_as: None | Integer = field(
+    max_as: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-AS",
@@ -234,7 +234,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_buffer_size: None | Integer = field(
+    max_buffer_size: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-BUFFER-SIZE",
@@ -242,7 +242,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_fc_wait: None | Integer = field(
+    max_fc_wait: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-FC-WAIT",
@@ -250,7 +250,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_fr_if: None | Integer = field(
+    max_fr_if: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-FR-IF",
@@ -258,7 +258,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_number_of_npdu_per_cycle: None | Integer = field(
+    max_number_of_npdu_per_cycle: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-NUMBER-OF-NPDU-PER-CYCLE",
@@ -266,7 +266,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_retries: None | Integer = field(
+    max_retries: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-RETRIES",
@@ -274,7 +274,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    separation_cycle_exponent: None | Integer = field(
+    separation_cycle_exponent: Integer | None = field(
         default=None,
         metadata={
             "name": "SEPARATION-CYCLE-EXPONENT",
@@ -282,7 +282,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_br: None | TimeValue = field(
+    time_br: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-BR",
@@ -290,7 +290,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_buffer: None | TimeValue = field(
+    time_buffer: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-BUFFER",
@@ -298,7 +298,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_cs: None | TimeValue = field(
+    time_cs: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-CS",
@@ -306,7 +306,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_fr_if: None | TimeValue = field(
+    time_fr_if: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-FR-IF",
@@ -314,7 +314,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_ar: None | TimeValue = field(
+    timeout_ar: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-AR",
@@ -322,7 +322,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_as: None | TimeValue = field(
+    timeout_as: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-AS",
@@ -330,7 +330,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_br: None | TimeValue = field(
+    timeout_br: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-BR",
@@ -338,7 +338,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_bs: None | TimeValue = field(
+    timeout_bs: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-BS",
@@ -346,7 +346,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_cr: None | TimeValue = field(
+    timeout_cr: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-CR",
@@ -354,7 +354,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_cs: None | TimeValue = field(
+    timeout_cs: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-CS",
@@ -362,7 +362,7 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -370,14 +370,14 @@ class FlexrayTpConnectionControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -385,7 +385,7 @@ class FlexrayTpConnectionControl:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

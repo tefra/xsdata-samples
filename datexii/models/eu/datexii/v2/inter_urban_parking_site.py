@@ -31,7 +31,7 @@ class InterUrbanParkingSite(ParkingSite):
             }
         )
     )
-    inter_urban_parking_site_extension: None | ExtensionType = field(
+    inter_urban_parking_site_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "interUrbanParkingSiteExtension",

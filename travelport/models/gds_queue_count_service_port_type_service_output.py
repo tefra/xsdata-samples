@@ -23,7 +23,7 @@ class GdsQueueCountServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        gds_queue_count_rsp: None | GdsQueueCountRsp = field(
+        gds_queue_count_rsp: GdsQueueCountRsp | None = field(
             default=None,
             metadata={
                 "name": "GdsQueueCountRsp",
@@ -31,7 +31,7 @@ class GdsQueueCountServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/gdsQueue_v52_0",
             },
         )
-        fault: None | GdsQueueCountServicePortTypeServiceOutput.Body.Fault = (
+        fault: GdsQueueCountServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class GdsQueueCountServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class GdsQueueCountServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | GdsQueueCountServicePortTypeServiceOutput.Body.Fault.Detail
+                GdsQueueCountServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class GdsQueueCountServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

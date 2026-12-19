@@ -18,14 +18,14 @@ class RuleLengthOfStay:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    minimum_stay: None | TypeRestrictionLengthOfStay = field(
+    minimum_stay: TypeRestrictionLengthOfStay | None = field(
         default=None,
         metadata={
             "name": "MinimumStay",
             "type": "Element",
         },
     )
-    maximum_stay: None | TypeRestrictionLengthOfStay = field(
+    maximum_stay: TypeRestrictionLengthOfStay | None = field(
         default=None,
         metadata={
             "name": "MaximumStay",

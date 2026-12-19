@@ -30,21 +30,21 @@ class Characteristic3:
             "type": "Attribute",
         }
     )
-    position: None | TypePosition = field(
+    position: TypePosition | None = field(
         default=None,
         metadata={
             "name": "Position",
             "type": "Attribute",
         },
     )
-    row_location: None | TypeRowLocation = field(
+    row_location: TypeRowLocation | None = field(
         default=None,
         metadata={
             "name": "RowLocation",
             "type": "Attribute",
         },
     )
-    padiscode: None | str = field(
+    padiscode: str | None = field(
         default=None,
         metadata={
             "name": "PADISCode",

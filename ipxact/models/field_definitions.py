@@ -77,27 +77,27 @@ class FieldDefinitions:
                 "type": "Element",
             }
         )
-        display_name: None | DisplayName = field(
+        display_name: DisplayName | None = field(
             default=None,
             metadata={
                 "name": "displayName",
                 "type": "Element",
             },
         )
-        short_description: None | ShortDescription = field(
+        short_description: ShortDescription | None = field(
             default=None,
             metadata={
                 "name": "shortDescription",
                 "type": "Element",
             },
         )
-        description: None | Description = field(
+        description: Description | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        type_identifier: None | str = field(
+        type_identifier: str | None = field(
             default=None,
             metadata={
                 "name": "typeIdentifier",
@@ -110,21 +110,21 @@ class FieldDefinitions:
                 "type": "Element",
             }
         )
-        volatile: None | bool = field(
+        volatile: bool | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "empty_value": "false",
             },
         )
-        resets: None | FieldDefinitions.FieldDefinition.Resets = field(
+        resets: FieldDefinitions.FieldDefinition.Resets | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
         field_access_policies: (
-            None | FieldDefinitions.FieldDefinition.FieldAccessPolicies
+            FieldDefinitions.FieldDefinition.FieldAccessPolicies | None
         ) = field(
             default=None,
             metadata={
@@ -132,21 +132,21 @@ class FieldDefinitions:
                 "type": "Element",
             },
         )
-        enumerated_values: None | EnumeratedValues = field(
+        enumerated_values: EnumeratedValues | None = field(
             default=None,
             metadata={
                 "name": "enumeratedValues",
                 "type": "Element",
             },
         )
-        vendor_extensions: None | VendorExtensions = field(
+        vendor_extensions: VendorExtensions | None = field(
             default=None,
             metadata={
                 "name": "vendorExtensions",
                 "type": "Element",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -211,7 +211,7 @@ class FieldDefinitions:
                     },
                 )
                 field_access_policy_definition_ref: (
-                    None | FieldAccessPolicyDefinitionRef
+                    FieldAccessPolicyDefinitionRef | None
                 ) = field(
                     default=None,
                     metadata={
@@ -219,34 +219,34 @@ class FieldDefinitions:
                         "type": "Element",
                     },
                 )
-                access: None | Access = field(
+                access: Access | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
                     },
                 )
-                modified_write_value: None | ModifiedWriteValue = field(
+                modified_write_value: ModifiedWriteValue | None = field(
                     default=None,
                     metadata={
                         "name": "modifiedWriteValue",
                         "type": "Element",
                     },
                 )
-                write_value_constraint: None | WriteValueConstraint = field(
+                write_value_constraint: WriteValueConstraint | None = field(
                     default=None,
                     metadata={
                         "name": "writeValueConstraint",
                         "type": "Element",
                     },
                 )
-                read_action: None | ReadAction = field(
+                read_action: ReadAction | None = field(
                     default=None,
                     metadata={
                         "name": "readAction",
                         "type": "Element",
                     },
                 )
-                read_response: None | ReadResponse = field(
+                read_response: ReadResponse | None = field(
                     default=None,
                     metadata={
                         "name": "readResponse",
@@ -254,15 +254,15 @@ class FieldDefinitions:
                     },
                 )
                 broadcasts: (
-                    None
-                    | FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts
+                    FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts
+                    | None
                 ) = field(
                     default=None,
                     metadata={
                         "type": "Element",
                     },
                 )
-                access_restrictions: None | AccessRestrictions = field(
+                access_restrictions: AccessRestrictions | None = field(
                     default=None,
                     metadata={
                         "name": "accessRestrictions",
@@ -270,29 +270,29 @@ class FieldDefinitions:
                     },
                 )
                 testable: (
-                    None
-                    | FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Testable
+                    FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Testable
+                    | None
                 ) = field(
                     default=None,
                     metadata={
                         "type": "Element",
                     },
                 )
-                reserved: None | UnsignedBitExpression = field(
+                reserved: UnsignedBitExpression | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
                         "empty_value": "0",
                     },
                 )
-                vendor_extensions: None | VendorExtensions = field(
+                vendor_extensions: VendorExtensions | None = field(
                     default=None,
                     metadata={
                         "name": "vendorExtensions",
                         "type": "Element",
                     },
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",
@@ -316,8 +316,8 @@ class FieldDefinitions:
                     @dataclass(kw_only=True)
                     class BroadcastTo:
                         address_space_ref: (
-                            None
-                            | FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.AddressSpaceRef
+                            FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.AddressSpaceRef
+                            | None
                         ) = field(
                             default=None,
                             metadata={
@@ -326,8 +326,8 @@ class FieldDefinitions:
                             },
                         )
                         memory_map_ref: (
-                            None
-                            | FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.MemoryMapRef
+                            FieldDefinitions.FieldDefinition.FieldAccessPolicies.FieldAccessPolicy.Broadcasts.BroadcastTo.MemoryMapRef
+                            | None
                         ) = field(
                             default=None,
                             metadata={
@@ -335,7 +335,7 @@ class FieldDefinitions:
                                 "type": "Element",
                             },
                         )
-                        memory_remap_ref: None | MemoryRemapRef = field(
+                        memory_remap_ref: MemoryRemapRef | None = field(
                             default=None,
                             metadata={
                                 "name": "memoryRemapRef",
@@ -349,7 +349,7 @@ class FieldDefinitions:
                                 "type": "Element",
                             },
                         )
-                        address_block_ref: None | AddressBlockRef = field(
+                        address_block_ref: AddressBlockRef | None = field(
                             default=None,
                             metadata={
                                 "name": "addressBlockRef",
@@ -363,14 +363,14 @@ class FieldDefinitions:
                                 "type": "Element",
                             },
                         )
-                        register_ref: None | RegisterRef = field(
+                        register_ref: RegisterRef | None = field(
                             default=None,
                             metadata={
                                 "name": "registerRef",
                                 "type": "Element",
                             },
                         )
-                        alternate_register_ref: None | AlternateRegisterRef = (
+                        alternate_register_ref: AlternateRegisterRef | None = (
                             field(
                                 default=None,
                                 metadata={
@@ -385,7 +385,7 @@ class FieldDefinitions:
                                 "type": "Element",
                             }
                         )
-                        id: None | str = field(
+                        id: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Attribute",

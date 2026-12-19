@@ -41,7 +41,7 @@ class LinSlaveConfigIdent:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | LinSlaveConfigIdent.ShortNameFragments = (
+    short_name_fragments: LinSlaveConfigIdent.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -51,14 +51,14 @@ class LinSlaveConfigIdent:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

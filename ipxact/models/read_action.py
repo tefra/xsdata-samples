@@ -23,7 +23,7 @@ class ReadAction:
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
     value: ReadActionType = field()
-    modify: None | str = field(
+    modify: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

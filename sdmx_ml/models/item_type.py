@@ -294,7 +294,7 @@ class ConceptType(ConceptBaseType):
         concept.
     """
 
-    core_representation: None | ConceptRepresentation = field(
+    core_representation: ConceptRepresentation | None = field(
         default=None,
         metadata={
             "name": "CoreRepresentation",
@@ -302,7 +302,7 @@ class ConceptType(ConceptBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    isoconcept_reference: None | IsoconceptReferenceType = field(
+    isoconcept_reference: IsoconceptReferenceType | None = field(
         default=None,
         metadata={
             "name": "ISOConceptReference",
@@ -571,7 +571,7 @@ class CustomTypeType(CustomTypeBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         }
     )
-    vtl_literal_format: None | str = field(
+    vtl_literal_format: str | None = field(
         default=None,
         metadata={
             "name": "VtlLiteralFormat",
@@ -579,7 +579,7 @@ class CustomTypeType(CustomTypeBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    output_format: None | str = field(
+    output_format: str | None = field(
         default=None,
         metadata={
             "name": "OutputFormat",
@@ -587,7 +587,7 @@ class CustomTypeType(CustomTypeBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    null_value: None | str = field(
+    null_value: str | None = field(
         default=None,
         metadata={
             "name": "NullValue",

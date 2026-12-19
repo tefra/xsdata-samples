@@ -41,63 +41,63 @@ class Maxtype:
     class Meta:
         name = "MAXType"
 
-    hours_max: None | bool = field(
+    hours_max: bool | None = field(
         default=None,
         metadata={
             "name": "HoursMax",
             "type": "Attribute",
         },
     )
-    days_max: None | bool = field(
+    days_max: bool | None = field(
         default=None,
         metadata={
             "name": "DaysMax",
             "type": "Attribute",
         },
     )
-    months_max: None | bool = field(
+    months_max: bool | None = field(
         default=None,
         metadata={
             "name": "MonthsMax",
             "type": "Attribute",
         },
     )
-    occur_ind_max: None | bool = field(
+    occur_ind_max: bool | None = field(
         default=None,
         metadata={
             "name": "OccurIndMax",
             "type": "Attribute",
         },
     )
-    same_day_max: None | bool = field(
+    same_day_max: bool | None = field(
         default=None,
         metadata={
             "name": "SameDayMax",
             "type": "Attribute",
         },
     )
-    start_ind_max: None | bool = field(
+    start_ind_max: bool | None = field(
         default=None,
         metadata={
             "name": "StartIndMax",
             "type": "Attribute",
         },
     )
-    completion_ind: None | bool = field(
+    completion_ind: bool | None = field(
         default=None,
         metadata={
             "name": "CompletionInd",
             "type": "Attribute",
         },
     )
-    tm_dowmax: None | int = field(
+    tm_dowmax: int | None = field(
         default=None,
         metadata={
             "name": "TmDOWMax",
             "type": "Attribute",
         },
     )
-    num_occur_max: None | int = field(
+    num_occur_max: int | None = field(
         default=None,
         metadata={
             "name": "NumOccurMax",

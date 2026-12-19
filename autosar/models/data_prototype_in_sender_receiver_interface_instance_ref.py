@@ -36,8 +36,8 @@ class DataPrototypeInSenderReceiverInterfaceInstanceRef:
         name = "DATA-PROTOTYPE-IN-SENDER-RECEIVER-INTERFACE-INSTANCE-REF"
 
     root_data_prototype_in_sr_ref: (
-        None
-        | DataPrototypeInSenderReceiverInterfaceInstanceRef.RootDataPrototypeInSrRef
+        DataPrototypeInSenderReceiverInterfaceInstanceRef.RootDataPrototypeInSrRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -57,8 +57,8 @@ class DataPrototypeInSenderReceiverInterfaceInstanceRef:
         },
     )
     target_data_prototype_in_sr_ref: (
-        None
-        | DataPrototypeInSenderReceiverInterfaceInstanceRef.TargetDataPrototypeInSrRef
+        DataPrototypeInSenderReceiverInterfaceInstanceRef.TargetDataPrototypeInSrRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -67,14 +67,14 @@ class DataPrototypeInSenderReceiverInterfaceInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

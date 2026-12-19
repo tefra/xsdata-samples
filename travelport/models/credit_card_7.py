@@ -26,14 +26,14 @@ class CreditCard7(TypeCreditCardType6):
         name = "CreditCard"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    profile_id: None | str = field(
+    profile_id: str | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

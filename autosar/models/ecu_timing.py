@@ -155,7 +155,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | EcuTiming.ShortNameFragments = field(
+    short_name_fragments: EcuTiming.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -163,7 +163,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -171,7 +171,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -179,7 +179,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -187,7 +187,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -195,7 +195,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -203,7 +203,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EcuTiming.Annotations = field(
+    annotations: EcuTiming.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -211,7 +211,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -219,7 +219,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_conditions: None | EcuTiming.TimingConditions = field(
+    timing_conditions: EcuTiming.TimingConditions | None = field(
         default=None,
         metadata={
             "name": "TIMING-CONDITIONS",
@@ -227,7 +227,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_descriptions: None | EcuTiming.TimingDescriptions = field(
+    timing_descriptions: EcuTiming.TimingDescriptions | None = field(
         default=None,
         metadata={
             "name": "TIMING-DESCRIPTIONS",
@@ -235,7 +235,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_guarantees: None | EcuTiming.TimingGuarantees = field(
+    timing_guarantees: EcuTiming.TimingGuarantees | None = field(
         default=None,
         metadata={
             "name": "TIMING-GUARANTEES",
@@ -243,7 +243,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_requirements: None | EcuTiming.TimingRequirements = field(
+    timing_requirements: EcuTiming.TimingRequirements | None = field(
         default=None,
         metadata={
             "name": "TIMING-REQUIREMENTS",
@@ -251,7 +251,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_resource: None | TimingExtensionResource = field(
+    timing_resource: TimingExtensionResource | None = field(
         default=None,
         metadata={
             "name": "TIMING-RESOURCE",
@@ -259,7 +259,7 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ecu_configuration_ref: None | EcuTiming.EcuConfigurationRef = field(
+    ecu_configuration_ref: EcuTiming.EcuConfigurationRef | None = field(
         default=None,
         metadata={
             "name": "ECU-CONFIGURATION-REF",
@@ -267,14 +267,14 @@ class EcuTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -282,7 +282,7 @@ class EcuTiming:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

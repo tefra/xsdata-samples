@@ -26,7 +26,7 @@ class PrePayId:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    company_name: None | CompanyName = field(
+    company_name: CompanyName | None = field(
         default=None,
         metadata={
             "name": "CompanyName",
@@ -41,7 +41,7 @@ class PrePayId:
             "max_length": 36,
         }
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

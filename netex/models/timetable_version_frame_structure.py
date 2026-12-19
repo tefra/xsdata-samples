@@ -96,7 +96,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "tokens": True,
         },
     )
-    headway_service: None | bool = field(
+    headway_service: bool | None = field(
         default=None,
         metadata={
             "name": "HeadwayService",
@@ -104,7 +104,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    monitored: None | bool = field(
+    monitored: bool | None = field(
         default=None,
         metadata={
             "name": "Monitored",
@@ -113,7 +113,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "empty_value": "true",
         },
     )
-    network_view: None | NetworkView = field(
+    network_view: NetworkView | None = field(
         default=None,
         metadata={
             "name": "NetworkView",
@@ -121,7 +121,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    line_view: None | LineView = field(
+    line_view: LineView | None = field(
         default=None,
         metadata={
             "name": "LineView",
@@ -129,7 +129,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operator_view: None | OperatorView = field(
+    operator_view: OperatorView | None = field(
         default=None,
         metadata={
             "name": "OperatorView",
@@ -137,7 +137,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    service_calendar_frame_ref: None | ServiceCalendarFrameRef = field(
+    service_calendar_frame_ref: ServiceCalendarFrameRef | None = field(
         default=None,
         metadata={
             "name": "ServiceCalendarFrameRef",
@@ -145,7 +145,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    default_mode: None | VehicleModeEnumeration = field(
+    default_mode: VehicleModeEnumeration | None = field(
         default=None,
         metadata={
             "name": "DefaultMode",
@@ -153,7 +153,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_accounting_ref: None | JourneyAccountingRef = field(
+    journey_accounting_ref: JourneyAccountingRef | None = field(
         default=None,
         metadata={
             "name": "JourneyAccountingRef",
@@ -161,7 +161,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_times: None | ContainedAvailabilityConditionsRelStructure = field(
+    booking_times: ContainedAvailabilityConditionsRelStructure | None = field(
         default=None,
         metadata={
             "name": "bookingTimes",
@@ -169,7 +169,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accessibility_assessment: None | AccessibilityAssessment = field(
+    accessibility_assessment: AccessibilityAssessment | None = field(
         default=None,
         metadata={
             "name": "AccessibilityAssessment",
@@ -178,12 +178,12 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     transport_type_ref_or_vehicle_type_ref: (
-        None
-        | SimpleVehicleTypeRef
+        SimpleVehicleTypeRef
         | CompoundTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -217,7 +217,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             ),
         },
     )
-    time_demand_types: None | TimeDemandTypesInFrameRelStructure = field(
+    time_demand_types: TimeDemandTypesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeDemandTypes",
@@ -226,7 +226,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     time_demand_type_assignments: (
-        None | TimeDemandTypeAssignmentsInFrameRelStructure
+        TimeDemandTypeAssignmentsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -235,7 +235,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    timing_link_groups: None | GroupOfLinksInFrameRelStructure = field(
+    timing_link_groups: GroupOfLinksInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "timingLinkGroups",
@@ -243,7 +243,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_journeys: None | JourneysInFrameRelStructure = field(
+    vehicle_journeys: JourneysInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleJourneys",
@@ -251,7 +251,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    frequency_groups: None | FrequencyGroupsInFrameRelStructure = field(
+    frequency_groups: FrequencyGroupsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "frequencyGroups",
@@ -259,7 +259,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    groups_of_services: None | GroupsOfServicesInFrameRelStructure = field(
+    groups_of_services: GroupsOfServicesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "groupsOfServices",
@@ -267,7 +267,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_numbers: None | TrainNumbersInFrameRelStructure = field(
+    train_numbers: TrainNumbersInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "trainNumbers",
@@ -275,7 +275,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_part_couples: None | JourneyPartCouplesInFrameRelStructure = field(
+    journey_part_couples: JourneyPartCouplesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "journeyPartCouples",
@@ -283,7 +283,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    coupled_journeys: None | CoupledJourneysInFrameRelStructure = field(
+    coupled_journeys: CoupledJourneysInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "coupledJourneys",
@@ -291,7 +291,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    service_facility_sets: None | ServiceFacilitySetsInFrameRelStructure = (
+    service_facility_sets: ServiceFacilitySetsInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -301,7 +301,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    types_of_service: None | TypesOfServiceInFrameRelStructure = field(
+    types_of_service: TypesOfServiceInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "typesOfService",
@@ -310,7 +310,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     flexible_service_properties: (
-        None | FlexibleServicePropertiesInFrameRelStructure
+        FlexibleServicePropertiesInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -320,7 +320,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     vehicle_journey_stop_assignments: (
-        None | VehicleJourneyStopAssignmentsInFrameRelStructure
+        VehicleJourneyStopAssignmentsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -329,14 +329,14 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notices: None | NoticesInFrameRelStructure = field(
+    notices: NoticesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsInFrameRelStructure = field(
+    notice_assignments: NoticeAssignmentsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -344,7 +344,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_meetings: None | JourneyMeetingsInFrameRelStructure = field(
+    journey_meetings: JourneyMeetingsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "journeyMeetings",
@@ -352,7 +352,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_interchanges: None | JourneyInterchangesInFrameRelStructure = (
+    journey_interchanges: JourneyInterchangesInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -362,7 +362,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    default_interchanges: None | DefaultInterchangesInFrameRelStructure = (
+    default_interchanges: DefaultInterchangesInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -372,7 +372,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    interchange_rules: None | InterchangeRulesInFrameRelStructure = field(
+    interchange_rules: InterchangeRulesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "interchangeRules",
@@ -380,7 +380,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_types: None | VehicleTypesInFrameRelStructure = field(
+    vehicle_types: VehicleTypesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleTypes",
@@ -388,7 +388,7 @@ class TimetableVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_accountings: None | JourneyAccountingsInFrameRelStructure = field(
+    journey_accountings: JourneyAccountingsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "journeyAccountings",

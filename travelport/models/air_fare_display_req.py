@@ -106,14 +106,14 @@ class AirFareDisplayReq(BaseReq1):
             "max_occurs": 5,
         },
     )
-    include_addl_booking_code_info: None | IncludeAddlBookingCodeInfo = field(
+    include_addl_booking_code_info: IncludeAddlBookingCodeInfo | None = field(
         default=None,
         metadata={
             "name": "IncludeAddlBookingCodeInfo",
             "type": "Element",
         },
     )
-    fare_basis: None | FareBasis = field(
+    fare_basis: FareBasis | None = field(
         default=None,
         metadata={
             "name": "FareBasis",
@@ -138,14 +138,14 @@ class AirFareDisplayReq(BaseReq1):
             "max_occurs": 5,
         },
     )
-    contract_code: None | ContractCode = field(
+    contract_code: ContractCode | None = field(
         default=None,
         metadata={
             "name": "ContractCode",
             "type": "Element",
         },
     )
-    air_fare_display_modifiers: None | AirFareDisplayModifiers = field(
+    air_fare_display_modifiers: AirFareDisplayModifiers | None = field(
         default=None,
         metadata={
             "name": "AirFareDisplayModifiers",
@@ -161,7 +161,7 @@ class AirFareDisplayReq(BaseReq1):
             "max_occurs": 5,
         },
     )
-    air_fare_display_rule_key: None | AirFareDisplayRuleKey = field(
+    air_fare_display_rule_key: AirFareDisplayRuleKey | None = field(
         default=None,
         metadata={
             "name": "AirFareDisplayRuleKey",
@@ -192,21 +192,21 @@ class AirFareDisplayReq(BaseReq1):
             "max_length": 5,
         }
     )
-    include_mile_route_information: None | TypeMileOrRouteBasedFare = field(
+    include_mile_route_information: TypeMileOrRouteBasedFare | None = field(
         default=None,
         metadata={
             "name": "IncludeMileRouteInformation",
             "type": "Attribute",
         },
     )
-    un_saleable_fares_only: None | bool = field(
+    un_saleable_fares_only: bool | None = field(
         default=None,
         metadata={
             "name": "UnSaleableFaresOnly",
             "type": "Attribute",
         },
     )
-    channel_id: None | str = field(
+    channel_id: str | None = field(
         default=None,
         metadata={
             "name": "ChannelId",
@@ -215,7 +215,7 @@ class AirFareDisplayReq(BaseReq1):
             "max_length": 4,
         },
     )
-    nscc: None | str = field(
+    nscc: str | None = field(
         default=None,
         metadata={
             "name": "NSCC",

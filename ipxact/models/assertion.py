@@ -35,21 +35,21 @@ class Assertion:
             "type": "Element",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -61,7 +61,7 @@ class Assertion:
             "type": "Element",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

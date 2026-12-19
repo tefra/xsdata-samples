@@ -30,7 +30,7 @@ class ActionDetails:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -39,28 +39,28 @@ class ActionDetails:
             "max_length": 10,
         },
     )
-    agent_sine: None | str = field(
+    agent_sine: str | None = field(
         default=None,
         metadata={
             "name": "AgentSine",
             "type": "Attribute",
         },
     )
-    event_date: None | XmlDate = field(
+    event_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EventDate",
             "type": "Attribute",
         },
     )
-    event_time: None | XmlTime = field(
+    event_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EventTime",
             "type": "Attribute",
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",

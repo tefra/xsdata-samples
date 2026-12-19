@@ -119,7 +119,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | EvaluatedVariantSet.ShortNameFragments = (
+    short_name_fragments: EvaluatedVariantSet.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -129,7 +129,7 @@ class EvaluatedVariantSet:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -137,7 +137,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -145,7 +145,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -153,7 +153,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -161,7 +161,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -169,7 +169,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EvaluatedVariantSet.Annotations = field(
+    annotations: EvaluatedVariantSet.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -177,7 +177,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -185,7 +185,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    approval_status: None | NmtokenString = field(
+    approval_status: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "APPROVAL-STATUS",
@@ -193,7 +193,7 @@ class EvaluatedVariantSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    evaluated_element_refs: None | EvaluatedVariantSet.EvaluatedElementRefs = (
+    evaluated_element_refs: EvaluatedVariantSet.EvaluatedElementRefs | None = (
         field(
             default=None,
             metadata={
@@ -203,7 +203,7 @@ class EvaluatedVariantSet:
             },
         )
     )
-    evaluated_variant_refs: None | EvaluatedVariantSet.EvaluatedVariantRefs = (
+    evaluated_variant_refs: EvaluatedVariantSet.EvaluatedVariantRefs | None = (
         field(
             default=None,
             metadata={
@@ -213,14 +213,14 @@ class EvaluatedVariantSet:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -228,7 +228,7 @@ class EvaluatedVariantSet:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

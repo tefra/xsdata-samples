@@ -21,7 +21,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
     class Meta:
         name = "EntranceEquipment_VersionStructure"
 
-    door: None | bool = field(
+    door: bool | None = field(
         default=None,
         metadata={
             "name": "Door",
@@ -29,7 +29,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    door_orientation: None | CompassBearing8Enumeration = field(
+    door_orientation: CompassBearing8Enumeration | None = field(
         default=None,
         metadata={
             "name": "DoorOrientation",
@@ -37,7 +37,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    door_handle_outside: None | DoorHandleEnumeration = field(
+    door_handle_outside: DoorHandleEnumeration | None = field(
         default=None,
         metadata={
             "name": "DoorHandleOutside",
@@ -45,7 +45,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    door_handle_inside: None | DoorHandleEnumeration = field(
+    door_handle_inside: DoorHandleEnumeration | None = field(
         default=None,
         metadata={
             "name": "DoorHandleInside",
@@ -53,7 +53,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    kept_open: None | bool = field(
+    kept_open: bool | None = field(
         default=None,
         metadata={
             "name": "KeptOpen",
@@ -61,7 +61,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    revolving_door: None | bool = field(
+    revolving_door: bool | None = field(
         default=None,
         metadata={
             "name": "RevolvingDoor",
@@ -69,7 +69,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    barrier: None | bool = field(
+    barrier: bool | None = field(
         default=None,
         metadata={
             "name": "Barrier",
@@ -77,7 +77,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    number_of_gates: None | int = field(
+    number_of_gates: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfGates",
@@ -85,7 +85,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    staffing: None | StaffingEnumeration = field(
+    staffing: StaffingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Staffing",
@@ -93,7 +93,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrance_requires_staffing: None | bool = field(
+    entrance_requires_staffing: bool | None = field(
         default=None,
         metadata={
             "name": "EntranceRequiresStaffing",
@@ -101,7 +101,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrance_requires_ticket: None | bool = field(
+    entrance_requires_ticket: bool | None = field(
         default=None,
         metadata={
             "name": "EntranceRequiresTicket",
@@ -109,7 +109,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrance_requires_passport: None | bool = field(
+    entrance_requires_passport: bool | None = field(
         default=None,
         metadata={
             "name": "EntranceRequiresPassport",
@@ -117,7 +117,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    drop_kerb_outside: None | bool = field(
+    drop_kerb_outside: bool | None = field(
         default=None,
         metadata={
             "name": "DropKerbOutside",
@@ -125,7 +125,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    acoustic_sensor: None | bool = field(
+    acoustic_sensor: bool | None = field(
         default=None,
         metadata={
             "name": "AcousticSensor",
@@ -133,7 +133,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    automatic_door: None | bool = field(
+    automatic_door: bool | None = field(
         default=None,
         metadata={
             "name": "AutomaticDoor",
@@ -141,7 +141,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    door_control_element_height: None | Decimal = field(
+    door_control_element_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "DoorControlElementHeight",
@@ -149,7 +149,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    glass_door: None | bool = field(
+    glass_door: bool | None = field(
         default=None,
         metadata={
             "name": "GlassDoor",
@@ -157,7 +157,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    airlock: None | bool = field(
+    airlock: bool | None = field(
         default=None,
         metadata={
             "name": "Airlock",
@@ -165,7 +165,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wheelchair_passable: None | bool = field(
+    wheelchair_passable: bool | None = field(
         default=None,
         metadata={
             "name": "WheelchairPassable",
@@ -173,7 +173,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wheelchair_unaided: None | bool = field(
+    wheelchair_unaided: bool | None = field(
         default=None,
         metadata={
             "name": "WheelchairUnaided",
@@ -181,7 +181,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    audio_or_video_intercom: None | bool = field(
+    audio_or_video_intercom: bool | None = field(
         default=None,
         metadata={
             "name": "AudioOrVideoIntercom",
@@ -189,7 +189,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrance_attention: None | EntranceAttentionEnumeration = field(
+    entrance_attention: EntranceAttentionEnumeration | None = field(
         default=None,
         metadata={
             "name": "EntranceAttention",
@@ -197,7 +197,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    doorstep_mark: None | bool = field(
+    doorstep_mark: bool | None = field(
         default=None,
         metadata={
             "name": "DoorstepMark",
@@ -205,7 +205,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    necessary_force_to_open: None | NecessaryForceEnumeration = field(
+    necessary_force_to_open: NecessaryForceEnumeration | None = field(
         default=None,
         metadata={
             "name": "NecessaryForceToOpen",
@@ -213,7 +213,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    suitable_for_cycles: None | bool = field(
+    suitable_for_cycles: bool | None = field(
         default=None,
         metadata={
             "name": "SuitableForCycles",
@@ -221,7 +221,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    audio_passthrough_indicator: None | bool = field(
+    audio_passthrough_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "AudioPassthroughIndicator",
@@ -229,7 +229,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    ramp_doorbell: None | bool = field(
+    ramp_doorbell: bool | None = field(
         default=None,
         metadata={
             "name": "RampDoorbell",
@@ -237,7 +237,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    recognizable: None | bool = field(
+    recognizable: bool | None = field(
         default=None,
         metadata={
             "name": "Recognizable",
@@ -245,7 +245,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    turning_space_position: None | EntranceTurningSpacePositionEnumeration = (
+    turning_space_position: EntranceTurningSpacePositionEnumeration | None = (
         field(
             default=None,
             metadata={
@@ -255,7 +255,7 @@ class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
             },
         )
     )
-    wheelchair_turning_circle: None | Decimal = field(
+    wheelchair_turning_circle: Decimal | None = field(
         default=None,
         metadata={
             "name": "WheelchairTurningCircle",

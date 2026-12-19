@@ -112,7 +112,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DataExchangePoint.ShortNameFragments = field(
+    short_name_fragments: DataExchangePoint.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -120,7 +120,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -128,7 +128,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -136,7 +136,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -144,7 +144,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -152,7 +152,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -160,7 +160,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DataExchangePoint.Annotations = field(
+    annotations: DataExchangePoint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -168,7 +168,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -176,7 +176,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    kind: None | DataExchangePointKind = field(
+    kind: DataExchangePointKind | None = field(
         default=None,
         metadata={
             "name": "KIND",
@@ -184,7 +184,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    referenced_baseline: None | Baseline = field(
+    referenced_baseline: Baseline | None = field(
         default=None,
         metadata={
             "name": "REFERENCED-BASELINE",
@@ -192,7 +192,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    specification_scope: None | SpecificationScope = field(
+    specification_scope: SpecificationScope | None = field(
         default=None,
         metadata={
             "name": "SPECIFICATION-SCOPE",
@@ -200,7 +200,7 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_format_tailoring: None | DataFormatTailoring = field(
+    data_format_tailoring: DataFormatTailoring | None = field(
         default=None,
         metadata={
             "name": "DATA-FORMAT-TAILORING",
@@ -208,14 +208,14 @@ class DataExchangePoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -223,7 +223,7 @@ class DataExchangePoint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

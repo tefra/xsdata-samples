@@ -111,7 +111,7 @@ class DiagnosticDataIdentifier:
         }
     )
     short_name_fragments: (
-        None | DiagnosticDataIdentifier.ShortNameFragments
+        DiagnosticDataIdentifier.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -120,7 +120,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -128,7 +128,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -136,7 +136,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -144,7 +144,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -152,7 +152,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -160,7 +160,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticDataIdentifier.Annotations = field(
+    annotations: DiagnosticDataIdentifier.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -168,7 +168,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -176,7 +176,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    id: None | PositiveIntegerValueVariationPoint = field(
+    id: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -184,7 +184,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_elements: None | DiagnosticDataIdentifier.DataElements = field(
+    data_elements: DiagnosticDataIdentifier.DataElements | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENTS",
@@ -192,7 +192,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    did_size: None | PositiveInteger = field(
+    did_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DID-SIZE",
@@ -200,7 +200,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    represents_vin: None | Boolean = field(
+    represents_vin: Boolean | None = field(
         default=None,
         metadata={
             "name": "REPRESENTS-VIN",
@@ -208,7 +208,7 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    support_info_byte: None | DiagnosticSupportInfoByte = field(
+    support_info_byte: DiagnosticSupportInfoByte | None = field(
         default=None,
         metadata={
             "name": "SUPPORT-INFO-BYTE",
@@ -216,14 +216,14 @@ class DiagnosticDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -231,7 +231,7 @@ class DiagnosticDataIdentifier:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

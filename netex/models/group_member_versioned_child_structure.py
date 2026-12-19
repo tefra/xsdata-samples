@@ -17,7 +17,7 @@ class GroupMemberVersionedChildStructure(
     class Meta:
         name = "GroupMember_VersionedChildStructure"
 
-    group_ref: None | VersionOfObjectRefStructure = field(
+    group_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "GroupRef",

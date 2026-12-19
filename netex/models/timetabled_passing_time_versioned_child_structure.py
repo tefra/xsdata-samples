@@ -19,7 +19,7 @@ class TimetabledPassingTimeVersionedChildStructure(
     class Meta:
         name = "TimetabledPassingTime_VersionedChildStructure"
 
-    arrival_time: None | XmlTime = field(
+    arrival_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
@@ -27,7 +27,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    arrival_day_offset: None | int = field(
+    arrival_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "ArrivalDayOffset",
@@ -36,7 +36,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "empty_value": "0",
         },
     )
-    departure_time: None | XmlTime = field(
+    departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
@@ -44,7 +44,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_day_offset: None | int = field(
+    departure_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DepartureDayOffset",
@@ -53,7 +53,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "empty_value": "0",
         },
     )
-    waiting_time: None | XmlDuration = field(
+    waiting_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "WaitingTime",
@@ -61,7 +61,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    headway: None | HeadwayIntervalStructure = field(
+    headway: HeadwayIntervalStructure | None = field(
         default=None,
         metadata={
             "name": "Headway",
@@ -69,7 +69,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    latest_arrival_time: None | XmlTime = field(
+    latest_arrival_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "LatestArrivalTime",
@@ -77,7 +77,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    latest_arrival_day_offset: None | int = field(
+    latest_arrival_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "LatestArrivalDayOffset",
@@ -86,7 +86,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "empty_value": "0",
         },
     )
-    earliest_departure_time: None | XmlTime = field(
+    earliest_departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EarliestDepartureTime",
@@ -94,7 +94,7 @@ class TimetabledPassingTimeVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    earliest_departure_day_offset: None | int = field(
+    earliest_departure_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "EarliestDepartureDayOffset",

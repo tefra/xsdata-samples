@@ -55,7 +55,7 @@ class BaseAirExchangeQuoteReq(BaseCoreReq1):
         },
     )
     provider_reservation_info: (
-        None | BaseAirExchangeQuoteReq.ProviderReservationInfo
+        BaseAirExchangeQuoteReq.ProviderReservationInfo | None
     ) = field(
         default=None,
         metadata={
@@ -73,7 +73,7 @@ class BaseAirExchangeQuoteReq(BaseCoreReq1):
             "max_occurs": 2,
         },
     )
-    air_exchange_modifiers: None | AirExchangeModifiers = field(
+    air_exchange_modifiers: AirExchangeModifiers | None = field(
         default=None,
         metadata={
             "name": "AirExchangeModifiers",
@@ -90,7 +90,7 @@ class BaseAirExchangeQuoteReq(BaseCoreReq1):
             "max_occurs": 999,
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
@@ -107,7 +107,7 @@ class BaseAirExchangeQuoteReq(BaseCoreReq1):
             "max_occurs": 999,
         },
     )
-    repricing_modifiers: None | RepricingModifiers = field(
+    repricing_modifiers: RepricingModifiers | None = field(
         default=None,
         metadata={
             "name": "RepricingModifiers",
@@ -115,7 +115,7 @@ class BaseAirExchangeQuoteReq(BaseCoreReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    original_itinerary_details: None | OriginalItineraryDetails = field(
+    original_itinerary_details: OriginalItineraryDetails | None = field(
         default=None,
         metadata={
             "name": "OriginalItineraryDetails",
@@ -123,7 +123,7 @@ class BaseAirExchangeQuoteReq(BaseCoreReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    pcc: None | Pcc = field(
+    pcc: Pcc | None = field(
         default=None,
         metadata={
             "name": "PCC",
@@ -165,7 +165,7 @@ class BaseAirExchangeQuoteReq(BaseCoreReq1):
                 "max_length": 15,
             }
         )
-        supplier_code: None | str = field(
+        supplier_code: str | None = field(
             default=None,
             metadata={
                 "name": "SupplierCode",

@@ -53,7 +53,7 @@ class TicketPricingType:
             "max_occurs": 5,
         },
     )
-    ticketing_info: None | TicketingInfoRsType = field(
+    ticketing_info: TicketingInfoRsType | None = field(
         default=None,
         metadata={
             "name": "TicketingInfo",
@@ -61,7 +61,7 @@ class TicketPricingType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    tpa_extensions: None | TicketPricingType.TpaExtensions = field(
+    tpa_extensions: TicketPricingType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -153,7 +153,7 @@ class TicketPricingType:
         """
 
         validating_carrier: (
-            None | TicketPricingType.TpaExtensions.ValidatingCarrier
+            TicketPricingType.TpaExtensions.ValidatingCarrier | None
         ) = field(
             default=None,
             metadata={

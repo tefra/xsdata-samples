@@ -15,35 +15,35 @@ class ScheduleEventSearchType(RangeMatcherType):
     class Meta:
         name = "scheduleEventSearchType"
 
-    begin: None | XmlDateTime = field(
+    begin: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    end: None | XmlDateTime = field(
+    end: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    channel: None | ChannelEnum = field(
+    channel: ChannelEnum | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    net: None | str = field(
+    net: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    rerun: None | bool = field(
+    rerun: bool | None = field(
         default=None,
         metadata={
             "type": "Element",

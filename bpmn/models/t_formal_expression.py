@@ -13,13 +13,13 @@ class TFormalExpression(TExpression):
     class Meta:
         name = "tFormalExpression"
 
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    evaluates_to_type_ref: None | QName = field(
+    evaluates_to_type_ref: QName | None = field(
         default=None,
         metadata={
             "name": "evaluatesToTypeRef",

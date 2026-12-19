@@ -20,7 +20,7 @@ class TComplexBehaviorDefinition(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         }
     )
-    event: None | TImplicitThrowEvent = field(
+    event: TImplicitThrowEvent | None = field(
         default=None,
         metadata={
             "type": "Element",

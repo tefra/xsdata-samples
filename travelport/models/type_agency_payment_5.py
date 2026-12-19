@@ -30,7 +30,7 @@ class TypeAgencyPayment5:
             "max_length": 128,
         }
     )
-    agency_billing_number: None | str = field(
+    agency_billing_number: str | None = field(
         default=None,
         metadata={
             "name": "AgencyBillingNumber",
@@ -38,7 +38,7 @@ class TypeAgencyPayment5:
             "max_length": 128,
         },
     )
-    agency_billing_password: None | str = field(
+    agency_billing_password: str | None = field(
         default=None,
         metadata={
             "name": "AgencyBillingPassword",

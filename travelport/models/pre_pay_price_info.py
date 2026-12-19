@@ -32,21 +32,21 @@ class PrePayPriceInfo:
             "max_occurs": 999,
         },
     )
-    base_fare: None | str = field(
+    base_fare: str | None = field(
         default=None,
         metadata={
             "name": "BaseFare",
             "type": "Attribute",
         },
     )
-    total_fare: None | str = field(
+    total_fare: str | None = field(
         default=None,
         metadata={
             "name": "TotalFare",
             "type": "Attribute",
         },
     )
-    total_tax: None | str = field(
+    total_tax: str | None = field(
         default=None,
         metadata={
             "name": "TotalTax",

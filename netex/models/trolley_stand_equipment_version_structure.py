@@ -15,7 +15,7 @@ class TrolleyStandEquipmentVersionStructure(SiteEquipmentVersionStructure):
     class Meta:
         name = "TrolleyStandEquipment_VersionStructure"
 
-    free_to_use: None | bool = field(
+    free_to_use: bool | None = field(
         default=None,
         metadata={
             "name": "FreeToUse",
@@ -23,7 +23,7 @@ class TrolleyStandEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    charge: None | Decimal = field(
+    charge: Decimal | None = field(
         default=None,
         metadata={
             "name": "Charge",
@@ -31,7 +31,7 @@ class TrolleyStandEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",

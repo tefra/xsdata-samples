@@ -33,7 +33,7 @@ class TravelSegment3(Segment3):
         name = "TravelSegment"
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -42,7 +42,7 @@ class TravelSegment3(Segment3):
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -51,14 +51,14 @@ class TravelSegment3(Segment3):
             "white_space": "collapse",
         },
     )
-    departure_time: None | str = field(
+    departure_time: str | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
             "type": "Attribute",
         },
     )
-    arrival_time: None | str = field(
+    arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",

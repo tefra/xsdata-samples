@@ -48,7 +48,7 @@ class BswModeSenderPolicy:
     class Meta:
         name = "BSW-MODE-SENDER-POLICY"
 
-    ack_request: None | BswModeSwitchAckRequest = field(
+    ack_request: BswModeSwitchAckRequest | None = field(
         default=None,
         metadata={
             "name": "ACK-REQUEST",
@@ -56,7 +56,7 @@ class BswModeSenderPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    enhanced_mode_api: None | Boolean = field(
+    enhanced_mode_api: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENHANCED-MODE-API",
@@ -65,7 +65,7 @@ class BswModeSenderPolicy:
         },
     )
     provided_mode_group_ref: (
-        None | BswModeSenderPolicy.ProvidedModeGroupRef
+        BswModeSenderPolicy.ProvidedModeGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -74,7 +74,7 @@ class BswModeSenderPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    queue_length: None | PositiveInteger = field(
+    queue_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "QUEUE-LENGTH",
@@ -82,7 +82,7 @@ class BswModeSenderPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -90,14 +90,14 @@ class BswModeSenderPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

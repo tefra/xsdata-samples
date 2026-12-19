@@ -30,7 +30,7 @@ class AirExchangeEligibilityReq(BaseReq1):
             "type": "Element",
         }
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -64,7 +64,7 @@ class AirExchangeEligibilityReq(BaseReq1):
                 "max_length": 15,
             }
         )
-        supplier_code: None | str = field(
+        supplier_code: str | None = field(
             default=None,
             metadata={
                 "name": "SupplierCode",

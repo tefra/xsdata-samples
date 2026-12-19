@@ -21,7 +21,7 @@ class CustomerPaymentMeansVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "CustomerPaymentMeans_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -29,7 +29,7 @@ class CustomerPaymentMeansVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_account_ref: None | CustomerAccountRef = field(
+    customer_account_ref: CustomerAccountRef | None = field(
         default=None,
         metadata={
             "name": "CustomerAccountRef",
@@ -38,7 +38,7 @@ class CustomerPaymentMeansVersionedChildStructure(VersionedChildStructure):
         },
     )
     medium_access_device_ref: (
-        None | MobileDeviceRef | EmvCardRef | SmartcardRef
+        MobileDeviceRef | EmvCardRef | SmartcardRef | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class CustomerPaymentMeansVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    payment_method: None | PaymentMethodEnumeration = field(
+    payment_method: PaymentMethodEnumeration | None = field(
         default=None,
         metadata={
             "name": "PaymentMethod",
@@ -70,7 +70,7 @@ class CustomerPaymentMeansVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_payment_method_ref: None | TypeOfPaymentMethodRef = field(
+    type_of_payment_method_ref: TypeOfPaymentMethodRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfPaymentMethodRef",
@@ -78,7 +78,7 @@ class CustomerPaymentMeansVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    last_verified_date: None | XmlDateTime = field(
+    last_verified_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "LastVerifiedDate",

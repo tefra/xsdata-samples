@@ -30,14 +30,14 @@ class GlobalTimeCrcSupportEnum:
         name = "GLOBAL-TIME-CRC-SUPPORT-ENUM"
 
     value: GlobalTimeCrcSupportEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -26,7 +26,7 @@ class AirCreateReservationPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_create_reservation_rsp: None | AirCreateReservationRsp = field(
+        air_create_reservation_rsp: AirCreateReservationRsp | None = field(
             default=None,
             metadata={
                 "name": "AirCreateReservationRsp",
@@ -34,7 +34,7 @@ class AirCreateReservationPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/universal_v52_0",
             },
         )
-        fault: None | AirCreateReservationPortTypeServiceOutput.Body.Fault = (
+        fault: AirCreateReservationPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -58,7 +58,7 @@ class AirCreateReservationPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -66,8 +66,8 @@ class AirCreateReservationPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | AirCreateReservationPortTypeServiceOutput.Body.Fault.Detail
+                AirCreateReservationPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -78,7 +78,7 @@ class AirCreateReservationPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",
@@ -86,7 +86,7 @@ class AirCreateReservationPortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v52_0",
                     },
                 )
-                availability_error_info: None | AvailabilityErrorInfo = field(
+                availability_error_info: AvailabilityErrorInfo | None = field(
                     default=None,
                     metadata={
                         "name": "AvailabilityErrorInfo",

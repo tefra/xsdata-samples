@@ -29,14 +29,14 @@ class SecurityEventContextDataSourceEnum:
         name = "SECURITY-EVENT-CONTEXT-DATA-SOURCE-ENUM"
 
     value: SecurityEventContextDataSourceEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

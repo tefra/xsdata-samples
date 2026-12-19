@@ -26,13 +26,13 @@ class LinkType:
             "type": "Attribute",
         }
     )
-    urn: None | str = field(
+    urn: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",

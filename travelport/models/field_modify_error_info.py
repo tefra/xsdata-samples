@@ -36,7 +36,7 @@ class FieldModifyErrorInfo(TypeErrorInfo5):
             "max_occurs": 100,
         },
     )
-    template_count: None | int = field(
+    template_count: int | None = field(
         default=None,
         metadata={
             "name": "TemplateCount",

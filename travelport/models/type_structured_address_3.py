@@ -41,7 +41,7 @@ class TypeStructuredAddress3:
     class Meta:
         name = "typeStructuredAddress"
 
-    address_name: None | str = field(
+    address_name: str | None = field(
         default=None,
         metadata={
             "name": "AddressName",
@@ -61,7 +61,7 @@ class TypeStructuredAddress3:
             "max_length": 255,
         },
     )
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -71,7 +71,7 @@ class TypeStructuredAddress3:
             "max_length": 50,
         },
     )
-    state: None | State3 = field(
+    state: State3 | None = field(
         default=None,
         metadata={
             "name": "State",
@@ -79,7 +79,7 @@ class TypeStructuredAddress3:
             "namespace": "http://www.travelport.com/schema/common_v32_0",
         },
     )
-    postal_code: None | str = field(
+    postal_code: str | None = field(
         default=None,
         metadata={
             "name": "PostalCode",
@@ -89,7 +89,7 @@ class TypeStructuredAddress3:
             "max_length": 15,
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -107,21 +107,21 @@ class TypeStructuredAddress3:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus3 = field(
+    el_stat: TypeElementStatus3 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

@@ -17,7 +17,7 @@ class TimeRsp(BaseRsp3):
     class Meta:
         namespace = "http://www.travelport.com/schema/system_v32_0"
 
-    system_time: None | SystemTime = field(
+    system_time: SystemTime | None = field(
         default=None,
         metadata={
             "name": "SystemTime",

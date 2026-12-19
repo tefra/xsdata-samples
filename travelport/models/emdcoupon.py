@@ -78,14 +78,14 @@ class Emdcoupon:
             "type": "Attribute",
         }
     )
-    svc_description: None | str = field(
+    svc_description: str | None = field(
         default=None,
         metadata={
             "name": "SvcDescription",
             "type": "Attribute",
         },
     )
-    consumed_at_issuance_ind: None | bool = field(
+    consumed_at_issuance_ind: bool | None = field(
         default=None,
         metadata={
             "name": "ConsumedAtIssuanceInd",
@@ -99,14 +99,14 @@ class Emdcoupon:
             "length": 1,
         }
     )
-    rfisc: None | str = field(
+    rfisc: str | None = field(
         default=None,
         metadata={
             "name": "RFISC",
             "type": "Attribute",
         },
     )
-    rfidescription: None | str = field(
+    rfidescription: str | None = field(
         default=None,
         metadata={
             "name": "RFIDescription",
@@ -115,7 +115,7 @@ class Emdcoupon:
             "max_length": 86,
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -124,7 +124,7 @@ class Emdcoupon:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -133,7 +133,7 @@ class Emdcoupon:
             "white_space": "collapse",
         },
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",
@@ -141,7 +141,7 @@ class Emdcoupon:
             "max_length": 5,
         },
     )
-    present_to: None | str = field(
+    present_to: str | None = field(
         default=None,
         metadata={
             "name": "PresentTo",
@@ -150,7 +150,7 @@ class Emdcoupon:
             "max_length": 71,
         },
     )
-    present_at: None | str = field(
+    present_at: str | None = field(
         default=None,
         metadata={
             "name": "PresentAt",
@@ -159,14 +159,14 @@ class Emdcoupon:
             "max_length": 71,
         },
     )
-    non_refundable_ind: None | bool = field(
+    non_refundable_ind: bool | None = field(
         default=None,
         metadata={
             "name": "NonRefundableInd",
             "type": "Attribute",
         },
     )
-    marketing_carrier: None | str = field(
+    marketing_carrier: str | None = field(
         default=None,
         metadata={
             "name": "MarketingCarrier",
@@ -174,21 +174,21 @@ class Emdcoupon:
             "length": 2,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

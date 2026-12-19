@@ -12,7 +12,7 @@ class RoutingVersionStructure(UsageParameterVersionStructure):
     class Meta:
         name = "Routing_VersionStructure"
 
-    is_restricted: None | bool = field(
+    is_restricted: bool | None = field(
         default=None,
         metadata={
             "name": "IsRestricted",
@@ -20,7 +20,7 @@ class RoutingVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    return_route_identical: None | bool = field(
+    return_route_identical: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnRouteIdentical",
@@ -28,7 +28,7 @@ class RoutingVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    forwards_only: None | bool = field(
+    forwards_only: bool | None = field(
         default=None,
         metadata={
             "name": "ForwardsOnly",
@@ -36,7 +36,7 @@ class RoutingVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    cross_border: None | bool = field(
+    cross_border: bool | None = field(
         default=None,
         metadata={
             "name": "CrossBorder",

@@ -42,7 +42,7 @@ class PortDefinedArgumentBlueprint:
     class Meta:
         name = "PORT-DEFINED-ARGUMENT-BLUEPRINT"
 
-    blueprint_mapping_guide: None | DocumentationBlock = field(
+    blueprint_mapping_guide: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-MAPPING-GUIDE",
@@ -50,7 +50,7 @@ class PortDefinedArgumentBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value_type_ref: None | PortDefinedArgumentBlueprint.ValueTypeRef = field(
+    value_type_ref: PortDefinedArgumentBlueprint.ValueTypeRef | None = field(
         default=None,
         metadata={
             "name": "VALUE-TYPE-REF",
@@ -58,7 +58,7 @@ class PortDefinedArgumentBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -66,14 +66,14 @@ class PortDefinedArgumentBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

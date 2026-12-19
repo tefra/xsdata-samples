@@ -40,28 +40,28 @@ class TypeCommonEditableField1(TypeFieldRef1):
     class Meta:
         name = "typeCommonEditableField"
 
-    min_occurs_override: None | int = field(
+    min_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MinOccursOverride",
             "type": "Attribute",
         },
     )
-    max_occurs_override: None | int = field(
+    max_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccursOverride",
             "type": "Attribute",
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
             "type": "Attribute",
         },
     )
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",

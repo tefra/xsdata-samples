@@ -23,7 +23,7 @@ class AckScheduleChangeReq(BaseReq1):
             "type": "Attribute",
         }
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -32,7 +32,7 @@ class AckScheduleChangeReq(BaseReq1):
             "max_length": 5,
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
@@ -40,7 +40,7 @@ class AckScheduleChangeReq(BaseReq1):
             "max_length": 15,
         },
     )
-    reservation_locator_code: None | str = field(
+    reservation_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ReservationLocatorCode",

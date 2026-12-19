@@ -32,7 +32,7 @@ class UdpNmEcu:
     class Meta:
         name = "UDP-NM-ECU"
 
-    nm_repeat_msg_indication_enabled: None | Boolean = field(
+    nm_repeat_msg_indication_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-REPEAT-MSG-INDICATION-ENABLED",
@@ -40,7 +40,7 @@ class UdpNmEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_synchronization_point_enabled: None | Boolean = field(
+    nm_synchronization_point_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-SYNCHRONIZATION-POINT-ENABLED",
@@ -48,14 +48,14 @@ class UdpNmEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

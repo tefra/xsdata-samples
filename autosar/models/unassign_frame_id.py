@@ -58,7 +58,7 @@ class UnassignFrameId:
     class Meta:
         name = "UNASSIGN-FRAME-ID"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -66,7 +66,7 @@ class UnassignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    delay: None | TimeValue = field(
+    delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DELAY",
@@ -74,7 +74,7 @@ class UnassignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    position_in_table: None | Integer = field(
+    position_in_table: Integer | None = field(
         default=None,
         metadata={
             "name": "POSITION-IN-TABLE",
@@ -82,7 +82,7 @@ class UnassignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    assigned_controller_ref: None | UnassignFrameId.AssignedControllerRef = (
+    assigned_controller_ref: UnassignFrameId.AssignedControllerRef | None = (
         field(
             default=None,
             metadata={
@@ -93,7 +93,7 @@ class UnassignFrameId:
         )
     )
     assigned_lin_slave_config_ref: (
-        None | UnassignFrameId.AssignedLinSlaveConfigRef
+        UnassignFrameId.AssignedLinSlaveConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -102,7 +102,7 @@ class UnassignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    message_id: None | PositiveInteger = field(
+    message_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MESSAGE-ID",
@@ -111,7 +111,7 @@ class UnassignFrameId:
         },
     )
     unassigned_frame_triggering_ref: (
-        None | UnassignFrameId.UnassignedFrameTriggeringRef
+        UnassignFrameId.UnassignedFrameTriggeringRef | None
     ) = field(
         default=None,
         metadata={
@@ -120,14 +120,14 @@ class UnassignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -25,7 +25,7 @@ class BookingHotelPnrElementPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        booking_hotel_pnr_element_rsp: None | BookingHotelPnrElementRsp = (
+        booking_hotel_pnr_element_rsp: BookingHotelPnrElementRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class BookingHotelPnrElementPortTypeServiceOutput:
             )
         )
         fault: (
-            None | BookingHotelPnrElementPortTypeServiceOutput.Body.Fault
+            BookingHotelPnrElementPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class BookingHotelPnrElementPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class BookingHotelPnrElementPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | BookingHotelPnrElementPortTypeServiceOutput.Body.Fault.Detail
+                BookingHotelPnrElementPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class BookingHotelPnrElementPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

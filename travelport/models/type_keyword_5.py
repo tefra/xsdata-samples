@@ -43,14 +43,14 @@ class TypeKeyword5:
             "max_length": 6,
         }
     )
-    number: None | object = field(
+    number: object | None = field(
         default=None,
         metadata={
             "name": "Number",
             "type": "Attribute",
         },
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "name": "Description",

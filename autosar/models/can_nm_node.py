@@ -141,7 +141,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | CanNmNode.ShortNameFragments = field(
+    short_name_fragments: CanNmNode.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -149,7 +149,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -157,7 +157,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -165,7 +165,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -173,7 +173,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -181,7 +181,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -189,7 +189,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CanNmNode.Annotations = field(
+    annotations: CanNmNode.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -197,7 +197,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    controller_ref: None | CanNmNode.ControllerRef = field(
+    controller_ref: CanNmNode.ControllerRef | None = field(
         default=None,
         metadata={
             "name": "CONTROLLER-REF",
@@ -205,7 +205,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    machine_ref: None | CanNmNode.MachineRef = field(
+    machine_ref: CanNmNode.MachineRef | None = field(
         default=None,
         metadata={
             "name": "MACHINE-REF",
@@ -213,7 +213,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_coord_cluster: None | PositiveInteger = field(
+    nm_coord_cluster: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NM-COORD-CLUSTER",
@@ -221,7 +221,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_coordinator_role: None | NmCoordinatorRoleEnum = field(
+    nm_coordinator_role: NmCoordinatorRoleEnum | None = field(
         default=None,
         metadata={
             "name": "NM-COORDINATOR-ROLE",
@@ -229,7 +229,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_if_ecu_ref: None | CanNmNode.NmIfEcuRef = field(
+    nm_if_ecu_ref: CanNmNode.NmIfEcuRef | None = field(
         default=None,
         metadata={
             "name": "NM-IF-ECU-REF",
@@ -237,7 +237,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_node_id: None | Integer = field(
+    nm_node_id: Integer | None = field(
         default=None,
         metadata={
             "name": "NM-NODE-ID",
@@ -245,7 +245,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_passive_mode_enabled: None | Boolean = field(
+    nm_passive_mode_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-PASSIVE-MODE-ENABLED",
@@ -253,7 +253,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rx_nm_pdu_refs: None | CanNmNode.RxNmPduRefs = field(
+    rx_nm_pdu_refs: CanNmNode.RxNmPduRefs | None = field(
         default=None,
         metadata={
             "name": "RX-NM-PDU-REFS",
@@ -261,7 +261,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tx_nm_pdu_refs: None | CanNmNode.TxNmPduRefs = field(
+    tx_nm_pdu_refs: CanNmNode.TxNmPduRefs | None = field(
         default=None,
         metadata={
             "name": "TX-NM-PDU-REFS",
@@ -269,7 +269,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -277,7 +277,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    all_nm_messages_keep_awake: None | Boolean = field(
+    all_nm_messages_keep_awake: Boolean | None = field(
         default=None,
         metadata={
             "name": "ALL-NM-MESSAGES-KEEP-AWAKE",
@@ -285,7 +285,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_car_wake_up_filter_enabled: None | Boolean = field(
+    nm_car_wake_up_filter_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-CAR-WAKE-UP-FILTER-ENABLED",
@@ -293,7 +293,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_car_wake_up_rx_enabled: None | Boolean = field(
+    nm_car_wake_up_rx_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-CAR-WAKE-UP-RX-ENABLED",
@@ -301,7 +301,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_msg_cycle_offset: None | TimeValue = field(
+    nm_msg_cycle_offset: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-MSG-CYCLE-OFFSET",
@@ -309,7 +309,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_msg_reduced_time: None | TimeValue = field(
+    nm_msg_reduced_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-MSG-REDUCED-TIME",
@@ -317,7 +317,7 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_range_config: None | CanNmRangeConfig = field(
+    nm_range_config: CanNmRangeConfig | None = field(
         default=None,
         metadata={
             "name": "NM-RANGE-CONFIG",
@@ -325,14 +325,14 @@ class CanNmNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -340,7 +340,7 @@ class CanNmNode:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

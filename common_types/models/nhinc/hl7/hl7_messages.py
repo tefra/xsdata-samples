@@ -44,7 +44,7 @@ class CreateFault201310RequestType:
 
 @dataclass(kw_only=True)
 class Create201302RequestType:
-    prpa201310_patient: None | PrpaMt201310Uv02Patient = field(
+    prpa201310_patient: PrpaMt201310Uv02Patient | None = field(
         default=None,
         metadata={
             "name": "PRPA201310Patient",
@@ -52,7 +52,7 @@ class Create201302RequestType:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    prpa201301_patient: None | PrpaMt201301Uv02Patient = field(
+    prpa201301_patient: PrpaMt201301Uv02Patient | None = field(
         default=None,
         metadata={
             "name": "PRPA201301Patient",
@@ -251,7 +251,7 @@ class PixconsumerPrpaIn201304UvrequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",
@@ -273,7 +273,7 @@ class PixconsumerPrpaIn201304UvsecuredRequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",
@@ -301,7 +301,7 @@ class PixconsumerPrpaIn201309UvrequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",
@@ -337,7 +337,7 @@ class PixconsumerPrpaIn201309UvsecuredRequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",

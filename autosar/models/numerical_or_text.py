@@ -42,7 +42,7 @@ class NumericalOrText:
     class Meta:
         name = "NUMERICAL-OR-TEXT"
 
-    vf: None | NumericalValueVariationPoint = field(
+    vf: NumericalValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "VF",
@@ -50,7 +50,7 @@ class NumericalOrText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vt: None | String = field(
+    vt: String | None = field(
         default=None,
         metadata={
             "name": "VT",
@@ -58,7 +58,7 @@ class NumericalOrText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -66,14 +66,14 @@ class NumericalOrText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -17,7 +17,7 @@ class BookingRulesFareReference:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
     value: str = field()
-    class_of_service: None | str = field(
+    class_of_service: str | None = field(
         default=None,
         metadata={
             "name": "ClassOfService",
@@ -26,7 +26,7 @@ class BookingRulesFareReference:
             "max_length": 2,
         },
     )
-    ticket_designator_code: None | str = field(
+    ticket_designator_code: str | None = field(
         default=None,
         metadata={
             "name": "TicketDesignatorCode",
@@ -35,21 +35,21 @@ class BookingRulesFareReference:
             "max_length": 20,
         },
     )
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
             "type": "Attribute",
         },
     )
-    upgrage_allowed: None | bool = field(
+    upgrage_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "UpgrageAllowed",
             "type": "Attribute",
         },
     )
-    upgrade_class_of_service: None | str = field(
+    upgrade_class_of_service: str | None = field(
         default=None,
         metadata={
             "name": "UpgradeClassOfService",

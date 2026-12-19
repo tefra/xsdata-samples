@@ -58,7 +58,7 @@ class VehicleUpsellQualify:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -87,7 +87,7 @@ class VehicleUpsellQualify:
             "pattern": r"[^:Z].*",
         }
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -96,14 +96,14 @@ class VehicleUpsellQualify:
             "max_length": 5,
         },
     )
-    pickup_date_time: None | str = field(
+    pickup_date_time: str | None = field(
         default=None,
         metadata={
             "name": "PickupDateTime",
             "type": "Attribute",
         },
     )
-    pickup_location: None | str = field(
+    pickup_location: str | None = field(
         default=None,
         metadata={
             "name": "PickupLocation",
@@ -112,14 +112,14 @@ class VehicleUpsellQualify:
             "white_space": "collapse",
         },
     )
-    return_date_time: None | str = field(
+    return_date_time: str | None = field(
         default=None,
         metadata={
             "name": "ReturnDateTime",
             "type": "Attribute",
         },
     )
-    return_location: None | str = field(
+    return_location: str | None = field(
         default=None,
         metadata={
             "name": "ReturnLocation",
@@ -128,70 +128,70 @@ class VehicleUpsellQualify:
             "white_space": "collapse",
         },
     )
-    pickup_location_type: None | TypeVehicleLocation = field(
+    pickup_location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "PickupLocationType",
             "type": "Attribute",
         },
     )
-    return_location_type: None | TypeVehicleLocation = field(
+    return_location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "ReturnLocationType",
             "type": "Attribute",
         },
     )
-    pickup_location_number: None | str = field(
+    pickup_location_number: str | None = field(
         default=None,
         metadata={
             "name": "PickupLocationNumber",
             "type": "Attribute",
         },
     )
-    return_location_number: None | str = field(
+    return_location_number: str | None = field(
         default=None,
         metadata={
             "name": "ReturnLocationNumber",
             "type": "Attribute",
         },
     )
-    air_conditioning: None | bool = field(
+    air_conditioning: bool | None = field(
         default=None,
         metadata={
             "name": "AirConditioning",
             "type": "Attribute",
         },
     )
-    transmission_type: None | TypeVehicleTransmission = field(
+    transmission_type: TypeVehicleTransmission | None = field(
         default=None,
         metadata={
             "name": "TransmissionType",
             "type": "Attribute",
         },
     )
-    vehicle_class: None | TypeVehicleClass = field(
+    vehicle_class: TypeVehicleClass | None = field(
         default=None,
         metadata={
             "name": "VehicleClass",
             "type": "Attribute",
         },
     )
-    category: None | TypeVehicleCategory = field(
+    category: TypeVehicleCategory | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    door_count: None | TypeDoorCount = field(
+    door_count: TypeDoorCount | None = field(
         default=None,
         metadata={
             "name": "DoorCount",
             "type": "Attribute",
         },
     )
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",
@@ -199,14 +199,14 @@ class VehicleUpsellQualify:
             "max_length": 10,
         },
     )
-    rate_category: None | TypeRateCategory = field(
+    rate_category: TypeRateCategory | None = field(
         default=None,
         metadata={
             "name": "RateCategory",
             "type": "Attribute",
         },
     )
-    discount_number: None | str = field(
+    discount_number: str | None = field(
         default=None,
         metadata={
             "name": "DiscountNumber",
@@ -214,21 +214,21 @@ class VehicleUpsellQualify:
             "max_length": 25,
         },
     )
-    offer_ref: None | str = field(
+    offer_ref: str | None = field(
         default=None,
         metadata={
             "name": "OfferRef",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

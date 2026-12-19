@@ -118,7 +118,7 @@ class RptExecutableEntityEvent:
         }
     )
     short_name_fragments: (
-        None | RptExecutableEntityEvent.ShortNameFragments
+        RptExecutableEntityEvent.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -127,7 +127,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -167,7 +167,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RptExecutableEntityEvent.Annotations = field(
+    annotations: RptExecutableEntityEvent.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -176,7 +176,7 @@ class RptExecutableEntityEvent:
         },
     )
     execution_context_refs: (
-        None | RptExecutableEntityEvent.ExecutionContextRefs
+        RptExecutableEntityEvent.ExecutionContextRefs | None
     ) = field(
         default=None,
         metadata={
@@ -185,7 +185,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mc_data_assignments: None | RptExecutableEntityEvent.McDataAssignments = (
+    mc_data_assignments: RptExecutableEntityEvent.McDataAssignments | None = (
         field(
             default=None,
             metadata={
@@ -195,7 +195,7 @@ class RptExecutableEntityEvent:
             },
         )
     )
-    rpt_event_id: None | PositiveInteger = field(
+    rpt_event_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "RPT-EVENT-ID",
@@ -203,7 +203,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_executable_entity_properties: None | RptExecutableEntityProperties = (
+    rpt_executable_entity_properties: RptExecutableEntityProperties | None = (
         field(
             default=None,
             metadata={
@@ -213,7 +213,7 @@ class RptExecutableEntityEvent:
             },
         )
     )
-    rpt_impl_policy: None | RptImplPolicy = field(
+    rpt_impl_policy: RptImplPolicy | None = field(
         default=None,
         metadata={
             "name": "RPT-IMPL-POLICY",
@@ -222,7 +222,7 @@ class RptExecutableEntityEvent:
         },
     )
     rpt_service_point_post_refs: (
-        None | RptExecutableEntityEvent.RptServicePointPostRefs
+        RptExecutableEntityEvent.RptServicePointPostRefs | None
     ) = field(
         default=None,
         metadata={
@@ -232,7 +232,7 @@ class RptExecutableEntityEvent:
         },
     )
     rpt_service_point_pre_refs: (
-        None | RptExecutableEntityEvent.RptServicePointPreRefs
+        RptExecutableEntityEvent.RptServicePointPreRefs | None
     ) = field(
         default=None,
         metadata={
@@ -241,7 +241,7 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -249,14 +249,14 @@ class RptExecutableEntityEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -264,7 +264,7 @@ class RptExecutableEntityEvent:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

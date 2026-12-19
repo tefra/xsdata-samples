@@ -33,7 +33,7 @@ class AutoSeatAssignment:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",
@@ -60,7 +60,7 @@ class AutoSeatAssignment:
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

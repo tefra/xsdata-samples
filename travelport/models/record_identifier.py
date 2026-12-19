@@ -23,7 +23,7 @@ class RecordIdentifier:
             "max_length": 8,
         }
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -32,7 +32,7 @@ class RecordIdentifier:
             "max_length": 5,
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",

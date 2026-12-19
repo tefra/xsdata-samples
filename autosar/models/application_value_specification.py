@@ -51,7 +51,7 @@ class ApplicationValueSpecification:
     class Meta:
         name = "APPLICATION-VALUE-SPECIFICATION"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -59,7 +59,7 @@ class ApplicationValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -67,7 +67,7 @@ class ApplicationValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | Identifier = field(
+    category: Identifier | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -75,7 +75,7 @@ class ApplicationValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_axis_conts: None | ApplicationValueSpecification.SwAxisConts = field(
+    sw_axis_conts: ApplicationValueSpecification.SwAxisConts | None = field(
         default=None,
         metadata={
             "name": "SW-AXIS-CONTS",
@@ -83,7 +83,7 @@ class ApplicationValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_value_cont: None | SwValueCont = field(
+    sw_value_cont: SwValueCont | None = field(
         default=None,
         metadata={
             "name": "SW-VALUE-CONT",
@@ -91,14 +91,14 @@ class ApplicationValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -295,16 +295,16 @@ obj = TradeItemLocationProfile(
     item_management_profile=[
         ItemManagementProfile(
             frozen_period_days_numeric=FrozenPeriodDaysNumeric(
-                value=Decimal('3')
+                value=Decimal(3)
             ),
             minimum_inventory_quantity=MinimumInventoryQuantity(
-                value=Decimal('8')
+                value=Decimal(8)
             ),
             multiple_order_quantity=MultipleOrderQuantity(
-                value=Decimal('1')
+                value=Decimal(1)
             ),
             order_interval_days_numeric=OrderIntervalDaysNumeric(
-                value=Decimal('3')
+                value=Decimal(3)
             ),
             replenishment_owner_description=[
                 ReplenishmentOwnerDescription(
@@ -312,10 +312,10 @@ obj = TradeItemLocationProfile(
                 ),
             ],
             target_service_percent=TargetServicePercent(
-                value=Decimal('1')
+                value=Decimal(1)
             ),
             target_inventory_quantity=TargetInventoryQuantity(
-                value=Decimal('20'),
+                value=Decimal(20),
                 unit_code='KGM'
             ),
             effective_period=EffectivePeriod(
@@ -353,11 +353,11 @@ obj = TradeItemLocationProfile(
             ),
             item_location_quantity=ItemLocationQuantity(
                 lead_time_measure=LeadTimeMeasure(
-                    value=Decimal('3'),
+                    value=Decimal(3),
                     unit_code='DAY'
                 ),
                 minimum_quantity=MinimumQuantity(
-                    value=Decimal('2')
+                    value=Decimal(2)
                 )
             )
         ),

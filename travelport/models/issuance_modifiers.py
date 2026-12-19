@@ -37,7 +37,7 @@ class IssuanceModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    form_of_payment_ref: None | FormOfPaymentRef1 = field(
+    form_of_payment_ref: FormOfPaymentRef1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",
@@ -45,7 +45,7 @@ class IssuanceModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    form_of_payment: None | FormOfPayment1 = field(
+    form_of_payment: FormOfPayment1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -53,28 +53,28 @@ class IssuanceModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    customer_receipt_info: None | CustomerReceiptInfo = field(
+    customer_receipt_info: CustomerReceiptInfo | None = field(
         default=None,
         metadata={
             "name": "CustomerReceiptInfo",
             "type": "Element",
         },
     )
-    emdendorsement: None | Emdendorsement = field(
+    emdendorsement: Emdendorsement | None = field(
         default=None,
         metadata={
             "name": "EMDEndorsement",
             "type": "Element",
         },
     )
-    emdcommission: None | Emdcommission = field(
+    emdcommission: Emdcommission | None = field(
         default=None,
         metadata={
             "name": "EMDCommission",
             "type": "Element",
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",

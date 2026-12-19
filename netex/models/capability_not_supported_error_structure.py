@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilityNotSupportedErrorStructure(ErrorCodeStructure):
-    capability_ref: None | str = field(
+    capability_ref: str | None = field(
         default=None,
         metadata={
             "name": "CapabilityRef",

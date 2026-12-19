@@ -34,7 +34,7 @@ class PPortInCompositionInstanceRef:
         name = "P-PORT-IN-COMPOSITION-INSTANCE-REF"
 
     context_component_ref: (
-        None | PPortInCompositionInstanceRef.ContextComponentRef
+        PPortInCompositionInstanceRef.ContextComponentRef | None
     ) = field(
         default=None,
         metadata={
@@ -43,7 +43,7 @@ class PPortInCompositionInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_p_port_ref: None | PPortInCompositionInstanceRef.TargetPPortRef = (
+    target_p_port_ref: PPortInCompositionInstanceRef.TargetPPortRef | None = (
         field(
             default=None,
             metadata={
@@ -53,14 +53,14 @@ class PPortInCompositionInstanceRef:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

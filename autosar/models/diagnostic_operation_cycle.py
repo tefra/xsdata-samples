@@ -107,7 +107,7 @@ class DiagnosticOperationCycle:
         }
     )
     short_name_fragments: (
-        None | DiagnosticOperationCycle.ShortNameFragments
+        DiagnosticOperationCycle.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -116,7 +116,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -124,7 +124,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -132,7 +132,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -140,7 +140,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -148,7 +148,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -156,7 +156,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticOperationCycle.Annotations = field(
+    annotations: DiagnosticOperationCycle.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -164,7 +164,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -172,7 +172,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    automatic_end: None | Boolean = field(
+    automatic_end: Boolean | None = field(
         default=None,
         metadata={
             "name": "AUTOMATIC-END",
@@ -180,7 +180,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cycle_autostart: None | Boolean = field(
+    cycle_autostart: Boolean | None = field(
         default=None,
         metadata={
             "name": "CYCLE-AUTOSTART",
@@ -188,7 +188,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cycle_status_storage: None | Boolean = field(
+    cycle_status_storage: Boolean | None = field(
         default=None,
         metadata={
             "name": "CYCLE-STATUS-STORAGE",
@@ -196,7 +196,7 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_value: None | DiagnosticOperationCycleTypeEnum = field(
+    type_value: DiagnosticOperationCycleTypeEnum | None = field(
         default=None,
         metadata={
             "name": "TYPE",
@@ -204,14 +204,14 @@ class DiagnosticOperationCycle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -219,7 +219,7 @@ class DiagnosticOperationCycle:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

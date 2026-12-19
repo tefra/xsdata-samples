@@ -44,14 +44,14 @@ class HistoryElement2:
         name = "HistoryElement"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    original: None | TypeHistorySubElement2 = field(
+    original: TypeHistorySubElement2 | None = field(
         default=None,
         metadata={
             "name": "Original",
             "type": "Element",
         },
     )
-    new: None | TypeHistorySubElement2 = field(
+    new: TypeHistorySubElement2 | None = field(
         default=None,
         metadata={
             "name": "New",
@@ -90,7 +90,7 @@ class HistoryElement2:
             "max_length": 50,
         }
     )
-    correlation_element: None | str = field(
+    correlation_element: str | None = field(
         default=None,
         metadata={
             "name": "CorrelationElement",
@@ -98,7 +98,7 @@ class HistoryElement2:
             "max_length": 50,
         },
     )
-    correlation_value: None | str = field(
+    correlation_value: str | None = field(
         default=None,
         metadata={
             "name": "CorrelationValue",

@@ -69,7 +69,7 @@ class ImplementationDataTypeElementInSystemRef:
     class Meta:
         name = "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-SYSTEM-REF"
 
-    tag_id: None | PositiveInteger = field(
+    tag_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TAG-ID",
@@ -77,7 +77,7 @@ class ImplementationDataTypeElementInSystemRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_ref: None | ImplementationDataTypeElementInSystemRef.BaseRef = field(
+    base_ref: ImplementationDataTypeElementInSystemRef.BaseRef | None = field(
         default=None,
         metadata={
             "name": "BASE-REF",
@@ -86,7 +86,7 @@ class ImplementationDataTypeElementInSystemRef:
         },
     )
     context_swc_prototype_refs: (
-        None | ImplementationDataTypeElementInSystemRef.ContextSwcPrototypeRefs
+        ImplementationDataTypeElementInSystemRef.ContextSwcPrototypeRefs | None
     ) = field(
         default=None,
         metadata={
@@ -96,7 +96,7 @@ class ImplementationDataTypeElementInSystemRef:
         },
     )
     context_port_prototype_ref: (
-        None | ImplementationDataTypeElementInSystemRef.ContextPortPrototypeRef
+        ImplementationDataTypeElementInSystemRef.ContextPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -106,7 +106,7 @@ class ImplementationDataTypeElementInSystemRef:
         },
     )
     root_data_prototype_ref: (
-        None | ImplementationDataTypeElementInSystemRef.RootDataPrototypeRef
+        ImplementationDataTypeElementInSystemRef.RootDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -116,8 +116,8 @@ class ImplementationDataTypeElementInSystemRef:
         },
     )
     context_implementation_data_element_refs: (
-        None
-        | ImplementationDataTypeElementInSystemRef.ContextImplementationDataElementRefs
+        ImplementationDataTypeElementInSystemRef.ContextImplementationDataElementRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -127,8 +127,8 @@ class ImplementationDataTypeElementInSystemRef:
         },
     )
     target_implementation_data_type_element_ref: (
-        None
-        | ImplementationDataTypeElementInSystemRef.TargetImplementationDataTypeElementRef
+        ImplementationDataTypeElementInSystemRef.TargetImplementationDataTypeElementRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -137,14 +137,14 @@ class ImplementationDataTypeElementInSystemRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

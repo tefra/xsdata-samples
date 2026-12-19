@@ -27,14 +27,14 @@ class TypeVehicleVendorLocation(TypeVendorLocation1):
     class Meta:
         name = "typeVehicleVendorLocation"
 
-    location_type: None | TypeVehicleLocation = field(
+    location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "LocationType",
             "type": "Attribute",
         },
     )
-    location_code: None | str = field(
+    location_code: str | None = field(
         default=None,
         metadata={
             "name": "LocationCode",
@@ -43,7 +43,7 @@ class TypeVehicleVendorLocation(TypeVendorLocation1):
             "white_space": "collapse",
         },
     )
-    type_value: None | TypeVehicleVendorLocationType = field(
+    type_value: TypeVehicleVendorLocationType | None = field(
         default=None,
         metadata={
             "name": "Type",

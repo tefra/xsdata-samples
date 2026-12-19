@@ -24,7 +24,7 @@ class TimeDemandProfileVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "TimeDemandProfile_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -33,7 +33,7 @@ class TimeDemandProfileVersionStructure(DataManagedObjectStructure):
         },
     )
     time_demand_type_ref_or_timeband_ref: (
-        None | TimeDemandTypeRef | TimebandRef
+        TimeDemandTypeRef | TimebandRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,11 +53,11 @@ class TimeDemandProfileVersionStructure(DataManagedObjectStructure):
         },
     )
     journey_pattern_ref: (
-        None
-        | ServiceJourneyPatternRef
+        ServiceJourneyPatternRef
         | ServicePatternRef
         | DeadRunJourneyPatternRef
         | JourneyPatternRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -86,7 +86,7 @@ class TimeDemandProfileVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    vehicle_journey_ref: None | DeadRunRef | VehicleJourneyRef = field(
+    vehicle_journey_ref: DeadRunRef | VehicleJourneyRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -104,7 +104,7 @@ class TimeDemandProfileVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    members: None | TimeDemandProfileMembersRelStructure = field(
+    members: TimeDemandProfileMembersRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

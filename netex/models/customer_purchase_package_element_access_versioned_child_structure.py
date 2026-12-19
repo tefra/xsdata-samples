@@ -27,7 +27,7 @@ class CustomerPurchasePackageElementAccessVersionedChildStructure(
         name = "CustomerPurchasePackageElementAccess_VersionedChildStructure"
 
     customer_purchase_package_element_ref: (
-        None | CustomerPurchasePackageElementRef
+        CustomerPurchasePackageElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -36,7 +36,7 @@ class CustomerPurchasePackageElementAccessVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    validable_element_ref: None | ValidableElementRef = field(
+    validable_element_ref: ValidableElementRef | None = field(
         default=None,
         metadata={
             "name": "ValidableElementRef",
@@ -44,7 +44,7 @@ class CustomerPurchasePackageElementAccessVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_structure_element_ref: None | FareStructureElementRef = field(
+    fare_structure_element_ref: FareStructureElementRef | None = field(
         default=None,
         metadata={
             "name": "FareStructureElementRef",
@@ -53,7 +53,7 @@ class CustomerPurchasePackageElementAccessVersionedChildStructure(
         },
     )
     fare_structure_element_in_sequence_ref: (
-        None | FareStructureElementInSequenceRef
+        FareStructureElementInSequenceRef | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class CustomerPurchasePackageElementAccessVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    marked_as: None | MarkedAsEnumeration = field(
+    marked_as: MarkedAsEnumeration | None = field(
         default=None,
         metadata={
             "name": "MarkedAs",
@@ -70,7 +70,7 @@ class CustomerPurchasePackageElementAccessVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    access_number: None | int = field(
+    access_number: int | None = field(
         default=None,
         metadata={
             "name": "AccessNumber",
@@ -79,7 +79,7 @@ class CustomerPurchasePackageElementAccessVersionedChildStructure(
         },
     )
     validity_parameter_assignments: (
-        None | CustomerPurchaseParameterAssignmentsRelStructure
+        CustomerPurchaseParameterAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={

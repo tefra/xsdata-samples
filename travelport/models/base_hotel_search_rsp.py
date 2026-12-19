@@ -30,7 +30,7 @@ class BaseHotelSearchRsp(BaseSearchRsp1):
         Postal Code searches. Valid values: "1"-"8". Providers 1G, 1V.
     """
 
-    reference_point: None | TypeHotelReferencePoint = field(
+    reference_point: TypeHotelReferencePoint | None = field(
         default=None,
         metadata={
             "name": "ReferencePoint",
@@ -47,7 +47,7 @@ class BaseHotelSearchRsp(BaseSearchRsp1):
             "max_occurs": 999,
         },
     )
-    marketing_information: None | MarketingInformation1 = field(
+    marketing_information: MarketingInformation1 | None = field(
         default=None,
         metadata={
             "name": "MarketingInformation",
@@ -55,7 +55,7 @@ class BaseHotelSearchRsp(BaseSearchRsp1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    host_token: None | HostToken1 = field(
+    host_token: HostToken1 | None = field(
         default=None,
         metadata={
             "name": "HostToken",
@@ -63,7 +63,7 @@ class BaseHotelSearchRsp(BaseSearchRsp1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    address_search_quality: None | int = field(
+    address_search_quality: int | None = field(
         default=None,
         metadata={
             "name": "AddressSearchQuality",

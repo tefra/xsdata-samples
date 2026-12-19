@@ -191,20 +191,20 @@ class XhtmlBrType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -225,33 +225,33 @@ class XhtmlColType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -263,34 +263,34 @@ class XhtmlColType:
             "type": "Attribute",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d*\*",
         },
     )
-    align: None | XhtmlColTypeAlign = field(
+    align: XhtmlColTypeAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: None | XhtmlColTypeValign = field(
+    valign: XhtmlColTypeValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -311,33 +311,33 @@ class XhtmlHrType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -350,7 +350,7 @@ class XhtmlParamType:
     class Meta:
         name = "xhtml.param.type"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -361,7 +361,7 @@ class XhtmlParamType:
             "type": "Attribute",
         }
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -373,7 +373,7 @@ class XhtmlParamType:
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -395,33 +395,33 @@ class XhtmlInlPresType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -572,33 +572,33 @@ class XhtmlAddressType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -756,33 +756,33 @@ class XhtmlColgroupType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -794,34 +794,34 @@ class XhtmlColgroupType:
             "type": "Attribute",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d*\*",
         },
     )
-    align: None | XhtmlColgroupTypeAlign = field(
+    align: XhtmlColgroupTypeAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: None | XhtmlColgroupTypeValign = field(
+    valign: XhtmlColgroupTypeValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -884,45 +884,45 @@ class XhtmlEditType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    cite: None | str = field(
+    cite: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    datetime: None | XmlDateTime = field(
+    datetime: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1193,33 +1193,33 @@ class XhtmlAbbrType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1533,39 +1533,39 @@ class XhtmlBlockquoteType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    cite: None | str = field(
+    cite: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1586,33 +1586,33 @@ class XhtmlH1Type:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1799,33 +1799,33 @@ class XhtmlH2Type:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2012,33 +2012,33 @@ class XhtmlH3Type:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2225,33 +2225,33 @@ class XhtmlH4Type:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2438,33 +2438,33 @@ class XhtmlH5Type:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2651,33 +2651,33 @@ class XhtmlH6Type:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2864,33 +2864,33 @@ class XhtmlPType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3077,33 +3077,33 @@ class XhtmlPreType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3249,33 +3249,33 @@ class XhtmlAcronymType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3462,33 +3462,33 @@ class XhtmlDivType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3755,33 +3755,33 @@ class XhtmlCiteType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3968,33 +3968,33 @@ class XhtmlCodeType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4181,33 +4181,33 @@ class XhtmlDfnType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4394,33 +4394,33 @@ class XhtmlEmType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4607,33 +4607,33 @@ class XhtmlKbdType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4820,33 +4820,33 @@ class XhtmlSampType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5033,33 +5033,33 @@ class XhtmlStrongType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5246,33 +5246,33 @@ class XhtmlVarType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5459,39 +5459,39 @@ class XhtmlQType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    cite: None | str = field(
+    cite: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5678,33 +5678,33 @@ class XhtmlSpanType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5891,58 +5891,58 @@ class XhtmlAType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charset: None | str = field(
+    charset: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5962,14 +5962,14 @@ class XhtmlAType:
             "tokens": True,
         },
     )
-    accesskey: None | str = field(
+    accesskey: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    tabindex: None | int = field(
+    tabindex: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6151,33 +6151,33 @@ class XhtmlDdType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6444,33 +6444,33 @@ class XhtmlDtType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6671,33 +6671,33 @@ class XhtmlDlType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6718,33 +6718,33 @@ class XhtmlLiType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7019,33 +7019,33 @@ class XhtmlOlType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7074,33 +7074,33 @@ class XhtmlUlType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7121,70 +7121,70 @@ class XhtmlObjectType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    declare: None | XhtmlObjectTypeDeclare = field(
+    declare: XhtmlObjectTypeDeclare | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    classid: None | str = field(
+    classid: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    codebase: None | str = field(
+    codebase: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    data: None | str = field(
+    data: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    codetype: None | str = field(
+    codetype: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7197,33 +7197,33 @@ class XhtmlObjectType:
             "tokens": True,
         },
     )
-    standby: None | str = field(
+    standby: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    height: None | str = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
-        },
-    )
-    width: None | str = field(
+    height: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    name: None | str = field(
+    width: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\d+[%]|\d*\.\d+[%]",
+        },
+    )
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    tabindex: None | int = field(
+    tabindex: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7495,33 +7495,33 @@ class XhtmlCaptionType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7708,33 +7708,33 @@ class XhtmlHeadingType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7921,45 +7921,45 @@ class XhtmlTdType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    abbr: None | str = field(
+    abbr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    axis: None | str = field(
+    axis: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7972,7 +7972,7 @@ class XhtmlTdType:
             "tokens": True,
         },
     )
-    scope: None | XhtmlTdTypeScope = field(
+    scope: XhtmlTdTypeScope | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7990,27 +7990,27 @@ class XhtmlTdType:
             "type": "Attribute",
         },
     )
-    align: None | XhtmlTdTypeAlign = field(
+    align: XhtmlTdTypeAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: None | XhtmlTdTypeValign = field(
+    valign: XhtmlTdTypeValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8277,45 +8277,45 @@ class XhtmlThType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    abbr: None | str = field(
+    abbr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    axis: None | str = field(
+    axis: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8328,7 +8328,7 @@ class XhtmlThType:
             "tokens": True,
         },
     )
-    scope: None | XhtmlThTypeScope = field(
+    scope: XhtmlThTypeScope | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8346,27 +8346,27 @@ class XhtmlThType:
             "type": "Attribute",
         },
     )
-    align: None | XhtmlThTypeAlign = field(
+    align: XhtmlThTypeAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: None | XhtmlThTypeValign = field(
+    valign: XhtmlThTypeValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8647,59 +8647,59 @@ class XhtmlTrType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: None | XhtmlTrTypeAlign = field(
+    align: XhtmlTrTypeAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: None | XhtmlTrTypeValign = field(
+    valign: XhtmlTrTypeValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8728,59 +8728,59 @@ class XhtmlTbodyType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: None | XhtmlTbodyTypeAlign = field(
+    align: XhtmlTbodyTypeAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: None | XhtmlTbodyTypeValign = field(
+    valign: XhtmlTbodyTypeValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8809,59 +8809,59 @@ class XhtmlTfootType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: None | XhtmlTfootTypeAlign = field(
+    align: XhtmlTfootTypeAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: None | XhtmlTfootTypeValign = field(
+    valign: XhtmlTfootTypeValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8890,59 +8890,59 @@ class XhtmlTheadType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: None | XhtmlTheadTypeAlign = field(
+    align: XhtmlTheadTypeAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "length": 1,
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    valign: None | XhtmlTheadTypeValign = field(
+    valign: XhtmlTheadTypeValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8955,7 +8955,7 @@ class XhtmlTableType:
     class Meta:
         name = "xhtml.table.type"
 
-    caption: None | XhtmlCaptionType = field(
+    caption: XhtmlCaptionType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -8976,14 +8976,14 @@ class XhtmlTableType:
             "namespace": "http://www.w3.org/1999/xhtml",
         },
     )
-    thead: None | XhtmlTheadType = field(
+    thead: XhtmlTheadType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.w3.org/1999/xhtml",
         },
     )
-    tfoot: None | XhtmlTfootType = field(
+    tfoot: XhtmlTfootType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -9012,77 +9012,77 @@ class XhtmlTableType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "class",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    summary: None | str = field(
+    summary: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    width: None | str = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\d+[%]|\d*\.\d+[%]",
-        },
-    )
-    border: None | int = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    frame: None | XhtmlTableTypeFrame = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    rules: None | XhtmlTableTypeRules = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    cellspacing: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\d+[%]|\d*\.\d+[%]",
         },
     )
-    cellpadding: None | str = field(
+    border: int | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    frame: XhtmlTableTypeFrame | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    rules: XhtmlTableTypeRules | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    cellspacing: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\d+[%]|\d*\.\d+[%]",
+        },
+    )
+    cellpadding: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

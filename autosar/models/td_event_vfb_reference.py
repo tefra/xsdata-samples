@@ -102,7 +102,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TdEventVfbReference.ShortNameFragments = (
+    short_name_fragments: TdEventVfbReference.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -112,7 +112,7 @@ class TdEventVfbReference:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TdEventVfbReference.Annotations = field(
+    annotations: TdEventVfbReference.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -160,7 +160,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -168,7 +168,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    occurrence_expression: None | TdEventOccurrenceExpression = field(
+    occurrence_expression: TdEventOccurrenceExpression | None = field(
         default=None,
         metadata={
             "name": "OCCURRENCE-EXPRESSION",
@@ -176,7 +176,7 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    component_iref: None | ComponentInCompositionInstanceRef = field(
+    component_iref: ComponentInCompositionInstanceRef | None = field(
         default=None,
         metadata={
             "name": "COMPONENT-IREF",
@@ -185,7 +185,7 @@ class TdEventVfbReference:
         },
     )
     referenced_td_event_vfb_ref: (
-        None | TdEventVfbReference.ReferencedTdEventVfbRef
+        TdEventVfbReference.ReferencedTdEventVfbRef | None
     ) = field(
         default=None,
         metadata={
@@ -194,14 +194,14 @@ class TdEventVfbReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -209,7 +209,7 @@ class TdEventVfbReference:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

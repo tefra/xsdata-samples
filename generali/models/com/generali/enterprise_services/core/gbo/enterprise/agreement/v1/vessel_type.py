@@ -22,7 +22,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class VesselType(BaseIdentifiedComponentType):
-    imo_number: None | str = field(
+    imo_number: str | None = field(
         default=None,
         metadata={
             "name": "ImoNumber",
@@ -30,7 +30,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    top: None | bool = field(
+    top: bool | None = field(
         default=None,
         metadata={
             "name": "Top",
@@ -38,7 +38,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    flag: None | str = field(
+    flag: str | None = field(
         default=None,
         metadata={
             "name": "Flag",
@@ -46,7 +46,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -54,7 +54,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    segment: None | str = field(
+    segment: str | None = field(
         default=None,
         metadata={
             "name": "Segment",
@@ -62,7 +62,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    gross_tonnage: None | NumericType = field(
+    gross_tonnage: NumericType | None = field(
         default=None,
         metadata={
             "name": "GrossTonnage",
@@ -70,7 +70,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    dwt: None | NumericType = field(
+    dwt: NumericType | None = field(
         default=None,
         metadata={
             "name": "DWT",
@@ -78,7 +78,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    score: None | NumberType = field(
+    score: NumberType | None = field(
         default=None,
         metadata={
             "name": "Score",
@@ -86,7 +86,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    classification_society: None | str = field(
+    classification_society: str | None = field(
         default=None,
         metadata={
             "name": "ClassificationSociety",
@@ -94,7 +94,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    built_year: None | int = field(
+    built_year: int | None = field(
         default=None,
         metadata={
             "name": "BuiltYear",
@@ -102,7 +102,7 @@ class VesselType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    vessel_interests: None | VesselTypeVesselInterests = field(
+    vessel_interests: VesselTypeVesselInterests | None = field(
         default=None,
         metadata={
             "name": "VesselInterests",

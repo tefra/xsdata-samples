@@ -13,14 +13,14 @@ class GenericMediaSearchResultType(SearchResultType):
     class Meta:
         name = "genericMediaSearchResultType"
 
-    facets: None | MediaFacetsResultType = field(
+    facets: MediaFacetsResultType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    selected_facets: None | MediaFacetsResultType = field(
+    selected_facets: MediaFacetsResultType | None = field(
         default=None,
         metadata={
             "name": "selectedFacets",

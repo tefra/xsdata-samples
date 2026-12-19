@@ -35,7 +35,7 @@ class ClientIdMapping:
     class Meta:
         name = "CLIENT-ID-MAPPING"
 
-    system_signal_ref: None | ClientIdMapping.SystemSignalRef = field(
+    system_signal_ref: ClientIdMapping.SystemSignalRef | None = field(
         default=None,
         metadata={
             "name": "SYSTEM-SIGNAL-REF",
@@ -43,14 +43,14 @@ class ClientIdMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

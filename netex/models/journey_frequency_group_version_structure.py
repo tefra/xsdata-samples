@@ -27,7 +27,7 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    first_day_offset: None | int = field(
+    first_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "FirstDayOffset",
@@ -36,7 +36,7 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "empty_value": "0",
         },
     )
-    last_departure_time: None | XmlTime = field(
+    last_departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "LastDepartureTime",
@@ -44,7 +44,7 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    last_day_offset: None | int = field(
+    last_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "LastDayOffset",
@@ -53,7 +53,7 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "empty_value": "0",
         },
     )
-    time_demand_types: None | TimeDemandTypeRefsRelStructure = field(
+    time_demand_types: TimeDemandTypeRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeDemandTypes",
@@ -61,7 +61,7 @@ class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journeys: None | ExplicitJourneyRefsRelStructure = field(
+    journeys: ExplicitJourneyRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

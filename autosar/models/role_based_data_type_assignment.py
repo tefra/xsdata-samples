@@ -44,7 +44,7 @@ class RoleBasedDataTypeAssignment:
     class Meta:
         name = "ROLE-BASED-DATA-TYPE-ASSIGNMENT"
 
-    role: None | Identifier = field(
+    role: Identifier | None = field(
         default=None,
         metadata={
             "name": "ROLE",
@@ -53,7 +53,7 @@ class RoleBasedDataTypeAssignment:
         },
     )
     used_implementation_data_type_ref: (
-        None | RoleBasedDataTypeAssignment.UsedImplementationDataTypeRef
+        RoleBasedDataTypeAssignment.UsedImplementationDataTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class RoleBasedDataTypeAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -70,14 +70,14 @@ class RoleBasedDataTypeAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

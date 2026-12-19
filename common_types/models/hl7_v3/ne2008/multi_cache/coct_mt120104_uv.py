@@ -34,7 +34,7 @@ class CoctMt120104UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -50,7 +50,7 @@ class CoctMt120104UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_entity: None | CoctMt090001Uv01AssignedEntity = field(
+    assigned_entity: CoctMt090001Uv01AssignedEntity | None = field(
         metadata={
             "name": "assignedEntity",
             "type": "Element",
@@ -58,7 +58,7 @@ class CoctMt120104UvAuthor:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -96,7 +96,7 @@ class CoctMt120104UvObservationDx:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -112,7 +112,7 @@ class CoctMt120104UvObservationDx:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | Ii = field(
+    id: Ii | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -132,7 +132,7 @@ class CoctMt120104UvObservationDx:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -146,7 +146,7 @@ class CoctMt120104UvObservationDx:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    target_site_code: None | Cd = field(
+    target_site_code: Cd | None = field(
         default=None,
         metadata={
             "name": "targetSiteCode",
@@ -154,7 +154,7 @@ class CoctMt120104UvObservationDx:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    author: list[None | CoctMt120104UvAuthor] = field(
+    author: list[CoctMt120104UvAuthor | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -162,7 +162,7 @@ class CoctMt120104UvObservationDx:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

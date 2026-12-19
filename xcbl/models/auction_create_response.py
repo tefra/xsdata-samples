@@ -320,14 +320,14 @@ class AuctionCreateResponsePurpose:
 
 @dataclass(kw_only=True)
 class AuctionCreateSummary:
-    total_number_of_auction_items: None | TotalNumberOfAuctionItems = field(
+    total_number_of_auction_items: TotalNumberOfAuctionItems | None = field(
         default=None,
         metadata={
             "name": "TotalNumberOfAuctionItems",
             "type": "Element",
         },
     )
-    total_number_of_participants: None | TotalNumberOfParticipants = field(
+    total_number_of_participants: TotalNumberOfParticipants | None = field(
         default=None,
         metadata={
             "name": "TotalNumberOfParticipants",
@@ -354,7 +354,7 @@ class AuctionItemAttribute:
             "type": "Element",
         }
     )
-    auction_attribute_description: None | AuctionAttributeDescription = field(
+    auction_attribute_description: AuctionAttributeDescription | None = field(
         default=None,
         metadata={
             "name": "AuctionAttributeDescription",
@@ -368,7 +368,7 @@ class AuctionItemAttribute:
         }
     )
     auction_attribute_data_type_coded_other: (
-        None | AuctionAttributeDataTypeCodedOther
+        AuctionAttributeDataTypeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -376,14 +376,14 @@ class AuctionItemAttribute:
             "type": "Element",
         },
     )
-    list_of_values: None | ListOfValues = field(
+    list_of_values: ListOfValues | None = field(
         default=None,
         metadata={
             "name": "ListOfValues",
             "type": "Element",
         },
     )
-    auction_attribute_field_size: None | AuctionAttributeFieldSize = field(
+    auction_attribute_field_size: AuctionAttributeFieldSize | None = field(
         default=None,
         metadata={
             "name": "AuctionAttributeFieldSize",
@@ -396,7 +396,7 @@ class AuctionItemAttribute:
             "type": "Element",
         }
     )
-    auction_attribute_default_value: None | AuctionAttributeDefaultValue = (
+    auction_attribute_default_value: AuctionAttributeDefaultValue | None = (
         field(
             default=None,
             metadata={
@@ -425,56 +425,56 @@ class AuctionPartners:
             "type": "Element",
         }
     )
-    list_of_identifier: None | ListOfIdentifier = field(
+    list_of_identifier: ListOfIdentifier | None = field(
         default=None,
         metadata={
             "name": "ListOfIdentifier",
             "type": "Element",
         },
     )
-    mdfbusiness: None | Mdfbusiness = field(
+    mdfbusiness: Mdfbusiness | None = field(
         default=None,
         metadata={
             "name": "MDFBusiness",
             "type": "Element",
         },
     )
-    name_address: None | NameAddress = field(
+    name_address: NameAddress | None = field(
         default=None,
         metadata={
             "name": "NameAddress",
             "type": "Element",
         },
     )
-    order_contact: None | OrderContact = field(
+    order_contact: OrderContact | None = field(
         default=None,
         metadata={
             "name": "OrderContact",
             "type": "Element",
         },
     )
-    receiving_contact: None | ReceivingContact = field(
+    receiving_contact: ReceivingContact | None = field(
         default=None,
         metadata={
             "name": "ReceivingContact",
             "type": "Element",
         },
     )
-    shipping_contact: None | ShippingContact = field(
+    shipping_contact: ShippingContact | None = field(
         default=None,
         metadata={
             "name": "ShippingContact",
             "type": "Element",
         },
     )
-    other_contacts: None | OtherContacts = field(
+    other_contacts: OtherContacts | None = field(
         default=None,
         metadata={
             "name": "OtherContacts",
             "type": "Element",
         },
     )
-    correspondence_language: None | CorrespondenceLanguage = field(
+    correspondence_language: CorrespondenceLanguage | None = field(
         default=None,
         metadata={
             "name": "CorrespondenceLanguage",
@@ -487,7 +487,7 @@ class AuctionPartners:
             "type": "Element",
         }
     )
-    list_of_key_val: None | ListOfKeyVal = field(
+    list_of_key_val: ListOfKeyVal | None = field(
         default=None,
         metadata={
             "name": "ListOfKeyVal",
@@ -504,21 +504,21 @@ class AuctionPricingDetail:
             "type": "Element",
         }
     )
-    reserve_price: None | ReservePrice = field(
+    reserve_price: ReservePrice | None = field(
         default=None,
         metadata={
             "name": "ReservePrice",
             "type": "Element",
         },
     )
-    bid_increment: None | BidIncrement = field(
+    bid_increment: BidIncrement | None = field(
         default=None,
         metadata={
             "name": "BidIncrement",
             "type": "Element",
         },
     )
-    list_of_price: None | ListOfPrice = field(
+    list_of_price: ListOfPrice | None = field(
         default=None,
         metadata={
             "name": "ListOfPrice",
@@ -539,28 +539,28 @@ class AuctionQuantity:
 
 @dataclass(kw_only=True)
 class AuctionSpecifications:
-    auction_create_name: None | AuctionCreateName = field(
+    auction_create_name: AuctionCreateName | None = field(
         default=None,
         metadata={
             "name": "AuctionCreateName",
             "type": "Element",
         },
     )
-    auction_type: None | AuctionType = field(
+    auction_type: AuctionType | None = field(
         default=None,
         metadata={
             "name": "AuctionType",
             "type": "Element",
         },
     )
-    auction_status: None | AuctionStatus = field(
+    auction_status: AuctionStatus | None = field(
         default=None,
         metadata={
             "name": "AuctionStatus",
             "type": "Element",
         },
     )
-    partial_bid_indicator: None | PartialBidIndicator = field(
+    partial_bid_indicator: PartialBidIndicator | None = field(
         default=None,
         metadata={
             "name": "PartialBidIndicator",
@@ -597,7 +597,7 @@ class Rule:
             "type": "Element",
         }
     )
-    rule_description: None | RuleDescription = field(
+    rule_description: RuleDescription | None = field(
         default=None,
         metadata={
             "name": "RuleDescription",
@@ -610,7 +610,7 @@ class Rule:
             "type": "Element",
         }
     )
-    rule_formula: None | RuleFormula = field(
+    rule_formula: RuleFormula | None = field(
         default=None,
         metadata={
             "name": "RuleFormula",
@@ -684,7 +684,7 @@ class ValidBidCurrency:
             "type": "Element",
         }
     )
-    rate_of_exchange_detail: None | RateOfExchangeDetail = field(
+    rate_of_exchange_detail: RateOfExchangeDetail | None = field(
         default=None,
         metadata={
             "name": "RateOfExchangeDetail",
@@ -707,7 +707,7 @@ class AuctionItem:
             "type": "Element",
         }
     )
-    auction_item_description: None | AuctionItemDescription = field(
+    auction_item_description: AuctionItemDescription | None = field(
         default=None,
         metadata={
             "name": "AuctionItemDescription",
@@ -720,7 +720,7 @@ class AuctionItem:
             "type": "Element",
         }
     )
-    list_of_auction_item_attribute: None | ListOfAuctionItemAttribute = field(
+    list_of_auction_item_attribute: ListOfAuctionItemAttribute | None = field(
         default=None,
         metadata={
             "name": "ListOfAuctionItemAttribute",
@@ -733,7 +733,7 @@ class AuctionItem:
             "type": "Element",
         }
     )
-    auction_line_item_num: None | AuctionLineItemNum = field(
+    auction_line_item_num: AuctionLineItemNum | None = field(
         default=None,
         metadata={
             "name": "AuctionLineItemNum",
@@ -746,14 +746,14 @@ class AuctionItem:
             "type": "Element",
         }
     )
-    partial_bid_indicator: None | PartialBidIndicator = field(
+    partial_bid_indicator: PartialBidIndicator | None = field(
         default=None,
         metadata={
             "name": "PartialBidIndicator",
             "type": "Element",
         },
     )
-    part_numbers: None | PartNumbers = field(
+    part_numbers: PartNumbers | None = field(
         default=None,
         metadata={
             "name": "PartNumbers",
@@ -770,14 +770,14 @@ class AuctionParticipants:
             "type": "Element",
         }
     )
-    community_id: None | CommunityId = field(
+    community_id: CommunityId | None = field(
         default=None,
         metadata={
             "name": "CommunityID",
             "type": "Element",
         },
     )
-    list_to_inform: None | ListToInform = field(
+    list_to_inform: ListToInform | None = field(
         default=None,
         metadata={
             "name": "ListToInform",
@@ -812,14 +812,14 @@ class RulesProfile:
             "type": "Element",
         }
     )
-    bid_rule_coded_other: None | BidRuleCodedOther = field(
+    bid_rule_coded_other: BidRuleCodedOther | None = field(
         default=None,
         metadata={
             "name": "BidRuleCodedOther",
             "type": "Element",
         },
     )
-    mvbtemplate: None | Mvbtemplate = field(
+    mvbtemplate: Mvbtemplate | None = field(
         default=None,
         metadata={
             "name": "MVBTemplate",
@@ -832,21 +832,21 @@ class RulesProfile:
             "type": "Element",
         }
     )
-    win_rule_coded_other: None | WinRuleCodedOther = field(
+    win_rule_coded_other: WinRuleCodedOther | None = field(
         default=None,
         metadata={
             "name": "WinRuleCodedOther",
             "type": "Element",
         },
     )
-    visibility_rules: None | VisibilityRules = field(
+    visibility_rules: VisibilityRules | None = field(
         default=None,
         metadata={
             "name": "VisibilityRules",
             "type": "Element",
         },
     )
-    list_of_rules: None | ListOfRules = field(
+    list_of_rules: ListOfRules | None = field(
         default=None,
         metadata={
             "name": "ListOfRules",
@@ -863,7 +863,7 @@ class AuctionCurrency:
             "type": "Element",
         }
     )
-    list_of_valid_bid_currency: None | ListOfValidBidCurrency = field(
+    list_of_valid_bid_currency: ListOfValidBidCurrency | None = field(
         default=None,
         metadata={
             "name": "ListOfValidBidCurrency",
@@ -880,35 +880,35 @@ class AuctionDetail:
             "type": "Element",
         }
     )
-    list_of_mvbvariables: None | ListOfMvbvariables = field(
+    list_of_mvbvariables: ListOfMvbvariables | None = field(
         default=None,
         metadata={
             "name": "ListOfMVBVariables",
             "type": "Element",
         },
     )
-    auction_pricing_detail: None | AuctionPricingDetail = field(
+    auction_pricing_detail: AuctionPricingDetail | None = field(
         default=None,
         metadata={
             "name": "AuctionPricingDetail",
             "type": "Element",
         },
     )
-    auction_item_dates: None | AuctionItemDates = field(
+    auction_item_dates: AuctionItemDates | None = field(
         default=None,
         metadata={
             "name": "AuctionItemDates",
             "type": "Element",
         },
     )
-    auction_delivery_detail: None | AuctionDeliveryDetail = field(
+    auction_delivery_detail: AuctionDeliveryDetail | None = field(
         default=None,
         metadata={
             "name": "AuctionDeliveryDetail",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -955,7 +955,7 @@ class AuctionCreateHeader:
             "type": "Element",
         }
     )
-    decision_date: None | DecisionDate = field(
+    decision_date: DecisionDate | None = field(
         default=None,
         metadata={
             "name": "DecisionDate",
@@ -968,7 +968,7 @@ class AuctionCreateHeader:
             "type": "Element",
         }
     )
-    auction_currency: None | AuctionCurrency = field(
+    auction_currency: AuctionCurrency | None = field(
         default=None,
         metadata={
             "name": "AuctionCurrency",
@@ -981,7 +981,7 @@ class AuctionCreateHeader:
             "type": "Element",
         }
     )
-    list_of_reference_coded: None | ListOfReferenceCoded = field(
+    list_of_reference_coded: ListOfReferenceCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfReferenceCoded",
@@ -994,14 +994,14 @@ class AuctionCreateHeader:
             "type": "Element",
         }
     )
-    auction_create_general_notes: None | AuctionCreateGeneralNotes = field(
+    auction_create_general_notes: AuctionCreateGeneralNotes | None = field(
         default=None,
         metadata={
             "name": "AuctionCreateGeneralNotes",
             "type": "Element",
         },
     )
-    auction_creat_list_of_attachment: None | AuctionCreatListOfAttachment = (
+    auction_creat_list_of_attachment: AuctionCreatListOfAttachment | None = (
         field(
             default=None,
             metadata={
@@ -1010,7 +1010,7 @@ class AuctionCreateHeader:
             },
         )
     )
-    auction_specifications: None | AuctionSpecifications = field(
+    auction_specifications: AuctionSpecifications | None = field(
         default=None,
         metadata={
             "name": "AuctionSpecifications",
@@ -1043,7 +1043,7 @@ class AuctionCreateResponseDetail:
             "type": "Element",
         }
     )
-    auction_item_description: None | AuctionItemDescription = field(
+    auction_item_description: AuctionItemDescription | None = field(
         default=None,
         metadata={
             "name": "AuctionItemDescription",
@@ -1056,7 +1056,7 @@ class AuctionCreateResponseDetail:
             "type": "Element",
         }
     )
-    auction_line_item_num: None | AuctionLineItemNum = field(
+    auction_line_item_num: AuctionLineItemNum | None = field(
         default=None,
         metadata={
             "name": "AuctionLineItemNum",
@@ -1069,7 +1069,7 @@ class AuctionCreateResponseDetail:
             "type": "Element",
         }
     )
-    auction_item_response_coded_other: None | AuctionItemResponseCodedOther = (
+    auction_item_response_coded_other: AuctionItemResponseCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -1078,7 +1078,7 @@ class AuctionCreateResponseDetail:
             },
         )
     )
-    changed_auction_create_detail: None | ChangedAuctionCreateDetail = field(
+    changed_auction_create_detail: ChangedAuctionCreateDetail | None = field(
         default=None,
         metadata={
             "name": "ChangedAuctionCreateDetail",
@@ -1086,7 +1086,7 @@ class AuctionCreateResponseDetail:
         },
     )
     list_of_auction_item_component_response: (
-        None | ListOfAuctionItemComponentResponse
+        ListOfAuctionItemComponentResponse | None
     ) = field(
         default=None,
         metadata={
@@ -1138,14 +1138,14 @@ class AuctionCreateResponseHeader:
             "type": "Element",
         }
     )
-    auction_response_coded_other: None | AuctionResponseCodedOther = field(
+    auction_response_coded_other: AuctionResponseCodedOther | None = field(
         default=None,
         metadata={
             "name": "AuctionResponseCodedOther",
             "type": "Element",
         },
     )
-    changed_auction_create_header: None | ChangedAuctionCreateHeader = field(
+    changed_auction_create_header: ChangedAuctionCreateHeader | None = field(
         default=None,
         metadata={
             "name": "ChangedAuctionCreateHeader",
@@ -1158,7 +1158,7 @@ class AuctionCreateResponseHeader:
             "type": "Element",
         }
     )
-    auction_create_response_note: None | AuctionCreateResponseNote = field(
+    auction_create_response_note: AuctionCreateResponseNote | None = field(
         default=None,
         metadata={
             "name": "AuctionCreateResponseNote",
@@ -1198,7 +1198,7 @@ class AuctionCreateResponse:
         }
     )
     list_of_auction_create_response_detail: (
-        None | ListOfAuctionCreateResponseDetail
+        ListOfAuctionCreateResponseDetail | None
     ) = field(
         default=None,
         metadata={

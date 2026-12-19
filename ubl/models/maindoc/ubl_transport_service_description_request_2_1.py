@@ -29,7 +29,7 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:TransportServiceDe
 
 @dataclass(frozen=True, kw_only=True)
 class TransportServiceDescriptionRequestType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -37,7 +37,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -45,7 +45,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -53,7 +53,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -61,7 +61,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -76,7 +76,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -84,7 +84,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -115,7 +115,7 @@ class TransportServiceDescriptionRequestType:
         },
     )
     service_information_preference_code: (
-        None | ServiceInformationPreferenceCode
+        ServiceInformationPreferenceCode | None
     ) = field(
         default=None,
         metadata={
@@ -132,7 +132,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    sender_party: None | SenderParty = field(
+    sender_party: SenderParty | None = field(
         default=None,
         metadata={
             "name": "SenderParty",
@@ -140,7 +140,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    receiver_party: None | ReceiverParty = field(
+    receiver_party: ReceiverParty | None = field(
         default=None,
         metadata={
             "name": "ReceiverParty",
@@ -148,7 +148,7 @@ class TransportServiceDescriptionRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_service_provider_party: None | TransportServiceProviderParty = (
+    transport_service_provider_party: TransportServiceProviderParty | None = (
         field(
             default=None,
             metadata={

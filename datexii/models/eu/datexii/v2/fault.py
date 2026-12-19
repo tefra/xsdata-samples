@@ -28,7 +28,7 @@ class Fault:
     :ivar fault_extension:
     """
 
-    fault_identifier: None | str = field(
+    fault_identifier: str | None = field(
         default=None,
         metadata={
             "name": "faultIdentifier",
@@ -37,7 +37,7 @@ class Fault:
             "max_length": 1024,
         },
     )
-    fault_description: None | str = field(
+    fault_description: str | None = field(
         default=None,
         metadata={
             "name": "faultDescription",
@@ -46,7 +46,7 @@ class Fault:
             "max_length": 1024,
         },
     )
-    fault_creation_time: None | XmlDateTime = field(
+    fault_creation_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "faultCreationTime",
@@ -61,7 +61,7 @@ class Fault:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    fault_severity: None | FaultSeverityEnum = field(
+    fault_severity: FaultSeverityEnum | None = field(
         default=None,
         metadata={
             "name": "faultSeverity",
@@ -69,7 +69,7 @@ class Fault:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    fault_extension: None | ExtensionType = field(
+    fault_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "faultExtension",

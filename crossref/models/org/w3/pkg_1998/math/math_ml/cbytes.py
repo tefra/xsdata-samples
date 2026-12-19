@@ -16,13 +16,13 @@ class Cbytes:
             "format": "base64",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    xref: None | object = field(
+    xref: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -36,19 +36,19 @@ class Cbytes:
             "tokens": True,
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    other: None | object = field(
+    other: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -61,13 +61,13 @@ class Cbytes:
             "namespace": "##other",
         },
     )
-    encoding: None | str = field(
+    encoding: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    definition_url: None | str = field(
+    definition_url: str | None = field(
         default=None,
         metadata={
             "name": "definitionURL",

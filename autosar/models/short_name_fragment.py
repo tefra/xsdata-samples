@@ -33,7 +33,7 @@ class ShortNameFragment:
     class Meta:
         name = "SHORT-NAME-FRAGMENT"
 
-    role: None | String = field(
+    role: String | None = field(
         default=None,
         metadata={
             "name": "ROLE",
@@ -41,7 +41,7 @@ class ShortNameFragment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fragment: None | Identifier = field(
+    fragment: Identifier | None = field(
         default=None,
         metadata={
             "name": "FRAGMENT",
@@ -49,14 +49,14 @@ class ShortNameFragment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

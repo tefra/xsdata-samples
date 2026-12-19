@@ -13,7 +13,7 @@ class BrandingVersionStructure(TypeOfValueVersionStructure):
     class Meta:
         name = "Branding_VersionStructure"
 
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",

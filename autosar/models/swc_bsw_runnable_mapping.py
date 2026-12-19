@@ -40,7 +40,7 @@ class SwcBswRunnableMapping:
     class Meta:
         name = "SWC-BSW-RUNNABLE-MAPPING"
 
-    bsw_entity_ref: None | SwcBswRunnableMapping.BswEntityRef = field(
+    bsw_entity_ref: SwcBswRunnableMapping.BswEntityRef | None = field(
         default=None,
         metadata={
             "name": "BSW-ENTITY-REF",
@@ -48,7 +48,7 @@ class SwcBswRunnableMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    swc_runnable_ref: None | SwcBswRunnableMapping.SwcRunnableRef = field(
+    swc_runnable_ref: SwcBswRunnableMapping.SwcRunnableRef | None = field(
         default=None,
         metadata={
             "name": "SWC-RUNNABLE-REF",
@@ -56,7 +56,7 @@ class SwcBswRunnableMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -64,14 +64,14 @@ class SwcBswRunnableMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

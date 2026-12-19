@@ -37,7 +37,7 @@ class ComponentType(ComponentBaseType):
         item scheme reference is used.
     """
 
-    concept_identity: None | str = field(
+    concept_identity: str | None = field(
         default=None,
         metadata={
             "name": "ConceptIdentity",
@@ -46,7 +46,7 @@ class ComponentType(ComponentBaseType):
             "pattern": r".+\.conceptscheme\.Concept=.+",
         },
     )
-    local_representation: None | RepresentationType = field(
+    local_representation: RepresentationType | None = field(
         default=None,
         metadata={
             "name": "LocalRepresentation",

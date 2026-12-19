@@ -134,7 +134,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SoftwarePackage.ShortNameFragments = field(
+    short_name_fragments: SoftwarePackage.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -142,7 +142,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -150,7 +150,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -158,7 +158,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -166,7 +166,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -174,7 +174,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -182,7 +182,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SoftwarePackage.Annotations = field(
+    annotations: SoftwarePackage.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -190,7 +190,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -198,7 +198,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    action_type: None | SoftwarePackageActionTypeEnum = field(
+    action_type: SoftwarePackageActionTypeEnum | None = field(
         default=None,
         metadata={
             "name": "ACTION-TYPE",
@@ -206,7 +206,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    compressed_software_package_size: None | PositiveInteger = field(
+    compressed_software_package_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "COMPRESSED-SOFTWARE-PACKAGE-SIZE",
@@ -214,7 +214,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    delta_package_applicable_version: None | StrongRevisionLabelString = field(
+    delta_package_applicable_version: StrongRevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "DELTA-PACKAGE-APPLICABLE-VERSION",
@@ -222,7 +222,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_supported_ucm_version: None | RevisionLabelString = field(
+    maximum_supported_ucm_version: RevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-SUPPORTED-UCM-VERSION",
@@ -230,7 +230,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_supported_ucm_version: None | RevisionLabelString = field(
+    minimum_supported_ucm_version: RevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-SUPPORTED-UCM-VERSION",
@@ -238,7 +238,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    packager_id: None | PositiveInteger = field(
+    packager_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PACKAGER-ID",
@@ -246,7 +246,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    packager_signature_ref: None | SoftwarePackage.PackagerSignatureRef = (
+    packager_signature_ref: SoftwarePackage.PackagerSignatureRef | None = (
         field(
             default=None,
             metadata={
@@ -256,7 +256,7 @@ class SoftwarePackage:
             },
         )
     )
-    post_verification_reboot: None | Boolean = field(
+    post_verification_reboot: Boolean | None = field(
         default=None,
         metadata={
             "name": "POST-VERIFICATION-REBOOT",
@@ -264,7 +264,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pre_activate_irefs: None | SoftwarePackage.PreActivateIrefs = field(
+    pre_activate_irefs: SoftwarePackage.PreActivateIrefs | None = field(
         default=None,
         metadata={
             "name": "PRE-ACTIVATE-IREFS",
@@ -272,7 +272,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pre_activation_reboot: None | Boolean = field(
+    pre_activation_reboot: Boolean | None = field(
         default=None,
         metadata={
             "name": "PRE-ACTIVATION-REBOOT",
@@ -280,7 +280,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    software_cluster_ref: None | SoftwarePackage.SoftwareClusterRef = field(
+    software_cluster_ref: SoftwarePackage.SoftwareClusterRef | None = field(
         default=None,
         metadata={
             "name": "SOFTWARE-CLUSTER-REF",
@@ -288,7 +288,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uncompressed_software_cluster_size: None | PositiveInteger = field(
+    uncompressed_software_cluster_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UNCOMPRESSED-SOFTWARE-CLUSTER-SIZE",
@@ -296,7 +296,7 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    verify_irefs: None | SoftwarePackage.VerifyIrefs = field(
+    verify_irefs: SoftwarePackage.VerifyIrefs | None = field(
         default=None,
         metadata={
             "name": "VERIFY-IREFS",
@@ -304,14 +304,14 @@ class SoftwarePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -319,7 +319,7 @@ class SoftwarePackage:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

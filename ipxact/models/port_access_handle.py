@@ -36,7 +36,7 @@ class PortAccessHandle:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    indices: None | PortAccessHandle.Indices = field(
+    indices: PortAccessHandle.Indices | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -49,7 +49,7 @@ class PortAccessHandle:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -63,7 +63,7 @@ class PortAccessHandle:
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -74,7 +74,7 @@ class PortAccessHandle:
     @dataclass(kw_only=True)
     class ViewRef:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -99,7 +99,7 @@ class PortAccessHandle:
 
         @dataclass(kw_only=True)
         class Index(UnsignedIntExpression):
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

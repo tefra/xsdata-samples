@@ -45,7 +45,7 @@ class DiagnosticEnvModeCondition:
     class Meta:
         name = "DIAGNOSTIC-ENV-MODE-CONDITION"
 
-    compare_type: None | DiagnosticCompareTypeEnum = field(
+    compare_type: DiagnosticCompareTypeEnum | None = field(
         default=None,
         metadata={
             "name": "COMPARE-TYPE",
@@ -53,7 +53,7 @@ class DiagnosticEnvModeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_element_ref: None | DiagnosticEnvModeCondition.ModeElementRef = field(
+    mode_element_ref: DiagnosticEnvModeCondition.ModeElementRef | None = field(
         default=None,
         metadata={
             "name": "MODE-ELEMENT-REF",
@@ -61,14 +61,14 @@ class DiagnosticEnvModeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

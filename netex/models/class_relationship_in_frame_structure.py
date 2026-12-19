@@ -20,7 +20,7 @@ class ClassRelationshipInFrameStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    mandatory: None | MandatoryEnumeration = field(
+    mandatory: MandatoryEnumeration | None = field(
         default=None,
         metadata={
             "name": "Mandatory",
@@ -29,7 +29,7 @@ class ClassRelationshipInFrameStructure:
             "empty_value": "optional",
         },
     )
-    containment: None | ContainmentEnumeration = field(
+    containment: ContainmentEnumeration | None = field(
         default=None,
         metadata={
             "name": "Containment",
@@ -38,7 +38,7 @@ class ClassRelationshipInFrameStructure:
             "empty_value": "both",
         },
     )
-    modification_set: None | ModificationSetEnumeration = field(
+    modification_set: ModificationSetEnumeration | None = field(
         default=None,
         metadata={
             "name": "ModificationSet",
@@ -46,7 +46,7 @@ class ClassRelationshipInFrameStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | QName = field(
+    name: QName | None = field(
         default=None,
         metadata={
             "type": "Attribute",

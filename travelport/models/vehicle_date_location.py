@@ -58,7 +58,7 @@ class VehicleDateLocation:
             "type": "Attribute",
         }
     )
-    pickup_location: None | str = field(
+    pickup_location: str | None = field(
         default=None,
         metadata={
             "name": "PickupLocation",
@@ -73,7 +73,7 @@ class VehicleDateLocation:
             "type": "Attribute",
         }
     )
-    return_location: None | str = field(
+    return_location: str | None = field(
         default=None,
         metadata={
             "name": "ReturnLocation",
@@ -82,35 +82,35 @@ class VehicleDateLocation:
             "white_space": "collapse",
         },
     )
-    pickup_location_type: None | TypeVehicleLocation = field(
+    pickup_location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "PickupLocationType",
             "type": "Attribute",
         },
     )
-    return_location_type: None | TypeVehicleLocation = field(
+    return_location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "ReturnLocationType",
             "type": "Attribute",
         },
     )
-    pickup_location_number: None | str = field(
+    pickup_location_number: str | None = field(
         default=None,
         metadata={
             "name": "PickupLocationNumber",
             "type": "Attribute",
         },
     )
-    return_location_number: None | str = field(
+    return_location_number: str | None = field(
         default=None,
         metadata={
             "name": "ReturnLocationNumber",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -120,7 +120,7 @@ class VehicleDateLocation:
 
     @dataclass(kw_only=True)
     class VendorLocation(TypeVehicleVendorLocation):
-        distance: None | Distance1 = field(
+        distance: Distance1 | None = field(
             default=None,
             metadata={
                 "name": "Distance",

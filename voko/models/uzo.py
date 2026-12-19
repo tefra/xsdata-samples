@@ -11,7 +11,7 @@ class Uzo:
     class Meta:
         name = "uzo"
 
-    tip: None | UzoTip = field(
+    tip: UzoTip | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -127,7 +127,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PduTriggering.ShortNameFragments = field(
+    short_name_fragments: PduTriggering.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -135,7 +135,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -143,7 +143,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -151,7 +151,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -159,7 +159,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -167,7 +167,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -175,7 +175,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PduTriggering.Annotations = field(
+    annotations: PduTriggering.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -183,7 +183,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_pdu_port_refs: None | PduTriggering.IPduPortRefs = field(
+    i_pdu_port_refs: PduTriggering.IPduPortRefs | None = field(
         default=None,
         metadata={
             "name": "I-PDU-PORT-REFS",
@@ -191,7 +191,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_pdu_ref: None | PduTriggering.IPduRef = field(
+    i_pdu_ref: PduTriggering.IPduRef | None = field(
         default=None,
         metadata={
             "name": "I-PDU-REF",
@@ -199,7 +199,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_signal_triggerings: None | PduTriggering.ISignalTriggerings = field(
+    i_signal_triggerings: PduTriggering.ISignalTriggerings | None = field(
         default=None,
         metadata={
             "name": "I-SIGNAL-TRIGGERINGS",
@@ -207,7 +207,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sec_oc_crypto_mapping_ref: None | PduTriggering.SecOcCryptoMappingRef = (
+    sec_oc_crypto_mapping_ref: PduTriggering.SecOcCryptoMappingRef | None = (
         field(
             default=None,
             metadata={
@@ -218,7 +218,7 @@ class PduTriggering:
         )
     )
     trigger_i_pdu_send_conditions: (
-        None | PduTriggering.TriggerIPduSendConditions
+        PduTriggering.TriggerIPduSendConditions | None
     ) = field(
         default=None,
         metadata={
@@ -227,7 +227,7 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -235,14 +235,14 @@ class PduTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -250,7 +250,7 @@ class PduTriggering:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

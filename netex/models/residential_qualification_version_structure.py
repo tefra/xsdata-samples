@@ -18,7 +18,7 @@ class ResidentialQualificationVersionStructure(VersionedChildStructure):
     class Meta:
         name = "ResidentialQualification_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -26,7 +26,7 @@ class ResidentialQualificationVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -34,7 +34,7 @@ class ResidentialQualificationVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parent_ref: None | UsageParameterRefStructure = field(
+    parent_ref: UsageParameterRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentRef",
@@ -42,7 +42,7 @@ class ResidentialQualificationVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    must_reside: None | bool = field(
+    must_reside: bool | None = field(
         default=None,
         metadata={
             "name": "MustReside",
@@ -50,7 +50,7 @@ class ResidentialQualificationVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    topographic_place_ref: None | TopographicPlaceRef = field(
+    topographic_place_ref: TopographicPlaceRef | None = field(
         default=None,
         metadata={
             "name": "TopographicPlaceRef",
@@ -58,7 +58,7 @@ class ResidentialQualificationVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    residence_type: None | ResidenceTypeEnumeration = field(
+    residence_type: ResidenceTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "ResidenceType",
@@ -67,7 +67,7 @@ class ResidentialQualificationVersionStructure(VersionedChildStructure):
             "empty_value": "live",
         },
     )
-    minimum_duration: None | XmlDuration = field(
+    minimum_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumDuration",

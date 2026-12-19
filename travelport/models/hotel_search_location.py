@@ -39,7 +39,7 @@ class HotelSearchLocation:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    hotel_location: None | HotelLocation = field(
+    hotel_location: HotelLocation | None = field(
         default=None,
         metadata={
             "name": "HotelLocation",
@@ -55,21 +55,21 @@ class HotelSearchLocation:
             "max_occurs": 99,
         },
     )
-    hotel_address: None | TypeStructuredAddress1 = field(
+    hotel_address: TypeStructuredAddress1 | None = field(
         default=None,
         metadata={
             "name": "HotelAddress",
             "type": "Element",
         },
     )
-    reference_point: None | TypeHotelReferencePoint = field(
+    reference_point: TypeHotelReferencePoint | None = field(
         default=None,
         metadata={
             "name": "ReferencePoint",
             "type": "Element",
         },
     )
-    coordinate_location: None | CoordinateLocation1 = field(
+    coordinate_location: CoordinateLocation1 | None = field(
         default=None,
         metadata={
             "name": "CoordinateLocation",
@@ -77,7 +77,7 @@ class HotelSearchLocation:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    distance: None | Distance1 = field(
+    distance: Distance1 | None = field(
         default=None,
         metadata={
             "name": "Distance",

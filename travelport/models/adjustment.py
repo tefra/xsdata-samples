@@ -33,14 +33,14 @@ class Adjustment:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Element",
         },
     )
-    percent: None | float = field(
+    percent: float | None = field(
         default=None,
         metadata={
             "name": "Percent",
@@ -53,14 +53,14 @@ class Adjustment:
             "type": "Attribute",
         }
     )
-    approximate_adjusted_total_price: None | str = field(
+    approximate_adjusted_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateAdjustedTotalPrice",
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

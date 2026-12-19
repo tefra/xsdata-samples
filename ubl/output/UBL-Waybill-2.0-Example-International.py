@@ -311,19 +311,19 @@ obj = Waybill(
             value='CONS-0001'
         ),
         gross_weight_measure=GrossWeightMeasure(
-            value=Decimal('130'),
+            value=Decimal(130),
             unit_code='KGM'
         ),
         net_weight_measure=NetWeightMeasure(
-            value=Decimal('110'),
+            value=Decimal(110),
             unit_code='KGM'
         ),
         net_net_weight_measure=NetNetWeightMeasure(
-            value=Decimal('100'),
+            value=Decimal(100),
             unit_code='KGM'
         ),
         gross_volume_measure=GrossVolumeMeasure(
-            value=Decimal('2'),
+            value=Decimal(2),
             unit_code='MTQ'
         ),
         net_volume_measure=NetVolumeMeasure(
@@ -331,10 +331,10 @@ obj = Waybill(
             unit_code='MTQ'
         ),
         total_goods_item_quantity=TotalGoodsItemQuantity(
-            value=Decimal('1')
+            value=Decimal(1)
         ),
         total_transport_handling_unit_quantity=TotalTransportHandlingUnitQuantity(
-            value=Decimal('10')
+            value=Decimal(10)
         ),
         insurance_value_amount=InsuranceValueAmount(
             value=Decimal('1000.00'),
@@ -714,7 +714,7 @@ obj = Waybill(
                             ),
                         ],
                         sequence_numeric=SequenceNumeric(
-                            value=Decimal('1')
+                            value=Decimal(1)
                         ),
                         amount=Amount(
                             value=Decimal('254.00'),
@@ -737,7 +737,7 @@ obj = Waybill(
                             value=Decimal('0.05')
                         ),
                         sequence_numeric=SequenceNumeric(
-                            value=Decimal('2')
+                            value=Decimal(2)
                         ),
                         amount=Amount(
                             value=Decimal('12.70'),
@@ -788,19 +788,19 @@ obj = Waybill(
                     currency_id='USD'
                 ),
                 gross_weight_measure=GrossWeightMeasure(
-                    value=Decimal('130'),
+                    value=Decimal(130),
                     unit_code='KGM'
                 ),
                 net_weight_measure=NetWeightMeasure(
-                    value=Decimal('110'),
+                    value=Decimal(110),
                     unit_code='KGM'
                 ),
                 net_net_weight_measure=NetNetWeightMeasure(
-                    value=Decimal('100'),
+                    value=Decimal(100),
                     unit_code='KGM'
                 ),
                 gross_volume_measure=GrossVolumeMeasure(
-                    value=Decimal('2'),
+                    value=Decimal(2),
                     unit_code='MTQ'
                 ),
                 net_volume_measure=NetVolumeMeasure(
@@ -808,7 +808,7 @@ obj = Waybill(
                     unit_code='MTQ'
                 ),
                 quantity=Quantity(
-                    value=Decimal('10')
+                    value=Decimal(10)
                 ),
                 required_customs_id=RequiredCustomsId(
                     value='ECN12344566'
@@ -817,7 +817,7 @@ obj = Waybill(
                     value='Cleared'
                 ),
                 customs_tariff_quantity=CustomsTariffQuantity(
-                    value=Decimal('1000')
+                    value=Decimal(1000)
                 ),
                 item=[
                     Item(
@@ -1006,7 +1006,7 @@ obj = Waybill(
         ],
         delivery=Delivery(
             quantity=Quantity(
-                value=Decimal('1')
+                value=Decimal(1)
             ),
             latest_delivery_date=LatestDeliveryDate(
                 value=XmlDate(2005, 6, 30)
@@ -1168,15 +1168,15 @@ obj = Waybill(
                     value=False
                 ),
                 total_goods_item_quantity=TotalGoodsItemQuantity(
-                    value=Decimal('10')
+                    value=Decimal(10)
                 ),
                 total_package_quantity=TotalPackageQuantity(
-                    value=Decimal('10')
+                    value=Decimal(10)
                 ),
                 actual_package=[
                     ActualPackage(
                         quantity=Quantity(
-                            value=Decimal('10')
+                            value=Decimal(10)
                         ),
                         packaging_type_code=PackagingTypeCode(
                             value='TB',
@@ -1255,7 +1255,7 @@ obj = Waybill(
                     ),
                 ],
                 sequence_numeric=SequenceNumeric(
-                    value=Decimal('1')
+                    value=Decimal(1)
                 ),
                 amount=Amount(
                     value=Decimal('254.00'),
@@ -1278,7 +1278,7 @@ obj = Waybill(
                     value=Decimal('0.05')
                 ),
                 sequence_numeric=SequenceNumeric(
-                    value=Decimal('2')
+                    value=Decimal(2)
                 ),
                 amount=Amount(
                     value=Decimal('12.70'),
@@ -1352,7 +1352,7 @@ obj = Waybill(
                 value='Copies allowed'
             ),
             maximum_copies_numeric=MaximumCopiesNumeric(
-                value=Decimal('5')
+                value=Decimal(5)
             ),
             party=Party(
                 party_name=[
@@ -1411,7 +1411,7 @@ obj = Waybill(
                 value='Copies allowed'
             ),
             maximum_copies_numeric=MaximumCopiesNumeric(
-                value=Decimal('4')
+                value=Decimal(4)
             ),
             party=Party(
                 party_name=[

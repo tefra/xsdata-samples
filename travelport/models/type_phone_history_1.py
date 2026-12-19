@@ -46,14 +46,14 @@ class TypePhoneHistory1(TypeKeyTaggedElement1):
     class Meta:
         name = "typePhoneHistory"
 
-    type_value: None | TypePhoneType1 = field(
+    type_value: TypePhoneType1 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -61,7 +61,7 @@ class TypePhoneHistory1(TypeKeyTaggedElement1):
             "max_length": 5,
         },
     )
-    area_code: None | str = field(
+    area_code: str | None = field(
         default=None,
         metadata={
             "name": "AreaCode",
@@ -69,7 +69,7 @@ class TypePhoneHistory1(TypeKeyTaggedElement1):
             "max_length": 5,
         },
     )
-    local_number: None | str = field(
+    local_number: str | None = field(
         default=None,
         metadata={
             "name": "LocalNumber",
@@ -77,7 +77,7 @@ class TypePhoneHistory1(TypeKeyTaggedElement1):
             "max_length": 50,
         },
     )
-    extension: None | str = field(
+    extension: str | None = field(
         default=None,
         metadata={
             "name": "Extension",
@@ -85,7 +85,7 @@ class TypePhoneHistory1(TypeKeyTaggedElement1):
             "max_length": 10,
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -93,7 +93,7 @@ class TypePhoneHistory1(TypeKeyTaggedElement1):
             "max_length": 6,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -102,21 +102,21 @@ class TypePhoneHistory1(TypeKeyTaggedElement1):
             "max_length": 255,
         },
     )
-    purpose: None | TypeContactPurpose1 = field(
+    purpose: TypeContactPurpose1 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    provisioned: None | bool = field(
+    provisioned: bool | None = field(
         default=None,
         metadata={
             "name": "Provisioned",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -125,7 +125,7 @@ class TypePhoneHistory1(TypeKeyTaggedElement1):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

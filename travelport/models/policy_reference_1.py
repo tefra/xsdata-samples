@@ -49,7 +49,7 @@ class PolicyReference1(TypeKeyElement1):
             "max_length": 255,
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "Desc",
@@ -58,14 +58,14 @@ class PolicyReference1(TypeKeyElement1):
             "max_length": 255,
         },
     )
-    controlling_policy_id: None | int = field(
+    controlling_policy_id: int | None = field(
         default=None,
         metadata={
             "name": "ControllingPolicyID",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

@@ -72,7 +72,7 @@ class Ticket:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -86,21 +86,21 @@ class Ticket:
             "length": 13,
         }
     )
-    ticket_status: None | TypeTicketStatus = field(
+    ticket_status: TypeTicketStatus | None = field(
         default=None,
         metadata={
             "name": "TicketStatus",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

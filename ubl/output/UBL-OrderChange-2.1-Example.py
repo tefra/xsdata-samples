@@ -146,15 +146,15 @@ obj = OrderChange(
                     list_name='Line Status'
                 ),
                 quantity=Quantity(
-                    value=Decimal('240'),
+                    value=Decimal(240),
                     unit_code='LTR'
                 ),
                 line_extension_amount=LineExtensionAmount(
-                    value=Decimal('12000'),
+                    value=Decimal(12000),
                     currency_id='SEK'
                 ),
                 total_tax_amount=TotalTaxAmount(
-                    value=Decimal('20'),
+                    value=Decimal(20),
                     currency_id='SEK'
                 ),
                 partial_delivery_indicator=PartialDeliveryIndicator(
@@ -195,11 +195,11 @@ obj = OrderChange(
                 ),
                 price=Price(
                     price_amount=PriceAmount(
-                        value=Decimal('50'),
+                        value=Decimal(50),
                         currency_id='SEK'
                     ),
                     base_quantity=BaseQuantity(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         unit_code='LTR'
                     )
                 ),

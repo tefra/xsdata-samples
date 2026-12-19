@@ -118,7 +118,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
         }
     )
     short_name_fragments: (
-        None | SignalBasedFieldToISignalTriggeringMapping.ShortNameFragments
+        SignalBasedFieldToISignalTriggeringMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -127,7 +127,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -168,7 +168,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
         },
     )
     annotations: (
-        None | SignalBasedFieldToISignalTriggeringMapping.Annotations
+        SignalBasedFieldToISignalTriggeringMapping.Annotations | None
     ) = field(
         default=None,
         metadata={
@@ -178,7 +178,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
         },
     )
     data_prototype_in_service_interface_ref: (
-        None | DataPrototypeInServiceInterfaceRef
+        DataPrototypeInServiceInterfaceRef | None
     ) = field(
         default=None,
         metadata={
@@ -187,7 +187,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    filter: None | DataFilter = field(
+    filter: DataFilter | None = field(
         default=None,
         metadata={
             "name": "FILTER",
@@ -196,7 +196,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
         },
     )
     getter_call_signal_ref: (
-        None | SignalBasedFieldToISignalTriggeringMapping.GetterCallSignalRef
+        SignalBasedFieldToISignalTriggeringMapping.GetterCallSignalRef | None
     ) = field(
         default=None,
         metadata={
@@ -206,7 +206,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
         },
     )
     getter_return_signal_ref: (
-        None | SignalBasedFieldToISignalTriggeringMapping.GetterReturnSignalRef
+        SignalBasedFieldToISignalTriggeringMapping.GetterReturnSignalRef | None
     ) = field(
         default=None,
         metadata={
@@ -216,8 +216,8 @@ class SignalBasedFieldToISignalTriggeringMapping:
         },
     )
     notifier_signal_triggering_ref: (
-        None
-        | SignalBasedFieldToISignalTriggeringMapping.NotifierSignalTriggeringRef
+        SignalBasedFieldToISignalTriggeringMapping.NotifierSignalTriggeringRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -227,7 +227,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
         },
     )
     setter_call_signal_ref: (
-        None | SignalBasedFieldToISignalTriggeringMapping.SetterCallSignalRef
+        SignalBasedFieldToISignalTriggeringMapping.SetterCallSignalRef | None
     ) = field(
         default=None,
         metadata={
@@ -237,7 +237,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
         },
     )
     setter_return_signal_ref: (
-        None | SignalBasedFieldToISignalTriggeringMapping.SetterReturnSignalRef
+        SignalBasedFieldToISignalTriggeringMapping.SetterReturnSignalRef | None
     ) = field(
         default=None,
         metadata={
@@ -246,7 +246,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmission_trigger: None | Boolean = field(
+    transmission_trigger: Boolean | None = field(
         default=None,
         metadata={
             "name": "TRANSMISSION-TRIGGER",
@@ -254,14 +254,14 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -269,7 +269,7 @@ class SignalBasedFieldToISignalTriggeringMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

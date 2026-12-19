@@ -79,8 +79,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class EquipmentPositionStructure(DataManagedObjectStructure):
     choice: (
-        None
-        | RetailDeviceRef
+        RetailDeviceRef
         | OnlineServiceRef
         | VehicleRentalServiceRef
         | VehicleSharingServiceRef
@@ -143,6 +142,7 @@ class EquipmentPositionStructure(DataManagedObjectStructure):
         | VehicleEquipmentRef
         | PassengerEquipmentRef
         | EquipmentRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -466,7 +466,7 @@ class EquipmentPositionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -474,7 +474,7 @@ class EquipmentPositionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    location: None | LocationStructure2 = field(
+    location: LocationStructure2 | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -482,7 +482,7 @@ class EquipmentPositionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    reference_point_ref: None | PointRefStructure = field(
+    reference_point_ref: PointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ReferencePointRef",
@@ -490,7 +490,7 @@ class EquipmentPositionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    xoffset: None | Decimal = field(
+    xoffset: Decimal | None = field(
         default=None,
         metadata={
             "name": "XOffset",
@@ -498,7 +498,7 @@ class EquipmentPositionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    yoffset: None | Decimal = field(
+    yoffset: Decimal | None = field(
         default=None,
         metadata={
             "name": "YOffset",

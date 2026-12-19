@@ -27,7 +27,7 @@ class FareStatusFailureInfo:
             "type": "Attribute",
         }
     )
-    reason: None | str = field(
+    reason: str | None = field(
         default=None,
         metadata={
             "name": "Reason",

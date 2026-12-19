@@ -95,7 +95,7 @@ class LinkSequenceVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "LinkSequence_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -103,7 +103,7 @@ class LinkSequenceVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -111,7 +111,7 @@ class LinkSequenceVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -119,7 +119,7 @@ class LinkSequenceVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distance: None | Decimal = field(
+    distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -127,7 +127,7 @@ class LinkSequenceVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -135,14 +135,14 @@ class LinkSequenceVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    projections: None | ProjectionsRelStructure = field(
+    projections: ProjectionsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    info_links: None | InfoLinksRelStructure = field(
+    info_links: InfoLinksRelStructure | None = field(
         default=None,
         metadata={
             "name": "infoLinks",
@@ -150,7 +150,7 @@ class LinkSequenceVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sections_in_sequence: None | SectionsInSequenceRelStructure = field(
+    sections_in_sequence: SectionsInSequenceRelStructure | None = field(
         default=None,
         metadata={
             "name": "sectionsInSequence",
@@ -165,7 +165,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
     class Meta:
         name = "JourneyPattern_VersionStructure"
 
-    route_ref_or_route_view: None | RouteRef | RouteView = field(
+    route_ref_or_route_view: RouteRef | RouteView | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -183,7 +183,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             ),
         },
     )
-    direction_type: None | DirectionTypeEnumeration = field(
+    direction_type: DirectionTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -191,7 +191,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_ref_or_direction_view: None | DirectionRef | DirectionView = (
+    direction_ref_or_direction_view: DirectionRef | DirectionView | None = (
         field(
             default=None,
             metadata={
@@ -212,7 +212,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
         )
     )
     destination_display_ref_or_destination_display_view: (
-        None | DestinationDisplayRef | DestinationDisplayView
+        DestinationDisplayRef | DestinationDisplayView | None
     ) = field(
         default=None,
         metadata={
@@ -231,7 +231,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             ),
         },
     )
-    type_of_journey_pattern_ref: None | TypeOfJourneyPatternRef = field(
+    type_of_journey_pattern_ref: TypeOfJourneyPatternRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfJourneyPatternRef",
@@ -239,7 +239,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operational_context_ref: None | OperationalContextRef = field(
+    operational_context_ref: OperationalContextRef | None = field(
         default=None,
         metadata={
             "name": "OperationalContextRef",
@@ -247,7 +247,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    timing_pattern_ref: None | TimingPatternRef = field(
+    timing_pattern_ref: TimingPatternRef | None = field(
         default=None,
         metadata={
             "name": "TimingPatternRef",
@@ -255,7 +255,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -263,7 +263,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    run_times: None | JourneyPatternRunTimesRelStructure = field(
+    run_times: JourneyPatternRunTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "runTimes",
@@ -271,7 +271,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wait_times: None | JourneyPatternWaitTimesRelStructure = field(
+    wait_times: JourneyPatternWaitTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "waitTimes",
@@ -279,21 +279,21 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    headways: None | JourneyPatternHeadwaysRelStructure = field(
+    headways: JourneyPatternHeadwaysRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    layovers: None | JourneyPatternLayoversRelStructure = field(
+    layovers: JourneyPatternLayoversRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    points_in_sequence: None | PointsInJourneyPatternRelStructure = field(
+    points_in_sequence: PointsInJourneyPatternRelStructure | None = field(
         default=None,
         metadata={
             "name": "pointsInSequence",
@@ -301,7 +301,7 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    links_in_sequence: None | LinksInJourneyPatternRelStructure = field(
+    links_in_sequence: LinksInJourneyPatternRelStructure | None = field(
         default=None,
         metadata={
             "name": "linksInSequence",
@@ -316,7 +316,7 @@ class SectionVersionStructure(LinkSequenceVersionStructure):
     class Meta:
         name = "Section_VersionStructure"
 
-    purpose_of_grouping_ref: None | PurposeOfGroupingRef = field(
+    purpose_of_grouping_ref: PurposeOfGroupingRef | None = field(
         default=None,
         metadata={
             "name": "PurposeOfGroupingRef",
@@ -324,7 +324,7 @@ class SectionVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    used_in: None | LinkSequenceRefsRelStructure = field(
+    used_in: LinkSequenceRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "usedIn",
@@ -332,7 +332,7 @@ class SectionVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_of_link_class: None | str = field(
+    name_of_link_class: str | None = field(
         default=None,
         metadata={
             "name": "nameOfLinkClass",
@@ -347,9 +347,9 @@ class CommonSectionVersionStructure(SectionVersionStructure):
         name = "CommonSection_VersionStructure"
 
     points_on_section_or_members: (
-        None
-        | PointsOnSectionRelStructure
+        PointsOnSectionRelStructure
         | CommonSectionPointMembersRelStructure
+        | None
     ) = field(
         default=None,
         metadata={
@@ -375,7 +375,7 @@ class GeneralSectionVersionStructure(SectionVersionStructure):
     class Meta:
         name = "GeneralSection_VersionStructure"
 
-    points_on_section: None | PointsOnSectionRelStructure = field(
+    points_on_section: PointsOnSectionRelStructure | None = field(
         default=None,
         metadata={
             "name": "pointsOnSection",
@@ -383,7 +383,7 @@ class GeneralSectionVersionStructure(SectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    links_on_section: None | LinksOnSectionRelStructure = field(
+    links_on_section: LinksOnSectionRelStructure | None = field(
         default=None,
         metadata={
             "name": "linksOnSection",
@@ -405,9 +405,9 @@ class LineSectionVersionStructure(SectionVersionStructure):
         name = "LineSection_VersionStructure"
 
     points_on_section_or_members: (
-        None
-        | PointOnLineSectionsRelStructure
+        PointOnLineSectionsRelStructure
         | CommonSectionPointMembersRelStructure
+        | None
     ) = field(
         default=None,
         metadata={
@@ -427,9 +427,9 @@ class LineSectionVersionStructure(SectionVersionStructure):
         },
     )
     reverse_points_on_section_or_reverse_members: (
-        None
-        | PointOnLineSectionsRelStructure
+        PointOnLineSectionsRelStructure
         | CommonSectionPointMembersRelStructure
+        | None
     ) = field(
         default=None,
         metadata={
@@ -448,7 +448,7 @@ class LineSectionVersionStructure(SectionVersionStructure):
             ),
         },
     )
-    section_type: None | SectionTypeEnumeration = field(
+    section_type: SectionTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "SectionType",
@@ -457,7 +457,7 @@ class LineSectionVersionStructure(SectionVersionStructure):
             "empty_value": "trunk",
         },
     )
-    line_ref: None | FlexibleLineRef | LineRef = field(
+    line_ref: FlexibleLineRef | LineRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -475,7 +475,7 @@ class LineSectionVersionStructure(SectionVersionStructure):
             ),
         },
     )
-    transport_organisation_ref: None | AuthorityRef | OperatorRef = field(
+    transport_organisation_ref: AuthorityRef | OperatorRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -507,12 +507,12 @@ class FareSectionVersionStructure(GeneralSectionVersionStructure):
         name = "FareSection_VersionStructure"
 
     choice: (
-        None
-        | ServiceJourneyPatternRef
+        ServiceJourneyPatternRef
         | ServicePatternRef
         | DeadRunJourneyPatternRef
         | JourneyPatternRef
         | JourneyPattern
+        | None
     ) = field(
         default=None,
         metadata={
@@ -546,7 +546,7 @@ class FareSectionVersionStructure(GeneralSectionVersionStructure):
             ),
         },
     )
-    from_point_in_pattern_ref: None | FarePointInPatternRefStructure = field(
+    from_point_in_pattern_ref: FarePointInPatternRefStructure | None = field(
         default=None,
         metadata={
             "name": "FromPointInPatternRef",
@@ -554,7 +554,7 @@ class FareSectionVersionStructure(GeneralSectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_point_in_pattern_ref: None | FarePointInPatternRefStructure = field(
+    to_point_in_pattern_ref: FarePointInPatternRefStructure | None = field(
         default=None,
         metadata={
             "name": "ToPointInPatternRef",
@@ -590,8 +590,7 @@ class SectionInSequenceVersionedChildStructure(
         name = "SectionInSequence_VersionedChildStructure"
 
     section_ref_or_general_section_ref_or_section: (
-        None
-        | ParentCommonSectionRef
+        ParentCommonSectionRef
         | CommonSectionRef
         | LineSectionRef
         | FareSectionRef
@@ -601,6 +600,7 @@ class SectionInSequenceVersionedChildStructure(
         | CommonSection
         | LineSection
         | GeneralSection
+        | None
     ) = field(
         default=None,
         metadata={

@@ -25,7 +25,7 @@ class SecurityListVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "SecurityList_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -33,7 +33,7 @@ class SecurityListVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -41,7 +41,7 @@ class SecurityListVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_security_list_ref: None | TypeOfSecurityListRef = field(
+    type_of_security_list_ref: TypeOfSecurityListRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfSecurityListRef",
@@ -50,8 +50,7 @@ class SecurityListVersionStructure(DataManagedObjectStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -61,6 +60,7 @@ class SecurityListVersionStructure(DataManagedObjectStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -119,7 +119,7 @@ class SecurityListVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    security_listings: None | SecurityListingsRelStructure = field(
+    security_listings: SecurityListingsRelStructure | None = field(
         default=None,
         metadata={
             "name": "securityListings",

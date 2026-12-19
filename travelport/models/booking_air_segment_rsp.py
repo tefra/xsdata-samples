@@ -19,7 +19,7 @@ class BookingAirSegmentRsp(BookingBaseRsp):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    air_segment_sell_failure_info: None | AirSegmentSellFailureInfo = field(
+    air_segment_sell_failure_info: AirSegmentSellFailureInfo | None = field(
         default=None,
         metadata={
             "name": "AirSegmentSellFailureInfo",

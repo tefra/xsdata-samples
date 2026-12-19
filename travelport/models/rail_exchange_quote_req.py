@@ -53,7 +53,7 @@ class RailExchangeQuoteReq(BaseReq1):
             "max_occurs": 9,
         },
     )
-    rail_search_modifiers: None | RailSearchModifiers = field(
+    rail_search_modifiers: RailSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "RailSearchModifiers",
@@ -69,7 +69,7 @@ class RailExchangeQuoteReq(BaseReq1):
             "max_occurs": 18,
         },
     )
-    host_token_list: None | HostTokenList1 = field(
+    host_token_list: HostTokenList1 | None = field(
         default=None,
         metadata={
             "name": "HostTokenList",
@@ -77,14 +77,14 @@ class RailExchangeQuoteReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    rail_pricing_solution: None | RailPricingSolution = field(
+    rail_pricing_solution: RailPricingSolution | None = field(
         default=None,
         metadata={
             "name": "RailPricingSolution",
             "type": "Element",
         },
     )
-    rail_fare_note_list: None | RailFareNoteList = field(
+    rail_fare_note_list: RailFareNoteList | None = field(
         default=None,
         metadata={
             "name": "RailFareNoteList",
@@ -99,7 +99,7 @@ class RailExchangeQuoteReq(BaseReq1):
             "max_length": 8,
         }
     )
-    response_type: None | TypeResponseType = field(
+    response_type: TypeResponseType | None = field(
         default=None,
         metadata={
             "name": "ResponseType",

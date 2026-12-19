@@ -104,7 +104,7 @@ class SomeipSdServerServiceInstanceConfig:
         }
     )
     short_name_fragments: (
-        None | SomeipSdServerServiceInstanceConfig.ShortNameFragments
+        SomeipSdServerServiceInstanceConfig.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -113,7 +113,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -153,7 +153,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SomeipSdServerServiceInstanceConfig.Annotations = (
+    annotations: SomeipSdServerServiceInstanceConfig.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -163,7 +163,7 @@ class SomeipSdServerServiceInstanceConfig:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -171,7 +171,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    initial_offer_behavior: None | InitialSdDelayConfig = field(
+    initial_offer_behavior: InitialSdDelayConfig | None = field(
         default=None,
         metadata={
             "name": "INITIAL-OFFER-BEHAVIOR",
@@ -179,7 +179,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    offer_cyclic_delay: None | TimeValue = field(
+    offer_cyclic_delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "OFFER-CYCLIC-DELAY",
@@ -187,7 +187,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    request_response_delay: None | RequestResponseDelay = field(
+    request_response_delay: RequestResponseDelay | None = field(
         default=None,
         metadata={
             "name": "REQUEST-RESPONSE-DELAY",
@@ -195,7 +195,7 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_offer_time_to_live: None | PositiveInteger = field(
+    service_offer_time_to_live: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SERVICE-OFFER-TIME-TO-LIVE",
@@ -203,14 +203,14 @@ class SomeipSdServerServiceInstanceConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -218,7 +218,7 @@ class SomeipSdServerServiceInstanceConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

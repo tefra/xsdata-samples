@@ -22,7 +22,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Interchange_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -30,7 +30,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -38,7 +38,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -46,7 +46,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    external_interchange_ref: None | ExternalObjectRefStructure = field(
+    external_interchange_ref: ExternalObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "ExternalInterchangeRef",
@@ -54,7 +54,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    connection_ref: None | ConnectionRefStructure = field(
+    connection_ref: ConnectionRefStructure | None = field(
         default=None,
         metadata={
             "name": "ConnectionRef",
@@ -62,7 +62,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    priority: None | int = field(
+    priority: int | None = field(
         default=None,
         metadata={
             "name": "Priority",
@@ -70,7 +70,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stay_seated: None | bool = field(
+    stay_seated: bool | None = field(
         default=None,
         metadata={
             "name": "StaySeated",
@@ -79,7 +79,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "empty_value": "false",
         },
     )
-    cross_border: None | bool = field(
+    cross_border: bool | None = field(
         default=None,
         metadata={
             "name": "CrossBorder",
@@ -88,7 +88,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "empty_value": "false",
         },
     )
-    planned: None | bool = field(
+    planned: bool | None = field(
         default=None,
         metadata={
             "name": "Planned",
@@ -97,7 +97,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    guaranteed: None | bool = field(
+    guaranteed: bool | None = field(
         default=None,
         metadata={
             "name": "Guaranteed",
@@ -106,7 +106,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "empty_value": "false",
         },
     )
-    advertised: None | bool = field(
+    advertised: bool | None = field(
         default=None,
         metadata={
             "name": "Advertised",
@@ -115,7 +115,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    controlled: None | bool = field(
+    controlled: bool | None = field(
         default=None,
         metadata={
             "name": "Controlled",
@@ -124,7 +124,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    connection_certainty: None | ConnectionCertaintyEnumeration = field(
+    connection_certainty: ConnectionCertaintyEnumeration | None = field(
         default=None,
         metadata={
             "name": "ConnectionCertainty",
@@ -132,7 +132,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    standard_wait_time: None | XmlDuration = field(
+    standard_wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "StandardWaitTime",
@@ -140,7 +140,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_wait_time: None | XmlDuration = field(
+    maximum_wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumWaitTime",
@@ -148,7 +148,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_automatic_wait_time: None | XmlDuration = field(
+    maximum_automatic_wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumAutomaticWaitTime",
@@ -156,7 +156,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    standard_transfer_time: None | XmlDuration = field(
+    standard_transfer_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "StandardTransferTime",
@@ -164,7 +164,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_transfer_time: None | XmlDuration = field(
+    minimum_transfer_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumTransferTime",
@@ -172,7 +172,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_transfer_time: None | XmlDuration = field(
+    maximum_transfer_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumTransferTime",
@@ -180,7 +180,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    control_centre_notify_threshold: None | XmlDuration = field(
+    control_centre_notify_threshold: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ControlCentreNotifyThreshold",
@@ -197,7 +197,7 @@ class InterchangeVersionStructure(DataManagedObjectStructure):
             "tokens": True,
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",

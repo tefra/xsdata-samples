@@ -37,7 +37,7 @@ class TpegSimplePoint(TpegPointLocation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    tpeg_simple_point_extension: None | ExtensionType = field(
+    tpeg_simple_point_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegSimplePointExtension",

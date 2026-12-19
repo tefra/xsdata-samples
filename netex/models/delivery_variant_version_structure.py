@@ -16,7 +16,7 @@ class DeliveryVariantVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "DeliveryVariant_VersionStructure"
 
-    parent_ref: None | VersionOfObjectRefStructure = field(
+    parent_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentRef",
@@ -24,7 +24,7 @@ class DeliveryVariantVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    delivery_variant_media_type: None | DeliveryVariantTypeEnumeration = field(
+    delivery_variant_media_type: DeliveryVariantTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "DeliveryVariantMediaType",
@@ -33,7 +33,7 @@ class DeliveryVariantVersionStructure(DataManagedObjectStructure):
             "empty_value": "other",
         },
     )
-    type_of_delivery_variant_ref: None | TypeOfDeliveryVariantRef = field(
+    type_of_delivery_variant_ref: TypeOfDeliveryVariantRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfDeliveryVariantRef",
@@ -41,7 +41,7 @@ class DeliveryVariantVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    variant_text: None | MultilingualString = field(
+    variant_text: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "VariantText",
@@ -49,7 +49,7 @@ class DeliveryVariantVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

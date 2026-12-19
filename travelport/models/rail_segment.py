@@ -81,7 +81,7 @@ class RailSegment(Segment1):
             "max_occurs": 999,
         },
     )
-    operating_company: None | OperatingCompany = field(
+    operating_company: OperatingCompany | None = field(
         default=None,
         metadata={
             "name": "OperatingCompany",
@@ -104,7 +104,7 @@ class RailSegment(Segment1):
             "max_occurs": 999,
         },
     )
-    train_number: None | str = field(
+    train_number: str | None = field(
         default=None,
         metadata={
             "name": "TrainNumber",
@@ -113,7 +113,7 @@ class RailSegment(Segment1):
             "max_length": 8,
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -122,7 +122,7 @@ class RailSegment(Segment1):
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -137,28 +137,28 @@ class RailSegment(Segment1):
             "type": "Attribute",
         }
     )
-    arrival_time: None | str = field(
+    arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
             "type": "Attribute",
         },
     )
-    origin_station_name: None | str = field(
+    origin_station_name: str | None = field(
         default=None,
         metadata={
             "name": "OriginStationName",
             "type": "Attribute",
         },
     )
-    destination_station_name: None | str = field(
+    destination_station_name: str | None = field(
         default=None,
         metadata={
             "name": "DestinationStationName",
             "type": "Attribute",
         },
     )
-    rail_loc_origin: None | str = field(
+    rail_loc_origin: str | None = field(
         default=None,
         metadata={
             "name": "RailLocOrigin",
@@ -168,7 +168,7 @@ class RailSegment(Segment1):
             "white_space": "collapse",
         },
     )
-    rail_loc_destination: None | str = field(
+    rail_loc_destination: str | None = field(
         default=None,
         metadata={
             "name": "RailLocDestination",
@@ -178,14 +178,14 @@ class RailSegment(Segment1):
             "white_space": "collapse",
         },
     )
-    train_type: None | str = field(
+    train_type: str | None = field(
         default=None,
         metadata={
             "name": "TrainType",
             "type": "Attribute",
         },
     )
-    train_type_code: None | str = field(
+    train_type_code: str | None = field(
         default=None,
         metadata={
             "name": "TrainTypeCode",
@@ -194,49 +194,49 @@ class RailSegment(Segment1):
             "max_length": 8,
         },
     )
-    transport_mode: None | TypeTransportMode = field(
+    transport_mode: TypeTransportMode | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
             "type": "Attribute",
         },
     )
-    seat_assignable: None | bool = field(
+    seat_assignable: bool | None = field(
         default=None,
         metadata={
             "name": "SeatAssignable",
             "type": "Attribute",
         },
     )
-    transport_code: None | str = field(
+    transport_code: str | None = field(
         default=None,
         metadata={
             "name": "TransportCode",
             "type": "Attribute",
         },
     )
-    reservation_required: None | bool = field(
+    reservation_required: bool | None = field(
         default=None,
         metadata={
             "name": "ReservationRequired",
             "type": "Attribute",
         },
     )
-    travel_time: None | int = field(
+    travel_time: int | None = field(
         default=None,
         metadata={
             "name": "TravelTime",
             "type": "Attribute",
         },
     )
-    host_token_ref: None | str = field(
+    host_token_ref: str | None = field(
         default=None,
         metadata={
             "name": "HostTokenRef",
             "type": "Attribute",
         },
     )
-    cabin_class: None | str = field(
+    cabin_class: str | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
@@ -245,7 +245,7 @@ class RailSegment(Segment1):
             "max_length": 128,
         },
     )
-    class_code: None | str = field(
+    class_code: str | None = field(
         default=None,
         metadata={
             "name": "ClassCode",

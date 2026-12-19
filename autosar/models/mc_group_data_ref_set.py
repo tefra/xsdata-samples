@@ -37,7 +37,7 @@ class McGroupDataRefSet:
         name = "MC-GROUP-DATA-REF-SET"
 
     mc_group_data_ref_set_variants: (
-        None | McGroupDataRefSet.McGroupDataRefSetVariants
+        McGroupDataRefSet.McGroupDataRefSetVariants | None
     ) = field(
         default=None,
         metadata={
@@ -46,14 +46,14 @@ class McGroupDataRefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

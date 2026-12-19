@@ -57,7 +57,7 @@ class ExchangeOriginDestinationFlightType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    side_trip: None | SideTripType = field(
+    side_trip: SideTripType | None = field(
         default=None,
         metadata={
             "name": "SideTrip",
@@ -65,7 +65,7 @@ class ExchangeOriginDestinationFlightType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    reservation: None | ReservationType = field(
+    reservation: ReservationType | None = field(
         default=None,
         metadata={
             "name": "Reservation",
@@ -81,7 +81,7 @@ class ExchangeOriginDestinationFlightType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    booking_date_time: None | str = field(
+    booking_date_time: str | None = field(
         default=None,
         metadata={
             "name": "BookingDateTime",
@@ -125,7 +125,7 @@ class ExchangeOriginDestinationFlightType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
         }
     )
-    marriage_status: None | str = field(
+    marriage_status: str | None = field(
         default=None,
         metadata={
             "name": "MarriageStatus",
@@ -157,7 +157,7 @@ class ExchangeOriginDestinationFlightType:
     @dataclass(kw_only=True)
     class Fare(FareDetailsType):
         adjustment: (
-            None | ExchangeOriginDestinationFlightType.Fare.Adjustment
+            ExchangeOriginDestinationFlightType.Fare.Adjustment | None
         ) = field(
             default=None,
             metadata={
@@ -184,7 +184,7 @@ class ExchangeOriginDestinationFlightType:
                     "pattern": r"(\+|-)?([0-9]+(\.[0-9]*)?|\.[0-9]+)%?",
                 }
             )
-            currency: None | str = field(
+            currency: str | None = field(
                 default=None,
                 metadata={
                     "name": "Currency",
@@ -192,7 +192,7 @@ class ExchangeOriginDestinationFlightType:
                     "pattern": r"[a-zA-Z]{3}",
                 },
             )
-            group: None | int = field(
+            group: int | None = field(
                 default=None,
                 metadata={
                     "name": "Group",

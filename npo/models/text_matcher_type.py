@@ -14,14 +14,14 @@ class TextMatcherType:
         name = "textMatcherType"
 
     value: str = field()
-    match_type: None | StandardMatchType = field(
+    match_type: StandardMatchType | None = field(
         default=None,
         metadata={
             "name": "matchType",
             "type": "Attribute",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

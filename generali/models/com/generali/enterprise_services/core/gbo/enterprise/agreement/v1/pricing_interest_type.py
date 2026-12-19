@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PricingInterestType(BaseIdentifiedComponentType):
-    amount_types: None | PricingInterestTypeAmountTypes = field(
+    amount_types: PricingInterestTypeAmountTypes | None = field(
         default=None,
         metadata={
             "name": "AmountTypes",

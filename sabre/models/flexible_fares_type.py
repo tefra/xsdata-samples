@@ -71,7 +71,7 @@ class FlexibleFaresType:
         """
 
         exclude_restricted: (
-            None | FlexibleFaresType.FareParameters.ExcludeRestricted
+            FlexibleFaresType.FareParameters.ExcludeRestricted | None
         ) = field(
             default=None,
             metadata={
@@ -80,7 +80,7 @@ class FlexibleFaresType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        res_ticketing: None | FlexibleFaresType.FareParameters.ResTicketing = (
+        res_ticketing: FlexibleFaresType.FareParameters.ResTicketing | None = (
             field(
                 default=None,
                 metadata={
@@ -90,7 +90,7 @@ class FlexibleFaresType:
                 },
             )
         )
-        min_max_stay: None | FlexibleFaresType.FareParameters.MinMaxStay = (
+        min_max_stay: FlexibleFaresType.FareParameters.MinMaxStay | None = (
             field(
                 default=None,
                 metadata={
@@ -101,7 +101,7 @@ class FlexibleFaresType:
             )
         )
         refund_penalty: (
-            None | FlexibleFaresType.FareParameters.RefundPenalty
+            FlexibleFaresType.FareParameters.RefundPenalty | None
         ) = field(
             default=None,
             metadata={
@@ -110,7 +110,7 @@ class FlexibleFaresType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        public_fare: None | FlexibleFaresType.FareParameters.PublicFare = (
+        public_fare: FlexibleFaresType.FareParameters.PublicFare | None = (
             field(
                 default=None,
                 metadata={
@@ -120,7 +120,7 @@ class FlexibleFaresType:
                 },
             )
         )
-        private_fare: None | FlexibleFaresType.FareParameters.PrivateFare = (
+        private_fare: FlexibleFaresType.FareParameters.PrivateFare | None = (
             field(
                 default=None,
                 metadata={
@@ -130,7 +130,7 @@ class FlexibleFaresType:
                 },
             )
         )
-        cabin: None | FlexibleFaresType.FareParameters.Cabin = field(
+        cabin: FlexibleFaresType.FareParameters.Cabin | None = field(
             default=None,
             metadata={
                 "name": "Cabin",
@@ -139,7 +139,7 @@ class FlexibleFaresType:
             },
         )
         passenger_type: (
-            None | FlexibleFaresType.FareParameters.PassengerType
+            FlexibleFaresType.FareParameters.PassengerType | None
         ) = field(
             default=None,
             metadata={
@@ -149,7 +149,7 @@ class FlexibleFaresType:
             },
         )
         negotiated_fares_only: (
-            None | FlexibleFaresType.FareParameters.NegotiatedFaresOnly
+            FlexibleFaresType.FareParameters.NegotiatedFaresOnly | None
         ) = field(
             default=None,
             metadata={
@@ -158,7 +158,7 @@ class FlexibleFaresType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        xofares: None | FlexibleFaresType.FareParameters.Xofares = field(
+        xofares: FlexibleFaresType.FareParameters.Xofares | None = field(
             default=None,
             metadata={
                 "name": "XOFares",
@@ -175,7 +175,7 @@ class FlexibleFaresType:
                 "max_occurs": 4,
             },
         )
-        jump_cabin_logic: None | JumpCabinLogicType = field(
+        jump_cabin_logic: JumpCabinLogicType | None = field(
             default=None,
             metadata={
                 "name": "JumpCabinLogic",
@@ -183,7 +183,7 @@ class FlexibleFaresType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        keep_same_cabin: None | KeepSameCabinType = field(
+        keep_same_cabin: KeepSameCabinType | None = field(
             default=None,
             metadata={
                 "name": "KeepSameCabin",

@@ -23,7 +23,7 @@ class BookingTerminalCommandPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        booking_terminal_rsp: None | BookingTerminalRsp = field(
+        booking_terminal_rsp: BookingTerminalRsp | None = field(
             default=None,
             metadata={
                 "name": "BookingTerminalRsp",
@@ -32,7 +32,7 @@ class BookingTerminalCommandPortTypeServiceOutput:
             },
         )
         fault: (
-            None | BookingTerminalCommandPortTypeServiceOutput.Body.Fault
+            BookingTerminalCommandPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class BookingTerminalCommandPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class BookingTerminalCommandPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | BookingTerminalCommandPortTypeServiceOutput.Body.Fault.Detail
+                BookingTerminalCommandPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class BookingTerminalCommandPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

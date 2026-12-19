@@ -40,7 +40,7 @@ class EcucConfigurationClassAffection:
     class Meta:
         name = "ECUC-CONFIGURATION-CLASS-AFFECTION"
 
-    affected_refs: None | EcucConfigurationClassAffection.AffectedRefs = field(
+    affected_refs: EcucConfigurationClassAffection.AffectedRefs | None = field(
         default=None,
         metadata={
             "name": "AFFECTED-REFS",
@@ -48,7 +48,7 @@ class EcucConfigurationClassAffection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    affection_kind: None | EcucAffectionEnum = field(
+    affection_kind: EcucAffectionEnum | None = field(
         default=None,
         metadata={
             "name": "AFFECTION-KIND",
@@ -56,14 +56,14 @@ class EcucConfigurationClassAffection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

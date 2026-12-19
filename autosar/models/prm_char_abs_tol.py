@@ -30,7 +30,7 @@ class PrmCharAbsTol:
     class Meta:
         name = "PRM-CHAR-ABS-TOL"
 
-    abs: None | NumericalValue = field(
+    abs: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "ABS",
@@ -38,7 +38,7 @@ class PrmCharAbsTol:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tol: None | NumericalValue = field(
+    tol: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "TOL",
@@ -46,14 +46,14 @@ class PrmCharAbsTol:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

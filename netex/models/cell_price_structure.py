@@ -46,7 +46,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CellPriceStructure:
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -54,7 +54,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -62,7 +62,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -70,7 +70,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -78,7 +78,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -86,7 +86,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -94,7 +94,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -105,7 +105,7 @@ class CellPriceStructure:
             "pattern": r"[A-Z][A-Z][A-Z]",
         },
     )
-    price_unit_ref: None | PriceUnitRef = field(
+    price_unit_ref: PriceUnitRef | None = field(
         default=None,
         metadata={
             "name": "PriceUnitRef",
@@ -113,7 +113,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    units: None | Decimal = field(
+    units: Decimal | None = field(
         default=None,
         metadata={
             "name": "Units",
@@ -121,7 +121,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rule_step_results: None | PriceRuleStepResultsRelStructure = field(
+    rule_step_results: PriceRuleStepResultsRelStructure | None = field(
         default=None,
         metadata={
             "name": "ruleStepResults",
@@ -129,7 +129,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_allowed: None | bool = field(
+    is_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "IsAllowed",
@@ -137,7 +137,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pricing_service_ref: None | PricingServiceRef = field(
+    pricing_service_ref: PricingServiceRef | None = field(
         default=None,
         metadata={
             "name": "PricingServiceRef",
@@ -146,8 +146,7 @@ class CellPriceStructure:
         },
     )
     fare_price_ref: (
-        None
-        | CustomerPurchasePackagePriceRef
+        CustomerPurchasePackagePriceRef
         | ParkingPriceRef
         | TimeIntervalPriceRef
         | TimeUnitPriceRef
@@ -165,6 +164,7 @@ class CellPriceStructure:
         | CappingRulePriceRef
         | FareProductPriceRef
         | FarePriceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -264,14 +264,14 @@ class CellPriceStructure:
         },
     )
     discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule: (
-        None
-        | LimitingRuleRef
+        LimitingRuleRef
         | DiscountingRuleRef
         | PricingRuleRef
         | LimitingRuleInContext
         | LimitingRule
         | DiscountingRule
         | PricingRule
+        | None
     ) = field(
         default=None,
         metadata={
@@ -315,7 +315,7 @@ class CellPriceStructure:
             ),
         },
     )
-    can_be_cumulative: None | bool = field(
+    can_be_cumulative: bool | None = field(
         default=None,
         metadata={
             "name": "CanBeCumulative",
@@ -324,7 +324,7 @@ class CellPriceStructure:
             "empty_value": "true",
         },
     )
-    rounding_ref: None | RoundingRef = field(
+    rounding_ref: RoundingRef | None = field(
         default=None,
         metadata={
             "name": "RoundingRef",
@@ -332,7 +332,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    ranking: None | int = field(
+    ranking: int | None = field(
         default=None,
         metadata={
             "name": "Ranking",
@@ -340,7 +340,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_price: None | Decimal = field(
+    minimum_price: Decimal | None = field(
         default=None,
         metadata={
             "name": "MinimumPrice",
@@ -348,7 +348,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_price_as_percentage: None | Decimal = field(
+    minimum_price_as_percentage: Decimal | None = field(
         default=None,
         metadata={
             "name": "MinimumPriceAsPercentage",
@@ -356,7 +356,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_price_as_multiple: None | int = field(
+    minimum_price_as_multiple: int | None = field(
         default=None,
         metadata={
             "name": "MinimumPriceAsMultiple",
@@ -364,7 +364,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_price: None | Decimal = field(
+    maximum_price: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumPrice",
@@ -372,7 +372,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_price_as_percentage: None | Decimal = field(
+    maximum_price_as_percentage: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumPriceAsPercentage",
@@ -380,7 +380,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_price_as_multiple: None | int = field(
+    maximum_price_as_multiple: int | None = field(
         default=None,
         metadata={
             "name": "MaximumPriceAsMultiple",
@@ -388,7 +388,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_limit_price_as_percentage: None | Decimal = field(
+    minimum_limit_price_as_percentage: Decimal | None = field(
         default=None,
         metadata={
             "name": "MinimumLimitPriceAsPercentage",
@@ -396,7 +396,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_limit_price: None | Decimal = field(
+    minimum_limit_price: Decimal | None = field(
         default=None,
         metadata={
             "name": "MinimumLimitPrice",
@@ -404,7 +404,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_limit_price_as_percentage: None | Decimal = field(
+    maximum_limit_price_as_percentage: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumLimitPriceAsPercentage",
@@ -412,7 +412,7 @@ class CellPriceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_limit_price: None | Decimal = field(
+    maximum_limit_price: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumLimitPrice",

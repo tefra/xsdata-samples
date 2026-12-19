@@ -36,7 +36,7 @@ class ParkingRouteStatus:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    parking_route_status_extension: None | ExtensionType = field(
+    parking_route_status_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingRouteStatusExtension",

@@ -49,7 +49,7 @@ class CoctMt050000Uv01Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -94,7 +94,7 @@ class CoctMt050000Uv01Patient:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -102,7 +102,7 @@ class CoctMt050000Uv01Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    confidentiality_code: None | Ce = field(
+    confidentiality_code: Ce | None = field(
         default=None,
         metadata={
             "name": "confidentialityCode",
@@ -110,7 +110,7 @@ class CoctMt050000Uv01Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    very_important_person_code: None | Ce = field(
+    very_important_person_code: Ce | None = field(
         default=None,
         metadata={
             "name": "veryImportantPersonCode",
@@ -118,7 +118,7 @@ class CoctMt050000Uv01Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient_person: None | CoctMt030000Uv04Person = field(
+    patient_person: CoctMt030000Uv04Person | None = field(
         default=None,
         metadata={
             "name": "patientPerson",
@@ -128,7 +128,7 @@ class CoctMt050000Uv01Patient:
         },
     )
     patient_non_person_living_subject: (
-        None | CoctMt030000Uv04NonPersonLivingSubject
+        CoctMt030000Uv04NonPersonLivingSubject | None
     ) = field(
         default=None,
         metadata={
@@ -138,7 +138,7 @@ class CoctMt050000Uv01Patient:
             "nillable": True,
         },
     )
-    provider_organization: None | CoctMt150000Uv02Organization = field(
+    provider_organization: CoctMt150000Uv02Organization | None = field(
         default=None,
         metadata={
             "name": "providerOrganization",
@@ -147,7 +147,7 @@ class CoctMt050000Uv01Patient:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

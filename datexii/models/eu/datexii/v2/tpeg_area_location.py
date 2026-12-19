@@ -30,7 +30,7 @@ class TpegAreaLocation:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    tpeg_height: None | TpegHeight = field(
+    tpeg_height: TpegHeight | None = field(
         default=None,
         metadata={
             "name": "tpegHeight",
@@ -38,7 +38,7 @@ class TpegAreaLocation:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    tpeg_area_location_extension: None | ExtensionType = field(
+    tpeg_area_location_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegAreaLocationExtension",

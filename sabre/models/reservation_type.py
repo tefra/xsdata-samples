@@ -13,7 +13,7 @@ class ReservationType:
         real_status: Real reservation status
     """
 
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -21,7 +21,7 @@ class ReservationType:
             "pattern": r"[A-Z]{1,2}",
         },
     )
-    real_status: None | str = field(
+    real_status: str | None = field(
         default=None,
         metadata={
             "name": "RealStatus",

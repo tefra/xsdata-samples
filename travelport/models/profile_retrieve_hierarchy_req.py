@@ -25,14 +25,14 @@ class ProfileRetrieveHierarchyReq(BaseReq5):
     class Meta:
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    agency_code: None | str = field(
+    agency_code: str | None = field(
         default=None,
         metadata={
             "name": "AgencyCode",

@@ -34,56 +34,56 @@ class TypeStartEndTime:
             "type": "Attribute",
         }
     )
-    requirement_passed: None | bool = field(
+    requirement_passed: bool | None = field(
         default=None,
         metadata={
             "name": "RequirementPassed",
             "type": "Attribute",
         },
     )
-    mon: None | bool = field(
+    mon: bool | None = field(
         default=None,
         metadata={
             "name": "Mon",
             "type": "Attribute",
         },
     )
-    tue: None | bool = field(
+    tue: bool | None = field(
         default=None,
         metadata={
             "name": "Tue",
             "type": "Attribute",
         },
     )
-    wed: None | bool = field(
+    wed: bool | None = field(
         default=None,
         metadata={
             "name": "Wed",
             "type": "Attribute",
         },
     )
-    thu: None | bool = field(
+    thu: bool | None = field(
         default=None,
         metadata={
             "name": "Thu",
             "type": "Attribute",
         },
     )
-    fri: None | bool = field(
+    fri: bool | None = field(
         default=None,
         metadata={
             "name": "Fri",
             "type": "Attribute",
         },
     )
-    sat: None | bool = field(
+    sat: bool | None = field(
         default=None,
         metadata={
             "name": "Sat",
             "type": "Attribute",
         },
     )
-    sun: None | bool = field(
+    sun: bool | None = field(
         default=None,
         metadata={
             "name": "Sun",

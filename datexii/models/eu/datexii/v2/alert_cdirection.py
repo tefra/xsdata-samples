@@ -37,7 +37,7 @@ class AlertCDirection:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    alert_cdirection_named: None | MultilingualString = field(
+    alert_cdirection_named: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "alertCDirectionNamed",
@@ -45,7 +45,7 @@ class AlertCDirection:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    alert_cdirection_sense: None | bool = field(
+    alert_cdirection_sense: bool | None = field(
         default=None,
         metadata={
             "name": "alertCDirectionSense",
@@ -53,7 +53,7 @@ class AlertCDirection:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    alert_cdirection_extension: None | ExtensionType = field(
+    alert_cdirection_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "alertCDirectionExtension",

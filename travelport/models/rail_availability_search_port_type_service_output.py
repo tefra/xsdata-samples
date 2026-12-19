@@ -25,7 +25,7 @@ class RailAvailabilitySearchPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        rail_availability_search_rsp: None | RailAvailabilitySearchRsp = field(
+        rail_availability_search_rsp: RailAvailabilitySearchRsp | None = field(
             default=None,
             metadata={
                 "name": "RailAvailabilitySearchRsp",
@@ -34,7 +34,7 @@ class RailAvailabilitySearchPortTypeServiceOutput:
             },
         )
         fault: (
-            None | RailAvailabilitySearchPortTypeServiceOutput.Body.Fault
+            RailAvailabilitySearchPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class RailAvailabilitySearchPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class RailAvailabilitySearchPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | RailAvailabilitySearchPortTypeServiceOutput.Body.Fault.Detail
+                RailAvailabilitySearchPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class RailAvailabilitySearchPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

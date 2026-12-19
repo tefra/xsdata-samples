@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceRequestContextStructure:
-    check_status_address: None | str = field(
+    check_status_address: str | None = field(
         default=None,
         metadata={
             "name": "CheckStatusAddress",
@@ -22,7 +22,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    subscribe_address: None | str = field(
+    subscribe_address: str | None = field(
         default=None,
         metadata={
             "name": "SubscribeAddress",
@@ -30,7 +30,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    manage_subscription_address: None | str = field(
+    manage_subscription_address: str | None = field(
         default=None,
         metadata={
             "name": "ManageSubscriptionAddress",
@@ -38,7 +38,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    get_data_address: None | str = field(
+    get_data_address: str | None = field(
         default=None,
         metadata={
             "name": "GetDataAddress",
@@ -46,7 +46,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    status_response_address: None | str = field(
+    status_response_address: str | None = field(
         default=None,
         metadata={
             "name": "StatusResponseAddress",
@@ -54,7 +54,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    subscriber_address: None | str = field(
+    subscriber_address: str | None = field(
         default=None,
         metadata={
             "name": "SubscriberAddress",
@@ -62,7 +62,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    notify_address: None | str = field(
+    notify_address: str | None = field(
         default=None,
         metadata={
             "name": "NotifyAddress",
@@ -70,7 +70,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    consumer_address: None | str = field(
+    consumer_address: str | None = field(
         default=None,
         metadata={
             "name": "ConsumerAddress",
@@ -78,7 +78,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    data_name_spaces: None | DataNameSpacesStructure = field(
+    data_name_spaces: DataNameSpacesStructure | None = field(
         default=None,
         metadata={
             "name": "DataNameSpaces",
@@ -86,7 +86,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "name": "Language",
@@ -95,7 +95,7 @@ class ServiceRequestContextStructure:
             "empty_value": "en",
         },
     )
-    wgs_decimal_degrees_or_gml_coordinate_format: None | EmptyType1 | str = (
+    wgs_decimal_degrees_or_gml_coordinate_format: EmptyType1 | str | None = (
         field(
             default=None,
             metadata={
@@ -115,7 +115,7 @@ class ServiceRequestContextStructure:
             },
         )
     )
-    distance_units: None | str = field(
+    distance_units: str | None = field(
         default=None,
         metadata={
             "name": "DistanceUnits",
@@ -123,7 +123,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    velocity_units: None | str = field(
+    velocity_units: str | None = field(
         default=None,
         metadata={
             "name": "VelocityUnits",
@@ -131,7 +131,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    data_horizon: None | XmlDuration = field(
+    data_horizon: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "DataHorizon",
@@ -139,7 +139,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    request_timeout: None | XmlDuration = field(
+    request_timeout: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "RequestTimeout",
@@ -147,7 +147,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    delivery_method: None | DeliveryMethodEnumeration = field(
+    delivery_method: DeliveryMethodEnumeration | None = field(
         default=None,
         metadata={
             "name": "DeliveryMethod",
@@ -156,7 +156,7 @@ class ServiceRequestContextStructure:
             "empty_value": "direct",
         },
     )
-    multipart_despatch: None | bool = field(
+    multipart_despatch: bool | None = field(
         default=None,
         metadata={
             "name": "MultipartDespatch",
@@ -164,7 +164,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    confirm_delivery: None | bool = field(
+    confirm_delivery: bool | None = field(
         default=None,
         metadata={
             "name": "ConfirmDelivery",
@@ -173,7 +173,7 @@ class ServiceRequestContextStructure:
             "empty_value": "false",
         },
     )
-    maximimum_number_of_subscriptions: None | int = field(
+    maximimum_number_of_subscriptions: int | None = field(
         default=None,
         metadata={
             "name": "MaximimumNumberOfSubscriptions",
@@ -181,7 +181,7 @@ class ServiceRequestContextStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    allowed_predictors: None | PredictorsEnumeration = field(
+    allowed_predictors: PredictorsEnumeration | None = field(
         default=None,
         metadata={
             "name": "AllowedPredictors",
@@ -190,7 +190,7 @@ class ServiceRequestContextStructure:
             "empty_value": "anyone",
         },
     )
-    prediction_function: None | str = field(
+    prediction_function: str | None = field(
         default=None,
         metadata={
             "name": "PredictionFunction",

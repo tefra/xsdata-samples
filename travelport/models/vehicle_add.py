@@ -63,7 +63,7 @@ class VehicleAdd:
             "max_occurs": 999,
         },
     )
-    drivers_license: None | DriversLicense1 = field(
+    drivers_license: DriversLicense1 | None = field(
         default=None,
         metadata={
             "name": "DriversLicense",
@@ -71,7 +71,7 @@ class VehicleAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    vehicle_special_request: None | VehicleSpecialRequest = field(
+    vehicle_special_request: VehicleSpecialRequest | None = field(
         default=None,
         metadata={
             "name": "VehicleSpecialRequest",
@@ -88,7 +88,7 @@ class VehicleAdd:
             "max_occurs": 5,
         },
     )
-    payment_information: None | PaymentInformation = field(
+    payment_information: PaymentInformation | None = field(
         default=None,
         metadata={
             "name": "PaymentInformation",
@@ -96,7 +96,7 @@ class VehicleAdd:
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    guarantee: None | Guarantee1 = field(
+    guarantee: Guarantee1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -104,7 +104,7 @@ class VehicleAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    booking_source: None | BookingSource1 = field(
+    booking_source: BookingSource1 | None = field(
         default=None,
         metadata={
             "name": "BookingSource",
@@ -121,7 +121,7 @@ class VehicleAdd:
             "max_occurs": 999,
         },
     )
-    delivery_address: None | DeliveryAddress = field(
+    delivery_address: DeliveryAddress | None = field(
         default=None,
         metadata={
             "name": "DeliveryAddress",
@@ -129,7 +129,7 @@ class VehicleAdd:
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    collection_address: None | CollectionAddress = field(
+    collection_address: CollectionAddress | None = field(
         default=None,
         metadata={
             "name": "CollectionAddress",
@@ -137,7 +137,7 @@ class VehicleAdd:
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    third_party_information: None | ThirdPartyInformation1 = field(
+    third_party_information: ThirdPartyInformation1 | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyInformation",
@@ -154,7 +154,7 @@ class VehicleAdd:
             "max_occurs": 999,
         },
     )
-    flight_arrival_information: None | FlightArrivalInformation = field(
+    flight_arrival_information: FlightArrivalInformation | None = field(
         default=None,
         metadata={
             "name": "FlightArrivalInformation",
@@ -170,7 +170,7 @@ class VehicleAdd:
             "max_length": 8,
         }
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

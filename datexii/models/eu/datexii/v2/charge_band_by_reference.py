@@ -26,7 +26,7 @@ class ChargeBandByReference:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    charge_band_by_reference_extension: None | ExtensionType = field(
+    charge_band_by_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "chargeBandByReferenceExtension",

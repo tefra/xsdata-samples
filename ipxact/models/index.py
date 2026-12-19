@@ -17,7 +17,7 @@ class Index(UnsignedIntExpression):
         name = "index"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -195,7 +195,7 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -216,7 +216,7 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    is_dubbed: None | bool = field(
+    is_dubbed: bool | None = field(
         default=None,
         metadata={
             "name": "isDubbed",
@@ -232,7 +232,7 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    av_attributes: None | AvAttributesType = field(
+    av_attributes: AvAttributesType | None = field(
         default=None,
         metadata={
             "name": "avAttributes",
@@ -240,7 +240,7 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    release_year: None | int = field(
+    release_year: int | None = field(
         default=None,
         metadata={
             "name": "releaseYear",
@@ -248,14 +248,14 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    duration: None | XmlDuration = field(
+    duration: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    credits: None | CreditsType = field(
+    credits: CreditsType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -285,7 +285,7 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    age_rating: None | AgeRatingType = field(
+    age_rating: AgeRatingType | None = field(
         default=None,
         metadata={
             "name": "ageRating",
@@ -324,7 +324,7 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    teletext: None | int = field(
+    teletext: int | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -338,7 +338,7 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    locations: None | LocationsType = field(
+    locations: LocationsType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -352,14 +352,14 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    images: None | ImagesType = field(
+    images: ImagesType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    mid: None | str = field(
+    mid: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -374,7 +374,7 @@ class BaseMediaType:
             "type": "Attribute",
         }
     )
-    sort_date: None | XmlDateTime = field(
+    sort_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "sortDate",
@@ -394,54 +394,54 @@ class BaseMediaType:
             "type": "Attribute",
         },
     )
-    urn: None | str = field(
+    urn: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publish_start: None | XmlDateTime = field(
+    publish_start: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStart",
             "type": "Attribute",
         },
     )
-    publish_stop: None | XmlDateTime = field(
+    publish_stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStop",
             "type": "Attribute",
         },
     )
-    publish_date: None | XmlDateTime = field(
+    publish_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishDate",
             "type": "Attribute",
         },
     )
-    creation_date: None | XmlDateTime = field(
+    creation_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "creationDate",
             "type": "Attribute",
         },
     )
-    last_modified: None | XmlDateTime = field(
+    last_modified: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "lastModified",
             "type": "Attribute",
         },
     )
-    workflow: None | WorkflowEnumType = field(
+    workflow: WorkflowEnumType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    merged_to: None | str = field(
+    merged_to: str | None = field(
         default=None,
         metadata={
             "name": "mergedTo",

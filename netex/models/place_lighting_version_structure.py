@@ -14,7 +14,7 @@ class PlaceLightingVersionStructure(AccessEquipmentVersionStructure):
     class Meta:
         name = "PlaceLighting_VersionStructure"
 
-    lighting: None | LightingEnumeration = field(
+    lighting: LightingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Lighting",
@@ -22,7 +22,7 @@ class PlaceLightingVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    always_lit: None | bool = field(
+    always_lit: bool | None = field(
         default=None,
         metadata={
             "name": "AlwaysLit",
@@ -30,7 +30,7 @@ class PlaceLightingVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lighting_on_method: None | LightingOnMethodEnumeration = field(
+    lighting_on_method: LightingOnMethodEnumeration | None = field(
         default=None,
         metadata={
             "name": "LightingOnMethod",

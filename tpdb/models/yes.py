@@ -10,14 +10,14 @@ class Yes:
     class Meta:
         name = "yes"
 
-    lowerbound: None | str | BoundValue = field(
+    lowerbound: str | BoundValue | None = field(
         default=None,
         metadata={
             "type": "Element",
             "pattern": r"O\(n\^[0-9]+\)",
         },
     )
-    upperbound: None | str | BoundValue = field(
+    upperbound: str | BoundValue | None = field(
         default=None,
         metadata={
             "type": "Element",

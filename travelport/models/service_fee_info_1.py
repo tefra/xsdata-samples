@@ -69,7 +69,7 @@ class ServiceFeeInfo1:
         name = "ServiceFeeInfo"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    form_of_payment: None | FormOfPayment1 = field(
+    form_of_payment: FormOfPayment1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -84,112 +84,112 @@ class ServiceFeeInfo1:
             "max_occurs": 999,
         },
     )
-    credit_card_auth: None | CreditCardAuth1 = field(
+    credit_card_auth: CreditCardAuth1 | None = field(
         default=None,
         metadata={
             "name": "CreditCardAuth",
             "type": "Element",
         },
     )
-    payment: None | Payment1 = field(
+    payment: Payment1 | None = field(
         default=None,
         metadata={
             "name": "Payment",
             "type": "Element",
         },
     )
-    status: None | TypeStatus1 = field(
+    status: TypeStatus1 | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    confirmation: None | str = field(
+    confirmation: str | None = field(
         default=None,
         metadata={
             "name": "Confirmation",
             "type": "Attribute",
         },
     )
-    ticket_number: None | str = field(
+    ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    passive_provider_reservation_info_ref: None | str = field(
+    passive_provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassiveProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    total_amount: None | str = field(
+    total_amount: str | None = field(
         default=None,
         metadata={
             "name": "TotalAmount",
             "type": "Attribute",
         },
     )
-    base_amount: None | str = field(
+    base_amount: str | None = field(
         default=None,
         metadata={
             "name": "BaseAmount",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    booking_traveler_name: None | str = field(
+    booking_traveler_name: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerName",

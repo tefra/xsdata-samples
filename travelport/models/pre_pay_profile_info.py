@@ -51,42 +51,42 @@ class PrePayProfileInfo:
             "type": "Element",
         }
     )
-    pre_pay_customer: None | PrePayCustomer = field(
+    pre_pay_customer: PrePayCustomer | None = field(
         default=None,
         metadata={
             "name": "PrePayCustomer",
             "type": "Element",
         },
     )
-    pre_pay_account: None | PrePayAccount = field(
+    pre_pay_account: PrePayAccount | None = field(
         default=None,
         metadata={
             "name": "PrePayAccount",
             "type": "Element",
         },
     )
-    affiliations: None | Affiliations = field(
+    affiliations: Affiliations | None = field(
         default=None,
         metadata={
             "name": "Affiliations",
             "type": "Element",
         },
     )
-    account_related_rules: None | AccountRelatedRules = field(
+    account_related_rules: AccountRelatedRules | None = field(
         default=None,
         metadata={
             "name": "AccountRelatedRules",
             "type": "Element",
         },
     )
-    status_code: None | str = field(
+    status_code: str | None = field(
         default=None,
         metadata={
             "name": "StatusCode",
             "type": "Attribute",
         },
     )
-    creator_id: None | str = field(
+    creator_id: str | None = field(
         default=None,
         metadata={
             "name": "CreatorID",

@@ -30,7 +30,7 @@ class TypeSearchExternalIdentifier1:
             "max_length": 255,
         }
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",

@@ -41,21 +41,21 @@ class ProfileDeleteReq2(BaseReq5):
         name = "ProfileDeleteReq"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    provisioning_code: None | ProfileDeleteReq2.ProvisioningCode = field(
+    provisioning_code: ProfileDeleteReq2.ProvisioningCode | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
             "type": "Element",
         },
     )
-    unique_profile_id: None | ProfileDeleteReq2.UniqueProfileId = field(
+    unique_profile_id: ProfileDeleteReq2.UniqueProfileId | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
@@ -122,7 +122,7 @@ class ProfileDeleteReq2(BaseReq5):
                 "type": "Attribute",
             }
         )
-        agency_code: None | str = field(
+        agency_code: str | None = field(
             default=None,
             metadata={
                 "name": "AgencyCode",

@@ -61,7 +61,7 @@ class BswSynchronousServerCallPoint:
         }
     )
     short_name_fragments: (
-        None | BswSynchronousServerCallPoint.ShortNameFragments
+        BswSynchronousServerCallPoint.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -71,7 +71,7 @@ class BswSynchronousServerCallPoint:
         },
     )
     context_limitation_refs: (
-        None | BswSynchronousServerCallPoint.ContextLimitationRefs
+        BswSynchronousServerCallPoint.ContextLimitationRefs | None
     ) = field(
         default=None,
         metadata={
@@ -80,7 +80,7 @@ class BswSynchronousServerCallPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -88,7 +88,7 @@ class BswSynchronousServerCallPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    called_entry_ref: None | BswSynchronousServerCallPoint.CalledEntryRef = (
+    called_entry_ref: BswSynchronousServerCallPoint.CalledEntryRef | None = (
         field(
             default=None,
             metadata={
@@ -99,7 +99,7 @@ class BswSynchronousServerCallPoint:
         )
     )
     called_from_within_exclusive_area_ref: (
-        None | BswSynchronousServerCallPoint.CalledFromWithinExclusiveAreaRef
+        BswSynchronousServerCallPoint.CalledFromWithinExclusiveAreaRef | None
     ) = field(
         default=None,
         metadata={
@@ -108,14 +108,14 @@ class BswSynchronousServerCallPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

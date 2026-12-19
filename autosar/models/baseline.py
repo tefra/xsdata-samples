@@ -42,7 +42,7 @@ class Baseline:
     class Meta:
         name = "BASELINE"
 
-    standard_revisions: None | Baseline.StandardRevisions = field(
+    standard_revisions: Baseline.StandardRevisions | None = field(
         default=None,
         metadata={
             "name": "STANDARD-REVISIONS",
@@ -50,7 +50,7 @@ class Baseline:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    custom_specification_refs: None | Baseline.CustomSpecificationRefs = field(
+    custom_specification_refs: Baseline.CustomSpecificationRefs | None = field(
         default=None,
         metadata={
             "name": "CUSTOM-SPECIFICATION-REFS",
@@ -58,7 +58,7 @@ class Baseline:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    custom_sdg_def_refs: None | Baseline.CustomSdgDefRefs = field(
+    custom_sdg_def_refs: Baseline.CustomSdgDefRefs | None = field(
         default=None,
         metadata={
             "name": "CUSTOM-SDG-DEF-REFS",
@@ -66,14 +66,14 @@ class Baseline:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

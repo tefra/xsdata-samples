@@ -23,7 +23,7 @@ class TypeIntegerRestriction2:
     class Meta:
         name = "typeIntegerRestriction"
 
-    min_value: None | int = field(
+    min_value: int | None = field(
         default=None,
         metadata={
             "name": "MinValue",
@@ -32,7 +32,7 @@ class TypeIntegerRestriction2:
             "max_inclusive": 999999999,
         },
     )
-    max_value: None | int = field(
+    max_value: int | None = field(
         default=None,
         metadata={
             "name": "MaxValue",

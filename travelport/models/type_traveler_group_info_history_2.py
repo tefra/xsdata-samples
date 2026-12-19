@@ -25,7 +25,7 @@ class TypeTravelerGroupInfoHistory2(TypeAccountTypeProfileInfo2):
     class Meta:
         name = "typeTravelerGroupInfoHistory"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -34,7 +34,7 @@ class TypeTravelerGroupInfoHistory2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         },
     )
-    local_language_name: None | str = field(
+    local_language_name: str | None = field(
         default=None,
         metadata={
             "name": "LocalLanguageName",

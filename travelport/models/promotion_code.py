@@ -15,7 +15,7 @@ class PromotionCode:
             "max_length": 30,
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

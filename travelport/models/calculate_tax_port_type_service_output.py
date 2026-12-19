@@ -23,7 +23,7 @@ class CalculateTaxPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        calculate_tax_rsp: None | CalculateTaxRsp = field(
+        calculate_tax_rsp: CalculateTaxRsp | None = field(
             default=None,
             metadata={
                 "name": "CalculateTaxRsp",
@@ -31,7 +31,7 @@ class CalculateTaxPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | CalculateTaxPortTypeServiceOutput.Body.Fault = field(
+        fault: CalculateTaxPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class CalculateTaxPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class CalculateTaxPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | CalculateTaxPortTypeServiceOutput.Body.Fault.Detail
+                CalculateTaxPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class CalculateTaxPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

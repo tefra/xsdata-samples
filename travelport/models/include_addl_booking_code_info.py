@@ -30,7 +30,7 @@ class IncludeAddlBookingCodeInfo:
             "type": "Attribute",
         }
     )
-    secondary_carrier: None | str = field(
+    secondary_carrier: str | None = field(
         default=None,
         metadata={
             "name": "SecondaryCarrier",

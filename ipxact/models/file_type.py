@@ -18,19 +18,19 @@ class FileType:
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
     value: SimpleFileType = field()
-    user: None | str = field(
+    user: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    libext: None | str = field(
+    libext: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

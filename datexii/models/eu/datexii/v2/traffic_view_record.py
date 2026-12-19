@@ -36,7 +36,7 @@ class TrafficViewRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    traffic_element: None | TrafficElement = field(
+    traffic_element: TrafficElement | None = field(
         default=None,
         metadata={
             "name": "trafficElement",
@@ -44,7 +44,7 @@ class TrafficViewRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    operator_action: None | OperatorAction = field(
+    operator_action: OperatorAction | None = field(
         default=None,
         metadata={
             "name": "operatorAction",
@@ -52,7 +52,7 @@ class TrafficViewRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    elaborated_data: None | ElaboratedData = field(
+    elaborated_data: ElaboratedData | None = field(
         default=None,
         metadata={
             "name": "elaboratedData",
@@ -68,7 +68,7 @@ class TrafficViewRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    traffic_view_record_extension: None | ExtensionType = field(
+    traffic_view_record_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "trafficViewRecordExtension",

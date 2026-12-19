@@ -31,14 +31,14 @@ class ContractCode:
             "max_length": 64,
         }
     )
-    company_name: None | str = field(
+    company_name: str | None = field(
         default=None,
         metadata={
             "name": "CompanyName",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -47,7 +47,7 @@ class ContractCode:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",

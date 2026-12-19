@@ -92,7 +92,7 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | OsModuleInstantiation.ShortNameFragments = (
+    short_name_fragments: OsModuleInstantiation.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -102,7 +102,7 @@ class OsModuleInstantiation:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -110,7 +110,7 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -118,7 +118,7 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -126,7 +126,7 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -134,7 +134,7 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -142,7 +142,7 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | OsModuleInstantiation.Annotations = field(
+    annotations: OsModuleInstantiation.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -150,7 +150,7 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_groups: None | OsModuleInstantiation.ResourceGroups = field(
+    resource_groups: OsModuleInstantiation.ResourceGroups | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-GROUPS",
@@ -158,7 +158,7 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    supported_timer_granularity: None | TimeValue = field(
+    supported_timer_granularity: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SUPPORTED-TIMER-GRANULARITY",
@@ -166,14 +166,14 @@ class OsModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -181,7 +181,7 @@ class OsModuleInstantiation:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -36,7 +36,7 @@ class OptionalServiceApplicationLimitType1:
             "type": "Attribute",
         }
     )
-    provider_defined_applicable_levels: None | str = field(
+    provider_defined_applicable_levels: str | None = field(
         default=None,
         metadata={
             "name": "ProviderDefinedApplicableLevels",
@@ -49,7 +49,7 @@ class OptionalServiceApplicationLimitType1:
             "type": "Attribute",
         }
     )
-    minimum_quantity: None | int = field(
+    minimum_quantity: int | None = field(
         default=None,
         metadata={
             "name": "MinimumQuantity",

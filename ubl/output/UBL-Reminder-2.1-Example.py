@@ -332,19 +332,19 @@ obj = Reminder(
             currency_id='EUR'
         ),
         tax_inclusive_amount=TaxInclusiveAmount(
-            value=Decimal('1729'),
+            value=Decimal(1729),
             currency_id='EUR'
         ),
         allowance_total_amount=AllowanceTotalAmount(
-            value=Decimal('100'),
+            value=Decimal(100),
             currency_id='EUR'
         ),
         charge_total_amount=ChargeTotalAmount(
-            value=Decimal('100'),
+            value=Decimal(100),
             currency_id='EUR'
         ),
         prepaid_amount=PrepaidAmount(
-            value=Decimal('1000'),
+            value=Decimal(1000),
             currency_id='EUR'
         ),
         payable_rounding_amount=PayableRoundingAmount(
@@ -352,7 +352,7 @@ obj = Reminder(
             currency_id='EUR'
         ),
         payable_amount=PayableAmount(
-            value=Decimal('729'),
+            value=Decimal(729),
             currency_id='EUR'
         )
     ),

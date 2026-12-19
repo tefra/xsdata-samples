@@ -32,7 +32,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeRuleParameterStructure:
-    transport_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -41,7 +41,7 @@ class InterchangeRuleParameterStructure:
             "empty_value": "all",
         },
     )
-    operator_ref: None | OperatorRef = field(
+    operator_ref: OperatorRef | None = field(
         default=None,
         metadata={
             "name": "OperatorRef",
@@ -49,7 +49,7 @@ class InterchangeRuleParameterStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stop_area_ref: None | StopAreaRefStructure = field(
+    stop_area_ref: StopAreaRefStructure | None = field(
         default=None,
         metadata={
             "name": "StopAreaRef",
@@ -57,7 +57,7 @@ class InterchangeRuleParameterStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stop_place_ref: None | TaxiRankRef | StopPlaceRef = field(
+    stop_place_ref: TaxiRankRef | StopPlaceRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -101,7 +101,7 @@ class InterchangeRuleParameterStructure:
         },
     )
     scheduled_stop_point_ref: (
-        None | FareScheduledStopPointRef | ScheduledStopPointRef
+        FareScheduledStopPointRef | ScheduledStopPointRef | None
     ) = field(
         default=None,
         metadata={
@@ -120,7 +120,7 @@ class InterchangeRuleParameterStructure:
             ),
         },
     )
-    adjacent_stop_point_ref: None | ScheduledStopPointRefStructure = field(
+    adjacent_stop_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "AdjacentStopPointRef",
@@ -128,7 +128,7 @@ class InterchangeRuleParameterStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    adjacent_stop_place_ref: None | StopPlaceRefStructure = field(
+    adjacent_stop_place_ref: StopPlaceRefStructure | None = field(
         default=None,
         metadata={
             "name": "AdjacentStopPlaceRef",
@@ -136,7 +136,7 @@ class InterchangeRuleParameterStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    adjacent_point_ref: None | PointRefStructure = field(
+    adjacent_point_ref: PointRefStructure | None = field(
         default=None,
         metadata={
             "name": "AdjacentPointRef",
@@ -144,7 +144,7 @@ class InterchangeRuleParameterStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_stop_point_ref: None | ScheduledStopPointRefStructure = field(
+    end_stop_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "EndStopPointRef",
@@ -152,7 +152,7 @@ class InterchangeRuleParameterStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_demand_type_ref: None | TimeDemandTypeRef = field(
+    time_demand_type_ref: TimeDemandTypeRef | None = field(
         default=None,
         metadata={
             "name": "TimeDemandTypeRef",
@@ -161,10 +161,10 @@ class InterchangeRuleParameterStructure:
         },
     )
     service_journey_ref_or_journey_designator_or_service_designator: (
-        None
-        | ServiceJourneyRefStructure
+        ServiceJourneyRefStructure
         | JourneyDesignator
         | ServiceDesignator
+        | None
     ) = field(
         default=None,
         metadata={
@@ -188,7 +188,7 @@ class InterchangeRuleParameterStructure:
             ),
         },
     )
-    maximum_interchange_window: None | XmlDuration = field(
+    maximum_interchange_window: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumInterchangeWindow",

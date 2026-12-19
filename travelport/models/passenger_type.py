@@ -17,7 +17,7 @@ class PassengerType(TypePassengerType1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    fare_guarantee_info: None | FareGuaranteeInfo = field(
+    fare_guarantee_info: FareGuaranteeInfo | None = field(
         default=None,
         metadata={
             "name": "FareGuaranteeInfo",

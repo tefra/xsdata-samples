@@ -68,7 +68,7 @@ class TransmissionModeDeclaration:
         name = "TRANSMISSION-MODE-DECLARATION"
 
     mode_driven_false_conditions: (
-        None | TransmissionModeDeclaration.ModeDrivenFalseConditions
+        TransmissionModeDeclaration.ModeDrivenFalseConditions | None
     ) = field(
         default=None,
         metadata={
@@ -78,7 +78,7 @@ class TransmissionModeDeclaration:
         },
     )
     mode_driven_true_conditions: (
-        None | TransmissionModeDeclaration.ModeDrivenTrueConditions
+        TransmissionModeDeclaration.ModeDrivenTrueConditions | None
     ) = field(
         default=None,
         metadata={
@@ -88,7 +88,7 @@ class TransmissionModeDeclaration:
         },
     )
     transmission_mode_conditions: (
-        None | TransmissionModeDeclaration.TransmissionModeConditions
+        TransmissionModeDeclaration.TransmissionModeConditions | None
     ) = field(
         default=None,
         metadata={
@@ -97,7 +97,7 @@ class TransmissionModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmission_mode_false_timing: None | TransmissionModeTiming = field(
+    transmission_mode_false_timing: TransmissionModeTiming | None = field(
         default=None,
         metadata={
             "name": "TRANSMISSION-MODE-FALSE-TIMING",
@@ -105,7 +105,7 @@ class TransmissionModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmission_mode_true_timing: None | TransmissionModeTiming = field(
+    transmission_mode_true_timing: TransmissionModeTiming | None = field(
         default=None,
         metadata={
             "name": "TRANSMISSION-MODE-TRUE-TIMING",
@@ -113,14 +113,14 @@ class TransmissionModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -34,21 +34,21 @@ class ProfileParentAdd2:
         name = "ProfileParentAdd"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    provisioning_code: None | ProfileParentAdd2.ProvisioningCode = field(
+    provisioning_code: ProfileParentAdd2.ProvisioningCode | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
             "type": "Element",
         },
     )
-    unique_profile_id: None | ProfileParentAdd2.UniqueProfileId = field(
+    unique_profile_id: ProfileParentAdd2.UniqueProfileId | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
@@ -108,7 +108,7 @@ class ProfileParentAdd2:
                 "type": "Attribute",
             }
         )
-        agency_code: None | str = field(
+        agency_code: str | None = field(
             default=None,
             metadata={
                 "name": "AgencyCode",

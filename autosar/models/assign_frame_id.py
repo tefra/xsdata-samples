@@ -54,7 +54,7 @@ class AssignFrameId:
     class Meta:
         name = "ASSIGN-FRAME-ID"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -62,7 +62,7 @@ class AssignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    delay: None | TimeValue = field(
+    delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DELAY",
@@ -70,7 +70,7 @@ class AssignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    position_in_table: None | Integer = field(
+    position_in_table: Integer | None = field(
         default=None,
         metadata={
             "name": "POSITION-IN-TABLE",
@@ -78,7 +78,7 @@ class AssignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    assigned_controller_ref: None | AssignFrameId.AssignedControllerRef = (
+    assigned_controller_ref: AssignFrameId.AssignedControllerRef | None = (
         field(
             default=None,
             metadata={
@@ -89,7 +89,7 @@ class AssignFrameId:
         )
     )
     assigned_lin_slave_config_ref: (
-        None | AssignFrameId.AssignedLinSlaveConfigRef
+        AssignFrameId.AssignedLinSlaveConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -99,7 +99,7 @@ class AssignFrameId:
         },
     )
     assigned_frame_triggering_ref: (
-        None | AssignFrameId.AssignedFrameTriggeringRef
+        AssignFrameId.AssignedFrameTriggeringRef | None
     ) = field(
         default=None,
         metadata={
@@ -108,7 +108,7 @@ class AssignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    message_id: None | PositiveInteger = field(
+    message_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MESSAGE-ID",
@@ -116,14 +116,14 @@ class AssignFrameId:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

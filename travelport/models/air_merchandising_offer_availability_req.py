@@ -39,7 +39,7 @@ class AirMerchandisingOfferAvailabilityReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    agency_sell_info: None | AgencySellInfo1 = field(
+    agency_sell_info: AgencySellInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencySellInfo",
@@ -47,7 +47,7 @@ class AirMerchandisingOfferAvailabilityReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    air_solution: None | AirSolution = field(
+    air_solution: AirSolution | None = field(
         default=None,
         metadata={
             "name": "AirSolution",
@@ -70,7 +70,7 @@ class AirMerchandisingOfferAvailabilityReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    merchandising_pricing_modifiers: None | MerchandisingPricingModifiers = (
+    merchandising_pricing_modifiers: MerchandisingPricingModifiers | None = (
         field(
             default=None,
             metadata={

@@ -102,7 +102,7 @@ class UniversalUpdate:
             "max_occurs": 999,
         },
     )
-    postscript: None | Postscript1 = field(
+    postscript: Postscript1 | None = field(
         default=None,
         metadata={
             "name": "Postscript",
@@ -110,7 +110,7 @@ class UniversalUpdate:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    booking_traveler_info: None | BookingTravelerInfo1 = field(
+    booking_traveler_info: BookingTravelerInfo1 | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerInfo",
@@ -127,14 +127,14 @@ class UniversalUpdate:
             "max_occurs": 999,
         },
     )
-    status: None | UniversalUpdateStatus = field(
+    status: UniversalUpdateStatus | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Element",
         },
     )
-    agency_contact_info: None | AgencyContactInfo1 = field(
+    agency_contact_info: AgencyContactInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyContactInfo",
@@ -142,7 +142,7 @@ class UniversalUpdate:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    customer_id: None | CustomerId1 = field(
+    customer_id: CustomerId1 | None = field(
         default=None,
         metadata={
             "name": "CustomerID",
@@ -150,7 +150,7 @@ class UniversalUpdate:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    commission_remark: None | CommissionRemark1 = field(
+    commission_remark: CommissionRemark1 | None = field(
         default=None,
         metadata={
             "name": "CommissionRemark",
@@ -158,7 +158,7 @@ class UniversalUpdate:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    consolidator_remark: None | ConsolidatorRemark1 = field(
+    consolidator_remark: ConsolidatorRemark1 | None = field(
         default=None,
         metadata={
             "name": "ConsolidatorRemark",
@@ -175,7 +175,7 @@ class UniversalUpdate:
             "max_occurs": 999,
         },
     )
-    action_status: None | ActionStatus1 = field(
+    action_status: ActionStatus1 | None = field(
         default=None,
         metadata={
             "name": "ActionStatus",
@@ -192,7 +192,7 @@ class UniversalUpdate:
             "max_occurs": 999,
         },
     )
-    ownership_change: None | OwnershipChange1 = field(
+    ownership_change: OwnershipChange1 | None = field(
         default=None,
         metadata={
             "name": "OwnershipChange",

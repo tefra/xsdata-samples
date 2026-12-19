@@ -159,7 +159,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | IpSecRule.ShortNameFragments = field(
+    short_name_fragments: IpSecRule.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -167,7 +167,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -175,7 +175,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -183,7 +183,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -191,7 +191,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -199,7 +199,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -207,7 +207,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | IpSecRule.Annotations = field(
+    annotations: IpSecRule.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -215,7 +215,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    direction: None | CommunicationDirectionType = field(
+    direction: CommunicationDirectionType | None = field(
         default=None,
         metadata={
             "name": "DIRECTION",
@@ -223,7 +223,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    header_type: None | IPsecHeaderTypeEnum = field(
+    header_type: IPsecHeaderTypeEnum | None = field(
         default=None,
         metadata={
             "name": "HEADER-TYPE",
@@ -231,7 +231,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ike_authentication_method: None | IkeAuthenticationMethodEnum = field(
+    ike_authentication_method: IkeAuthenticationMethodEnum | None = field(
         default=None,
         metadata={
             "name": "IKE-AUTHENTICATION-METHOD",
@@ -239,7 +239,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ip_protocol: None | IPsecIpProtocolEnum = field(
+    ip_protocol: IPsecIpProtocolEnum | None = field(
         default=None,
         metadata={
             "name": "IP-PROTOCOL",
@@ -247,7 +247,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_certificate_refs: None | IpSecRule.LocalCertificateRefs = field(
+    local_certificate_refs: IpSecRule.LocalCertificateRefs | None = field(
         default=None,
         metadata={
             "name": "LOCAL-CERTIFICATE-REFS",
@@ -255,7 +255,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_id: None | String = field(
+    local_id: String | None = field(
         default=None,
         metadata={
             "name": "LOCAL-ID",
@@ -263,7 +263,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_port_range_end: None | PositiveInteger = field(
+    local_port_range_end: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOCAL-PORT-RANGE-END",
@@ -271,7 +271,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_port_range_start: None | PositiveInteger = field(
+    local_port_range_start: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOCAL-PORT-RANGE-START",
@@ -279,7 +279,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode: None | IPsecModeEnum = field(
+    mode: IPsecModeEnum | None = field(
         default=None,
         metadata={
             "name": "MODE",
@@ -287,7 +287,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    policy: None | IPsecPolicyEnum = field(
+    policy: IPsecPolicyEnum | None = field(
         default=None,
         metadata={
             "name": "POLICY",
@@ -295,7 +295,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pre_shared_key_ref: None | IpSecRule.PreSharedKeyRef = field(
+    pre_shared_key_ref: IpSecRule.PreSharedKeyRef | None = field(
         default=None,
         metadata={
             "name": "PRE-SHARED-KEY-REF",
@@ -303,7 +303,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    priority: None | PositiveInteger = field(
+    priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PRIORITY",
@@ -311,7 +311,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_certificate_refs: None | IpSecRule.RemoteCertificateRefs = field(
+    remote_certificate_refs: IpSecRule.RemoteCertificateRefs | None = field(
         default=None,
         metadata={
             "name": "REMOTE-CERTIFICATE-REFS",
@@ -319,7 +319,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_id: None | String = field(
+    remote_id: String | None = field(
         default=None,
         metadata={
             "name": "REMOTE-ID",
@@ -327,7 +327,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_ip_address_refs: None | IpSecRule.RemoteIpAddressRefs = field(
+    remote_ip_address_refs: IpSecRule.RemoteIpAddressRefs | None = field(
         default=None,
         metadata={
             "name": "REMOTE-IP-ADDRESS-REFS",
@@ -335,7 +335,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_port_range_end: None | PositiveInteger = field(
+    remote_port_range_end: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "REMOTE-PORT-RANGE-END",
@@ -343,7 +343,7 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_port_range_start: None | PositiveInteger = field(
+    remote_port_range_start: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "REMOTE-PORT-RANGE-START",
@@ -351,14 +351,14 @@ class IpSecRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -366,7 +366,7 @@ class IpSecRule:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

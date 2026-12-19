@@ -59,7 +59,7 @@ class PaymentStatusRequestHeader:
             "type": "Element",
         }
     )
-    payer_party: None | PayerParty = field(
+    payer_party: PayerParty | None = field(
         default=None,
         metadata={
             "name": "PayerParty",
@@ -72,7 +72,7 @@ class PaymentStatusRequestHeader:
             "type": "Element",
         }
     )
-    general_notes: None | GeneralNotes = field(
+    general_notes: GeneralNotes | None = field(
         default=None,
         metadata={
             "name": "GeneralNotes",
@@ -83,42 +83,42 @@ class PaymentStatusRequestHeader:
 
 @dataclass(kw_only=True)
 class PaymentStatusRequestDetail:
-    sequence_number: None | SequenceNumber = field(
+    sequence_number: SequenceNumber | None = field(
         default=None,
         metadata={
             "name": "SequenceNumber",
             "type": "Element",
         },
     )
-    payment_request_id: None | PaymentRequestId = field(
+    payment_request_id: PaymentRequestId | None = field(
         default=None,
         metadata={
             "name": "PaymentRequestID",
             "type": "Element",
         },
     )
-    confirmation_id: None | ConfirmationId = field(
+    confirmation_id: ConfirmationId | None = field(
         default=None,
         metadata={
             "name": "ConfirmationID",
             "type": "Element",
         },
     )
-    payment_date_range: None | PaymentDateRange = field(
+    payment_date_range: PaymentDateRange | None = field(
         default=None,
         metadata={
             "name": "PaymentDateRange",
             "type": "Element",
         },
     )
-    payment_dates: None | PaymentDates = field(
+    payment_dates: PaymentDates | None = field(
         default=None,
         metadata={
             "name": "PaymentDates",
             "type": "Element",
         },
     )
-    settlement_amount: None | SettlementAmount = field(
+    settlement_amount: SettlementAmount | None = field(
         default=None,
         metadata={
             "name": "SettlementAmount",
@@ -126,7 +126,7 @@ class PaymentStatusRequestDetail:
         },
     )
     list_of_payment_request_references: (
-        None | ListOfPaymentRequestReferences
+        ListOfPaymentRequestReferences | None
     ) = field(
         default=None,
         metadata={

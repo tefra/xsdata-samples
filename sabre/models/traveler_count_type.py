@@ -21,7 +21,7 @@ class TravelerCountType:
             attribute.
     """
 
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",
@@ -30,7 +30,7 @@ class TravelerCountType:
             "max_inclusive": 999,
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",
@@ -39,7 +39,7 @@ class TravelerCountType:
             "max_length": 8,
         },
     )
-    code_context: None | str = field(
+    code_context: str | None = field(
         default=None,
         metadata={
             "name": "CodeContext",
@@ -48,14 +48,14 @@ class TravelerCountType:
             "max_length": 32,
         },
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "name": "URI",
             "type": "Attribute",
         },
     )
-    quantity: None | int = field(
+    quantity: int | None = field(
         default=None,
         metadata={
             "name": "Quantity",

@@ -22,14 +22,14 @@ class AgreementInterfaceNotifyAgreementOutputBodyFault:
             "namespace": "",
         }
     )
-    faultactor: None | str = field(
+    faultactor: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "",
         },
     )
-    detail: None | str = field(
+    detail: str | None = field(
         default=None,
         metadata={
             "type": "Element",

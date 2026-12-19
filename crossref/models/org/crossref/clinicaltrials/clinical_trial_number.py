@@ -31,7 +31,7 @@ class ClinicalTrialNumber:
             "pattern": r"10.18810/[a-z-]+",
         }
     )
-    type_value: None | ClinicalTrialNumberType = field(
+    type_value: ClinicalTrialNumberType | None = field(
         default=None,
         metadata={
             "name": "type",

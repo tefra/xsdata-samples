@@ -47,7 +47,7 @@ class TcrrefundBundle:
             "type": "Element",
         }
     )
-    waiver_code: None | WaiverCode = field(
+    waiver_code: WaiverCode | None = field(
         default=None,
         metadata={
             "name": "WaiverCode",
@@ -99,7 +99,7 @@ class TcrrefundBundle:
             "type": "Attribute",
         }
     )
-    refund_access_code: None | str = field(
+    refund_access_code: str | None = field(
         default=None,
         metadata={
             "name": "RefundAccessCode",

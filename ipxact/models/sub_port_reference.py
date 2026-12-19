@@ -19,7 +19,7 @@ class SubPortReference:
         name = "subPortReference"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    part_select: None | PartSelect = field(
+    part_select: PartSelect | None = field(
         default=None,
         metadata={
             "name": "partSelect",
@@ -34,7 +34,7 @@ class SubPortReference:
             "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

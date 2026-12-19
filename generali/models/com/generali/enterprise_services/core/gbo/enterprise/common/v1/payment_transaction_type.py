@@ -19,7 +19,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PaymentTransactionType(BaseReferenceComponentType):
-    payment_date: None | DateTimeType = field(
+    payment_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "PaymentDate",
@@ -27,7 +27,7 @@ class PaymentTransactionType(BaseReferenceComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    payment_due_date: None | DateTimeType = field(
+    payment_due_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "PaymentDueDate",

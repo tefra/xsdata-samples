@@ -89,7 +89,7 @@ class AuctionResultResponseHeader:
             "type": "Element",
         }
     )
-    auction_result_reference: None | AuctionResultReference = field(
+    auction_result_reference: AuctionResultReference | None = field(
         default=None,
         metadata={
             "name": "AuctionResultReference",
@@ -103,7 +103,7 @@ class AuctionResultResponseHeader:
         }
     )
     auction_result_response_coded_other: (
-        None | AuctionResultResponseCodedOther
+        AuctionResultResponseCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -117,7 +117,7 @@ class AuctionResultResponseHeader:
             "type": "Element",
         }
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",

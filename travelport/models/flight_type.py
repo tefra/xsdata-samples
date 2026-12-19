@@ -56,56 +56,56 @@ class FlightType:
             "max_inclusive": 3,
         },
     )
-    non_stop_directs: None | bool = field(
+    non_stop_directs: bool | None = field(
         default=None,
         metadata={
             "name": "NonStopDirects",
             "type": "Attribute",
         },
     )
-    stop_directs: None | bool = field(
+    stop_directs: bool | None = field(
         default=None,
         metadata={
             "name": "StopDirects",
             "type": "Attribute",
         },
     )
-    single_online_con: None | bool = field(
+    single_online_con: bool | None = field(
         default=None,
         metadata={
             "name": "SingleOnlineCon",
             "type": "Attribute",
         },
     )
-    double_online_con: None | bool = field(
+    double_online_con: bool | None = field(
         default=None,
         metadata={
             "name": "DoubleOnlineCon",
             "type": "Attribute",
         },
     )
-    triple_online_con: None | bool = field(
+    triple_online_con: bool | None = field(
         default=None,
         metadata={
             "name": "TripleOnlineCon",
             "type": "Attribute",
         },
     )
-    single_interline_con: None | bool = field(
+    single_interline_con: bool | None = field(
         default=None,
         metadata={
             "name": "SingleInterlineCon",
             "type": "Attribute",
         },
     )
-    double_interline_con: None | bool = field(
+    double_interline_con: bool | None = field(
         default=None,
         metadata={
             "name": "DoubleInterlineCon",
             "type": "Attribute",
         },
     )
-    triple_interline_con: None | bool = field(
+    triple_interline_con: bool | None = field(
         default=None,
         metadata={
             "name": "TripleInterlineCon",

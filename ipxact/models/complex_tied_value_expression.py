@@ -35,13 +35,13 @@ class ComplexTiedValueExpression:
             "namespace": "##other",
         },
     )
-    minimum: None | int = field(
+    minimum: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    maximum: None | int = field(
+    maximum: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

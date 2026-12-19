@@ -33,7 +33,7 @@ class GeneralTimeTable:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    days_of_operation: None | TypeDaysOfOperation = field(
+    days_of_operation: TypeDaysOfOperation | None = field(
         default=None,
         metadata={
             "name": "DaysOfOperation",
@@ -52,7 +52,7 @@ class GeneralTimeTable:
             "type": "Element",
         }
     )
-    carrier_list: None | CarrierList = field(
+    carrier_list: CarrierList | None = field(
         default=None,
         metadata={
             "name": "CarrierList",
@@ -65,28 +65,28 @@ class GeneralTimeTable:
             "type": "Attribute",
         }
     )
-    end_date: None | str = field(
+    end_date: str | None = field(
         default=None,
         metadata={
             "name": "EndDate",
             "type": "Attribute",
         },
     )
-    start_time: None | XmlTime = field(
+    start_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "StartTime",
             "type": "Attribute",
         },
     )
-    end_time: None | XmlTime = field(
+    end_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EndTime",
             "type": "Attribute",
         },
     )
-    include_connection: None | bool = field(
+    include_connection: bool | None = field(
         default=None,
         metadata={
             "name": "IncludeConnection",

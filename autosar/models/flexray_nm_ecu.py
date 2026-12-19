@@ -34,7 +34,7 @@ class FlexrayNmEcu:
     class Meta:
         name = "FLEXRAY-NM-ECU"
 
-    nm_hw_vote_enabled: None | Boolean = field(
+    nm_hw_vote_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-HW-VOTE-ENABLED",
@@ -42,7 +42,7 @@ class FlexrayNmEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_main_function_across_fr_cycle: None | Boolean = field(
+    nm_main_function_across_fr_cycle: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-MAIN-FUNCTION-ACROSS-FR-CYCLE",
@@ -50,7 +50,7 @@ class FlexrayNmEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_repeat_message_bit_enable: None | Boolean = field(
+    nm_repeat_message_bit_enable: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-REPEAT-MESSAGE-BIT-ENABLE",
@@ -58,14 +58,14 @@ class FlexrayNmEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

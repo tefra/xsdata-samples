@@ -62,14 +62,14 @@ class Advisory1(TypeKeyElement1):
             "type": "Attribute",
         }
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
             "type": "Attribute",
         },
     )
-    summary: None | str = field(
+    summary: str | None = field(
         default=None,
         metadata={
             "name": "Summary",
@@ -78,7 +78,7 @@ class Advisory1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -87,7 +87,7 @@ class Advisory1(TypeKeyElement1):
             "max_length": 1000,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

@@ -27,7 +27,7 @@ class TypeSearchAddress2:
     class Meta:
         name = "typeSearchAddress"
 
-    address_line: None | str = field(
+    address_line: str | None = field(
         default=None,
         metadata={
             "name": "AddressLine",
@@ -36,7 +36,7 @@ class TypeSearchAddress2:
             "max_length": 255,
         },
     )
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -45,7 +45,7 @@ class TypeSearchAddress2:
             "max_length": 50,
         },
     )
-    state_province: None | str = field(
+    state_province: str | None = field(
         default=None,
         metadata={
             "name": "StateProvince",
@@ -55,7 +55,7 @@ class TypeSearchAddress2:
             "white_space": "collapse",
         },
     )
-    postal_code: None | str = field(
+    postal_code: str | None = field(
         default=None,
         metadata={
             "name": "PostalCode",
@@ -64,7 +64,7 @@ class TypeSearchAddress2:
             "max_length": 12,
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",

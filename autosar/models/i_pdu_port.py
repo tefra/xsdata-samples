@@ -119,7 +119,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | IPduPort.ShortNameFragments = field(
+    short_name_fragments: IPduPort.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -127,7 +127,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -167,7 +167,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | IPduPort.Annotations = field(
+    annotations: IPduPort.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -175,7 +175,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    communication_direction: None | CommunicationDirectionType = field(
+    communication_direction: CommunicationDirectionType | None = field(
         default=None,
         metadata={
             "name": "COMMUNICATION-DIRECTION",
@@ -183,7 +183,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -191,7 +191,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_pdu_signal_processing: None | IPduSignalProcessingEnum = field(
+    i_pdu_signal_processing: IPduSignalProcessingEnum | None = field(
         default=None,
         metadata={
             "name": "I-PDU-SIGNAL-PROCESSING",
@@ -199,7 +199,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    key_id: None | PositiveInteger = field(
+    key_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "KEY-ID",
@@ -207,7 +207,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rx_security_verification: None | Boolean = field(
+    rx_security_verification: Boolean | None = field(
         default=None,
         metadata={
             "name": "RX-SECURITY-VERIFICATION",
@@ -215,7 +215,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timestamp_rx_acceptance_window: None | TimeValue = field(
+    timestamp_rx_acceptance_window: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMESTAMP-RX-ACCEPTANCE-WINDOW",
@@ -223,7 +223,7 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    use_auth_data_freshness: None | Boolean = field(
+    use_auth_data_freshness: Boolean | None = field(
         default=None,
         metadata={
             "name": "USE-AUTH-DATA-FRESHNESS",
@@ -231,14 +231,14 @@ class IPduPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -246,7 +246,7 @@ class IPduPort:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

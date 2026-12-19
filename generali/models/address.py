@@ -14,7 +14,7 @@ class Address:
             "type": "Element",
         }
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "type": "Element",

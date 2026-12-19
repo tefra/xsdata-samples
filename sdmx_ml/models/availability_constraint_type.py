@@ -46,14 +46,14 @@ class AvailabilityConstraintType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         }
     )
-    series_count: None | int = field(
+    series_count: int | None = field(
         default=None,
         metadata={
             "name": "seriesCount",
             "type": "Attribute",
         },
     )
-    obs_count: None | int = field(
+    obs_count: int | None = field(
         default=None,
         metadata={
             "name": "obsCount",

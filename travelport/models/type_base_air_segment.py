@@ -146,7 +146,7 @@ class TypeBaseAirSegment(Segment1):
     class Meta:
         name = "typeBaseAirSegment"
 
-    sponsored_flt_info: None | SponsoredFltInfo = field(
+    sponsored_flt_info: SponsoredFltInfo | None = field(
         default=None,
         metadata={
             "name": "SponsoredFltInfo",
@@ -154,7 +154,7 @@ class TypeBaseAirSegment(Segment1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    codeshare_info: None | CodeshareInfo = field(
+    codeshare_info: CodeshareInfo | None = field(
         default=None,
         metadata={
             "name": "CodeshareInfo",
@@ -200,7 +200,7 @@ class TypeBaseAirSegment(Segment1):
             },
         )
     )
-    connection: None | Connection = field(
+    connection: Connection | None = field(
         default=None,
         metadata={
             "name": "Connection",
@@ -226,7 +226,7 @@ class TypeBaseAirSegment(Segment1):
             "max_occurs": 999,
         },
     )
-    open_segment: None | bool = field(
+    open_segment: bool | None = field(
         default=None,
         metadata={
             "name": "OpenSegment",
@@ -239,7 +239,7 @@ class TypeBaseAirSegment(Segment1):
             "type": "Attribute",
         }
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",
@@ -247,14 +247,14 @@ class TypeBaseAirSegment(Segment1):
             "length": 2,
         },
     )
-    cabin_class: None | str = field(
+    cabin_class: str | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
             "type": "Attribute",
         },
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",
@@ -278,42 +278,42 @@ class TypeBaseAirSegment(Segment1):
             "white_space": "collapse",
         }
     )
-    departure_time: None | str = field(
+    departure_time: str | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
             "type": "Attribute",
         },
     )
-    arrival_time: None | str = field(
+    arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
             "type": "Attribute",
         },
     )
-    flight_time: None | int = field(
+    flight_time: int | None = field(
         default=None,
         metadata={
             "name": "FlightTime",
             "type": "Attribute",
         },
     )
-    travel_time: None | int = field(
+    travel_time: int | None = field(
         default=None,
         metadata={
             "name": "TravelTime",
             "type": "Attribute",
         },
     )
-    distance: None | int = field(
+    distance: int | None = field(
         default=None,
         metadata={
             "name": "Distance",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -322,7 +322,7 @@ class TypeBaseAirSegment(Segment1):
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -331,35 +331,35 @@ class TypeBaseAirSegment(Segment1):
             "max_length": 5,
         },
     )
-    participant_level: None | str = field(
+    participant_level: str | None = field(
         default=None,
         metadata={
             "name": "ParticipantLevel",
             "type": "Attribute",
         },
     )
-    link_availability: None | bool = field(
+    link_availability: bool | None = field(
         default=None,
         metadata={
             "name": "LinkAvailability",
             "type": "Attribute",
         },
     )
-    polled_availability_option: None | str = field(
+    polled_availability_option: str | None = field(
         default=None,
         metadata={
             "name": "PolledAvailabilityOption",
             "type": "Attribute",
         },
     )
-    availability_display_type: None | str = field(
+    availability_display_type: str | None = field(
         default=None,
         metadata={
             "name": "AvailabilityDisplayType",
             "type": "Attribute",
         },
     )
-    class_of_service: None | str = field(
+    class_of_service: str | None = field(
         default=None,
         metadata={
             "name": "ClassOfService",
@@ -368,14 +368,14 @@ class TypeBaseAirSegment(Segment1):
             "max_length": 2,
         },
     )
-    eticketability: None | TypeEticketability = field(
+    eticketability: TypeEticketability | None = field(
         default=None,
         metadata={
             "name": "ETicketability",
             "type": "Attribute",
         },
     )
-    equipment: None | str = field(
+    equipment: str | None = field(
         default=None,
         metadata={
             "name": "Equipment",
@@ -383,21 +383,21 @@ class TypeBaseAirSegment(Segment1):
             "length": 3,
         },
     )
-    marriage_group: None | int = field(
+    marriage_group: int | None = field(
         default=None,
         metadata={
             "name": "MarriageGroup",
             "type": "Attribute",
         },
     )
-    number_of_stops: None | int = field(
+    number_of_stops: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfStops",
             "type": "Attribute",
         },
     )
-    seamless: None | bool = field(
+    seamless: bool | None = field(
         default=None,
         metadata={
             "name": "Seamless",
@@ -411,42 +411,42 @@ class TypeBaseAirSegment(Segment1):
             "type": "Attribute",
         },
     )
-    guaranteed_payment_carrier: None | str = field(
+    guaranteed_payment_carrier: str | None = field(
         default=None,
         metadata={
             "name": "GuaranteedPaymentCarrier",
             "type": "Attribute",
         },
     )
-    host_token_ref: None | str = field(
+    host_token_ref: str | None = field(
         default=None,
         metadata={
             "name": "HostTokenRef",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    passive_provider_reservation_info_ref: None | str = field(
+    passive_provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassiveProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    optional_services_indicator: None | bool = field(
+    optional_services_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "OptionalServicesIndicator",
             "type": "Attribute",
         },
     )
-    availability_source: None | str = field(
+    availability_source: str | None = field(
         default=None,
         metadata={
             "name": "AvailabilitySource",
@@ -454,28 +454,28 @@ class TypeBaseAirSegment(Segment1):
             "max_length": 1,
         },
     )
-    apisrequirements_ref: None | str = field(
+    apisrequirements_ref: str | None = field(
         default=None,
         metadata={
             "name": "APISRequirementsRef",
             "type": "Attribute",
         },
     )
-    black_listed: None | bool = field(
+    black_listed: bool | None = field(
         default=None,
         metadata={
             "name": "BlackListed",
             "type": "Attribute",
         },
     )
-    operational_status: None | str = field(
+    operational_status: str | None = field(
         default=None,
         metadata={
             "name": "OperationalStatus",
             "type": "Attribute",
         },
     )
-    number_in_party: None | int = field(
+    number_in_party: int | None = field(
         default=None,
         metadata={
             "name": "NumberInParty",
@@ -484,7 +484,7 @@ class TypeBaseAirSegment(Segment1):
             "max_inclusive": 99,
         },
     )
-    rail_coach_number: None | str = field(
+    rail_coach_number: str | None = field(
         default=None,
         metadata={
             "name": "RailCoachNumber",
@@ -492,7 +492,7 @@ class TypeBaseAirSegment(Segment1):
             "max_length": 4,
         },
     )
-    booking_date: None | XmlDate = field(
+    booking_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BookingDate",
@@ -513,7 +513,7 @@ class TypeBaseAirSegment(Segment1):
             "type": "Attribute",
         },
     )
-    brand_indicator: None | str = field(
+    brand_indicator: str | None = field(
         default=None,
         metadata={
             "name": "BrandIndicator",

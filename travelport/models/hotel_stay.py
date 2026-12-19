@@ -28,7 +28,7 @@ class HotelStay:
             "pattern": r"[^:Z].*",
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

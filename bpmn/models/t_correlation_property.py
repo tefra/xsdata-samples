@@ -27,13 +27,13 @@ class TCorrelationProperty(TRootElement):
             "min_occurs": 1,
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | QName = field(
+    type_value: QName | None = field(
         default=None,
         metadata={
             "name": "type",

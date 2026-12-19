@@ -38,7 +38,7 @@ class OverallPeriod:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    overall_end_time: None | XmlDateTime = field(
+    overall_end_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "overallEndTime",
@@ -62,7 +62,7 @@ class OverallPeriod:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    overall_period_extension: None | ExtensionType = field(
+    overall_period_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "overallPeriodExtension",

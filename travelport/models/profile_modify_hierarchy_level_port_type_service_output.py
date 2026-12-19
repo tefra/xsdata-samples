@@ -29,7 +29,7 @@ class ProfileModifyHierarchyLevelPortTypeServiceOutput:
     @dataclass(kw_only=True)
     class Body:
         profile_modify_hierarchy_level_rsp: (
-            None | ProfileModifyHierarchyLevelRsp
+            ProfileModifyHierarchyLevelRsp | None
         ) = field(
             default=None,
             metadata={
@@ -39,7 +39,7 @@ class ProfileModifyHierarchyLevelPortTypeServiceOutput:
             },
         )
         fault: (
-            None | ProfileModifyHierarchyLevelPortTypeServiceOutput.Body.Fault
+            ProfileModifyHierarchyLevelPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -62,7 +62,7 @@ class ProfileModifyHierarchyLevelPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -70,8 +70,8 @@ class ProfileModifyHierarchyLevelPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileModifyHierarchyLevelPortTypeServiceOutput.Body.Fault.Detail
+                ProfileModifyHierarchyLevelPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -82,7 +82,7 @@ class ProfileModifyHierarchyLevelPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",
@@ -90,7 +90,7 @@ class ProfileModifyHierarchyLevelPortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v52_0",
                     },
                 )
-                profile_summary_error_info: None | ProfileSummaryErrorInfo1 = (
+                profile_summary_error_info: ProfileSummaryErrorInfo1 | None = (
                     field(
                         default=None,
                         metadata={

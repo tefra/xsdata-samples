@@ -14,27 +14,27 @@ class ExtendedMatcherType:
         name = "extendedMatcherType"
 
     value: str = field()
-    fuzziness: None | str = field(
+    fuzziness: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    match_type: None | StandardMatchType = field(
+    match_type: StandardMatchType | None = field(
         default=None,
         metadata={
             "name": "matchType",
             "type": "Attribute",
         },
     )
-    case_sensitive: None | bool = field(
+    case_sensitive: bool | None = field(
         default=None,
         metadata={
             "name": "caseSensitive",
             "type": "Attribute",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

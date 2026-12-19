@@ -28,7 +28,7 @@ class OffsetDistance:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    offset_distance_extension: None | ExtensionType = field(
+    offset_distance_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "offsetDistanceExtension",

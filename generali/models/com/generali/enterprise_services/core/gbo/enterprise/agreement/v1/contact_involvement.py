@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class ContactInvolvement(ContactInvolvementContactInvolvement):
-    contact_involvement_type: None | ContactInvolvementEnum = field(
+    contact_involvement_type: ContactInvolvementEnum | None = field(
         default=None,
         metadata={
             "name": "ContactInvolvementType",

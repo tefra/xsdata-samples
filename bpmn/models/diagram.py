@@ -10,25 +10,25 @@ class Diagram:
     class Meta:
         namespace = "http://www.omg.org/spec/DD/20100524/DI"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    documentation: None | str = field(
+    documentation: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    resolution: None | float = field(
+    resolution: float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

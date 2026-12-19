@@ -21,7 +21,7 @@ class BlockPartVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "BlockPart_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -29,7 +29,7 @@ class BlockPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -37,7 +37,7 @@ class BlockPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    block_ref: None | TrainBlockRef | BlockRef = field(
+    block_ref: TrainBlockRef | BlockRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -55,7 +55,7 @@ class BlockPartVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    vehicle_type_ref: None | CompoundTrainRef | TrainRef | VehicleTypeRef = (
+    vehicle_type_ref: CompoundTrainRef | TrainRef | VehicleTypeRef | None = (
         field(
             default=None,
             metadata={
@@ -80,7 +80,7 @@ class BlockPartVersionStructure(DataManagedObjectStructure):
             },
         )
     )
-    compound_block_ref: None | CompoundBlockRef = field(
+    compound_block_ref: CompoundBlockRef | None = field(
         default=None,
         metadata={
             "name": "CompoundBlockRef",
@@ -89,7 +89,7 @@ class BlockPartVersionStructure(DataManagedObjectStructure):
         },
     )
     journey_part_couple_ref_or_journey_parts: (
-        None | JourneyPartCoupleRef | JourneyPartRefsRelStructure
+        JourneyPartCoupleRef | JourneyPartRefsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -108,7 +108,7 @@ class BlockPartVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

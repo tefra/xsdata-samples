@@ -23,7 +23,7 @@ class TypeAccountTypeProfileSearchCriteria2(TypeProfileSearchCriteria2):
     class Meta:
         name = "typeAccountTypeProfileSearchCriteria"
 
-    mid_office_id: None | str = field(
+    mid_office_id: str | None = field(
         default=None,
         metadata={
             "name": "MidOfficeID",

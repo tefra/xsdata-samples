@@ -42,7 +42,7 @@ class DocumentType:
         expire_date: Indicates the ending date.
     """
 
-    doc_holder_name: None | str = field(
+    doc_holder_name: str | None = field(
         default=None,
         metadata={
             "name": "DocHolderName",
@@ -63,21 +63,21 @@ class DocumentType:
             "max_length": 64,
         },
     )
-    share_synch_ind: None | DocumentTypeShareSynchInd = field(
+    share_synch_ind: DocumentTypeShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: None | DocumentTypeShareMarketInd = field(
+    share_market_ind: DocumentTypeShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
             "type": "Attribute",
         },
     )
-    doc_issue_authority: None | str = field(
+    doc_issue_authority: str | None = field(
         default=None,
         metadata={
             "name": "DocIssueAuthority",
@@ -86,7 +86,7 @@ class DocumentType:
             "max_length": 64,
         },
     )
-    doc_issue_location: None | str = field(
+    doc_issue_location: str | None = field(
         default=None,
         metadata={
             "name": "DocIssueLocation",
@@ -95,7 +95,7 @@ class DocumentType:
             "max_length": 64,
         },
     )
-    doc_id: None | str = field(
+    doc_id: str | None = field(
         default=None,
         metadata={
             "name": "DocID",
@@ -104,35 +104,35 @@ class DocumentType:
             "max_length": 32,
         },
     )
-    doc_type: None | str = field(
+    doc_type: str | None = field(
         default=None,
         metadata={
             "name": "DocType",
             "type": "Attribute",
         },
     )
-    gender: None | DocumentTypeGender = field(
+    gender: DocumentTypeGender | None = field(
         default=None,
         metadata={
             "name": "Gender",
             "type": "Attribute",
         },
     )
-    birth_date: None | XmlDate = field(
+    birth_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BirthDate",
             "type": "Attribute",
         },
     )
-    effective_date: None | XmlDate = field(
+    effective_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
             "type": "Attribute",
         },
     )
-    expire_date: None | XmlDate = field(
+    expire_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpireDate",

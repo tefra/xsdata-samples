@@ -13,7 +13,7 @@ class TEscalationEventDefinition(TEventDefinition):
     class Meta:
         name = "tEscalationEventDefinition"
 
-    escalation_ref: None | QName = field(
+    escalation_ref: QName | None = field(
         default=None,
         metadata={
             "name": "escalationRef",

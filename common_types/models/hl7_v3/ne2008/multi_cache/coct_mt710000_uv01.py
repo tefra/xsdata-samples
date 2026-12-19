@@ -33,7 +33,7 @@ class CoctMt710000Uv01LocatedEntityHasParts:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -57,7 +57,7 @@ class CoctMt710000Uv01LocatedEntityHasParts:
             "min_occurs": 1,
         },
     )
-    located_place: None | CoctMt710000Uv01Place = field(
+    located_place: CoctMt710000Uv01Place | None = field(
         default=None,
         metadata={
             "name": "locatedPlace",
@@ -66,7 +66,7 @@ class CoctMt710000Uv01LocatedEntityHasParts:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -94,7 +94,7 @@ class CoctMt710000Uv01LocatedEntityPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -118,7 +118,7 @@ class CoctMt710000Uv01LocatedEntityPartOf:
             "min_occurs": 1,
         },
     )
-    location: None | CoctMt710000Uv01Place = field(
+    location: CoctMt710000Uv01Place | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -126,7 +126,7 @@ class CoctMt710000Uv01LocatedEntityPartOf:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -154,7 +154,7 @@ class CoctMt710000Uv01Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -177,7 +177,7 @@ class CoctMt710000Uv01Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -191,14 +191,14 @@ class CoctMt710000Uv01Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    directions_text: None | EdExplicit = field(
+    directions_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "directionsText",
@@ -206,7 +206,7 @@ class CoctMt710000Uv01Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    position_text: None | EdExplicit = field(
+    position_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "positionText",
@@ -214,7 +214,7 @@ class CoctMt710000Uv01Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    gps_text: None | St = field(
+    gps_text: St | None = field(
         default=None,
         metadata={
             "name": "gpsText",
@@ -223,7 +223,7 @@ class CoctMt710000Uv01Place:
         },
     )
     as_located_entity_part_of: list[
-        None | CoctMt710000Uv01LocatedEntityPartOf
+        CoctMt710000Uv01LocatedEntityPartOf | None
     ] = field(
         default_factory=list,
         metadata={
@@ -234,7 +234,7 @@ class CoctMt710000Uv01Place:
         },
     )
     located_entity_has_parts: list[
-        None | CoctMt710000Uv01LocatedEntityHasParts
+        CoctMt710000Uv01LocatedEntityHasParts | None
     ] = field(
         default_factory=list,
         metadata={
@@ -244,7 +244,7 @@ class CoctMt710000Uv01Place:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

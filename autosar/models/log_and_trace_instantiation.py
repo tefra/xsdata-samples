@@ -105,7 +105,7 @@ class LogAndTraceInstantiation:
         }
     )
     short_name_fragments: (
-        None | LogAndTraceInstantiation.ShortNameFragments
+        LogAndTraceInstantiation.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -114,7 +114,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -122,7 +122,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -130,7 +130,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -138,7 +138,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -146,7 +146,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -154,7 +154,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | LogAndTraceInstantiation.Annotations = field(
+    annotations: LogAndTraceInstantiation.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -162,7 +162,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dlt_ecu_id: None | String = field(
+    dlt_ecu_id: String | None = field(
         default=None,
         metadata={
             "name": "DLT-ECU-ID",
@@ -170,7 +170,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dlt_log_channels: None | LogAndTraceInstantiation.DltLogChannels = field(
+    dlt_log_channels: LogAndTraceInstantiation.DltLogChannels | None = field(
         default=None,
         metadata={
             "name": "DLT-LOG-CHANNELS",
@@ -178,7 +178,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    queue_size: None | PositiveInteger = field(
+    queue_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "QUEUE-SIZE",
@@ -186,7 +186,7 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    session_id_support: None | Boolean = field(
+    session_id_support: Boolean | None = field(
         default=None,
         metadata={
             "name": "SESSION-ID-SUPPORT",
@@ -195,7 +195,7 @@ class LogAndTraceInstantiation:
         },
     )
     time_base_resource_ref: (
-        None | LogAndTraceInstantiation.TimeBaseResourceRef
+        LogAndTraceInstantiation.TimeBaseResourceRef | None
     ) = field(
         default=None,
         metadata={
@@ -204,14 +204,14 @@ class LogAndTraceInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -219,7 +219,7 @@ class LogAndTraceInstantiation:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

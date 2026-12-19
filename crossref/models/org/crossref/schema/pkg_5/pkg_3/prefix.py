@@ -15,21 +15,21 @@ class Prefix:
         name = "prefix"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    content_type: None | object = field(
+    content_type: object | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | object = field(
+    specific_use: object | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    language: None | PrefixLanguage = field(
+    language: PrefixLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

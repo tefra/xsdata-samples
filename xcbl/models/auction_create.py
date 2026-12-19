@@ -23,35 +23,35 @@ class AuctionCreateDetail:
             "type": "Element",
         }
     )
-    list_of_mvbvariables: None | ListOfMvbvariables = field(
+    list_of_mvbvariables: ListOfMvbvariables | None = field(
         default=None,
         metadata={
             "name": "ListOfMVBVariables",
             "type": "Element",
         },
     )
-    auction_pricing_detail: None | AuctionPricingDetail = field(
+    auction_pricing_detail: AuctionPricingDetail | None = field(
         default=None,
         metadata={
             "name": "AuctionPricingDetail",
             "type": "Element",
         },
     )
-    auction_item_dates: None | AuctionItemDates = field(
+    auction_item_dates: AuctionItemDates | None = field(
         default=None,
         metadata={
             "name": "AuctionItemDates",
             "type": "Element",
         },
     )
-    auction_delivery_detail: None | AuctionDeliveryDetail = field(
+    auction_delivery_detail: AuctionDeliveryDetail | None = field(
         default=None,
         metadata={
             "name": "AuctionDeliveryDetail",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -64,7 +64,7 @@ class AuctionCreateDetail:
             "type": "Element",
         }
     )
-    list_of_auction_item_components: None | ListOfAuctionItemComponents = (
+    list_of_auction_item_components: ListOfAuctionItemComponents | None = (
         field(
             default=None,
             metadata={

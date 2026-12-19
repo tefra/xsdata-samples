@@ -46,7 +46,7 @@ class ApplicationRuleBasedValueSpecification:
     class Meta:
         name = "APPLICATION-RULE-BASED-VALUE-SPECIFICATION"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -54,7 +54,7 @@ class ApplicationRuleBasedValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -62,7 +62,7 @@ class ApplicationRuleBasedValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | Identifier = field(
+    category: Identifier | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -71,7 +71,7 @@ class ApplicationRuleBasedValueSpecification:
         },
     )
     sw_axis_conts: (
-        None | ApplicationRuleBasedValueSpecification.SwAxisConts
+        ApplicationRuleBasedValueSpecification.SwAxisConts | None
     ) = field(
         default=None,
         metadata={
@@ -80,7 +80,7 @@ class ApplicationRuleBasedValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_value_cont: None | RuleBasedValueCont = field(
+    sw_value_cont: RuleBasedValueCont | None = field(
         default=None,
         metadata={
             "name": "SW-VALUE-CONT",
@@ -88,14 +88,14 @@ class ApplicationRuleBasedValueSpecification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

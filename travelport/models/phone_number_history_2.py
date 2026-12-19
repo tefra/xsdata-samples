@@ -47,21 +47,21 @@ class PhoneNumberHistory2:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    type_value: None | PhoneNumberHistoryType2 = field(
+    type_value: PhoneNumberHistoryType2 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -69,7 +69,7 @@ class PhoneNumberHistory2:
             "max_length": 10,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
@@ -77,7 +77,7 @@ class PhoneNumberHistory2:
             "max_length": 5,
         },
     )
-    area_code: None | str = field(
+    area_code: str | None = field(
         default=None,
         metadata={
             "name": "AreaCode",
@@ -85,7 +85,7 @@ class PhoneNumberHistory2:
             "max_length": 10,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -94,7 +94,7 @@ class PhoneNumberHistory2:
             "max_length": 83,
         },
     )
-    extension: None | str = field(
+    extension: str | None = field(
         default=None,
         metadata={
             "name": "Extension",
@@ -102,7 +102,7 @@ class PhoneNumberHistory2:
             "max_length": 10,
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",

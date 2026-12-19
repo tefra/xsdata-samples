@@ -12,21 +12,21 @@ class ParagraphType:
     class Meta:
         name = "paragraphType"
 
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    body: None | str = field(
+    body: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    image: None | ImageType2 = field(
+    image: ImageType2 | None = field(
         default=None,
         metadata={
             "type": "Element",

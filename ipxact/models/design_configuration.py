@@ -76,27 +76,27 @@ class DesignConfiguration:
             "type": "Element",
         }
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    design_ref: None | LibraryRefType = field(
+    design_ref: LibraryRefType | None = field(
         default=None,
         metadata={
             "name": "designRef",
@@ -126,32 +126,32 @@ class DesignConfiguration:
             "type": "Element",
         },
     )
-    choices: None | Choices = field(
+    choices: Choices | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    assertions: None | Assertions = field(
+    assertions: Assertions | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -191,14 +191,14 @@ class DesignConfiguration:
                 "min_occurs": 1,
             },
         )
-        vendor_extensions: None | VendorExtensions = field(
+        vendor_extensions: VendorExtensions | None = field(
             default=None,
             metadata={
                 "name": "vendorExtensions",
                 "type": "Element",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -238,14 +238,14 @@ class DesignConfiguration:
                     "min_occurs": 1,
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
                     "type": "Element",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -264,7 +264,7 @@ class DesignConfiguration:
                 :ivar id:
                 """
 
-                vendor_extensions: None | VendorExtensions = field(
+                vendor_extensions: VendorExtensions | None = field(
                     default=None,
                     metadata={
                         "name": "vendorExtensions",
@@ -283,7 +283,7 @@ class DesignConfiguration:
                         "type": "Attribute",
                     }
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",
@@ -310,21 +310,21 @@ class DesignConfiguration:
                         "type": "Element",
                     }
                 )
-                display_name: None | DisplayName = field(
+                display_name: DisplayName | None = field(
                     default=None,
                     metadata={
                         "name": "displayName",
                         "type": "Element",
                     },
                 )
-                short_description: None | ShortDescription = field(
+                short_description: ShortDescription | None = field(
                     default=None,
                     metadata={
                         "name": "shortDescription",
                         "type": "Element",
                     },
                 )
-                description: None | Description = field(
+                description: Description | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -342,7 +342,7 @@ class DesignConfiguration:
                         "type": "Element",
                     }
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",
@@ -370,14 +370,14 @@ class DesignConfiguration:
                 "type": "Element",
             }
         )
-        vendor_extensions: None | VendorExtensions = field(
+        vendor_extensions: VendorExtensions | None = field(
             default=None,
             metadata={
                 "name": "vendorExtensions",
                 "type": "Element",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -393,7 +393,7 @@ class DesignConfiguration:
             :ivar view_ref:
             """
 
-            configurable_element_values: None | ConfigurableElementValues = (
+            configurable_element_values: ConfigurableElementValues | None = (
                 field(
                     default=None,
                     metadata={

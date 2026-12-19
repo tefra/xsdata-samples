@@ -97,7 +97,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
     class Meta:
         name = "typeTravelDocumentHistory"
 
-    address: None | TypeTravelDocumentAddressHistory2 = field(
+    address: TypeTravelDocumentAddressHistory2 | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -105,14 +105,14 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    type_value: None | TypeTravelDocumentType2 = field(
+    type_value: TypeTravelDocumentType2 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    document_number: None | str = field(
+    document_number: str | None = field(
         default=None,
         metadata={
             "name": "DocumentNumber",
@@ -121,21 +121,21 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    issued_date: None | XmlDate = field(
+    issued_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "IssuedDate",
             "type": "Attribute",
         },
     )
-    expiration_date: None | XmlDate = field(
+    expiration_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpirationDate",
             "type": "Attribute",
         },
     )
-    location_issued_description: None | str = field(
+    location_issued_description: str | None = field(
         default=None,
         metadata={
             "name": "LocationIssuedDescription",
@@ -144,7 +144,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
@@ -153,7 +153,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 128,
         },
     )
-    middle_name: None | str = field(
+    middle_name: str | None = field(
         default=None,
         metadata={
             "name": "MiddleName",
@@ -162,7 +162,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 128,
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
@@ -171,7 +171,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 128,
         },
     )
-    gender: None | str = field(
+    gender: str | None = field(
         default=None,
         metadata={
             "name": "Gender",
@@ -180,7 +180,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 2,
         },
     )
-    national_identifier: None | str = field(
+    national_identifier: str | None = field(
         default=None,
         metadata={
             "name": "NationalIdentifier",
@@ -189,14 +189,14 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    birth_date: None | XmlDate = field(
+    birth_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BirthDate",
             "type": "Attribute",
         },
     )
-    place_of_birth: None | str = field(
+    place_of_birth: str | None = field(
         default=None,
         metadata={
             "name": "PlaceOfBirth",
@@ -205,7 +205,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 128,
         },
     )
-    nationality: None | str = field(
+    nationality: str | None = field(
         default=None,
         metadata={
             "name": "Nationality",
@@ -213,7 +213,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "length": 2,
         },
     )
-    citizenship: None | str = field(
+    citizenship: str | None = field(
         default=None,
         metadata={
             "name": "Citizenship",
@@ -221,7 +221,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "length": 2,
         },
     )
-    issued_by_country: None | str = field(
+    issued_by_country: str | None = field(
         default=None,
         metadata={
             "name": "IssuedByCountry",
@@ -229,7 +229,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "length": 2,
         },
     )
-    issued_by_other_country_name: None | str = field(
+    issued_by_other_country_name: str | None = field(
         default=None,
         metadata={
             "name": "IssuedByOtherCountryName",
@@ -238,7 +238,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 128,
         },
     )
-    height: None | Decimal = field(
+    height: Decimal | None = field(
         default=None,
         metadata={
             "name": "Height",
@@ -246,14 +246,14 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "fraction_digits": 2,
         },
     )
-    height_unit: None | TypeTravelDocumentHistoryHeightUnit2 = field(
+    height_unit: TypeTravelDocumentHistoryHeightUnit2 | None = field(
         default=None,
         metadata={
             "name": "HeightUnit",
             "type": "Attribute",
         },
     )
-    weight: None | Decimal = field(
+    weight: Decimal | None = field(
         default=None,
         metadata={
             "name": "Weight",
@@ -261,14 +261,14 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "fraction_digits": 2,
         },
     )
-    weight_unit: None | TypeTravelDocumentHistoryWeightUnit2 = field(
+    weight_unit: TypeTravelDocumentHistoryWeightUnit2 | None = field(
         default=None,
         metadata={
             "name": "WeightUnit",
             "type": "Attribute",
         },
     )
-    residence: None | str = field(
+    residence: str | None = field(
         default=None,
         metadata={
             "name": "Residence",
@@ -277,7 +277,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    eye_color: None | str = field(
+    eye_color: str | None = field(
         default=None,
         metadata={
             "name": "EyeColor",
@@ -286,7 +286,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    military_status: None | str = field(
+    military_status: str | None = field(
         default=None,
         metadata={
             "name": "MilitaryStatus",
@@ -295,7 +295,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -304,7 +304,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             "max_inclusive": 99,
         },
     )
-    issued_for_geo_political_area_type: None | TypeGeoPoliticalAreaType2 = (
+    issued_for_geo_political_area_type: TypeGeoPoliticalAreaType2 | None = (
         field(
             default=None,
             metadata={
@@ -313,7 +313,7 @@ class TypeTravelDocumentHistory2(TypeKeyElement2):
             },
         )
     )
-    issued_for_geo_political_area_code: None | str = field(
+    issued_for_geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "IssuedForGeoPoliticalAreaCode",

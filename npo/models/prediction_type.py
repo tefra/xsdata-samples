@@ -15,20 +15,20 @@ class PredictionType:
         name = "predictionType"
 
     value: str = field()
-    state: None | PredictionStateEnum = field(
+    state: PredictionStateEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publish_start: None | XmlDateTime = field(
+    publish_start: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStart",
             "type": "Attribute",
         },
     )
-    publish_stop: None | XmlDateTime = field(
+    publish_stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStop",

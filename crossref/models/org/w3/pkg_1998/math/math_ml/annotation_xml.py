@@ -15,13 +15,13 @@ class AnnotationXml(AnnotationXmlModel):
         name = "annotation-xml"
         namespace = "http://www.w3.org/1998/Math/MathML"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    xref: None | object = field(
+    xref: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -35,19 +35,19 @@ class AnnotationXml(AnnotationXmlModel):
             "tokens": True,
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    other: None | object = field(
+    other: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -60,32 +60,32 @@ class AnnotationXml(AnnotationXmlModel):
             "namespace": "##other",
         },
     )
-    cd: None | str = field(
+    cd: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    encoding: None | str = field(
+    encoding: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    definition_url: None | str = field(
+    definition_url: str | None = field(
         default=None,
         metadata={
             "name": "definitionURL",
             "type": "Attribute",
         },
     )
-    src: None | str = field(
+    src: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

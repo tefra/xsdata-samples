@@ -35,7 +35,7 @@ class VariationRestrictionWithSeverity:
     class Meta:
         name = "VARIATION-RESTRICTION-WITH-SEVERITY"
 
-    severity: None | SeverityEnum = field(
+    severity: SeverityEnum | None = field(
         default=None,
         metadata={
             "name": "SEVERITY",
@@ -43,7 +43,7 @@ class VariationRestrictionWithSeverity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation: None | Boolean = field(
+    variation: Boolean | None = field(
         default=None,
         metadata={
             "name": "VARIATION",
@@ -52,7 +52,7 @@ class VariationRestrictionWithSeverity:
         },
     )
     valid_binding_times: (
-        None | VariationRestrictionWithSeverity.ValidBindingTimes
+        VariationRestrictionWithSeverity.ValidBindingTimes | None
     ) = field(
         default=None,
         metadata={
@@ -61,14 +61,14 @@ class VariationRestrictionWithSeverity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -16,7 +16,7 @@ class AirUpsellOfferSearchCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    account_code: None | AccountCode1 = field(
+    account_code: AccountCode1 | None = field(
         default=None,
         metadata={
             "name": "AccountCode",

@@ -55,14 +55,14 @@ class Limit:
     class Meta:
         name = "LIMIT"
 
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -70,28 +70,28 @@ class Limit:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    binding_time: None | BindingTimeEnumSimple = field(
+    binding_time: BindingTimeEnumSimple | None = field(
         default=None,
         metadata={
             "name": "BINDING-TIME",
             "type": "Attribute",
         },
     )
-    blueprint_value: None | str = field(
+    blueprint_value: str | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-VALUE",
             "type": "Attribute",
         },
     )
-    sd: None | str = field(
+    sd: str | None = field(
         default=None,
         metadata={
             "name": "SD",
             "type": "Attribute",
         },
     )
-    short_label: None | str = field(
+    short_label: str | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -100,7 +100,7 @@ class Limit:
             "pattern": r"[a-zA-Z]([a-zA-Z0-9]|_[a-zA-Z0-9])*_?",
         },
     )
-    interval_type: None | IntervalTypeEnumSimple = field(
+    interval_type: IntervalTypeEnumSimple | None = field(
         default=None,
         metadata={
             "name": "INTERVAL-TYPE",

@@ -15,7 +15,7 @@ class GroupOfLinkSequencesVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "GroupOfLinkSequences_VersionStructure"
 
-    members: None | LinkSequenceRefsRelStructure = field(
+    members: LinkSequenceRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

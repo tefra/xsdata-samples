@@ -38,7 +38,7 @@ class IdsmSignatureSupportAp:
     class Meta:
         name = "IDSM-SIGNATURE-SUPPORT-AP"
 
-    crypto_primitive: None | String = field(
+    crypto_primitive: String | None = field(
         default=None,
         metadata={
             "name": "CRYPTO-PRIMITIVE",
@@ -46,7 +46,7 @@ class IdsmSignatureSupportAp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    key_slot_ref: None | IdsmSignatureSupportAp.KeySlotRef = field(
+    key_slot_ref: IdsmSignatureSupportAp.KeySlotRef | None = field(
         default=None,
         metadata={
             "name": "KEY-SLOT-REF",
@@ -54,14 +54,14 @@ class IdsmSignatureSupportAp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

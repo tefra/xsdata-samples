@@ -117,7 +117,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | LifeCycleInfoSet.ShortNameFragments = field(
+    short_name_fragments: LifeCycleInfoSet.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -125,7 +125,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -133,7 +133,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -141,7 +141,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -149,7 +149,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -157,7 +157,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -165,7 +165,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | LifeCycleInfoSet.Annotations = field(
+    annotations: LifeCycleInfoSet.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -173,7 +173,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -181,7 +181,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    default_lc_state_ref: None | LifeCycleInfoSet.DefaultLcStateRef = field(
+    default_lc_state_ref: LifeCycleInfoSet.DefaultLcStateRef | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-LC-STATE-REF",
@@ -189,7 +189,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    default_period_begin: None | LifeCyclePeriod = field(
+    default_period_begin: LifeCyclePeriod | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-PERIOD-BEGIN",
@@ -197,7 +197,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    default_period_end: None | LifeCyclePeriod = field(
+    default_period_end: LifeCyclePeriod | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-PERIOD-END",
@@ -205,7 +205,7 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    life_cycle_infos: None | LifeCycleInfoSet.LifeCycleInfos = field(
+    life_cycle_infos: LifeCycleInfoSet.LifeCycleInfos | None = field(
         default=None,
         metadata={
             "name": "LIFE-CYCLE-INFOS",
@@ -214,7 +214,7 @@ class LifeCycleInfoSet:
         },
     )
     used_life_cycle_state_definition_group_ref: (
-        None | LifeCycleInfoSet.UsedLifeCycleStateDefinitionGroupRef
+        LifeCycleInfoSet.UsedLifeCycleStateDefinitionGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -223,14 +223,14 @@ class LifeCycleInfoSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -238,7 +238,7 @@ class LifeCycleInfoSet:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

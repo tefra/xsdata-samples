@@ -45,13 +45,13 @@ class EventMetadata:
             "type": "Element",
         }
     )
-    conference_theme: None | ConferenceTheme = field(
+    conference_theme: ConferenceTheme | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    conference_acronym: None | ConferenceAcronym = field(
+    conference_acronym: ConferenceAcronym | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -64,19 +64,19 @@ class EventMetadata:
             "max_occurs": 10,
         },
     )
-    conference_number: None | ConferenceNumber = field(
+    conference_number: ConferenceNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    conference_location: None | ConferenceLocation = field(
+    conference_location: ConferenceLocation | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    conference_date: None | ConferenceDate = field(
+    conference_date: ConferenceDate | None = field(
         default=None,
         metadata={
             "type": "Element",

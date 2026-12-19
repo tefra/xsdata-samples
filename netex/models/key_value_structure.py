@@ -21,7 +21,7 @@ class KeyValueStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    type_of_key: None | str = field(
+    type_of_key: str | None = field(
         default=None,
         metadata={
             "name": "typeOfKey",

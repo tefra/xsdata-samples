@@ -44,7 +44,7 @@ class DatabaseMetadata:
         name = "database_metadata"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -55,7 +55,7 @@ class DatabaseMetadata:
             "type": "Element",
         }
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -68,7 +68,7 @@ class DatabaseMetadata:
             "max_occurs": 10,
         },
     )
-    publisher: None | Publisher = field(
+    publisher: Publisher | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -81,32 +81,32 @@ class DatabaseMetadata:
             "max_occurs": 10,
         },
     )
-    publisher_item: None | PublisherItem = field(
+    publisher_item: PublisherItem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    program: None | Program = field(
+    program: Program | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/relations.xsd",
         },
     )
-    language: None | DatabaseMetadataLanguage = field(
+    language: DatabaseMetadataLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -14,7 +14,7 @@ class SpecialServiceRefsRelStructure(OneToManyRelationshipStructure):
     class Meta:
         name = "specialServiceRefs_RelStructure"
 
-    special_service_ref: None | DatedSpecialServiceRef | SpecialServiceRef = (
+    special_service_ref: DatedSpecialServiceRef | SpecialServiceRef | None = (
         field(
             default=None,
             metadata={

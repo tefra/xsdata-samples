@@ -25,8 +25,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 @dataclass(kw_only=True)
 class SiriSchema:
     choice: (
-        None
-        | ServiceRequest
+        ServiceRequest
         | SubscriptionRequest
         | TerminateSubscriptionRequest
         | DataReadyNotification
@@ -42,6 +41,7 @@ class SiriSchema:
         | CheckStatusResponse
         | CapabilitiesResponse
         | Extensions1
+        | None
     ) = field(
         default=None,
         metadata={

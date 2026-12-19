@@ -20,7 +20,7 @@ class DateTimeType:
         connection_time_max: Maximal amount of time between flights
     """
 
-    time_window_start: None | str = field(
+    time_window_start: str | None = field(
         default=None,
         metadata={
             "name": "TimeWindowStart",
@@ -28,7 +28,7 @@ class DateTimeType:
             "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
         },
     )
-    time_window_end: None | str = field(
+    time_window_end: str | None = field(
         default=None,
         metadata={
             "name": "TimeWindowEnd",
@@ -36,35 +36,35 @@ class DateTimeType:
             "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
         },
     )
-    time_tolerance: None | int = field(
+    time_tolerance: int | None = field(
         default=None,
         metadata={
             "name": "TimeTolerance",
             "type": "Attribute",
         },
     )
-    date_flexibility: None | int = field(
+    date_flexibility: int | None = field(
         default=None,
         metadata={
             "name": "DateFlexibility",
             "type": "Attribute",
         },
     )
-    max_options_per_date: None | int = field(
+    max_options_per_date: int | None = field(
         default=None,
         metadata={
             "name": "MaxOptionsPerDate",
             "type": "Attribute",
         },
     )
-    connection_time_min: None | int = field(
+    connection_time_min: int | None = field(
         default=None,
         metadata={
             "name": "ConnectionTimeMin",
             "type": "Attribute",
         },
     )
-    connection_time_max: None | int = field(
+    connection_time_max: int | None = field(
         default=None,
         metadata={
             "name": "ConnectionTimeMax",

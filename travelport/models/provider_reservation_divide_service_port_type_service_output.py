@@ -26,7 +26,7 @@ class ProviderReservationDivideServicePortTypeServiceOutput:
     @dataclass(kw_only=True)
     class Body:
         provider_reservation_divide_rsp: (
-            None | ProviderReservationDivideRsp
+            ProviderReservationDivideRsp | None
         ) = field(
             default=None,
             metadata={
@@ -36,8 +36,8 @@ class ProviderReservationDivideServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None
-            | ProviderReservationDivideServicePortTypeServiceOutput.Body.Fault
+            ProviderReservationDivideServicePortTypeServiceOutput.Body.Fault
+            | None
         ) = field(
             default=None,
             metadata={
@@ -60,7 +60,7 @@ class ProviderReservationDivideServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -68,8 +68,8 @@ class ProviderReservationDivideServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProviderReservationDivideServicePortTypeServiceOutput.Body.Fault.Detail
+                ProviderReservationDivideServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -80,7 +80,7 @@ class ProviderReservationDivideServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

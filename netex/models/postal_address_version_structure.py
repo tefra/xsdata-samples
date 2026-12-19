@@ -14,7 +14,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
     class Meta:
         name = "PostalAddress_VersionStructure"
 
-    house_number: None | str = field(
+    house_number: str | None = field(
         default=None,
         metadata={
             "name": "HouseNumber",
@@ -22,7 +22,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    building_name: None | MultilingualString = field(
+    building_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "BuildingName",
@@ -30,7 +30,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    address_line1: None | MultilingualString = field(
+    address_line1: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "AddressLine1",
@@ -38,7 +38,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    address_line2: None | MultilingualString = field(
+    address_line2: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "AddressLine2",
@@ -46,7 +46,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    street: None | MultilingualString = field(
+    street: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Street",
@@ -54,7 +54,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    town: None | MultilingualString = field(
+    town: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Town",
@@ -62,7 +62,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    suburb: None | MultilingualString = field(
+    suburb: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Suburb",
@@ -70,7 +70,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    post_code: None | str = field(
+    post_code: str | None = field(
         default=None,
         metadata={
             "name": "PostCode",
@@ -78,7 +78,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    post_code_extension: None | str = field(
+    post_code_extension: str | None = field(
         default=None,
         metadata={
             "name": "PostCodeExtension",
@@ -86,7 +86,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    postal_region: None | str = field(
+    postal_region: str | None = field(
         default=None,
         metadata={
             "name": "PostalRegion",
@@ -94,7 +94,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    province: None | MultilingualString = field(
+    province: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Province",
@@ -102,7 +102,7 @@ class PostalAddressVersionStructure(AddressVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    road_address_ref: None | AddressRefStructure = field(
+    road_address_ref: AddressRefStructure | None = field(
         default=None,
         metadata={
             "name": "RoadAddressRef",

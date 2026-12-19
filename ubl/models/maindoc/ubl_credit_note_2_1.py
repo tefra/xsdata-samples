@@ -63,7 +63,7 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:CreditNote-2"
 
 @dataclass(frozen=True, kw_only=True)
 class CreditNoteType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -71,7 +71,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -79,7 +79,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -87,7 +87,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -95,7 +95,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -110,7 +110,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -118,7 +118,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -133,7 +133,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -141,7 +141,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_point_date: None | TaxPointDate = field(
+    tax_point_date: TaxPointDate | None = field(
         default=None,
         metadata={
             "name": "TaxPointDate",
@@ -149,7 +149,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    credit_note_type_code: None | CreditNoteTypeCode = field(
+    credit_note_type_code: CreditNoteTypeCode | None = field(
         default=None,
         metadata={
             "name": "CreditNoteTypeCode",
@@ -165,7 +165,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_currency_code: None | DocumentCurrencyCode = field(
+    document_currency_code: DocumentCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "DocumentCurrencyCode",
@@ -173,7 +173,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_currency_code: None | TaxCurrencyCode = field(
+    tax_currency_code: TaxCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "TaxCurrencyCode",
@@ -181,7 +181,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pricing_currency_code: None | PricingCurrencyCode = field(
+    pricing_currency_code: PricingCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "PricingCurrencyCode",
@@ -189,7 +189,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_currency_code: None | PaymentCurrencyCode = field(
+    payment_currency_code: PaymentCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "PaymentCurrencyCode",
@@ -198,7 +198,7 @@ class CreditNoteType:
         },
     )
     payment_alternative_currency_code: (
-        None | PaymentAlternativeCurrencyCode
+        PaymentAlternativeCurrencyCode | None
     ) = field(
         default=None,
         metadata={
@@ -207,7 +207,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost_code: None | AccountingCostCode = field(
+    accounting_cost_code: AccountingCostCode | None = field(
         default=None,
         metadata={
             "name": "AccountingCostCode",
@@ -215,7 +215,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost: None | AccountingCost = field(
+    accounting_cost: AccountingCost | None = field(
         default=None,
         metadata={
             "name": "AccountingCost",
@@ -223,7 +223,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_count_numeric: None | LineCountNumeric = field(
+    line_count_numeric: LineCountNumeric | None = field(
         default=None,
         metadata={
             "name": "LineCountNumeric",
@@ -231,7 +231,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    buyer_reference: None | BuyerReference = field(
+    buyer_reference: BuyerReference | None = field(
         default=None,
         metadata={
             "name": "BuyerReference",
@@ -255,7 +255,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    order_reference: None | OrderReference = field(
+    order_reference: OrderReference | None = field(
         default=None,
         metadata={
             "name": "OrderReference",
@@ -347,7 +347,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    payee_party: None | PayeeParty = field(
+    payee_party: PayeeParty | None = field(
         default=None,
         metadata={
             "name": "PayeeParty",
@@ -355,7 +355,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    buyer_customer_party: None | BuyerCustomerParty = field(
+    buyer_customer_party: BuyerCustomerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerCustomerParty",
@@ -363,7 +363,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -371,7 +371,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tax_representative_party: None | TaxRepresentativeParty = field(
+    tax_representative_party: TaxRepresentativeParty | None = field(
         default=None,
         metadata={
             "name": "TaxRepresentativeParty",
@@ -411,7 +411,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tax_exchange_rate: None | TaxExchangeRate = field(
+    tax_exchange_rate: TaxExchangeRate | None = field(
         default=None,
         metadata={
             "name": "TaxExchangeRate",
@@ -419,7 +419,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pricing_exchange_rate: None | PricingExchangeRate = field(
+    pricing_exchange_rate: PricingExchangeRate | None = field(
         default=None,
         metadata={
             "name": "PricingExchangeRate",
@@ -427,7 +427,7 @@ class CreditNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payment_exchange_rate: None | PaymentExchangeRate = field(
+    payment_exchange_rate: PaymentExchangeRate | None = field(
         default=None,
         metadata={
             "name": "PaymentExchangeRate",
@@ -436,7 +436,7 @@ class CreditNoteType:
         },
     )
     payment_alternative_exchange_rate: (
-        None | PaymentAlternativeExchangeRate
+        PaymentAlternativeExchangeRate | None
     ) = field(
         default=None,
         metadata={

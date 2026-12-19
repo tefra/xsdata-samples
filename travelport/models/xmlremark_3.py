@@ -35,14 +35,14 @@ class Xmlremark3:
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
     value: str = field()
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
@@ -50,14 +50,14 @@ class Xmlremark3:
             "max_length": 10,
         },
     )
-    el_stat: None | TypeElementStatus4 = field(
+    el_stat: TypeElementStatus4 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

@@ -67,7 +67,7 @@ class ProgramGbotype(AgreementType):
     class Meta:
         name = "ProgramGBOType"
 
-    long_term_agreement: None | bool = field(
+    long_term_agreement: bool | None = field(
         default=None,
         metadata={
             "name": "LongTermAgreement",
@@ -75,7 +75,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    long_term_start_date: None | DateTimeType = field(
+    long_term_start_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "LongTermStartDate",
@@ -83,7 +83,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    long_term_end_date: None | DateTimeType = field(
+    long_term_end_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "LongTermEndDate",
@@ -91,7 +91,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    on_risk_since: None | DateTimeType = field(
+    on_risk_since: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "OnRiskSince",
@@ -99,7 +99,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    renewal_date: None | DateTimeType = field(
+    renewal_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "RenewalDate",
@@ -128,7 +128,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    risks: None | ProgramGbotypeRisks = field(
+    risks: ProgramGbotypeRisks | None = field(
         default=None,
         metadata={
             "name": "Risks",
@@ -143,7 +143,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    deductibles: None | DeductiblesType = field(
+    deductibles: DeductiblesType | None = field(
         default=None,
         metadata={
             "name": "Deductibles",
@@ -151,7 +151,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    limits: None | LimitsType = field(
+    limits: LimitsType | None = field(
         default=None,
         metadata={
             "name": "Limits",
@@ -159,7 +159,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    premium_factors: None | ProgramGbotypePremiumFactors = field(
+    premium_factors: ProgramGbotypePremiumFactors | None = field(
         default=None,
         metadata={
             "name": "PremiumFactors",
@@ -167,7 +167,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    perils: None | PerilsStructureType = field(
+    perils: PerilsStructureType | None = field(
         default=None,
         metadata={
             "name": "Perils",
@@ -175,7 +175,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    si_ccode: None | SicClassificationType = field(
+    si_ccode: SicClassificationType | None = field(
         default=None,
         metadata={
             "name": "SiCCode",
@@ -183,7 +183,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    legal_cost: None | LegalCostType = field(
+    legal_cost: LegalCostType | None = field(
         default=None,
         metadata={
             "name": "LegalCost",
@@ -191,7 +191,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    total_premium: None | TotalPremiumType = field(
+    total_premium: TotalPremiumType | None = field(
         default=None,
         metadata={
             "name": "TotalPremium",
@@ -199,7 +199,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    program_limit_of_indemnity: None | AmountType = field(
+    program_limit_of_indemnity: AmountType | None = field(
         default=None,
         metadata={
             "name": "ProgramLimitOfIndemnity",
@@ -207,7 +207,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    pharmaceutical_risk: None | bool = field(
+    pharmaceutical_risk: bool | None = field(
         default=None,
         metadata={
             "name": "PharmaceuticalRisk",
@@ -215,7 +215,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    is_centralised_premium_payment: None | bool = field(
+    is_centralised_premium_payment: bool | None = field(
         default=None,
         metadata={
             "name": "IsCentralisedPremiumPayment",
@@ -223,7 +223,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    to_portal_indicator: None | TextType = field(
+    to_portal_indicator: TextType | None = field(
         default=None,
         metadata={
             "name": "ToPortalIndicator",
@@ -231,7 +231,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    documents: None | ProgramGbotypeDocuments = field(
+    documents: ProgramGbotypeDocuments | None = field(
         default=None,
         metadata={
             "name": "Documents",
@@ -239,7 +239,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    mprindicator: None | bool = field(
+    mprindicator: bool | None = field(
         default=None,
         metadata={
             "name": "MPRIndicator",
@@ -247,7 +247,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    sanction_and_compliance_flag: None | bool = field(
+    sanction_and_compliance_flag: bool | None = field(
         default=None,
         metadata={
             "name": "SanctionAndComplianceFlag",
@@ -255,7 +255,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    pricing: None | PricingType = field(
+    pricing: PricingType | None = field(
         default=None,
         metadata={
             "name": "Pricing",
@@ -263,7 +263,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    cyber_exclusion: None | CyberExclusionType = field(
+    cyber_exclusion: CyberExclusionType | None = field(
         default=None,
         metadata={
             "name": "CyberExclusion",
@@ -271,7 +271,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    family_submission_reference: None | str = field(
+    family_submission_reference: str | None = field(
         default=None,
         metadata={
             "name": "FamilySubmissionReference",
@@ -279,7 +279,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    car_submission_reference: None | str = field(
+    car_submission_reference: str | None = field(
         default=None,
         metadata={
             "name": "CarSubmissionReference",
@@ -287,7 +287,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    project_type_code: None | str = field(
+    project_type_code: str | None = field(
         default=None,
         metadata={
             "name": "ProjectTypeCode",
@@ -295,7 +295,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    publish_claims_with_paid_values: None | bool = field(
+    publish_claims_with_paid_values: bool | None = field(
         default=None,
         metadata={
             "name": "PublishClaimsWithPaidValues",
@@ -303,7 +303,7 @@ class ProgramGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    publish_claims_without_paid_values: None | bool = field(
+    publish_claims_without_paid_values: bool | None = field(
         default=None,
         metadata={
             "name": "PublishClaimsWithoutPaidValues",

@@ -21,7 +21,7 @@ class BillingInformationType:
             "type": "Attribute",
         },
     )
-    partition_id: None | str = field(
+    partition_id: str | None = field(
         default=None,
         metadata={
             "name": "PartitionID",
@@ -29,7 +29,7 @@ class BillingInformationType:
             "pattern": r"[0-9A-Z]{2,4}",
         },
     )
-    user_set_address: None | str = field(
+    user_set_address: str | None = field(
         default=None,
         metadata={
             "name": "UserSetAddress",
@@ -37,7 +37,7 @@ class BillingInformationType:
             "pattern": r"[0-9A-F]{6}",
         },
     )
-    aaacity: None | str = field(
+    aaacity: str | None = field(
         default=None,
         metadata={
             "name": "AAACity",
@@ -46,7 +46,7 @@ class BillingInformationType:
             "max_length": 16,
         },
     )
-    agent_sine_in: None | str = field(
+    agent_sine_in: str | None = field(
         default=None,
         metadata={
             "name": "AgentSineIn",
@@ -54,7 +54,7 @@ class BillingInformationType:
             "max_length": 3,
         },
     )
-    service_name: None | str = field(
+    service_name: str | None = field(
         default=None,
         metadata={
             "name": "ServiceName",
@@ -62,7 +62,7 @@ class BillingInformationType:
             "pattern": r"[0-9a-zA-Z,]{1,8}",
         },
     )
-    action_code: None | str = field(
+    action_code: str | None = field(
         default=None,
         metadata={
             "name": "ActionCode",

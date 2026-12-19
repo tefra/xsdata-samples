@@ -15,7 +15,7 @@ class ShelterEquipmentVersionStructure(WaitingEquipmentVersionStructure):
     class Meta:
         name = "ShelterEquipment_VersionStructure"
 
-    enclosed: None | bool = field(
+    enclosed: bool | None = field(
         default=None,
         metadata={
             "name": "Enclosed",
@@ -24,7 +24,7 @@ class ShelterEquipmentVersionStructure(WaitingEquipmentVersionStructure):
             "empty_value": "false",
         },
     )
-    distance_from_nearest_kerb: None | Decimal = field(
+    distance_from_nearest_kerb: Decimal | None = field(
         default=None,
         metadata={
             "name": "DistanceFromNearestKerb",

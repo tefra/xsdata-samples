@@ -13,7 +13,7 @@ class TSequenceFlow(TFlowElement):
     class Meta:
         name = "tSequenceFlow"
 
-    condition_expression: None | TExpression = field(
+    condition_expression: TExpression | None = field(
         default=None,
         metadata={
             "name": "conditionExpression",
@@ -33,7 +33,7 @@ class TSequenceFlow(TFlowElement):
             "type": "Attribute",
         }
     )
-    is_immediate: None | bool = field(
+    is_immediate: bool | None = field(
         default=None,
         metadata={
             "name": "isImmediate",

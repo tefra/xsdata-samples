@@ -35,7 +35,7 @@ class Database:
             "type": "Element",
         },
     )
-    component_list: None | ComponentList = field(
+    component_list: ComponentList | None = field(
         default=None,
         metadata={
             "type": "Element",

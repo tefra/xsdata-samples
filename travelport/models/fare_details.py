@@ -26,7 +26,7 @@ class FareDetails:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    fare_ticket_designator: None | FareTicketDesignator = field(
+    fare_ticket_designator: FareTicketDesignator | None = field(
         default=None,
         metadata={
             "name": "FareTicketDesignator",

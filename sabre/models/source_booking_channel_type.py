@@ -19,7 +19,7 @@ class SourceBookingChannelType(BookingChannelType):
             booking channel.
     """
 
-    company_name: None | CompanyNameType = field(
+    company_name: CompanyNameType | None = field(
         default=None,
         metadata={
             "name": "CompanyName",

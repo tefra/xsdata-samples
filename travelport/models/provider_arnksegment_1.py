@@ -31,35 +31,35 @@ class ProviderArnksegment1:
         name = "ProviderARNKSegment"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    previous_segment: None | ProviderArnksegment1.PreviousSegment = field(
+    previous_segment: ProviderArnksegment1.PreviousSegment | None = field(
         default=None,
         metadata={
             "name": "PreviousSegment",
             "type": "Element",
         },
     )
-    next_segment: None | ProviderArnksegment1.NextSegment = field(
+    next_segment: ProviderArnksegment1.NextSegment | None = field(
         default=None,
         metadata={
             "name": "NextSegment",
             "type": "Element",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    provider_segment_order: None | int = field(
+    provider_segment_order: int | None = field(
         default=None,
         metadata={
             "name": "ProviderSegmentOrder",
@@ -83,28 +83,28 @@ class ProviderArnksegment1:
             Reference to PassiveSegment from a Passive Reservation.
         """
 
-        air_segment_ref: None | TypeSegmentRef1 = field(
+        air_segment_ref: TypeSegmentRef1 | None = field(
             default=None,
             metadata={
                 "name": "AirSegmentRef",
                 "type": "Element",
             },
         )
-        hotel_reservation_ref: None | TypeNonAirReservationRef1 = field(
+        hotel_reservation_ref: TypeNonAirReservationRef1 | None = field(
             default=None,
             metadata={
                 "name": "HotelReservationRef",
                 "type": "Element",
             },
         )
-        vehicle_reservation_ref: None | TypeNonAirReservationRef1 = field(
+        vehicle_reservation_ref: TypeNonAirReservationRef1 | None = field(
             default=None,
             metadata={
                 "name": "VehicleReservationRef",
                 "type": "Element",
             },
         )
-        passive_segment_ref: None | TypeSegmentRef1 = field(
+        passive_segment_ref: TypeSegmentRef1 | None = field(
             default=None,
             metadata={
                 "name": "PassiveSegmentRef",
@@ -127,28 +127,28 @@ class ProviderArnksegment1:
             Reference to PassiveSegment from a Passive Reservation.
         """
 
-        air_segment_ref: None | TypeSegmentRef1 = field(
+        air_segment_ref: TypeSegmentRef1 | None = field(
             default=None,
             metadata={
                 "name": "AirSegmentRef",
                 "type": "Element",
             },
         )
-        hotel_reservation_ref: None | TypeNonAirReservationRef1 = field(
+        hotel_reservation_ref: TypeNonAirReservationRef1 | None = field(
             default=None,
             metadata={
                 "name": "HotelReservationRef",
                 "type": "Element",
             },
         )
-        vehicle_reservation_ref: None | TypeNonAirReservationRef1 = field(
+        vehicle_reservation_ref: TypeNonAirReservationRef1 | None = field(
             default=None,
             metadata={
                 "name": "VehicleReservationRef",
                 "type": "Element",
             },
         )
-        passive_segment_ref: None | TypeSegmentRef1 = field(
+        passive_segment_ref: TypeSegmentRef1 | None = field(
             default=None,
             metadata={
                 "name": "PassiveSegmentRef",

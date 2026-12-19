@@ -35,7 +35,7 @@ class BuildActionManifestRefConditional:
         name = "BUILD-ACTION-MANIFEST-REF-CONDITIONAL"
 
     build_action_manifest_ref: (
-        None | BuildActionManifestRefConditional.BuildActionManifestRef
+        BuildActionManifestRefConditional.BuildActionManifestRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class BuildActionManifestRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -52,14 +52,14 @@ class BuildActionManifestRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

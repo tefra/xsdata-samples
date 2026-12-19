@@ -162,7 +162,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SwcTiming.ShortNameFragments = field(
+    short_name_fragments: SwcTiming.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -170,7 +170,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -178,7 +178,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -186,7 +186,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -194,7 +194,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -202,7 +202,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -210,7 +210,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SwcTiming.Annotations = field(
+    annotations: SwcTiming.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -218,7 +218,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -226,7 +226,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_conditions: None | SwcTiming.TimingConditions = field(
+    timing_conditions: SwcTiming.TimingConditions | None = field(
         default=None,
         metadata={
             "name": "TIMING-CONDITIONS",
@@ -234,7 +234,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_descriptions: None | SwcTiming.TimingDescriptions = field(
+    timing_descriptions: SwcTiming.TimingDescriptions | None = field(
         default=None,
         metadata={
             "name": "TIMING-DESCRIPTIONS",
@@ -242,7 +242,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_guarantees: None | SwcTiming.TimingGuarantees = field(
+    timing_guarantees: SwcTiming.TimingGuarantees | None = field(
         default=None,
         metadata={
             "name": "TIMING-GUARANTEES",
@@ -250,7 +250,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_requirements: None | SwcTiming.TimingRequirements = field(
+    timing_requirements: SwcTiming.TimingRequirements | None = field(
         default=None,
         metadata={
             "name": "TIMING-REQUIREMENTS",
@@ -258,7 +258,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_resource: None | TimingExtensionResource = field(
+    timing_resource: TimingExtensionResource | None = field(
         default=None,
         metadata={
             "name": "TIMING-RESOURCE",
@@ -266,7 +266,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    behavior_ref: None | SwcTiming.BehaviorRef = field(
+    behavior_ref: SwcTiming.BehaviorRef | None = field(
         default=None,
         metadata={
             "name": "BEHAVIOR-REF",
@@ -274,7 +274,7 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    component_ref: None | SwcTiming.ComponentRef = field(
+    component_ref: SwcTiming.ComponentRef | None = field(
         default=None,
         metadata={
             "name": "COMPONENT-REF",
@@ -282,14 +282,14 @@ class SwcTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -297,7 +297,7 @@ class SwcTiming:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

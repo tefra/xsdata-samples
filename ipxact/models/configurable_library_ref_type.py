@@ -20,7 +20,7 @@ class ConfigurableLibraryRefType:
     class Meta:
         name = "configurableLibraryRefType"
 
-    configurable_element_values: None | ConfigurableElementValues = field(
+    configurable_element_values: ConfigurableElementValues | None = field(
         default=None,
         metadata={
             "name": "configurableElementValues",
@@ -48,7 +48,7 @@ class ConfigurableLibraryRefType:
             "type": "Attribute",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

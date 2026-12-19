@@ -23,32 +23,32 @@ class Colgroup:
             "type": "Element",
         },
     )
-    align: None | ColgroupAlign = field(
+    align: ColgroupAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -60,25 +60,25 @@ class Colgroup:
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | ColgroupValign = field(
+    valign: ColgroupValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

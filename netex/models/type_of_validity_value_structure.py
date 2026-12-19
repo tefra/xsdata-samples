@@ -16,7 +16,7 @@ class TypeOfValidityValueStructure(TypeOfValueVersionStructure):
     class Meta:
         name = "TypeOfValidity_ValueStructure"
 
-    periodicity: None | XmlDuration = field(
+    periodicity: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "Periodicity",
@@ -24,7 +24,7 @@ class TypeOfValidityValueStructure(TypeOfValueVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    nature: None | FrameNatureEnumeration = field(
+    nature: FrameNatureEnumeration | None = field(
         default=None,
         metadata={
             "name": "Nature",
@@ -32,7 +32,7 @@ class TypeOfValidityValueStructure(TypeOfValueVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    classes: None | ClassRefsRelStructure = field(
+    classes: ClassRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

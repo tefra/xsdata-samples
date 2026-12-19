@@ -33,7 +33,7 @@ class RtpTp:
     class Meta:
         name = "RTP-TP"
 
-    ssrc: None | PositiveInteger = field(
+    ssrc: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SSRC",
@@ -41,7 +41,7 @@ class RtpTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_udp_config: None | RtpTp.TcpUdpConfig = field(
+    tcp_udp_config: RtpTp.TcpUdpConfig | None = field(
         default=None,
         metadata={
             "name": "TCP-UDP-CONFIG",
@@ -49,14 +49,14 @@ class RtpTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -67,7 +67,7 @@ class RtpTp:
 
     @dataclass(kw_only=True)
     class TcpUdpConfig:
-        tcp_tp: None | TcpTp = field(
+        tcp_tp: TcpTp | None = field(
             default=None,
             metadata={
                 "name": "TCP-TP",
@@ -75,7 +75,7 @@ class RtpTp:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        udp_tp: None | UdpTp = field(
+        udp_tp: UdpTp | None = field(
             default=None,
             metadata={
                 "name": "UDP-TP",

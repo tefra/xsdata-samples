@@ -56,7 +56,7 @@ class OptionalService2:
         name = "OptionalService"
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    option_journey_details: None | OptionJourneyDetails = field(
+    option_journey_details: OptionJourneyDetails | None = field(
         default=None,
         metadata={
             "name": "OptionJourneyDetails",
@@ -80,7 +80,7 @@ class OptionalService2:
             "length": 1,
         }
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -89,14 +89,14 @@ class OptionalService2:
             "white_space": "collapse",
         },
     )
-    quantity: None | int = field(
+    quantity: int | None = field(
         default=None,
         metadata={
             "name": "Quantity",
             "type": "Attribute",
         },
     )
-    provider_defined_type: None | str = field(
+    provider_defined_type: str | None = field(
         default=None,
         metadata={
             "name": "ProviderDefinedType",
@@ -105,7 +105,7 @@ class OptionalService2:
             "max_length": 10,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -114,28 +114,28 @@ class OptionalService2:
             "max_length": 25,
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
             "type": "Attribute",
         },
     )
-    booking_date: None | XmlDate = field(
+    booking_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BookingDate",
             "type": "Attribute",
         },
     )
-    set_identifier: None | str = field(
+    set_identifier: str | None = field(
         default=None,
         metadata={
             "name": "SetIdentifier",
@@ -144,7 +144,7 @@ class OptionalService2:
             "max_length": 10,
         },
     )
-    set_name: None | str = field(
+    set_name: str | None = field(
         default=None,
         metadata={
             "name": "SetName",
@@ -153,28 +153,28 @@ class OptionalService2:
             "max_length": 20,
         },
     )
-    total_price: None | str = field(
+    total_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalPrice",
             "type": "Attribute",
         },
     )
-    transport_indicator: None | bool = field(
+    transport_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "TransportIndicator",
             "type": "Attribute",
         },
     )
-    air_city_indicator: None | bool = field(
+    air_city_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "AirCityIndicator",
             "type": "Attribute",
         },
     )
-    purchase_indicator: None | bool = field(
+    purchase_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "PurchaseIndicator",

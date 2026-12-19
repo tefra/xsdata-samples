@@ -1340,7 +1340,7 @@ obj = PublicationDelivery(
                                                     partial=[
                                                         False,
                                                     ],
-                                                    distance=Decimal('20')
+                                                    distance=Decimal(20)
                                                 ),
                                                 JourneyAccounting(
                                                     id='mytim:ac03',
@@ -1355,7 +1355,7 @@ obj = PublicationDelivery(
                                                     partial=[
                                                         False,
                                                     ],
-                                                    distance=Decimal('20')
+                                                    distance=Decimal(20)
                                                 ),
                                             ]
                                         ),

@@ -16,7 +16,7 @@ class HotelUpsellOfferSearchCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    corporate_discount_id: None | CorporateDiscountId1 = field(
+    corporate_discount_id: CorporateDiscountId1 | None = field(
         default=None,
         metadata={
             "name": "CorporateDiscountID",

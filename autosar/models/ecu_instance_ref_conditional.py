@@ -32,7 +32,7 @@ class EcuInstanceRefConditional:
     class Meta:
         name = "ECU-INSTANCE-REF-CONDITIONAL"
 
-    ecu_instance_ref: None | EcuInstanceRefConditional.EcuInstanceRef = field(
+    ecu_instance_ref: EcuInstanceRefConditional.EcuInstanceRef | None = field(
         default=None,
         metadata={
             "name": "ECU-INSTANCE-REF",
@@ -40,7 +40,7 @@ class EcuInstanceRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -48,14 +48,14 @@ class EcuInstanceRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

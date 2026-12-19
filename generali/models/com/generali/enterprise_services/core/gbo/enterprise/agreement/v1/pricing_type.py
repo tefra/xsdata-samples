@@ -28,7 +28,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PricingType:
-    involvement_type: None | str = field(
+    involvement_type: str | None = field(
         default=None,
         metadata={
             "name": "InvolvementType",
@@ -36,7 +36,7 @@ class PricingType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    producing_country_name: None | str = field(
+    producing_country_name: str | None = field(
         default=None,
         metadata={
             "name": "ProducingCountryName",
@@ -44,7 +44,7 @@ class PricingType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    layers: None | PricingTypeLayers = field(
+    layers: PricingTypeLayers | None = field(
         default=None,
         metadata={
             "name": "Layers",
@@ -52,7 +52,7 @@ class PricingType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductions: None | PricingTypeDeductions = field(
+    deductions: PricingTypeDeductions | None = field(
         default=None,
         metadata={
             "name": "Deductions",
@@ -60,7 +60,7 @@ class PricingType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    extensions: None | PricingTypeExtensions = field(
+    extensions: PricingTypeExtensions | None = field(
         default=None,
         metadata={
             "name": "Extensions",
@@ -68,7 +68,7 @@ class PricingType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductibles: None | PricingTypeDeductibles = field(
+    deductibles: PricingTypeDeductibles | None = field(
         default=None,
         metadata={
             "name": "Deductibles",
@@ -76,7 +76,7 @@ class PricingType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    limits: None | PricingTypeLimits = field(
+    limits: PricingTypeLimits | None = field(
         default=None,
         metadata={
             "name": "Limits",
@@ -84,7 +84,7 @@ class PricingType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    pricing_amounts: None | PricingTypePricingAmounts = field(
+    pricing_amounts: PricingTypePricingAmounts | None = field(
         default=None,
         metadata={
             "name": "PricingAmounts",

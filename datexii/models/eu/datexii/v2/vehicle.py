@@ -49,7 +49,7 @@ class Vehicle:
     :ivar vehicle_extension:
     """
 
-    vehicle_colour: None | MultilingualString = field(
+    vehicle_colour: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "vehicleColour",
@@ -57,7 +57,7 @@ class Vehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vehicle_country_of_origin: None | MultilingualString = field(
+    vehicle_country_of_origin: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "vehicleCountryOfOrigin",
@@ -65,7 +65,7 @@ class Vehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vehicle_identifier: None | str = field(
+    vehicle_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vehicleIdentifier",
@@ -74,7 +74,7 @@ class Vehicle:
             "max_length": 1024,
         },
     )
-    vehicle_manufacturer: None | str = field(
+    vehicle_manufacturer: str | None = field(
         default=None,
         metadata={
             "name": "vehicleManufacturer",
@@ -83,7 +83,7 @@ class Vehicle:
             "max_length": 1024,
         },
     )
-    vehicle_model: None | str = field(
+    vehicle_model: str | None = field(
         default=None,
         metadata={
             "name": "vehicleModel",
@@ -92,7 +92,7 @@ class Vehicle:
             "max_length": 1024,
         },
     )
-    vehicle_registration_plate_identifier: None | str = field(
+    vehicle_registration_plate_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vehicleRegistrationPlateIdentifier",
@@ -101,7 +101,7 @@ class Vehicle:
             "max_length": 1024,
         },
     )
-    vehicle_status: None | VehicleStatusEnum = field(
+    vehicle_status: VehicleStatusEnum | None = field(
         default=None,
         metadata={
             "name": "vehicleStatus",
@@ -109,7 +109,7 @@ class Vehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vehicle_characteristics: None | VehicleCharacteristics = field(
+    vehicle_characteristics: VehicleCharacteristics | None = field(
         default=None,
         metadata={
             "name": "vehicleCharacteristics",
@@ -133,7 +133,7 @@ class Vehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    hazardous_goods_associated_with_vehicle: None | HazardousMaterials = field(
+    hazardous_goods_associated_with_vehicle: HazardousMaterials | None = field(
         default=None,
         metadata={
             "name": "hazardousGoodsAssociatedWithVehicle",
@@ -141,7 +141,7 @@ class Vehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vehicle_extension: None | ExtensionType = field(
+    vehicle_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vehicleExtension",

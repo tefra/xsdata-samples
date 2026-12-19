@@ -12,7 +12,7 @@ class ReissueInfoType:
     Defines the data fields available for the reissue info type.
     """
 
-    change_fees: None | ReissueInfoType.ChangeFees = field(
+    change_fees: ReissueInfoType.ChangeFees | None = field(
         default=None,
         metadata={
             "name": "ChangeFees",
@@ -20,56 +20,56 @@ class ReissueInfoType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    residual_idicator: None | str = field(
+    residual_idicator: str | None = field(
         default=None,
         metadata={
             "name": "ResidualIdicator",
             "type": "Attribute",
         },
     )
-    type_of_service_fee: None | str = field(
+    type_of_service_fee: str | None = field(
         default=None,
         metadata={
             "name": "TypeOfServiceFee",
             "type": "Attribute",
         },
     )
-    type_of_reissue_transaction: None | str = field(
+    type_of_reissue_transaction: str | None = field(
         default=None,
         metadata={
             "name": "TypeOfReissueTransaction",
             "type": "Attribute",
         },
     )
-    reissue_result_from_tag: None | bool = field(
+    reissue_result_from_tag: bool | None = field(
         default=None,
         metadata={
             "name": "ReissueResultFromTag",
             "type": "Attribute",
         },
     )
-    form_of_refund: None | str = field(
+    form_of_refund: str | None = field(
         default=None,
         metadata={
             "name": "FormOfRefund",
             "type": "Attribute",
         },
     )
-    reissue_requires_electronic_ticket: None | bool = field(
+    reissue_requires_electronic_ticket: bool | None = field(
         default=None,
         metadata={
             "name": "ReissueRequiresElectronicTicket",
             "type": "Attribute",
         },
     )
-    reissue_does_not_allow_electronic_ticket: None | bool = field(
+    reissue_does_not_allow_electronic_ticket: bool | None = field(
         default=None,
         metadata={
             "name": "ReissueDoesNotAllowElectronicTicket",
             "type": "Attribute",
         },
     )
-    tax_refundable: None | bool = field(
+    tax_refundable: bool | None = field(
         default=None,
         metadata={
             "name": "TaxRefundable",
@@ -101,14 +101,14 @@ class ReissueInfoType:
                 change_fee_not_applicable:
             """
 
-            highest_change_fee: None | bool = field(
+            highest_change_fee: bool | None = field(
                 default=None,
                 metadata={
                     "name": "HighestChangeFee",
                     "type": "Attribute",
                 },
             )
-            amount: None | Decimal = field(
+            amount: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "Amount",
@@ -116,7 +116,7 @@ class ReissueInfoType:
                     "fraction_digits": 3,
                 },
             )
-            currency_code: None | str = field(
+            currency_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "CurrencyCode",
@@ -124,21 +124,21 @@ class ReissueInfoType:
                     "pattern": r"[a-zA-Z]{3}",
                 },
             )
-            decimal_places: None | int = field(
+            decimal_places: int | None = field(
                 default=None,
                 metadata={
                     "name": "DecimalPlaces",
                     "type": "Attribute",
                 },
             )
-            change_fee_waived: None | bool = field(
+            change_fee_waived: bool | None = field(
                 default=None,
                 metadata={
                     "name": "ChangeFeeWaived",
                     "type": "Attribute",
                 },
             )
-            change_fee_not_applicable: None | bool = field(
+            change_fee_not_applicable: bool | None = field(
                 default=None,
                 metadata={
                     "name": "ChangeFeeNotApplicable",

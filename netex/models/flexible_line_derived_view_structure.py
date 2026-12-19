@@ -22,7 +22,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
     class Meta:
         name = "FlexibleLine_DerivedViewStructure"
 
-    flexible_line_type: None | FlexibleLineTypeEnumeration = field(
+    flexible_line_type: FlexibleLineTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "FlexibleLineType",
@@ -30,7 +30,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_contact: None | ContactStructure = field(
+    booking_contact: ContactStructure | None = field(
         default=None,
         metadata={
             "name": "BookingContact",
@@ -47,7 +47,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
             "tokens": True,
         },
     )
-    booking_access: None | BookingAccessEnumeration = field(
+    booking_access: BookingAccessEnumeration | None = field(
         default=None,
         metadata={
             "name": "BookingAccess",
@@ -55,7 +55,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    book_when: None | PurchaseWhenEnumeration = field(
+    book_when: PurchaseWhenEnumeration | None = field(
         default=None,
         metadata={
             "name": "BookWhen",
@@ -72,7 +72,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
             "tokens": True,
         },
     )
-    latest_booking_time: None | XmlTime = field(
+    latest_booking_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "LatestBookingTime",
@@ -80,7 +80,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_booking_period: None | XmlDuration = field(
+    minimum_booking_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumBookingPeriod",
@@ -88,7 +88,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_booking_period: None | XmlDuration = field(
+    maximum_booking_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumBookingPeriod",
@@ -96,7 +96,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_url: None | str = field(
+    booking_url: str | None = field(
         default=None,
         metadata={
             "name": "BookingUrl",
@@ -104,7 +104,7 @@ class FlexibleLineDerivedViewStructure(LineDerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_note: None | MultilingualString = field(
+    booking_note: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "BookingNote",

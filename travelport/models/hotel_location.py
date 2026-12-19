@@ -24,7 +24,7 @@ class HotelLocation:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",

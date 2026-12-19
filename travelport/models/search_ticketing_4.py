@@ -49,7 +49,7 @@ class SearchTicketing4:
             "type": "Attribute",
         },
     )
-    ticket_date: None | XmlDate = field(
+    ticket_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TicketDate",

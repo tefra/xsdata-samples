@@ -15,7 +15,7 @@ class AlternativeNameVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "AlternativeName_VersionedChildStructure"
 
-    named_object_ref: None | VersionOfObjectRefStructure = field(
+    named_object_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "NamedObjectRef",
@@ -23,7 +23,7 @@ class AlternativeNameVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lang: None | str = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "name": "Lang",
@@ -31,7 +31,7 @@ class AlternativeNameVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_type: None | NameTypeEnumeration = field(
+    name_type: NameTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "NameType",
@@ -40,7 +40,7 @@ class AlternativeNameVersionedChildStructure(VersionedChildStructure):
             "empty_value": "alias",
         },
     )
-    type_of_name: None | str = field(
+    type_of_name: str | None = field(
         default=None,
         metadata={
             "name": "TypeOfName",
@@ -55,7 +55,7 @@ class AlternativeNameVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -63,7 +63,7 @@ class AlternativeNameVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    abbreviation: None | MultilingualString = field(
+    abbreviation: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Abbreviation",
@@ -71,7 +71,7 @@ class AlternativeNameVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    qualifier_name: None | MultilingualString = field(
+    qualifier_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "QualifierName",
@@ -79,7 +79,7 @@ class AlternativeNameVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

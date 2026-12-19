@@ -13,7 +13,7 @@ class TypeOfMediumAccessDeviceValueStructure(TypeOfValueVersionStructure):
     class Meta:
         name = "TypeOfMediumAccessDevice_ValueStructure"
 
-    type_of_machine_readability_ref: None | TypeOfMachineReadabilityRef = (
+    type_of_machine_readability_ref: TypeOfMachineReadabilityRef | None = (
         field(
             default=None,
             metadata={

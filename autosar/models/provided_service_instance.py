@@ -151,7 +151,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ProvidedServiceInstance.ShortNameFragments = (
+    short_name_fragments: ProvidedServiceInstance.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -161,7 +161,7 @@ class ProvidedServiceInstance:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -169,7 +169,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -177,7 +177,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -185,7 +185,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -193,7 +193,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -201,7 +201,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ProvidedServiceInstance.Annotations = field(
+    annotations: ProvidedServiceInstance.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -209,7 +209,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    capability_records: None | ProvidedServiceInstance.CapabilityRecords = (
+    capability_records: ProvidedServiceInstance.CapabilityRecords | None = (
         field(
             default=None,
             metadata={
@@ -219,7 +219,7 @@ class ProvidedServiceInstance:
             },
         )
     )
-    major_version: None | PositiveInteger = field(
+    major_version: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAJOR-VERSION",
@@ -228,7 +228,7 @@ class ProvidedServiceInstance:
         },
     )
     method_activation_routing_groups: (
-        None | ProvidedServiceInstance.MethodActivationRoutingGroups
+        ProvidedServiceInstance.MethodActivationRoutingGroups | None
     ) = field(
         default=None,
         metadata={
@@ -237,7 +237,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    routing_group_refs: None | ProvidedServiceInstance.RoutingGroupRefs = (
+    routing_group_refs: ProvidedServiceInstance.RoutingGroupRefs | None = (
         field(
             default=None,
             metadata={
@@ -247,7 +247,7 @@ class ProvidedServiceInstance:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -255,7 +255,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auto_available: None | Boolean = field(
+    auto_available: Boolean | None = field(
         default=None,
         metadata={
             "name": "AUTO-AVAILABLE",
@@ -263,7 +263,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_handlers: None | ProvidedServiceInstance.EventHandlers = field(
+    event_handlers: ProvidedServiceInstance.EventHandlers | None = field(
         default=None,
         metadata={
             "name": "EVENT-HANDLERS",
@@ -271,7 +271,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    instance_identifier: None | PositiveInteger = field(
+    instance_identifier: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "INSTANCE-IDENTIFIER",
@@ -279,7 +279,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    load_balancing_priority: None | PositiveInteger = field(
+    load_balancing_priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOAD-BALANCING-PRIORITY",
@@ -287,7 +287,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    load_balancing_weight: None | PositiveInteger = field(
+    load_balancing_weight: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOAD-BALANCING-WEIGHT",
@@ -296,7 +296,7 @@ class ProvidedServiceInstance:
         },
     )
     local_unicast_addresss: (
-        None | ProvidedServiceInstance.LocalUnicastAddresss
+        ProvidedServiceInstance.LocalUnicastAddresss | None
     ) = field(
         default=None,
         metadata={
@@ -305,7 +305,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minor_version: None | PositiveInteger = field(
+    minor_version: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MINOR-VERSION",
@@ -313,7 +313,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    priority: None | PositiveInteger = field(
+    priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PRIORITY",
@@ -322,7 +322,7 @@ class ProvidedServiceInstance:
         },
     )
     remote_unicast_addresss: (
-        None | ProvidedServiceInstance.RemoteUnicastAddresss
+        ProvidedServiceInstance.RemoteUnicastAddresss | None
     ) = field(
         default=None,
         metadata={
@@ -331,7 +331,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sd_server_config: None | SdServerConfig = field(
+    sd_server_config: SdServerConfig | None = field(
         default=None,
         metadata={
             "name": "SD-SERVER-CONFIG",
@@ -340,7 +340,7 @@ class ProvidedServiceInstance:
         },
     )
     sd_server_timer_configs: (
-        None | ProvidedServiceInstance.SdServerTimerConfigs
+        ProvidedServiceInstance.SdServerTimerConfigs | None
     ) = field(
         default=None,
         metadata={
@@ -349,7 +349,7 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_identifier: None | PositiveInteger = field(
+    service_identifier: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SERVICE-IDENTIFIER",
@@ -357,14 +357,14 @@ class ProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -372,7 +372,7 @@ class ProvidedServiceInstance:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

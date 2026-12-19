@@ -12,7 +12,7 @@ class SearchResultItem:
     class Meta:
         name = "searchResultItem"
 
-    result: None | object = field(
+    result: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -26,7 +26,7 @@ class SearchResultItem:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    score: None | float = field(
+    score: float | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -35,7 +35,7 @@ class DiagnosticTroubleCodeRefConditional:
         name = "DIAGNOSTIC-TROUBLE-CODE-REF-CONDITIONAL"
 
     diagnostic_trouble_code_ref: (
-        None | DiagnosticTroubleCodeRefConditional.DiagnosticTroubleCodeRef
+        DiagnosticTroubleCodeRefConditional.DiagnosticTroubleCodeRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class DiagnosticTroubleCodeRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -52,14 +52,14 @@ class DiagnosticTroubleCodeRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

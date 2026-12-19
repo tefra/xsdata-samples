@@ -17,7 +17,7 @@ class TypeSearchLocation2:
     class Meta:
         name = "typeSearchLocation"
 
-    airport: None | Airport2 = field(
+    airport: Airport2 | None = field(
         default=None,
         metadata={
             "name": "Airport",
@@ -25,7 +25,7 @@ class TypeSearchLocation2:
             "namespace": "http://www.travelport.com/schema/common_v32_0",
         },
     )
-    city: None | City2 = field(
+    city: City2 | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -33,7 +33,7 @@ class TypeSearchLocation2:
             "namespace": "http://www.travelport.com/schema/common_v32_0",
         },
     )
-    city_or_airport: None | CityOrAirport2 = field(
+    city_or_airport: CityOrAirport2 | None = field(
         default=None,
         metadata={
             "name": "CityOrAirport",
@@ -41,7 +41,7 @@ class TypeSearchLocation2:
             "namespace": "http://www.travelport.com/schema/common_v32_0",
         },
     )
-    coordinate_location: None | CoordinateLocation2 = field(
+    coordinate_location: CoordinateLocation2 | None = field(
         default=None,
         metadata={
             "name": "CoordinateLocation",
@@ -49,7 +49,7 @@ class TypeSearchLocation2:
             "namespace": "http://www.travelport.com/schema/common_v32_0",
         },
     )
-    rail_location: None | RailLocation2 = field(
+    rail_location: RailLocation2 | None = field(
         default=None,
         metadata={
             "name": "RailLocation",
@@ -57,7 +57,7 @@ class TypeSearchLocation2:
             "namespace": "http://www.travelport.com/schema/common_v32_0",
         },
     )
-    distance: None | Distance2 = field(
+    distance: Distance2 | None = field(
         default=None,
         metadata={
             "name": "Distance",

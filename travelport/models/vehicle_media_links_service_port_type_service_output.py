@@ -23,7 +23,7 @@ class VehicleMediaLinksServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        vehicle_media_links_rsp: None | VehicleMediaLinksRsp = field(
+        vehicle_media_links_rsp: VehicleMediaLinksRsp | None = field(
             default=None,
             metadata={
                 "name": "VehicleMediaLinksRsp",
@@ -32,7 +32,7 @@ class VehicleMediaLinksServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | VehicleMediaLinksServicePortTypeServiceOutput.Body.Fault
+            VehicleMediaLinksServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class VehicleMediaLinksServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class VehicleMediaLinksServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | VehicleMediaLinksServicePortTypeServiceOutput.Body.Fault.Detail
+                VehicleMediaLinksServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class VehicleMediaLinksServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

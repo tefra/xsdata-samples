@@ -23,7 +23,7 @@ class Mcoremark6:
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
     value: str = field()
-    additional_rmk: None | bool = field(
+    additional_rmk: bool | None = field(
         default=None,
         metadata={
             "name": "AdditionalRmk",

@@ -20,7 +20,7 @@ class TypeEmailAddress:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         }
     )
-    simple_name: None | SimpleName1 = field(
+    simple_name: SimpleName1 | None = field(
         default=None,
         metadata={
             "name": "SimpleName",

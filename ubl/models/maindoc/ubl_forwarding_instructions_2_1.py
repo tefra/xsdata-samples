@@ -40,7 +40,7 @@ __NAMESPACE__ = (
 
 @dataclass(frozen=True, kw_only=True)
 class ForwardingInstructionsType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -48,7 +48,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -56,7 +56,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -64,7 +64,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -72,7 +72,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -87,7 +87,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    carrier_assigned_id: None | CarrierAssignedId = field(
+    carrier_assigned_id: CarrierAssignedId | None = field(
         default=None,
         metadata={
             "name": "CarrierAssignedID",
@@ -95,7 +95,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -103,7 +103,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -111,7 +111,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -119,7 +119,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -143,7 +143,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_status_code: None | DocumentStatusCode = field(
+    document_status_code: DocumentStatusCode | None = field(
         default=None,
         metadata={
             "name": "DocumentStatusCode",
@@ -151,7 +151,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    shipping_order_id: None | ShippingOrderId = field(
+    shipping_order_id: ShippingOrderId | None = field(
         default=None,
         metadata={
             "name": "ShippingOrderID",
@@ -159,7 +159,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    to_order_indicator: None | ToOrderIndicator = field(
+    to_order_indicator: ToOrderIndicator | None = field(
         default=None,
         metadata={
             "name": "ToOrderIndicator",
@@ -167,7 +167,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    ad_valorem_indicator: None | AdValoremIndicator = field(
+    ad_valorem_indicator: AdValoremIndicator | None = field(
         default=None,
         metadata={
             "name": "AdValoremIndicator",
@@ -175,7 +175,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    declared_carriage_value_amount: None | DeclaredCarriageValueAmount = field(
+    declared_carriage_value_amount: DeclaredCarriageValueAmount | None = field(
         default=None,
         metadata={
             "name": "DeclaredCarriageValueAmount",
@@ -191,7 +191,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consignor_party: None | ConsignorParty = field(
+    consignor_party: ConsignorParty | None = field(
         default=None,
         metadata={
             "name": "ConsignorParty",
@@ -199,7 +199,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    carrier_party: None | CarrierParty = field(
+    carrier_party: CarrierParty | None = field(
         default=None,
         metadata={
             "name": "CarrierParty",
@@ -207,7 +207,7 @@ class ForwardingInstructionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    freight_forwarder_party: None | FreightForwarderParty = field(
+    freight_forwarder_party: FreightForwarderParty | None = field(
         default=None,
         metadata={
             "name": "FreightForwarderParty",

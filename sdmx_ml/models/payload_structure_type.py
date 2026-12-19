@@ -51,10 +51,10 @@ class PayloadStructureType:
     """
 
     provision_agreement_or_structure_usage_or_structure: (
-        None
-        | PayloadStructureType.ProvisionAgreement
+        PayloadStructureType.ProvisionAgreement
         | PayloadStructureType.StructureUsage
         | PayloadStructureType.Structure
+        | None
     ) = field(
         default=None,
         metadata={
@@ -86,20 +86,20 @@ class PayloadStructureType:
             "type": "Attribute",
         }
     )
-    schema_url: None | str = field(
+    schema_url: str | None = field(
         default=None,
         metadata={
             "name": "schemaURL",
             "type": "Attribute",
         },
     )
-    namespace: None | str = field(
+    namespace: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    dimension_at_observation: None | str | ObsDimensionsCodeType = field(
+    dimension_at_observation: str | ObsDimensionsCodeType | None = field(
         default=None,
         metadata={
             "name": "dimensionAtObservation",
@@ -107,21 +107,21 @@ class PayloadStructureType:
             "pattern": r"[A-Za-z][A-Za-z0-9_\-]*",
         },
     )
-    explicit_measures: None | bool = field(
+    explicit_measures: bool | None = field(
         default=None,
         metadata={
             "name": "explicitMeasures",
             "type": "Attribute",
         },
     )
-    service_url: None | str = field(
+    service_url: str | None = field(
         default=None,
         metadata={
             "name": "serviceURL",
             "type": "Attribute",
         },
     )
-    structure_url: None | str = field(
+    structure_url: str | None = field(
         default=None,
         metadata={
             "name": "structureURL",

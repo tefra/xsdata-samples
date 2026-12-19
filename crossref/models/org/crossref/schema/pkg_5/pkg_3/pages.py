@@ -28,13 +28,13 @@ class Pages:
             "type": "Element",
         }
     )
-    last_page: None | LastPage = field(
+    last_page: LastPage | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    other_pages: None | OtherPages = field(
+    other_pages: OtherPages | None = field(
         default=None,
         metadata={
             "type": "Element",

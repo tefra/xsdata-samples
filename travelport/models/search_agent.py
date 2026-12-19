@@ -34,21 +34,21 @@ class SearchAgent:
             "max_occurs": 999,
         },
     )
-    created_by_agent: None | str = field(
+    created_by_agent: str | None = field(
         default=None,
         metadata={
             "name": "CreatedByAgent",
             "type": "Attribute",
         },
     )
-    modified_by_agent: None | str = field(
+    modified_by_agent: str | None = field(
         default=None,
         metadata={
             "name": "ModifiedByAgent",
             "type": "Attribute",
         },
     )
-    ticketed_by_agent: None | str = field(
+    ticketed_by_agent: str | None = field(
         default=None,
         metadata={
             "name": "TicketedByAgent",

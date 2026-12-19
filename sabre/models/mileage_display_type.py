@@ -20,7 +20,7 @@ class MileageDisplayType:
             "type": "Attribute",
         }
     )
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -28,7 +28,7 @@ class MileageDisplayType:
             "pattern": r"[a-zA-Z]{3}",
         },
     )
-    surcharge: None | int = field(
+    surcharge: int | None = field(
         default=None,
         metadata={
             "name": "Surcharge",

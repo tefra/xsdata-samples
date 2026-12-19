@@ -34,7 +34,7 @@ class TimePeriodByHour(TimePeriodOfDay):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    time_period_by_hour_extension: None | ExtensionType = field(
+    time_period_by_hour_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "timePeriodByHourExtension",

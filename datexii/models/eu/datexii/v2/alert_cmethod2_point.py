@@ -34,7 +34,7 @@ class AlertCMethod2Point(AlertCPoint):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    alert_cmethod2_point_extension: None | ExtensionType = field(
+    alert_cmethod2_point_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "alertCMethod2PointExtension",

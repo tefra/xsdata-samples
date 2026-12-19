@@ -206,7 +206,7 @@ class Pobox:
     class Meta:
         name = "POBox"
 
-    pobox_postal_code: None | str = field(
+    pobox_postal_code: str | None = field(
         default=None,
         metadata={
             "name": "POBoxPostalCode",
@@ -322,7 +322,7 @@ class UserId:
     class Meta:
         name = "UserID"
 
-    user_short_id: None | str = field(
+    user_short_id: str | None = field(
         default=None,
         metadata={
             "name": "UserShortID",
@@ -388,7 +388,7 @@ class AcademicTitle:
             "type": "Element",
         }
     )
-    academic_title_coded_other: None | AcademicTitleCodedOther = field(
+    academic_title_coded_other: AcademicTitleCodedOther | None = field(
         default=None,
         metadata={
             "name": "AcademicTitleCodedOther",
@@ -405,28 +405,28 @@ class Agency:
             "type": "Element",
         }
     )
-    agency_coded_other: None | AgencyCodedOther = field(
+    agency_coded_other: AgencyCodedOther | None = field(
         default=None,
         metadata={
             "name": "AgencyCodedOther",
             "type": "Element",
         },
     )
-    agency_description: None | AgencyDescription = field(
+    agency_description: AgencyDescription | None = field(
         default=None,
         metadata={
             "name": "AgencyDescription",
             "type": "Element",
         },
     )
-    code_list_identifier_coded: None | CodeListIdentifierCoded = field(
+    code_list_identifier_coded: CodeListIdentifierCoded | None = field(
         default=None,
         metadata={
             "name": "CodeListIdentifierCoded",
             "type": "Element",
         },
     )
-    code_list_identifier_coded_other: None | CodeListIdentifierCodedOther = (
+    code_list_identifier_coded_other: CodeListIdentifierCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -445,7 +445,7 @@ class CertificatePurpose:
             "type": "Element",
         }
     )
-    certificate_purpose_coded_other: None | CertificatePurposeCodedOther = (
+    certificate_purpose_coded_other: CertificatePurposeCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -464,7 +464,7 @@ class ContactRelationType:
             "type": "Element",
         }
     )
-    contact_relation_type_coded_other: None | ContactRelationTypeCodedOther = (
+    contact_relation_type_coded_other: ContactRelationTypeCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -483,7 +483,7 @@ class Country:
             "type": "Element",
         }
     )
-    country_coded_other: None | CountryCodedOther = field(
+    country_coded_other: CountryCodedOther | None = field(
         default=None,
         metadata={
             "name": "CountryCodedOther",
@@ -500,7 +500,7 @@ class DateFormat:
             "type": "Element",
         }
     )
-    date_format_coded_other: None | DateFormatCodedOther = field(
+    date_format_coded_other: DateFormatCodedOther | None = field(
         default=None,
         metadata={
             "name": "DateFormatCodedOther",
@@ -511,7 +511,7 @@ class DateFormat:
 
 @dataclass(kw_only=True)
 class Language:
-    language_dependent: None | str = field(
+    language_dependent: str | None = field(
         default=None,
         metadata={
             "name": "LanguageDependent",
@@ -524,21 +524,21 @@ class Language:
             "type": "Element",
         }
     )
-    language_coded_other: None | LanguageCodedOther = field(
+    language_coded_other: LanguageCodedOther | None = field(
         default=None,
         metadata={
             "name": "LanguageCodedOther",
             "type": "Element",
         },
     )
-    locale_coded: None | LocaleCoded = field(
+    locale_coded: LocaleCoded | None = field(
         default=None,
         metadata={
             "name": "LocaleCoded",
             "type": "Element",
         },
     )
-    locale_coded_other: None | LocaleCodedOther = field(
+    locale_coded_other: LocaleCodedOther | None = field(
         default=None,
         metadata={
             "name": "LocaleCodedOther",
@@ -571,7 +571,7 @@ class Region:
             "type": "Element",
         }
     )
-    region_coded_other: None | RegionCodedOther = field(
+    region_coded_other: RegionCodedOther | None = field(
         default=None,
         metadata={
             "name": "RegionCodedOther",
@@ -588,7 +588,7 @@ class Timezone:
             "type": "Element",
         }
     )
-    timezone_coded_other: None | TimezoneCodedOther = field(
+    timezone_coded_other: TimezoneCodedOther | None = field(
         default=None,
         metadata={
             "name": "TimezoneCodedOther",
@@ -605,7 +605,7 @@ class Title:
             "type": "Element",
         }
     )
-    title_coded_other: None | TitleCodedOther = field(
+    title_coded_other: TitleCodedOther | None = field(
         default=None,
         metadata={
             "name": "TitleCodedOther",
@@ -623,7 +623,7 @@ class TradingPartnerUserPurpose:
         }
     )
     trading_partner_user_purpose_coded_other: (
-        None | TradingPartnerUserPurposeCodedOther
+        TradingPartnerUserPurposeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -635,7 +635,7 @@ class TradingPartnerUserPurpose:
 
 @dataclass(kw_only=True)
 class UserRole:
-    user_role_authority: None | UserRoleAuthority = field(
+    user_role_authority: UserRoleAuthority | None = field(
         default=None,
         metadata={
             "name": "UserRoleAuthority",
@@ -648,7 +648,7 @@ class UserRole:
             "type": "Element",
         }
     )
-    user_role_id: None | UserRoleId = field(
+    user_role_id: UserRoleId | None = field(
         default=None,
         metadata={
             "name": "UserRoleID",
@@ -665,7 +665,7 @@ class UserStatus:
             "type": "Element",
         }
     )
-    user_status_coded_other: None | UserStatusCodedOther = field(
+    user_status_coded_other: UserStatusCodedOther | None = field(
         default=None,
         metadata={
             "name": "UserStatusCodedOther",
@@ -714,7 +714,7 @@ class X509CertificateInfo:
 
 @dataclass(kw_only=True)
 class CommunicationDetail:
-    communication_detail_description: None | CommunicationDetailDescription = (
+    communication_detail_description: CommunicationDetailDescription | None = (
         field(
             default=None,
             metadata={
@@ -735,7 +735,7 @@ class CommunicationDetail:
             "type": "Element",
         }
     )
-    default_communication: None | DefaultCommunication = field(
+    default_communication: DefaultCommunication | None = field(
         default=None,
         metadata={
             "name": "DefaultCommunication",
@@ -830,14 +830,14 @@ class PrimaryId:
             "type": "Element",
         }
     )
-    short_id: None | ShortId = field(
+    short_id: ShortId | None = field(
         default=None,
         metadata={
             "name": "ShortID",
             "type": "Element",
         },
     )
-    primary_idurn: None | PrimaryIdurn = field(
+    primary_idurn: PrimaryIdurn | None = field(
         default=None,
         metadata={
             "name": "PrimaryIDURN",
@@ -848,14 +848,14 @@ class PrimaryId:
 
 @dataclass(kw_only=True)
 class UserAdministration:
-    validity_dates: None | ValidityDates = field(
+    validity_dates: ValidityDates | None = field(
         default=None,
         metadata={
             "name": "ValidityDates",
             "type": "Element",
         },
     )
-    user_status: None | UserStatus = field(
+    user_status: UserStatus | None = field(
         default=None,
         metadata={
             "name": "UserStatus",
@@ -898,14 +898,14 @@ class X509Certificate:
             "type": "Element",
         },
     )
-    x509_cert: None | X509Cert = field(
+    x509_cert: X509Cert | None = field(
         default=None,
         metadata={
             "name": "X509Cert",
             "type": "Element",
         },
     )
-    x509_certificate_info: None | X509CertificateInfo = field(
+    x509_certificate_info: X509CertificateInfo | None = field(
         default=None,
         metadata={
             "name": "X509CertificateInfo",
@@ -942,119 +942,119 @@ class ListOfX509Certificate:
 
 @dataclass(kw_only=True)
 class PersonAddress:
-    organization_address_id: None | OrganizationAddressId = field(
+    organization_address_id: OrganizationAddressId | None = field(
         default=None,
         metadata={
             "name": "OrganizationAddressID",
             "type": "Element",
         },
     )
-    pobox: None | Pobox = field(
+    pobox: Pobox | None = field(
         default=None,
         metadata={
             "name": "POBox",
             "type": "Element",
         },
     )
-    street: None | Street = field(
+    street: Street | None = field(
         default=None,
         metadata={
             "name": "Street",
             "type": "Element",
         },
     )
-    house_number: None | HouseNumber = field(
+    house_number: HouseNumber | None = field(
         default=None,
         metadata={
             "name": "HouseNumber",
             "type": "Element",
         },
     )
-    street_supplement1: None | StreetSupplement1 = field(
+    street_supplement1: StreetSupplement1 | None = field(
         default=None,
         metadata={
             "name": "StreetSupplement1",
             "type": "Element",
         },
     )
-    street_supplement2: None | StreetSupplement2 = field(
+    street_supplement2: StreetSupplement2 | None = field(
         default=None,
         metadata={
             "name": "StreetSupplement2",
             "type": "Element",
         },
     )
-    postal_code: None | PostalCode = field(
+    postal_code: PostalCode | None = field(
         default=None,
         metadata={
             "name": "PostalCode",
             "type": "Element",
         },
     )
-    city: None | City = field(
+    city: City | None = field(
         default=None,
         metadata={
             "name": "City",
             "type": "Element",
         },
     )
-    county: None | County = field(
+    county: County | None = field(
         default=None,
         metadata={
             "name": "County",
             "type": "Element",
         },
     )
-    region: None | Region = field(
+    region: Region | None = field(
         default=None,
         metadata={
             "name": "Region",
             "type": "Element",
         },
     )
-    district: None | District = field(
+    district: District | None = field(
         default=None,
         metadata={
             "name": "District",
             "type": "Element",
         },
     )
-    country: None | Country = field(
+    country: Country | None = field(
         default=None,
         metadata={
             "name": "Country",
             "type": "Element",
         },
     )
-    building: None | Building = field(
+    building: Building | None = field(
         default=None,
         metadata={
             "name": "Building",
             "type": "Element",
         },
     )
-    floor: None | Floor = field(
+    floor: Floor | None = field(
         default=None,
         metadata={
             "name": "Floor",
             "type": "Element",
         },
     )
-    room_number: None | RoomNumber = field(
+    room_number: RoomNumber | None = field(
         default=None,
         metadata={
             "name": "RoomNumber",
             "type": "Element",
         },
     )
-    inhouse_mail: None | InhouseMail = field(
+    inhouse_mail: InhouseMail | None = field(
         default=None,
         metadata={
             "name": "InhouseMail",
             "type": "Element",
         },
     )
-    department: None | Department = field(
+    department: Department | None = field(
         default=None,
         metadata={
             "name": "Department",
@@ -1071,14 +1071,14 @@ class PersonAddress:
 
 @dataclass(kw_only=True)
 class Identifications:
-    primary_id: None | PrimaryId = field(
+    primary_id: PrimaryId | None = field(
         default=None,
         metadata={
             "name": "PrimaryID",
             "type": "Element",
         },
     )
-    list_of_trading_partner_id: None | ListOfTradingPartnerId = field(
+    list_of_trading_partner_id: ListOfTradingPartnerId | None = field(
         default=None,
         metadata={
             "name": "ListOfTradingPartnerID",
@@ -1089,14 +1089,14 @@ class Identifications:
 
 @dataclass(kw_only=True)
 class PersonProfile:
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "name": "Title",
             "type": "Element",
         },
     )
-    academic_title: None | AcademicTitle = field(
+    academic_title: AcademicTitle | None = field(
         default=None,
         metadata={
             "name": "AcademicTitle",
@@ -1109,63 +1109,63 @@ class PersonProfile:
             "type": "Element",
         }
     )
-    first_name: None | FirstName = field(
+    first_name: FirstName | None = field(
         default=None,
         metadata={
             "name": "FirstName",
             "type": "Element",
         },
     )
-    middle_name: None | MiddleName = field(
+    middle_name: MiddleName | None = field(
         default=None,
         metadata={
             "name": "MiddleName",
             "type": "Element",
         },
     )
-    full_name: None | FullName = field(
+    full_name: FullName | None = field(
         default=None,
         metadata={
             "name": "FullName",
             "type": "Element",
         },
     )
-    correspondence_language: None | CorrespondenceLanguage = field(
+    correspondence_language: CorrespondenceLanguage | None = field(
         default=None,
         metadata={
             "name": "CorrespondenceLanguage",
             "type": "Element",
         },
     )
-    number_format: None | NumberFormat = field(
+    number_format: NumberFormat | None = field(
         default=None,
         metadata={
             "name": "NumberFormat",
             "type": "Element",
         },
     )
-    date_format: None | DateFormat = field(
+    date_format: DateFormat | None = field(
         default=None,
         metadata={
             "name": "DateFormat",
             "type": "Element",
         },
     )
-    time_format: None | TimeFormat = field(
+    time_format: TimeFormat | None = field(
         default=None,
         metadata={
             "name": "TimeFormat",
             "type": "Element",
         },
     )
-    person_timezone: None | PersonTimezone = field(
+    person_timezone: PersonTimezone | None = field(
         default=None,
         metadata={
             "name": "PersonTimezone",
             "type": "Element",
         },
     )
-    list_of_x509_certificate: None | ListOfX509Certificate = field(
+    list_of_x509_certificate: ListOfX509Certificate | None = field(
         default=None,
         metadata={
             "name": "ListOfX509Certificate",
@@ -1178,7 +1178,7 @@ class PersonProfile:
             "type": "Element",
         }
     )
-    general_notes: None | GeneralNotes = field(
+    general_notes: GeneralNotes | None = field(
         default=None,
         metadata={
             "name": "GeneralNotes",
@@ -1217,21 +1217,21 @@ class TradingPartnerUser:
             "type": "Element",
         }
     )
-    list_of_user_role: None | ListOfUserRole = field(
+    list_of_user_role: ListOfUserRole | None = field(
         default=None,
         metadata={
             "name": "ListOfUserRole",
             "type": "Element",
         },
     )
-    user_administration: None | UserAdministration = field(
+    user_administration: UserAdministration | None = field(
         default=None,
         metadata={
             "name": "UserAdministration",
             "type": "Element",
         },
     )
-    list_of_contact_relation_type: None | ListOfContactRelationType = field(
+    list_of_contact_relation_type: ListOfContactRelationType | None = field(
         default=None,
         metadata={
             "name": "ListOfContactRelationType",

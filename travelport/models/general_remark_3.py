@@ -67,14 +67,14 @@ class GeneralRemark3:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
@@ -82,7 +82,7 @@ class GeneralRemark3:
             "max_length": 10,
         },
     )
-    type_in_gds: None | str = field(
+    type_in_gds: str | None = field(
         default=None,
         metadata={
             "name": "TypeInGds",
@@ -90,21 +90,21 @@ class GeneralRemark3:
             "max_length": 30,
         },
     )
-    supplier_type: None | TypeProduct3 = field(
+    supplier_type: TypeProduct3 | None = field(
         default=None,
         metadata={
             "name": "SupplierType",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -113,7 +113,7 @@ class GeneralRemark3:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -122,14 +122,14 @@ class GeneralRemark3:
             "max_length": 5,
         },
     )
-    direction: None | TypeDirection3 = field(
+    direction: TypeDirection3 | None = field(
         default=None,
         metadata={
             "name": "Direction",
             "type": "Attribute",
         },
     )
-    create_date: None | XmlDateTime = field(
+    create_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "CreateDate",
@@ -143,14 +143,14 @@ class GeneralRemark3:
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus4 = field(
+    el_stat: TypeElementStatus4 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

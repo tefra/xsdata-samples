@@ -99,7 +99,7 @@ class SecurityEventThresholdFilter:
         }
     )
     short_name_fragments: (
-        None | SecurityEventThresholdFilter.ShortNameFragments
+        SecurityEventThresholdFilter.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -108,7 +108,7 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -116,7 +116,7 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -124,7 +124,7 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -132,7 +132,7 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -140,7 +140,7 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -148,7 +148,7 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SecurityEventThresholdFilter.Annotations = field(
+    annotations: SecurityEventThresholdFilter.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -156,7 +156,7 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    interval_length: None | TimeValue = field(
+    interval_length: TimeValue | None = field(
         default=None,
         metadata={
             "name": "INTERVAL-LENGTH",
@@ -164,7 +164,7 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    threshold_number: None | PositiveInteger = field(
+    threshold_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "THRESHOLD-NUMBER",
@@ -172,14 +172,14 @@ class SecurityEventThresholdFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -187,7 +187,7 @@ class SecurityEventThresholdFilter:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

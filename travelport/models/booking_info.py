@@ -37,14 +37,14 @@ class BookingInfo:
             "type": "Attribute",
         }
     )
-    booking_count: None | str = field(
+    booking_count: str | None = field(
         default=None,
         metadata={
             "name": "BookingCount",
             "type": "Attribute",
         },
     )
-    cabin_class: None | str = field(
+    cabin_class: str | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
@@ -57,35 +57,35 @@ class BookingInfo:
             "type": "Attribute",
         }
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",
             "type": "Attribute",
         },
     )
-    coupon_ref: None | str = field(
+    coupon_ref: str | None = field(
         default=None,
         metadata={
             "name": "CouponRef",
             "type": "Attribute",
         },
     )
-    air_itinerary_solution_ref: None | str = field(
+    air_itinerary_solution_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirItinerarySolutionRef",
             "type": "Attribute",
         },
     )
-    host_token_ref: None | str = field(
+    host_token_ref: str | None = field(
         default=None,
         metadata={
             "name": "HostTokenRef",
             "type": "Attribute",
         },
     )
-    tax_info_ref: None | str = field(
+    tax_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "TaxInfoRef",

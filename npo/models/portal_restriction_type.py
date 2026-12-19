@@ -13,20 +13,20 @@ class PortalRestrictionType:
         name = "portalRestrictionType"
 
     value: str = field()
-    portal_id: None | str = field(
+    portal_id: str | None = field(
         default=None,
         metadata={
             "name": "portalId",
             "type": "Attribute",
         },
     )
-    start: None | XmlDateTime = field(
+    start: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    stop: None | XmlDateTime = field(
+    stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -27,7 +27,7 @@ class TemplateInfoUpdate:
             "type": "Attribute",
         }
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "name": "Description",

@@ -79,7 +79,7 @@ class PrpaMt201301Uv02AdministrativeObservation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -108,7 +108,7 @@ class PrpaMt201301Uv02AdministrativeObservation:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -130,7 +130,7 @@ class PrpaMt201301Uv02AdministrativeObservation:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -166,7 +166,7 @@ class PrpaMt201301Uv02CareGiver:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -189,7 +189,7 @@ class PrpaMt201301Uv02CareGiver:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -210,7 +210,7 @@ class PrpaMt201301Uv02CareGiver:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -218,7 +218,7 @@ class PrpaMt201301Uv02CareGiver:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -226,7 +226,7 @@ class PrpaMt201301Uv02CareGiver:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    care_giver_person: None | CoctMt030207UvPerson = field(
+    care_giver_person: CoctMt030207UvPerson | None = field(
         metadata={
             "name": "careGiverPerson",
             "type": "Element",
@@ -234,7 +234,7 @@ class PrpaMt201301Uv02CareGiver:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -281,7 +281,7 @@ class PrpaMt201301Uv02ContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -304,7 +304,7 @@ class PrpaMt201301Uv02ContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -326,7 +326,7 @@ class PrpaMt201301Uv02ContactParty:
             "min_occurs": 1,
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -334,7 +334,7 @@ class PrpaMt201301Uv02ContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -342,7 +342,7 @@ class PrpaMt201301Uv02ContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    contact_person: None | CoctMt030207UvPerson = field(
+    contact_person: CoctMt030207UvPerson | None = field(
         default=None,
         metadata={
             "name": "contactPerson",
@@ -351,7 +351,7 @@ class PrpaMt201301Uv02ContactParty:
             "nillable": True,
         },
     )
-    contact_organization: None | CoctMt150007UvOrganization = field(
+    contact_organization: CoctMt150007UvOrganization | None = field(
         default=None,
         metadata={
             "name": "contactOrganization",
@@ -360,7 +360,7 @@ class PrpaMt201301Uv02ContactParty:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -373,7 +373,7 @@ class PrpaMt201301Uv02ContactParty:
             "type": "Attribute",
         }
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -396,7 +396,7 @@ class PrpaMt201301Uv02CoveredParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -412,7 +412,7 @@ class PrpaMt201301Uv02CoveredParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    sequence_number: None | Int = field(
+    sequence_number: Int | None = field(
         default=None,
         metadata={
             "name": "sequenceNumber",
@@ -420,14 +420,14 @@ class PrpaMt201301Uv02CoveredParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    coverage_record: None | CoctMt510000Uv06CoverageRecord = field(
+    coverage_record: CoctMt510000Uv06CoverageRecord | None = field(
         metadata={
             "name": "coverageRecord",
             "type": "Element",
@@ -435,7 +435,7 @@ class PrpaMt201301Uv02CoveredParty:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -466,7 +466,7 @@ class PrpaMt201301Uv02Employee:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -503,7 +503,7 @@ class PrpaMt201301Uv02Employee:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -511,7 +511,7 @@ class PrpaMt201301Uv02Employee:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -519,7 +519,7 @@ class PrpaMt201301Uv02Employee:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    job_title_name: None | Sc = field(
+    job_title_name: Sc | None = field(
         default=None,
         metadata={
             "name": "jobTitleName",
@@ -527,7 +527,7 @@ class PrpaMt201301Uv02Employee:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    job_class_code: None | Ce = field(
+    job_class_code: Ce | None = field(
         default=None,
         metadata={
             "name": "jobClassCode",
@@ -535,7 +535,7 @@ class PrpaMt201301Uv02Employee:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    occupation_code: None | Ce = field(
+    occupation_code: Ce | None = field(
         default=None,
         metadata={
             "name": "occupationCode",
@@ -543,7 +543,7 @@ class PrpaMt201301Uv02Employee:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    employer_organization: None | CoctMt150007UvOrganization = field(
+    employer_organization: CoctMt150007UvOrganization | None = field(
         metadata={
             "name": "employerOrganization",
             "type": "Element",
@@ -551,7 +551,7 @@ class PrpaMt201301Uv02Employee:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -564,7 +564,7 @@ class PrpaMt201301Uv02Employee:
             "type": "Attribute",
         }
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -587,7 +587,7 @@ class PrpaMt201301Uv02Group:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -610,7 +610,7 @@ class PrpaMt201301Uv02Group:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -624,14 +624,14 @@ class PrpaMt201301Uv02Group:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -639,7 +639,7 @@ class PrpaMt201301Uv02Group:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    existence_time: None | IvlTsExplicit = field(
+    existence_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "existenceTime",
@@ -654,14 +654,14 @@ class PrpaMt201301Uv02Group:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    addr: None | AdExplicit = field(
+    addr: AdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -697,7 +697,7 @@ class PrpaMt201301Uv02Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -734,7 +734,7 @@ class PrpaMt201301Uv02Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -742,7 +742,7 @@ class PrpaMt201301Uv02Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -750,7 +750,7 @@ class PrpaMt201301Uv02Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    certificate_text: None | EdExplicit = field(
+    certificate_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "certificateText",
@@ -758,7 +758,7 @@ class PrpaMt201301Uv02Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    guardian_person: None | CoctMt030207UvPerson = field(
+    guardian_person: CoctMt030207UvPerson | None = field(
         default=None,
         metadata={
             "name": "guardianPerson",
@@ -767,7 +767,7 @@ class PrpaMt201301Uv02Guardian:
             "nillable": True,
         },
     )
-    guardian_organization: None | CoctMt150007UvOrganization = field(
+    guardian_organization: CoctMt150007UvOrganization | None = field(
         default=None,
         metadata={
             "name": "guardianOrganization",
@@ -776,7 +776,7 @@ class PrpaMt201301Uv02Guardian:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -808,7 +808,7 @@ class PrpaMt201301Uv02Guardian:
             "pattern": r"[^\s]+",
         },
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -831,7 +831,7 @@ class PrpaMt201301Uv02LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -854,7 +854,7 @@ class PrpaMt201301Uv02LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -862,7 +862,7 @@ class PrpaMt201301Uv02LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    proficiency_level_code: None | Ce = field(
+    proficiency_level_code: Ce | None = field(
         default=None,
         metadata={
             "name": "proficiencyLevelCode",
@@ -870,7 +870,7 @@ class PrpaMt201301Uv02LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    preference_ind: None | Bl = field(
+    preference_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "preferenceInd",
@@ -878,7 +878,7 @@ class PrpaMt201301Uv02LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -900,7 +900,7 @@ class PrpaMt201301Uv02Nation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -922,14 +922,14 @@ class PrpaMt201301Uv02Nation:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    name: None | OnExplicit = field(
+    name: OnExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -967,7 +967,7 @@ class PrpaMt201301Uv02OtherIds:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -991,7 +991,7 @@ class PrpaMt201301Uv02OtherIds:
             "min_occurs": 1,
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -999,7 +999,7 @@ class PrpaMt201301Uv02OtherIds:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -1007,7 +1007,7 @@ class PrpaMt201301Uv02OtherIds:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    scoping_organization: None | CoctMt150002Uv01Organization = field(
+    scoping_organization: CoctMt150002Uv01Organization | None = field(
         metadata={
             "name": "scopingOrganization",
             "type": "Element",
@@ -1015,7 +1015,7 @@ class PrpaMt201301Uv02OtherIds:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1051,7 +1051,7 @@ class PrpaMt201301Uv02PersonalRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1094,7 +1094,7 @@ class PrpaMt201301Uv02PersonalRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -1102,7 +1102,7 @@ class PrpaMt201301Uv02PersonalRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -1110,7 +1110,7 @@ class PrpaMt201301Uv02PersonalRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    relationship_holder1: None | CoctMt030007UvPerson = field(
+    relationship_holder1: CoctMt030007UvPerson | None = field(
         default=None,
         metadata={
             "name": "relationshipHolder1",
@@ -1119,7 +1119,7 @@ class PrpaMt201301Uv02PersonalRelationship:
             "nillable": True,
         },
     )
-    relationship_holder2: None | CoctMt030007UvNonPersonLivingSubject = field(
+    relationship_holder2: CoctMt030007UvNonPersonLivingSubject | None = field(
         default=None,
         metadata={
             "name": "relationshipHolder2",
@@ -1128,7 +1128,7 @@ class PrpaMt201301Uv02PersonalRelationship:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1160,7 +1160,7 @@ class PrpaMt201301Uv02PersonalRelationship:
             "pattern": r"[^\s]+",
         },
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -1183,7 +1183,7 @@ class PrpaMt201301Uv02Student:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1220,7 +1220,7 @@ class PrpaMt201301Uv02Student:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -1228,7 +1228,7 @@ class PrpaMt201301Uv02Student:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -1236,7 +1236,7 @@ class PrpaMt201301Uv02Student:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    school_organization: None | CoctMt150007UvOrganization = field(
+    school_organization: CoctMt150007UvOrganization | None = field(
         default=None,
         metadata={
             "name": "schoolOrganization",
@@ -1245,7 +1245,7 @@ class PrpaMt201301Uv02Student:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1292,7 +1292,7 @@ class PrpaMt201301Uv02Subject2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1308,14 +1308,14 @@ class PrpaMt201301Uv02Subject2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    position: None | CoctMt960000Uv05Position = field(
+    position: CoctMt960000Uv05Position | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1343,7 +1343,7 @@ class PrpaMt201301Uv02Subject3:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1366,7 +1366,7 @@ class PrpaMt201301Uv02Subject3:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1394,7 +1394,7 @@ class PrpaMt201301Uv02BirthPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1410,14 +1410,14 @@ class PrpaMt201301Uv02BirthPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    addr: None | Ad = field(
+    addr: Ad | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birthplace: None | CoctMt710007UvPlace = field(
+    birthplace: CoctMt710007UvPlace | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1425,7 +1425,7 @@ class PrpaMt201301Uv02BirthPlace:
             "nillable": True,
         },
     )
-    subject_of: None | PrpaMt201301Uv02Subject2 = field(
+    subject_of: PrpaMt201301Uv02Subject2 | None = field(
         default=None,
         metadata={
             "name": "subjectOf",
@@ -1434,7 +1434,7 @@ class PrpaMt201301Uv02BirthPlace:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1481,7 +1481,7 @@ class PrpaMt201301Uv02Citizen:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1504,7 +1504,7 @@ class PrpaMt201301Uv02Citizen:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -1519,7 +1519,7 @@ class PrpaMt201301Uv02Citizen:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1566,7 +1566,7 @@ class PrpaMt201301Uv02Member:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1589,14 +1589,14 @@ class PrpaMt201301Uv02Member:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -1604,7 +1604,7 @@ class PrpaMt201301Uv02Member:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -1612,14 +1612,14 @@ class PrpaMt201301Uv02Member:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    group: None | PrpaMt201301Uv02Group = field(
+    group: PrpaMt201301Uv02Group | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1667,7 +1667,7 @@ class PrpaMt201301Uv02PatientOfOtherProvider:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1690,7 +1690,7 @@ class PrpaMt201301Uv02PatientOfOtherProvider:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1738,7 +1738,7 @@ class PrpaMt201301Uv02Subject4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1755,7 +1755,7 @@ class PrpaMt201301Uv02Subject4:
         },
     )
     administrative_observation: (
-        None | PrpaMt201301Uv02AdministrativeObservation
+        PrpaMt201301Uv02AdministrativeObservation | None
     ) = field(
         metadata={
             "name": "administrativeObservation",
@@ -1764,7 +1764,7 @@ class PrpaMt201301Uv02Subject4:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1793,7 +1793,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1816,7 +1816,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1830,14 +1830,14 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    existence_time: None | IvlTsExplicit = field(
+    existence_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "existenceTime",
@@ -1868,7 +1868,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    administrative_gender_code: None | Ce = field(
+    administrative_gender_code: Ce | None = field(
         default=None,
         metadata={
             "name": "administrativeGenderCode",
@@ -1876,7 +1876,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birth_time: None | TsExplicit = field(
+    birth_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "birthTime",
@@ -1884,7 +1884,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    deceased_ind: None | Bl = field(
+    deceased_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "deceasedInd",
@@ -1892,7 +1892,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    deceased_time: None | TsExplicit = field(
+    deceased_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "deceasedTime",
@@ -1900,7 +1900,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    multiple_birth_ind: None | Bl = field(
+    multiple_birth_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "multipleBirthInd",
@@ -1908,7 +1908,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    multiple_birth_order_number: None | Int = field(
+    multiple_birth_order_number: Int | None = field(
         default=None,
         metadata={
             "name": "multipleBirthOrderNumber",
@@ -1916,7 +1916,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    organ_donor_ind: None | Bl = field(
+    organ_donor_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "organDonorInd",
@@ -1924,7 +1924,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    strain_text: None | EdExplicit = field(
+    strain_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "strainText",
@@ -1932,7 +1932,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    gender_status_code: None | Ce = field(
+    gender_status_code: Ce | None = field(
         default=None,
         metadata={
             "name": "genderStatusCode",
@@ -1941,7 +1941,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
         },
     )
     as_patient_of_other_provider: list[
-        None | PrpaMt201301Uv02PatientOfOtherProvider
+        PrpaMt201301Uv02PatientOfOtherProvider | None
     ] = field(
         default_factory=list,
         metadata={
@@ -1951,7 +1951,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "nillable": True,
         },
     )
-    as_member: list[None | PrpaMt201301Uv02Member] = field(
+    as_member: list[PrpaMt201301Uv02Member | None] = field(
         default_factory=list,
         metadata={
             "name": "asMember",
@@ -1960,7 +1960,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "nillable": True,
         },
     )
-    as_other_ids: list[None | PrpaMt201301Uv02OtherIds] = field(
+    as_other_ids: list[PrpaMt201301Uv02OtherIds | None] = field(
         default_factory=list,
         metadata={
             "name": "asOtherIDs",
@@ -1969,7 +1969,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "nillable": True,
         },
     )
-    contact_party: list[None | PrpaMt201301Uv02ContactParty] = field(
+    contact_party: list[PrpaMt201301Uv02ContactParty | None] = field(
         default_factory=list,
         metadata={
             "name": "contactParty",
@@ -1978,7 +1978,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "nillable": True,
         },
     )
-    guardian: list[None | PrpaMt201301Uv02Guardian] = field(
+    guardian: list[PrpaMt201301Uv02Guardian | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -1987,7 +1987,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
         },
     )
     personal_relationship: list[
-        None | PrpaMt201301Uv02PersonalRelationship
+        PrpaMt201301Uv02PersonalRelationship | None
     ] = field(
         default_factory=list,
         metadata={
@@ -1997,7 +1997,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "nillable": True,
         },
     )
-    care_giver: list[None | PrpaMt201301Uv02CareGiver] = field(
+    care_giver: list[PrpaMt201301Uv02CareGiver | None] = field(
         default_factory=list,
         metadata={
             "name": "careGiver",
@@ -2006,7 +2006,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "nillable": True,
         },
     )
-    birth_place: None | PrpaMt201301Uv02BirthPlace = field(
+    birth_place: PrpaMt201301Uv02BirthPlace | None = field(
         default=None,
         metadata={
             "name": "birthPlace",
@@ -2015,7 +2015,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "nillable": True,
         },
     )
-    guarantor_role: list[None | CoctMt670000Uv04GuarantorRole] = field(
+    guarantor_role: list[CoctMt670000Uv04GuarantorRole | None] = field(
         default_factory=list,
         metadata={
             "name": "guarantorRole",
@@ -2024,7 +2024,7 @@ class PrpaMt201301Uv02NonPersonLivingSubject:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2060,7 +2060,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2091,7 +2091,7 @@ class PrpaMt201301Uv02Person:
             "min_occurs": 1,
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2105,7 +2105,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    administrative_gender_code: None | Ce = field(
+    administrative_gender_code: Ce | None = field(
         default=None,
         metadata={
             "name": "administrativeGenderCode",
@@ -2113,7 +2113,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birth_time: None | TsExplicit = field(
+    birth_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "birthTime",
@@ -2121,7 +2121,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    deceased_ind: None | Bl = field(
+    deceased_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "deceasedInd",
@@ -2129,7 +2129,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    deceased_time: None | TsExplicit = field(
+    deceased_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "deceasedTime",
@@ -2137,7 +2137,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    multiple_birth_ind: None | Bl = field(
+    multiple_birth_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "multipleBirthInd",
@@ -2145,7 +2145,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    multiple_birth_order_number: None | Int = field(
+    multiple_birth_order_number: Int | None = field(
         default=None,
         metadata={
             "name": "multipleBirthOrderNumber",
@@ -2153,7 +2153,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    organ_donor_ind: None | Bl = field(
+    organ_donor_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "organDonorInd",
@@ -2168,7 +2168,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    marital_status_code: None | Ce = field(
+    marital_status_code: Ce | None = field(
         default=None,
         metadata={
             "name": "maritalStatusCode",
@@ -2176,7 +2176,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    education_level_code: None | Ce = field(
+    education_level_code: Ce | None = field(
         default=None,
         metadata={
             "name": "educationLevelCode",
@@ -2192,7 +2192,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    living_arrangement_code: None | Ce = field(
+    living_arrangement_code: Ce | None = field(
         default=None,
         metadata={
             "name": "livingArrangementCode",
@@ -2200,7 +2200,7 @@ class PrpaMt201301Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    religious_affiliation_code: None | Ce = field(
+    religious_affiliation_code: Ce | None = field(
         default=None,
         metadata={
             "name": "religiousAffiliationCode",
@@ -2225,7 +2225,7 @@ class PrpaMt201301Uv02Person:
         },
     )
     as_patient_of_other_provider: list[
-        None | PrpaMt201301Uv02PatientOfOtherProvider
+        PrpaMt201301Uv02PatientOfOtherProvider | None
     ] = field(
         default_factory=list,
         metadata={
@@ -2235,7 +2235,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    as_employee: list[None | PrpaMt201301Uv02Employee] = field(
+    as_employee: list[PrpaMt201301Uv02Employee | None] = field(
         default_factory=list,
         metadata={
             "name": "asEmployee",
@@ -2244,7 +2244,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    as_citizen: list[None | PrpaMt201301Uv02Citizen] = field(
+    as_citizen: list[PrpaMt201301Uv02Citizen | None] = field(
         default_factory=list,
         metadata={
             "name": "asCitizen",
@@ -2253,7 +2253,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    as_student: list[None | PrpaMt201301Uv02Student] = field(
+    as_student: list[PrpaMt201301Uv02Student | None] = field(
         default_factory=list,
         metadata={
             "name": "asStudent",
@@ -2262,7 +2262,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    as_member: list[None | PrpaMt201301Uv02Member] = field(
+    as_member: list[PrpaMt201301Uv02Member | None] = field(
         default_factory=list,
         metadata={
             "name": "asMember",
@@ -2271,7 +2271,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    as_other_ids: list[None | PrpaMt201301Uv02OtherIds] = field(
+    as_other_ids: list[PrpaMt201301Uv02OtherIds | None] = field(
         default_factory=list,
         metadata={
             "name": "asOtherIDs",
@@ -2280,7 +2280,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    contact_party: list[None | PrpaMt201301Uv02ContactParty] = field(
+    contact_party: list[PrpaMt201301Uv02ContactParty | None] = field(
         default_factory=list,
         metadata={
             "name": "contactParty",
@@ -2289,7 +2289,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    guardian: list[None | PrpaMt201301Uv02Guardian] = field(
+    guardian: list[PrpaMt201301Uv02Guardian | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2298,7 +2298,7 @@ class PrpaMt201301Uv02Person:
         },
     )
     personal_relationship: list[
-        None | PrpaMt201301Uv02PersonalRelationship
+        PrpaMt201301Uv02PersonalRelationship | None
     ] = field(
         default_factory=list,
         metadata={
@@ -2308,7 +2308,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    care_giver: list[None | PrpaMt201301Uv02CareGiver] = field(
+    care_giver: list[PrpaMt201301Uv02CareGiver | None] = field(
         default_factory=list,
         metadata={
             "name": "careGiver",
@@ -2317,7 +2317,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    birth_place: None | PrpaMt201301Uv02BirthPlace = field(
+    birth_place: PrpaMt201301Uv02BirthPlace | None = field(
         default=None,
         metadata={
             "name": "birthPlace",
@@ -2326,7 +2326,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    guarantor_role: list[None | CoctMt670000Uv04GuarantorRole] = field(
+    guarantor_role: list[CoctMt670000Uv04GuarantorRole | None] = field(
         default_factory=list,
         metadata={
             "name": "guarantorRole",
@@ -2336,7 +2336,7 @@ class PrpaMt201301Uv02Person:
         },
     )
     language_communication: list[
-        None | PrpaMt201301Uv02LanguageCommunication
+        PrpaMt201301Uv02LanguageCommunication | None
     ] = field(
         default_factory=list,
         metadata={
@@ -2346,7 +2346,7 @@ class PrpaMt201301Uv02Person:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2384,7 +2384,7 @@ class PrpaMt201301Uv02Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2429,7 +2429,7 @@ class PrpaMt201301Uv02Patient:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -2445,7 +2445,7 @@ class PrpaMt201301Uv02Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    very_important_person_code: None | Ce = field(
+    very_important_person_code: Ce | None = field(
         default=None,
         metadata={
             "name": "veryImportantPersonCode",
@@ -2453,7 +2453,7 @@ class PrpaMt201301Uv02Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient_person: None | PrpaMt201301Uv02Person = field(
+    patient_person: PrpaMt201301Uv02Person | None = field(
         default=None,
         metadata={
             "name": "patientPerson",
@@ -2463,7 +2463,7 @@ class PrpaMt201301Uv02Patient:
         },
     )
     patient_non_person_living_subject: (
-        None | PrpaMt201301Uv02NonPersonLivingSubject
+        PrpaMt201301Uv02NonPersonLivingSubject | None
     ) = field(
         default=None,
         metadata={
@@ -2473,7 +2473,7 @@ class PrpaMt201301Uv02Patient:
             "nillable": True,
         },
     )
-    provider_organization: None | CoctMt150003Uv03Organization = field(
+    provider_organization: CoctMt150003Uv03Organization | None = field(
         metadata={
             "name": "providerOrganization",
             "type": "Element",
@@ -2481,7 +2481,7 @@ class PrpaMt201301Uv02Patient:
             "nillable": True,
         }
     )
-    subject_of: list[None | PrpaMt201301Uv02Subject4] = field(
+    subject_of: list[PrpaMt201301Uv02Subject4 | None] = field(
         default_factory=list,
         metadata={
             "name": "subjectOf",
@@ -2490,7 +2490,7 @@ class PrpaMt201301Uv02Patient:
             "nillable": True,
         },
     )
-    covered_party_of: list[None | PrpaMt201301Uv02CoveredParty] = field(
+    covered_party_of: list[PrpaMt201301Uv02CoveredParty | None] = field(
         default_factory=list,
         metadata={
             "name": "coveredPartyOf",
@@ -2499,7 +2499,7 @@ class PrpaMt201301Uv02Patient:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

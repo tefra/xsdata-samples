@@ -51,7 +51,7 @@ class Option:
             "type": "Attribute",
         }
     )
-    travel_time: None | XmlDuration = field(
+    travel_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "TravelTime",

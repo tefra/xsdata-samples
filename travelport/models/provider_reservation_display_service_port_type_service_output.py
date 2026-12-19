@@ -26,7 +26,7 @@ class ProviderReservationDisplayServicePortTypeServiceOutput:
     @dataclass(kw_only=True)
     class Body:
         provider_reservation_display_details_rsp: (
-            None | ProviderReservationDisplayDetailsRsp
+            ProviderReservationDisplayDetailsRsp | None
         ) = field(
             default=None,
             metadata={
@@ -36,8 +36,8 @@ class ProviderReservationDisplayServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None
-            | ProviderReservationDisplayServicePortTypeServiceOutput.Body.Fault
+            ProviderReservationDisplayServicePortTypeServiceOutput.Body.Fault
+            | None
         ) = field(
             default=None,
             metadata={
@@ -60,7 +60,7 @@ class ProviderReservationDisplayServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -68,8 +68,8 @@ class ProviderReservationDisplayServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProviderReservationDisplayServicePortTypeServiceOutput.Body.Fault.Detail
+                ProviderReservationDisplayServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -80,7 +80,7 @@ class ProviderReservationDisplayServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -36,7 +36,7 @@ class FlightOption:
             "max_occurs": 999,
         },
     )
-    leg_ref: None | str = field(
+    leg_ref: str | None = field(
         default=None,
         metadata={
             "name": "LegRef",

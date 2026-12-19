@@ -14,7 +14,7 @@ class CustomerEligibilityVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "CustomerEligibility_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -22,7 +22,7 @@ class CustomerEligibilityVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_ref: None | CustomerRef = field(
+    customer_ref: CustomerRef | None = field(
         default=None,
         metadata={
             "name": "CustomerRef",

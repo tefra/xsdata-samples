@@ -30,7 +30,7 @@ class Subdrv:
     class Meta:
         name = "subdrv"
 
-    mrk: None | str = field(
+    mrk: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

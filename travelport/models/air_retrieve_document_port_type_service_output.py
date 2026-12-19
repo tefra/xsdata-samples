@@ -23,7 +23,7 @@ class AirRetrieveDocumentPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_retrieve_document_rsp: None | AirRetrieveDocumentRsp = field(
+        air_retrieve_document_rsp: AirRetrieveDocumentRsp | None = field(
             default=None,
             metadata={
                 "name": "AirRetrieveDocumentRsp",
@@ -31,7 +31,7 @@ class AirRetrieveDocumentPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirRetrieveDocumentPortTypeServiceOutput.Body.Fault = (
+        fault: AirRetrieveDocumentPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class AirRetrieveDocumentPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class AirRetrieveDocumentPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | AirRetrieveDocumentPortTypeServiceOutput.Body.Fault.Detail
+                AirRetrieveDocumentPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class AirRetrieveDocumentPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

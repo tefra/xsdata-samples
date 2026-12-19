@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 @dataclass(kw_only=True)
 class CodeType:
     value: str = field()
-    code_space: None | str = field(
+    code_space: str | None = field(
         default=None,
         metadata={
             "name": "codeSpace",

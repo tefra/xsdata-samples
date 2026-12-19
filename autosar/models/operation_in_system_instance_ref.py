@@ -40,7 +40,7 @@ class OperationInSystemInstanceRef:
         name = "OPERATION-IN-SYSTEM-INSTANCE-REF"
 
     context_composition_ref: (
-        None | OperationInSystemInstanceRef.ContextCompositionRef
+        OperationInSystemInstanceRef.ContextCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -59,7 +59,7 @@ class OperationInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    context_port_ref: None | OperationInSystemInstanceRef.ContextPortRef = (
+    context_port_ref: OperationInSystemInstanceRef.ContextPortRef | None = (
         field(
             default=None,
             metadata={
@@ -70,7 +70,7 @@ class OperationInSystemInstanceRef:
         )
     )
     target_operation_ref: (
-        None | OperationInSystemInstanceRef.TargetOperationRef
+        OperationInSystemInstanceRef.TargetOperationRef | None
     ) = field(
         default=None,
         metadata={
@@ -79,14 +79,14 @@ class OperationInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

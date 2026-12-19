@@ -13,7 +13,7 @@ class Frm:
     class Meta:
         name = "frm"
 
-    am: None | str = field(
+    am: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

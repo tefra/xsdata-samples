@@ -33,7 +33,7 @@ class TimeRangeType:
     class Meta:
         name = "TIME-RANGE-TYPE"
 
-    tolerance: None | TimeRangeType.Tolerance = field(
+    tolerance: TimeRangeType.Tolerance | None = field(
         default=None,
         metadata={
             "name": "TOLERANCE",
@@ -41,7 +41,7 @@ class TimeRangeType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value: None | TimeValue = field(
+    value: TimeValue | None = field(
         default=None,
         metadata={
             "name": "VALUE",
@@ -49,14 +49,14 @@ class TimeRangeType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -67,7 +67,7 @@ class TimeRangeType:
 
     @dataclass(kw_only=True)
     class Tolerance:
-        absolute_tolerance: None | AbsoluteTolerance = field(
+        absolute_tolerance: AbsoluteTolerance | None = field(
             default=None,
             metadata={
                 "name": "ABSOLUTE-TOLERANCE",
@@ -75,7 +75,7 @@ class TimeRangeType:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        relative_tolerance: None | RelativeTolerance = field(
+        relative_tolerance: RelativeTolerance | None = field(
             default=None,
             metadata={
                 "name": "RELATIVE-TOLERANCE",

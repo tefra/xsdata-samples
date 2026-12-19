@@ -35,21 +35,21 @@ class Variance:
             "type": "Attribute",
         }
     )
-    time: None | str = field(
+    time: str | None = field(
         default=None,
         metadata={
             "name": "Time",
             "type": "Attribute",
         },
     )
-    indicator: None | TypeVarianceIndicator = field(
+    indicator: TypeVarianceIndicator | None = field(
         default=None,
         metadata={
             "name": "Indicator",
             "type": "Attribute",
         },
     )
-    reason: None | str = field(
+    reason: str | None = field(
         default=None,
         metadata={
             "name": "Reason",

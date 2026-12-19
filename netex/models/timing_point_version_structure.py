@@ -15,7 +15,7 @@ class TimingPointVersionStructure(PointVersionStructure):
     class Meta:
         name = "TimingPoint_VersionStructure"
 
-    timing_point_status: None | TimingPointStatusEnumeration = field(
+    timing_point_status: TimingPointStatusEnumeration | None = field(
         default=None,
         metadata={
             "name": "TimingPointStatus",
@@ -23,7 +23,7 @@ class TimingPointVersionStructure(PointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    allowed_for_wait_time: None | XmlDuration = field(
+    allowed_for_wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "AllowedForWaitTime",

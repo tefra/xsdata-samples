@@ -20,7 +20,7 @@ class RequestedHotelDetails(TypeHotelDetails):
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    hotel_type: None | HotelType = field(
+    hotel_type: HotelType | None = field(
         default=None,
         metadata={
             "name": "HotelType",

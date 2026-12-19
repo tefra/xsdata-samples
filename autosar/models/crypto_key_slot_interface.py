@@ -159,7 +159,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | CryptoKeySlotInterface.ShortNameFragments = (
+    short_name_fragments: CryptoKeySlotInterface.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -169,7 +169,7 @@ class CryptoKeySlotInterface:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -177,7 +177,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -185,7 +185,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -193,7 +193,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -201,7 +201,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -209,7 +209,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CryptoKeySlotInterface.Annotations = field(
+    annotations: CryptoKeySlotInterface.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -217,7 +217,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -225,7 +225,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | CryptoKeySlotInterface.BlueprintPolicys = field(
+    blueprint_policys: CryptoKeySlotInterface.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -233,7 +233,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -241,7 +241,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_service: None | Boolean = field(
+    is_service: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-SERVICE",
@@ -249,7 +249,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    namespaces: None | CryptoKeySlotInterface.Namespaces = field(
+    namespaces: CryptoKeySlotInterface.Namespaces | None = field(
         default=None,
         metadata={
             "name": "NAMESPACES",
@@ -257,7 +257,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_kind: None | ServiceProviderEnum = field(
+    service_kind: ServiceProviderEnum | None = field(
         default=None,
         metadata={
             "name": "SERVICE-KIND",
@@ -265,7 +265,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    allocate_shadow_copy: None | Boolean = field(
+    allocate_shadow_copy: Boolean | None = field(
         default=None,
         metadata={
             "name": "ALLOCATE-SHADOW-COPY",
@@ -273,7 +273,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    crypto_alg_id: None | String = field(
+    crypto_alg_id: String | None = field(
         default=None,
         metadata={
             "name": "CRYPTO-ALG-ID",
@@ -281,7 +281,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    crypto_object_type: None | CryptoObjectTypeEnum = field(
+    crypto_object_type: CryptoObjectTypeEnum | None = field(
         default=None,
         metadata={
             "name": "CRYPTO-OBJECT-TYPE",
@@ -289,7 +289,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    key_slot_allowed_modification: None | CryptoKeySlotAllowedModification = (
+    key_slot_allowed_modification: CryptoKeySlotAllowedModification | None = (
         field(
             default=None,
             metadata={
@@ -300,7 +300,7 @@ class CryptoKeySlotInterface:
         )
     )
     key_slot_content_allowed_usages: (
-        None | CryptoKeySlotInterface.KeySlotContentAllowedUsages
+        CryptoKeySlotInterface.KeySlotContentAllowedUsages | None
     ) = field(
         default=None,
         metadata={
@@ -309,7 +309,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    slot_capacity: None | PositiveInteger = field(
+    slot_capacity: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SLOT-CAPACITY",
@@ -317,7 +317,7 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    slot_type: None | CryptoKeySlotTypeEnum = field(
+    slot_type: CryptoKeySlotTypeEnum | None = field(
         default=None,
         metadata={
             "name": "SLOT-TYPE",
@@ -325,14 +325,14 @@ class CryptoKeySlotInterface:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -340,7 +340,7 @@ class CryptoKeySlotInterface:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

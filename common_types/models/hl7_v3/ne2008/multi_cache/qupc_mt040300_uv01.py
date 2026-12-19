@@ -31,7 +31,7 @@ class QupcMt040300Uv01CareProvisionCode:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -53,7 +53,7 @@ class QupcMt040300Uv01CareProvisionCode:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -75,7 +75,7 @@ class QupcMt040300Uv01CareProvisionReason:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -97,7 +97,7 @@ class QupcMt040300Uv01CareProvisionReason:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -119,7 +119,7 @@ class QupcMt040300Uv01CareRecordTimePeriod:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -141,7 +141,7 @@ class QupcMt040300Uv01CareRecordTimePeriod:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -163,7 +163,7 @@ class QupcMt040300Uv01ClinicalStatementTimePeriod:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -185,7 +185,7 @@ class QupcMt040300Uv01ClinicalStatementTimePeriod:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -207,7 +207,7 @@ class QupcMt040300Uv01IncludeCarePlanAttachment:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -229,7 +229,7 @@ class QupcMt040300Uv01IncludeCarePlanAttachment:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -251,7 +251,7 @@ class QupcMt040300Uv01MaximumHistoryStatements:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -273,7 +273,7 @@ class QupcMt040300Uv01MaximumHistoryStatements:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -295,7 +295,7 @@ class QupcMt040300Uv01PatientAdministrativeGender:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -317,7 +317,7 @@ class QupcMt040300Uv01PatientAdministrativeGender:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -339,7 +339,7 @@ class QupcMt040300Uv01PatientBirthTime:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -361,7 +361,7 @@ class QupcMt040300Uv01PatientBirthTime:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -383,7 +383,7 @@ class QupcMt040300Uv01PatientId:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -405,7 +405,7 @@ class QupcMt040300Uv01PatientId:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -427,7 +427,7 @@ class QupcMt040300Uv01PatientName:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -449,7 +449,7 @@ class QupcMt040300Uv01PatientName:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -471,7 +471,7 @@ class QupcMt040300Uv01ParameterList:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -487,7 +487,7 @@ class QupcMt040300Uv01ParameterList:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    care_provision_code: None | QupcMt040300Uv01CareProvisionCode = field(
+    care_provision_code: QupcMt040300Uv01CareProvisionCode | None = field(
         default=None,
         metadata={
             "name": "careProvisionCode",
@@ -496,7 +496,7 @@ class QupcMt040300Uv01ParameterList:
             "nillable": True,
         },
     )
-    care_provision_reason: list[None | QupcMt040300Uv01CareProvisionReason] = (
+    care_provision_reason: list[QupcMt040300Uv01CareProvisionReason | None] = (
         field(
             default_factory=list,
             metadata={
@@ -507,7 +507,7 @@ class QupcMt040300Uv01ParameterList:
             },
         )
     )
-    care_record_time_period: None | QupcMt040300Uv01CareRecordTimePeriod = (
+    care_record_time_period: QupcMt040300Uv01CareRecordTimePeriod | None = (
         field(
             default=None,
             metadata={
@@ -519,7 +519,7 @@ class QupcMt040300Uv01ParameterList:
         )
     )
     clinical_statement_time_period: (
-        None | QupcMt040300Uv01ClinicalStatementTimePeriod
+        QupcMt040300Uv01ClinicalStatementTimePeriod | None
     ) = field(
         default=None,
         metadata={
@@ -530,7 +530,7 @@ class QupcMt040300Uv01ParameterList:
         },
     )
     include_care_plan_attachment: (
-        None | QupcMt040300Uv01IncludeCarePlanAttachment
+        QupcMt040300Uv01IncludeCarePlanAttachment | None
     ) = field(
         default=None,
         metadata={
@@ -541,7 +541,7 @@ class QupcMt040300Uv01ParameterList:
         },
     )
     maximum_history_statements: (
-        None | QupcMt040300Uv01MaximumHistoryStatements
+        QupcMt040300Uv01MaximumHistoryStatements | None
     ) = field(
         default=None,
         metadata={
@@ -552,7 +552,7 @@ class QupcMt040300Uv01ParameterList:
         },
     )
     patient_administrative_gender: (
-        None | QupcMt040300Uv01PatientAdministrativeGender
+        QupcMt040300Uv01PatientAdministrativeGender | None
     ) = field(
         default=None,
         metadata={
@@ -562,7 +562,7 @@ class QupcMt040300Uv01ParameterList:
             "nillable": True,
         },
     )
-    patient_birth_time: None | QupcMt040300Uv01PatientBirthTime = field(
+    patient_birth_time: QupcMt040300Uv01PatientBirthTime | None = field(
         default=None,
         metadata={
             "name": "patientBirthTime",
@@ -578,7 +578,7 @@ class QupcMt040300Uv01ParameterList:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    patient_name: None | QupcMt040300Uv01PatientName = field(
+    patient_name: QupcMt040300Uv01PatientName | None = field(
         default=None,
         metadata={
             "name": "patientName",
@@ -587,7 +587,7 @@ class QupcMt040300Uv01ParameterList:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

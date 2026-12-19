@@ -19,19 +19,19 @@ class RelatedItem:
         name = "related_item"
         namespace = "http://www.crossref.org/relations.xsd"
 
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    inter_work_relation: None | InterWorkRelation = field(
+    inter_work_relation: InterWorkRelation | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    intra_work_relation: None | IntraWorkRelation = field(
+    intra_work_relation: IntraWorkRelation | None = field(
         default=None,
         metadata={
             "type": "Element",

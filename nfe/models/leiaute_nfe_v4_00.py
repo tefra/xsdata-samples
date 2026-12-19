@@ -616,7 +616,7 @@ class TInfRespTec:
             "pattern": r"[0-9]{6,14}",
         }
     )
-    id_csrt: None | str = field(
+    id_csrt: str | None = field(
         default=None,
         metadata={
             "name": "idCSRT",
@@ -626,7 +626,7 @@ class TInfRespTec:
             "pattern": r"[0-9]{2}",
         },
     )
-    hash_csrt: None | bytes = field(
+    hash_csrt: bytes | None = field(
         default=None,
         metadata={
             "name": "hashCSRT",
@@ -980,7 +980,7 @@ class TEnderEmi:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         }
     )
-    x_cpl: None | str = field(
+    x_cpl: str | None = field(
         default=None,
         metadata={
             "name": "xCpl",
@@ -1039,7 +1039,7 @@ class TEnderEmi:
             "pattern": r"[0-9]{8}",
         }
     )
-    c_pais: None | TEnderEmicPais = field(
+    c_pais: TEnderEmicPais | None = field(
         default=None,
         metadata={
             "name": "cPais",
@@ -1047,7 +1047,7 @@ class TEnderEmi:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    x_pais: None | TEnderEmixPais = field(
+    x_pais: TEnderEmixPais | None = field(
         default=None,
         metadata={
             "name": "xPais",
@@ -1055,7 +1055,7 @@ class TEnderEmi:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    fone: None | str = field(
+    fone: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1109,7 +1109,7 @@ class TEndereco:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         }
     )
-    x_cpl: None | str = field(
+    x_cpl: str | None = field(
         default=None,
         metadata={
             "name": "xCpl",
@@ -1159,7 +1159,7 @@ class TEndereco:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    cep: None | str = field(
+    cep: str | None = field(
         default=None,
         metadata={
             "name": "CEP",
@@ -1169,7 +1169,7 @@ class TEndereco:
             "pattern": r"[0-9]{8}",
         },
     )
-    c_pais: None | str = field(
+    c_pais: str | None = field(
         default=None,
         metadata={
             "name": "cPais",
@@ -1179,7 +1179,7 @@ class TEndereco:
             "pattern": r"[0-9]{1,4}",
         },
     )
-    x_pais: None | str = field(
+    x_pais: str | None = field(
         default=None,
         metadata={
             "name": "xPais",
@@ -1191,7 +1191,7 @@ class TEndereco:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         },
     )
-    fone: None | str = field(
+    fone: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1218,7 +1218,7 @@ class TIpi:
     :ivar ipint:
     """
 
-    cnpjprod: None | str = field(
+    cnpjprod: str | None = field(
         default=None,
         metadata={
             "name": "CNPJProd",
@@ -1229,7 +1229,7 @@ class TIpi:
             "pattern": r"[0-9A-Z]{12}[0-9]{2}",
         },
     )
-    c_selo: None | str = field(
+    c_selo: str | None = field(
         default=None,
         metadata={
             "name": "cSelo",
@@ -1241,7 +1241,7 @@ class TIpi:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         },
     )
-    q_selo: None | str = field(
+    q_selo: str | None = field(
         default=None,
         metadata={
             "name": "qSelo",
@@ -1262,7 +1262,7 @@ class TIpi:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         }
     )
-    ipitrib: None | TIpi.IPITrib = field(
+    ipitrib: TIpi.IPITrib | None = field(
         default=None,
         metadata={
             "name": "IPITrib",
@@ -1270,7 +1270,7 @@ class TIpi:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    ipint: None | TIpi.IPINT = field(
+    ipint: TIpi.IPINT | None = field(
         default=None,
         metadata={
             "name": "IPINT",
@@ -1301,7 +1301,7 @@ class TIpi:
                 "white_space": "preserve",
             }
         )
-        v_bc: None | str = field(
+        v_bc: str | None = field(
             default=None,
             metadata={
                 "name": "vBC",
@@ -1311,7 +1311,7 @@ class TIpi:
                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
             },
         )
-        p_ipi: None | str = field(
+        p_ipi: str | None = field(
             default=None,
             metadata={
                 "name": "pIPI",
@@ -1321,7 +1321,7 @@ class TIpi:
                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
             },
         )
-        q_unid: None | str = field(
+        q_unid: str | None = field(
             default=None,
             metadata={
                 "name": "qUnid",
@@ -1331,7 +1331,7 @@ class TIpi:
                 "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
             },
         )
-        v_unid: None | str = field(
+        v_unid: str | None = field(
             default=None,
             metadata={
                 "name": "vUnid",
@@ -1399,7 +1399,7 @@ class TLocal:
     :ivar ie: Inscrição Estadual (v2.0)
     """
 
-    cnpj: None | str = field(
+    cnpj: str | None = field(
         default=None,
         metadata={
             "name": "CNPJ",
@@ -1410,7 +1410,7 @@ class TLocal:
             "pattern": r"[0-9]{0}|[0-9A-Z]{12}[0-9]{2}",
         },
     )
-    cpf: None | str = field(
+    cpf: str | None = field(
         default=None,
         metadata={
             "name": "CPF",
@@ -1421,7 +1421,7 @@ class TLocal:
             "pattern": r"[0-9]{11}",
         },
     )
-    x_nome: None | str = field(
+    x_nome: str | None = field(
         default=None,
         metadata={
             "name": "xNome",
@@ -1454,7 +1454,7 @@ class TLocal:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         }
     )
-    x_cpl: None | str = field(
+    x_cpl: str | None = field(
         default=None,
         metadata={
             "name": "xCpl",
@@ -1504,7 +1504,7 @@ class TLocal:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    cep: None | str = field(
+    cep: str | None = field(
         default=None,
         metadata={
             "name": "CEP",
@@ -1514,7 +1514,7 @@ class TLocal:
             "pattern": r"[0-9]{8}",
         },
     )
-    c_pais: None | str = field(
+    c_pais: str | None = field(
         default=None,
         metadata={
             "name": "cPais",
@@ -1524,7 +1524,7 @@ class TLocal:
             "pattern": r"[0-9]{1,4}",
         },
     )
-    x_pais: None | str = field(
+    x_pais: str | None = field(
         default=None,
         metadata={
             "name": "xPais",
@@ -1536,7 +1536,7 @@ class TLocal:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         },
     )
-    fone: None | str = field(
+    fone: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1545,7 +1545,7 @@ class TLocal:
             "pattern": r"[0-9]{6,14}",
         },
     )
-    email: None | str = field(
+    email: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1556,7 +1556,7 @@ class TLocal:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         },
     )
-    ie: None | str = field(
+    ie: str | None = field(
         default=None,
         metadata={
             "name": "IE",
@@ -1658,7 +1658,7 @@ class TRetConsReciNFe:
             "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
         }
     )
-    c_msg: None | str = field(
+    c_msg: str | None = field(
         default=None,
         metadata={
             "name": "cMsg",
@@ -1668,7 +1668,7 @@ class TRetConsReciNFe:
             "pattern": r"[0-9]{1,4}",
         },
     )
-    x_msg: None | str = field(
+    x_msg: str | None = field(
         default=None,
         metadata={
             "name": "xMsg",
@@ -1772,7 +1772,7 @@ class TRetEnviNFe:
             "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
         }
     )
-    inf_rec: None | TRetEnviNFe.InfRec = field(
+    inf_rec: TRetEnviNFe.InfRec | None = field(
         default=None,
         metadata={
             "name": "infRec",
@@ -1780,7 +1780,7 @@ class TRetEnviNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    prot_nfe: None | TProtNFe = field(
+    prot_nfe: TProtNFe | None = field(
         default=None,
         metadata={
             "name": "protNFe",
@@ -1843,7 +1843,7 @@ class TVeiculo:
             "pattern": r"[A-Z]{2,3}[0-9]{4}|[A-Z]{3,4}[0-9]{3}|[A-Z0-9]{7}",
         }
     )
-    uf: None | TUf = field(
+    uf: TUf | None = field(
         default=None,
         metadata={
             "name": "UF",
@@ -1851,7 +1851,7 @@ class TVeiculo:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    rntc: None | str = field(
+    rntc: str | None = field(
         default=None,
         metadata={
             "name": "RNTC",
@@ -1882,7 +1882,7 @@ class TNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    inf_nfe_supl: None | TNFe.InfNFeSupl = field(
+    inf_nfe_supl: TNFe.InfNFeSupl | None = field(
         default=None,
         metadata={
             "name": "infNFeSupl",
@@ -1951,28 +1951,28 @@ class TNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             }
         )
-        avulsa: None | TNFe.InfNFe.Avulsa = field(
+        avulsa: TNFe.InfNFe.Avulsa | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        dest: None | TNFe.InfNFe.Dest = field(
+        dest: TNFe.InfNFe.Dest | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        retirada: None | TLocal = field(
+        retirada: TLocal | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        entrega: None | TLocal = field(
+        entrega: TLocal | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -2009,7 +2009,7 @@ class TNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             }
         )
-        cobr: None | TNFe.InfNFe.Cobr = field(
+        cobr: TNFe.InfNFe.Cobr | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -2022,7 +2022,7 @@ class TNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             }
         )
-        inf_intermed: None | TNFe.InfNFe.InfIntermed = field(
+        inf_intermed: TNFe.InfNFe.InfIntermed | None = field(
             default=None,
             metadata={
                 "name": "infIntermed",
@@ -2030,7 +2030,7 @@ class TNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_pgto_vinc: None | TPgtoVinc = field(
+        g_pgto_vinc: TPgtoVinc | None = field(
             default=None,
             metadata={
                 "name": "gPgtoVinc",
@@ -2038,7 +2038,7 @@ class TNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        inf_adic: None | TNFe.InfNFe.InfAdic = field(
+        inf_adic: TNFe.InfNFe.InfAdic | None = field(
             default=None,
             metadata={
                 "name": "infAdic",
@@ -2046,28 +2046,28 @@ class TNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        exporta: None | TNFe.InfNFe.Exporta = field(
+        exporta: TNFe.InfNFe.Exporta | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        compra: None | TNFe.InfNFe.Compra = field(
+        compra: TNFe.InfNFe.Compra | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        cana: None | TNFe.InfNFe.Cana = field(
+        cana: TNFe.InfNFe.Cana | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        inf_resp_tec: None | TInfRespTec = field(
+        inf_resp_tec: TInfRespTec | None = field(
             default=None,
             metadata={
                 "name": "infRespTec",
@@ -2075,7 +2075,7 @@ class TNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        inf_solic_nff: None | TNFe.InfNFe.InfSolicNFF = field(
+        inf_solic_nff: TNFe.InfNFe.InfSolicNFF | None = field(
             default=None,
             metadata={
                 "name": "infSolicNFF",
@@ -2083,14 +2083,14 @@ class TNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        agropecuario: None | TNFe.InfNFe.Agropecuario = field(
+        agropecuario: TNFe.InfNFe.Agropecuario | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        inf_paa: None | TNFe.InfNFe.InfPAA = field(
+        inf_paa: TNFe.InfNFe.InfPAA | None = field(
             default=None,
             metadata={
                 "name": "infPAA",
@@ -2258,7 +2258,7 @@ class TNFe:
                     "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
                 }
             )
-            dh_sai_ent: None | str = field(
+            dh_sai_ent: str | None = field(
                 default=None,
                 metadata={
                     "name": "dhSaiEnt",
@@ -2268,7 +2268,7 @@ class TNFe:
                     "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
                 },
             )
-            d_prev_entrega: None | str = field(
+            d_prev_entrega: str | None = field(
                 default=None,
                 metadata={
                     "name": "dPrevEntrega",
@@ -2303,7 +2303,7 @@ class TNFe:
                     "pattern": r"[0-9]{7}",
                 }
             )
-            c_mun_fgibs: None | str = field(
+            c_mun_fgibs: str | None = field(
                 default=None,
                 metadata={
                     "name": "cMunFGIBS",
@@ -2352,7 +2352,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 }
             )
-            tp_nfdebito: None | TTpNFDebito = field(
+            tp_nfdebito: TTpNFDebito | None = field(
                 default=None,
                 metadata={
                     "name": "tpNFDebito",
@@ -2360,7 +2360,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            tp_nfcredito: None | TTpNFCredito = field(
+            tp_nfcredito: TTpNFCredito | None = field(
                 default=None,
                 metadata={
                     "name": "tpNFCredito",
@@ -2384,7 +2384,7 @@ class TNFe:
                     "white_space": "preserve",
                 }
             )
-            ind_intermed: None | IdeindIntermed = field(
+            ind_intermed: IdeindIntermed | None = field(
                 default=None,
                 metadata={
                     "name": "indIntermed",
@@ -2393,7 +2393,7 @@ class TNFe:
                     "white_space": "preserve",
                 },
             )
-            c_ind_op: None | str = field(
+            c_ind_op: str | None = field(
                 default=None,
                 metadata={
                     "name": "cIndOp",
@@ -2421,7 +2421,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 }
             )
-            dh_cont: None | str = field(
+            dh_cont: str | None = field(
                 default=None,
                 metadata={
                     "name": "dhCont",
@@ -2431,7 +2431,7 @@ class TNFe:
                     "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
                 },
             )
-            x_just: None | str = field(
+            x_just: str | None = field(
                 default=None,
                 metadata={
                     "name": "xJust",
@@ -2452,7 +2452,7 @@ class TNFe:
                     "max_occurs": 999,
                 },
             )
-            g_compra_gov: None | TCompraGov = field(
+            g_compra_gov: TCompraGov | None = field(
                 default=None,
                 metadata={
                     "name": "gCompraGov",
@@ -2460,7 +2460,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            g_pag_antecipado: None | TNFe.InfNFe.Ide.GPagAntecipado = field(
+            g_pag_antecipado: TNFe.InfNFe.Ide.GPagAntecipado | None = field(
                 default=None,
                 metadata={
                     "name": "gPagAntecipado",
@@ -2490,7 +2490,7 @@ class TNFe:
                 :ivar ref_ecf: Grupo do Cupom Fiscal vinculado à NF-e
                 """
 
-                ref_nfe: None | str = field(
+                ref_nfe: str | None = field(
                     default=None,
                     metadata={
                         "name": "refNFe",
@@ -2501,7 +2501,7 @@ class TNFe:
                         "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
                     },
                 )
-                ref_nfe_sig: None | str = field(
+                ref_nfe_sig: str | None = field(
                     default=None,
                     metadata={
                         "name": "refNFeSig",
@@ -2512,7 +2512,7 @@ class TNFe:
                         "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
                     },
                 )
-                ref_nf: None | TNFe.InfNFe.Ide.NFref.RefNF = field(
+                ref_nf: TNFe.InfNFe.Ide.NFref.RefNF | None = field(
                     default=None,
                     metadata={
                         "name": "refNF",
@@ -2520,7 +2520,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                ref_nfp: None | TNFe.InfNFe.Ide.NFref.RefNFP = field(
+                ref_nfp: TNFe.InfNFe.Ide.NFref.RefNFP | None = field(
                     default=None,
                     metadata={
                         "name": "refNFP",
@@ -2528,7 +2528,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                ref_cte: None | str = field(
+                ref_cte: str | None = field(
                     default=None,
                     metadata={
                         "name": "refCTe",
@@ -2539,7 +2539,7 @@ class TNFe:
                         "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
                     },
                 )
-                ref_ecf: None | TNFe.InfNFe.Ide.NFref.RefECF = field(
+                ref_ecf: TNFe.InfNFe.Ide.NFref.RefECF | None = field(
                     default=None,
                     metadata={
                         "name": "refECF",
@@ -2650,7 +2650,7 @@ class TNFe:
                             "pattern": r"[0-9]{2}[0]{1}[1-9]{1}|[0-9]{2}[1]{1}[0-2]{1}",
                         }
                     )
-                    cnpj: None | str = field(
+                    cnpj: str | None = field(
                         default=None,
                         metadata={
                             "name": "CNPJ",
@@ -2661,7 +2661,7 @@ class TNFe:
                             "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                         },
                     )
-                    cpf: None | str = field(
+                    cpf: str | None = field(
                         default=None,
                         metadata={
                             "name": "CPF",
@@ -2801,7 +2801,7 @@ class TNFe:
             :ivar isufemit: Inscrição do emitente na Suframa
             """
 
-            cnpj: None | str = field(
+            cnpj: str | None = field(
                 default=None,
                 metadata={
                     "name": "CNPJ",
@@ -2812,7 +2812,7 @@ class TNFe:
                     "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                 },
             )
-            cpf: None | str = field(
+            cpf: str | None = field(
                 default=None,
                 metadata={
                     "name": "CPF",
@@ -2834,7 +2834,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 }
             )
-            x_fant: None | str = field(
+            x_fant: str | None = field(
                 default=None,
                 metadata={
                     "name": "xFant",
@@ -2853,7 +2853,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 }
             )
-            ie: None | str = field(
+            ie: str | None = field(
                 default=None,
                 metadata={
                     "name": "IE",
@@ -2864,7 +2864,7 @@ class TNFe:
                     "pattern": r"[0-9]{2,14}|ISENTO",
                 },
             )
-            iest: None | str = field(
+            iest: str | None = field(
                 default=None,
                 metadata={
                     "name": "IEST",
@@ -2875,7 +2875,7 @@ class TNFe:
                     "pattern": r"[0-9]{2,14}",
                 },
             )
-            im: None | str = field(
+            im: str | None = field(
                 default=None,
                 metadata={
                     "name": "IM",
@@ -2887,7 +2887,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            cnae: None | str = field(
+            cnae: str | None = field(
                 default=None,
                 metadata={
                     "name": "CNAE",
@@ -2905,7 +2905,7 @@ class TNFe:
                     "white_space": "preserve",
                 }
             )
-            tp_regime_ibscbs: None | EmittpRegimeIBSCBS = field(
+            tp_regime_ibscbs: EmittpRegimeIBSCBS | None = field(
                 default=None,
                 metadata={
                     "name": "tpRegimeIBSCBS",
@@ -2914,7 +2914,7 @@ class TNFe:
                     "white_space": "preserve",
                 },
             )
-            isufemit: None | str = field(
+            isufemit: str | None = field(
                 default=None,
                 metadata={
                     "name": "ISUFEmit",
@@ -2983,7 +2983,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 }
             )
-            fone: None | str = field(
+            fone: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2999,7 +2999,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 }
             )
-            n_dar: None | str = field(
+            n_dar: str | None = field(
                 default=None,
                 metadata={
                     "name": "nDAR",
@@ -3011,7 +3011,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            d_emi: None | str = field(
+            d_emi: str | None = field(
                 default=None,
                 metadata={
                     "name": "dEmi",
@@ -3021,7 +3021,7 @@ class TNFe:
                     "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
                 },
             )
-            v_dar: None | str = field(
+            v_dar: str | None = field(
                 default=None,
                 metadata={
                     "name": "vDAR",
@@ -3042,7 +3042,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 }
             )
-            d_pag: None | str = field(
+            d_pag: str | None = field(
                 default=None,
                 metadata={
                     "name": "dPag",
@@ -3077,7 +3077,7 @@ class TNFe:
                 indicada pelo destinatário
             """
 
-            cnpj: None | str = field(
+            cnpj: str | None = field(
                 default=None,
                 metadata={
                     "name": "CNPJ",
@@ -3088,7 +3088,7 @@ class TNFe:
                     "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                 },
             )
-            cpf: None | str = field(
+            cpf: str | None = field(
                 default=None,
                 metadata={
                     "name": "CPF",
@@ -3099,7 +3099,7 @@ class TNFe:
                     "pattern": r"[0-9]{11}",
                 },
             )
-            id_estrangeiro: None | str = field(
+            id_estrangeiro: str | None = field(
                 default=None,
                 metadata={
                     "name": "idEstrangeiro",
@@ -3109,7 +3109,7 @@ class TNFe:
                     "pattern": r"([!-ÿ]{0}|[!-ÿ]{5,20})?",
                 },
             )
-            x_nome: None | str = field(
+            x_nome: str | None = field(
                 default=None,
                 metadata={
                     "name": "xNome",
@@ -3121,7 +3121,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            ender_dest: None | TEndereco = field(
+            ender_dest: TEndereco | None = field(
                 default=None,
                 metadata={
                     "name": "enderDest",
@@ -3137,7 +3137,7 @@ class TNFe:
                     "white_space": "preserve",
                 }
             )
-            ie: None | str = field(
+            ie: str | None = field(
                 default=None,
                 metadata={
                     "name": "IE",
@@ -3148,7 +3148,7 @@ class TNFe:
                     "pattern": r"[0-9]{2,14}",
                 },
             )
-            isuf: None | str = field(
+            isuf: str | None = field(
                 default=None,
                 metadata={
                     "name": "ISUF",
@@ -3158,7 +3158,7 @@ class TNFe:
                     "pattern": r"[0-9]{8,9}",
                 },
             )
-            im: None | str = field(
+            im: str | None = field(
                 default=None,
                 metadata={
                     "name": "IM",
@@ -3170,7 +3170,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            email: None | str = field(
+            email: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -3189,7 +3189,7 @@ class TNFe:
             :ivar cpf: CPF Autorizado
             """
 
-            cnpj: None | str = field(
+            cnpj: str | None = field(
                 default=None,
                 metadata={
                     "name": "CNPJ",
@@ -3200,7 +3200,7 @@ class TNFe:
                     "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                 },
             )
-            cpf: None | str = field(
+            cpf: str | None = field(
                 default=None,
                 metadata={
                     "name": "CPF",
@@ -3243,7 +3243,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 }
             )
-            imposto_devol: None | TNFe.InfNFe.Det.ImpostoDevol = field(
+            imposto_devol: TNFe.InfNFe.Det.ImpostoDevol | None = field(
                 default=None,
                 metadata={
                     "name": "impostoDevol",
@@ -3251,7 +3251,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            inf_ad_prod: None | str = field(
+            inf_ad_prod: str | None = field(
                 default=None,
                 metadata={
                     "name": "infAdProd",
@@ -3263,7 +3263,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            obs_item: None | TNFe.InfNFe.Det.ObsItem = field(
+            obs_item: TNFe.InfNFe.Det.ObsItem | None = field(
                 default=None,
                 metadata={
                     "name": "obsItem",
@@ -3271,7 +3271,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            v_item: None | str = field(
+            v_item: str | None = field(
                 default=None,
                 metadata={
                     "name": "vItem",
@@ -3281,7 +3281,7 @@ class TNFe:
                     "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                 },
             )
-            dfe_referenciado: None | TNFe.InfNFe.Det.DFeReferenciado = field(
+            dfe_referenciado: TNFe.InfNFe.Det.DFeReferenciado | None = field(
                 default=None,
                 metadata={
                     "name": "DFeReferenciado",
@@ -3419,7 +3419,7 @@ class TNFe:
                         "pattern": r"SEM GTIN|[0-9]{0}|[0-9]{8}|[0-9]{12,14}",
                     }
                 )
-                c_barra: None | str = field(
+                c_barra: str | None = field(
                     default=None,
                     metadata={
                         "name": "cBarra",
@@ -3462,7 +3462,7 @@ class TNFe:
                         "pattern": r"[A-Z]{2}[0-9]{4}",
                     },
                 )
-                cest: None | str = field(
+                cest: str | None = field(
                     default=None,
                     metadata={
                         "name": "CEST",
@@ -3472,7 +3472,7 @@ class TNFe:
                         "pattern": r"[0-9]{7}",
                     },
                 )
-                ind_escala: None | ProdindEscala = field(
+                ind_escala: ProdindEscala | None = field(
                     default=None,
                     metadata={
                         "name": "indEscala",
@@ -3480,7 +3480,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                cnpjfab: None | str = field(
+                cnpjfab: str | None = field(
                     default=None,
                     metadata={
                         "name": "CNPJFab",
@@ -3491,7 +3491,7 @@ class TNFe:
                         "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                     },
                 )
-                c_benef: None | str = field(
+                c_benef: str | None = field(
                     default=None,
                     metadata={
                         "name": "cBenef",
@@ -3510,7 +3510,7 @@ class TNFe:
                         "max_occurs": 4,
                     },
                 )
-                tp_cred_pres_ibszfm: None | TTpCredPresIBSZFM = field(
+                tp_cred_pres_ibszfm: TTpCredPresIBSZFM | None = field(
                     default=None,
                     metadata={
                         "name": "tpCredPresIBSZFM",
@@ -3518,7 +3518,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                extipi: None | str = field(
+                extipi: str | None = field(
                     default=None,
                     metadata={
                         "name": "EXTIPI",
@@ -3575,7 +3575,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     }
                 )
-                v_un_com_liq: None | str = field(
+                v_un_com_liq: str | None = field(
                     default=None,
                     metadata={
                         "name": "vUnComLiq",
@@ -3585,7 +3585,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
                     },
                 )
-                v_prod_liq: None | str = field(
+                v_prod_liq: str | None = field(
                     default=None,
                     metadata={
                         "name": "vProdLiq",
@@ -3604,7 +3604,7 @@ class TNFe:
                         "pattern": r"SEM GTIN|[0-9]{0}|[0-9]{8}|[0-9]{12,14}",
                     }
                 )
-                c_barra_trib: None | str = field(
+                c_barra_trib: str | None = field(
                     default=None,
                     metadata={
                         "name": "cBarraTrib",
@@ -3645,7 +3645,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{1,10}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,10})?",
                     }
                 )
-                v_frete: None | str = field(
+                v_frete: str | None = field(
                     default=None,
                     metadata={
                         "name": "vFrete",
@@ -3655,7 +3655,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_seg: None | str = field(
+                v_seg: str | None = field(
                     default=None,
                     metadata={
                         "name": "vSeg",
@@ -3665,7 +3665,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_desc: None | str = field(
+                v_desc: str | None = field(
                     default=None,
                     metadata={
                         "name": "vDesc",
@@ -3675,7 +3675,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_outro: None | str = field(
+                v_outro: str | None = field(
                     default=None,
                     metadata={
                         "name": "vOutro",
@@ -3693,7 +3693,7 @@ class TNFe:
                         "white_space": "preserve",
                     }
                 )
-                ind_bem_movel_usado: None | ProdindBemMovelUsado = field(
+                ind_bem_movel_usado: ProdindBemMovelUsado | None = field(
                     default=None,
                     metadata={
                         "name": "indBemMovelUsado",
@@ -3702,7 +3702,7 @@ class TNFe:
                         "white_space": "preserve",
                     },
                 )
-                c_ativ_sn: None | ProdcAtivSN = field(
+                c_ativ_sn: ProdcAtivSN | None = field(
                     default=None,
                     metadata={
                         "name": "cAtivSN",
@@ -3729,7 +3729,7 @@ class TNFe:
                         "max_occurs": 500,
                     },
                 )
-                x_ped: None | str = field(
+                x_ped: str | None = field(
                     default=None,
                     metadata={
                         "name": "xPed",
@@ -3741,7 +3741,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                n_item_ped: None | str = field(
+                n_item_ped: str | None = field(
                     default=None,
                     metadata={
                         "name": "nItemPed",
@@ -3751,7 +3751,7 @@ class TNFe:
                         "pattern": r"[0-9]{1,6}",
                     },
                 )
-                n_fci: None | str = field(
+                n_fci: str | None = field(
                     default=None,
                     metadata={
                         "name": "nFCI",
@@ -3769,7 +3769,7 @@ class TNFe:
                         "max_occurs": 500,
                     },
                 )
-                inf_prod_nff: None | TNFe.InfNFe.Det.Prod.InfProdNFF = field(
+                inf_prod_nff: TNFe.InfNFe.Det.Prod.InfProdNFF | None = field(
                     default=None,
                     metadata={
                         "name": "infProdNFF",
@@ -3777,7 +3777,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                inf_prod_emb: None | TNFe.InfNFe.Det.Prod.InfProdEmb = field(
+                inf_prod_emb: TNFe.InfNFe.Det.Prod.InfProdEmb | None = field(
                     default=None,
                     metadata={
                         "name": "infProdEmb",
@@ -3785,7 +3785,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                veic_prod: None | TNFe.InfNFe.Det.Prod.VeicProd = field(
+                veic_prod: TNFe.InfNFe.Det.Prod.VeicProd | None = field(
                     default=None,
                     metadata={
                         "name": "veicProd",
@@ -3793,7 +3793,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                med: None | TNFe.InfNFe.Det.Prod.Med = field(
+                med: TNFe.InfNFe.Det.Prod.Med | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -3808,14 +3808,14 @@ class TNFe:
                         "max_occurs": 500,
                     },
                 )
-                comb: None | TNFe.InfNFe.Det.Prod.Comb = field(
+                comb: TNFe.InfNFe.Det.Prod.Comb | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                n_recopi: None | str = field(
+                n_recopi: str | None = field(
                     default=None,
                     metadata={
                         "name": "nRECOPI",
@@ -3953,7 +3953,7 @@ class TNFe:
                             "white_space": "preserve",
                         }
                     )
-                    v_afrmm: None | str = field(
+                    v_afrmm: str | None = field(
                         default=None,
                         metadata={
                             "name": "vAFRMM",
@@ -3971,7 +3971,7 @@ class TNFe:
                             "white_space": "preserve",
                         }
                     )
-                    cnpj: None | str = field(
+                    cnpj: str | None = field(
                         default=None,
                         metadata={
                             "name": "CNPJ",
@@ -3982,7 +3982,7 @@ class TNFe:
                             "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                         },
                     )
-                    cpf: None | str = field(
+                    cpf: str | None = field(
                         default=None,
                         metadata={
                             "name": "CPF",
@@ -3993,7 +3993,7 @@ class TNFe:
                             "pattern": r"[0-9]{11}",
                         },
                     )
-                    ufterceiro: None | TUfEmi = field(
+                    ufterceiro: TUfEmi | None = field(
                         default=None,
                         metadata={
                             "name": "UFTerceiro",
@@ -4035,7 +4035,7 @@ class TNFe:
                             Drawback
                         """
 
-                        n_adicao: None | str = field(
+                        n_adicao: str | None = field(
                             default=None,
                             metadata={
                                 "name": "nAdicao",
@@ -4065,7 +4065,7 @@ class TNFe:
                                 "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                             }
                         )
-                        v_desc_di: None | str = field(
+                        v_desc_di: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vDescDI",
@@ -4075,7 +4075,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        n_draw: None | str = field(
+                        n_draw: str | None = field(
                             default=None,
                             metadata={
                                 "name": "nDraw",
@@ -4095,7 +4095,7 @@ class TNFe:
                     :ivar export_ind: Exportação indireta
                     """
 
-                    n_draw: None | str = field(
+                    n_draw: str | None = field(
                         default=None,
                         metadata={
                             "name": "nDraw",
@@ -4108,7 +4108,7 @@ class TNFe:
                         },
                     )
                     export_ind: (
-                        None | TNFe.InfNFe.Det.Prod.DetExport.ExportInd
+                        TNFe.InfNFe.Det.Prod.DetExport.ExportInd | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4208,7 +4208,7 @@ class TNFe:
                             "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
                         }
                     )
-                    c_agreg: None | str = field(
+                    c_agreg: str | None = field(
                         default=None,
                         metadata={
                             "name": "cAgreg",
@@ -4600,7 +4600,7 @@ class TNFe:
                             "pattern": r"[0-9]{11}|[0-9]{13}|ISENTO",
                         }
                     )
-                    x_motivo_isencao: None | str = field(
+                    x_motivo_isencao: str | None = field(
                         default=None,
                         metadata={
                             "name": "xMotivoIsencao",
@@ -4744,7 +4744,7 @@ class TNFe:
                             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                         }
                     )
-                    p_glp: None | str = field(
+                    p_glp: str | None = field(
                         default=None,
                         metadata={
                             "name": "pGLP",
@@ -4754,7 +4754,7 @@ class TNFe:
                             "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
                         },
                     )
-                    p_gnn: None | str = field(
+                    p_gnn: str | None = field(
                         default=None,
                         metadata={
                             "name": "pGNn",
@@ -4764,7 +4764,7 @@ class TNFe:
                             "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
                         },
                     )
-                    p_gni: None | str = field(
+                    p_gni: str | None = field(
                         default=None,
                         metadata={
                             "name": "pGNi",
@@ -4774,7 +4774,7 @@ class TNFe:
                             "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
                         },
                     )
-                    v_part: None | str = field(
+                    v_part: str | None = field(
                         default=None,
                         metadata={
                             "name": "vPart",
@@ -4784,7 +4784,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         },
                     )
-                    codif: None | str = field(
+                    codif: str | None = field(
                         default=None,
                         metadata={
                             "name": "CODIF",
@@ -4794,7 +4794,7 @@ class TNFe:
                             "pattern": r"[0-9]{1,21}",
                         },
                     )
-                    q_temp: None | str = field(
+                    q_temp: str | None = field(
                         default=None,
                         metadata={
                             "name": "qTemp",
@@ -4811,7 +4811,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         }
                     )
-                    cide: None | TNFe.InfNFe.Det.Prod.Comb.CIDE = field(
+                    cide: TNFe.InfNFe.Det.Prod.Comb.CIDE | None = field(
                         default=None,
                         metadata={
                             "name": "CIDE",
@@ -4819,7 +4819,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    encerrante: None | TNFe.InfNFe.Det.Prod.Comb.Encerrante = (
+                    encerrante: TNFe.InfNFe.Det.Prod.Comb.Encerrante | None = (
                         field(
                             default=None,
                             metadata={
@@ -4828,7 +4828,7 @@ class TNFe:
                             },
                         )
                     )
-                    p_bio: None | str = field(
+                    p_bio: str | None = field(
                         default=None,
                         metadata={
                             "name": "pBio",
@@ -4911,7 +4911,7 @@ class TNFe:
                                 "pattern": r"[0-9]{1,3}",
                             }
                         )
-                        n_bomba: None | str = field(
+                        n_bomba: str | None = field(
                             default=None,
                             metadata={
                                 "name": "nBomba",
@@ -5006,7 +5006,7 @@ class TNFe:
                     e Imposto Seletivo
                 """
 
-                v_tot_trib: None | str = field(
+                v_tot_trib: str | None = field(
                     default=None,
                     metadata={
                         "name": "vTotTrib",
@@ -5016,7 +5016,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                icms: None | TNFe.InfNFe.Det.Imposto.ICMS = field(
+                icms: TNFe.InfNFe.Det.Imposto.ICMS | None = field(
                     default=None,
                     metadata={
                         "name": "ICMS",
@@ -5024,7 +5024,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                ipi: None | TIpi = field(
+                ipi: TIpi | None = field(
                     default=None,
                     metadata={
                         "name": "IPI",
@@ -5032,7 +5032,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                ii: None | TNFe.InfNFe.Det.Imposto.II = field(
+                ii: TNFe.InfNFe.Det.Imposto.II | None = field(
                     default=None,
                     metadata={
                         "name": "II",
@@ -5040,7 +5040,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                issqn: None | TNFe.InfNFe.Det.Imposto.ISSQN = field(
+                issqn: TNFe.InfNFe.Det.Imposto.ISSQN | None = field(
                     default=None,
                     metadata={
                         "name": "ISSQN",
@@ -5048,7 +5048,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                pis: None | TNFe.InfNFe.Det.Imposto.PIS = field(
+                pis: TNFe.InfNFe.Det.Imposto.PIS | None = field(
                     default=None,
                     metadata={
                         "name": "PIS",
@@ -5056,7 +5056,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                pisst: None | TNFe.InfNFe.Det.Imposto.PISST = field(
+                pisst: TNFe.InfNFe.Det.Imposto.PISST | None = field(
                     default=None,
                     metadata={
                         "name": "PISST",
@@ -5064,7 +5064,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                cofins: None | TNFe.InfNFe.Det.Imposto.COFINS = field(
+                cofins: TNFe.InfNFe.Det.Imposto.COFINS | None = field(
                     default=None,
                     metadata={
                         "name": "COFINS",
@@ -5072,7 +5072,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                cofinsst: None | TNFe.InfNFe.Det.Imposto.COFINSST = field(
+                cofinsst: TNFe.InfNFe.Det.Imposto.COFINSST | None = field(
                     default=None,
                     metadata={
                         "name": "COFINSST",
@@ -5080,7 +5080,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                icmsufdest: None | TNFe.InfNFe.Det.Imposto.ICMSUFDest = field(
+                icmsufdest: TNFe.InfNFe.Det.Imposto.ICMSUFDest | None = field(
                     default=None,
                     metadata={
                         "name": "ICMSUFDest",
@@ -5088,7 +5088,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                is_value: None | TIS = field(
+                is_value: TIS | None = field(
                     default=None,
                     metadata={
                         "name": "IS",
@@ -5096,7 +5096,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                ibscbs: None | TTribNFe = field(
+                ibscbs: TTribNFe | None = field(
                     default=None,
                     metadata={
                         "name": "IBSCBS",
@@ -5129,7 +5129,7 @@ class TNFe:
                         99 - Outras Operações.
                     """
 
-                    pisaliq: None | TNFe.InfNFe.Det.Imposto.PIS.PISAliq = (
+                    pisaliq: TNFe.InfNFe.Det.Imposto.PIS.PISAliq | None = (
                         field(
                             default=None,
                             metadata={
@@ -5139,7 +5139,7 @@ class TNFe:
                             },
                         )
                     )
-                    pisqtde: None | TNFe.InfNFe.Det.Imposto.PIS.PISQtde = (
+                    pisqtde: TNFe.InfNFe.Det.Imposto.PIS.PISQtde | None = (
                         field(
                             default=None,
                             metadata={
@@ -5149,7 +5149,7 @@ class TNFe:
                             },
                         )
                     )
-                    pisnt: None | TNFe.InfNFe.Det.Imposto.PIS.PISNT = field(
+                    pisnt: TNFe.InfNFe.Det.Imposto.PIS.PISNT | None = field(
                         default=None,
                         metadata={
                             "name": "PISNT",
@@ -5157,7 +5157,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    pisoutr: None | TNFe.InfNFe.Det.Imposto.PIS.PISOutr = (
+                    pisoutr: TNFe.InfNFe.Det.Imposto.PIS.PISOutr | None = (
                         field(
                             default=None,
                             metadata={
@@ -5310,7 +5310,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        v_bc: None | str = field(
+                        v_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBC",
@@ -5320,7 +5320,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_pis: None | str = field(
+                        p_pis: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pPIS",
@@ -5330,7 +5330,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        q_bcprod: None | str = field(
+                        q_bcprod: str | None = field(
                             default=None,
                             metadata={
                                 "name": "qBCProd",
@@ -5340,7 +5340,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
                             },
                         )
-                        v_aliq_prod: None | str = field(
+                        v_aliq_prod: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vAliqProd",
@@ -5372,7 +5372,7 @@ class TNFe:
                         compõe o valor total da NF-e
                     """
 
-                    v_bc: None | str = field(
+                    v_bc: str | None = field(
                         default=None,
                         metadata={
                             "name": "vBC",
@@ -5382,7 +5382,7 @@ class TNFe:
                             "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         },
                     )
-                    p_pis: None | str = field(
+                    p_pis: str | None = field(
                         default=None,
                         metadata={
                             "name": "pPIS",
@@ -5392,7 +5392,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                         },
                     )
-                    q_bcprod: None | str = field(
+                    q_bcprod: str | None = field(
                         default=None,
                         metadata={
                             "name": "qBCProd",
@@ -5402,7 +5402,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{4})?",
                         },
                     )
-                    v_aliq_prod: None | str = field(
+                    v_aliq_prod: str | None = field(
                         default=None,
                         metadata={
                             "name": "vAliqProd",
@@ -5421,7 +5421,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         }
                     )
-                    ind_soma_pisst: None | PISSTindSomaPISST = field(
+                    ind_soma_pisst: PISSTindSomaPISST | None = field(
                         default=None,
                         metadata={
                             "name": "indSomaPISST",
@@ -5498,7 +5498,7 @@ class TNFe:
                     """
 
                     cofinsaliq: (
-                        None | TNFe.InfNFe.Det.Imposto.COFINS.COFINSAliq
+                        TNFe.InfNFe.Det.Imposto.COFINS.COFINSAliq | None
                     ) = field(
                         default=None,
                         metadata={
@@ -5508,7 +5508,7 @@ class TNFe:
                         },
                     )
                     cofinsqtde: (
-                        None | TNFe.InfNFe.Det.Imposto.COFINS.COFINSQtde
+                        TNFe.InfNFe.Det.Imposto.COFINS.COFINSQtde | None
                     ) = field(
                         default=None,
                         metadata={
@@ -5518,7 +5518,7 @@ class TNFe:
                         },
                     )
                     cofinsnt: (
-                        None | TNFe.InfNFe.Det.Imposto.COFINS.COFINSNT
+                        TNFe.InfNFe.Det.Imposto.COFINS.COFINSNT | None
                     ) = field(
                         default=None,
                         metadata={
@@ -5528,7 +5528,7 @@ class TNFe:
                         },
                     )
                     cofinsoutr: (
-                        None | TNFe.InfNFe.Det.Imposto.COFINS.COFINSOutr
+                        TNFe.InfNFe.Det.Imposto.COFINS.COFINSOutr | None
                     ) = field(
                         default=None,
                         metadata={
@@ -5727,7 +5727,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        v_bc: None | str = field(
+                        v_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBC",
@@ -5737,7 +5737,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_cofins: None | str = field(
+                        p_cofins: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pCOFINS",
@@ -5747,7 +5747,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        q_bcprod: None | str = field(
+                        q_bcprod: str | None = field(
                             default=None,
                             metadata={
                                 "name": "qBCProd",
@@ -5757,7 +5757,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{1,4})?",
                             },
                         )
-                        v_aliq_prod: None | str = field(
+                        v_aliq_prod: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vAliqProd",
@@ -5789,7 +5789,7 @@ class TNFe:
                         ST compõe o valor total da NFe
                     """
 
-                    v_bc: None | str = field(
+                    v_bc: str | None = field(
                         default=None,
                         metadata={
                             "name": "vBC",
@@ -5799,7 +5799,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         },
                     )
-                    p_cofins: None | str = field(
+                    p_cofins: str | None = field(
                         default=None,
                         metadata={
                             "name": "pCOFINS",
@@ -5809,7 +5809,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                         },
                     )
-                    q_bcprod: None | str = field(
+                    q_bcprod: str | None = field(
                         default=None,
                         metadata={
                             "name": "qBCProd",
@@ -5819,7 +5819,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,11}|[1-9]{1}[0-9]{0,11}(\.[0-9]{4})?",
                         },
                     )
-                    v_aliq_prod: None | str = field(
+                    v_aliq_prod: str | None = field(
                         default=None,
                         metadata={
                             "name": "vAliqProd",
@@ -5838,7 +5838,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         }
                     )
-                    ind_soma_cofinsst: None | COFINSSTindSomaCOFINSST = field(
+                    ind_soma_cofinsst: COFINSSTindSomaCOFINSST | None = field(
                         default=None,
                         metadata={
                             "name": "indSomaCOFINSST",
@@ -5888,7 +5888,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         }
                     )
-                    v_bcfcpufdest: None | str = field(
+                    v_bcfcpufdest: str | None = field(
                         default=None,
                         metadata={
                             "name": "vBCFCPUFDest",
@@ -5898,7 +5898,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         },
                     )
-                    p_fcpufdest: None | str = field(
+                    p_fcpufdest: str | None = field(
                         default=None,
                         metadata={
                             "name": "pFCPUFDest",
@@ -5934,7 +5934,7 @@ class TNFe:
                             "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                         }
                     )
-                    v_fcpufdest: None | str = field(
+                    v_fcpufdest: str | None = field(
                         default=None,
                         metadata={
                             "name": "vFCPUFDest",
@@ -6026,7 +6026,7 @@ class TNFe:
                         Previsto no Pagamento Antecipado
                     """
 
-                    icms00: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS00 = field(
+                    icms00: TNFe.InfNFe.Det.Imposto.ICMS.ICMS00 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS00",
@@ -6034,7 +6034,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms02: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS02 = field(
+                    icms02: TNFe.InfNFe.Det.Imposto.ICMS.ICMS02 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS02",
@@ -6042,7 +6042,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms10: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS10 = field(
+                    icms10: TNFe.InfNFe.Det.Imposto.ICMS.ICMS10 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS10",
@@ -6050,7 +6050,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms15: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS15 = field(
+                    icms15: TNFe.InfNFe.Det.Imposto.ICMS.ICMS15 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS15",
@@ -6058,7 +6058,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms20: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS20 = field(
+                    icms20: TNFe.InfNFe.Det.Imposto.ICMS.ICMS20 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS20",
@@ -6066,7 +6066,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms30: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS30 = field(
+                    icms30: TNFe.InfNFe.Det.Imposto.ICMS.ICMS30 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS30",
@@ -6074,7 +6074,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms40: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS40 = field(
+                    icms40: TNFe.InfNFe.Det.Imposto.ICMS.ICMS40 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS40",
@@ -6082,7 +6082,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms51: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS51 = field(
+                    icms51: TNFe.InfNFe.Det.Imposto.ICMS.ICMS51 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS51",
@@ -6090,7 +6090,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms53: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS53 = field(
+                    icms53: TNFe.InfNFe.Det.Imposto.ICMS.ICMS53 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS53",
@@ -6098,7 +6098,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms60: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS60 = field(
+                    icms60: TNFe.InfNFe.Det.Imposto.ICMS.ICMS60 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS60",
@@ -6106,7 +6106,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms61: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS61 = field(
+                    icms61: TNFe.InfNFe.Det.Imposto.ICMS.ICMS61 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS61",
@@ -6114,7 +6114,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms70: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS70 = field(
+                    icms70: TNFe.InfNFe.Det.Imposto.ICMS.ICMS70 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS70",
@@ -6122,7 +6122,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icms90: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMS90 = field(
+                    icms90: TNFe.InfNFe.Det.Imposto.ICMS.ICMS90 | None = field(
                         default=None,
                         metadata={
                             "name": "ICMS90",
@@ -6130,7 +6130,7 @@ class TNFe:
                             "namespace": "http://www.portalfiscal.inf.br/nfe",
                         },
                     )
-                    icmspart: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMSPart = (
+                    icmspart: TNFe.InfNFe.Det.Imposto.ICMS.ICMSPart | None = (
                         field(
                             default=None,
                             metadata={
@@ -6140,7 +6140,7 @@ class TNFe:
                             },
                         )
                     )
-                    icmsst: None | TNFe.InfNFe.Det.Imposto.ICMS.ICMSST = field(
+                    icmsst: TNFe.InfNFe.Det.Imposto.ICMS.ICMSST | None = field(
                         default=None,
                         metadata={
                             "name": "ICMSST",
@@ -6149,7 +6149,7 @@ class TNFe:
                         },
                     )
                     icmssn101: (
-                        None | TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN101
+                        TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN101 | None
                     ) = field(
                         default=None,
                         metadata={
@@ -6159,7 +6159,7 @@ class TNFe:
                         },
                     )
                     icmssn102: (
-                        None | TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN102
+                        TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN102 | None
                     ) = field(
                         default=None,
                         metadata={
@@ -6169,7 +6169,7 @@ class TNFe:
                         },
                     )
                     icmssn201: (
-                        None | TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN201
+                        TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN201 | None
                     ) = field(
                         default=None,
                         metadata={
@@ -6179,7 +6179,7 @@ class TNFe:
                         },
                     )
                     icmssn202: (
-                        None | TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN202
+                        TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN202 | None
                     ) = field(
                         default=None,
                         metadata={
@@ -6189,7 +6189,7 @@ class TNFe:
                         },
                     )
                     icmssn500: (
-                        None | TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN500
+                        TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN500 | None
                     ) = field(
                         default=None,
                         metadata={
@@ -6199,7 +6199,7 @@ class TNFe:
                         },
                     )
                     icmssn900: (
-                        None | TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN900
+                        TNFe.InfNFe.Det.Imposto.ICMS.ICMSSN900 | None
                     ) = field(
                         default=None,
                         metadata={
@@ -6209,8 +6209,8 @@ class TNFe:
                         },
                     )
                     icmsprevisto_pagto_antecip: (
-                        None
-                        | TNFe.InfNFe.Det.Imposto.ICMS.ICMSPrevistoPagtoAntecip
+                        TNFe.InfNFe.Det.Imposto.ICMS.ICMSPrevistoPagtoAntecip
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -6290,7 +6290,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        p_fcp: None | str = field(
+                        p_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCP",
@@ -6300,7 +6300,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcp: None | str = field(
+                        v_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCP",
@@ -6336,7 +6336,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        q_bcmono: None | str = field(
+                        q_bcmono: str | None = field(
                             default=None,
                             metadata={
                                 "name": "qBCMono",
@@ -6460,7 +6460,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcp: None | str = field(
+                        v_bcfcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCP",
@@ -6470,7 +6470,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcp: None | str = field(
+                        p_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCP",
@@ -6480,7 +6480,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcp: None | str = field(
+                        v_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCP",
@@ -6498,7 +6498,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        p_mvast: None | str = field(
+                        p_mvast: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pMVAST",
@@ -6508,7 +6508,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_red_bcst: None | str = field(
+                        p_red_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCST",
@@ -6545,7 +6545,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcpst: None | str = field(
+                        v_bcfcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPST",
@@ -6555,7 +6555,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpst: None | str = field(
+                        p_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPST",
@@ -6565,7 +6565,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpst: None | str = field(
+                        v_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPST",
@@ -6575,7 +6575,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icmsstdeson: None | str = field(
+                        v_icmsstdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSSTDeson",
@@ -6585,7 +6585,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icmsst: None | ICMS10motDesICMSST = field(
+                        mot_des_icmsst: ICMS10motDesICMSST | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMSST",
@@ -6632,7 +6632,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        q_bcmono: None | str = field(
+                        q_bcmono: str | None = field(
                             default=None,
                             metadata={
                                 "name": "qBCMono",
@@ -6660,7 +6660,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        q_bcmono_reten: None | str = field(
+                        q_bcmono_reten: str | None = field(
                             default=None,
                             metadata={
                                 "name": "qBCMonoReten",
@@ -6688,7 +6688,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        p_red_ad_rem: None | str = field(
+                        p_red_ad_rem: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedAdRem",
@@ -6698,7 +6698,7 @@ class TNFe:
                                 "pattern": r"0(\.[0-9]{2})?|100(\.00)?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2})?",
                             },
                         )
-                        mot_red_ad_rem: None | ICMS15motRedAdRem = field(
+                        mot_red_ad_rem: ICMS15motRedAdRem | None = field(
                             default=None,
                             metadata={
                                 "name": "motRedAdRem",
@@ -6802,7 +6802,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcp: None | str = field(
+                        v_bcfcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCP",
@@ -6812,7 +6812,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcp: None | str = field(
+                        p_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCP",
@@ -6822,7 +6822,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcp: None | str = field(
+                        v_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCP",
@@ -6832,7 +6832,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icmsdeson: None | str = field(
+                        v_icmsdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSDeson",
@@ -6842,7 +6842,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icms: None | ICMS20motDesICMS = field(
+                        mot_des_icms: ICMS20motDesICMS | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMS",
@@ -6851,7 +6851,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        ind_deduz_deson: None | ICMS20indDeduzDeson = field(
+                        ind_deduz_deson: ICMS20indDeduzDeson | None = field(
                             default=None,
                             metadata={
                                 "name": "indDeduzDeson",
@@ -6924,7 +6924,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        p_mvast: None | str = field(
+                        p_mvast: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pMVAST",
@@ -6934,7 +6934,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_red_bcst: None | str = field(
+                        p_red_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCST",
@@ -6971,7 +6971,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcpst: None | str = field(
+                        v_bcfcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPST",
@@ -6981,7 +6981,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpst: None | str = field(
+                        p_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPST",
@@ -6991,7 +6991,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpst: None | str = field(
+                        v_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPST",
@@ -7001,7 +7001,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icmsdeson: None | str = field(
+                        v_icmsdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSDeson",
@@ -7011,7 +7011,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icms: None | ICMS30motDesICMS = field(
+                        mot_des_icms: ICMS30motDesICMS | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMS",
@@ -7020,7 +7020,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        ind_deduz_deson: None | ICMS30indDeduzDeson = field(
+                        ind_deduz_deson: ICMS30indDeduzDeson | None = field(
                             default=None,
                             metadata={
                                 "name": "indDeduzDeson",
@@ -7078,7 +7078,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        v_icmsdeson: None | str = field(
+                        v_icmsdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSDeson",
@@ -7088,7 +7088,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icms: None | ICMS40motDesICMS = field(
+                        mot_des_icms: ICMS40motDesICMS | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMS",
@@ -7097,7 +7097,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        ind_deduz_deson: None | ICMS40indDeduzDeson = field(
+                        ind_deduz_deson: ICMS40indDeduzDeson | None = field(
                             default=None,
                             metadata={
                                 "name": "indDeduzDeson",
@@ -7156,7 +7156,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        mod_bc: None | ICMS51modBC = field(
+                        mod_bc: ICMS51modBC | None = field(
                             default=None,
                             metadata={
                                 "name": "modBC",
@@ -7165,7 +7165,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        p_red_bc: None | str = field(
+                        p_red_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBC",
@@ -7175,7 +7175,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        c_benef_rbc: None | str = field(
+                        c_benef_rbc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "cBenefRBC",
@@ -7185,7 +7185,7 @@ class TNFe:
                                 "pattern": r"[!-ÿ]{8}|[!-ÿ]{10}",
                             },
                         )
-                        v_bc: None | str = field(
+                        v_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBC",
@@ -7195,7 +7195,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_icms: None | str = field(
+                        p_icms: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pICMS",
@@ -7205,7 +7205,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmsop: None | str = field(
+                        v_icmsop: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSOp",
@@ -7215,7 +7215,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_dif: None | str = field(
+                        p_dif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pDif",
@@ -7225,7 +7225,7 @@ class TNFe:
                                 "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
                             },
                         )
-                        v_icmsdif: None | str = field(
+                        v_icmsdif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSDif",
@@ -7235,7 +7235,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icms: None | str = field(
+                        v_icms: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMS",
@@ -7245,7 +7245,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_bcfcp: None | str = field(
+                        v_bcfcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCP",
@@ -7255,7 +7255,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcp: None | str = field(
+                        p_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCP",
@@ -7265,7 +7265,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcp: None | str = field(
+                        v_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCP",
@@ -7275,7 +7275,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpdif: None | str = field(
+                        p_fcpdif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPDif",
@@ -7285,7 +7285,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpdif: None | str = field(
+                        v_fcpdif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPDif",
@@ -7295,7 +7295,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_fcpefet: None | str = field(
+                        v_fcpefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPEfet",
@@ -7339,7 +7339,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        q_bcmono: None | str = field(
+                        q_bcmono: str | None = field(
                             default=None,
                             metadata={
                                 "name": "qBCMono",
@@ -7349,7 +7349,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
                             },
                         )
-                        ad_rem_icms: None | str = field(
+                        ad_rem_icms: str | None = field(
                             default=None,
                             metadata={
                                 "name": "adRemICMS",
@@ -7359,7 +7359,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmsmono_op: None | str = field(
+                        v_icmsmono_op: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSMonoOp",
@@ -7369,7 +7369,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_dif: None | str = field(
+                        p_dif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pDif",
@@ -7379,7 +7379,7 @@ class TNFe:
                                 "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
                             },
                         )
-                        v_icmsmono_dif: None | str = field(
+                        v_icmsmono_dif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSMonoDif",
@@ -7389,7 +7389,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icmsmono: None | str = field(
+                        v_icmsmono: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSMono",
@@ -7399,7 +7399,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        q_bcmono_dif: None | str = field(
+                        q_bcmono_dif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "qBCMonoDif",
@@ -7409,7 +7409,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{1,4}|[1-9]{1}[0-9]{0,10}|[1-9]{1}[0-9]{0,10}(\.[0-9]{1,4})?",
                             },
                         )
-                        ad_rem_icmsdif: None | str = field(
+                        ad_rem_icmsdif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "adRemICMSDif",
@@ -7465,7 +7465,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        v_bcstret: None | str = field(
+                        v_bcstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCSTRet",
@@ -7475,7 +7475,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_st: None | str = field(
+                        p_st: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pST",
@@ -7485,7 +7485,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmssubstituto: None | str = field(
+                        v_icmssubstituto: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSSubstituto",
@@ -7495,7 +7495,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icmsstret: None | str = field(
+                        v_icmsstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSSTRet",
@@ -7505,7 +7505,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_bcfcpstret: None | str = field(
+                        v_bcfcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPSTRet",
@@ -7515,7 +7515,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpstret: None | str = field(
+                        p_fcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPSTRet",
@@ -7525,7 +7525,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpstret: None | str = field(
+                        v_fcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPSTRet",
@@ -7535,7 +7535,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_red_bcefet: None | str = field(
+                        p_red_bcefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCEfet",
@@ -7545,7 +7545,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_bcefet: None | str = field(
+                        v_bcefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCEfet",
@@ -7555,7 +7555,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_icmsefet: None | str = field(
+                        p_icmsefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pICMSEfet",
@@ -7565,7 +7565,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmsefet: None | str = field(
+                        v_icmsefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSEfet",
@@ -7605,7 +7605,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        q_bcmono_ret: None | str = field(
+                        q_bcmono_ret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "qBCMonoRet",
@@ -7752,7 +7752,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcp: None | str = field(
+                        v_bcfcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCP",
@@ -7762,7 +7762,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcp: None | str = field(
+                        p_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCP",
@@ -7772,7 +7772,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcp: None | str = field(
+                        v_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCP",
@@ -7790,7 +7790,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        p_mvast: None | str = field(
+                        p_mvast: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pMVAST",
@@ -7800,7 +7800,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_red_bcst: None | str = field(
+                        p_red_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCST",
@@ -7837,7 +7837,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcpst: None | str = field(
+                        v_bcfcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPST",
@@ -7847,7 +7847,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpst: None | str = field(
+                        p_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPST",
@@ -7857,7 +7857,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpst: None | str = field(
+                        v_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPST",
@@ -7867,7 +7867,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icmsdeson: None | str = field(
+                        v_icmsdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSDeson",
@@ -7877,7 +7877,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icms: None | ICMS70motDesICMS = field(
+                        mot_des_icms: ICMS70motDesICMS | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMS",
@@ -7886,7 +7886,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        ind_deduz_deson: None | ICMS70indDeduzDeson = field(
+                        ind_deduz_deson: ICMS70indDeduzDeson | None = field(
                             default=None,
                             metadata={
                                 "name": "indDeduzDeson",
@@ -7895,7 +7895,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        v_icmsstdeson: None | str = field(
+                        v_icmsstdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSSTDeson",
@@ -7905,7 +7905,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icmsst: None | ICMS70motDesICMSST = field(
+                        mot_des_icmsst: ICMS70motDesICMSST | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMSST",
@@ -7999,7 +7999,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        mod_bc: None | ICMS90modBC = field(
+                        mod_bc: ICMS90modBC | None = field(
                             default=None,
                             metadata={
                                 "name": "modBC",
@@ -8008,7 +8008,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        v_bc: None | str = field(
+                        v_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBC",
@@ -8018,7 +8018,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_red_bc: None | str = field(
+                        p_red_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBC",
@@ -8028,7 +8028,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        c_benef_rbc: None | str = field(
+                        c_benef_rbc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "cBenefRBC",
@@ -8038,7 +8038,7 @@ class TNFe:
                                 "pattern": r"[!-ÿ]{8}|[!-ÿ]{10}",
                             },
                         )
-                        p_icms: None | str = field(
+                        p_icms: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pICMS",
@@ -8048,7 +8048,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmsop: None | str = field(
+                        v_icmsop: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSOp",
@@ -8058,7 +8058,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_dif: None | str = field(
+                        p_dif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pDif",
@@ -8068,7 +8068,7 @@ class TNFe:
                                 "pattern": r"0(\.[0-9]{2,4})?|[1-9]{1}[0-9]{0,1}(\.[0-9]{2,4})?|100(\.0{2,4})?",
                             },
                         )
-                        v_icmsdif: None | str = field(
+                        v_icmsdif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSDif",
@@ -8078,7 +8078,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icms: None | str = field(
+                        v_icms: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMS",
@@ -8088,7 +8088,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_bcfcp: None | str = field(
+                        v_bcfcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCP",
@@ -8098,7 +8098,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcp: None | str = field(
+                        p_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCP",
@@ -8108,7 +8108,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcp: None | str = field(
+                        v_fcp: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCP",
@@ -8118,7 +8118,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpdif: None | str = field(
+                        p_fcpdif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPDif",
@@ -8128,7 +8128,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpdif: None | str = field(
+                        v_fcpdif: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPDif",
@@ -8138,7 +8138,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_fcpefet: None | str = field(
+                        v_fcpefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPEfet",
@@ -8148,7 +8148,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mod_bcst: None | ICMS90modBCST = field(
+                        mod_bcst: ICMS90modBCST | None = field(
                             default=None,
                             metadata={
                                 "name": "modBCST",
@@ -8157,7 +8157,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        p_mvast: None | str = field(
+                        p_mvast: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pMVAST",
@@ -8167,7 +8167,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_red_bcst: None | str = field(
+                        p_red_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCST",
@@ -8177,7 +8177,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_bcst: None | str = field(
+                        v_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCST",
@@ -8187,7 +8187,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_icmsst: None | str = field(
+                        p_icmsst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pICMSST",
@@ -8197,7 +8197,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmsst: None | str = field(
+                        v_icmsst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSST",
@@ -8207,7 +8207,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_bcfcpst: None | str = field(
+                        v_bcfcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPST",
@@ -8217,7 +8217,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpst: None | str = field(
+                        p_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPST",
@@ -8227,7 +8227,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpst: None | str = field(
+                        v_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPST",
@@ -8237,7 +8237,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icmsdeson: None | str = field(
+                        v_icmsdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSDeson",
@@ -8247,7 +8247,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icms: None | ICMS90motDesICMS = field(
+                        mot_des_icms: ICMS90motDesICMS | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMS",
@@ -8256,7 +8256,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        ind_deduz_deson: None | ICMS90indDeduzDeson = field(
+                        ind_deduz_deson: ICMS90indDeduzDeson | None = field(
                             default=None,
                             metadata={
                                 "name": "indDeduzDeson",
@@ -8265,7 +8265,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        v_icmsstdeson: None | str = field(
+                        v_icmsstdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSSTDeson",
@@ -8275,7 +8275,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icmsst: None | ICMS90motDesICMSST = field(
+                        mot_des_icmsst: ICMS90motDesICMSST | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMSST",
@@ -8372,7 +8372,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        p_red_bc: None | str = field(
+                        p_red_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBC",
@@ -8408,7 +8408,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        p_mvast: None | str = field(
+                        p_mvast: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pMVAST",
@@ -8418,7 +8418,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_red_bcst: None | str = field(
+                        p_red_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCST",
@@ -8455,7 +8455,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcpst: None | str = field(
+                        v_bcfcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPST",
@@ -8465,7 +8465,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpst: None | str = field(
+                        p_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPST",
@@ -8475,7 +8475,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpst: None | str = field(
+                        v_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPST",
@@ -8501,7 +8501,7 @@ class TNFe:
                                 "namespace": "http://www.portalfiscal.inf.br/nfe",
                             }
                         )
-                        v_icmsdeson: None | str = field(
+                        v_icmsdeson: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSDeson",
@@ -8511,7 +8511,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mot_des_icms: None | ICMSPartmotDesICMS = field(
+                        mot_des_icms: ICMSPartmotDesICMS | None = field(
                             default=None,
                             metadata={
                                 "name": "motDesICMS",
@@ -8520,7 +8520,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        ind_deduz_deson: None | ICMSPartindDeduzDeson = field(
+                        ind_deduz_deson: ICMSPartindDeduzDeson | None = field(
                             default=None,
                             metadata={
                                 "name": "indDeduzDeson",
@@ -8590,7 +8590,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        p_st: None | str = field(
+                        p_st: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pST",
@@ -8600,7 +8600,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmssubstituto: None | str = field(
+                        v_icmssubstituto: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSSubstituto",
@@ -8619,7 +8619,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcpstret: None | str = field(
+                        v_bcfcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPSTRet",
@@ -8629,7 +8629,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpstret: None | str = field(
+                        p_fcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPSTRet",
@@ -8639,7 +8639,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpstret: None | str = field(
+                        v_fcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPSTRet",
@@ -8667,7 +8667,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        p_red_bcefet: None | str = field(
+                        p_red_bcefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCEfet",
@@ -8677,7 +8677,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_bcefet: None | str = field(
+                        v_bcefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCEfet",
@@ -8687,7 +8687,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_icmsefet: None | str = field(
+                        p_icmsefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pICMSEfet",
@@ -8697,7 +8697,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmsefet: None | str = field(
+                        v_icmsefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSEfet",
@@ -8772,7 +8772,7 @@ class TNFe:
                             (v.2.0)
                         """
 
-                        orig: None | Torig = field(
+                        orig: Torig | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -8847,7 +8847,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        p_mvast: None | str = field(
+                        p_mvast: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pMVAST",
@@ -8857,7 +8857,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_red_bcst: None | str = field(
+                        p_red_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCST",
@@ -8894,7 +8894,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcpst: None | str = field(
+                        v_bcfcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPST",
@@ -8904,7 +8904,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpst: None | str = field(
+                        p_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPST",
@@ -8914,7 +8914,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpst: None | str = field(
+                        v_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPST",
@@ -9000,7 +9000,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        p_mvast: None | str = field(
+                        p_mvast: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pMVAST",
@@ -9010,7 +9010,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_red_bcst: None | str = field(
+                        p_red_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCST",
@@ -9047,7 +9047,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             }
                         )
-                        v_bcfcpst: None | str = field(
+                        v_bcfcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPST",
@@ -9057,7 +9057,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpst: None | str = field(
+                        p_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPST",
@@ -9067,7 +9067,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpst: None | str = field(
+                        v_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPST",
@@ -9123,7 +9123,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        v_bcstret: None | str = field(
+                        v_bcstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCSTRet",
@@ -9133,7 +9133,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_st: None | str = field(
+                        p_st: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pST",
@@ -9143,7 +9143,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmssubstituto: None | str = field(
+                        v_icmssubstituto: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSSubstituto",
@@ -9153,7 +9153,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_icmsstret: None | str = field(
+                        v_icmsstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSSTRet",
@@ -9163,7 +9163,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_bcfcpstret: None | str = field(
+                        v_bcfcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPSTRet",
@@ -9173,7 +9173,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpstret: None | str = field(
+                        p_fcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPSTRet",
@@ -9183,7 +9183,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpstret: None | str = field(
+                        v_fcpstret: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPSTRet",
@@ -9193,7 +9193,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_red_bcefet: None | str = field(
+                        p_red_bcefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCEfet",
@@ -9203,7 +9203,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_bcefet: None | str = field(
+                        v_bcefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCEfet",
@@ -9213,7 +9213,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_icmsefet: None | str = field(
+                        p_icmsefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pICMSEfet",
@@ -9223,7 +9223,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmsefet: None | str = field(
+                        v_icmsefet: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSEfet",
@@ -9276,7 +9276,7 @@ class TNFe:
                             da LC 123 (Simples Nacional) (v2.0)
                         """
 
-                        orig: None | Torig = field(
+                        orig: Torig | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -9291,7 +9291,7 @@ class TNFe:
                                 "white_space": "preserve",
                             }
                         )
-                        mod_bc: None | ICMSSN900modBC = field(
+                        mod_bc: ICMSSN900modBC | None = field(
                             default=None,
                             metadata={
                                 "name": "modBC",
@@ -9300,7 +9300,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        v_bc: None | str = field(
+                        v_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBC",
@@ -9310,7 +9310,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_red_bc: None | str = field(
+                        p_red_bc: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBC",
@@ -9320,7 +9320,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_icms: None | str = field(
+                        p_icms: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pICMS",
@@ -9330,7 +9330,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icms: None | str = field(
+                        v_icms: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMS",
@@ -9340,7 +9340,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        mod_bcst: None | ICMSSN900modBCST = field(
+                        mod_bcst: ICMSSN900modBCST | None = field(
                             default=None,
                             metadata={
                                 "name": "modBCST",
@@ -9349,7 +9349,7 @@ class TNFe:
                                 "white_space": "preserve",
                             },
                         )
-                        p_mvast: None | str = field(
+                        p_mvast: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pMVAST",
@@ -9359,7 +9359,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        p_red_bcst: None | str = field(
+                        p_red_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pRedBCST",
@@ -9369,7 +9369,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_bcst: None | str = field(
+                        v_bcst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCST",
@@ -9379,7 +9379,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_icmsst: None | str = field(
+                        p_icmsst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pICMSST",
@@ -9389,7 +9389,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_icmsst: None | str = field(
+                        v_icmsst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vICMSST",
@@ -9399,7 +9399,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        v_bcfcpst: None | str = field(
+                        v_bcfcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vBCFCPST",
@@ -9409,7 +9409,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_fcpst: None | str = field(
+                        p_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pFCPST",
@@ -9419,7 +9419,7 @@ class TNFe:
                                 "pattern": r"0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_fcpst: None | str = field(
+                        v_fcpst: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vFCPST",
@@ -9429,7 +9429,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                             },
                         )
-                        p_cred_sn: None | str = field(
+                        p_cred_sn: str | None = field(
                             default=None,
                             metadata={
                                 "name": "pCredSN",
@@ -9439,7 +9439,7 @@ class TNFe:
                                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
                             },
                         )
-                        v_cred_icmssn: None | str = field(
+                        v_cred_icmssn: str | None = field(
                             default=None,
                             metadata={
                                 "name": "vCredICMSSN",
@@ -9593,7 +9593,7 @@ class TNFe:
                             "pattern": r"[0-9]{2}.[0-9]{2}",
                         }
                     )
-                    v_deducao: None | str = field(
+                    v_deducao: str | None = field(
                         default=None,
                         metadata={
                             "name": "vDeducao",
@@ -9603,7 +9603,7 @@ class TNFe:
                             "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         },
                     )
-                    v_outro: None | str = field(
+                    v_outro: str | None = field(
                         default=None,
                         metadata={
                             "name": "vOutro",
@@ -9613,7 +9613,7 @@ class TNFe:
                             "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         },
                     )
-                    v_desc_incond: None | str = field(
+                    v_desc_incond: str | None = field(
                         default=None,
                         metadata={
                             "name": "vDescIncond",
@@ -9623,7 +9623,7 @@ class TNFe:
                             "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         },
                     )
-                    v_desc_cond: None | str = field(
+                    v_desc_cond: str | None = field(
                         default=None,
                         metadata={
                             "name": "vDescCond",
@@ -9633,7 +9633,7 @@ class TNFe:
                             "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                         },
                     )
-                    v_issret: None | str = field(
+                    v_issret: str | None = field(
                         default=None,
                         metadata={
                             "name": "vISSRet",
@@ -9651,7 +9651,7 @@ class TNFe:
                             "white_space": "preserve",
                         }
                     )
-                    c_servico: None | str = field(
+                    c_servico: str | None = field(
                         default=None,
                         metadata={
                             "name": "cServico",
@@ -9663,7 +9663,7 @@ class TNFe:
                             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                         },
                     )
-                    c_mun: None | str = field(
+                    c_mun: str | None = field(
                         default=None,
                         metadata={
                             "name": "cMun",
@@ -9673,7 +9673,7 @@ class TNFe:
                             "pattern": r"[0-9]{7}",
                         },
                     )
-                    c_pais: None | str = field(
+                    c_pais: str | None = field(
                         default=None,
                         metadata={
                             "name": "cPais",
@@ -9683,7 +9683,7 @@ class TNFe:
                             "pattern": r"[0-9]{1,4}",
                         },
                     )
-                    n_processo: None | str = field(
+                    n_processo: str | None = field(
                         default=None,
                         metadata={
                             "name": "nProcesso",
@@ -9753,7 +9753,7 @@ class TNFe:
                     o item da NF-e)
                 """
 
-                obs_cont: None | TNFe.InfNFe.Det.ObsItem.ObsCont = field(
+                obs_cont: TNFe.InfNFe.Det.ObsItem.ObsCont | None = field(
                     default=None,
                     metadata={
                         "name": "obsCont",
@@ -9761,7 +9761,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                obs_fisco: None | TNFe.InfNFe.Det.ObsItem.ObsFisco = field(
+                obs_fisco: TNFe.InfNFe.Det.ObsItem.ObsFisco | None = field(
                     default=None,
                     metadata={
                         "name": "obsFisco",
@@ -9837,7 +9837,7 @@ class TNFe:
                         "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
                     }
                 )
-                n_item: None | str = field(
+                n_item: str | None = field(
                     default=None,
                     metadata={
                         "name": "nItem",
@@ -9862,7 +9862,7 @@ class TNFe:
                 por fora IBS, CBS e IS
             """
 
-            v_prod_liq_tot: None | str = field(
+            v_prod_liq_tot: str | None = field(
                 default=None,
                 metadata={
                     "name": "vProdLiqTot",
@@ -9879,7 +9879,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 }
             )
-            issqntot: None | TNFe.InfNFe.Total.ISSQNtot = field(
+            issqntot: TNFe.InfNFe.Total.ISSQNtot | None = field(
                 default=None,
                 metadata={
                     "name": "ISSQNtot",
@@ -9887,7 +9887,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            ret_trib: None | TNFe.InfNFe.Total.RetTrib = field(
+            ret_trib: TNFe.InfNFe.Total.RetTrib | None = field(
                 default=None,
                 metadata={
                     "name": "retTrib",
@@ -9895,7 +9895,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            istot: None | TISTot = field(
+            istot: TISTot | None = field(
                 default=None,
                 metadata={
                     "name": "ISTot",
@@ -9903,7 +9903,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            ibscbstot: None | TIBSCBSMonoTot = field(
+            ibscbstot: TIBSCBSMonoTot | None = field(
                 default=None,
                 metadata={
                     "name": "IBSCBSTot",
@@ -9911,7 +9911,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            v_nftot: None | str = field(
+            v_nftot: str | None = field(
                 default=None,
                 metadata={
                     "name": "vNFTot",
@@ -10000,7 +10000,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     }
                 )
-                v_fcpufdest: None | str = field(
+                v_fcpufdest: str | None = field(
                     default=None,
                     metadata={
                         "name": "vFCPUFDest",
@@ -10010,7 +10010,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_icmsufdest: None | str = field(
+                v_icmsufdest: str | None = field(
                     default=None,
                     metadata={
                         "name": "vICMSUFDest",
@@ -10020,7 +10020,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_icmsufremet: None | str = field(
+                v_icmsufremet: str | None = field(
                     default=None,
                     metadata={
                         "name": "vICMSUFRemet",
@@ -10075,7 +10075,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     }
                 )
-                q_bcmono: None | str = field(
+                q_bcmono: str | None = field(
                     default=None,
                     metadata={
                         "name": "qBCMono",
@@ -10085,7 +10085,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_icmsmono: None | str = field(
+                v_icmsmono: str | None = field(
                     default=None,
                     metadata={
                         "name": "vICMSMono",
@@ -10095,7 +10095,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                q_bcmono_reten: None | str = field(
+                q_bcmono_reten: str | None = field(
                     default=None,
                     metadata={
                         "name": "qBCMonoReten",
@@ -10105,7 +10105,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_icmsmono_reten: None | str = field(
+                v_icmsmono_reten: str | None = field(
                     default=None,
                     metadata={
                         "name": "vICMSMonoReten",
@@ -10115,7 +10115,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                q_bcmono_ret: None | str = field(
+                q_bcmono_ret: str | None = field(
                     default=None,
                     metadata={
                         "name": "qBCMonoRet",
@@ -10125,7 +10125,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_icmsmono_ret: None | str = field(
+                v_icmsmono_ret: str | None = field(
                     default=None,
                     metadata={
                         "name": "vICMSMonoRet",
@@ -10234,7 +10234,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     }
                 )
-                v_tot_trib: None | str = field(
+                v_tot_trib: str | None = field(
                     default=None,
                     metadata={
                         "name": "vTotTrib",
@@ -10266,7 +10266,7 @@ class TNFe:
                     tributação
                 """
 
-                v_serv: None | str = field(
+                v_serv: str | None = field(
                     default=None,
                     metadata={
                         "name": "vServ",
@@ -10276,7 +10276,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_bc: None | str = field(
+                v_bc: str | None = field(
                     default=None,
                     metadata={
                         "name": "vBC",
@@ -10286,7 +10286,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_iss: None | str = field(
+                v_iss: str | None = field(
                     default=None,
                     metadata={
                         "name": "vISS",
@@ -10296,7 +10296,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_pis: None | str = field(
+                v_pis: str | None = field(
                     default=None,
                     metadata={
                         "name": "vPIS",
@@ -10306,7 +10306,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_cofins: None | str = field(
+                v_cofins: str | None = field(
                     default=None,
                     metadata={
                         "name": "vCOFINS",
@@ -10325,7 +10325,7 @@ class TNFe:
                         "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
                     }
                 )
-                v_deducao: None | str = field(
+                v_deducao: str | None = field(
                     default=None,
                     metadata={
                         "name": "vDeducao",
@@ -10335,7 +10335,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_outro: None | str = field(
+                v_outro: str | None = field(
                     default=None,
                     metadata={
                         "name": "vOutro",
@@ -10345,7 +10345,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_desc_incond: None | str = field(
+                v_desc_incond: str | None = field(
                     default=None,
                     metadata={
                         "name": "vDescIncond",
@@ -10355,7 +10355,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_desc_cond: None | str = field(
+                v_desc_cond: str | None = field(
                     default=None,
                     metadata={
                         "name": "vDescCond",
@@ -10365,7 +10365,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_issret: None | str = field(
+                v_issret: str | None = field(
                     default=None,
                     metadata={
                         "name": "vISSRet",
@@ -10375,7 +10375,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                c_reg_trib: None | ISSQNtotcRegTrib = field(
+                c_reg_trib: ISSQNtotcRegTrib | None = field(
                     default=None,
                     metadata={
                         "name": "cRegTrib",
@@ -10399,7 +10399,7 @@ class TNFe:
                     Social
                 """
 
-                v_ret_pis: None | str = field(
+                v_ret_pis: str | None = field(
                     default=None,
                     metadata={
                         "name": "vRetPIS",
@@ -10409,7 +10409,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_ret_cofins: None | str = field(
+                v_ret_cofins: str | None = field(
                     default=None,
                     metadata={
                         "name": "vRetCOFINS",
@@ -10419,7 +10419,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_ret_csll: None | str = field(
+                v_ret_csll: str | None = field(
                     default=None,
                     metadata={
                         "name": "vRetCSLL",
@@ -10429,7 +10429,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_bcirrf: None | str = field(
+                v_bcirrf: str | None = field(
                     default=None,
                     metadata={
                         "name": "vBCIRRF",
@@ -10439,7 +10439,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_irrf: None | str = field(
+                v_irrf: str | None = field(
                     default=None,
                     metadata={
                         "name": "vIRRF",
@@ -10449,7 +10449,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_bcret_prev: None | str = field(
+                v_bcret_prev: str | None = field(
                     default=None,
                     metadata={
                         "name": "vBCRetPrev",
@@ -10459,7 +10459,7 @@ class TNFe:
                         "pattern": r"0\.[0-9]{1}[1-9]{1}|0\.[1-9]{1}[0-9]{1}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_ret_prev: None | str = field(
+                v_ret_prev: str | None = field(
                     default=None,
                     metadata={
                         "name": "vRetPrev",
@@ -10497,14 +10497,14 @@ class TNFe:
                     "white_space": "preserve",
                 }
             )
-            transporta: None | TNFe.InfNFe.Transp.Transporta = field(
+            transporta: TNFe.InfNFe.Transp.Transporta | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            ret_transp: None | TNFe.InfNFe.Transp.RetTransp = field(
+            ret_transp: TNFe.InfNFe.Transp.RetTransp | None = field(
                 default=None,
                 metadata={
                     "name": "retTransp",
@@ -10512,7 +10512,7 @@ class TNFe:
                     "namespace": "http://www.portalfiscal.inf.br/nfe",
                 },
             )
-            veic_transp: None | TVeiculo = field(
+            veic_transp: TVeiculo | None = field(
                 default=None,
                 metadata={
                     "name": "veicTransp",
@@ -10528,7 +10528,7 @@ class TNFe:
                     "max_occurs": 5,
                 },
             )
-            vagao: None | str = field(
+            vagao: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10539,7 +10539,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            balsa: None | str = field(
+            balsa: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10571,7 +10571,7 @@ class TNFe:
                 :ivar uf: Sigla da UF
                 """
 
-                cnpj: None | str = field(
+                cnpj: str | None = field(
                     default=None,
                     metadata={
                         "name": "CNPJ",
@@ -10582,7 +10582,7 @@ class TNFe:
                         "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                     },
                 )
-                cpf: None | str = field(
+                cpf: str | None = field(
                     default=None,
                     metadata={
                         "name": "CPF",
@@ -10593,7 +10593,7 @@ class TNFe:
                         "pattern": r"[0-9]{11}",
                     },
                 )
-                x_nome: None | str = field(
+                x_nome: str | None = field(
                     default=None,
                     metadata={
                         "name": "xNome",
@@ -10605,7 +10605,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                ie: None | str = field(
+                ie: str | None = field(
                     default=None,
                     metadata={
                         "name": "IE",
@@ -10616,7 +10616,7 @@ class TNFe:
                         "pattern": r"ISENTO|[0-9]{2,14}",
                     },
                 )
-                x_ender: None | str = field(
+                x_ender: str | None = field(
                     default=None,
                     metadata={
                         "name": "xEnder",
@@ -10628,7 +10628,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                x_mun: None | str = field(
+                x_mun: str | None = field(
                     default=None,
                     metadata={
                         "name": "xMun",
@@ -10640,7 +10640,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                uf: None | TUf = field(
+                uf: TUf | None = field(
                     default=None,
                     metadata={
                         "name": "UF",
@@ -10728,7 +10728,7 @@ class TNFe:
                 :ivar lacres:
                 """
 
-                q_vol: None | str = field(
+                q_vol: str | None = field(
                     default=None,
                     metadata={
                         "name": "qVol",
@@ -10738,7 +10738,7 @@ class TNFe:
                         "pattern": r"[0-9]{1,15}",
                     },
                 )
-                esp: None | str = field(
+                esp: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -10749,7 +10749,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                marca: None | str = field(
+                marca: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -10760,7 +10760,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                n_vol: None | str = field(
+                n_vol: str | None = field(
                     default=None,
                     metadata={
                         "name": "nVol",
@@ -10772,7 +10772,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                peso_l: None | str = field(
+                peso_l: str | None = field(
                     default=None,
                     metadata={
                         "name": "pesoL",
@@ -10782,7 +10782,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{3}|[1-9]{1}[0-9]{0,11}(\.[0-9]{3})?",
                     },
                 )
-                peso_b: None | str = field(
+                peso_b: str | None = field(
                     default=None,
                     metadata={
                         "name": "pesoB",
@@ -10826,7 +10826,7 @@ class TNFe:
             :ivar dup: Dados das duplicatas NT 2011/004
             """
 
-            fat: None | TNFe.InfNFe.Cobr.Fat = field(
+            fat: TNFe.InfNFe.Cobr.Fat | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10851,7 +10851,7 @@ class TNFe:
                 :ivar v_liq: Valor líquido da fatura
                 """
 
-                n_fat: None | str = field(
+                n_fat: str | None = field(
                     default=None,
                     metadata={
                         "name": "nFat",
@@ -10863,7 +10863,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                v_orig: None | str = field(
+                v_orig: str | None = field(
                     default=None,
                     metadata={
                         "name": "vOrig",
@@ -10873,7 +10873,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_desc: None | str = field(
+                v_desc: str | None = field(
                     default=None,
                     metadata={
                         "name": "vDesc",
@@ -10883,7 +10883,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     },
                 )
-                v_liq: None | str = field(
+                v_liq: str | None = field(
                     default=None,
                     metadata={
                         "name": "vLiq",
@@ -10903,7 +10903,7 @@ class TNFe:
                 :ivar v_dup: Valor da duplicata
                 """
 
-                n_dup: None | str = field(
+                n_dup: str | None = field(
                     default=None,
                     metadata={
                         "name": "nDup",
@@ -10915,7 +10915,7 @@ class TNFe:
                         "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                     },
                 )
-                d_venc: None | str = field(
+                d_venc: str | None = field(
                     default=None,
                     metadata={
                         "name": "dVenc",
@@ -10952,7 +10952,7 @@ class TNFe:
                     "max_occurs": 100,
                 },
             )
-            v_troco: None | str = field(
+            v_troco: str | None = field(
                 default=None,
                 metadata={
                     "name": "vTroco",
@@ -10985,7 +10985,7 @@ class TNFe:
                     Pagamentos Eletrônicos
                 """
 
-                ind_pag: None | DetPagindPag = field(
+                ind_pag: DetPagindPag | None = field(
                     default=None,
                     metadata={
                         "name": "indPag",
@@ -11003,7 +11003,7 @@ class TNFe:
                         "pattern": r"[0-9]{2}",
                     }
                 )
-                x_pag: None | str = field(
+                x_pag: str | None = field(
                     default=None,
                     metadata={
                         "name": "xPag",
@@ -11024,7 +11024,7 @@ class TNFe:
                         "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
                     }
                 )
-                d_pag: None | str = field(
+                d_pag: str | None = field(
                     default=None,
                     metadata={
                         "name": "dPag",
@@ -11034,7 +11034,7 @@ class TNFe:
                         "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))",
                     },
                 )
-                cnpjpag: None | str = field(
+                cnpjpag: str | None = field(
                     default=None,
                     metadata={
                         "name": "CNPJPag",
@@ -11045,7 +11045,7 @@ class TNFe:
                         "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                     },
                 )
-                ufpag: None | TUfEmi = field(
+                ufpag: TUfEmi | None = field(
                     default=None,
                     metadata={
                         "name": "UFPag",
@@ -11053,7 +11053,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     },
                 )
-                card: None | TNFe.InfNFe.Pag.DetPag.Card = field(
+                card: TNFe.InfNFe.Pag.DetPag.Card | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -11090,7 +11090,7 @@ class TNFe:
                             "white_space": "preserve",
                         }
                     )
-                    cnpj: None | str = field(
+                    cnpj: str | None = field(
                         default=None,
                         metadata={
                             "name": "CNPJ",
@@ -11101,7 +11101,7 @@ class TNFe:
                             "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                         },
                     )
-                    t_band: None | str = field(
+                    t_band: str | None = field(
                         default=None,
                         metadata={
                             "name": "tBand",
@@ -11111,7 +11111,7 @@ class TNFe:
                             "pattern": r"[0-9]{2}",
                         },
                     )
-                    c_aut: None | str = field(
+                    c_aut: str | None = field(
                         default=None,
                         metadata={
                             "name": "cAut",
@@ -11123,7 +11123,7 @@ class TNFe:
                             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                         },
                     )
-                    cnpjreceb: None | str = field(
+                    cnpjreceb: str | None = field(
                         default=None,
                         metadata={
                             "name": "CNPJReceb",
@@ -11134,7 +11134,7 @@ class TNFe:
                             "pattern": r"[0-9A-Z]{12}[0-9]{2}",
                         },
                     )
-                    id_term_pag: None | str = field(
+                    id_term_pag: str | None = field(
                         default=None,
                         metadata={
                             "name": "idTermPag",
@@ -11196,7 +11196,7 @@ class TNFe:
                 referenciado
             """
 
-            inf_ad_fisco: None | str = field(
+            inf_ad_fisco: str | None = field(
                 default=None,
                 metadata={
                     "name": "infAdFisco",
@@ -11208,7 +11208,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            inf_cpl: None | str = field(
+            inf_cpl: str | None = field(
                 default=None,
                 metadata={
                     "name": "infCpl",
@@ -11330,7 +11330,7 @@ class TNFe:
                         "white_space": "preserve",
                     }
                 )
-                tp_ato: None | ProcReftpAto = field(
+                tp_ato: ProcReftpAto | None = field(
                     default=None,
                     metadata={
                         "name": "tpAto",
@@ -11368,7 +11368,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 }
             )
-            x_loc_despacho: None | str = field(
+            x_loc_despacho: str | None = field(
                 default=None,
                 metadata={
                     "name": "xLocDespacho",
@@ -11390,7 +11390,7 @@ class TNFe:
             :ivar x_cont: Informação do contrato
             """
 
-            x_nemp: None | str = field(
+            x_nemp: str | None = field(
                 default=None,
                 metadata={
                     "name": "xNEmp",
@@ -11402,7 +11402,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            x_ped: None | str = field(
+            x_ped: str | None = field(
                 default=None,
                 metadata={
                     "name": "xPed",
@@ -11414,7 +11414,7 @@ class TNFe:
                     "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
                 },
             )
-            x_cont: None | str = field(
+            x_cont: str | None = field(
                 default=None,
                 metadata={
                     "name": "xCont",
@@ -11618,7 +11618,7 @@ class TNFe:
                     "max_occurs": 20,
                 },
             )
-            guia_transito: None | TNFe.InfNFe.Agropecuario.GuiaTransito = (
+            guia_transito: TNFe.InfNFe.Agropecuario.GuiaTransito | None = (
                 field(
                     default=None,
                     metadata={
@@ -11686,7 +11686,7 @@ class TNFe:
                         "namespace": "http://www.portalfiscal.inf.br/nfe",
                     }
                 )
-                serie_guia: None | str = field(
+                serie_guia: str | None = field(
                     default=None,
                     metadata={
                         "name": "serieGuia",

@@ -63,7 +63,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
     class Meta:
         name = "typeFormOfPaymentHistory"
 
-    credit_card: None | TypeCreditCardTypeHistory2 = field(
+    credit_card: TypeCreditCardTypeHistory2 | None = field(
         default=None,
         metadata={
             "name": "CreditCard",
@@ -71,7 +71,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    debit_card: None | TypePaymentCardHistory2 = field(
+    debit_card: TypePaymentCardHistory2 | None = field(
         default=None,
         metadata={
             "name": "DebitCard",
@@ -79,7 +79,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    certificate_history: None | CertificateHistory2 = field(
+    certificate_history: CertificateHistory2 | None = field(
         default=None,
         metadata={
             "name": "CertificateHistory",
@@ -87,7 +87,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    ticket_number_history: None | TicketNumberHistory2 = field(
+    ticket_number_history: TicketNumberHistory2 | None = field(
         default=None,
         metadata={
             "name": "TicketNumberHistory",
@@ -95,7 +95,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    check: None | Check5 = field(
+    check: Check5 | None = field(
         default=None,
         metadata={
             "name": "Check",
@@ -103,7 +103,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    requisition: None | Requisition5 = field(
+    requisition: Requisition5 | None = field(
         default=None,
         metadata={
             "name": "Requisition",
@@ -111,7 +111,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    misc_form_of_payment_history: None | MiscFormOfPaymentHistory2 = field(
+    misc_form_of_payment_history: MiscFormOfPaymentHistory2 | None = field(
         default=None,
         metadata={
             "name": "MiscFormOfPaymentHistory",
@@ -119,7 +119,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    agency_payment_history: None | AgencyPaymentHistory2 = field(
+    agency_payment_history: AgencyPaymentHistory2 | None = field(
         default=None,
         metadata={
             "name": "AgencyPaymentHistory",
@@ -127,7 +127,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    united_nations_history: None | UnitedNationsHistory2 = field(
+    united_nations_history: UnitedNationsHistory2 | None = field(
         default=None,
         metadata={
             "name": "UnitedNationsHistory",
@@ -135,7 +135,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    direct_payment: None | DirectPayment5 = field(
+    direct_payment: DirectPayment5 | None = field(
         default=None,
         metadata={
             "name": "DirectPayment",
@@ -143,7 +143,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/common_v37_0",
         },
     )
-    agent_voucher_history: None | AgentVoucherHistory2 = field(
+    agent_voucher_history: AgentVoucherHistory2 | None = field(
         default=None,
         metadata={
             "name": "AgentVoucherHistory",
@@ -151,7 +151,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    guarantee: None | TypeGuaranteeInformationHistory2 = field(
+    guarantee: TypeGuaranteeInformationHistory2 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -159,7 +159,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    voucher: None | TypeVoucherInformationHistory2 = field(
+    voucher: TypeVoucherInformationHistory2 | None = field(
         default=None,
         metadata={
             "name": "Voucher",
@@ -167,7 +167,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    cash: None | str = field(
+    cash: str | None = field(
         default=None,
         metadata={
             "name": "Cash",
@@ -175,14 +175,14 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    type_value: None | object = field(
+    type_value: object | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -191,7 +191,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -200,7 +200,7 @@ class TypeFormOfPaymentHistory2(TypeKeyElement2):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

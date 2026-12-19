@@ -16,7 +16,7 @@ class HalfOpenTimeRangeStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    end_time: None | XmlTime = field(
+    end_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EndTime",

@@ -44,28 +44,28 @@ class TypeAdvisoryHistory2(TypeKeyElement2):
     class Meta:
         name = "typeAdvisoryHistory"
 
-    type_value: None | TypeAdvisoryType2 = field(
+    type_value: TypeAdvisoryType2 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
             "type": "Attribute",
         },
     )
-    summary: None | str = field(
+    summary: str | None = field(
         default=None,
         metadata={
             "name": "Summary",
@@ -74,7 +74,7 @@ class TypeAdvisoryHistory2(TypeKeyElement2):
             "max_length": 128,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -83,7 +83,7 @@ class TypeAdvisoryHistory2(TypeKeyElement2):
             "max_length": 1000,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -92,14 +92,14 @@ class TypeAdvisoryHistory2(TypeKeyElement2):
             "max_inclusive": 99,
         },
     )
-    geo_political_area_type: None | TypeGeoPoliticalAreaType2 = field(
+    geo_political_area_type: TypeGeoPoliticalAreaType2 | None = field(
         default=None,
         metadata={
             "name": "GeoPoliticalAreaType",
             "type": "Attribute",
         },
     )
-    geo_political_area_code: None | str = field(
+    geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "GeoPoliticalAreaCode",

@@ -108,7 +108,7 @@ class SomeipSdClientEventGroupTimingConfig:
         }
     )
     short_name_fragments: (
-        None | SomeipSdClientEventGroupTimingConfig.ShortNameFragments
+        SomeipSdClientEventGroupTimingConfig.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -117,7 +117,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -125,7 +125,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -133,7 +133,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -141,7 +141,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -149,7 +149,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -157,7 +157,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SomeipSdClientEventGroupTimingConfig.Annotations = (
+    annotations: SomeipSdClientEventGroupTimingConfig.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -167,7 +167,7 @@ class SomeipSdClientEventGroupTimingConfig:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -175,7 +175,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    request_response_delay: None | RequestResponseDelay = field(
+    request_response_delay: RequestResponseDelay | None = field(
         default=None,
         metadata={
             "name": "REQUEST-RESPONSE-DELAY",
@@ -183,7 +183,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    subscribe_eventgroup_retry_delay: None | TimeValue = field(
+    subscribe_eventgroup_retry_delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SUBSCRIBE-EVENTGROUP-RETRY-DELAY",
@@ -191,7 +191,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    subscribe_eventgroup_retry_max: None | PositiveInteger = field(
+    subscribe_eventgroup_retry_max: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SUBSCRIBE-EVENTGROUP-RETRY-MAX",
@@ -199,7 +199,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_to_live: None | PositiveInteger = field(
+    time_to_live: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TIME-TO-LIVE",
@@ -207,14 +207,14 @@ class SomeipSdClientEventGroupTimingConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -222,7 +222,7 @@ class SomeipSdClientEventGroupTimingConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -31,7 +31,7 @@ class AirExchangeTicketBundle:
             "max_occurs": 2,
         },
     )
-    form_of_payment_ref: None | FormOfPaymentRef1 = field(
+    form_of_payment_ref: FormOfPaymentRef1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",
@@ -39,7 +39,7 @@ class AirExchangeTicketBundle:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    waiver_code: None | WaiverCode = field(
+    waiver_code: WaiverCode | None = field(
         default=None,
         metadata={
             "name": "WaiverCode",

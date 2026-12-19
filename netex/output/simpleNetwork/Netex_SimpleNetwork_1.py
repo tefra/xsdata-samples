@@ -908,7 +908,7 @@ obj = PublicationDelivery(
                                             standing_capacity=20,
                                             wheelchair_place_capacity=2
                                         ),
-                                        length=Decimal('20')
+                                        length=Decimal(20)
                                     ),
                                 ]
                             )
@@ -1001,7 +1001,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:hde:RL_001o@SSP0001A+RteP021',
                                         version='any',
-                                        distance=Decimal('110'),
+                                        distance=Decimal(110),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
                                             version='032',
@@ -1016,7 +1016,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001o@RteP021+SSP0002B_a',
                                         version='any',
-                                        distance=Decimal('120'),
+                                        distance=Decimal(120),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
                                             version='any',
@@ -1031,7 +1031,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001o@SSP0001B_a+RteP022',
                                         version='any',
-                                        distance=Decimal('130'),
+                                        distance=Decimal(130),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
                                             version='032',
@@ -1046,7 +1046,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001o@RteP022+RteP025',
                                         version='any',
-                                        distance=Decimal('140'),
+                                        distance=Decimal(140),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
                                             version='any',
@@ -1061,7 +1061,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001o@RteP025+SSP0003C_a',
                                         version='any',
-                                        distance=Decimal('150'),
+                                        distance=Decimal(150),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
                                             version='any',
@@ -1076,7 +1076,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001o@SSP0003C_a5+SSP0003D',
                                         version='any',
-                                        distance=Decimal('160'),
+                                        distance=Decimal(160),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
                                             version='015',
@@ -1091,7 +1091,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001i_01',
                                         version='any',
-                                        distance=Decimal('161'),
+                                        distance=Decimal(161),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
                                             version='015',
@@ -1106,7 +1106,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001i_02',
                                         version='any',
-                                        distance=Decimal('151'),
+                                        distance=Decimal(151),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
                                             version='015',
@@ -1121,7 +1121,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001i_03',
                                         version='any',
-                                        distance=Decimal('141'),
+                                        distance=Decimal(141),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
                                             version='any',
@@ -1136,7 +1136,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001i_04',
                                         version='any',
-                                        distance=Decimal('131'),
+                                        distance=Decimal(131),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
                                             version='any',
@@ -1151,7 +1151,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001i_05',
                                         version='any',
-                                        distance=Decimal('121'),
+                                        distance=Decimal(121),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
                                             version='015',
@@ -1166,7 +1166,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_001i_06',
                                         version='any',
-                                        distance=Decimal('111'),
+                                        distance=Decimal(111),
                                         from_point_ref=RoutePointRefStructure(
                                             value='',
                                             version='any',
@@ -1181,7 +1181,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_002o_06',
                                         version='any',
-                                        distance=Decimal('170'),
+                                        distance=Decimal(170),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
                                             version='015',
@@ -1196,7 +1196,7 @@ obj = PublicationDelivery(
                                     RouteLink(
                                         id='hde:RL_002i_01',
                                         version='any',
-                                        distance=Decimal('171'),
+                                        distance=Decimal(171),
                                         from_point_ref=ScheduledStopPointRefStructure(
                                             value='',
                                             version='015',
@@ -1253,7 +1253,7 @@ obj = PublicationDelivery(
                                                                 instruction=MultilingualString(
                                                                     value='3rd road to the left'
                                                                 ),
-                                                                distance=Decimal('100')
+                                                                distance=Decimal(100)
                                                             ),
                                                             RouteInstruction(
                                                                 id='ri3',
@@ -2152,8 +2152,8 @@ obj = PublicationDelivery(
                                             value='Haltstelle A'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         label=MultilingualString(
                                             value='Towards C'
@@ -2167,8 +2167,8 @@ obj = PublicationDelivery(
                                             value='Haltstelle Ba'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         label=MultilingualString(
                                             value='Towards C'
@@ -2182,8 +2182,8 @@ obj = PublicationDelivery(
                                             value='Haltstelle Bb'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         label=MultilingualString(
                                             value='TowardsA'
@@ -2198,8 +2198,8 @@ obj = PublicationDelivery(
                                             value='Haltstelle Ca'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         label=MultilingualString(
                                             value='Towards D'
@@ -2214,8 +2214,8 @@ obj = PublicationDelivery(
                                             value='Haltstelle D'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         )
                                     ),
                                     ScheduledStopPoint(
@@ -2226,8 +2226,8 @@ obj = PublicationDelivery(
                                             value='Haltstelle Cb'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         label=MultilingualString(
                                             value='Towards A'
@@ -2242,8 +2242,8 @@ obj = PublicationDelivery(
                                             value='Haltstelle D'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         )
                                     ),
                                 ]

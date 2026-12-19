@@ -18,7 +18,7 @@ class LinkVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Link_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -26,7 +26,7 @@ class LinkVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distance: None | Decimal = field(
+    distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -34,14 +34,14 @@ class LinkVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    types: None | LinkTypeRefsRelStructure = field(
+    types: LinkTypeRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    line_string: None | LineString = field(
+    line_string: LineString | None = field(
         default=None,
         metadata={
             "name": "LineString",
@@ -49,14 +49,14 @@ class LinkVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.opengis.net/gml/3.2",
         },
     )
-    projections: None | ProjectionsRelStructure = field(
+    projections: ProjectionsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    passing_through: None | PointsOnLinkRelStructure = field(
+    passing_through: PointsOnLinkRelStructure | None = field(
         default=None,
         metadata={
             "name": "passingThrough",

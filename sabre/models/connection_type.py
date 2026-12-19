@@ -54,14 +54,14 @@ class ConnectionType:
                 "type": "Attribute",
             },
         )
-        min_change_time: None | int = field(
+        min_change_time: int | None = field(
             default=None,
             metadata={
                 "name": "MinChangeTime",
                 "type": "Attribute",
             },
         )
-        connection_info: None | ConnectionLocationConnectionInfo = field(
+        connection_info: ConnectionLocationConnectionInfo | None = field(
             default=None,
             metadata={
                 "name": "ConnectionInfo",

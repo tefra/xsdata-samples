@@ -29,7 +29,7 @@ class Arcpayment:
             "max_length": 128,
         }
     )
-    arcpassword: None | str = field(
+    arcpassword: str | None = field(
         default=None,
         metadata={
             "name": "ARCPassword",

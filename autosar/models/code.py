@@ -98,7 +98,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | Code.ShortNameFragments = field(
+    short_name_fragments: Code.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -106,7 +106,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -114,7 +114,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -122,7 +122,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -130,7 +130,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -138,7 +138,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -146,7 +146,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | Code.Annotations = field(
+    annotations: Code.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -154,7 +154,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    artifact_descriptors: None | Code.ArtifactDescriptors = field(
+    artifact_descriptors: Code.ArtifactDescriptors | None = field(
         default=None,
         metadata={
             "name": "ARTIFACT-DESCRIPTORS",
@@ -162,7 +162,7 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    callback_header_refs: None | Code.CallbackHeaderRefs = field(
+    callback_header_refs: Code.CallbackHeaderRefs | None = field(
         default=None,
         metadata={
             "name": "CALLBACK-HEADER-REFS",
@@ -170,14 +170,14 @@ class Code:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -185,7 +185,7 @@ class Code:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

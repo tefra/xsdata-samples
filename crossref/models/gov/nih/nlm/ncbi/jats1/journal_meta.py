@@ -73,7 +73,7 @@ class JournalMeta:
             "min_occurs": 1,
         },
     )
-    issn_l: None | IssnL = field(
+    issn_l: IssnL | None = field(
         default=None,
         metadata={
             "name": "issn-l",
@@ -86,7 +86,7 @@ class JournalMeta:
             "type": "Element",
         },
     )
-    publisher: None | Publisher = field(
+    publisher: Publisher | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -105,13 +105,13 @@ class JournalMeta:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

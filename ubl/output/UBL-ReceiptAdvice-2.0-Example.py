@@ -306,7 +306,7 @@ obj = ReceiptAdvice(
                 value='1'
             ),
             quantity=Quantity(
-                value=Decimal('90'),
+                value=Decimal(90),
                 unit_code='KGM'
             ),
             actual_delivery_date=ActualDeliveryDate(
@@ -342,11 +342,11 @@ obj = ReceiptAdvice(
                 ),
             ],
             received_quantity=ReceivedQuantity(
-                value=Decimal('90'),
+                value=Decimal(90),
                 unit_code='KGM'
             ),
             short_quantity=ShortQuantity(
-                value=Decimal('10'),
+                value=Decimal(10),
                 unit_code='KGM'
             ),
             item=[

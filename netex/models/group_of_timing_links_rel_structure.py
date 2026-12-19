@@ -15,7 +15,7 @@ class GroupOfTimingLinksRelStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "GroupOfTimingLinks_RelStructure"
 
-    members: None | TimingLinkRefsRelStructure = field(
+    members: TimingLinkRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

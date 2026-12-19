@@ -25,7 +25,7 @@ class BookingSeatAssignmentPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        booking_seat_assignment_rsp: None | BookingSeatAssignmentRsp = field(
+        booking_seat_assignment_rsp: BookingSeatAssignmentRsp | None = field(
             default=None,
             metadata={
                 "name": "BookingSeatAssignmentRsp",
@@ -33,7 +33,7 @@ class BookingSeatAssignmentPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/sharedBooking_v52_0",
             },
         )
-        fault: None | BookingSeatAssignmentPortTypeServiceOutput.Body.Fault = (
+        fault: BookingSeatAssignmentPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -57,7 +57,7 @@ class BookingSeatAssignmentPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class BookingSeatAssignmentPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | BookingSeatAssignmentPortTypeServiceOutput.Body.Fault.Detail
+                BookingSeatAssignmentPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class BookingSeatAssignmentPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

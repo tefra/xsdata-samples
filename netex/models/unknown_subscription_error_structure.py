@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnknownSubscriptionErrorStructure(ErrorCodeStructure):
-    subscription_code: None | SubscriptionQualifierStructure = field(
+    subscription_code: SubscriptionQualifierStructure | None = field(
         default=None,
         metadata={
             "name": "SubscriptionCode",

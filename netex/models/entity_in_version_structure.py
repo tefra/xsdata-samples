@@ -60,7 +60,7 @@ class EntityInVersionStructure(EntityStructure):
             ),
         },
     )
-    alternative_texts: None | AlternativeTextsRelStructure = field(
+    alternative_texts: AlternativeTextsRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeTexts",
@@ -68,20 +68,20 @@ class EntityInVersionStructure(EntityStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    data_source_ref_attribute: None | str = field(
+    data_source_ref_attribute: str | None = field(
         default=None,
         metadata={
             "name": "dataSourceRef",
             "type": "Attribute",
         },
     )
-    created: None | XmlDateTime = field(
+    created: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    changed: None | XmlDateTime = field(
+    changed: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -93,7 +93,7 @@ class EntityInVersionStructure(EntityStructure):
             "type": "Attribute",
         },
     )
-    version: None | str = field(
+    version: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -106,21 +106,21 @@ class EntityInVersionStructure(EntityStructure):
             "type": "Attribute",
         },
     )
-    derived_from_version_ref_attribute: None | str = field(
+    derived_from_version_ref_attribute: str | None = field(
         default=None,
         metadata={
             "name": "derivedFromVersionRef",
             "type": "Attribute",
         },
     )
-    compatible_with_version_frame_version_ref: None | str = field(
+    compatible_with_version_frame_version_ref: str | None = field(
         default=None,
         metadata={
             "name": "compatibleWithVersionFrameVersionRef",
             "type": "Attribute",
         },
     )
-    derived_from_object_ref: None | str = field(
+    derived_from_object_ref: str | None = field(
         default=None,
         metadata={
             "name": "derivedFromObjectRef",
@@ -131,7 +131,7 @@ class EntityInVersionStructure(EntityStructure):
 
 @dataclass(kw_only=True)
 class DataManagedObjectStructure(EntityInVersionStructure):
-    key_list: None | KeyList = field(
+    key_list: KeyList | None = field(
         default=None,
         metadata={
             "name": "keyList",
@@ -139,7 +139,7 @@ class DataManagedObjectStructure(EntityInVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    extensions: None | Extensions2 = field(
+    extensions: Extensions2 | None = field(
         default=None,
         metadata={
             "name": "Extensions",
@@ -147,7 +147,7 @@ class DataManagedObjectStructure(EntityInVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    branding_ref: None | BrandingRef = field(
+    branding_ref: BrandingRef | None = field(
         default=None,
         metadata={
             "name": "BrandingRef",
@@ -155,7 +155,7 @@ class DataManagedObjectStructure(EntityInVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    responsibility_set_ref_attribute: None | str = field(
+    responsibility_set_ref_attribute: str | None = field(
         default=None,
         metadata={
             "name": "responsibilitySetRef",
@@ -166,7 +166,7 @@ class DataManagedObjectStructure(EntityInVersionStructure):
 
 @dataclass(kw_only=True)
 class VersionedChildStructure(EntityInVersionStructure):
-    extensions: None | Extensions2 = field(
+    extensions: Extensions2 | None = field(
         default=None,
         metadata={
             "name": "Extensions",
@@ -181,7 +181,7 @@ class AlternativeTextVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "AlternativeText_VersionedChildStructure"
 
-    data_managed_object_ref: None | VersionOfObjectRefStructure = field(
+    data_managed_object_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "DataManagedObjectRef",
@@ -196,21 +196,21 @@ class AlternativeTextVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    attribute_name: None | str = field(
+    attribute_name: str | None = field(
         default=None,
         metadata={
             "name": "attributeName",
             "type": "Attribute",
         },
     )
-    use_for_language: None | str = field(
+    use_for_language: str | None = field(
         default=None,
         metadata={
             "name": "useForLanguage",
             "type": "Attribute",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -230,7 +230,7 @@ class OperatingDayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    service_calendar_ref: None | ServiceCalendarRef = field(
+    service_calendar_ref: ServiceCalendarRef | None = field(
         default=None,
         metadata={
             "name": "ServiceCalendarRef",
@@ -238,7 +238,7 @@ class OperatingDayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -246,7 +246,7 @@ class OperatingDayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -254,7 +254,7 @@ class OperatingDayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_number: None | int = field(
+    day_number: int | None = field(
         default=None,
         metadata={
             "name": "DayNumber",
@@ -262,7 +262,7 @@ class OperatingDayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -270,7 +270,7 @@ class OperatingDayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    earliest_time: None | XmlTime = field(
+    earliest_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EarliestTime",
@@ -278,7 +278,7 @@ class OperatingDayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_length: None | XmlDuration = field(
+    day_length: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "DayLength",
@@ -293,7 +293,7 @@ class TimebandVersionedChildStructure(DataManagedObjectStructure):
     class Meta:
         name = "Timeband_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -301,7 +301,7 @@ class TimebandVersionedChildStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_time_or_start_event: None | XmlTime | TimeOfDayEnumeration = field(
+    start_time_or_start_event: XmlTime | TimeOfDayEnumeration | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -357,7 +357,7 @@ class ValidityConditionVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "ValidityCondition_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -365,7 +365,7 @@ class ValidityConditionVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -373,7 +373,7 @@ class ValidityConditionVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    conditioned_object_ref: None | VersionOfObjectRefStructure = field(
+    conditioned_object_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "ConditionedObjectRef",
@@ -381,7 +381,7 @@ class ValidityConditionVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    with_condition_ref: None | ValidityConditionRefStructure = field(
+    with_condition_ref: ValidityConditionRefStructure | None = field(
         default=None,
         metadata={
             "name": "WithConditionRef",
@@ -430,7 +430,7 @@ class ValidBetweenVersionStructure(ValidityConditionVersionStructure):
     class Meta:
         name = "ValidBetween_VersionStructure"
 
-    from_date: None | XmlDateTime = field(
+    from_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "FromDate",
@@ -438,7 +438,7 @@ class ValidBetweenVersionStructure(ValidityConditionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_date: None | XmlDateTime = field(
+    to_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "ToDate",
@@ -474,7 +474,7 @@ class ValidityRuleParameterVersionStructure(ValidityConditionVersionStructure):
     class Meta:
         name = "ValidityRuleParameter_VersionStructure"
 
-    rule_object_ref: None | VersionOfObjectRefStructure = field(
+    rule_object_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "RuleObjectRef",
@@ -529,7 +529,7 @@ class ValidityRuleParameterVersionStructure(ValidityConditionVersionStructure):
 
     @dataclass(kw_only=True)
     class AttributeValue:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -539,7 +539,7 @@ class ValidityRuleParameterVersionStructure(ValidityConditionVersionStructure):
 
     @dataclass(kw_only=True)
     class Method:
-        content: None | object = field(
+        content: object | None = field(
             default=None,
             metadata={
                 "type": "Wildcard",
@@ -553,7 +553,7 @@ class ValidityTriggerVersionStructure(ValidityConditionVersionStructure):
     class Meta:
         name = "ValidityTrigger_VersionStructure"
 
-    trigger_object_ref: None | VersionOfObjectRefStructure = field(
+    trigger_object_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "TriggerObjectRef",
@@ -561,7 +561,7 @@ class ValidityTriggerVersionStructure(ValidityConditionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -603,7 +603,7 @@ class DayTypeVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "DayType_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -611,7 +611,7 @@ class DayTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -619,7 +619,7 @@ class DayTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -627,7 +627,7 @@ class DayTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -635,7 +635,7 @@ class DayTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    earliest_time: None | XmlTime = field(
+    earliest_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EarliestTime",
@@ -643,7 +643,7 @@ class DayTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_length: None | XmlDuration = field(
+    day_length: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "DayLength",
@@ -651,14 +651,14 @@ class DayTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    properties: None | PropertiesOfDayRelStructure = field(
+    properties: PropertiesOfDayRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    timebands: None | TimebandsRelStructure = field(
+    timebands: TimebandsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -743,11 +743,11 @@ class ValidDuringVersionStructure(ValidBetweenVersionStructure):
         name = "ValidDuring_VersionStructure"
 
     choice: (
-        None
-        | FareDayTypeRef
+        FareDayTypeRef
         | DayTypeRef
         | Sequence[DayOfWeekEnumeration]
         | str
+        | None
     ) = field(
         default=None,
         metadata={
@@ -781,7 +781,7 @@ class ValidDuringVersionStructure(ValidBetweenVersionStructure):
             ),
         },
     )
-    timebands: None | TimebandsRelStructure = field(
+    timebands: TimebandsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -892,7 +892,7 @@ class OrganisationDayTypeVersionStructure(DayTypeVersionStructure):
     class Meta:
         name = "OrganisationDayType_VersionStructure"
 
-    is_service_day: None | bool = field(
+    is_service_day: bool | None = field(
         default=None,
         metadata={
             "name": "IsServiceDay",
@@ -900,7 +900,7 @@ class OrganisationDayTypeVersionStructure(DayTypeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    serviced_organisation_ref: None | ServicedOrganisationRef = field(
+    serviced_organisation_ref: ServicedOrganisationRef | None = field(
         default=None,
         metadata={
             "name": "ServicedOrganisationRef",
@@ -1021,7 +1021,7 @@ class AvailabilityConditionVersionStructure(ValidBetweenVersionStructure):
     class Meta:
         name = "AvailabilityCondition_VersionStructure"
 
-    is_available: None | bool = field(
+    is_available: bool | None = field(
         default=None,
         metadata={
             "name": "IsAvailable",
@@ -1030,7 +1030,7 @@ class AvailabilityConditionVersionStructure(ValidBetweenVersionStructure):
             "empty_value": "true",
         },
     )
-    day_types: None | DayTypesRelStructure = field(
+    day_types: DayTypesRelStructure | None = field(
         default=None,
         metadata={
             "name": "dayTypes",
@@ -1038,7 +1038,7 @@ class AvailabilityConditionVersionStructure(ValidBetweenVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    valid_day_bits: None | str = field(
+    valid_day_bits: str | None = field(
         default=None,
         metadata={
             "name": "ValidDayBits",
@@ -1046,14 +1046,14 @@ class AvailabilityConditionVersionStructure(ValidBetweenVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    timebands: None | TimebandsRelStructure = field(
+    timebands: TimebandsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operating_days: None | OperatingDaysRelStructure = field(
+    operating_days: OperatingDaysRelStructure | None = field(
         default=None,
         metadata={
             "name": "operatingDays",

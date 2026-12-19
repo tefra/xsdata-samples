@@ -17,7 +17,7 @@ class Rules:
             "type": "Element",
         },
     )
-    relrules: None | Relrules = field(
+    relrules: Relrules | None = field(
         default=None,
         metadata={
             "type": "Element",

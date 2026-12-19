@@ -62,7 +62,7 @@ class ReferenceBase:
     class Meta:
         name = "REFERENCE-BASE"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -70,7 +70,7 @@ class ReferenceBase:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_default: None | Boolean = field(
+    is_default: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-DEFAULT",
@@ -78,7 +78,7 @@ class ReferenceBase:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_global: None | Boolean = field(
+    is_global: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-GLOBAL",
@@ -86,7 +86,7 @@ class ReferenceBase:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_is_this_package: None | Boolean = field(
+    base_is_this_package: Boolean | None = field(
         default=None,
         metadata={
             "name": "BASE-IS-THIS-PACKAGE",
@@ -94,7 +94,7 @@ class ReferenceBase:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_in_package_refs: None | ReferenceBase.GlobalInPackageRefs = field(
+    global_in_package_refs: ReferenceBase.GlobalInPackageRefs | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-IN-PACKAGE-REFS",
@@ -102,7 +102,7 @@ class ReferenceBase:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_elements: None | ReferenceBase.GlobalElements = field(
+    global_elements: ReferenceBase.GlobalElements | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-ELEMENTS",
@@ -110,7 +110,7 @@ class ReferenceBase:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    package_ref: None | ReferenceBase.PackageRef = field(
+    package_ref: ReferenceBase.PackageRef | None = field(
         default=None,
         metadata={
             "name": "PACKAGE-REF",
@@ -118,14 +118,14 @@ class ReferenceBase:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -12,7 +12,7 @@ class VehicleEntranceVersionStructure(SiteEntranceVersionStructure):
     class Meta:
         name = "VehicleEntrance_VersionStructure"
 
-    public: None | bool = field(
+    public: bool | None = field(
         default=None,
         metadata={
             "name": "Public",

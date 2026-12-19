@@ -26,7 +26,7 @@ class CabinPrefType:
             "type": "Attribute",
         },
     )
-    cabin: None | CabinType = field(
+    cabin: CabinType | None = field(
         default=None,
         metadata={
             "name": "Cabin",

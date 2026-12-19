@@ -30,7 +30,7 @@ class GarageVersionStructure(AddressablePlaceVersionStructure):
     class Meta:
         name = "Garage_VersionStructure"
 
-    contact_details: None | ContactStructure = field(
+    contact_details: ContactStructure | None = field(
         default=None,
         metadata={
             "name": "ContactDetails",
@@ -39,8 +39,7 @@ class GarageVersionStructure(AddressablePlaceVersionStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -50,6 +49,7 @@ class GarageVersionStructure(AddressablePlaceVersionStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -108,14 +108,14 @@ class GarageVersionStructure(AddressablePlaceVersionStructure):
             ),
         },
     )
-    operators: None | TransportOrganisationRefsRelStructure = field(
+    operators: TransportOrganisationRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    garage_points: None | GaragePointsRelStructure = field(
+    garage_points: GaragePointsRelStructure | None = field(
         default=None,
         metadata={
             "name": "garagePoints",
@@ -123,7 +123,7 @@ class GarageVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    crew_bases: None | CrewBaseRefsRelStructure = field(
+    crew_bases: CrewBaseRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "crewBases",

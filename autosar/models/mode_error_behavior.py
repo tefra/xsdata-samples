@@ -36,7 +36,7 @@ class ModeErrorBehavior:
     class Meta:
         name = "MODE-ERROR-BEHAVIOR"
 
-    default_mode_ref: None | ModeErrorBehavior.DefaultModeRef = field(
+    default_mode_ref: ModeErrorBehavior.DefaultModeRef | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-MODE-REF",
@@ -44,7 +44,7 @@ class ModeErrorBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    error_reaction_policy: None | ModeErrorReactionPolicyEnum = field(
+    error_reaction_policy: ModeErrorReactionPolicyEnum | None = field(
         default=None,
         metadata={
             "name": "ERROR-REACTION-POLICY",
@@ -52,14 +52,14 @@ class ModeErrorBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

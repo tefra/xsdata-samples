@@ -32,7 +32,7 @@ class CouplingPortRefConditional:
     class Meta:
         name = "COUPLING-PORT-REF-CONDITIONAL"
 
-    coupling_port_ref: None | CouplingPortRefConditional.CouplingPortRef = (
+    coupling_port_ref: CouplingPortRefConditional.CouplingPortRef | None = (
         field(
             default=None,
             metadata={
@@ -42,7 +42,7 @@ class CouplingPortRefConditional:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -50,14 +50,14 @@ class CouplingPortRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -43,46 +43,46 @@ class ConstraintSet:
         name = "constraintSet"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vector: None | ConstraintSet.Vector = field(
+    vector: ConstraintSet.Vector | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    drive_constraint: None | DriveConstraint = field(
+    drive_constraint: DriveConstraint | None = field(
         default=None,
         metadata={
             "name": "driveConstraint",
             "type": "Element",
         },
     )
-    load_constraint: None | LoadConstraint = field(
+    load_constraint: LoadConstraint | None = field(
         default=None,
         metadata={
             "name": "loadConstraint",
@@ -103,7 +103,7 @@ class ConstraintSet:
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

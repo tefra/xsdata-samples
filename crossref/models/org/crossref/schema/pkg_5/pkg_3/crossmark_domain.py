@@ -32,7 +32,7 @@ class CrossmarkDomain:
             "type": "Element",
         }
     )
-    filter: None | Filter = field(
+    filter: Filter | None = field(
         default=None,
         metadata={
             "type": "Element",

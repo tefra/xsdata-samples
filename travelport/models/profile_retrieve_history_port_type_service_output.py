@@ -25,7 +25,7 @@ class ProfileRetrieveHistoryPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        profile_retrieve_history_rsp: None | ProfileRetrieveHistoryRsp1 = (
+        profile_retrieve_history_rsp: ProfileRetrieveHistoryRsp1 | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class ProfileRetrieveHistoryPortTypeServiceOutput:
             )
         )
         fault: (
-            None | ProfileRetrieveHistoryPortTypeServiceOutput.Body.Fault
+            ProfileRetrieveHistoryPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class ProfileRetrieveHistoryPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class ProfileRetrieveHistoryPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileRetrieveHistoryPortTypeServiceOutput.Body.Fault.Detail
+                ProfileRetrieveHistoryPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class ProfileRetrieveHistoryPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

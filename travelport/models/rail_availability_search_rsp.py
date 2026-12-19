@@ -37,14 +37,14 @@ class RailAvailabilitySearchRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    rail_segment_list: None | RailSegmentList = field(
+    rail_segment_list: RailSegmentList | None = field(
         default=None,
         metadata={
             "name": "RailSegmentList",
             "type": "Element",
         },
     )
-    rail_journey_list: None | RailJourneyList = field(
+    rail_journey_list: RailJourneyList | None = field(
         default=None,
         metadata={
             "name": "RailJourneyList",
@@ -59,28 +59,28 @@ class RailAvailabilitySearchRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    rail_fare_note_list: None | RailFareNoteList = field(
+    rail_fare_note_list: RailFareNoteList | None = field(
         default=None,
         metadata={
             "name": "RailFareNoteList",
             "type": "Element",
         },
     )
-    rail_fare_idlist: None | RailFareIdlist = field(
+    rail_fare_idlist: RailFareIdlist | None = field(
         default=None,
         metadata={
             "name": "RailFareIDList",
             "type": "Element",
         },
     )
-    rail_fare_list: None | RailFareList = field(
+    rail_fare_list: RailFareList | None = field(
         default=None,
         metadata={
             "name": "RailFareList",
             "type": "Element",
         },
     )
-    host_token_list: None | HostTokenList1 = field(
+    host_token_list: HostTokenList1 | None = field(
         default=None,
         metadata={
             "name": "HostTokenList",
@@ -88,7 +88,7 @@ class RailAvailabilitySearchRsp(BaseRsp1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    response_type: None | TypeResponseType = field(
+    response_type: TypeResponseType | None = field(
         default=None,
         metadata={
             "name": "ResponseType",

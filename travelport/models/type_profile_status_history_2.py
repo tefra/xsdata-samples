@@ -23,7 +23,7 @@ class TypeProfileStatusHistory2:
     class Meta:
         name = "typeProfileStatusHistory"
 
-    status: None | TypeProfileEntityStatus2 = field(
+    status: TypeProfileEntityStatus2 | None = field(
         default=None,
         metadata={
             "name": "Status",

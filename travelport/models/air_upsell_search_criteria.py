@@ -21,7 +21,7 @@ class AirUpsellSearchCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    air_upsell_offer_search_criteria: None | AirUpsellOfferSearchCriteria = (
+    air_upsell_offer_search_criteria: AirUpsellOfferSearchCriteria | None = (
         field(
             default=None,
             metadata={

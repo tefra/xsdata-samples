@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ResponseEndpointStructure(ResponseStructure):
-    address: None | str = field(
+    address: str | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -19,7 +19,7 @@ class ResponseEndpointStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    responder_ref: None | ParticipantRefStructure = field(
+    responder_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={
             "name": "ResponderRef",
@@ -27,7 +27,7 @@ class ResponseEndpointStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    request_message_ref: None | MessageQualifierStructure = field(
+    request_message_ref: MessageQualifierStructure | None = field(
         default=None,
         metadata={
             "name": "RequestMessageRef",
@@ -35,7 +35,7 @@ class ResponseEndpointStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    delegator_address: None | str = field(
+    delegator_address: str | None = field(
         default=None,
         metadata={
             "name": "DelegatorAddress",
@@ -43,7 +43,7 @@ class ResponseEndpointStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    delegator_ref: None | ParticipantRefStructure = field(
+    delegator_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={
             "name": "DelegatorRef",

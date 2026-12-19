@@ -44,7 +44,7 @@ class ModeDeclarationGroupPrototypeMapping:
         name = "MODE-DECLARATION-GROUP-PROTOTYPE-MAPPING"
 
     first_mode_group_ref: (
-        None | ModeDeclarationGroupPrototypeMapping.FirstModeGroupRef
+        ModeDeclarationGroupPrototypeMapping.FirstModeGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -54,8 +54,8 @@ class ModeDeclarationGroupPrototypeMapping:
         },
     )
     mode_declaration_mapping_set_ref: (
-        None
-        | ModeDeclarationGroupPrototypeMapping.ModeDeclarationMappingSetRef
+        ModeDeclarationGroupPrototypeMapping.ModeDeclarationMappingSetRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -65,7 +65,7 @@ class ModeDeclarationGroupPrototypeMapping:
         },
     )
     second_mode_group_ref: (
-        None | ModeDeclarationGroupPrototypeMapping.SecondModeGroupRef
+        ModeDeclarationGroupPrototypeMapping.SecondModeGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -74,14 +74,14 @@ class ModeDeclarationGroupPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

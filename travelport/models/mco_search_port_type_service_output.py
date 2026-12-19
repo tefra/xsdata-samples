@@ -23,7 +23,7 @@ class McoSearchPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        mco_search_rsp: None | McoSearchRsp = field(
+        mco_search_rsp: McoSearchRsp | None = field(
             default=None,
             metadata={
                 "name": "McoSearchRsp",
@@ -31,7 +31,7 @@ class McoSearchPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | McoSearchPortTypeServiceOutput.Body.Fault = field(
+        fault: McoSearchPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,14 +53,14 @@ class McoSearchPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "",
                 },
             )
-            detail: None | McoSearchPortTypeServiceOutput.Body.Fault.Detail = (
+            detail: McoSearchPortTypeServiceOutput.Body.Fault.Detail | None = (
                 field(
                     default=None,
                     metadata={
@@ -72,7 +72,7 @@ class McoSearchPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

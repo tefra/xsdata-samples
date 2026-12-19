@@ -32,7 +32,7 @@ class ModeInProcessInstanceRef:
         name = "MODE-IN-PROCESS-INSTANCE-REF"
 
     context_mode_declaration_group_prototype_ref: (
-        None | ModeInProcessInstanceRef.ContextModeDeclarationGroupPrototypeRef
+        ModeInProcessInstanceRef.ContextModeDeclarationGroupPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -42,7 +42,7 @@ class ModeInProcessInstanceRef:
         },
     )
     target_mode_declaration_ref: (
-        None | ModeInProcessInstanceRef.TargetModeDeclarationRef
+        ModeInProcessInstanceRef.TargetModeDeclarationRef | None
     ) = field(
         default=None,
         metadata={
@@ -51,14 +51,14 @@ class ModeInProcessInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

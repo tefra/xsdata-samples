@@ -78,40 +78,40 @@ class BinaryObjectType:
             "format": "base64",
         }
     )
-    format: None | str = field(
+    format: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mime_code: None | str = field(
+    mime_code: str | None = field(
         default=None,
         metadata={
             "name": "mimeCode",
             "type": "Attribute",
         },
     )
-    encoding_code: None | str = field(
+    encoding_code: str | None = field(
         default=None,
         metadata={
             "name": "encodingCode",
             "type": "Attribute",
         },
     )
-    character_set_code: None | str = field(
+    character_set_code: str | None = field(
         default=None,
         metadata={
             "name": "characterSetCode",
             "type": "Attribute",
         },
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    file_name: None | str = field(
+    file_name: str | None = field(
         default=None,
         metadata={
             "name": "fileName",

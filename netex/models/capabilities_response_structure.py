@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 @dataclass(kw_only=True)
 class CapabilitiesResponseStructure(ProducerResponseStructure):
     data_object_capabilities_response: (
-        None | DataObjectCapabilitiesResponse
+        DataObjectCapabilitiesResponse | None
     ) = field(
         default=None,
         metadata={

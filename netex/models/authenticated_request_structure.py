@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AuthenticatedRequestStructure(AbstractRequestStructure):
-    account_id: None | str = field(
+    account_id: str | None = field(
         default=None,
         metadata={
             "name": "AccountId",
@@ -17,7 +17,7 @@ class AuthenticatedRequestStructure(AbstractRequestStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    account_key: None | str = field(
+    account_key: str | None = field(
         default=None,
         metadata={
             "name": "AccountKey",

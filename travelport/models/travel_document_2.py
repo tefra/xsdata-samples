@@ -101,7 +101,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
         name = "TravelDocument"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    address: None | TypeTravelDocumentAddress2 = field(
+    address: TypeTravelDocumentAddress2 | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -114,7 +114,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "type": "Attribute",
         }
     )
-    document_number: None | str = field(
+    document_number: str | None = field(
         default=None,
         metadata={
             "name": "DocumentNumber",
@@ -123,21 +123,21 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    issued_date: None | XmlDate = field(
+    issued_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "IssuedDate",
             "type": "Attribute",
         },
     )
-    expiration_date: None | XmlDate = field(
+    expiration_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpirationDate",
             "type": "Attribute",
         },
     )
-    location_issued_description: None | str = field(
+    location_issued_description: str | None = field(
         default=None,
         metadata={
             "name": "LocationIssuedDescription",
@@ -146,7 +146,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
@@ -155,7 +155,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    middle_name: None | str = field(
+    middle_name: str | None = field(
         default=None,
         metadata={
             "name": "MiddleName",
@@ -164,7 +164,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
@@ -173,7 +173,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    gender: None | str = field(
+    gender: str | None = field(
         default=None,
         metadata={
             "name": "Gender",
@@ -182,7 +182,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 2,
         },
     )
-    national_identifier: None | str = field(
+    national_identifier: str | None = field(
         default=None,
         metadata={
             "name": "NationalIdentifier",
@@ -191,14 +191,14 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    birth_date: None | XmlDate = field(
+    birth_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BirthDate",
             "type": "Attribute",
         },
     )
-    place_of_birth: None | str = field(
+    place_of_birth: str | None = field(
         default=None,
         metadata={
             "name": "PlaceOfBirth",
@@ -207,7 +207,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    nationality: None | str = field(
+    nationality: str | None = field(
         default=None,
         metadata={
             "name": "Nationality",
@@ -215,7 +215,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "length": 2,
         },
     )
-    citizenship: None | str = field(
+    citizenship: str | None = field(
         default=None,
         metadata={
             "name": "Citizenship",
@@ -223,7 +223,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "length": 2,
         },
     )
-    issued_by_country: None | str = field(
+    issued_by_country: str | None = field(
         default=None,
         metadata={
             "name": "IssuedByCountry",
@@ -231,7 +231,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "length": 2,
         },
     )
-    issued_by_other_country_name: None | str = field(
+    issued_by_other_country_name: str | None = field(
         default=None,
         metadata={
             "name": "IssuedByOtherCountryName",
@@ -240,7 +240,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    height: None | Decimal = field(
+    height: Decimal | None = field(
         default=None,
         metadata={
             "name": "Height",
@@ -249,14 +249,14 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "fraction_digits": 2,
         },
     )
-    height_unit: None | TravelDocumentHeightUnit2 = field(
+    height_unit: TravelDocumentHeightUnit2 | None = field(
         default=None,
         metadata={
             "name": "HeightUnit",
             "type": "Attribute",
         },
     )
-    weight: None | Decimal = field(
+    weight: Decimal | None = field(
         default=None,
         metadata={
             "name": "Weight",
@@ -265,14 +265,14 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "fraction_digits": 2,
         },
     )
-    weight_unit: None | TravelDocumentWeightUnit2 = field(
+    weight_unit: TravelDocumentWeightUnit2 | None = field(
         default=None,
         metadata={
             "name": "WeightUnit",
             "type": "Attribute",
         },
     )
-    residence: None | str = field(
+    residence: str | None = field(
         default=None,
         metadata={
             "name": "Residence",
@@ -281,7 +281,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    eye_color: None | str = field(
+    eye_color: str | None = field(
         default=None,
         metadata={
             "name": "EyeColor",
@@ -290,7 +290,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    military_status: None | str = field(
+    military_status: str | None = field(
         default=None,
         metadata={
             "name": "MilitaryStatus",
@@ -299,7 +299,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -308,7 +308,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             "max_inclusive": 99,
         },
     )
-    issued_for_geo_political_area_type: None | TypeGeoPoliticalAreaType2 = (
+    issued_for_geo_political_area_type: TypeGeoPoliticalAreaType2 | None = (
         field(
             default=None,
             metadata={
@@ -317,7 +317,7 @@ class TravelDocument2(TypeKeyTaggedElement2):
             },
         )
     )
-    issued_for_geo_political_area_code: None | str = field(
+    issued_for_geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "IssuedForGeoPoliticalAreaCode",

@@ -36,7 +36,7 @@ class RteEventInEcuInstanceRef:
         name = "RTE-EVENT-IN-ECU-INSTANCE-REF"
 
     context_root_composition_ref: (
-        None | RteEventInEcuInstanceRef.ContextRootCompositionRef
+        RteEventInEcuInstanceRef.ContextRootCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -46,7 +46,7 @@ class RteEventInEcuInstanceRef:
         },
     )
     context_atomic_component_ref: (
-        None | RteEventInEcuInstanceRef.ContextAtomicComponentRef
+        RteEventInEcuInstanceRef.ContextAtomicComponentRef | None
     ) = field(
         default=None,
         metadata={
@@ -55,7 +55,7 @@ class RteEventInEcuInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_rte_event_ref: None | RteEventInEcuInstanceRef.TargetRteEventRef = (
+    target_rte_event_ref: RteEventInEcuInstanceRef.TargetRteEventRef | None = (
         field(
             default=None,
             metadata={
@@ -65,14 +65,14 @@ class RteEventInEcuInstanceRef:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

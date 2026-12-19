@@ -41,7 +41,7 @@ class Subscription:
     :ivar subscription_extension:
     """
 
-    delete_subscription: None | bool = field(
+    delete_subscription: bool | None = field(
         default=None,
         metadata={
             "name": "deleteSubscription",
@@ -49,7 +49,7 @@ class Subscription:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    delivery_interval: None | float = field(
+    delivery_interval: float | None = field(
         default=None,
         metadata={
             "name": "deliveryInterval",
@@ -78,7 +78,7 @@ class Subscription:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    subscription_stop_time: None | XmlDateTime = field(
+    subscription_stop_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "subscriptionStopTime",
@@ -101,7 +101,7 @@ class Subscription:
             "min_occurs": 1,
         },
     )
-    filter_reference: None | FilterReference = field(
+    filter_reference: FilterReference | None = field(
         default=None,
         metadata={
             "name": "filterReference",
@@ -109,7 +109,7 @@ class Subscription:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    catalogue_reference: None | CatalogueReference = field(
+    catalogue_reference: CatalogueReference | None = field(
         default=None,
         metadata={
             "name": "catalogueReference",
@@ -117,7 +117,7 @@ class Subscription:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    subscription_extension: None | ExtensionType = field(
+    subscription_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "subscriptionExtension",

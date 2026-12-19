@@ -41,7 +41,7 @@ class TypePhone1(TypeTckeyElement):
             "type": "Attribute",
         }
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -49,7 +49,7 @@ class TypePhone1(TypeTckeyElement):
             "max_length": 5,
         },
     )
-    area_code: None | str = field(
+    area_code: str | None = field(
         default=None,
         metadata={
             "name": "AreaCode",
@@ -64,7 +64,7 @@ class TypePhone1(TypeTckeyElement):
             "max_length": 50,
         }
     )
-    extension: None | str = field(
+    extension: str | None = field(
         default=None,
         metadata={
             "name": "Extension",
@@ -72,7 +72,7 @@ class TypePhone1(TypeTckeyElement):
             "max_length": 10,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -81,7 +81,7 @@ class TypePhone1(TypeTckeyElement):
             "max_length": 255,
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",

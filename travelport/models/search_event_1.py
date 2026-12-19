@@ -18,7 +18,7 @@ class SearchEvent1(TypeTimeRange1):
         name = "SearchEvent"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    type_value: None | TypeEventType1 = field(
+    type_value: TypeEventType1 | None = field(
         default=None,
         metadata={
             "name": "Type",

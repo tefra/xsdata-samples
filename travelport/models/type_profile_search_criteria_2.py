@@ -32,7 +32,7 @@ class TypeProfileSearchCriteria2:
     class Meta:
         name = "typeProfileSearchCriteria"
 
-    address: None | TypeSearchAddress2 = field(
+    address: TypeSearchAddress2 | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -40,7 +40,7 @@ class TypeProfileSearchCriteria2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    phone: None | TypeSearchPhone2 = field(
+    phone: TypeSearchPhone2 | None = field(
         default=None,
         metadata={
             "name": "Phone",
@@ -48,7 +48,7 @@ class TypeProfileSearchCriteria2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    electronic_address: None | TypeSearchElectronicAddress2 = field(
+    electronic_address: TypeSearchElectronicAddress2 | None = field(
         default=None,
         metadata={
             "name": "ElectronicAddress",
@@ -56,7 +56,7 @@ class TypeProfileSearchCriteria2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    external_identifier: None | TypeSearchExternalIdentifier2 = field(
+    external_identifier: TypeSearchExternalIdentifier2 | None = field(
         default=None,
         metadata={
             "name": "ExternalIdentifier",
@@ -64,7 +64,7 @@ class TypeProfileSearchCriteria2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    additional_identifier: None | str = field(
+    additional_identifier: str | None = field(
         default=None,
         metadata={
             "name": "AdditionalIdentifier",

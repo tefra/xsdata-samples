@@ -24,63 +24,63 @@ class PagesSearchType:
     class Meta:
         name = "pagesSearchType"
 
-    text: None | SimpleMatcherType = field(
+    text: SimpleMatcherType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    broadcasters: None | TextMatcherListType = field(
+    broadcasters: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    types: None | TextMatcherListType = field(
+    types: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    portals: None | TextMatcherListType = field(
+    portals: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sections: None | TextMatcherListType = field(
+    sections: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    genres: None | TextMatcherListType = field(
+    genres: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    tags: None | ExtendedTextMatcherListType = field(
+    tags: ExtendedTextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    keywords: None | ExtendedTextMatcherListType = field(
+    keywords: ExtendedTextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sort_dates: None | DateRangeMatcherListType = field(
+    sort_dates: DateRangeMatcherListType | None = field(
         default=None,
         metadata={
             "name": "sortDates",
@@ -88,7 +88,7 @@ class PagesSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    last_modified_dates: None | DateRangeMatcherListType = field(
+    last_modified_dates: DateRangeMatcherListType | None = field(
         default=None,
         metadata={
             "name": "lastModifiedDates",
@@ -96,7 +96,7 @@ class PagesSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    creation_dates: None | DateRangeMatcherListType = field(
+    creation_dates: DateRangeMatcherListType | None = field(
         default=None,
         metadata={
             "name": "creationDates",
@@ -104,7 +104,7 @@ class PagesSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    publish_dates: None | DateRangeMatcherListType = field(
+    publish_dates: DateRangeMatcherListType | None = field(
         default=None,
         metadata={
             "name": "publishDates",
@@ -112,28 +112,28 @@ class PagesSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    relations: None | PageRelationSearchListType = field(
+    relations: PageRelationSearchListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    links: None | PageAssociationSearchListType = field(
+    links: PageAssociationSearchListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    referrals: None | PageAssociationSearchListType = field(
+    referrals: PageAssociationSearchListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

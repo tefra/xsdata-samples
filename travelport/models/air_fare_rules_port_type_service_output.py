@@ -23,7 +23,7 @@ class AirFareRulesPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_fare_rules_rsp: None | AirFareRulesRsp = field(
+        air_fare_rules_rsp: AirFareRulesRsp | None = field(
             default=None,
             metadata={
                 "name": "AirFareRulesRsp",
@@ -31,7 +31,7 @@ class AirFareRulesPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirFareRulesPortTypeServiceOutput.Body.Fault = field(
+        fault: AirFareRulesPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class AirFareRulesPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class AirFareRulesPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirFareRulesPortTypeServiceOutput.Body.Fault.Detail
+                AirFareRulesPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class AirFareRulesPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

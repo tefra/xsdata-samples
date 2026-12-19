@@ -42,7 +42,7 @@ class InterpolationRoutine:
     class Meta:
         name = "INTERPOLATION-ROUTINE"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -50,7 +50,7 @@ class InterpolationRoutine:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_default: None | Boolean = field(
+    is_default: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-DEFAULT",
@@ -59,7 +59,7 @@ class InterpolationRoutine:
         },
     )
     interpolation_routine_ref: (
-        None | InterpolationRoutine.InterpolationRoutineRef
+        InterpolationRoutine.InterpolationRoutineRef | None
     ) = field(
         default=None,
         metadata={
@@ -68,14 +68,14 @@ class InterpolationRoutine:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

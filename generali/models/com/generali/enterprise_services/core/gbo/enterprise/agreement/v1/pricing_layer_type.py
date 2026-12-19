@@ -19,7 +19,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PricingLayerType(BaseIdentifiedComponentType):
-    primary: None | bool = field(
+    primary: bool | None = field(
         default=None,
         metadata={
             "name": "Primary",
@@ -27,7 +27,7 @@ class PricingLayerType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    attachment_point: None | NumericType = field(
+    attachment_point: NumericType | None = field(
         default=None,
         metadata={
             "name": "AttachmentPoint",
@@ -35,7 +35,7 @@ class PricingLayerType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    limit: None | PricingLayerTypeLimit = field(
+    limit: PricingLayerTypeLimit | None = field(
         default=None,
         metadata={
             "name": "Limit",
@@ -43,7 +43,7 @@ class PricingLayerType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    poshare: None | NumericType = field(
+    poshare: NumericType | None = field(
         default=None,
         metadata={
             "name": "POShare",

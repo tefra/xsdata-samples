@@ -95,7 +95,7 @@ class ApplicationAssocMapElement:
         }
     )
     short_name_fragments: (
-        None | ApplicationAssocMapElement.ShortNameFragments
+        ApplicationAssocMapElement.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -104,7 +104,7 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -112,7 +112,7 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -120,7 +120,7 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -128,7 +128,7 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -136,7 +136,7 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -144,7 +144,7 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ApplicationAssocMapElement.Annotations = field(
+    annotations: ApplicationAssocMapElement.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -152,7 +152,7 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_def_props: None | SwDataDefProps = field(
+    sw_data_def_props: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEF-PROPS",
@@ -160,7 +160,7 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_tref: None | ApplicationAssocMapElement.TypeTref = field(
+    type_tref: ApplicationAssocMapElement.TypeTref | None = field(
         default=None,
         metadata={
             "name": "TYPE-TREF",
@@ -168,14 +168,14 @@ class ApplicationAssocMapElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -183,7 +183,7 @@ class ApplicationAssocMapElement:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

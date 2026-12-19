@@ -129,7 +129,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ObdRatioServiceNeeds.ShortNameFragments = (
+    short_name_fragments: ObdRatioServiceNeeds.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -139,7 +139,7 @@ class ObdRatioServiceNeeds:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -147,7 +147,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -155,7 +155,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -163,7 +163,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -171,7 +171,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -179,7 +179,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ObdRatioServiceNeeds.Annotations = field(
+    annotations: ObdRatioServiceNeeds.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -187,7 +187,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    audiences: None | ObdRatioServiceNeeds.Audiences = field(
+    audiences: ObdRatioServiceNeeds.Audiences | None = field(
         default=None,
         metadata={
             "name": "AUDIENCES",
@@ -195,7 +195,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diag_requirement: None | DiagRequirementIdString = field(
+    diag_requirement: DiagRequirementIdString | None = field(
         default=None,
         metadata={
             "name": "DIAG-REQUIREMENT",
@@ -203,7 +203,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    security_access_level: None | PositiveInteger = field(
+    security_access_level: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SECURITY-ACCESS-LEVEL",
@@ -211,7 +211,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    connection_type: None | ObdRatioConnectionKindEnum = field(
+    connection_type: ObdRatioConnectionKindEnum | None = field(
         default=None,
         metadata={
             "name": "CONNECTION-TYPE",
@@ -219,7 +219,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    denominator_group: None | DiagnosticDenominatorConditionEnum = field(
+    denominator_group: DiagnosticDenominatorConditionEnum | None = field(
         default=None,
         metadata={
             "name": "DENOMINATOR-GROUP",
@@ -227,7 +227,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    iumpr_group: None | NmtokenString = field(
+    iumpr_group: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "IUMPR-GROUP",
@@ -236,7 +236,7 @@ class ObdRatioServiceNeeds:
         },
     )
     rate_based_monitored_event_ref: (
-        None | ObdRatioServiceNeeds.RateBasedMonitoredEventRef
+        ObdRatioServiceNeeds.RateBasedMonitoredEventRef | None
     ) = field(
         default=None,
         metadata={
@@ -245,7 +245,7 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    used_fid_ref: None | ObdRatioServiceNeeds.UsedFidRef = field(
+    used_fid_ref: ObdRatioServiceNeeds.UsedFidRef | None = field(
         default=None,
         metadata={
             "name": "USED-FID-REF",
@@ -254,7 +254,7 @@ class ObdRatioServiceNeeds:
         },
     )
     used_secondary_fid_refs: (
-        None | ObdRatioServiceNeeds.UsedSecondaryFidRefs
+        ObdRatioServiceNeeds.UsedSecondaryFidRefs | None
     ) = field(
         default=None,
         metadata={
@@ -263,14 +263,14 @@ class ObdRatioServiceNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -278,7 +278,7 @@ class ObdRatioServiceNeeds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -14,21 +14,21 @@ class DirectPositionListType:
             "tokens": True,
         },
     )
-    srs_name: None | str = field(
+    srs_name: str | None = field(
         default=None,
         metadata={
             "name": "srsName",
             "type": "Attribute",
         },
     )
-    srs_dimension: None | int = field(
+    srs_dimension: int | None = field(
         default=None,
         metadata={
             "name": "srsDimension",
             "type": "Attribute",
         },
     )
-    count: None | int = field(
+    count: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

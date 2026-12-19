@@ -54,7 +54,7 @@ class SvcSegment:
             "type": "Attribute",
         }
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",
@@ -62,21 +62,21 @@ class SvcSegment:
             "length": 2,
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    number_of_items: None | int = field(
+    number_of_items: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfItems",
             "type": "Attribute",
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -85,7 +85,7 @@ class SvcSegment:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -94,56 +94,56 @@ class SvcSegment:
             "white_space": "collapse",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    travel_order: None | int = field(
+    travel_order: int | None = field(
         default=None,
         metadata={
             "name": "TravelOrder",
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
             "type": "Attribute",
         },
     )
-    rfic: None | str = field(
+    rfic: str | None = field(
         default=None,
         metadata={
             "name": "RFIC",
             "type": "Attribute",
         },
     )
-    rfisc: None | str = field(
+    rfisc: str | None = field(
         default=None,
         metadata={
             "name": "RFISC",
             "type": "Attribute",
         },
     )
-    svc_description: None | str = field(
+    svc_description: str | None = field(
         default=None,
         metadata={
             "name": "SvcDescription",
             "type": "Attribute",
         },
     )
-    fee: None | str = field(
+    fee: str | None = field(
         default=None,
         metadata={
             "name": "Fee",
             "type": "Attribute",
         },
     )
-    emdnumber: None | str = field(
+    emdnumber: str | None = field(
         default=None,
         metadata={
             "name": "EMDNumber",

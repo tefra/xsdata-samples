@@ -31,21 +31,21 @@ class FormattedTextTextType2:
         name = "FormattedTextTextType"
 
     value: str = field()
-    formatted: None | bool = field(
+    formatted: bool | None = field(
         default=None,
         metadata={
             "name": "Formatted",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "name": "Language",
             "type": "Attribute",
         },
     )
-    text_format: None | FormattedTextTextTypeTextFormat2 = field(
+    text_format: FormattedTextTextTypeTextFormat2 | None = field(
         default=None,
         metadata={
             "name": "TextFormat",

@@ -21,7 +21,7 @@ class StreetNmbrType:
             "max_length": 64,
         }
     )
-    po_box: None | str = field(
+    po_box: str | None = field(
         default=None,
         metadata={
             "name": "PO_Box",

@@ -36,7 +36,7 @@ class BaseSearchModifiers:
         Exclude Hotel reservations from the results.
     """
 
-    travel_date: None | TypeDateSpec = field(
+    travel_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "TravelDate",
@@ -67,7 +67,7 @@ class BaseSearchModifiers:
             "max_inclusive": 200,
         },
     )
-    start_from_result: None | int = field(
+    start_from_result: int | None = field(
         default=None,
         metadata={
             "name": "StartFromResult",

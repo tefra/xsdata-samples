@@ -49,7 +49,7 @@ class EcuResourceEstimation:
     class Meta:
         name = "ECU-RESOURCE-ESTIMATION"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -57,7 +57,7 @@ class EcuResourceEstimation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bsw_resource_estimation: None | ResourceConsumption = field(
+    bsw_resource_estimation: ResourceConsumption | None = field(
         default=None,
         metadata={
             "name": "BSW-RESOURCE-ESTIMATION",
@@ -65,7 +65,7 @@ class EcuResourceEstimation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ecu_instance_ref: None | EcuResourceEstimation.EcuInstanceRef = field(
+    ecu_instance_ref: EcuResourceEstimation.EcuInstanceRef | None = field(
         default=None,
         metadata={
             "name": "ECU-INSTANCE-REF",
@@ -73,7 +73,7 @@ class EcuResourceEstimation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rte_resource_estimation: None | ResourceConsumption = field(
+    rte_resource_estimation: ResourceConsumption | None = field(
         default=None,
         metadata={
             "name": "RTE-RESOURCE-ESTIMATION",
@@ -82,7 +82,7 @@ class EcuResourceEstimation:
         },
     )
     sw_comp_to_ecu_mapping_refs: (
-        None | EcuResourceEstimation.SwCompToEcuMappingRefs
+        EcuResourceEstimation.SwCompToEcuMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -91,7 +91,7 @@ class EcuResourceEstimation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -99,14 +99,14 @@ class EcuResourceEstimation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

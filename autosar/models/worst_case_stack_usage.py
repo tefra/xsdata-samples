@@ -103,7 +103,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | WorstCaseStackUsage.ShortNameFragments = (
+    short_name_fragments: WorstCaseStackUsage.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -113,7 +113,7 @@ class WorstCaseStackUsage:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -153,7 +153,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | WorstCaseStackUsage.Annotations = field(
+    annotations: WorstCaseStackUsage.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    executable_entity_ref: None | WorstCaseStackUsage.ExecutableEntityRef = (
+    executable_entity_ref: WorstCaseStackUsage.ExecutableEntityRef | None = (
         field(
             default=None,
             metadata={
@@ -171,7 +171,7 @@ class WorstCaseStackUsage:
             },
         )
     )
-    hardware_configuration: None | HardwareConfiguration = field(
+    hardware_configuration: HardwareConfiguration | None = field(
         default=None,
         metadata={
             "name": "HARDWARE-CONFIGURATION",
@@ -179,7 +179,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_element_ref: None | WorstCaseStackUsage.HwElementRef = field(
+    hw_element_ref: WorstCaseStackUsage.HwElementRef | None = field(
         default=None,
         metadata={
             "name": "HW-ELEMENT-REF",
@@ -187,7 +187,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    software_context: None | SoftwareContext = field(
+    software_context: SoftwareContext | None = field(
         default=None,
         metadata={
             "name": "SOFTWARE-CONTEXT",
@@ -195,7 +195,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -203,7 +203,7 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    memory_consumption: None | PositiveInteger = field(
+    memory_consumption: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MEMORY-CONSUMPTION",
@@ -211,14 +211,14 @@ class WorstCaseStackUsage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -226,7 +226,7 @@ class WorstCaseStackUsage:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -23,7 +23,7 @@ class SystemInfoPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        system_info_rsp: None | SystemInfoRsp = field(
+        system_info_rsp: SystemInfoRsp | None = field(
             default=None,
             metadata={
                 "name": "SystemInfoRsp",
@@ -31,7 +31,7 @@ class SystemInfoPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/system_v32_0",
             },
         )
-        fault: None | SystemInfoPortTypeServiceOutput.Body.Fault = field(
+        fault: SystemInfoPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class SystemInfoPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class SystemInfoPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | SystemInfoPortTypeServiceOutput.Body.Fault.Detail
+                SystemInfoPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class SystemInfoPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

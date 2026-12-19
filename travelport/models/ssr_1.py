@@ -60,28 +60,28 @@ class Ssr1:
         name = "SSR"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",
             "type": "Attribute",
         },
     )
-    passive_segment_ref: None | str = field(
+    passive_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassiveSegmentRef",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
@@ -96,21 +96,21 @@ class Ssr1:
             "max_length": 4,
         }
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    free_text: None | str = field(
+    free_text: str | None = field(
         default=None,
         metadata={
             "name": "FreeText",
             "type": "Attribute",
         },
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",
@@ -118,7 +118,7 @@ class Ssr1:
             "length": 2,
         },
     )
-    carrier_specific_text: None | str = field(
+    carrier_specific_text: str | None = field(
         default=None,
         metadata={
             "name": "CarrierSpecificText",
@@ -127,14 +127,14 @@ class Ssr1:
             "max_length": 64,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
             "type": "Attribute",
         },
     )
-    provider_defined_type: None | str = field(
+    provider_defined_type: str | None = field(
         default=None,
         metadata={
             "name": "ProviderDefinedType",
@@ -143,42 +143,42 @@ class Ssr1:
             "max_length": 16,
         },
     )
-    ssrrule_ref: None | str = field(
+    ssrrule_ref: str | None = field(
         default=None,
         metadata={
             "name": "SSRRuleRef",
             "type": "Attribute",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "URL",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    profile_id: None | str = field(
+    profile_id: str | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Attribute",
         },
     )
-    profile_secure_flight_doc_key: None | str = field(
+    profile_secure_flight_doc_key: str | None = field(
         default=None,
         metadata={
             "name": "ProfileSecureFlightDocKey",

@@ -112,7 +112,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PeriodicEventTriggering.ShortNameFragments = (
+    short_name_fragments: PeriodicEventTriggering.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -122,7 +122,7 @@ class PeriodicEventTriggering:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -130,7 +130,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -138,7 +138,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -146,7 +146,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -154,7 +154,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -162,7 +162,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PeriodicEventTriggering.Annotations = field(
+    annotations: PeriodicEventTriggering.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -170,7 +170,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | PeriodicEventTriggering.TraceRefs = field(
+    trace_refs: PeriodicEventTriggering.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -178,7 +178,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_condition_ref: None | PeriodicEventTriggering.TimingConditionRef = (
+    timing_condition_ref: PeriodicEventTriggering.TimingConditionRef | None = (
         field(
             default=None,
             metadata={
@@ -188,7 +188,7 @@ class PeriodicEventTriggering:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -196,7 +196,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | PeriodicEventTriggering.EventRef = field(
+    event_ref: PeriodicEventTriggering.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -204,7 +204,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_inter_arrival_time: None | MultidimensionalTime = field(
+    minimum_inter_arrival_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-INTER-ARRIVAL-TIME",
@@ -212,7 +212,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    jitter: None | MultidimensionalTime = field(
+    jitter: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "JITTER",
@@ -220,7 +220,7 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    period: None | MultidimensionalTime = field(
+    period: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "PERIOD",
@@ -228,14 +228,14 @@ class PeriodicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -243,7 +243,7 @@ class PeriodicEventTriggering:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

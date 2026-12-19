@@ -17,7 +17,7 @@ class JourneyTimingVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "JourneyTiming_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -26,7 +26,7 @@ class JourneyTimingVersionedChildStructure(VersionedChildStructure):
         },
     )
     time_demand_type_ref_or_timeband_ref: (
-        None | TimeDemandTypeRef | TimebandRef
+        TimeDemandTypeRef | TimebandRef | None
     ) = field(
         default=None,
         metadata={
@@ -45,7 +45,7 @@ class JourneyTimingVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    vehicle_mode: None | VehicleMode = field(
+    vehicle_mode: VehicleMode | None = field(
         default=None,
         metadata={
             "name": "VehicleMode",
@@ -53,7 +53,7 @@ class JourneyTimingVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operational_context_ref: None | OperationalContextRef = field(
+    operational_context_ref: OperationalContextRef | None = field(
         default=None,
         metadata={
             "name": "OperationalContextRef",

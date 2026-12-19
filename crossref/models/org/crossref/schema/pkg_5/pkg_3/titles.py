@@ -33,7 +33,7 @@ class Titles:
             "max_occurs": 2,
         },
     )
-    original_language_title: None | OriginalLanguageTitle = field(
+    original_language_title: OriginalLanguageTitle | None = field(
         default=None,
         metadata={
             "type": "Element",

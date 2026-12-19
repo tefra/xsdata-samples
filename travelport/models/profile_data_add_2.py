@@ -123,7 +123,7 @@ class ProfileDataAdd2:
             "max_occurs": 999,
         },
     )
-    traveler_identity_information: None | TravelerIdentityInformation2 = field(
+    traveler_identity_information: TravelerIdentityInformation2 | None = field(
         default=None,
         metadata={
             "name": "TravelerIdentityInformation",

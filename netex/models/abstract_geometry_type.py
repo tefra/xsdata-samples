@@ -9,14 +9,14 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class AbstractGeometryType(AbstractGmltype):
-    srs_name: None | str = field(
+    srs_name: str | None = field(
         default=None,
         metadata={
             "name": "srsName",
             "type": "Attribute",
         },
     )
-    srs_dimension: None | int = field(
+    srs_dimension: int | None = field(
         default=None,
         metadata={
             "name": "srsDimension",

@@ -49,7 +49,7 @@ class ExecutableEntityActivationReason:
         }
     )
     short_name_fragments: (
-        None | ExecutableEntityActivationReason.ShortNameFragments
+        ExecutableEntityActivationReason.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -58,7 +58,7 @@ class ExecutableEntityActivationReason:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol: None | CIdentifier = field(
+    symbol: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "SYMBOL",
@@ -66,7 +66,7 @@ class ExecutableEntityActivationReason:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bit_position: None | PositiveInteger = field(
+    bit_position: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "BIT-POSITION",
@@ -74,14 +74,14 @@ class ExecutableEntityActivationReason:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -28,7 +28,7 @@ class Humidity:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    humidity_extension: None | ExtensionType = field(
+    humidity_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "humidityExtension",

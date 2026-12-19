@@ -31,7 +31,7 @@ class Comment:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    comment_date_time: None | XmlDateTime = field(
+    comment_date_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "commentDateTime",
@@ -39,7 +39,7 @@ class Comment:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    comment_type: None | CommentTypeEnum = field(
+    comment_type: CommentTypeEnum | None = field(
         default=None,
         metadata={
             "name": "commentType",
@@ -47,7 +47,7 @@ class Comment:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    comment_extension: None | ExtensionType = field(
+    comment_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "commentExtension",

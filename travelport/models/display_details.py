@@ -46,63 +46,63 @@ class DisplayDetails:
             "max_occurs": 999,
         },
     )
-    display_contents: None | DisplayContents = field(
+    display_contents: DisplayContents | None = field(
         default=None,
         metadata={
             "name": "DisplayContents",
             "type": "Element",
         },
     )
-    provider_reservation_detail: None | bool = field(
+    provider_reservation_detail: bool | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationDetail",
             "type": "Attribute",
         },
     )
-    custom_check: None | bool = field(
+    custom_check: bool | None = field(
         default=None,
         metadata={
             "name": "CustomCheck",
             "type": "Attribute",
         },
     )
-    provider_profile: None | bool = field(
+    provider_profile: bool | None = field(
         default=None,
         metadata={
             "name": "ProviderProfile",
             "type": "Attribute",
         },
     )
-    divide_details: None | bool = field(
+    divide_details: bool | None = field(
         default=None,
         metadata={
             "name": "DivideDetails",
             "type": "Attribute",
         },
     )
-    enhanced_itin_modifiers: None | bool = field(
+    enhanced_itin_modifiers: bool | None = field(
         default=None,
         metadata={
             "name": "EnhancedItinModifiers",
             "type": "Attribute",
         },
     )
-    integrated_content: None | bool = field(
+    integrated_content: bool | None = field(
         default=None,
         metadata={
             "name": "IntegratedContent",
             "type": "Attribute",
         },
     )
-    cruise: None | bool = field(
+    cruise: bool | None = field(
         default=None,
         metadata={
             "name": "Cruise",
             "type": "Attribute",
         },
     )
-    rail_segment: None | bool = field(
+    rail_segment: bool | None = field(
         default=None,
         metadata={
             "name": "RailSegment",

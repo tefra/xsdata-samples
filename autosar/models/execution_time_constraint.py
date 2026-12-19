@@ -128,7 +128,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ExecutionTimeConstraint.ShortNameFragments = (
+    short_name_fragments: ExecutionTimeConstraint.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -138,7 +138,7 @@ class ExecutionTimeConstraint:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -146,7 +146,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -154,7 +154,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -162,7 +162,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -170,7 +170,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -178,7 +178,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ExecutionTimeConstraint.Annotations = field(
+    annotations: ExecutionTimeConstraint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -186,7 +186,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | ExecutionTimeConstraint.TraceRefs = field(
+    trace_refs: ExecutionTimeConstraint.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -194,7 +194,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_condition_ref: None | ExecutionTimeConstraint.TimingConditionRef = (
+    timing_condition_ref: ExecutionTimeConstraint.TimingConditionRef | None = (
         field(
             default=None,
             metadata={
@@ -204,7 +204,7 @@ class ExecutionTimeConstraint:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -212,7 +212,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    component_iref: None | ComponentInCompositionInstanceRef = field(
+    component_iref: ComponentInCompositionInstanceRef | None = field(
         default=None,
         metadata={
             "name": "COMPONENT-IREF",
@@ -220,7 +220,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    executable_ref: None | ExecutionTimeConstraint.ExecutableRef = field(
+    executable_ref: ExecutionTimeConstraint.ExecutableRef | None = field(
         default=None,
         metadata={
             "name": "EXECUTABLE-REF",
@@ -228,7 +228,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    execution_time_type: None | ExecutionTimeTypeEnum = field(
+    execution_time_type: ExecutionTimeTypeEnum | None = field(
         default=None,
         metadata={
             "name": "EXECUTION-TIME-TYPE",
@@ -236,7 +236,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum: None | MultidimensionalTime = field(
+    maximum: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM",
@@ -244,7 +244,7 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum: None | MultidimensionalTime = field(
+    minimum: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MINIMUM",
@@ -252,14 +252,14 @@ class ExecutionTimeConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -267,7 +267,7 @@ class ExecutionTimeConstraint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

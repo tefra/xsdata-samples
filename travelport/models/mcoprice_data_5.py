@@ -34,7 +34,7 @@ class McopriceData5:
             "max_occurs": 999,
         },
     )
-    commission: None | McopriceData5.Commission = field(
+    commission: McopriceData5.Commission | None = field(
         default=None,
         metadata={
             "name": "Commission",
@@ -47,14 +47,14 @@ class McopriceData5:
             "type": "Attribute",
         }
     )
-    mcoequivalent_fare: None | str = field(
+    mcoequivalent_fare: str | None = field(
         default=None,
         metadata={
             "name": "MCOEquivalentFare",
             "type": "Attribute",
         },
     )
-    mcototal_amount: None | str = field(
+    mcototal_amount: str | None = field(
         default=None,
         metadata={
             "name": "MCOTotalAmount",
@@ -73,14 +73,14 @@ class McopriceData5:
             The percentage.
         """
 
-        amount: None | str = field(
+        amount: str | None = field(
             default=None,
             metadata={
                 "name": "Amount",
                 "type": "Attribute",
             },
         )
-        percentage: None | str = field(
+        percentage: str | None = field(
             default=None,
             metadata={
                 "name": "Percentage",

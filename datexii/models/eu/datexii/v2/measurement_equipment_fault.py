@@ -29,7 +29,7 @@ class MeasurementEquipmentFault(Fault):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    measurement_equipment_fault_extension: None | ExtensionType = field(
+    measurement_equipment_fault_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "measurementEquipmentFaultExtension",

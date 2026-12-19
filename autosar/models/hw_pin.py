@@ -105,7 +105,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | HwPin.ShortNameFragments = field(
+    short_name_fragments: HwPin.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -113,7 +113,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -153,7 +153,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | HwPin.Annotations = field(
+    annotations: HwPin.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_type_ref: None | HwPin.HwTypeRef = field(
+    hw_type_ref: HwPin.HwTypeRef | None = field(
         default=None,
         metadata={
             "name": "HW-TYPE-REF",
@@ -169,7 +169,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_category_refs: None | HwPin.HwCategoryRefs = field(
+    hw_category_refs: HwPin.HwCategoryRefs | None = field(
         default=None,
         metadata={
             "name": "HW-CATEGORY-REFS",
@@ -177,7 +177,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_attribute_values: None | HwPin.HwAttributeValues = field(
+    hw_attribute_values: HwPin.HwAttributeValues | None = field(
         default=None,
         metadata={
             "name": "HW-ATTRIBUTE-VALUES",
@@ -185,7 +185,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pin_number: None | Integer = field(
+    pin_number: Integer | None = field(
         default=None,
         metadata={
             "name": "PIN-NUMBER",
@@ -193,7 +193,7 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -201,14 +201,14 @@ class HwPin:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -216,7 +216,7 @@ class HwPin:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

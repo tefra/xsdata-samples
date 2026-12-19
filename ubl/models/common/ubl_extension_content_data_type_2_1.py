@@ -9,7 +9,7 @@ __NAMESPACE__ = (
 
 @dataclass(frozen=True, kw_only=True)
 class ExtensionContentType:
-    other_element: None | object = field(
+    other_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

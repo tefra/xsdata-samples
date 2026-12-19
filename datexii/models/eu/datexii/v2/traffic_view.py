@@ -54,7 +54,7 @@ class TrafficView:
             "min_occurs": 1,
         },
     )
-    traffic_view_extension: None | ExtensionType = field(
+    traffic_view_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "trafficViewExtension",

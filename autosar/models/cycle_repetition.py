@@ -36,7 +36,7 @@ class CycleRepetition:
     class Meta:
         name = "CYCLE-REPETITION"
 
-    base_cycle: None | Integer = field(
+    base_cycle: Integer | None = field(
         default=None,
         metadata={
             "name": "BASE-CYCLE",
@@ -44,7 +44,7 @@ class CycleRepetition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cycle_repetition: None | CycleRepetitionType = field(
+    cycle_repetition: CycleRepetitionType | None = field(
         default=None,
         metadata={
             "name": "CYCLE-REPETITION",
@@ -52,14 +52,14 @@ class CycleRepetition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -13,7 +13,7 @@ class RoundTripVersionStructure(UsageParameterVersionStructure):
     class Meta:
         name = "RoundTrip_VersionStructure"
 
-    trip_type: None | RoundTripTypeEnumeration = field(
+    trip_type: RoundTripTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "TripType",
@@ -22,7 +22,7 @@ class RoundTripVersionStructure(UsageParameterVersionStructure):
             "empty_value": "single",
         },
     )
-    double_single_fare: None | bool = field(
+    double_single_fare: bool | None = field(
         default=None,
         metadata={
             "name": "DoubleSingleFare",
@@ -30,7 +30,7 @@ class RoundTripVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_trip: None | bool = field(
+    short_trip: bool | None = field(
         default=None,
         metadata={
             "name": "ShortTrip",
@@ -38,7 +38,7 @@ class RoundTripVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_required: None | bool = field(
+    is_required: bool | None = field(
         default=None,
         metadata={
             "name": "IsRequired",

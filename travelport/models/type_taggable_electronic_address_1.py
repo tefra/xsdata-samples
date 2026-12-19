@@ -35,14 +35,14 @@ class TypeTaggableElectronicAddress1(TypeElectronicAddress1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    purpose: None | TypeContactPurpose1 = field(
+    purpose: TypeContactPurpose1 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

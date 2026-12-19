@@ -111,7 +111,7 @@ class DiagnosticWriteMemoryByAddress:
         }
     )
     short_name_fragments: (
-        None | DiagnosticWriteMemoryByAddress.ShortNameFragments
+        DiagnosticWriteMemoryByAddress.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -120,7 +120,7 @@ class DiagnosticWriteMemoryByAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -128,7 +128,7 @@ class DiagnosticWriteMemoryByAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -136,7 +136,7 @@ class DiagnosticWriteMemoryByAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -144,7 +144,7 @@ class DiagnosticWriteMemoryByAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -152,7 +152,7 @@ class DiagnosticWriteMemoryByAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -160,7 +160,7 @@ class DiagnosticWriteMemoryByAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticWriteMemoryByAddress.Annotations = field(
+    annotations: DiagnosticWriteMemoryByAddress.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -168,7 +168,7 @@ class DiagnosticWriteMemoryByAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -177,7 +177,7 @@ class DiagnosticWriteMemoryByAddress:
         },
     )
     access_permission_ref: (
-        None | DiagnosticWriteMemoryByAddress.AccessPermissionRef
+        DiagnosticWriteMemoryByAddress.AccessPermissionRef | None
     ) = field(
         default=None,
         metadata={
@@ -187,7 +187,7 @@ class DiagnosticWriteMemoryByAddress:
         },
     )
     memory_range_refs: (
-        None | DiagnosticWriteMemoryByAddress.MemoryRangeRefs
+        DiagnosticWriteMemoryByAddress.MemoryRangeRefs | None
     ) = field(
         default=None,
         metadata={
@@ -196,7 +196,7 @@ class DiagnosticWriteMemoryByAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    write_class_ref: None | DiagnosticWriteMemoryByAddress.WriteClassRef = (
+    write_class_ref: DiagnosticWriteMemoryByAddress.WriteClassRef | None = (
         field(
             default=None,
             metadata={
@@ -206,14 +206,14 @@ class DiagnosticWriteMemoryByAddress:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -221,7 +221,7 @@ class DiagnosticWriteMemoryByAddress:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

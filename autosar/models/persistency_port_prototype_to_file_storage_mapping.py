@@ -104,7 +104,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
         }
     )
     short_name_fragments: (
-        None | PersistencyPortPrototypeToFileStorageMapping.ShortNameFragments
+        PersistencyPortPrototypeToFileStorageMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -113,7 +113,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -154,7 +154,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
         },
     )
     annotations: (
-        None | PersistencyPortPrototypeToFileStorageMapping.Annotations
+        PersistencyPortPrototypeToFileStorageMapping.Annotations | None
     ) = field(
         default=None,
         metadata={
@@ -163,7 +163,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -171,7 +171,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_iref: None | PortPrototypeInExecutableInstanceRef = field(
+    port_prototype_iref: PortPrototypeInExecutableInstanceRef | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-IREF",
@@ -180,7 +180,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
         },
     )
     process_ref: (
-        None | PersistencyPortPrototypeToFileStorageMapping.ProcessRef
+        PersistencyPortPrototypeToFileStorageMapping.ProcessRef | None
     ) = field(
         default=None,
         metadata={
@@ -190,7 +190,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
         },
     )
     file_storage_ref: (
-        None | PersistencyPortPrototypeToFileStorageMapping.FileStorageRef
+        PersistencyPortPrototypeToFileStorageMapping.FileStorageRef | None
     ) = field(
         default=None,
         metadata={
@@ -199,14 +199,14 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -214,7 +214,7 @@ class PersistencyPortPrototypeToFileStorageMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

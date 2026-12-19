@@ -215,7 +215,7 @@ class PaymentStatusRequestId:
 
 @dataclass(kw_only=True)
 class PaymentStatusRequestSummary:
-    total_number_payment_requests: None | TotalNumberPaymentRequests = field(
+    total_number_payment_requests: TotalNumberPaymentRequests | None = field(
         default=None,
         metadata={
             "name": "TotalNumberPaymentRequests",
@@ -269,28 +269,28 @@ class OriginatingFinancialInstitution:
 
 @dataclass(kw_only=True)
 class PaymentDates:
-    payment_due_date: None | PaymentDueDate = field(
+    payment_due_date: PaymentDueDate | None = field(
         default=None,
         metadata={
             "name": "PaymentDueDate",
             "type": "Element",
         },
     )
-    requested_payment_date: None | RequestedPaymentDate = field(
+    requested_payment_date: RequestedPaymentDate | None = field(
         default=None,
         metadata={
             "name": "RequestedPaymentDate",
             "type": "Element",
         },
     )
-    pay_before_date: None | PayBeforeDate = field(
+    pay_before_date: PayBeforeDate | None = field(
         default=None,
         metadata={
             "name": "PayBeforeDate",
             "type": "Element",
         },
     )
-    list_of_payment_dates: None | ListOfPaymentDates = field(
+    list_of_payment_dates: ListOfPaymentDates | None = field(
         default=None,
         metadata={
             "name": "ListOfPaymentDates",
@@ -307,21 +307,21 @@ class PaymentException:
             "type": "Element",
         }
     )
-    payment_exception_coded_other: None | PaymentExceptionCodedOther = field(
+    payment_exception_coded_other: PaymentExceptionCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentExceptionCodedOther",
             "type": "Element",
         },
     )
-    payment_exception_note: None | PaymentExceptionNote = field(
+    payment_exception_note: PaymentExceptionNote | None = field(
         default=None,
         metadata={
             "name": "PaymentExceptionNote",
             "type": "Element",
         },
     )
-    offending_payment_element: None | OffendingPaymentElement = field(
+    offending_payment_element: OffendingPaymentElement | None = field(
         default=None,
         metadata={
             "name": "OffendingPaymentElement",
@@ -350,7 +350,7 @@ class PaymentStatusResponseHeader:
             "type": "Element",
         }
     )
-    sending_party: None | SendingParty = field(
+    sending_party: SendingParty | None = field(
         default=None,
         metadata={
             "name": "SendingParty",
@@ -363,7 +363,7 @@ class PaymentStatusResponseHeader:
             "type": "Element",
         }
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",
@@ -428,49 +428,49 @@ class PaymentStatusResponseDetail:
             "type": "Element",
         }
     )
-    sequence_number: None | SequenceNumber = field(
+    sequence_number: SequenceNumber | None = field(
         default=None,
         metadata={
             "name": "SequenceNumber",
             "type": "Element",
         },
     )
-    payment_dates: None | PaymentDates = field(
+    payment_dates: PaymentDates | None = field(
         default=None,
         metadata={
             "name": "PaymentDates",
             "type": "Element",
         },
     )
-    settlement_date: None | SettlementDate = field(
+    settlement_date: SettlementDate | None = field(
         default=None,
         metadata={
             "name": "SettlementDate",
             "type": "Element",
         },
     )
-    fxvalue_date: None | FxvalueDate = field(
+    fxvalue_date: FxvalueDate | None = field(
         default=None,
         metadata={
             "name": "FXValueDate",
             "type": "Element",
         },
     )
-    settlement_amount: None | SettlementAmount = field(
+    settlement_amount: SettlementAmount | None = field(
         default=None,
         metadata={
             "name": "SettlementAmount",
             "type": "Element",
         },
     )
-    debit_amount: None | DebitAmount = field(
+    debit_amount: DebitAmount | None = field(
         default=None,
         metadata={
             "name": "DebitAmount",
             "type": "Element",
         },
     )
-    credit_amount: None | CreditAmount = field(
+    credit_amount: CreditAmount | None = field(
         default=None,
         metadata={
             "name": "CreditAmount",
@@ -478,7 +478,7 @@ class PaymentStatusResponseDetail:
         },
     )
     originating_financial_institution: (
-        None | OriginatingFinancialInstitution
+        OriginatingFinancialInstitution | None
     ) = field(
         default=None,
         metadata={
@@ -486,7 +486,7 @@ class PaymentStatusResponseDetail:
             "type": "Element",
         },
     )
-    receiving_financial_institution: None | ReceivingFinancialInstitution = (
+    receiving_financial_institution: ReceivingFinancialInstitution | None = (
         field(
             default=None,
             metadata={
@@ -495,56 +495,56 @@ class PaymentStatusResponseDetail:
             },
         )
     )
-    card_info: None | CardInfo = field(
+    card_info: CardInfo | None = field(
         default=None,
         metadata={
             "name": "CardInfo",
             "type": "Element",
         },
     )
-    payment_party: None | PaymentParty = field(
+    payment_party: PaymentParty | None = field(
         default=None,
         metadata={
             "name": "PaymentParty",
             "type": "Element",
         },
     )
-    participant_user_id: None | ParticipantUserId = field(
+    participant_user_id: ParticipantUserId | None = field(
         default=None,
         metadata={
             "name": "ParticipantUserID",
             "type": "Element",
         },
     )
-    rate_of_exchange_detail: None | RateOfExchangeDetail = field(
+    rate_of_exchange_detail: RateOfExchangeDetail | None = field(
         default=None,
         metadata={
             "name": "RateOfExchangeDetail",
             "type": "Element",
         },
     )
-    payment_system_coded: None | PaymentSystemCoded = field(
+    payment_system_coded: PaymentSystemCoded | None = field(
         default=None,
         metadata={
             "name": "PaymentSystemCoded",
             "type": "Element",
         },
     )
-    payment_system_coded_other: None | PaymentSystemCodedOther = field(
+    payment_system_coded_other: PaymentSystemCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentSystemCodedOther",
             "type": "Element",
         },
     )
-    list_of_payment_references: None | ListOfPaymentReferences = field(
+    list_of_payment_references: ListOfPaymentReferences | None = field(
         default=None,
         metadata={
             "name": "ListOfPaymentReferences",
             "type": "Element",
         },
     )
-    list_of_other_payment_info: None | ListOfOtherPaymentInfo = field(
+    list_of_other_payment_info: ListOfOtherPaymentInfo | None = field(
         default=None,
         metadata={
             "name": "ListOfOtherPaymentInfo",

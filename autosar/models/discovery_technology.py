@@ -34,7 +34,7 @@ class DiscoveryTechnology:
     class Meta:
         name = "DISCOVERY-TECHNOLOGY"
 
-    name: None | DiscoveryTechnologyEnum = field(
+    name: DiscoveryTechnologyEnum | None = field(
         default=None,
         metadata={
             "name": "NAME",
@@ -42,7 +42,7 @@ class DiscoveryTechnology:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    version: None | String = field(
+    version: String | None = field(
         default=None,
         metadata={
             "name": "VERSION",
@@ -50,14 +50,14 @@ class DiscoveryTechnology:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

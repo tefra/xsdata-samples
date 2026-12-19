@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TopicStructure:
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -20,14 +20,14 @@ class TopicStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sources: None | DataSourcesRelStructure = field(
+    sources: DataSourcesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    codespace_ref: None | CodespaceRef = field(
+    codespace_ref: CodespaceRef | None = field(
         default=None,
         metadata={
             "name": "CodespaceRef",
@@ -35,7 +35,7 @@ class TopicStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    responsibility_role_assignment: None | ResponsibilityRoleAssignment = (
+    responsibility_role_assignment: ResponsibilityRoleAssignment | None = (
         field(
             default=None,
             metadata={

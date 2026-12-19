@@ -18,7 +18,7 @@ class FarePointInPatternVersionedChildStructure(
     class Meta:
         name = "FarePointInPattern_VersionedChildStructure"
 
-    scheduled_stop_point_view: None | ScheduledStopPointView = field(
+    scheduled_stop_point_view: ScheduledStopPointView | None = field(
         default=None,
         metadata={
             "name": "ScheduledStopPointView",
@@ -26,7 +26,7 @@ class FarePointInPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    abridgement_ranking: None | int = field(
+    abridgement_ranking: int | None = field(
         default=None,
         metadata={
             "name": "AbridgementRanking",
@@ -34,7 +34,7 @@ class FarePointInPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    presentation_position: None | SeriesPresentationEnumeration = field(
+    presentation_position: SeriesPresentationEnumeration | None = field(
         default=None,
         metadata={
             "name": "PresentationPosition",
@@ -42,7 +42,7 @@ class FarePointInPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_forbidden: None | bool = field(
+    is_forbidden: bool | None = field(
         default=None,
         metadata={
             "name": "IsForbidden",
@@ -51,7 +51,7 @@ class FarePointInPatternVersionedChildStructure(
             "empty_value": "false",
         },
     )
-    interchange_allowed: None | bool = field(
+    interchange_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "InterchangeAllowed",
@@ -60,7 +60,7 @@ class FarePointInPatternVersionedChildStructure(
             "empty_value": "true",
         },
     )
-    is_fare_stage: None | bool = field(
+    is_fare_stage: bool | None = field(
         default=None,
         metadata={
             "name": "IsFareStage",

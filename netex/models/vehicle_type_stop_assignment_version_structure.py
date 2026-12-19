@@ -21,7 +21,7 @@ class VehicleTypeStopAssignmentVersionStructure(AssignmentVersionStructure1):
     class Meta:
         name = "VehicleTypeStopAssignment_VersionStructure"
 
-    vehicle_orientation: None | VehicleOrientationEnumeration = field(
+    vehicle_orientation: VehicleOrientationEnumeration | None = field(
         default=None,
         metadata={
             "name": "VehicleOrientation",
@@ -30,7 +30,7 @@ class VehicleTypeStopAssignmentVersionStructure(AssignmentVersionStructure1):
             "empty_value": "forwards",
         },
     )
-    vehicle_stopping_position_ref: None | VehicleStoppingPositionRef = field(
+    vehicle_stopping_position_ref: VehicleStoppingPositionRef | None = field(
         default=None,
         metadata={
             "name": "VehicleStoppingPositionRef",
@@ -38,7 +38,7 @@ class VehicleTypeStopAssignmentVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_journey_ref: None | DeadRunRef | VehicleJourneyRef = field(
+    vehicle_journey_ref: DeadRunRef | VehicleJourneyRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -57,12 +57,12 @@ class VehicleTypeStopAssignmentVersionStructure(AssignmentVersionStructure1):
         },
     )
     transport_type_ref_or_vehicle_type_ref: (
-        None
-        | SimpleVehicleTypeRef
+        SimpleVehicleTypeRef
         | CompoundTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
+        | None
     ) = field(
         default=None,
         metadata={

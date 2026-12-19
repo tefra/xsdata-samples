@@ -44,8 +44,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
         name = "DeadRunCall_VersionedChildStructure"
 
     choice: (
-        None
-        | VehicleMeetingPointRef
+        VehicleMeetingPointRef
         | WirePointRef
         | RoadPointRef
         | RailwayPointRef
@@ -62,6 +61,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
         | RoutePointRef
         | PointRef
         | ScheduledStopPointView
+        | None
     ) = field(
         default=None,
         metadata={
@@ -155,7 +155,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    point_in_journey_pattern_ref: None | PointInJourneyPatternRefStructure = (
+    point_in_journey_pattern_ref: PointInJourneyPatternRefStructure | None = (
         field(
             default=None,
             metadata={
@@ -165,7 +165,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             },
         )
     )
-    arrival: None | DeadRunCallPartStructure = field(
+    arrival: DeadRunCallPartStructure | None = field(
         default=None,
         metadata={
             "name": "Arrival",
@@ -173,7 +173,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure: None | DeadRunCallPartStructure = field(
+    departure: DeadRunCallPartStructure | None = field(
         default=None,
         metadata={
             "name": "Departure",
@@ -182,7 +182,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
         },
     )
     destination_display_ref_or_destination_display_view: (
-        None | DestinationDisplayRef | DestinationDisplayView
+        DestinationDisplayRef | DestinationDisplayView | None
     ) = field(
         default=None,
         metadata={
@@ -201,14 +201,14 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    vias: None | ViasRelStructure = field(
+    vias: ViasRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_point_properties: None | FlexiblePointProperties = field(
+    flexible_point_properties: FlexiblePointProperties | None = field(
         default=None,
         metadata={
             "name": "FlexiblePointProperties",
@@ -216,7 +216,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_destination_display: None | bool = field(
+    change_of_destination_display: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfDestinationDisplay",
@@ -224,7 +224,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_service_requirements: None | bool = field(
+    change_of_service_requirements: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfServiceRequirements",
@@ -232,7 +232,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -240,7 +240,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    request_stop: None | bool = field(
+    request_stop: bool | None = field(
         default=None,
         metadata={
             "name": "RequestStop",
@@ -249,7 +249,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "empty_value": "false",
         },
     )
-    request_method: None | RequestMethodTypeEnumeration = field(
+    request_method: RequestMethodTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "RequestMethod",
@@ -258,7 +258,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "empty_value": "noneRequired",
         },
     )
-    stop_use: None | StopUseEnumeration = field(
+    stop_use: StopUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "StopUse",
@@ -266,7 +266,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_arrangements: None | BookingArrangementsStructure = field(
+    booking_arrangements: BookingArrangementsStructure | None = field(
         default=None,
         metadata={
             "name": "BookingArrangements",
@@ -274,7 +274,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    print: None | bool = field(
+    print: bool | None = field(
         default=None,
         metadata={
             "name": "Print",
@@ -283,7 +283,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "empty_value": "true",
         },
     )
-    dynamic: None | DynamicAdvertisementEnumeration = field(
+    dynamic: DynamicAdvertisementEnumeration | None = field(
         default=None,
         metadata={
             "name": "Dynamic",
@@ -292,7 +292,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "empty_value": "always",
         },
     )
-    note: None | MultilingualString = field(
+    note: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Note",
@@ -300,7 +300,7 @@ class DeadRunCallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

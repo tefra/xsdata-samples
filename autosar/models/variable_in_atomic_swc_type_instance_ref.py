@@ -43,7 +43,7 @@ class VariableInAtomicSwcTypeInstanceRef:
         name = "VARIABLE-IN-ATOMIC-SWC-TYPE-INSTANCE-REF"
 
     port_prototype_ref: (
-        None | VariableInAtomicSwcTypeInstanceRef.PortPrototypeRef
+        VariableInAtomicSwcTypeInstanceRef.PortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,7 +53,7 @@ class VariableInAtomicSwcTypeInstanceRef:
         },
     )
     root_variable_data_prototype_ref: (
-        None | VariableInAtomicSwcTypeInstanceRef.RootVariableDataPrototypeRef
+        VariableInAtomicSwcTypeInstanceRef.RootVariableDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -73,7 +73,7 @@ class VariableInAtomicSwcTypeInstanceRef:
         },
     )
     target_data_prototype_ref: (
-        None | VariableInAtomicSwcTypeInstanceRef.TargetDataPrototypeRef
+        VariableInAtomicSwcTypeInstanceRef.TargetDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -82,14 +82,14 @@ class VariableInAtomicSwcTypeInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

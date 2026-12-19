@@ -97,7 +97,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | GlobalSupervision.ShortNameFragments = field(
+    short_name_fragments: GlobalSupervision.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -105,7 +105,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -113,7 +113,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -121,7 +121,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -129,7 +129,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -137,7 +137,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -145,7 +145,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | GlobalSupervision.Annotations = field(
+    annotations: GlobalSupervision.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -153,7 +153,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    expired_supervision_cycles_tolerance: None | PositiveInteger = field(
+    expired_supervision_cycles_tolerance: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "EXPIRED-SUPERVISION-CYCLES-TOLERANCE",
@@ -161,7 +161,7 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_supervision_refs: None | GlobalSupervision.LocalSupervisionRefs = (
+    local_supervision_refs: GlobalSupervision.LocalSupervisionRefs | None = (
         field(
             default=None,
             metadata={
@@ -171,7 +171,7 @@ class GlobalSupervision:
             },
         )
     )
-    supervision_cycle: None | TimeValue = field(
+    supervision_cycle: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SUPERVISION-CYCLE",
@@ -179,14 +179,14 @@ class GlobalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -194,7 +194,7 @@ class GlobalSupervision:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

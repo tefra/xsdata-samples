@@ -13,7 +13,7 @@ class TwitterType:
         name = "twitterType"
 
     value: str = field()
-    type_value: None | TwitterTypeType = field(
+    type_value: TwitterTypeType | None = field(
         default=None,
         metadata={
             "name": "type",

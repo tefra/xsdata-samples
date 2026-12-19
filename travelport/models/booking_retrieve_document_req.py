@@ -27,7 +27,7 @@ class BookingRetrieveDocumentReq(BookingBaseReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    air_reservation_locator_code: None | AirReservationLocatorCode = field(
+    air_reservation_locator_code: AirReservationLocatorCode | None = field(
         default=None,
         metadata={
             "name": "AirReservationLocatorCode",

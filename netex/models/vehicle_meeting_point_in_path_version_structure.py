@@ -17,7 +17,7 @@ class VehicleMeetingPointInPathVersionStructure(
     class Meta:
         name = "VehicleMeetingPointInPath_VersionStructure"
 
-    onward_vehicle_meeting_link_ref: None | OnwardVehicleMeetingLinkRef = (
+    onward_vehicle_meeting_link_ref: OnwardVehicleMeetingLinkRef | None = (
         field(
             default=None,
             metadata={

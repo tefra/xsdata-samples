@@ -28,42 +28,42 @@ class VehicleUpsellQualifySearchCriteria(UpsellSearchCriteria):
             "max_length": 5,
         }
     )
-    vehicle_class: None | TypeVehicleClass = field(
+    vehicle_class: TypeVehicleClass | None = field(
         default=None,
         metadata={
             "name": "VehicleClass",
             "type": "Attribute",
         },
     )
-    category: None | TypeVehicleCategory = field(
+    category: TypeVehicleCategory | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    air_conditioning: None | bool = field(
+    air_conditioning: bool | None = field(
         default=None,
         metadata={
             "name": "AirConditioning",
             "type": "Attribute",
         },
     )
-    transmission_type: None | TypeVehicleTransmission = field(
+    transmission_type: TypeVehicleTransmission | None = field(
         default=None,
         metadata={
             "name": "TransmissionType",
             "type": "Attribute",
         },
     )
-    door_count: None | TypeDoorCount = field(
+    door_count: TypeDoorCount | None = field(
         default=None,
         metadata={
             "name": "DoorCount",
             "type": "Attribute",
         },
     )
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",
@@ -71,7 +71,7 @@ class VehicleUpsellQualifySearchCriteria(UpsellSearchCriteria):
             "max_length": 10,
         },
     )
-    discount_number: None | str = field(
+    discount_number: str | None = field(
         default=None,
         metadata={
             "name": "DiscountNumber",

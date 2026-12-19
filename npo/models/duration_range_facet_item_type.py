@@ -12,21 +12,21 @@ class DurationRangeFacetItemType:
     class Meta:
         name = "durationRangeFacetItemType"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    begin: None | XmlDuration = field(
+    begin: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    end: None | XmlDuration = field(
+    end: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",

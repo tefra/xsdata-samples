@@ -52,7 +52,7 @@ class DataDumpEntry:
     class Meta:
         name = "DATA-DUMP-ENTRY"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -60,7 +60,7 @@ class DataDumpEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    delay: None | TimeValue = field(
+    delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DELAY",
@@ -68,7 +68,7 @@ class DataDumpEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    position_in_table: None | Integer = field(
+    position_in_table: Integer | None = field(
         default=None,
         metadata={
             "name": "POSITION-IN-TABLE",
@@ -76,7 +76,7 @@ class DataDumpEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    assigned_controller_ref: None | DataDumpEntry.AssignedControllerRef = (
+    assigned_controller_ref: DataDumpEntry.AssignedControllerRef | None = (
         field(
             default=None,
             metadata={
@@ -87,7 +87,7 @@ class DataDumpEntry:
         )
     )
     assigned_lin_slave_config_ref: (
-        None | DataDumpEntry.AssignedLinSlaveConfigRef
+        DataDumpEntry.AssignedLinSlaveConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -96,7 +96,7 @@ class DataDumpEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    byte_values: None | DataDumpEntry.ByteValues = field(
+    byte_values: DataDumpEntry.ByteValues | None = field(
         default=None,
         metadata={
             "name": "BYTE-VALUES",
@@ -104,14 +104,14 @@ class DataDumpEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

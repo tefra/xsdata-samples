@@ -47,77 +47,77 @@ class TemplateModifyCmd:
     class Meta:
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    template_info_update: None | TemplateInfoUpdate = field(
+    template_info_update: TemplateInfoUpdate | None = field(
         default=None,
         metadata={
             "name": "TemplateInfoUpdate",
             "type": "Element",
         },
     )
-    fixed_field_update: None | FixedFieldUpdate = field(
+    fixed_field_update: FixedFieldUpdate | None = field(
         default=None,
         metadata={
             "name": "FixedFieldUpdate",
             "type": "Element",
         },
     )
-    fixed_group_update: None | FixedGroupUpdate = field(
+    fixed_group_update: FixedGroupUpdate | None = field(
         default=None,
         metadata={
             "name": "FixedGroupUpdate",
             "type": "Element",
         },
     )
-    custom_field_add: None | CustomFieldAdd = field(
+    custom_field_add: CustomFieldAdd | None = field(
         default=None,
         metadata={
             "name": "CustomFieldAdd",
             "type": "Element",
         },
     )
-    custom_field_update: None | CustomFieldUpdate = field(
+    custom_field_update: CustomFieldUpdate | None = field(
         default=None,
         metadata={
             "name": "CustomFieldUpdate",
             "type": "Element",
         },
     )
-    custom_field_group_add: None | CustomFieldGroupAdd = field(
+    custom_field_group_add: CustomFieldGroupAdd | None = field(
         default=None,
         metadata={
             "name": "CustomFieldGroupAdd",
             "type": "Element",
         },
     )
-    custom_field_group_update: None | CustomFieldGroupUpdate = field(
+    custom_field_group_update: CustomFieldGroupUpdate | None = field(
         default=None,
         metadata={
             "name": "CustomFieldGroupUpdate",
             "type": "Element",
         },
     )
-    endpoint_add: None | EndpointAdd = field(
+    endpoint_add: EndpointAdd | None = field(
         default=None,
         metadata={
             "name": "EndpointAdd",
             "type": "Element",
         },
     )
-    endpoint_remove: None | EndpointRemove = field(
+    endpoint_remove: EndpointRemove | None = field(
         default=None,
         metadata={
             "name": "EndpointRemove",
             "type": "Element",
         },
     )
-    custom_field_delete: None | CustomFieldDelete = field(
+    custom_field_delete: CustomFieldDelete | None = field(
         default=None,
         metadata={
             "name": "CustomFieldDelete",
             "type": "Element",
         },
     )
-    custom_field_group_delete: None | CustomFieldGroupDelete = field(
+    custom_field_group_delete: CustomFieldGroupDelete | None = field(
         default=None,
         metadata={
             "name": "CustomFieldGroupDelete",

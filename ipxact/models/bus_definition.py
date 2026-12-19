@@ -79,21 +79,21 @@ class BusDefinition:
             "type": "Element",
         }
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -105,7 +105,7 @@ class BusDefinition:
             "type": "Element",
         }
     )
-    broadcast: None | bool = field(
+    broadcast: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -117,59 +117,59 @@ class BusDefinition:
             "type": "Element",
         }
     )
-    extends: None | LibraryRefType = field(
+    extends: LibraryRefType | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    max_initiators: None | UnsignedIntExpression = field(
+    max_initiators: UnsignedIntExpression | None = field(
         default=None,
         metadata={
             "name": "maxInitiators",
             "type": "Element",
         },
     )
-    max_targets: None | UnsignedIntExpression = field(
+    max_targets: UnsignedIntExpression | None = field(
         default=None,
         metadata={
             "name": "maxTargets",
             "type": "Element",
         },
     )
-    system_group_names: None | BusDefinition.SystemGroupNames = field(
+    system_group_names: BusDefinition.SystemGroupNames | None = field(
         default=None,
         metadata={
             "name": "systemGroupNames",
             "type": "Element",
         },
     )
-    choices: None | Choices = field(
+    choices: Choices | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    assertions: None | Assertions = field(
+    assertions: Assertions | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -198,7 +198,7 @@ class BusDefinition:
         @dataclass(kw_only=True)
         class SystemGroupName:
             value: str = field()
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

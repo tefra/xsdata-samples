@@ -44,7 +44,7 @@ class PModeInSystemInstanceRef:
         name = "P-MODE-IN-SYSTEM-INSTANCE-REF"
 
     context_composition_ref: (
-        None | PModeInSystemInstanceRef.ContextCompositionRef
+        PModeInSystemInstanceRef.ContextCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -63,7 +63,7 @@ class PModeInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    context_p_port_ref: None | PModeInSystemInstanceRef.ContextPPortRef = (
+    context_p_port_ref: PModeInSystemInstanceRef.ContextPPortRef | None = (
         field(
             default=None,
             metadata={
@@ -74,7 +74,7 @@ class PModeInSystemInstanceRef:
         )
     )
     context_mode_declaration_group_ref: (
-        None | PModeInSystemInstanceRef.ContextModeDeclarationGroupRef
+        PModeInSystemInstanceRef.ContextModeDeclarationGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -83,7 +83,7 @@ class PModeInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_mode_ref: None | PModeInSystemInstanceRef.TargetModeRef = field(
+    target_mode_ref: PModeInSystemInstanceRef.TargetModeRef | None = field(
         default=None,
         metadata={
             "name": "TARGET-MODE-REF",
@@ -91,14 +91,14 @@ class PModeInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -114,7 +114,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | AbstractClassTailoring.ShortNameFragments = (
+    short_name_fragments: AbstractClassTailoring.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -124,7 +124,7 @@ class AbstractClassTailoring:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -132,7 +132,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -140,7 +140,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -148,7 +148,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -156,7 +156,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -164,7 +164,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | AbstractClassTailoring.Annotations = field(
+    annotations: AbstractClassTailoring.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -172,7 +172,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alternative_name: None | String = field(
+    alternative_name: String | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-NAME",
@@ -180,7 +180,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multiplicity_restriction: None | MultiplicityRestrictionWithSeverity = (
+    multiplicity_restriction: MultiplicityRestrictionWithSeverity | None = (
         field(
             default=None,
             metadata={
@@ -190,7 +190,7 @@ class AbstractClassTailoring:
             },
         )
     )
-    variation_restriction: None | VariationRestrictionWithSeverity = field(
+    variation_restriction: VariationRestrictionWithSeverity | None = field(
         default=None,
         metadata={
             "name": "VARIATION-RESTRICTION",
@@ -198,7 +198,7 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    class_contents: None | AbstractClassTailoring.ClassContents = field(
+    class_contents: AbstractClassTailoring.ClassContents | None = field(
         default=None,
         metadata={
             "name": "CLASS-CONTENTS",
@@ -206,14 +206,14 @@ class AbstractClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -221,7 +221,7 @@ class AbstractClassTailoring:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -344,7 +344,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | AggregationTailoring.ShortNameFragments = (
+    short_name_fragments: AggregationTailoring.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -354,7 +354,7 @@ class AggregationTailoring:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -362,7 +362,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -370,7 +370,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -378,7 +378,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -386,7 +386,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -394,7 +394,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | AggregationTailoring.Annotations = field(
+    annotations: AggregationTailoring.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -402,7 +402,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alternative_name: None | String = field(
+    alternative_name: String | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-NAME",
@@ -410,7 +410,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    in_scope: None | Boolean = field(
+    in_scope: Boolean | None = field(
         default=None,
         metadata={
             "name": "IN-SCOPE",
@@ -418,7 +418,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multiplicity_restriction: None | MultiplicityRestrictionWithSeverity = (
+    multiplicity_restriction: MultiplicityRestrictionWithSeverity | None = (
         field(
             default=None,
             metadata={
@@ -428,7 +428,7 @@ class AggregationTailoring:
             },
         )
     )
-    variation_restriction: None | VariationRestrictionWithSeverity = field(
+    variation_restriction: VariationRestrictionWithSeverity | None = field(
         default=None,
         metadata={
             "name": "VARIATION-RESTRICTION",
@@ -436,7 +436,7 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_tailorings: None | AggregationTailoring.TypeTailorings = field(
+    type_tailorings: AggregationTailoring.TypeTailorings | None = field(
         default=None,
         metadata={
             "name": "TYPE-TAILORINGS",
@@ -444,14 +444,14 @@ class AggregationTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -459,7 +459,7 @@ class AggregationTailoring:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -589,7 +589,7 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ClassContentConditional.ShortNameFragments = (
+    short_name_fragments: ClassContentConditional.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -599,7 +599,7 @@ class ClassContentConditional:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -607,7 +607,7 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -615,7 +615,7 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -623,7 +623,7 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -631,7 +631,7 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -639,7 +639,7 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ClassContentConditional.Annotations = field(
+    annotations: ClassContentConditional.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -647,7 +647,7 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    condition: None | ClassContentConditional.Condition = field(
+    condition: ClassContentConditional.Condition | None = field(
         default=None,
         metadata={
             "name": "CONDITION",
@@ -656,7 +656,7 @@ class ClassContentConditional:
         },
     )
     attribute_tailorings: (
-        None | ClassContentConditional.AttributeTailorings
+        ClassContentConditional.AttributeTailorings | None
     ) = field(
         default=None,
         metadata={
@@ -666,7 +666,7 @@ class ClassContentConditional:
         },
     )
     constraint_tailorings: (
-        None | ClassContentConditional.ConstraintTailorings
+        ClassContentConditional.ConstraintTailorings | None
     ) = field(
         default=None,
         metadata={
@@ -675,7 +675,7 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdg_tailorings: None | ClassContentConditional.SdgTailorings = field(
+    sdg_tailorings: ClassContentConditional.SdgTailorings | None = field(
         default=None,
         metadata={
             "name": "SDG-TAILORINGS",
@@ -683,14 +683,14 @@ class ClassContentConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -698,7 +698,7 @@ class ClassContentConditional:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -730,7 +730,7 @@ class ClassContentConditional:
 
     @dataclass(kw_only=True)
     class Condition:
-        aggregation_condition: None | AggregationCondition = field(
+        aggregation_condition: AggregationCondition | None = field(
             default=None,
             metadata={
                 "name": "AGGREGATION-CONDITION",
@@ -738,7 +738,7 @@ class ClassContentConditional:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        invert_condition: None | InvertCondition = field(
+        invert_condition: InvertCondition | None = field(
             default=None,
             metadata={
                 "name": "INVERT-CONDITION",
@@ -746,7 +746,7 @@ class ClassContentConditional:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        primitive_attribute_condition: None | PrimitiveAttributeCondition = (
+        primitive_attribute_condition: PrimitiveAttributeCondition | None = (
             field(
                 default=None,
                 metadata={
@@ -756,7 +756,7 @@ class ClassContentConditional:
                 },
             )
         )
-        reference_condition: None | ReferenceCondition = field(
+        reference_condition: ReferenceCondition | None = field(
             default=None,
             metadata={
                 "name": "REFERENCE-CONDITION",
@@ -764,7 +764,7 @@ class ClassContentConditional:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        textual_condition: None | TextualCondition = field(
+        textual_condition: TextualCondition | None = field(
             default=None,
             metadata={
                 "name": "TEXTUAL-CONDITION",
@@ -912,7 +912,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ConcreteClassTailoring.ShortNameFragments = (
+    short_name_fragments: ConcreteClassTailoring.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -922,7 +922,7 @@ class ConcreteClassTailoring:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -930,7 +930,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -938,7 +938,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -946,7 +946,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -954,7 +954,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -962,7 +962,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ConcreteClassTailoring.Annotations = field(
+    annotations: ConcreteClassTailoring.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -970,7 +970,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alternative_name: None | String = field(
+    alternative_name: String | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-NAME",
@@ -978,7 +978,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    in_scope: None | Boolean = field(
+    in_scope: Boolean | None = field(
         default=None,
         metadata={
             "name": "IN-SCOPE",
@@ -986,7 +986,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multiplicity_restriction: None | MultiplicityRestrictionWithSeverity = (
+    multiplicity_restriction: MultiplicityRestrictionWithSeverity | None = (
         field(
             default=None,
             metadata={
@@ -996,7 +996,7 @@ class ConcreteClassTailoring:
             },
         )
     )
-    variation_restriction: None | VariationRestrictionWithSeverity = field(
+    variation_restriction: VariationRestrictionWithSeverity | None = field(
         default=None,
         metadata={
             "name": "VARIATION-RESTRICTION",
@@ -1004,7 +1004,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    class_contents: None | ConcreteClassTailoring.ClassContents = field(
+    class_contents: ConcreteClassTailoring.ClassContents | None = field(
         default=None,
         metadata={
             "name": "CLASS-CONTENTS",
@@ -1012,7 +1012,7 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    validation_root: None | Boolean = field(
+    validation_root: Boolean | None = field(
         default=None,
         metadata={
             "name": "VALIDATION-ROOT",
@@ -1020,14 +1020,14 @@ class ConcreteClassTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -1035,7 +1035,7 @@ class ConcreteClassTailoring:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -1160,7 +1160,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ReferenceTailoring.ShortNameFragments = field(
+    short_name_fragments: ReferenceTailoring.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -1168,7 +1168,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1176,7 +1176,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1184,7 +1184,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -1192,7 +1192,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -1200,7 +1200,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -1208,7 +1208,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ReferenceTailoring.Annotations = field(
+    annotations: ReferenceTailoring.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -1216,7 +1216,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alternative_name: None | String = field(
+    alternative_name: String | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-NAME",
@@ -1224,7 +1224,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    in_scope: None | Boolean = field(
+    in_scope: Boolean | None = field(
         default=None,
         metadata={
             "name": "IN-SCOPE",
@@ -1232,7 +1232,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multiplicity_restriction: None | MultiplicityRestrictionWithSeverity = (
+    multiplicity_restriction: MultiplicityRestrictionWithSeverity | None = (
         field(
             default=None,
             metadata={
@@ -1242,7 +1242,7 @@ class ReferenceTailoring:
             },
         )
     )
-    variation_restriction: None | VariationRestrictionWithSeverity = field(
+    variation_restriction: VariationRestrictionWithSeverity | None = field(
         default=None,
         metadata={
             "name": "VARIATION-RESTRICTION",
@@ -1250,7 +1250,7 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_tailorings: None | ReferenceTailoring.TypeTailorings = field(
+    type_tailorings: ReferenceTailoring.TypeTailorings | None = field(
         default=None,
         metadata={
             "name": "TYPE-TAILORINGS",
@@ -1259,7 +1259,7 @@ class ReferenceTailoring:
         },
     )
     unresolved_reference_restriction: (
-        None | UnresolvedReferenceRestrictionWithSeverity
+        UnresolvedReferenceRestrictionWithSeverity | None
     ) = field(
         default=None,
         metadata={
@@ -1268,14 +1268,14 @@ class ReferenceTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -1283,7 +1283,7 @@ class ReferenceTailoring:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

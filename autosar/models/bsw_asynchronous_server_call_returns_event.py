@@ -122,7 +122,7 @@ class BswAsynchronousServerCallReturnsEvent:
         }
     )
     short_name_fragments: (
-        None | BswAsynchronousServerCallReturnsEvent.ShortNameFragments
+        BswAsynchronousServerCallReturnsEvent.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -131,7 +131,7 @@ class BswAsynchronousServerCallReturnsEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -139,7 +139,7 @@ class BswAsynchronousServerCallReturnsEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -147,7 +147,7 @@ class BswAsynchronousServerCallReturnsEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -155,7 +155,7 @@ class BswAsynchronousServerCallReturnsEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -163,7 +163,7 @@ class BswAsynchronousServerCallReturnsEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -171,7 +171,7 @@ class BswAsynchronousServerCallReturnsEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BswAsynchronousServerCallReturnsEvent.Annotations = (
+    annotations: BswAsynchronousServerCallReturnsEvent.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -182,8 +182,8 @@ class BswAsynchronousServerCallReturnsEvent:
         )
     )
     activation_reason_representation_ref: (
-        None
-        | BswAsynchronousServerCallReturnsEvent.ActivationReasonRepresentationRef
+        BswAsynchronousServerCallReturnsEvent.ActivationReasonRepresentationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -193,7 +193,7 @@ class BswAsynchronousServerCallReturnsEvent:
         },
     )
     context_limitation_refs: (
-        None | BswAsynchronousServerCallReturnsEvent.ContextLimitationRefs
+        BswAsynchronousServerCallReturnsEvent.ContextLimitationRefs | None
     ) = field(
         default=None,
         metadata={
@@ -203,7 +203,7 @@ class BswAsynchronousServerCallReturnsEvent:
         },
     )
     disabled_in_mode_irefs: (
-        None | BswAsynchronousServerCallReturnsEvent.DisabledInModeIrefs
+        BswAsynchronousServerCallReturnsEvent.DisabledInModeIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -213,7 +213,7 @@ class BswAsynchronousServerCallReturnsEvent:
         },
     )
     starts_on_event_ref: (
-        None | BswAsynchronousServerCallReturnsEvent.StartsOnEventRef
+        BswAsynchronousServerCallReturnsEvent.StartsOnEventRef | None
     ) = field(
         default=None,
         metadata={
@@ -222,7 +222,7 @@ class BswAsynchronousServerCallReturnsEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -231,7 +231,7 @@ class BswAsynchronousServerCallReturnsEvent:
         },
     )
     event_source_ref: (
-        None | BswAsynchronousServerCallReturnsEvent.EventSourceRef
+        BswAsynchronousServerCallReturnsEvent.EventSourceRef | None
     ) = field(
         default=None,
         metadata={
@@ -240,14 +240,14 @@ class BswAsynchronousServerCallReturnsEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -255,7 +255,7 @@ class BswAsynchronousServerCallReturnsEvent:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

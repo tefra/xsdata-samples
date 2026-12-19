@@ -55,7 +55,7 @@ class LinSlaveConfig:
     class Meta:
         name = "LIN-SLAVE-CONFIG"
 
-    configured_nad: None | Integer = field(
+    configured_nad: Integer | None = field(
         default=None,
         metadata={
             "name": "CONFIGURED-NAD",
@@ -63,7 +63,7 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    function_id: None | PositiveInteger = field(
+    function_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FUNCTION-ID",
@@ -71,7 +71,7 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ident: None | LinSlaveConfigIdent = field(
+    ident: LinSlaveConfigIdent | None = field(
         default=None,
         metadata={
             "name": "IDENT",
@@ -79,7 +79,7 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    initial_nad: None | Integer = field(
+    initial_nad: Integer | None = field(
         default=None,
         metadata={
             "name": "INITIAL-NAD",
@@ -87,7 +87,7 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    lin_error_response: None | LinErrorResponse = field(
+    lin_error_response: LinErrorResponse | None = field(
         default=None,
         metadata={
             "name": "LIN-ERROR-RESPONSE",
@@ -95,7 +95,7 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    lin_slave_ecu_ref: None | LinSlaveConfig.LinSlaveEcuRef = field(
+    lin_slave_ecu_ref: LinSlaveConfig.LinSlaveEcuRef | None = field(
         default=None,
         metadata={
             "name": "LIN-SLAVE-ECU-REF",
@@ -103,7 +103,7 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_version: None | String = field(
+    protocol_version: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-VERSION",
@@ -111,7 +111,7 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    supplier_id: None | PositiveInteger = field(
+    supplier_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SUPPLIER-ID",
@@ -119,7 +119,7 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variant_id: None | PositiveInteger = field(
+    variant_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "VARIANT-ID",
@@ -127,14 +127,14 @@ class LinSlaveConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

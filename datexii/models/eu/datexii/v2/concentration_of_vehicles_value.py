@@ -26,7 +26,7 @@ class ConcentrationOfVehiclesValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    concentration_of_vehicles_value_extension: None | ExtensionType = field(
+    concentration_of_vehicles_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "concentrationOfVehiclesValueExtension",

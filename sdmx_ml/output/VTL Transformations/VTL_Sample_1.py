@@ -444,8 +444,8 @@ obj = Structure(
                                         text_format_or_enumeration_or_enumeration_format=[
                                             TextFormatType(
                                                 text_type=DataType.INTEGER,
-                                                min_value=Decimal('0'),
-                                                max_value=Decimal('10')
+                                                min_value=Decimal(0),
+                                                max_value=Decimal(10)
                                             ),
                                         ],
                                         min_occurs=0,

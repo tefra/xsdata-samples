@@ -31,7 +31,7 @@ class CodingTextFormatType(SimpleComponentTextFormatType):
             "type": "Ignore",
         },
     )
-    text_type: None | SimpleCodeDataType = field(
+    text_type: SimpleCodeDataType | None = field(
         default=None,
         metadata={
             "name": "textType",

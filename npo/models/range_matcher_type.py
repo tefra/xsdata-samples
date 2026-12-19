@@ -12,14 +12,14 @@ class RangeMatcherType:
     class Meta:
         name = "rangeMatcherType"
 
-    inclusive_end: None | bool = field(
+    inclusive_end: bool | None = field(
         default=None,
         metadata={
             "name": "inclusiveEnd",
             "type": "Attribute",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

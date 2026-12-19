@@ -17,7 +17,7 @@ class StopPlaceSpaceVersionStructure(StopPlaceComponentVersionStructure):
     class Meta:
         name = "StopPlaceSpace_VersionStructure"
 
-    boarding_use: None | bool = field(
+    boarding_use: bool | None = field(
         default=None,
         metadata={
             "name": "BoardingUse",
@@ -26,7 +26,7 @@ class StopPlaceSpaceVersionStructure(StopPlaceComponentVersionStructure):
             "empty_value": "true",
         },
     )
-    alighting_use: None | bool = field(
+    alighting_use: bool | None = field(
         default=None,
         metadata={
             "name": "AlightingUse",
@@ -35,7 +35,7 @@ class StopPlaceSpaceVersionStructure(StopPlaceComponentVersionStructure):
             "empty_value": "true",
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -43,14 +43,14 @@ class StopPlaceSpaceVersionStructure(StopPlaceComponentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrances: None | SiteEntrancesRelStructure = field(
+    entrances: SiteEntrancesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    length: None | Decimal = field(
+    length: Decimal | None = field(
         default=None,
         metadata={
             "name": "Length",
@@ -58,7 +58,7 @@ class StopPlaceSpaceVersionStructure(StopPlaceComponentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    width: None | Decimal = field(
+    width: Decimal | None = field(
         default=None,
         metadata={
             "name": "Width",

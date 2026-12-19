@@ -54,7 +54,7 @@ class ReviewBooking5:
         name = "ReviewBooking"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -68,7 +68,7 @@ class ReviewBooking5:
             "max_inclusive": 99,
         }
     )
-    queue_category: None | str = field(
+    queue_category: str | None = field(
         default=None,
         metadata={
             "name": "QueueCategory",
@@ -82,7 +82,7 @@ class ReviewBooking5:
             "type": "Attribute",
         }
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -91,7 +91,7 @@ class ReviewBooking5:
             "max_length": 10,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -100,7 +100,7 @@ class ReviewBooking5:
             "max_length": 5,
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
@@ -114,14 +114,14 @@ class ReviewBooking5:
             "max_length": 300,
         }
     )
-    el_stat: None | TypeElementStatus6 = field(
+    el_stat: TypeElementStatus6 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

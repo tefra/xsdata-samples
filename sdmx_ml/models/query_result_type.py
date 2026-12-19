@@ -29,7 +29,7 @@ class QueryResultType:
     """
 
     data_result_or_metadata_result: (
-        None | QueryResultType.DataResult | QueryResultType.MetadataResult
+        QueryResultType.DataResult | QueryResultType.MetadataResult | None
     ) = field(
         default=None,
         metadata={

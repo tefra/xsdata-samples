@@ -26,7 +26,7 @@ class HotelReservationServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        hotel_create_reservation_rsp: None | HotelCreateReservationRsp = field(
+        hotel_create_reservation_rsp: HotelCreateReservationRsp | None = field(
             default=None,
             metadata={
                 "name": "HotelCreateReservationRsp",
@@ -35,7 +35,7 @@ class HotelReservationServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | HotelReservationServicePortTypeServiceOutput.Body.Fault
+            HotelReservationServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -58,7 +58,7 @@ class HotelReservationServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -66,8 +66,8 @@ class HotelReservationServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | HotelReservationServicePortTypeServiceOutput.Body.Fault.Detail
+                HotelReservationServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -78,7 +78,7 @@ class HotelReservationServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",
@@ -86,7 +86,7 @@ class HotelReservationServicePortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v52_0",
                     },
                 )
-                price_match_error: None | PriceMatchError = field(
+                price_match_error: PriceMatchError | None = field(
                     default=None,
                     metadata={
                         "name": "PriceMatchError",

@@ -50,7 +50,7 @@ class TextTableMapping:
         name = "TEXT-TABLE-MAPPING"
 
     bitfield_text_table_mask_first: (
-        None | PositiveIntegerValueVariationPoint
+        PositiveIntegerValueVariationPoint | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class TextTableMapping:
         },
     )
     bitfield_text_table_mask_second: (
-        None | PositiveIntegerValueVariationPoint
+        PositiveIntegerValueVariationPoint | None
     ) = field(
         default=None,
         metadata={
@@ -69,7 +69,7 @@ class TextTableMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    identical_mapping: None | Boolean = field(
+    identical_mapping: Boolean | None = field(
         default=None,
         metadata={
             "name": "IDENTICAL-MAPPING",
@@ -77,7 +77,7 @@ class TextTableMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mapping_direction: None | MappingDirectionEnum = field(
+    mapping_direction: MappingDirectionEnum | None = field(
         default=None,
         metadata={
             "name": "MAPPING-DIRECTION",
@@ -85,7 +85,7 @@ class TextTableMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value_pairs: None | TextTableMapping.ValuePairs = field(
+    value_pairs: TextTableMapping.ValuePairs | None = field(
         default=None,
         metadata={
             "name": "VALUE-PAIRS",
@@ -93,14 +93,14 @@ class TextTableMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -105,7 +105,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | McGroup.ShortNameFragments = field(
+    short_name_fragments: McGroup.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -113,7 +113,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -153,7 +153,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | McGroup.Annotations = field(
+    annotations: McGroup.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -169,7 +169,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_group_refs: None | McGroup.SubGroupRefs = field(
+    sub_group_refs: McGroup.SubGroupRefs | None = field(
         default=None,
         metadata={
             "name": "SUB-GROUP-REFS",
@@ -177,7 +177,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ref_calprm_set: None | McGroupDataRefSet = field(
+    ref_calprm_set: McGroupDataRefSet | None = field(
         default=None,
         metadata={
             "name": "REF-CALPRM-SET",
@@ -185,7 +185,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ref_measurement_set: None | McGroupDataRefSet = field(
+    ref_measurement_set: McGroupDataRefSet | None = field(
         default=None,
         metadata={
             "name": "REF-MEASUREMENT-SET",
@@ -193,7 +193,7 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mc_function_refs: None | McGroup.McFunctionRefs = field(
+    mc_function_refs: McGroup.McFunctionRefs | None = field(
         default=None,
         metadata={
             "name": "MC-FUNCTION-REFS",
@@ -201,14 +201,14 @@ class McGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -216,7 +216,7 @@ class McGroup:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

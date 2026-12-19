@@ -56,7 +56,7 @@ class SiteMeasurements:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    site_measurements_extension: None | ExtensionType = field(
+    site_measurements_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "siteMeasurementsExtension",

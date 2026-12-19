@@ -66,7 +66,7 @@ class ConferencePaper:
         name = "conference_paper"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -91,38 +91,38 @@ class ConferencePaper:
             "max_occurs": 10,
         },
     )
-    acceptance_date: None | AcceptanceDate = field(
+    acceptance_date: AcceptanceDate | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    pages: None | Pages = field(
+    pages: Pages | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    publisher_item: None | PublisherItem = field(
+    publisher_item: PublisherItem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    crossmark: None | Crossmark = field(
+    crossmark: Crossmark | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    program: None | FundrefProgram = field(
+    program: FundrefProgram | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/fundref.xsd",
         },
     )
-    program_1: None | AccessIndicatorsProgram = field(
+    program_1: AccessIndicatorsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -130,7 +130,7 @@ class ConferencePaper:
             "namespace": "http://www.crossref.org/AccessIndicators.xsd",
         },
     )
-    program_2: None | ClinicaltrialsProgram = field(
+    program_2: ClinicaltrialsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -138,7 +138,7 @@ class ConferencePaper:
             "namespace": "http://www.crossref.org/clinicaltrials.xsd",
         },
     )
-    program_3: None | RelationsProgram = field(
+    program_3: RelationsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -146,13 +146,13 @@ class ConferencePaper:
             "namespace": "http://www.crossref.org/relations.xsd",
         },
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    scn_policies: None | ScnPolicies = field(
+    scn_policies: ScnPolicies | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -163,13 +163,13 @@ class ConferencePaper:
             "type": "Element",
         }
     )
-    citation_list: None | CitationList = field(
+    citation_list: CitationList | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    component_list: None | ComponentList = field(
+    component_list: ComponentList | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -181,7 +181,7 @@ class ConferencePaper:
             "type": "Attribute",
         },
     )
-    language: None | ConferencePaperLanguage = field(
+    language: ConferencePaperLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

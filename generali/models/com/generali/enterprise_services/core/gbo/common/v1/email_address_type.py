@@ -36,7 +36,7 @@ class EmailAddressType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    domain_part_text: None | EmailAddressDomainPartType = field(
+    domain_part_text: EmailAddressDomainPartType | None = field(
         default=None,
         metadata={
             "name": "DomainPartText",
@@ -44,7 +44,7 @@ class EmailAddressType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    local_part_text: None | EmailAddressLocalPartType = field(
+    local_part_text: EmailAddressLocalPartType | None = field(
         default=None,
         metadata={
             "name": "LocalPartText",

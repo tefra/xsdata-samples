@@ -120,7 +120,7 @@ class BinaryManifestProvideResource:
         }
     )
     short_name_fragments: (
-        None | BinaryManifestProvideResource.ShortNameFragments
+        BinaryManifestProvideResource.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -129,7 +129,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -137,7 +137,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -145,7 +145,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -153,7 +153,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -161,7 +161,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -169,7 +169,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BinaryManifestProvideResource.Annotations = field(
+    annotations: BinaryManifestProvideResource.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -177,7 +177,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_resource_id: None | PositiveInteger = field(
+    global_resource_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-RESOURCE-ID",
@@ -185,7 +185,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    items: None | BinaryManifestProvideResource.Items = field(
+    items: BinaryManifestProvideResource.Items | None = field(
         default=None,
         metadata={
             "name": "ITEMS",
@@ -194,7 +194,7 @@ class BinaryManifestProvideResource:
         },
     )
     resource_definition_ref: (
-        None | BinaryManifestProvideResource.ResourceDefinitionRef
+        BinaryManifestProvideResource.ResourceDefinitionRef | None
     ) = field(
         default=None,
         metadata={
@@ -203,7 +203,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_guard_value: None | String = field(
+    resource_guard_value: String | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-GUARD-VALUE",
@@ -211,7 +211,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_ref: None | BinaryManifestProvideResource.ResourceRef = field(
+    resource_ref: BinaryManifestProvideResource.ResourceRef | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-REF",
@@ -219,7 +219,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    number_of_notifier_sets: None | PositiveInteger = field(
+    number_of_notifier_sets: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NUMBER-OF-NOTIFIER-SETS",
@@ -227,7 +227,7 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    supports_multiple_notifier_sets: None | Boolean = field(
+    supports_multiple_notifier_sets: Boolean | None = field(
         default=None,
         metadata={
             "name": "SUPPORTS-MULTIPLE-NOTIFIER-SETS",
@@ -235,14 +235,14 @@ class BinaryManifestProvideResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -250,7 +250,7 @@ class BinaryManifestProvideResource:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

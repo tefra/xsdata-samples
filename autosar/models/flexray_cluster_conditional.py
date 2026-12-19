@@ -144,7 +144,7 @@ class FlexrayClusterConditional:
     class Meta:
         name = "FLEXRAY-CLUSTER-CONDITIONAL"
 
-    baudrate: None | PositiveUnlimitedInteger = field(
+    baudrate: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "BAUDRATE",
@@ -152,7 +152,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_channels: None | FlexrayClusterConditional.PhysicalChannels = (
+    physical_channels: FlexrayClusterConditional.PhysicalChannels | None = (
         field(
             default=None,
             metadata={
@@ -162,7 +162,7 @@ class FlexrayClusterConditional:
             },
         )
     )
-    protocol_name: None | String = field(
+    protocol_name: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-NAME",
@@ -170,7 +170,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_version: None | String = field(
+    protocol_version: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-VERSION",
@@ -178,7 +178,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    speed: None | Integer = field(
+    speed: Integer | None = field(
         default=None,
         metadata={
             "name": "SPEED",
@@ -186,7 +186,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    action_point_offset: None | Integer = field(
+    action_point_offset: Integer | None = field(
         default=None,
         metadata={
             "name": "ACTION-POINT-OFFSET",
@@ -194,7 +194,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bit: None | TimeValue = field(
+    bit: TimeValue | None = field(
         default=None,
         metadata={
             "name": "BIT",
@@ -202,7 +202,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cas_rx_low_max: None | Integer = field(
+    cas_rx_low_max: Integer | None = field(
         default=None,
         metadata={
             "name": "CAS-RX-LOW-MAX",
@@ -210,7 +210,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cold_start_attempts: None | Integer = field(
+    cold_start_attempts: Integer | None = field(
         default=None,
         metadata={
             "name": "COLD-START-ATTEMPTS",
@@ -218,7 +218,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cycle: None | TimeValue = field(
+    cycle: TimeValue | None = field(
         default=None,
         metadata={
             "name": "CYCLE",
@@ -226,7 +226,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cycle_count_max: None | Integer = field(
+    cycle_count_max: Integer | None = field(
         default=None,
         metadata={
             "name": "CYCLE-COUNT-MAX",
@@ -234,7 +234,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    detect_nit_error: None | Boolean = field(
+    detect_nit_error: Boolean | None = field(
         default=None,
         metadata={
             "name": "DETECT-NIT-ERROR",
@@ -242,7 +242,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dynamic_slot_idle_phase: None | Integer = field(
+    dynamic_slot_idle_phase: Integer | None = field(
         default=None,
         metadata={
             "name": "DYNAMIC-SLOT-IDLE-PHASE",
@@ -250,7 +250,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ignore_after_tx: None | Integer = field(
+    ignore_after_tx: Integer | None = field(
         default=None,
         metadata={
             "name": "IGNORE-AFTER-TX",
@@ -258,7 +258,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    listen_noise: None | Integer = field(
+    listen_noise: Integer | None = field(
         default=None,
         metadata={
             "name": "LISTEN-NOISE",
@@ -266,7 +266,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    macro_per_cycle: None | Integer = field(
+    macro_per_cycle: Integer | None = field(
         default=None,
         metadata={
             "name": "MACRO-PER-CYCLE",
@@ -274,7 +274,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    macrotick_duration: None | TimeValue = field(
+    macrotick_duration: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MACROTICK-DURATION",
@@ -282,7 +282,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_without_clock_correction_fatal: None | Integer = field(
+    max_without_clock_correction_fatal: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-WITHOUT-CLOCK-CORRECTION-FATAL",
@@ -290,7 +290,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_without_clock_correction_passive: None | Integer = field(
+    max_without_clock_correction_passive: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-WITHOUT-CLOCK-CORRECTION-PASSIVE",
@@ -298,7 +298,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minislot_action_point_offset: None | Integer = field(
+    minislot_action_point_offset: Integer | None = field(
         default=None,
         metadata={
             "name": "MINISLOT-ACTION-POINT-OFFSET",
@@ -306,7 +306,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minislot_duration: None | Integer = field(
+    minislot_duration: Integer | None = field(
         default=None,
         metadata={
             "name": "MINISLOT-DURATION",
@@ -314,7 +314,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_idle_time: None | Integer = field(
+    network_idle_time: Integer | None = field(
         default=None,
         metadata={
             "name": "NETWORK-IDLE-TIME",
@@ -322,7 +322,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_management_vector_length: None | Integer = field(
+    network_management_vector_length: Integer | None = field(
         default=None,
         metadata={
             "name": "NETWORK-MANAGEMENT-VECTOR-LENGTH",
@@ -330,7 +330,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    number_of_minislots: None | Integer = field(
+    number_of_minislots: Integer | None = field(
         default=None,
         metadata={
             "name": "NUMBER-OF-MINISLOTS",
@@ -338,7 +338,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    number_of_static_slots: None | Integer = field(
+    number_of_static_slots: Integer | None = field(
         default=None,
         metadata={
             "name": "NUMBER-OF-STATIC-SLOTS",
@@ -346,7 +346,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    offset_correction_start: None | Integer = field(
+    offset_correction_start: Integer | None = field(
         default=None,
         metadata={
             "name": "OFFSET-CORRECTION-START",
@@ -354,7 +354,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    payload_length_static: None | Integer = field(
+    payload_length_static: Integer | None = field(
         default=None,
         metadata={
             "name": "PAYLOAD-LENGTH-STATIC",
@@ -362,7 +362,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    safety_margin: None | Integer = field(
+    safety_margin: Integer | None = field(
         default=None,
         metadata={
             "name": "SAFETY-MARGIN",
@@ -370,7 +370,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sample_clock_period: None | TimeValue = field(
+    sample_clock_period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SAMPLE-CLOCK-PERIOD",
@@ -378,7 +378,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    static_slot_duration: None | Integer = field(
+    static_slot_duration: Integer | None = field(
         default=None,
         metadata={
             "name": "STATIC-SLOT-DURATION",
@@ -386,7 +386,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol_window: None | Integer = field(
+    symbol_window: Integer | None = field(
         default=None,
         metadata={
             "name": "SYMBOL-WINDOW",
@@ -394,7 +394,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol_window_action_point_offset: None | Integer = field(
+    symbol_window_action_point_offset: Integer | None = field(
         default=None,
         metadata={
             "name": "SYMBOL-WINDOW-ACTION-POINT-OFFSET",
@@ -402,7 +402,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sync_frame_id_count_max: None | Integer = field(
+    sync_frame_id_count_max: Integer | None = field(
         default=None,
         metadata={
             "name": "SYNC-FRAME-ID-COUNT-MAX",
@@ -410,7 +410,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tranceiver_standby_delay: None | Float = field(
+    tranceiver_standby_delay: Float | None = field(
         default=None,
         metadata={
             "name": "TRANCEIVER-STANDBY-DELAY",
@@ -418,7 +418,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmission_start_sequence_duration: None | Integer = field(
+    transmission_start_sequence_duration: Integer | None = field(
         default=None,
         metadata={
             "name": "TRANSMISSION-START-SEQUENCE-DURATION",
@@ -426,7 +426,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_rx_idle: None | Integer = field(
+    wakeup_rx_idle: Integer | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-RX-IDLE",
@@ -434,7 +434,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_rx_low: None | Integer = field(
+    wakeup_rx_low: Integer | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-RX-LOW",
@@ -442,7 +442,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_rx_window: None | Integer = field(
+    wakeup_rx_window: Integer | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-RX-WINDOW",
@@ -450,7 +450,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_tx_active: None | Integer = field(
+    wakeup_tx_active: Integer | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-TX-ACTIVE",
@@ -458,7 +458,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_tx_idle: None | Integer = field(
+    wakeup_tx_idle: Integer | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-TX-IDLE",
@@ -466,7 +466,7 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -474,14 +474,14 @@ class FlexrayClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

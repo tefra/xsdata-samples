@@ -20,7 +20,7 @@ class ProfileRetrieveTemplateRsp(BaseRsp5):
     class Meta:
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_template: None | ProfileTemplate = field(
+    profile_template: ProfileTemplate | None = field(
         default=None,
         metadata={
             "name": "ProfileTemplate",

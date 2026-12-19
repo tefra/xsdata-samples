@@ -48,42 +48,42 @@ class ProfileHistoryRetrieveCriteria1:
         name = "ProfileHistoryRetrieveCriteria"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    agent_id: None | int = field(
+    agent_id: int | None = field(
         default=None,
         metadata={
             "name": "AgentID",
             "type": "Attribute",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
             "type": "Attribute",
         },
     )
-    field_id: None | str = field(
+    field_id: str | None = field(
         default=None,
         metadata={
             "name": "FieldID",
             "type": "Attribute",
         },
     )
-    field_group_id: None | str = field(
+    field_group_id: str | None = field(
         default=None,
         metadata={
             "name": "FieldGroupID",
             "type": "Attribute",
         },
     )
-    field_group_type: None | TypeProfileComponentType1 = field(
+    field_group_type: TypeProfileComponentType1 | None = field(
         default=None,
         metadata={
             "name": "FieldGroupType",

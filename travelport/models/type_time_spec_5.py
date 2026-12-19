@@ -25,7 +25,7 @@ class TypeTimeSpec5:
     class Meta:
         name = "typeTimeSpec"
 
-    time_range: None | TypeTimeRange5 = field(
+    time_range: TypeTimeRange5 | None = field(
         default=None,
         metadata={
             "name": "TimeRange",
@@ -33,7 +33,7 @@ class TypeTimeSpec5:
             "namespace": "http://www.travelport.com/schema/common_v34_0",
         },
     )
-    specific_time: None | TypeSpecificTime5 = field(
+    specific_time: TypeSpecificTime5 | None = field(
         default=None,
         metadata={
             "name": "SpecificTime",
@@ -41,7 +41,7 @@ class TypeTimeSpec5:
             "namespace": "http://www.travelport.com/schema/common_v34_0",
         },
     )
-    preferred_time: None | str = field(
+    preferred_time: str | None = field(
         default=None,
         metadata={
             "name": "PreferredTime",

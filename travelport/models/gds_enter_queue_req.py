@@ -34,7 +34,7 @@ class GdsEnterQueueReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         }
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -51,7 +51,7 @@ class GdsEnterQueueReq(BaseReq1):
             "max_length": 5,
         }
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",

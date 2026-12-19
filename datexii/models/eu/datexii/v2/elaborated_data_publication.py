@@ -33,7 +33,7 @@ class ElaboratedDataPublication(PayloadPublication):
     :ivar elaborated_data_publication_extension:
     """
 
-    forecast_default: None | bool = field(
+    forecast_default: bool | None = field(
         default=None,
         metadata={
             "name": "forecastDefault",
@@ -41,7 +41,7 @@ class ElaboratedDataPublication(PayloadPublication):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    period_default: None | float = field(
+    period_default: float | None = field(
         default=None,
         metadata={
             "name": "periodDefault",
@@ -49,7 +49,7 @@ class ElaboratedDataPublication(PayloadPublication):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    time_default: None | XmlDateTime = field(
+    time_default: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "timeDefault",
@@ -64,7 +64,7 @@ class ElaboratedDataPublication(PayloadPublication):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    reference_settings: None | ReferenceSettings = field(
+    reference_settings: ReferenceSettings | None = field(
         default=None,
         metadata={
             "name": "referenceSettings",
@@ -81,7 +81,7 @@ class ElaboratedDataPublication(PayloadPublication):
             "min_occurs": 1,
         },
     )
-    elaborated_data_publication_extension: None | ExtensionType = field(
+    elaborated_data_publication_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "elaboratedDataPublicationExtension",

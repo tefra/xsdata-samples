@@ -35,42 +35,42 @@ class Commission2:
         name = "Commission"
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    indicator: None | TypeTrinary = field(
+    indicator: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "Indicator",
             "type": "Attribute",
         },
     )
-    percent: None | str = field(
+    percent: str | None = field(
         default=None,
         metadata={
             "name": "Percent",
             "type": "Attribute",
         },
     )
-    commission_amount: None | str = field(
+    commission_amount: str | None = field(
         default=None,
         metadata={
             "name": "CommissionAmount",
             "type": "Attribute",
         },
     )
-    approx_commission_amount: None | str = field(
+    approx_commission_amount: str | None = field(
         default=None,
         metadata={
             "name": "ApproxCommissionAmount",
             "type": "Attribute",
         },
     )
-    commission_on_surcharges: None | str = field(
+    commission_on_surcharges: str | None = field(
         default=None,
         metadata={
             "name": "CommissionOnSurcharges",
             "type": "Attribute",
         },
     )
-    approx_commission_on_surcharges: None | str = field(
+    approx_commission_on_surcharges: str | None = field(
         default=None,
         metadata={
             "name": "ApproxCommissionOnSurcharges",

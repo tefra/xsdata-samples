@@ -115,7 +115,7 @@ class ConcretePatternEventTriggering:
         }
     )
     short_name_fragments: (
-        None | ConcretePatternEventTriggering.ShortNameFragments
+        ConcretePatternEventTriggering.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -124,7 +124,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -132,7 +132,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -140,7 +140,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -148,7 +148,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -156,7 +156,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -164,7 +164,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ConcretePatternEventTriggering.Annotations = field(
+    annotations: ConcretePatternEventTriggering.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -172,7 +172,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | ConcretePatternEventTriggering.TraceRefs = field(
+    trace_refs: ConcretePatternEventTriggering.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -181,7 +181,7 @@ class ConcretePatternEventTriggering:
         },
     )
     timing_condition_ref: (
-        None | ConcretePatternEventTriggering.TimingConditionRef
+        ConcretePatternEventTriggering.TimingConditionRef | None
     ) = field(
         default=None,
         metadata={
@@ -190,7 +190,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -198,7 +198,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | ConcretePatternEventTriggering.EventRef = field(
+    event_ref: ConcretePatternEventTriggering.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -206,7 +206,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pattern_jitter: None | MultidimensionalTime = field(
+    pattern_jitter: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "PATTERN-JITTER",
@@ -214,7 +214,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pattern_period: None | MultidimensionalTime = field(
+    pattern_period: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "PATTERN-PERIOD",
@@ -222,7 +222,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    offsets: None | ConcretePatternEventTriggering.Offsets = field(
+    offsets: ConcretePatternEventTriggering.Offsets | None = field(
         default=None,
         metadata={
             "name": "OFFSETS",
@@ -230,7 +230,7 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pattern_length: None | MultidimensionalTime = field(
+    pattern_length: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "PATTERN-LENGTH",
@@ -238,14 +238,14 @@ class ConcretePatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -253,7 +253,7 @@ class ConcretePatternEventTriggering:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -143,7 +143,7 @@ class RequiredSomeipServiceInstance:
         }
     )
     short_name_fragments: (
-        None | RequiredSomeipServiceInstance.ShortNameFragments
+        RequiredSomeipServiceInstance.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -152,7 +152,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -160,7 +160,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -168,7 +168,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -176,7 +176,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -184,7 +184,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -192,7 +192,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RequiredSomeipServiceInstance.Annotations = field(
+    annotations: RequiredSomeipServiceInstance.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -200,7 +200,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -209,7 +209,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     e_2_e_event_protection_propss: (
-        None | RequiredSomeipServiceInstance.E2EEventProtectionPropss
+        RequiredSomeipServiceInstance.E2EEventProtectionPropss | None
     ) = field(
         default=None,
         metadata={
@@ -219,7 +219,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     e_2_e_method_protection_propss: (
-        None | RequiredSomeipServiceInstance.E2EMethodProtectionPropss
+        RequiredSomeipServiceInstance.E2EMethodProtectionPropss | None
     ) = field(
         default=None,
         metadata={
@@ -229,7 +229,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     secure_com_configs: (
-        None | RequiredSomeipServiceInstance.SecureComConfigs
+        RequiredSomeipServiceInstance.SecureComConfigs | None
     ) = field(
         default=None,
         metadata={
@@ -239,7 +239,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     service_interface_deployment_ref: (
-        None | RequiredSomeipServiceInstance.ServiceInterfaceDeploymentRef
+        RequiredSomeipServiceInstance.ServiceInterfaceDeploymentRef | None
     ) = field(
         default=None,
         metadata={
@@ -249,7 +249,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     blacklisted_versions: (
-        None | RequiredSomeipServiceInstance.BlacklistedVersions
+        RequiredSomeipServiceInstance.BlacklistedVersions | None
     ) = field(
         default=None,
         metadata={
@@ -259,7 +259,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     capability_records: (
-        None | RequiredSomeipServiceInstance.CapabilityRecords
+        RequiredSomeipServiceInstance.CapabilityRecords | None
     ) = field(
         default=None,
         metadata={
@@ -269,7 +269,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     method_request_propss: (
-        None | RequiredSomeipServiceInstance.MethodRequestPropss
+        RequiredSomeipServiceInstance.MethodRequestPropss | None
     ) = field(
         default=None,
         metadata={
@@ -279,7 +279,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     required_event_groups: (
-        None | RequiredSomeipServiceInstance.RequiredEventGroups
+        RequiredSomeipServiceInstance.RequiredEventGroups | None
     ) = field(
         default=None,
         metadata={
@@ -288,7 +288,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_minor_version: None | AnyVersionString = field(
+    required_minor_version: AnyVersionString | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-MINOR-VERSION",
@@ -296,7 +296,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_service_instance_id: None | AnyServiceInstanceId = field(
+    required_service_instance_id: AnyServiceInstanceId | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-SERVICE-INSTANCE-ID",
@@ -305,7 +305,7 @@ class RequiredSomeipServiceInstance:
         },
     )
     sd_client_config_ref: (
-        None | RequiredSomeipServiceInstance.SdClientConfigRef
+        RequiredSomeipServiceInstance.SdClientConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -314,7 +314,7 @@ class RequiredSomeipServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    version_driven_find_behavior: None | ServiceVersionAcceptanceKindEnum = (
+    version_driven_find_behavior: ServiceVersionAcceptanceKindEnum | None = (
         field(
             default=None,
             metadata={
@@ -324,14 +324,14 @@ class RequiredSomeipServiceInstance:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -339,7 +339,7 @@ class RequiredSomeipServiceInstance:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

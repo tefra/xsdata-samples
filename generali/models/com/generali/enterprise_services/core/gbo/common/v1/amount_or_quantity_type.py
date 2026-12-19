@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class AmountOrQuantityType:
-    amount: None | AmountType = field(
+    amount: AmountType | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -22,7 +22,7 @@ class AmountOrQuantityType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    quantity: None | NumericType = field(
+    quantity: NumericType | None = field(
         default=None,
         metadata={
             "name": "Quantity",

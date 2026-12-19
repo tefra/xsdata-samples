@@ -32,14 +32,14 @@ class TdEventBswInternalBehaviorTypeEnum:
         name = "TD-EVENT-BSW-INTERNAL-BEHAVIOR-TYPE-ENUM"
 
     value: TdEventBswInternalBehaviorTypeEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

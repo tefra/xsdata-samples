@@ -19,7 +19,7 @@ class VehicleCancelRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    universal_record: None | UniversalRecord = field(
+    universal_record: UniversalRecord | None = field(
         default=None,
         metadata={
             "name": "UniversalRecord",

@@ -28,7 +28,7 @@ class CoctMt280000Uv04CrossReference:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -52,7 +52,7 @@ class CoctMt280000Uv04CrossReference:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

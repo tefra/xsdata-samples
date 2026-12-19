@@ -54,14 +54,14 @@ class ManualFareAdjustment:
             "type": "Attribute",
         }
     )
-    passenger_ref: None | str = field(
+    passenger_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassengerRef",
             "type": "Attribute",
         },
     )
-    ticket_designator: None | str = field(
+    ticket_designator: str | None = field(
         default=None,
         metadata={
             "name": "TicketDesignator",
@@ -70,7 +70,7 @@ class ManualFareAdjustment:
             "max_length": 20,
         },
     )
-    fare_type: None | str = field(
+    fare_type: str | None = field(
         default=None,
         metadata={
             "name": "FareType",

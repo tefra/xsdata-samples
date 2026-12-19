@@ -22,7 +22,7 @@ class GdsQueuePlaceRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/gdsQueue_v52_0"
 
-    universal_record: None | UniversalRecord = field(
+    universal_record: UniversalRecord | None = field(
         default=None,
         metadata={
             "name": "UniversalRecord",

@@ -47,7 +47,7 @@ class CreateAgencyFeeMcoReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         }
     )
-    form_of_payment: None | FormOfPayment1 = field(
+    form_of_payment: FormOfPayment1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -55,7 +55,7 @@ class CreateAgencyFeeMcoReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    form_of_payment_ref: None | FormOfPaymentRef1 = field(
+    form_of_payment_ref: FormOfPaymentRef1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",
@@ -87,7 +87,7 @@ class CreateAgencyFeeMcoReq(BaseReq1):
             "type": "Attribute",
         }
     )
-    location_code: None | str = field(
+    location_code: str | None = field(
         default=None,
         metadata={
             "name": "LocationCode",
@@ -95,7 +95,7 @@ class CreateAgencyFeeMcoReq(BaseReq1):
             "length": 3,
         },
     )
-    locator_code: None | str = field(
+    locator_code: str | None = field(
         default=None,
         metadata={
             "name": "LocatorCode",
@@ -103,7 +103,7 @@ class CreateAgencyFeeMcoReq(BaseReq1):
             "max_length": 8,
         },
     )
-    ticket_number: None | str = field(
+    ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",

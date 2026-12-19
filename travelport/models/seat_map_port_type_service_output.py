@@ -23,7 +23,7 @@ class SeatMapPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        seat_map_rsp: None | SeatMapRsp = field(
+        seat_map_rsp: SeatMapRsp | None = field(
             default=None,
             metadata={
                 "name": "SeatMapRsp",
@@ -31,7 +31,7 @@ class SeatMapPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | SeatMapPortTypeServiceOutput.Body.Fault = field(
+        fault: SeatMapPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,14 +53,14 @@ class SeatMapPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "",
                 },
             )
-            detail: None | SeatMapPortTypeServiceOutput.Body.Fault.Detail = (
+            detail: SeatMapPortTypeServiceOutput.Body.Fault.Detail | None = (
                 field(
                     default=None,
                     metadata={
@@ -72,7 +72,7 @@ class SeatMapPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

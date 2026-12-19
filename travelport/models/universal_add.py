@@ -97,7 +97,7 @@ class UniversalAdd:
             "max_occurs": 999,
         },
     )
-    postscript: None | Postscript1 = field(
+    postscript: Postscript1 | None = field(
         default=None,
         metadata={
             "name": "Postscript",
@@ -105,7 +105,7 @@ class UniversalAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    booking_traveler_info: None | BookingTravelerInfo1 = field(
+    booking_traveler_info: BookingTravelerInfo1 | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerInfo",
@@ -131,7 +131,7 @@ class UniversalAdd:
             "max_occurs": 999,
         },
     )
-    agency_contact_info: None | AgencyContactInfo1 = field(
+    agency_contact_info: AgencyContactInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyContactInfo",
@@ -139,7 +139,7 @@ class UniversalAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    customer_id: None | CustomerId1 = field(
+    customer_id: CustomerId1 | None = field(
         default=None,
         metadata={
             "name": "CustomerID",
@@ -147,7 +147,7 @@ class UniversalAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    commission_remark: None | CommissionRemark1 = field(
+    commission_remark: CommissionRemark1 | None = field(
         default=None,
         metadata={
             "name": "CommissionRemark",
@@ -155,7 +155,7 @@ class UniversalAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    consolidator_remark: None | ConsolidatorRemark1 = field(
+    consolidator_remark: ConsolidatorRemark1 | None = field(
         default=None,
         metadata={
             "name": "ConsolidatorRemark",
@@ -172,7 +172,7 @@ class UniversalAdd:
             "max_occurs": 999,
         },
     )
-    action_status: None | ActionStatus1 = field(
+    action_status: ActionStatus1 | None = field(
         default=None,
         metadata={
             "name": "ActionStatus",

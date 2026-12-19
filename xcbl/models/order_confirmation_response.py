@@ -177,21 +177,21 @@ class AccountAssignment:
             "type": "Element",
         }
     )
-    glaccount: None | Glaccount = field(
+    glaccount: Glaccount | None = field(
         default=None,
         metadata={
             "name": "GLAccount",
             "type": "Element",
         },
     )
-    cost_center: None | CostCenter = field(
+    cost_center: CostCenter | None = field(
         default=None,
         metadata={
             "name": "CostCenter",
             "type": "Element",
         },
     )
-    account_assignment_order_number: None | AccountAssignmentOrderNumber = (
+    account_assignment_order_number: AccountAssignmentOrderNumber | None = (
         field(
             default=None,
             metadata={
@@ -200,105 +200,105 @@ class AccountAssignment:
             },
         )
     )
-    operation_number: None | OperationNumber = field(
+    operation_number: OperationNumber | None = field(
         default=None,
         metadata={
             "name": "OperationNumber",
             "type": "Element",
         },
     )
-    sales_order_reference: None | SalesOrderReference = field(
+    sales_order_reference: SalesOrderReference | None = field(
         default=None,
         metadata={
             "name": "SalesOrderReference",
             "type": "Element",
         },
     )
-    business_area: None | BusinessArea = field(
+    business_area: BusinessArea | None = field(
         default=None,
         metadata={
             "name": "BusinessArea",
             "type": "Element",
         },
     )
-    controlling_area: None | ControllingArea = field(
+    controlling_area: ControllingArea | None = field(
         default=None,
         metadata={
             "name": "ControllingArea",
             "type": "Element",
         },
     )
-    profit_center: None | ProfitCenter = field(
+    profit_center: ProfitCenter | None = field(
         default=None,
         metadata={
             "name": "ProfitCenter",
             "type": "Element",
         },
     )
-    work_breakdown_structure: None | WorkBreakdownStructure = field(
+    work_breakdown_structure: WorkBreakdownStructure | None = field(
         default=None,
         metadata={
             "name": "WorkBreakdownStructure",
             "type": "Element",
         },
     )
-    network: None | Network = field(
+    network: Network | None = field(
         default=None,
         metadata={
             "name": "Network",
             "type": "Element",
         },
     )
-    fixed_asset: None | FixedAsset = field(
+    fixed_asset: FixedAsset | None = field(
         default=None,
         metadata={
             "name": "FixedAsset",
             "type": "Element",
         },
     )
-    fixed_asset_sub: None | FixedAssetSub = field(
+    fixed_asset_sub: FixedAssetSub | None = field(
         default=None,
         metadata={
             "name": "FixedAssetSub",
             "type": "Element",
         },
     )
-    funds_center: None | FundsCenter = field(
+    funds_center: FundsCenter | None = field(
         default=None,
         metadata={
             "name": "FundsCenter",
             "type": "Element",
         },
     )
-    fund: None | Fund = field(
+    fund: Fund | None = field(
         default=None,
         metadata={
             "name": "Fund",
             "type": "Element",
         },
     )
-    commitment_item: None | CommitmentItem = field(
+    commitment_item: CommitmentItem | None = field(
         default=None,
         metadata={
             "name": "CommitmentItem",
             "type": "Element",
         },
     )
-    functional_area: None | FunctionalArea = field(
+    functional_area: FunctionalArea | None = field(
         default=None,
         metadata={
             "name": "FunctionalArea",
             "type": "Element",
         },
     )
-    generic_accounting: None | GenericAccounting = field(
+    generic_accounting: GenericAccounting | None = field(
         default=None,
         metadata={
             "name": "GenericAccounting",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
@@ -321,7 +321,7 @@ class OrderConfirmationResponseParty:
             "type": "Element",
         }
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
@@ -339,7 +339,7 @@ class OrderConfirmationType:
         }
     )
     order_confirmation_type_coded_other: (
-        None | OrderConfirmationTypeCodedOther
+        OrderConfirmationTypeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -388,7 +388,7 @@ class OrderConfirmationResponseHeader:
         )
     )
     order_confirmation_response_issue_date: (
-        None | OrderConfirmationResponseIssueDate
+        OrderConfirmationResponseIssueDate | None
     ) = field(
         default=None,
         metadata={
@@ -396,7 +396,7 @@ class OrderConfirmationResponseHeader:
             "type": "Element",
         },
     )
-    order_confirmation_type: None | OrderConfirmationType = field(
+    order_confirmation_type: OrderConfirmationType | None = field(
         default=None,
         metadata={
             "name": "OrderConfirmationType",
@@ -410,7 +410,7 @@ class OrderConfirmationResponseHeader:
         }
     )
     order_confirmation_response_coded_other: (
-        None | OrderConfirmationResponseCodedOther
+        OrderConfirmationResponseCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -431,7 +431,7 @@ class OrderConfirmationResponseHeader:
         }
     )
     order_confirmation_response_header_note: (
-        None | OrderConfirmationResponseHeaderNote
+        OrderConfirmationResponseHeaderNote | None
     ) = field(
         default=None,
         metadata={
@@ -439,28 +439,28 @@ class OrderConfirmationResponseHeader:
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    error_info: None | ErrorInfo = field(
+    error_info: ErrorInfo | None = field(
         default=None,
         metadata={
             "name": "ErrorInfo",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -483,7 +483,7 @@ class OrderConfirmationResponseDetail:
             "type": "Element",
         }
     )
-    order_confirmation_response_code: None | OrderConfirmationResponseCode = (
+    order_confirmation_response_code: OrderConfirmationResponseCode | None = (
         field(
             default=None,
             metadata={
@@ -493,7 +493,7 @@ class OrderConfirmationResponseDetail:
         )
     )
     order_confirmation_response_coded_other: (
-        None | OrderConfirmationResponseCodedOther
+        OrderConfirmationResponseCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -501,28 +501,28 @@ class OrderConfirmationResponseDetail:
             "type": "Element",
         },
     )
-    list_of_account_assignment: None | ListOfAccountAssignment = field(
+    list_of_account_assignment: ListOfAccountAssignment | None = field(
         default=None,
         metadata={
             "name": "ListOfAccountAssignment",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    error_info: None | ErrorInfo = field(
+    error_info: ErrorInfo | None = field(
         default=None,
         metadata={
             "name": "ErrorInfo",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
@@ -556,7 +556,7 @@ class OrderConfirmationResponse:
         )
     )
     list_of_order_confirmation_response_detail: (
-        None | ListOfOrderConfirmationResponseDetail
+        ListOfOrderConfirmationResponseDetail | None
     ) = field(
         default=None,
         metadata={

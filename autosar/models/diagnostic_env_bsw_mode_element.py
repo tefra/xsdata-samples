@@ -48,7 +48,7 @@ class DiagnosticEnvBswModeElement:
         }
     )
     short_name_fragments: (
-        None | DiagnosticEnvBswModeElement.ShortNameFragments
+        DiagnosticEnvBswModeElement.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -57,7 +57,7 @@ class DiagnosticEnvBswModeElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_iref: None | ModeInBswModuleDescriptionInstanceRef = field(
+    mode_iref: ModeInBswModuleDescriptionInstanceRef | None = field(
         default=None,
         metadata={
             "name": "MODE-IREF",
@@ -65,14 +65,14 @@ class DiagnosticEnvBswModeElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -110,7 +110,7 @@ class SecurityEventStateFilter:
         }
     )
     short_name_fragments: (
-        None | SecurityEventStateFilter.ShortNameFragments
+        SecurityEventStateFilter.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -119,7 +119,7 @@ class SecurityEventStateFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -127,7 +127,7 @@ class SecurityEventStateFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -135,7 +135,7 @@ class SecurityEventStateFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -143,7 +143,7 @@ class SecurityEventStateFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -151,7 +151,7 @@ class SecurityEventStateFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -159,7 +159,7 @@ class SecurityEventStateFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SecurityEventStateFilter.Annotations = field(
+    annotations: SecurityEventStateFilter.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -168,7 +168,7 @@ class SecurityEventStateFilter:
         },
     )
     block_if_state_active_ap_irefs: (
-        None | SecurityEventStateFilter.BlockIfStateActiveApIrefs
+        SecurityEventStateFilter.BlockIfStateActiveApIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -178,7 +178,7 @@ class SecurityEventStateFilter:
         },
     )
     block_if_state_active_cp_refs: (
-        None | SecurityEventStateFilter.BlockIfStateActiveCpRefs
+        SecurityEventStateFilter.BlockIfStateActiveCpRefs | None
     ) = field(
         default=None,
         metadata={
@@ -187,14 +187,14 @@ class SecurityEventStateFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -202,7 +202,7 @@ class SecurityEventStateFilter:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

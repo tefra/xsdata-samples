@@ -28,7 +28,7 @@ class ProfileSearchFieldReq1(BaseReq2):
         name = "ProfileSearchFieldReq"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_search_modifiers: None | ProfileSearchModifiers1 = field(
+    profile_search_modifiers: ProfileSearchModifiers1 | None = field(
         default=None,
         metadata={
             "name": "ProfileSearchModifiers",

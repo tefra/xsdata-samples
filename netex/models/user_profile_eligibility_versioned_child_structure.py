@@ -20,7 +20,7 @@ class UserProfileEligibilityVersionedChildStructure(
         name = "UserProfileEligibility_VersionedChildStructure"
 
     user_profile_ref: (
-        None | VehiclePoolerProfileRef | CompanionProfileRef | UserProfileRef
+        VehiclePoolerProfileRef | CompanionProfileRef | UserProfileRef | None
     ) = field(
         default=None,
         metadata={

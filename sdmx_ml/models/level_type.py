@@ -23,7 +23,7 @@ class LevelType(LevelBaseType):
     :ivar level: Level describes the next level down in the hierarchy.
     """
 
-    coding_format: None | CodingTextFormatType = field(
+    coding_format: CodingTextFormatType | None = field(
         default=None,
         metadata={
             "name": "CodingFormat",
@@ -31,7 +31,7 @@ class LevelType(LevelBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    level: None | LevelType = field(
+    level: LevelType | None = field(
         default=None,
         metadata={
             "name": "Level",

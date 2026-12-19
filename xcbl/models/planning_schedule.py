@@ -47,7 +47,7 @@ class PlanningSchedule:
         }
     )
     list_of_location_grouped_planning_detail: (
-        None | ListOfLocationGroupedPlanningDetail
+        ListOfLocationGroupedPlanningDetail | None
     ) = field(
         default=None,
         metadata={
@@ -56,7 +56,7 @@ class PlanningSchedule:
         },
     )
     list_of_material_grouped_planning_detail: (
-        None | ListOfMaterialGroupedPlanningDetail
+        ListOfMaterialGroupedPlanningDetail | None
     ) = field(
         default=None,
         metadata={
@@ -64,7 +64,7 @@ class PlanningSchedule:
             "type": "Element",
         },
     )
-    planning_schedule_summary: None | PlanningScheduleSummary = field(
+    planning_schedule_summary: PlanningScheduleSummary | None = field(
         default=None,
         metadata={
             "name": "PlanningScheduleSummary",

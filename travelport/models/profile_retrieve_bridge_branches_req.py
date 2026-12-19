@@ -23,14 +23,14 @@ class ProfileRetrieveBridgeBranchesReq(BaseReq5):
     class Meta:
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    agent_id: None | int = field(
+    agent_id: int | None = field(
         default=None,
         metadata={
             "name": "AgentID",
             "type": "Element",
         },
     )
-    user_name: None | str = field(
+    user_name: str | None = field(
         default=None,
         metadata={
             "name": "UserName",

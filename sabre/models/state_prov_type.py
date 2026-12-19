@@ -22,7 +22,7 @@ class StateProvType:
             "max_length": 64,
         }
     )
-    state_code: None | str = field(
+    state_code: str | None = field(
         default=None,
         metadata={
             "name": "StateCode",

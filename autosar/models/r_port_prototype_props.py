@@ -34,7 +34,7 @@ class RPortPrototypeProps:
     class Meta:
         name = "R-PORT-PROTOTYPE-PROPS"
 
-    search_intention: None | SearchIntentionEnum = field(
+    search_intention: SearchIntentionEnum | None = field(
         default=None,
         metadata={
             "name": "SEARCH-INTENTION",
@@ -42,14 +42,14 @@ class RPortPrototypeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

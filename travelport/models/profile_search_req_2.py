@@ -46,21 +46,21 @@ class ProfileSearchReq2(BaseReq5):
         name = "ProfileSearchReq"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_type_search: None | ProfileTypeSearch2 = field(
+    profile_type_search: ProfileTypeSearch2 | None = field(
         default=None,
         metadata={
             "name": "ProfileTypeSearch",
             "type": "Element",
         },
     )
-    profile_search: None | ProfileSearch2 = field(
+    profile_search: ProfileSearch2 | None = field(
         default=None,
         metadata={
             "name": "ProfileSearch",
             "type": "Element",
         },
     )
-    profile_search_modifiers: None | ProfileSearchModifiers2 = field(
+    profile_search_modifiers: ProfileSearchModifiers2 | None = field(
         default=None,
         metadata={
             "name": "ProfileSearchModifiers",
@@ -73,7 +73,7 @@ class ProfileSearchReq2(BaseReq5):
             "type": "Attribute",
         }
     )
-    profile_parent_id: None | object = field(
+    profile_parent_id: object | None = field(
         default=None,
         metadata={
             "name": "ProfileParentID",
@@ -87,7 +87,7 @@ class ProfileSearchReq2(BaseReq5):
             "type": "Attribute",
         },
     )
-    search_token: None | str = field(
+    search_token: str | None = field(
         default=None,
         metadata={
             "name": "SearchToken",

@@ -31,19 +31,19 @@ class Book:
         name = "book"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    book_metadata: None | BookMetadata = field(
+    book_metadata: BookMetadata | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    book_series_metadata: None | BookSeriesMetadata = field(
+    book_series_metadata: BookSeriesMetadata | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    book_set_metadata: None | BookSetMetadata = field(
+    book_set_metadata: BookSetMetadata | None = field(
         default=None,
         metadata={
             "type": "Element",

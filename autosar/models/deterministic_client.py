@@ -97,7 +97,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DeterministicClient.ShortNameFragments = (
+    short_name_fragments: DeterministicClient.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -107,7 +107,7 @@ class DeterministicClient:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -115,7 +115,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -123,7 +123,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -131,7 +131,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -139,7 +139,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -147,7 +147,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DeterministicClient.Annotations = field(
+    annotations: DeterministicClient.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -155,7 +155,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -163,7 +163,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cycle_time_value: None | TimeValue = field(
+    cycle_time_value: TimeValue | None = field(
         default=None,
         metadata={
             "name": "CYCLE-TIME-VALUE",
@@ -171,7 +171,7 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    number_of_workers: None | PositiveInteger = field(
+    number_of_workers: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NUMBER-OF-WORKERS",
@@ -179,14 +179,14 @@ class DeterministicClient:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -194,7 +194,7 @@ class DeterministicClient:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

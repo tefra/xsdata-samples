@@ -15,7 +15,7 @@ class TelephoneContactStructure:
             "pattern": r"[0-9 /-]{1,20}",
         }
     )
-    tel_extension_number: None | str = field(
+    tel_extension_number: str | None = field(
         default=None,
         metadata={
             "name": "TelExtensionNumber",
@@ -24,7 +24,7 @@ class TelephoneContactStructure:
             "pattern": r"[0-9]{1,6}",
         },
     )
-    tel_country_code: None | str = field(
+    tel_country_code: str | None = field(
         default=None,
         metadata={
             "name": "TelCountryCode",

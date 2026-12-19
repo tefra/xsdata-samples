@@ -54,7 +54,7 @@ class TypeDefaultBrandDetail:
             "max_occurs": 99,
         },
     )
-    brand_id: None | str = field(
+    brand_id: str | None = field(
         default=None,
         metadata={
             "name": "BrandID",

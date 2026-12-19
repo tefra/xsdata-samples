@@ -1009,7 +1009,7 @@ class ContactFunction:
             "type": "Element",
         }
     )
-    contact_function_coded_other: None | ContactFunctionCodedOther = field(
+    contact_function_coded_other: ContactFunctionCodedOther | None = field(
         default=None,
         metadata={
             "name": "ContactFunctionCodedOther",
@@ -1045,7 +1045,7 @@ class ContactNumber:
             "type": "Element",
         }
     )
-    contact_number_type_coded_other: None | ContactNumberTypeCodedOther = (
+    contact_number_type_coded_other: ContactNumberTypeCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -1089,14 +1089,14 @@ class KeyFigure:
             "type": "Element",
         }
     )
-    key_figure_name: None | KeyFigureName = field(
+    key_figure_name: KeyFigureName | None = field(
         default=None,
         metadata={
             "name": "KeyFigureName",
             "type": "Element",
         },
     )
-    key_figure_description: None | KeyFigureDescription = field(
+    key_figure_description: KeyFigureDescription | None = field(
         default=None,
         metadata={
             "name": "KeyFigureDescription",
@@ -1142,28 +1142,28 @@ class LocationAttributeName:
 
 @dataclass(kw_only=True)
 class MaximumValue:
-    significance_coded: None | MaximumValueSignificanceCoded = field(
+    significance_coded: MaximumValueSignificanceCoded | None = field(
         default=None,
         metadata={
             "name": "SignificanceCoded",
             "type": "Attribute",
         },
     )
-    conditions_coded_other: None | str = field(
+    conditions_coded_other: str | None = field(
         default=None,
         metadata={
             "name": "ConditionsCodedOther",
             "type": "Attribute",
         },
     )
-    conditions_coded: None | MaximumValueConditionsCoded = field(
+    conditions_coded: MaximumValueConditionsCoded | None = field(
         default=None,
         metadata={
             "name": "ConditionsCoded",
             "type": "Attribute",
         },
     )
-    significance_coded_other: None | str = field(
+    significance_coded_other: str | None = field(
         default=None,
         metadata={
             "name": "SignificanceCodedOther",
@@ -1175,28 +1175,28 @@ class MaximumValue:
 
 @dataclass(kw_only=True)
 class MeasurementValue:
-    significance_coded: None | MeasurementValueSignificanceCoded = field(
+    significance_coded: MeasurementValueSignificanceCoded | None = field(
         default=None,
         metadata={
             "name": "SignificanceCoded",
             "type": "Attribute",
         },
     )
-    conditions_coded_other: None | str = field(
+    conditions_coded_other: str | None = field(
         default=None,
         metadata={
             "name": "ConditionsCodedOther",
             "type": "Attribute",
         },
     )
-    conditions_coded: None | MeasurementValueConditionsCoded = field(
+    conditions_coded: MeasurementValueConditionsCoded | None = field(
         default=None,
         metadata={
             "name": "ConditionsCoded",
             "type": "Attribute",
         },
     )
-    significance_coded_other: None | str = field(
+    significance_coded_other: str | None = field(
         default=None,
         metadata={
             "name": "SignificanceCodedOther",
@@ -1208,28 +1208,28 @@ class MeasurementValue:
 
 @dataclass(kw_only=True)
 class MinimumValue:
-    significance_coded: None | MinimumValueSignificanceCoded = field(
+    significance_coded: MinimumValueSignificanceCoded | None = field(
         default=None,
         metadata={
             "name": "SignificanceCoded",
             "type": "Attribute",
         },
     )
-    conditions_coded_other: None | str = field(
+    conditions_coded_other: str | None = field(
         default=None,
         metadata={
             "name": "ConditionsCodedOther",
             "type": "Attribute",
         },
     )
-    conditions_coded: None | MinimumValueConditionsCoded = field(
+    conditions_coded: MinimumValueConditionsCoded | None = field(
         default=None,
         metadata={
             "name": "ConditionsCoded",
             "type": "Attribute",
         },
     )
-    significance_coded_other: None | str = field(
+    significance_coded_other: str | None = field(
         default=None,
         metadata={
             "name": "SignificanceCodedOther",
@@ -1249,14 +1249,14 @@ class NameAddress:
             "required": True,
         },
     )
-    address_type_coded_other: None | str = field(
+    address_type_coded_other: str | None = field(
         default=None,
         metadata={
             "name": "AddressTypeCodedOther",
             "type": "Attribute",
         },
     )
-    external_address_id: None | ExternalAddressId = field(
+    external_address_id: ExternalAddressId | None = field(
         default=None,
         metadata={
             "name": "ExternalAddressID",
@@ -1269,140 +1269,140 @@ class NameAddress:
             "type": "Element",
         }
     )
-    name2: None | Name21 = field(
+    name2: Name21 | None = field(
         default=None,
         metadata={
             "name": "Name2",
             "type": "Element",
         },
     )
-    name3: None | Name31 = field(
+    name3: Name31 | None = field(
         default=None,
         metadata={
             "name": "Name3",
             "type": "Element",
         },
     )
-    identifier: None | Identifier = field(
+    identifier: Identifier | None = field(
         default=None,
         metadata={
             "name": "Identifier",
             "type": "Element",
         },
     )
-    pobox: None | Pobox = field(
+    pobox: Pobox | None = field(
         default=None,
         metadata={
             "name": "POBox",
             "type": "Element",
         },
     )
-    street: None | Street = field(
+    street: Street | None = field(
         default=None,
         metadata={
             "name": "Street",
             "type": "Element",
         },
     )
-    house_number: None | HouseNumber = field(
+    house_number: HouseNumber | None = field(
         default=None,
         metadata={
             "name": "HouseNumber",
             "type": "Element",
         },
     )
-    street_supplement1: None | StreetSupplement1 = field(
+    street_supplement1: StreetSupplement1 | None = field(
         default=None,
         metadata={
             "name": "StreetSupplement1",
             "type": "Element",
         },
     )
-    street_supplement2: None | StreetSupplement2 = field(
+    street_supplement2: StreetSupplement2 | None = field(
         default=None,
         metadata={
             "name": "StreetSupplement2",
             "type": "Element",
         },
     )
-    building: None | Building = field(
+    building: Building | None = field(
         default=None,
         metadata={
             "name": "Building",
             "type": "Element",
         },
     )
-    floor: None | Floor = field(
+    floor: Floor | None = field(
         default=None,
         metadata={
             "name": "Floor",
             "type": "Element",
         },
     )
-    room_number: None | RoomNumber = field(
+    room_number: RoomNumber | None = field(
         default=None,
         metadata={
             "name": "RoomNumber",
             "type": "Element",
         },
     )
-    inhouse_mail: None | InhouseMail = field(
+    inhouse_mail: InhouseMail | None = field(
         default=None,
         metadata={
             "name": "InhouseMail",
             "type": "Element",
         },
     )
-    department: None | Department = field(
+    department: Department | None = field(
         default=None,
         metadata={
             "name": "Department",
             "type": "Element",
         },
     )
-    postal_code: None | PostalCode = field(
+    postal_code: PostalCode | None = field(
         default=None,
         metadata={
             "name": "PostalCode",
             "type": "Element",
         },
     )
-    city: None | City = field(
+    city: City | None = field(
         default=None,
         metadata={
             "name": "City",
             "type": "Element",
         },
     )
-    county: None | County = field(
+    county: County | None = field(
         default=None,
         metadata={
             "name": "County",
             "type": "Element",
         },
     )
-    region: None | Region = field(
+    region: Region | None = field(
         default=None,
         metadata={
             "name": "Region",
             "type": "Element",
         },
     )
-    district: None | District = field(
+    district: District | None = field(
         default=None,
         metadata={
             "name": "District",
             "type": "Element",
         },
     )
-    country: None | Country = field(
+    country: Country | None = field(
         default=None,
         metadata={
             "name": "Country",
             "type": "Element",
         },
     )
-    timezone: None | Timezone = field(
+    timezone: Timezone | None = field(
         default=None,
         metadata={
             "name": "Timezone",
@@ -1439,14 +1439,14 @@ class SourceTargetId:
     class Meta:
         name = "SourceTargetID"
 
-    source_id: None | SourceId = field(
+    source_id: SourceId | None = field(
         default=None,
         metadata={
             "name": "SourceID",
             "type": "Element",
         },
     )
-    target_id: None | TargetId = field(
+    target_id: TargetId | None = field(
         default=None,
         metadata={
             "name": "TargetID",
@@ -1503,7 +1503,7 @@ class TimeSeriesResponseId:
 
 @dataclass(kw_only=True)
 class TimeSeriesSummary:
-    total_time_series_data: None | TotalTimeSeriesData = field(
+    total_time_series_data: TotalTimeSeriesData | None = field(
         default=None,
         metadata={
             "name": "TotalTimeSeriesData",
@@ -1511,7 +1511,7 @@ class TimeSeriesSummary:
         },
     )
     total_characteristic_combinations: (
-        None | TotalCharacteristicCombinations
+        TotalCharacteristicCombinations | None
     ) = field(
         default=None,
         metadata={
@@ -1519,7 +1519,7 @@ class TimeSeriesSummary:
             "type": "Element",
         },
     )
-    total_key_figures: None | TotalKeyFigures = field(
+    total_key_figures: TotalKeyFigures | None = field(
         default=None,
         metadata={
             "name": "TotalKeyFigures",
@@ -1546,7 +1546,7 @@ class UnitOfMeasurement:
             "type": "Element",
         }
     )
-    uomcoded_other: None | UomcodedOther = field(
+    uomcoded_other: UomcodedOther | None = field(
         default=None,
         metadata={
             "name": "UOMCodedOther",
@@ -1575,7 +1575,7 @@ class LocationIdentifier:
             "type": "Element",
         }
     )
-    location_description: None | LocationDescription = field(
+    location_description: LocationDescription | None = field(
         default=None,
         metadata={
             "name": "LocationDescription",
@@ -1634,7 +1634,7 @@ class TimeSeriesData:
             "type": "Element",
         }
     )
-    time_series_data_note: None | TimeSeriesDataNote = field(
+    time_series_data_note: TimeSeriesDataNote | None = field(
         default=None,
         metadata={
             "name": "TimeSeriesDataNote",
@@ -1695,7 +1695,7 @@ class TimeSeriesSystemType:
 
 @dataclass(kw_only=True)
 class Contact:
-    contact_id: None | ContactId = field(
+    contact_id: ContactId | None = field(
         default=None,
         metadata={
             "name": "ContactID",
@@ -1708,21 +1708,21 @@ class Contact:
             "type": "Element",
         }
     )
-    contact_function: None | ContactFunction = field(
+    contact_function: ContactFunction | None = field(
         default=None,
         metadata={
             "name": "ContactFunction",
             "type": "Element",
         },
     )
-    contact_description: None | ContactDescription = field(
+    contact_description: ContactDescription | None = field(
         default=None,
         metadata={
             "name": "ContactDescription",
             "type": "Element",
         },
     )
-    list_of_contact_number: None | ListOfContactNumber = field(
+    list_of_contact_number: ListOfContactNumber | None = field(
         default=None,
         metadata={
             "name": "ListOfContactNumber",
@@ -1733,14 +1733,14 @@ class Contact:
 
 @dataclass(kw_only=True)
 class KeyFigureInformation:
-    source_key_figure: None | SourceKeyFigure = field(
+    source_key_figure: SourceKeyFigure | None = field(
         default=None,
         metadata={
             "name": "SourceKeyFigure",
             "type": "Element",
         },
     )
-    target_key_figure: None | TargetKeyFigure = field(
+    target_key_figure: TargetKeyFigure | None = field(
         default=None,
         metadata={
             "name": "TargetKeyFigure",
@@ -1751,42 +1751,42 @@ class KeyFigureInformation:
 
 @dataclass(kw_only=True)
 class Location:
-    location_qualifier_coded: None | LocationQualifierCoded = field(
+    location_qualifier_coded: LocationQualifierCoded | None = field(
         default=None,
         metadata={
             "name": "LocationQualifierCoded",
             "type": "Element",
         },
     )
-    location_qualifier_coded_other: None | LocationQualifierCodedOther = field(
+    location_qualifier_coded_other: LocationQualifierCodedOther | None = field(
         default=None,
         metadata={
             "name": "LocationQualifierCodedOther",
             "type": "Element",
         },
     )
-    location_identifier: None | LocationIdentifier = field(
+    location_identifier: LocationIdentifier | None = field(
         default=None,
         metadata={
             "name": "LocationIdentifier",
             "type": "Element",
         },
     )
-    external_address_id: None | ExternalAddressId = field(
+    external_address_id: ExternalAddressId | None = field(
         default=None,
         metadata={
             "name": "ExternalAddressID",
             "type": "Element",
         },
     )
-    name_address: None | NameAddress = field(
+    name_address: NameAddress | None = field(
         default=None,
         metadata={
             "name": "NameAddress",
             "type": "Element",
         },
     )
-    gpscooridinates: None | Gpscooridinates = field(
+    gpscooridinates: Gpscooridinates | None = field(
         default=None,
         metadata={
             "name": "GPSCooridinates",
@@ -1797,14 +1797,14 @@ class Location:
 
 @dataclass(kw_only=True)
 class Measurement:
-    measurement_value: None | MeasurementValue = field(
+    measurement_value: MeasurementValue | None = field(
         default=None,
         metadata={
             "name": "MeasurementValue",
             "type": "Element",
         },
     )
-    measurement_range: None | MeasurementRange = field(
+    measurement_range: MeasurementRange | None = field(
         default=None,
         metadata={
             "name": "MeasurementRange",
@@ -1833,7 +1833,7 @@ class Dimension:
             "type": "Element",
         }
     )
-    dimension_coded_other: None | DimensionCodedOther = field(
+    dimension_coded_other: DimensionCodedOther | None = field(
         default=None,
         metadata={
             "name": "DimensionCodedOther",
@@ -1887,7 +1887,7 @@ class ShippingContact:
 @dataclass(kw_only=True)
 class TimeSeriesKeyFigureData:
     time_series_key_figure_purpose_coded: (
-        None | TimeSeriesKeyFigurePurposeCoded
+        TimeSeriesKeyFigurePurposeCoded | None
     ) = field(
         default=None,
         metadata={
@@ -1896,7 +1896,7 @@ class TimeSeriesKeyFigureData:
         },
     )
     time_series_key_figure_purpose_coded_other: (
-        None | TimeSeriesKeyFigurePurposeCodedOther
+        TimeSeriesKeyFigurePurposeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -1905,7 +1905,7 @@ class TimeSeriesKeyFigureData:
         },
     )
     time_series_key_figure_response_coded: (
-        None | TimeSeriesKeyFigureResponseCoded
+        TimeSeriesKeyFigureResponseCoded | None
     ) = field(
         default=None,
         metadata={
@@ -1914,7 +1914,7 @@ class TimeSeriesKeyFigureData:
         },
     )
     time_series_key_figure_response_coded_other: (
-        None | TimeSeriesKeyFigureResponseCodedOther
+        TimeSeriesKeyFigureResponseCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -2006,7 +2006,7 @@ class CharacteristicAttribute:
         },
     )
     characteristic_attribute_description: (
-        None | CharacteristicAttributeDescription
+        CharacteristicAttributeDescription | None
     ) = field(
         default=None,
         metadata={
@@ -2014,14 +2014,14 @@ class CharacteristicAttribute:
             "type": "Element",
         },
     )
-    list_of_dimension: None | ListOfDimension = field(
+    list_of_dimension: ListOfDimension | None = field(
         default=None,
         metadata={
             "name": "ListOfDimension",
             "type": "Element",
         },
     )
-    characteristic_attribute_note: None | CharacteristicAttributeNote = field(
+    characteristic_attribute_note: CharacteristicAttributeNote | None = field(
         default=None,
         metadata={
             "name": "CharacteristicAttributeNote",
@@ -2055,56 +2055,56 @@ class Party:
             "type": "Element",
         }
     )
-    list_of_identifier: None | ListOfIdentifier = field(
+    list_of_identifier: ListOfIdentifier | None = field(
         default=None,
         metadata={
             "name": "ListOfIdentifier",
             "type": "Element",
         },
     )
-    mdfbusiness: None | Mdfbusiness = field(
+    mdfbusiness: Mdfbusiness | None = field(
         default=None,
         metadata={
             "name": "MDFBusiness",
             "type": "Element",
         },
     )
-    name_address: None | NameAddress = field(
+    name_address: NameAddress | None = field(
         default=None,
         metadata={
             "name": "NameAddress",
             "type": "Element",
         },
     )
-    order_contact: None | OrderContact = field(
+    order_contact: OrderContact | None = field(
         default=None,
         metadata={
             "name": "OrderContact",
             "type": "Element",
         },
     )
-    receiving_contact: None | ReceivingContact = field(
+    receiving_contact: ReceivingContact | None = field(
         default=None,
         metadata={
             "name": "ReceivingContact",
             "type": "Element",
         },
     )
-    shipping_contact: None | ShippingContact = field(
+    shipping_contact: ShippingContact | None = field(
         default=None,
         metadata={
             "name": "ShippingContact",
             "type": "Element",
         },
     )
-    other_contacts: None | OtherContacts = field(
+    other_contacts: OtherContacts | None = field(
         default=None,
         metadata={
             "name": "OtherContacts",
             "type": "Element",
         },
     )
-    correspondence_language: None | CorrespondenceLanguage = field(
+    correspondence_language: CorrespondenceLanguage | None = field(
         default=None,
         metadata={
             "name": "CorrespondenceLanguage",
@@ -2121,56 +2121,56 @@ class PartyCoded:
             "type": "Element",
         }
     )
-    list_of_identifier: None | ListOfIdentifier = field(
+    list_of_identifier: ListOfIdentifier | None = field(
         default=None,
         metadata={
             "name": "ListOfIdentifier",
             "type": "Element",
         },
     )
-    mdfbusiness: None | Mdfbusiness = field(
+    mdfbusiness: Mdfbusiness | None = field(
         default=None,
         metadata={
             "name": "MDFBusiness",
             "type": "Element",
         },
     )
-    name_address: None | NameAddress = field(
+    name_address: NameAddress | None = field(
         default=None,
         metadata={
             "name": "NameAddress",
             "type": "Element",
         },
     )
-    order_contact: None | OrderContact = field(
+    order_contact: OrderContact | None = field(
         default=None,
         metadata={
             "name": "OrderContact",
             "type": "Element",
         },
     )
-    receiving_contact: None | ReceivingContact = field(
+    receiving_contact: ReceivingContact | None = field(
         default=None,
         metadata={
             "name": "ReceivingContact",
             "type": "Element",
         },
     )
-    shipping_contact: None | ShippingContact = field(
+    shipping_contact: ShippingContact | None = field(
         default=None,
         metadata={
             "name": "ShippingContact",
             "type": "Element",
         },
     )
-    other_contacts: None | OtherContacts = field(
+    other_contacts: OtherContacts | None = field(
         default=None,
         metadata={
             "name": "OtherContacts",
             "type": "Element",
         },
     )
-    correspondence_language: None | CorrespondenceLanguage = field(
+    correspondence_language: CorrespondenceLanguage | None = field(
         default=None,
         metadata={
             "name": "CorrespondenceLanguage",
@@ -2183,7 +2183,7 @@ class PartyCoded:
             "type": "Element",
         }
     )
-    party_role_coded_other: None | PartyRoleCodedOther = field(
+    party_role_coded_other: PartyRoleCodedOther | None = field(
         default=None,
         metadata={
             "name": "PartyRoleCodedOther",
@@ -2289,7 +2289,7 @@ class BaseCharacteristicLocation:
             "type": "Element",
         },
     )
-    location_attribute_description: None | LocationAttributeDescription = (
+    location_attribute_description: LocationAttributeDescription | None = (
         field(
             default=None,
             metadata={
@@ -2298,21 +2298,21 @@ class BaseCharacteristicLocation:
             },
         )
     )
-    location: None | Location = field(
+    location: Location | None = field(
         default=None,
         metadata={
             "name": "Location",
             "type": "Element",
         },
     )
-    location_notes: None | LocationNotes = field(
+    location_notes: LocationNotes | None = field(
         default=None,
         metadata={
             "name": "LocationNotes",
             "type": "Element",
         },
     )
-    other_location_attribute: None | OtherLocationAttribute = field(
+    other_location_attribute: OtherLocationAttribute | None = field(
         default=None,
         metadata={
             "name": "OtherLocationAttribute",
@@ -2336,28 +2336,28 @@ class BaseCharacteristicProduct:
             "type": "Element",
         },
     )
-    product_attribute_description: None | ProductAttributeDescription = field(
+    product_attribute_description: ProductAttributeDescription | None = field(
         default=None,
         metadata={
             "name": "ProductAttributeDescription",
             "type": "Element",
         },
     )
-    list_of_dimension: None | ListOfDimension = field(
+    list_of_dimension: ListOfDimension | None = field(
         default=None,
         metadata={
             "name": "ListOfDimension",
             "type": "Element",
         },
     )
-    product_notes: None | ProductNotes = field(
+    product_notes: ProductNotes | None = field(
         default=None,
         metadata={
             "name": "ProductNotes",
             "type": "Element",
         },
     )
-    other_product_attribute: None | OtherProductAttribute = field(
+    other_product_attribute: OtherProductAttribute | None = field(
         default=None,
         metadata={
             "name": "OtherProductAttribute",
@@ -2368,14 +2368,14 @@ class BaseCharacteristicProduct:
 
 @dataclass(kw_only=True)
 class CharacteristicOther:
-    source_characteristics_other: None | SourceCharacteristicsOther = field(
+    source_characteristics_other: SourceCharacteristicsOther | None = field(
         default=None,
         metadata={
             "name": "SourceCharacteristicsOther",
             "type": "Element",
         },
     )
-    target_characteristics_other: None | TargetCharacteristicsOther = field(
+    target_characteristics_other: TargetCharacteristicsOther | None = field(
         default=None,
         metadata={
             "name": "TargetCharacteristicsOther",
@@ -2386,21 +2386,21 @@ class CharacteristicOther:
 
 @dataclass(kw_only=True)
 class TimeSeriesParty:
-    source_party: None | SourceParty = field(
+    source_party: SourceParty | None = field(
         default=None,
         metadata={
             "name": "SourceParty",
             "type": "Element",
         },
     )
-    receiver_party: None | ReceiverParty = field(
+    receiver_party: ReceiverParty | None = field(
         default=None,
         metadata={
             "name": "ReceiverParty",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
@@ -2489,7 +2489,7 @@ class TimeSeriesHeader:
             "type": "Element",
         }
     )
-    time_series_purpose_coded_other: None | TimeSeriesPurposeCodedOther = (
+    time_series_purpose_coded_other: TimeSeriesPurposeCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -2498,14 +2498,14 @@ class TimeSeriesHeader:
             },
         )
     )
-    time_series_time_period: None | TimeSeriesTimePeriod = field(
+    time_series_time_period: TimeSeriesTimePeriod | None = field(
         default=None,
         metadata={
             "name": "TimeSeriesTimePeriod",
             "type": "Element",
         },
     )
-    time_series_system_type: None | TimeSeriesSystemType = field(
+    time_series_system_type: TimeSeriesSystemType | None = field(
         default=None,
         metadata={
             "name": "TimeSeriesSystemType",
@@ -2518,14 +2518,14 @@ class TimeSeriesHeader:
             "type": "Element",
         }
     )
-    time_series_selection: None | TimeSeriesSelection = field(
+    time_series_selection: TimeSeriesSelection | None = field(
         default=None,
         metadata={
             "name": "TimeSeriesSelection",
             "type": "Element",
         },
     )
-    time_series_planning_step: None | TimeSeriesPlanningStep = field(
+    time_series_planning_step: TimeSeriesPlanningStep | None = field(
         default=None,
         metadata={
             "name": "TimeSeriesPlanningStep",
@@ -2544,7 +2544,7 @@ class TimeSeriesHeader:
             "type": "Element",
         }
     )
-    general_notes: None | GeneralNotes = field(
+    general_notes: GeneralNotes | None = field(
         default=None,
         metadata={
             "name": "GeneralNotes",
@@ -2575,14 +2575,14 @@ class ChangedTimeSeriesHeader:
 
 @dataclass(kw_only=True)
 class CharacteristicLocation:
-    source_location: None | SourceLocation = field(
+    source_location: SourceLocation | None = field(
         default=None,
         metadata={
             "name": "SourceLocation",
             "type": "Element",
         },
     )
-    target_location: None | TargetLocation = field(
+    target_location: TargetLocation | None = field(
         default=None,
         metadata={
             "name": "TargetLocation",
@@ -2593,14 +2593,14 @@ class CharacteristicLocation:
 
 @dataclass(kw_only=True)
 class CharacteristicProduct:
-    source_product: None | SourceProduct = field(
+    source_product: SourceProduct | None = field(
         default=None,
         metadata={
             "name": "SourceProduct",
             "type": "Element",
         },
     )
-    target_product: None | TargetProduct = field(
+    target_product: TargetProduct | None = field(
         default=None,
         metadata={
             "name": "TargetProduct",
@@ -2611,14 +2611,14 @@ class CharacteristicProduct:
 
 @dataclass(kw_only=True)
 class CharacteristicProductGroup:
-    source_product_group: None | SourceProductGroup = field(
+    source_product_group: SourceProductGroup | None = field(
         default=None,
         metadata={
             "name": "SourceProductGroup",
             "type": "Element",
         },
     )
-    target_product_group: None | TargetProductGroup = field(
+    target_product_group: TargetProductGroup | None = field(
         default=None,
         metadata={
             "name": "TargetProductGroup",
@@ -2630,7 +2630,7 @@ class CharacteristicProductGroup:
 @dataclass(kw_only=True)
 class CharacteristicCombination:
     characteristic_combination_purpose_coded: (
-        None | CharacteristicCombinationPurposeCoded
+        CharacteristicCombinationPurposeCoded | None
     ) = field(
         default=None,
         metadata={
@@ -2639,7 +2639,7 @@ class CharacteristicCombination:
         },
     )
     characteristic_combination_purpose_coded_other: (
-        None | CharacteristicCombinationPurposeCodedOther
+        CharacteristicCombinationPurposeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -2648,7 +2648,7 @@ class CharacteristicCombination:
         },
     )
     characteristic_combination_response_coded: (
-        None | CharacteristicCombinationResponseCoded
+        CharacteristicCombinationResponseCoded | None
     ) = field(
         default=None,
         metadata={
@@ -2657,7 +2657,7 @@ class CharacteristicCombination:
         },
     )
     characteristic_combination_response_coded_other: (
-        None | CharacteristicCombinationResponseCodedOther
+        CharacteristicCombinationResponseCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -2671,21 +2671,21 @@ class CharacteristicCombination:
             "type": "Element",
         }
     )
-    characteristic_product: None | CharacteristicProduct = field(
+    characteristic_product: CharacteristicProduct | None = field(
         default=None,
         metadata={
             "name": "CharacteristicProduct",
             "type": "Element",
         },
     )
-    characteristic_location: None | CharacteristicLocation = field(
+    characteristic_location: CharacteristicLocation | None = field(
         default=None,
         metadata={
             "name": "CharacteristicLocation",
             "type": "Element",
         },
     )
-    characteristic_product_group: None | CharacteristicProductGroup = field(
+    characteristic_product_group: CharacteristicProductGroup | None = field(
         default=None,
         metadata={
             "name": "CharacteristicProductGroup",
@@ -2721,7 +2721,7 @@ class TimeSeriesResponseHeader:
             "type": "Element",
         }
     )
-    time_series_planning_data: None | TimeSeriesPlanningData = field(
+    time_series_planning_data: TimeSeriesPlanningData | None = field(
         default=None,
         metadata={
             "name": "TimeSeriesPlanningData",
@@ -2741,7 +2741,7 @@ class TimeSeriesResponseHeader:
         }
     )
     time_series_header_response_coded_other: (
-        None | TimeSeriesHeaderResponseCodedOther
+        TimeSeriesHeaderResponseCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -2749,7 +2749,7 @@ class TimeSeriesResponseHeader:
             "type": "Element",
         },
     )
-    changed_time_series_header: None | ChangedTimeSeriesHeader = field(
+    changed_time_series_header: ChangedTimeSeriesHeader | None = field(
         default=None,
         metadata={
             "name": "ChangedTimeSeriesHeader",
@@ -2762,7 +2762,7 @@ class TimeSeriesResponseHeader:
             "type": "Element",
         }
     )
-    general_notes: None | GeneralNotes = field(
+    general_notes: GeneralNotes | None = field(
         default=None,
         metadata={
             "name": "GeneralNotes",
@@ -2810,7 +2810,7 @@ class TimeSeriesResponseDetail:
         }
     )
     list_of_changed_characteristic_combinations: (
-        None | ListOfChangedCharacteristicCombinations
+        ListOfChangedCharacteristicCombinations | None
     ) = field(
         default=None,
         metadata={
@@ -2819,7 +2819,7 @@ class TimeSeriesResponseDetail:
         },
     )
     list_of_changed_time_series_key_figure_data: (
-        None | ListOfChangedTimeSeriesKeyFigureData
+        ListOfChangedTimeSeriesKeyFigureData | None
     ) = field(
         default=None,
         metadata={

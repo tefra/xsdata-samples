@@ -28,7 +28,7 @@ class RefundFailureInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    ticket_number: None | TicketNumber1 = field(
+    ticket_number: TicketNumber1 | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
@@ -36,7 +36,7 @@ class RefundFailureInfo:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    name: None | Name1 = field(
+    name: Name1 | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -44,7 +44,7 @@ class RefundFailureInfo:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    tcrnumber: None | str = field(
+    tcrnumber: str | None = field(
         default=None,
         metadata={
             "name": "TCRNumber",
@@ -66,7 +66,7 @@ class RefundFailureInfo:
             "type": "Attribute",
         }
     )
-    message: None | str = field(
+    message: str | None = field(
         default=None,
         metadata={
             "name": "Message",

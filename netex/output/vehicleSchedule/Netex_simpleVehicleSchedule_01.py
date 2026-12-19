@@ -4458,7 +4458,7 @@ obj = PublicationDelivery(
                                             standing_capacity=20,
                                             wheelchair_place_capacity=2
                                         ),
-                                        length=Decimal('30')
+                                        length=Decimal(30)
                                     ),
                                     VehicleType(
                                         id='xj:vt-450',
@@ -4472,7 +4472,7 @@ obj = PublicationDelivery(
                                             standing_capacity=120,
                                             wheelchair_place_capacity=0
                                         ),
-                                        length=Decimal('20')
+                                        length=Decimal(20)
                                     ),
                                 ]
                             )

@@ -24,7 +24,7 @@ class HotelKeywordRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    marketing_information: None | MarketingInformation1 = field(
+    marketing_information: MarketingInformation1 | None = field(
         default=None,
         metadata={
             "name": "MarketingInformation",

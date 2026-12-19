@@ -34,7 +34,7 @@ class Referent:
             "max_length": 1024,
         }
     )
-    referent_name: None | str = field(
+    referent_name: str | None = field(
         default=None,
         metadata={
             "name": "referentName",
@@ -50,7 +50,7 @@ class Referent:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    referent_description: None | MultilingualString = field(
+    referent_description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "referentDescription",
@@ -58,7 +58,7 @@ class Referent:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    point_coordinates: None | PointCoordinates = field(
+    point_coordinates: PointCoordinates | None = field(
         default=None,
         metadata={
             "name": "pointCoordinates",
@@ -66,7 +66,7 @@ class Referent:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    referent_extension: None | ExtensionType = field(
+    referent_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "referentExtension",

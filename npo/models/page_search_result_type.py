@@ -14,14 +14,14 @@ class PageSearchResultType(SearchResultType):
     class Meta:
         name = "pageSearchResultType"
 
-    facets: None | PageFacetsResultType = field(
+    facets: PageFacetsResultType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    selected_facets: None | PageFacetsResultType = field(
+    selected_facets: PageFacetsResultType | None = field(
         default=None,
         metadata={
             "name": "selectedFacets",
@@ -29,7 +29,7 @@ class PageSearchResultType(SearchResultType):
             "namespace": "urn:vpro:api:2013",
         },
     )
-    media_facets: None | MediaFacetsResultType = field(
+    media_facets: MediaFacetsResultType | None = field(
         default=None,
         metadata={
             "name": "mediaFacets",
@@ -37,7 +37,7 @@ class PageSearchResultType(SearchResultType):
             "namespace": "urn:vpro:api:2013",
         },
     )
-    media_selected_facets: None | MediaFacetsResultType = field(
+    media_selected_facets: MediaFacetsResultType | None = field(
         default=None,
         metadata={
             "name": "mediaSelectedFacets",

@@ -31,14 +31,14 @@ class MediaSearchType:
     class Meta:
         name = "mediaSearchType"
 
-    text: None | SimpleMatcherType = field(
+    text: SimpleMatcherType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    media_ids: None | TextMatcherListType = field(
+    media_ids: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "mediaIds",
@@ -47,7 +47,7 @@ class MediaSearchType:
             "doc": "The MID must match one of the mediaIds",
         },
     )
-    types: None | TextMatcherListType = field(
+    types: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -55,7 +55,7 @@ class MediaSearchType:
             "doc": "The media type must match one of these.",
         },
     )
-    av_types: None | TextMatcherListType = field(
+    av_types: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "avTypes",
@@ -63,7 +63,7 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sort_dates: None | DateRangeMatcherListType = field(
+    sort_dates: DateRangeMatcherListType | None = field(
         default=None,
         metadata={
             "name": "sortDates",
@@ -71,7 +71,7 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    publish_dates: None | DateRangeMatcherListType = field(
+    publish_dates: DateRangeMatcherListType | None = field(
         default=None,
         metadata={
             "name": "publishDates",
@@ -79,7 +79,7 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    creation_dates: None | DateRangeMatcherListType = field(
+    creation_dates: DateRangeMatcherListType | None = field(
         default=None,
         metadata={
             "name": "creationDates",
@@ -87,7 +87,7 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    last_modified_dates: None | DateRangeMatcherListType = field(
+    last_modified_dates: DateRangeMatcherListType | None = field(
         default=None,
         metadata={
             "name": "lastModifiedDates",
@@ -95,42 +95,42 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    broadcasters: None | TextMatcherListType = field(
+    broadcasters: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    locations: None | TextMatcherListType = field(
+    locations: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    tags: None | ExtendedTextMatcherListType = field(
+    tags: ExtendedTextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    genres: None | TextMatcherListType = field(
+    genres: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    durations: None | DurationRangeMatcherListType = field(
+    durations: DurationRangeMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    descendant_of: None | TextMatcherListType = field(
+    descendant_of: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "descendantOf",
@@ -138,7 +138,7 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    episode_of: None | TextMatcherListType = field(
+    episode_of: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "episodeOf",
@@ -146,7 +146,7 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    member_of: None | TextMatcherListType = field(
+    member_of: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "memberOf",
@@ -154,14 +154,14 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    relations: None | MediaRelationSearchListType = field(
+    relations: MediaRelationSearchListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    schedule_events: list[None | ScheduleEventSearchType] = field(
+    schedule_events: list[ScheduleEventSearchType | None] = field(
         default_factory=list,
         metadata={
             "name": "scheduleEvents",
@@ -170,7 +170,7 @@ class MediaSearchType:
             "nillable": True,
         },
     )
-    age_ratings: None | TextMatcherListType = field(
+    age_ratings: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "ageRatings",
@@ -178,7 +178,7 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    content_ratings: None | TextMatcherListType = field(
+    content_ratings: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "contentRatings",
@@ -186,7 +186,7 @@ class MediaSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    titles: list[None | TitleSearchType] = field(
+    titles: list[TitleSearchType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -194,7 +194,7 @@ class MediaSearchType:
             "nillable": True,
         },
     )
-    geo_locations: list[None | GeoLocationSearchType] = field(
+    geo_locations: list[GeoLocationSearchType | None] = field(
         default_factory=list,
         metadata={
             "name": "geoLocations",
@@ -203,7 +203,7 @@ class MediaSearchType:
             "nillable": True,
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

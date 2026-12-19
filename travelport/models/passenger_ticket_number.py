@@ -21,7 +21,7 @@ class PassengerTicketNumber:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    ticket_number: None | str = field(
+    ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
@@ -30,7 +30,7 @@ class PassengerTicketNumber:
             "max_length": 13,
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

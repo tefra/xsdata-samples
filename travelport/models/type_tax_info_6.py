@@ -56,7 +56,7 @@ class TypeTaxInfo6:
             "max_occurs": 999,
         },
     )
-    included_in_base: None | IncludedInBase3 = field(
+    included_in_base: IncludedInBase3 | None = field(
         default=None,
         metadata={
             "name": "IncludedInBase",
@@ -64,7 +64,7 @@ class TypeTaxInfo6:
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -77,28 +77,28 @@ class TypeTaxInfo6:
             "type": "Attribute",
         }
     )
-    carrier_defined_category: None | str = field(
+    carrier_defined_category: str | None = field(
         default=None,
         metadata={
             "name": "CarrierDefinedCategory",
             "type": "Attribute",
         },
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",
             "type": "Attribute",
         },
     )
-    flight_details_ref: None | str = field(
+    flight_details_ref: str | None = field(
         default=None,
         metadata={
             "name": "FlightDetailsRef",
             "type": "Attribute",
         },
     )
-    coupon_ref: None | str = field(
+    coupon_ref: str | None = field(
         default=None,
         metadata={
             "name": "CouponRef",
@@ -111,7 +111,7 @@ class TypeTaxInfo6:
             "type": "Attribute",
         }
     )
-    origin_airport: None | str = field(
+    origin_airport: str | None = field(
         default=None,
         metadata={
             "name": "OriginAirport",
@@ -119,7 +119,7 @@ class TypeTaxInfo6:
             "length": 3,
         },
     )
-    destination_airport: None | str = field(
+    destination_airport: str | None = field(
         default=None,
         metadata={
             "name": "DestinationAirport",
@@ -127,28 +127,28 @@ class TypeTaxInfo6:
             "length": 3,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
             "type": "Attribute",
         },
     )
-    fare_info_ref: None | str = field(
+    fare_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "FareInfoRef",
             "type": "Attribute",
         },
     )
-    tax_exempted: None | bool = field(
+    tax_exempted: bool | None = field(
         default=None,
         metadata={
             "name": "TaxExempted",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -157,7 +157,7 @@ class TypeTaxInfo6:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -166,7 +166,7 @@ class TypeTaxInfo6:
             "max_length": 5,
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",

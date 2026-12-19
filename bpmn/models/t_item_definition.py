@@ -14,7 +14,7 @@ class TItemDefinition(TRootElement):
     class Meta:
         name = "tItemDefinition"
 
-    structure_ref: None | QName = field(
+    structure_ref: QName | None = field(
         default=None,
         metadata={
             "name": "structureRef",

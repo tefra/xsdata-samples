@@ -41,7 +41,7 @@ class OptionJourneyDetails:
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    pick_up_location: None | str = field(
+    pick_up_location: str | None = field(
         default=None,
         metadata={
             "name": "PickUpLocation",
@@ -50,14 +50,14 @@ class OptionJourneyDetails:
             "max_length": 5,
         },
     )
-    pick_up_time: None | XmlTime = field(
+    pick_up_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "PickUpTime",
             "type": "Attribute",
         },
     )
-    pick_up_description: None | str = field(
+    pick_up_description: str | None = field(
         default=None,
         metadata={
             "name": "PickUpDescription",
@@ -66,7 +66,7 @@ class OptionJourneyDetails:
             "max_length": 30,
         },
     )
-    pick_up_carrier: None | str = field(
+    pick_up_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PickUpCarrier",
@@ -74,7 +74,7 @@ class OptionJourneyDetails:
             "length": 2,
         },
     )
-    pick_up_flight_number: None | str = field(
+    pick_up_flight_number: str | None = field(
         default=None,
         metadata={
             "name": "PickUpFlightNumber",
@@ -82,7 +82,7 @@ class OptionJourneyDetails:
             "max_length": 5,
         },
     )
-    return_location: None | str = field(
+    return_location: str | None = field(
         default=None,
         metadata={
             "name": "ReturnLocation",
@@ -91,14 +91,14 @@ class OptionJourneyDetails:
             "max_length": 5,
         },
     )
-    return_time: None | XmlTime = field(
+    return_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "ReturnTime",
             "type": "Attribute",
         },
     )
-    return_description: None | str = field(
+    return_description: str | None = field(
         default=None,
         metadata={
             "name": "ReturnDescription",
@@ -107,7 +107,7 @@ class OptionJourneyDetails:
             "max_length": 30,
         },
     )
-    return_carrier: None | str = field(
+    return_carrier: str | None = field(
         default=None,
         metadata={
             "name": "ReturnCarrier",
@@ -115,7 +115,7 @@ class OptionJourneyDetails:
             "length": 2,
         },
     )
-    return_flight_number: None | str = field(
+    return_flight_number: str | None = field(
         default=None,
         metadata={
             "name": "ReturnFlightNumber",

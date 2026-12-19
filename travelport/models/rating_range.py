@@ -10,14 +10,14 @@ class RatingRange:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    minimum_rating: None | int = field(
+    minimum_rating: int | None = field(
         default=None,
         metadata={
             "name": "MinimumRating",
             "type": "Attribute",
         },
     )
-    maximum_rating: None | int = field(
+    maximum_rating: int | None = field(
         default=None,
         metadata={
             "name": "MaximumRating",

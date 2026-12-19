@@ -46,7 +46,7 @@ class AlertCLinear:
             "max_length": 1024,
         }
     )
-    alert_clinear_extension: None | ExtensionType = field(
+    alert_clinear_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "alertCLinearExtension",

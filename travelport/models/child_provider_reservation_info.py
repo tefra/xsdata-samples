@@ -12,7 +12,7 @@ class ChildProviderReservationInfo(PnrdivideInfo):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    universal_locator_code: None | str = field(
+    universal_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalLocatorCode",

@@ -26,7 +26,7 @@ class CurrencyConversionsType:
             rate_of_exchange: Exchange rate
         """
 
-        from_value: None | str = field(
+        from_value: str | None = field(
             default=None,
             metadata={
                 "name": "From",
@@ -34,7 +34,7 @@ class CurrencyConversionsType:
                 "pattern": r"[a-zA-Z]{3}",
             },
         )
-        to: None | str = field(
+        to: str | None = field(
             default=None,
             metadata={
                 "name": "To",
@@ -42,7 +42,7 @@ class CurrencyConversionsType:
                 "pattern": r"[a-zA-Z]{3}",
             },
         )
-        rate_of_exchange: None | float = field(
+        rate_of_exchange: float | None = field(
             default=None,
             metadata={
                 "name": "RateOfExchange",

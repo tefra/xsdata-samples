@@ -762,9 +762,9 @@ obj = PublicationDelivery(
                                             version='any',
                                             seating_capacity=1
                                         ),
-                                        length=Decimal('2'),
+                                        length=Decimal(2),
                                         height=Decimal('1.6'),
-                                        weight=Decimal('40'),
+                                        weight=Decimal(40),
                                         licence_requirements=LicenceRequirementsEnumeration.NONE,
                                         vehicle_category=SimpleVehicleCategoryEnumeration.CYCLE,
                                         minimum_age=14
@@ -781,7 +781,7 @@ obj = PublicationDelivery(
                                         fuel_type_or_type_of_fuel=TransportTypeVersionStructure.FuelType(
                                             value=FuelTypeEnumeration.BATTERY
                                         ),
-                                        maximum_range=Decimal('15'),
+                                        maximum_range=Decimal(15),
                                         transport_mode=AllVehicleModesOfTransportEnumeration.SELF_DRIVE,
                                         passenger_capacity=PassengerCapacityStructure(
                                             id='electric_cycle',
@@ -790,7 +790,7 @@ obj = PublicationDelivery(
                                         ),
                                         length=Decimal('2.2'),
                                         height=Decimal('1.5'),
-                                        weight=Decimal('60'),
+                                        weight=Decimal(60),
                                         licence_requirements=LicenceRequirementsEnumeration.NONE,
                                         vehicle_category=SimpleVehicleCategoryEnumeration.CYCLE,
                                         minimum_age=14,
@@ -926,7 +926,7 @@ obj = PublicationDelivery(
                                         coupling_type=CouplingTypeEnumeration.PLUG,
                                         plug_type=PlugTypeEnumeration.TYPE2,
                                         current_type=CurrentTypeEnumeration.VALUE_1_PHASE_AC,
-                                        maximum_charging_power=Decimal('240'),
+                                        maximum_charging_power=Decimal(240),
                                         preparation_duration=XmlDuration("PT1M"),
                                         finalisation_duration=XmlDuration("PT1M")
                                     ),
@@ -1832,8 +1832,8 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='battery'
                                                                 ),
-                                                                battery_capacity=Decimal('1000'),
-                                                                maximum_charging_power=Decimal('240')
+                                                                battery_capacity=Decimal(1000),
+                                                                maximum_charging_power=Decimal(240)
                                                             ),
                                                             BatteryEquipment(
                                                                 id='C01_battery_2',
@@ -1843,8 +1843,8 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='battery'
                                                                 ),
-                                                                battery_capacity=Decimal('1000'),
-                                                                maximum_charging_power=Decimal('240')
+                                                                battery_capacity=Decimal(1000),
+                                                                maximum_charging_power=Decimal(240)
                                                             ),
                                                         ]
                                                     )
@@ -1877,8 +1877,8 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='battery'
                                                                 ),
-                                                                battery_capacity=Decimal('1000'),
-                                                                maximum_charging_power=Decimal('240')
+                                                                battery_capacity=Decimal(1000),
+                                                                maximum_charging_power=Decimal(240)
                                                             ),
                                                             BatteryEquipment(
                                                                 id='C02_battery_2',
@@ -1888,8 +1888,8 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='battery'
                                                                 ),
-                                                                battery_capacity=Decimal('1000'),
-                                                                maximum_charging_power=Decimal('240')
+                                                                battery_capacity=Decimal(1000),
+                                                                maximum_charging_power=Decimal(240)
                                                             ),
                                                         ]
                                                     )
@@ -1922,8 +1922,8 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='battery'
                                                                 ),
-                                                                battery_capacity=Decimal('1000'),
-                                                                maximum_charging_power=Decimal('240')
+                                                                battery_capacity=Decimal(1000),
+                                                                maximum_charging_power=Decimal(240)
                                                             ),
                                                             BatteryEquipment(
                                                                 id='C03_battery_2',
@@ -1933,8 +1933,8 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='battery'
                                                                 ),
-                                                                battery_capacity=Decimal('1000'),
-                                                                maximum_charging_power=Decimal('240')
+                                                                battery_capacity=Decimal(1000),
+                                                                maximum_charging_power=Decimal(240)
                                                             ),
                                                         ]
                                                     )
@@ -3738,7 +3738,7 @@ obj = PublicationDelivery(
                                                                                 value='First 45 minutes'
                                                                             ),
                                                                             amount=Decimal('2.10'),
-                                                                            units=Decimal('45'),
+                                                                            units=Decimal(45),
                                                                             time_interval_ref=TimeIntervalRef(
                                                                                 value='',
                                                                                 version='any',
@@ -3752,7 +3752,7 @@ obj = PublicationDelivery(
                                                                                 value='45 to 90 minutes extra charge'
                                                                             ),
                                                                             amount=Decimal('3.00'),
-                                                                            units=Decimal('45'),
+                                                                            units=Decimal(45),
                                                                             time_interval_ref=TimeIntervalRef(
                                                                                 value='',
                                                                                 version='any',
@@ -3766,7 +3766,7 @@ obj = PublicationDelivery(
                                                                                 value='90 to 600 minutes, charge per hour e'
                                                                             ),
                                                                             amount=Decimal('4.00'),
-                                                                            units=Decimal('60'),
+                                                                            units=Decimal(60),
                                                                             time_interval_ref=TimeIntervalRef(
                                                                                 value='',
                                                                                 version='any',
@@ -3780,7 +3780,7 @@ obj = PublicationDelivery(
                                                                                 value='Over 600 minutes'
                                                                             ),
                                                                             amount=Decimal('40.00'),
-                                                                            units=Decimal('600'),
+                                                                            units=Decimal(600),
                                                                             time_interval_ref=TimeIntervalRef(
                                                                                 value='',
                                                                                 version='any',
@@ -4371,7 +4371,7 @@ obj = PublicationDelivery(
                                                                     ref='fxc:product_purchase',
                                                                     version_ref='EXTERNAL'
                                                                 ),
-                                                                amount=Decimal('0'),
+                                                                amount=Decimal(0),
                                                                 travel_specifications=TravelSpecificationsRelStructure(
                                                                     travel_specification_ref_or_travel_specification=[
                                                                         OfferedTravelSpecification(
@@ -4383,7 +4383,7 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='mbt:Cust444@contract001@t001@join_as_member'
                                                                             ),
-                                                                            amount=Decimal('0'),
+                                                                            amount=Decimal(0),
                                                                             start_of_validity=XmlDateTime(2020, 2, 28, 13, 0, 0),
                                                                             travel_specification_summary_view=TravelSpecificationSummaryView(
                                                                                 start=XmlDateTime(2020, 2, 28, 13, 0, 0),
@@ -4888,7 +4888,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             amount=Decimal('4.00'),
                                                                             adjustment_amount=Decimal('8.00'),
-                                                                            adjustment_units=Decimal('120'),
+                                                                            adjustment_units=Decimal(120),
                                                                             discounting_rule_ref_or_pricing_rule_ref=PricingRuleRef(
                                                                                 value='',
                                                                                 version='any',

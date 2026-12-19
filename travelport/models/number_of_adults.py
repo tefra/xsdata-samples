@@ -26,21 +26,21 @@ class NumberOfAdults:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
     value: str = field()
-    extra_adults: None | int = field(
+    extra_adults: int | None = field(
         default=None,
         metadata={
             "name": "ExtraAdults",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    content: None | str = field(
+    content: str | None = field(
         default=None,
         metadata={
             "name": "Content",

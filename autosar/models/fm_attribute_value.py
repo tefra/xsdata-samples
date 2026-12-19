@@ -33,7 +33,7 @@ class FmAttributeValue:
     class Meta:
         name = "FM-ATTRIBUTE-VALUE"
 
-    definition_ref: None | FmAttributeValue.DefinitionRef = field(
+    definition_ref: FmAttributeValue.DefinitionRef | None = field(
         default=None,
         metadata={
             "name": "DEFINITION-REF",
@@ -41,7 +41,7 @@ class FmAttributeValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value: None | NumericalValue = field(
+    value: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "VALUE",
@@ -49,14 +49,14 @@ class FmAttributeValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

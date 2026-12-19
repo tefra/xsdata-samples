@@ -30,7 +30,7 @@ class PointOfInterestSpaceVersionStructure(
         name = "PointOfInterestSpace_VersionStructure"
 
     access_space_type: (
-        None | PointOfInterestSpaceVersionStructureAccessSpaceType
+        PointOfInterestSpaceVersionStructureAccessSpaceType | None
     ) = field(
         default=None,
         metadata={
@@ -40,7 +40,7 @@ class PointOfInterestSpaceVersionStructure(
         },
     )
     point_of_interest_space_type: (
-        None | PointOfInterestSpaceTypeEnumeration
+        PointOfInterestSpaceTypeEnumeration | None
     ) = field(
         default=None,
         metadata={
@@ -49,7 +49,7 @@ class PointOfInterestSpaceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    passage_type: None | PassageTypeEnumeration = field(
+    passage_type: PassageTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "PassageType",
@@ -58,7 +58,7 @@ class PointOfInterestSpaceVersionStructure(
         },
     )
     parent_point_of_interest_space_ref: (
-        None | PointOfInterestSpaceRefStructure
+        PointOfInterestSpaceRefStructure | None
     ) = field(
         default=None,
         metadata={
@@ -67,7 +67,7 @@ class PointOfInterestSpaceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrances: None | PointOfInterestEntrancesRelStructure = field(
+    entrances: PointOfInterestEntrancesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

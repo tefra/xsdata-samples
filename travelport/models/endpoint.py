@@ -50,7 +50,7 @@ class Endpoint:
             "max_length": 128,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -72,7 +72,7 @@ class Endpoint:
             "type": "Attribute",
         },
     )
-    max_occurs: None | int = field(
+    max_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccurs",

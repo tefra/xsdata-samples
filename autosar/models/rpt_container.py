@@ -133,7 +133,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | RptContainer.ShortNameFragments = field(
+    short_name_fragments: RptContainer.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -141,7 +141,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -149,7 +149,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -157,7 +157,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -165,7 +165,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -173,7 +173,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -181,7 +181,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RptContainer.Annotations = field(
+    annotations: RptContainer.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -189,7 +189,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    by_pass_point_irefs: None | RptContainer.ByPassPointIrefs = field(
+    by_pass_point_irefs: RptContainer.ByPassPointIrefs | None = field(
         default=None,
         metadata={
             "name": "BY-PASS-POINT-IREFS",
@@ -198,7 +198,7 @@ class RptContainer:
         },
     )
     explicit_rpt_profile_selection_refs: (
-        None | RptContainer.ExplicitRptProfileSelectionRefs
+        RptContainer.ExplicitRptProfileSelectionRefs | None
     ) = field(
         default=None,
         metadata={
@@ -207,7 +207,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_containers: None | RptContainer.RptContainers = field(
+    rpt_containers: RptContainer.RptContainers | None = field(
         default=None,
         metadata={
             "name": "RPT-CONTAINERS",
@@ -215,7 +215,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_executable_entity_properties: None | RptExecutableEntityProperties = (
+    rpt_executable_entity_properties: RptExecutableEntityProperties | None = (
         field(
             default=None,
             metadata={
@@ -225,7 +225,7 @@ class RptContainer:
             },
         )
     )
-    rpt_hooks: None | RptContainer.RptHooks = field(
+    rpt_hooks: RptContainer.RptHooks | None = field(
         default=None,
         metadata={
             "name": "RPT-HOOKS",
@@ -233,7 +233,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_impl_policy: None | RptImplPolicy = field(
+    rpt_impl_policy: RptImplPolicy | None = field(
         default=None,
         metadata={
             "name": "RPT-IMPL-POLICY",
@@ -241,7 +241,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_sw_prototyping_access: None | RptSwPrototypingAccess = field(
+    rpt_sw_prototyping_access: RptSwPrototypingAccess | None = field(
         default=None,
         metadata={
             "name": "RPT-SW-PROTOTYPING-ACCESS",
@@ -249,7 +249,7 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -257,14 +257,14 @@ class RptContainer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -272,7 +272,7 @@ class RptContainer:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

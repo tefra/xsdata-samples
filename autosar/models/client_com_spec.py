@@ -63,7 +63,7 @@ class ClientComSpec:
     class Meta:
         name = "CLIENT-COM-SPEC"
 
-    client_intent: None | ClientIntentEnum = field(
+    client_intent: ClientIntentEnum | None = field(
         default=None,
         metadata={
             "name": "CLIENT-INTENT",
@@ -71,7 +71,7 @@ class ClientComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    end_to_end_call_response_timeout: None | TimeValue = field(
+    end_to_end_call_response_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "END-TO-END-CALL-RESPONSE-TIMEOUT",
@@ -79,7 +79,7 @@ class ClientComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    getter_ref: None | ClientComSpec.GetterRef = field(
+    getter_ref: ClientComSpec.GetterRef | None = field(
         default=None,
         metadata={
             "name": "GETTER-REF",
@@ -87,7 +87,7 @@ class ClientComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    operation_ref: None | ClientComSpec.OperationRef = field(
+    operation_ref: ClientComSpec.OperationRef | None = field(
         default=None,
         metadata={
             "name": "OPERATION-REF",
@@ -95,7 +95,7 @@ class ClientComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    setter_ref: None | ClientComSpec.SetterRef = field(
+    setter_ref: ClientComSpec.SetterRef | None = field(
         default=None,
         metadata={
             "name": "SETTER-REF",
@@ -104,7 +104,7 @@ class ClientComSpec:
         },
     )
     transformation_com_spec_propss: (
-        None | ClientComSpec.TransformationComSpecPropss
+        ClientComSpec.TransformationComSpecPropss | None
     ) = field(
         default=None,
         metadata={
@@ -113,14 +113,14 @@ class ClientComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -26,7 +26,7 @@ class PrpaMt201307Uv02DataSource:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -57,7 +57,7 @@ class PrpaMt201307Uv02DataSource:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -79,7 +79,7 @@ class PrpaMt201307Uv02PatientIdentifier:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -110,7 +110,7 @@ class PrpaMt201307Uv02PatientIdentifier:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -132,7 +132,7 @@ class PrpaMt201307Uv02ParameterList:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -148,14 +148,14 @@ class PrpaMt201307Uv02ParameterList:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | Ii = field(
+    id: Ii | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    data_source: list[None | PrpaMt201307Uv02DataSource] = field(
+    data_source: list[PrpaMt201307Uv02DataSource | None] = field(
         default_factory=list,
         metadata={
             "name": "dataSource",
@@ -173,7 +173,7 @@ class PrpaMt201307Uv02ParameterList:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -195,7 +195,7 @@ class PrpaMt201307Uv02QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -225,7 +225,7 @@ class PrpaMt201307Uv02QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    modify_code: None | Cs = field(
+    modify_code: Cs | None = field(
         default=None,
         metadata={
             "name": "modifyCode",
@@ -241,7 +241,7 @@ class PrpaMt201307Uv02QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    response_priority_code: None | Cs = field(
+    response_priority_code: Cs | None = field(
         default=None,
         metadata={
             "name": "responsePriorityCode",
@@ -249,7 +249,7 @@ class PrpaMt201307Uv02QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    execution_and_delivery_time: None | TsExplicit = field(
+    execution_and_delivery_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "executionAndDeliveryTime",
@@ -264,7 +264,7 @@ class PrpaMt201307Uv02QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

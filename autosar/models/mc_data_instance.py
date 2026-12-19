@@ -181,7 +181,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | McDataInstance.ShortNameFragments = field(
+    short_name_fragments: McDataInstance.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -189,7 +189,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -197,7 +197,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -205,7 +205,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -213,7 +213,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -221,7 +221,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -229,7 +229,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | McDataInstance.Annotations = field(
+    annotations: McDataInstance.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -237,7 +237,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    array_size: None | PositiveInteger = field(
+    array_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "ARRAY-SIZE",
@@ -245,7 +245,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    display_identifier: None | McdIdentifier = field(
+    display_identifier: McdIdentifier | None = field(
         default=None,
         metadata={
             "name": "DISPLAY-IDENTIFIER",
@@ -253,7 +253,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    flat_map_entry_ref: None | McDataInstance.FlatMapEntryRef = field(
+    flat_map_entry_ref: McDataInstance.FlatMapEntryRef | None = field(
         default=None,
         metadata={
             "name": "FLAT-MAP-ENTRY-REF",
@@ -261,7 +261,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    instance_in_memory: None | ImplementationElementInParameterInstanceRef = (
+    instance_in_memory: ImplementationElementInParameterInstanceRef | None = (
         field(
             default=None,
             metadata={
@@ -271,7 +271,7 @@ class McDataInstance:
             },
         )
     )
-    mc_data_access_details: None | McDataAccessDetails = field(
+    mc_data_access_details: McDataAccessDetails | None = field(
         default=None,
         metadata={
             "name": "MC-DATA-ACCESS-DETAILS",
@@ -279,7 +279,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mc_data_assignments: None | McDataInstance.McDataAssignments = field(
+    mc_data_assignments: McDataInstance.McDataAssignments | None = field(
         default=None,
         metadata={
             "name": "MC-DATA-ASSIGNMENTS",
@@ -287,7 +287,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resulting_properties: None | SwDataDefProps = field(
+    resulting_properties: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "RESULTING-PROPERTIES",
@@ -295,7 +295,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resulting_rpt_sw_prototyping_access: None | RptSwPrototypingAccess = field(
+    resulting_rpt_sw_prototyping_access: RptSwPrototypingAccess | None = field(
         default=None,
         metadata={
             "name": "RESULTING-RPT-SW-PROTOTYPING-ACCESS",
@@ -303,7 +303,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    role: None | Identifier = field(
+    role: Identifier | None = field(
         default=None,
         metadata={
             "name": "ROLE",
@@ -311,7 +311,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_impl_policy: None | RptImplPolicy = field(
+    rpt_impl_policy: RptImplPolicy | None = field(
         default=None,
         metadata={
             "name": "RPT-IMPL-POLICY",
@@ -319,7 +319,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_elements: None | McDataInstance.SubElements = field(
+    sub_elements: McDataInstance.SubElements | None = field(
         default=None,
         metadata={
             "name": "SUB-ELEMENTS",
@@ -327,7 +327,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol: None | SymbolString = field(
+    symbol: SymbolString | None = field(
         default=None,
         metadata={
             "name": "SYMBOL",
@@ -335,7 +335,7 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -343,14 +343,14 @@ class McDataInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -358,7 +358,7 @@ class McDataInstance:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

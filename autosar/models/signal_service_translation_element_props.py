@@ -101,7 +101,7 @@ class SignalServiceTranslationElementProps:
         }
     )
     short_name_fragments: (
-        None | SignalServiceTranslationElementProps.ShortNameFragments
+        SignalServiceTranslationElementProps.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -110,7 +110,7 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -118,7 +118,7 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -126,7 +126,7 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -134,7 +134,7 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -142,7 +142,7 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -150,7 +150,7 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SignalServiceTranslationElementProps.Annotations = (
+    annotations: SignalServiceTranslationElementProps.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -160,7 +160,7 @@ class SignalServiceTranslationElementProps:
             },
         )
     )
-    element: None | SignalServiceTranslationElementProps.Element = field(
+    element: SignalServiceTranslationElementProps.Element | None = field(
         default=None,
         metadata={
             "name": "ELEMENT",
@@ -168,7 +168,7 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    filter: None | DataFilter = field(
+    filter: DataFilter | None = field(
         default=None,
         metadata={
             "name": "FILTER",
@@ -176,7 +176,7 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmission_trigger: None | Boolean = field(
+    transmission_trigger: Boolean | None = field(
         default=None,
         metadata={
             "name": "TRANSMISSION-TRIGGER",
@@ -184,14 +184,14 @@ class SignalServiceTranslationElementProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -199,7 +199,7 @@ class SignalServiceTranslationElementProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -232,7 +232,7 @@ class SignalServiceTranslationElementProps:
     @dataclass(kw_only=True)
     class Element:
         data_prototype_in_port_interface_ref: (
-            None | DataPrototypeInPortInterfaceRef
+            DataPrototypeInPortInterfaceRef | None
         ) = field(
             default=None,
             metadata={
@@ -242,7 +242,7 @@ class SignalServiceTranslationElementProps:
             },
         )
         implementation_data_type_element_in_port_interface_ref: (
-            None | ImplementationDataTypeElementInPortInterfaceRef
+            ImplementationDataTypeElementInPortInterfaceRef | None
         ) = field(
             default=None,
             metadata={

@@ -21,7 +21,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
     class Meta:
         name = "PathJunction_VersionStructure"
 
-    parent_zone_ref: None | ZoneRefStructure = field(
+    parent_zone_ref: ZoneRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentZoneRef",
@@ -29,7 +29,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_use: None | PublicUseEnumeration = field(
+    public_use: PublicUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "PublicUse",
@@ -38,7 +38,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "empty_value": "all",
         },
     )
-    covered: None | CoveredEnumeration = field(
+    covered: CoveredEnumeration | None = field(
         default=None,
         metadata={
             "name": "Covered",
@@ -47,7 +47,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "empty_value": "indoors",
         },
     )
-    gated: None | GatedEnumeration = field(
+    gated: GatedEnumeration | None = field(
         default=None,
         metadata={
             "name": "Gated",
@@ -55,7 +55,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lighting: None | LightingEnumeration = field(
+    lighting: LightingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Lighting",
@@ -64,7 +64,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "empty_value": "wellLit",
         },
     )
-    all_areas_wheelchair_accessible: None | bool = field(
+    all_areas_wheelchair_accessible: bool | None = field(
         default=None,
         metadata={
             "name": "AllAreasWheelchairAccessible",
@@ -73,7 +73,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "empty_value": "true",
         },
     )
-    person_capacity: None | int = field(
+    person_capacity: int | None = field(
         default=None,
         metadata={
             "name": "PersonCapacity",
@@ -81,7 +81,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",
@@ -89,14 +89,14 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    facilities: None | SiteFacilitySetsRelStructure = field(
+    facilities: SiteFacilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -104,7 +104,7 @@ class PathJunctionVersionStructure(PointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    site_component_ref: None | SiteComponentRefStructure = field(
+    site_component_ref: SiteComponentRefStructure | None = field(
         default=None,
         metadata={
             "name": "SiteComponentRef",

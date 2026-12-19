@@ -14,7 +14,7 @@ class TicketingCode:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "name": "Value",

@@ -24,7 +24,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
     class Meta:
         name = "UsageValidityPeriod_VersionStructure"
 
-    validity_period_type: None | UsageValidityTypeEnumeration = field(
+    validity_period_type: UsageValidityTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "ValidityPeriodType",
@@ -32,7 +32,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    usage_trigger: None | UsageTriggerEnumeration = field(
+    usage_trigger: UsageTriggerEnumeration | None = field(
         default=None,
         metadata={
             "name": "UsageTrigger",
@@ -40,7 +40,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    usage_end: None | UsageEndEnumeration = field(
+    usage_end: UsageEndEnumeration | None = field(
         default=None,
         metadata={
             "name": "UsageEnd",
@@ -48,7 +48,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    standard_duration: None | XmlDuration = field(
+    standard_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "StandardDuration",
@@ -56,7 +56,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    activation_means: None | ActivationMeansEnumeration = field(
+    activation_means: ActivationMeansEnumeration | None = field(
         default=None,
         metadata={
             "name": "ActivationMeans",
@@ -64,7 +64,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -72,7 +72,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_time: None | XmlTime = field(
+    start_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "StartTime",
@@ -80,7 +80,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -88,7 +88,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_time: None | XmlTime = field(
+    end_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EndTime",
@@ -96,7 +96,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    usage_start_constraint_type: None | UsageStartConstraintTypeEnumeration = (
+    usage_start_constraint_type: UsageStartConstraintTypeEnumeration | None = (
         field(
             default=None,
             metadata={
@@ -107,7 +107,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             },
         )
     )
-    start_only_on: None | DayTypesRelStructure = field(
+    start_only_on: DayTypesRelStructure | None = field(
         default=None,
         metadata={
             "name": "startOnlyOn",
@@ -115,7 +115,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fixed_start_window: None | FixedStartWindowStructure = field(
+    fixed_start_window: FixedStartWindowStructure | None = field(
         default=None,
         metadata={
             "name": "FixedStartWindow",
@@ -123,7 +123,7 @@ class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    blackout_use: None | BlackoutStartEnumeration = field(
+    blackout_use: BlackoutStartEnumeration | None = field(
         default=None,
         metadata={
             "name": "BlackoutUse",

@@ -29,7 +29,7 @@ class MeasurementSiteTable:
     :ivar version:
     """
 
-    measurement_site_table_identification: None | str = field(
+    measurement_site_table_identification: str | None = field(
         default=None,
         metadata={
             "name": "measurementSiteTableIdentification",
@@ -47,7 +47,7 @@ class MeasurementSiteTable:
             "min_occurs": 1,
         },
     )
-    measurement_site_table_extension: None | ExtensionType = field(
+    measurement_site_table_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "measurementSiteTableExtension",

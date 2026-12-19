@@ -104,7 +104,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | EocEventRef.ShortNameFragments = field(
+    short_name_fragments: EocEventRef.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -112,7 +112,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EocEventRef.Annotations = field(
+    annotations: EocEventRef.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -160,7 +160,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    direct_successor_refs: None | EocEventRef.DirectSuccessorRefs = field(
+    direct_successor_refs: EocEventRef.DirectSuccessorRefs | None = field(
         default=None,
         metadata={
             "name": "DIRECT-SUCCESSOR-REFS",
@@ -168,7 +168,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bsw_module_instance_ref: None | EocEventRef.BswModuleInstanceRef = field(
+    bsw_module_instance_ref: EocEventRef.BswModuleInstanceRef | None = field(
         default=None,
         metadata={
             "name": "BSW-MODULE-INSTANCE-REF",
@@ -176,7 +176,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    component_iref: None | ComponentInCompositionInstanceRef = field(
+    component_iref: ComponentInCompositionInstanceRef | None = field(
         default=None,
         metadata={
             "name": "COMPONENT-IREF",
@@ -184,7 +184,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | EocEventRef.EventRef = field(
+    event_ref: EocEventRef.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -192,7 +192,7 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    successor_refs: None | EocEventRef.SuccessorRefs = field(
+    successor_refs: EocEventRef.SuccessorRefs | None = field(
         default=None,
         metadata={
             "name": "SUCCESSOR-REFS",
@@ -200,14 +200,14 @@ class EocEventRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -215,7 +215,7 @@ class EocEventRef:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

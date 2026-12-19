@@ -21,7 +21,7 @@ class VisibilityInformation(WeatherData):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    visibility_information_extension: None | ExtensionType = field(
+    visibility_information_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "visibilityInformationExtension",

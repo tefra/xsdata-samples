@@ -27,7 +27,7 @@ class FareBasis:
             "type": "Attribute",
         }
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",

@@ -23,7 +23,7 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "VehicleModel_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -31,7 +31,7 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -39,7 +39,7 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    manufacturer: None | MultilingualString = field(
+    manufacturer: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Manufacturer",
@@ -48,12 +48,12 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
         },
     )
     transport_type_ref_or_vehicle_type_ref: (
-        None
-        | SimpleVehicleTypeRef
+        SimpleVehicleTypeRef
         | CompoundTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -87,7 +87,7 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    equipment_profiles: None | VehicleEquipmentProfileRefsRelStructure = field(
+    equipment_profiles: VehicleEquipmentProfileRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "equipmentProfiles",
@@ -96,7 +96,7 @@ class VehicleModelVersionStructure(DataManagedObjectStructure):
         },
     )
     vehicle_model_profile_ref: (
-        None | CycleModelProfileRef | CarModelProfileRef
+        CycleModelProfileRef | CarModelProfileRef | None
     ) = field(
         default=None,
         metadata={

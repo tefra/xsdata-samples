@@ -59,14 +59,14 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "Site_VersionFrameStructure"
 
-    countries: None | CountriesInFrameRelStructure = field(
+    countries: CountriesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    topographic_places: None | TopographicPlacesInFrameRelStructure = field(
+    topographic_places: TopographicPlacesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "topographicPlaces",
@@ -74,21 +74,21 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    addresses: None | AddressesInFrameRelStructure = field(
+    addresses: AddressesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accesses: None | AccessesInFrameRelStructure = field(
+    accesses: AccessesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    groups_of_stop_places: None | GroupsOfStopPlacesInFrameRelStructure = (
+    groups_of_stop_places: GroupsOfStopPlacesInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -98,7 +98,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    stop_places: None | StopPlacesInFrameRelStructure = field(
+    stop_places: StopPlacesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "stopPlaces",
@@ -106,7 +106,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_stop_places: None | FlexibleStopPlacesInFrameRelStructure = field(
+    flexible_stop_places: FlexibleStopPlacesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "flexibleStopPlaces",
@@ -114,7 +114,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    taxi_ranks: None | TaxiRanksInFrameRelStructure = field(
+    taxi_ranks: TaxiRanksInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "taxiRanks",
@@ -122,7 +122,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    points_of_interest: None | PointsOfInterestInFrameRelStructure = field(
+    points_of_interest: PointsOfInterestInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "pointsOfInterest",
@@ -130,14 +130,14 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parkings: None | ParkingsInFrameRelStructure = field(
+    parkings: ParkingsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    navigation_paths: None | NavigationPathsInFrameRelStructure = field(
+    navigation_paths: NavigationPathsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "navigationPaths",
@@ -145,7 +145,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_links: None | PathLinksInFrameRelStructure = field(
+    path_links: PathLinksInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathLinks",
@@ -153,7 +153,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_junctions: None | PathJunctionsInFrameRelStructure = field(
+    path_junctions: PathJunctionsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathJunctions",
@@ -161,7 +161,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    check_constraints: None | CheckConstraintInFrameRelStructure = field(
+    check_constraints: CheckConstraintInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "checkConstraints",
@@ -170,7 +170,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     check_constraint_delays: (
-        None | CheckConstraintDelaysInFrameRelStructure
+        CheckConstraintDelaysInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -180,7 +180,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     check_constraint_throughputs: (
-        None | CheckConstraintThroughputsInFrameRelStructure
+        CheckConstraintThroughputsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -190,7 +190,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     point_of_interest_classifications: (
-        None | PointOfInterestClassificationsInFrameRelStructure
+        PointOfInterestClassificationsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -200,7 +200,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     point_of_interest_classification_hierarchies: (
-        None | PointOfInterestClassificationHierarchiesInFrameRelStructure
+        PointOfInterestClassificationHierarchiesInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -209,7 +209,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tariff_zones: None | TariffZonesInFrameRelStructure = field(
+    tariff_zones: TariffZonesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "tariffZones",
@@ -217,7 +217,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    groups_of_tariff_zones: None | GroupsOfTariffZonesInFrameRelStructure = (
+    groups_of_tariff_zones: GroupsOfTariffZonesInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -227,7 +227,7 @@ class SiteVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    site_facility_sets: None | SiteFacilitySetsInFrameRelStructure = field(
+    site_facility_sets: SiteFacilitySetsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "siteFacilitySets",

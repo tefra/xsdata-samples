@@ -22,7 +22,7 @@ class FlightTimeTableRsp(BaseSearchRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    flight_time_table_list: None | FlightTimeTableRsp.FlightTimeTableList = (
+    flight_time_table_list: FlightTimeTableRsp.FlightTimeTableList | None = (
         field(
             default=None,
             metadata={

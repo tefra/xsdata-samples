@@ -36,19 +36,19 @@ class Problem:
             "type": "Element",
         }
     )
-    startterm: None | Startterm = field(
+    startterm: Startterm | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    status: None | Status = field(
+    status: Status | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    metainformation: None | Metainformation = field(
+    metainformation: Metainformation | None = field(
         default=None,
         metadata={
             "type": "Element",

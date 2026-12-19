@@ -78,21 +78,21 @@ class AddressSpaces:
                 "type": "Element",
             }
         )
-        display_name: None | DisplayName = field(
+        display_name: DisplayName | None = field(
             default=None,
             metadata={
                 "name": "displayName",
                 "type": "Element",
             },
         )
-        short_description: None | ShortDescription = field(
+        short_description: ShortDescription | None = field(
             default=None,
             metadata={
                 "name": "shortDescription",
                 "type": "Element",
             },
         )
-        description: None | Description = field(
+        description: Description | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -108,40 +108,40 @@ class AddressSpaces:
                 "type": "Element",
             }
         )
-        segments: None | AddressSpaces.AddressSpace.Segments = field(
+        segments: AddressSpaces.AddressSpace.Segments | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        address_unit_bits: None | AddressUnitBits = field(
+        address_unit_bits: AddressUnitBits | None = field(
             default=None,
             metadata={
                 "name": "addressUnitBits",
                 "type": "Element",
             },
         )
-        local_memory_map: None | LocalMemoryMapType = field(
+        local_memory_map: LocalMemoryMapType | None = field(
             default=None,
             metadata={
                 "name": "localMemoryMap",
                 "type": "Element",
             },
         )
-        parameters: None | Parameters = field(
+        parameters: Parameters | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        vendor_extensions: None | VendorExtensions = field(
+        vendor_extensions: VendorExtensions | None = field(
             default=None,
             metadata={
                 "name": "vendorExtensions",
                 "type": "Element",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -184,21 +184,21 @@ class AddressSpaces:
                         "type": "Element",
                     }
                 )
-                display_name: None | DisplayName = field(
+                display_name: DisplayName | None = field(
                     default=None,
                     metadata={
                         "name": "displayName",
                         "type": "Element",
                     },
                 )
-                short_description: None | ShortDescription = field(
+                short_description: ShortDescription | None = field(
                     default=None,
                     metadata={
                         "name": "shortDescription",
                         "type": "Element",
                     },
                 )
-                description: None | Description = field(
+                description: Description | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -215,14 +215,14 @@ class AddressSpaces:
                         "type": "Element",
                     }
                 )
-                vendor_extensions: None | VendorExtensions = field(
+                vendor_extensions: VendorExtensions | None = field(
                     default=None,
                     metadata={
                         "name": "vendorExtensions",
                         "type": "Element",
                     },
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",

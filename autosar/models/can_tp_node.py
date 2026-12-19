@@ -120,7 +120,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | CanTpNode.ShortNameFragments = field(
+    short_name_fragments: CanTpNode.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -128,7 +128,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -136,7 +136,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -144,7 +144,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -152,7 +152,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -160,7 +160,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -168,7 +168,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CanTpNode.Annotations = field(
+    annotations: CanTpNode.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -176,7 +176,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    connector_ref: None | CanTpNode.ConnectorRef = field(
+    connector_ref: CanTpNode.ConnectorRef | None = field(
         default=None,
         metadata={
             "name": "CONNECTOR-REF",
@@ -184,7 +184,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_fc_wait: None | Integer = field(
+    max_fc_wait: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-FC-WAIT",
@@ -192,7 +192,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    st_min: None | TimeValue = field(
+    st_min: TimeValue | None = field(
         default=None,
         metadata={
             "name": "ST-MIN",
@@ -200,7 +200,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_ar: None | TimeValue = field(
+    timeout_ar: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-AR",
@@ -208,7 +208,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_as: None | TimeValue = field(
+    timeout_as: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-AS",
@@ -216,7 +216,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_address_ref: None | CanTpNode.TpAddressRef = field(
+    tp_address_ref: CanTpNode.TpAddressRef | None = field(
         default=None,
         metadata={
             "name": "TP-ADDRESS-REF",
@@ -224,7 +224,7 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -232,14 +232,14 @@ class CanTpNode:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -247,7 +247,7 @@ class CanTpNode:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

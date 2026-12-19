@@ -67,7 +67,7 @@ class TicketInfo:
             "type": "Attribute",
         }
     )
-    iatanumber: None | str = field(
+    iatanumber: str | None = field(
         default=None,
         metadata={
             "name": "IATANumber",
@@ -75,14 +75,14 @@ class TicketInfo:
             "max_length": 8,
         },
     )
-    ticket_issue_date: None | XmlDateTime = field(
+    ticket_issue_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "TicketIssueDate",
             "type": "Attribute",
         },
     )
-    ticketing_agent_sign_on: None | str = field(
+    ticketing_agent_sign_on: str | None = field(
         default=None,
         metadata={
             "name": "TicketingAgentSignOn",
@@ -90,7 +90,7 @@ class TicketInfo:
             "max_length": 9,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
@@ -104,7 +104,7 @@ class TicketInfo:
             "type": "Attribute",
         }
     )
-    bulk_ticket: None | bool = field(
+    bulk_ticket: bool | None = field(
         default=None,
         metadata={
             "name": "BulkTicket",
@@ -117,7 +117,7 @@ class TicketInfo:
             "type": "Attribute",
         }
     )
-    air_pricing_info_ref: None | str = field(
+    air_pricing_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirPricingInfoRef",

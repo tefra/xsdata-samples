@@ -21,7 +21,7 @@ class DataObjectSubscriptionStructure(AbstractSubscriptionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    subscription_policy: None | NetworkFrameSubscriptionPolicyStructure = (
+    subscription_policy: NetworkFrameSubscriptionPolicyStructure | None = (
         field(
             default=None,
             metadata={
@@ -31,7 +31,7 @@ class DataObjectSubscriptionStructure(AbstractSubscriptionStructure):
             },
         )
     )
-    extensions: None | Extensions1 = field(
+    extensions: Extensions1 | None = field(
         default=None,
         metadata={
             "name": "Extensions",

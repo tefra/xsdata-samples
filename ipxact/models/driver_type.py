@@ -27,7 +27,7 @@ class DriverType:
     class Meta:
         name = "driverType"
 
-    range: None | Range = field(
+    range: Range | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -42,7 +42,7 @@ class DriverType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    default_value: None | DefaultValue = field(
+    default_value: DefaultValue | None = field(
         default=None,
         metadata={
             "name": "defaultValue",
@@ -50,7 +50,7 @@ class DriverType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    clock_driver: None | ClockDriver = field(
+    clock_driver: ClockDriver | None = field(
         default=None,
         metadata={
             "name": "clockDriver",
@@ -58,7 +58,7 @@ class DriverType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    single_shot_driver: None | SingleShotDriver = field(
+    single_shot_driver: SingleShotDriver | None = field(
         default=None,
         metadata={
             "name": "singleShotDriver",
@@ -66,7 +66,7 @@ class DriverType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -77,7 +77,7 @@ class DriverType:
     @dataclass(kw_only=True)
     class ViewRef:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

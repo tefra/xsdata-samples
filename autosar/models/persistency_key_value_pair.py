@@ -120,7 +120,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PersistencyKeyValuePair.ShortNameFragments = (
+    short_name_fragments: PersistencyKeyValuePair.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -130,7 +130,7 @@ class PersistencyKeyValuePair:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -138,7 +138,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -146,7 +146,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -154,7 +154,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -162,7 +162,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -170,7 +170,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PersistencyKeyValuePair.Annotations = field(
+    annotations: PersistencyKeyValuePair.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -178,7 +178,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    update_strategy: None | PersistencyElementLevelUpdateStrategyEnum = field(
+    update_strategy: PersistencyElementLevelUpdateStrategyEnum | None = field(
         default=None,
         metadata={
             "name": "UPDATE-STRATEGY",
@@ -186,7 +186,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    init_value: None | PersistencyKeyValuePair.InitValue = field(
+    init_value: PersistencyKeyValuePair.InitValue | None = field(
         default=None,
         metadata={
             "name": "INIT-VALUE",
@@ -194,7 +194,7 @@ class PersistencyKeyValuePair:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value_data_type_ref: None | PersistencyKeyValuePair.ValueDataTypeRef = (
+    value_data_type_ref: PersistencyKeyValuePair.ValueDataTypeRef | None = (
         field(
             default=None,
             metadata={
@@ -204,14 +204,14 @@ class PersistencyKeyValuePair:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -219,7 +219,7 @@ class PersistencyKeyValuePair:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -252,7 +252,7 @@ class PersistencyKeyValuePair:
     @dataclass(kw_only=True)
     class InitValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -262,7 +262,7 @@ class PersistencyKeyValuePair:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -272,7 +272,7 @@ class PersistencyKeyValuePair:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -281,7 +281,7 @@ class PersistencyKeyValuePair:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -290,7 +290,7 @@ class PersistencyKeyValuePair:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -299,7 +299,7 @@ class PersistencyKeyValuePair:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -308,7 +308,7 @@ class PersistencyKeyValuePair:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -318,7 +318,7 @@ class PersistencyKeyValuePair:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -327,7 +327,7 @@ class PersistencyKeyValuePair:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -337,7 +337,7 @@ class PersistencyKeyValuePair:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -345,7 +345,7 @@ class PersistencyKeyValuePair:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -355,7 +355,7 @@ class PersistencyKeyValuePair:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",

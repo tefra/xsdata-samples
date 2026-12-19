@@ -69,7 +69,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    pictogram_code: None | str = field(
+    pictogram_code: str | None = field(
         default=None,
         metadata={
             "name": "pictogramCode",
@@ -78,7 +78,7 @@ class VmsPictogram:
             "max_length": 1024,
         },
     )
-    pictogram_url: None | str = field(
+    pictogram_url: str | None = field(
         default=None,
         metadata={
             "name": "pictogramUrl",
@@ -86,7 +86,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    additional_pictogram_description: None | MultilingualString = field(
+    additional_pictogram_description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "additionalPictogramDescription",
@@ -94,7 +94,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    pictogram_flashing: None | bool = field(
+    pictogram_flashing: bool | None = field(
         default=None,
         metadata={
             "name": "pictogramFlashing",
@@ -102,7 +102,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    pictogram_in_inverse_colour: None | bool = field(
+    pictogram_in_inverse_colour: bool | None = field(
         default=None,
         metadata={
             "name": "pictogramInInverseColour",
@@ -117,7 +117,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    vienna_convention_compliant: None | bool = field(
+    vienna_convention_compliant: bool | None = field(
         default=None,
         metadata={
             "name": "viennaConventionCompliant",
@@ -125,7 +125,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    distance_attribute: None | int = field(
+    distance_attribute: int | None = field(
         default=None,
         metadata={
             "name": "distanceAttribute",
@@ -133,7 +133,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    height_attribute: None | float = field(
+    height_attribute: float | None = field(
         default=None,
         metadata={
             "name": "heightAttribute",
@@ -141,7 +141,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    length_attribute: None | float = field(
+    length_attribute: float | None = field(
         default=None,
         metadata={
             "name": "lengthAttribute",
@@ -149,7 +149,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    speed_attribute: None | float = field(
+    speed_attribute: float | None = field(
         default=None,
         metadata={
             "name": "speedAttribute",
@@ -157,7 +157,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    weight_attribute: None | float = field(
+    weight_attribute: float | None = field(
         default=None,
         metadata={
             "name": "weightAttribute",
@@ -165,7 +165,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    weight_per_axle_attribute: None | float = field(
+    weight_per_axle_attribute: float | None = field(
         default=None,
         metadata={
             "name": "weightPerAxleAttribute",
@@ -173,7 +173,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    width_attribute: None | float = field(
+    width_attribute: float | None = field(
         default=None,
         metadata={
             "name": "widthAttribute",
@@ -181,7 +181,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vms_supplementary_panel: None | VmsSupplementaryPanel = field(
+    vms_supplementary_panel: VmsSupplementaryPanel | None = field(
         default=None,
         metadata={
             "name": "vmsSupplementaryPanel",
@@ -189,7 +189,7 @@ class VmsPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vms_pictogram_extension: None | ExtensionType = field(
+    vms_pictogram_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vmsPictogramExtension",

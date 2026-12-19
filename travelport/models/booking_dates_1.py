@@ -15,7 +15,7 @@ class BookingDates1:
         name = "BookingDates"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    check_in_date: None | str = field(
+    check_in_date: str | None = field(
         default=None,
         metadata={
             "name": "CheckInDate",
@@ -23,7 +23,7 @@ class BookingDates1:
             "pattern": r"[^:Z].*",
         },
     )
-    check_out_date: None | str = field(
+    check_out_date: str | None = field(
         default=None,
         metadata={
             "name": "CheckOutDate",

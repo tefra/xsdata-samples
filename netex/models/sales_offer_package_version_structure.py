@@ -35,7 +35,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
     class Meta:
         name = "SalesOfferPackage_VersionStructure"
 
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -43,7 +43,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_sales_offer_package_ref: None | TypeOfSalesOfferPackageRef = field(
+    type_of_sales_offer_package_ref: TypeOfSalesOfferPackageRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfSalesOfferPackageRef",
@@ -51,7 +51,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    condition_summary: None | ConditionSummary = field(
+    condition_summary: ConditionSummary | None = field(
         default=None,
         metadata={
             "name": "ConditionSummary",
@@ -60,7 +60,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
         },
     )
     validity_parameter_assignments: (
-        None | GenericParameterAssignmentsRelStructure
+        GenericParameterAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -69,7 +69,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distribution_assignments: None | DistributionAssignmentsRelStructure = (
+    distribution_assignments: DistributionAssignmentsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -79,7 +79,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
             },
         )
     )
-    rounding_ref: None | RoundingRef = field(
+    rounding_ref: RoundingRef | None = field(
         default=None,
         metadata={
             "name": "RoundingRef",
@@ -87,7 +87,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | SalesOfferPackagePricesRelStructure = field(
+    prices: SalesOfferPackagePricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -95,7 +95,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
         },
     )
     sales_offer_package_elements: (
-        None | SalesOfferPackageElementsRelStructure
+        SalesOfferPackageElementsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -105,9 +105,9 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
         },
     )
     group_of_sales_offer_packages_ref_or_groups_of_sale_offer_packages: (
-        None
-        | GroupOfSalesOfferPackagesRef
+        GroupOfSalesOfferPackagesRef
         | GroupOfSalesOfferPackageRefsRelStructure
+        | None
     ) = field(
         default=None,
         metadata={
@@ -127,7 +127,7 @@ class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
         },
     )
     sales_offer_package_substitutions: (
-        None | SalesOfferPackageSubstitutionsRelStructure
+        SalesOfferPackageSubstitutionsRelStructure | None
     ) = field(
         default=None,
         metadata={

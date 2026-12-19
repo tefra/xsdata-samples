@@ -23,7 +23,7 @@ class RailRefundQuotePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        rail_refund_quote_rsp: None | RailRefundQuoteRsp = field(
+        rail_refund_quote_rsp: RailRefundQuoteRsp | None = field(
             default=None,
             metadata={
                 "name": "RailRefundQuoteRsp",
@@ -31,7 +31,7 @@ class RailRefundQuotePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/rail_v52_0",
             },
         )
-        fault: None | RailRefundQuotePortTypeServiceOutput.Body.Fault = field(
+        fault: RailRefundQuotePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class RailRefundQuotePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class RailRefundQuotePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | RailRefundQuotePortTypeServiceOutput.Body.Fault.Detail
+                RailRefundQuotePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class RailRefundQuotePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

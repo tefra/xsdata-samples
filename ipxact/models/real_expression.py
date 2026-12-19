@@ -23,13 +23,13 @@ class RealExpression(ComplexBaseExpression):
     class Meta:
         name = "realExpression"
 
-    minimum: None | float = field(
+    minimum: float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    maximum: None | float = field(
+    maximum: float | None = field(
         default=None,
         metadata={
             "type": "Attribute",

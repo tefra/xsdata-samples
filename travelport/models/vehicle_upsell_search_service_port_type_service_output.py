@@ -26,7 +26,7 @@ class VehicleUpsellSearchServicePortTypeServiceOutput:
     @dataclass(kw_only=True)
     class Body:
         vehicle_upsell_search_availability_rsp: (
-            None | VehicleUpsellSearchAvailabilityRsp
+            VehicleUpsellSearchAvailabilityRsp | None
         ) = field(
             default=None,
             metadata={
@@ -36,7 +36,7 @@ class VehicleUpsellSearchServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | VehicleUpsellSearchServicePortTypeServiceOutput.Body.Fault
+            VehicleUpsellSearchServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class VehicleUpsellSearchServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class VehicleUpsellSearchServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | VehicleUpsellSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                VehicleUpsellSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class VehicleUpsellSearchServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

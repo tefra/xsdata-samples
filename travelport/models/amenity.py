@@ -27,7 +27,7 @@ class Amenity:
             "max_inclusive": 999,
         }
     )
-    amenity_type: None | str = field(
+    amenity_type: str | None = field(
         default=None,
         metadata={
             "name": "AmenityType",

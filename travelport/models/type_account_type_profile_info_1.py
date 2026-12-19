@@ -21,7 +21,7 @@ class TypeAccountTypeProfileInfo1(TypeProfileInfo1):
     class Meta:
         name = "typeAccountTypeProfileInfo"
 
-    mid_office_id: None | str = field(
+    mid_office_id: str | None = field(
         default=None,
         metadata={
             "name": "MidOfficeID",

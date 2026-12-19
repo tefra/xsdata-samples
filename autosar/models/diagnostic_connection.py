@@ -100,7 +100,7 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DiagnosticConnection.ShortNameFragments = (
+    short_name_fragments: DiagnosticConnection.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -110,7 +110,7 @@ class DiagnosticConnection:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -118,7 +118,7 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -126,7 +126,7 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -134,7 +134,7 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -142,7 +142,7 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -150,7 +150,7 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticConnection.Annotations = field(
+    annotations: DiagnosticConnection.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -158,7 +158,7 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -167,7 +167,7 @@ class DiagnosticConnection:
         },
     )
     functional_request_refs: (
-        None | DiagnosticConnection.FunctionalRequestRefs
+        DiagnosticConnection.FunctionalRequestRefs | None
     ) = field(
         default=None,
         metadata={
@@ -177,7 +177,7 @@ class DiagnosticConnection:
         },
     )
     periodic_response_uudt_refs: (
-        None | DiagnosticConnection.PeriodicResponseUudtRefs
+        DiagnosticConnection.PeriodicResponseUudtRefs | None
     ) = field(
         default=None,
         metadata={
@@ -186,7 +186,7 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_request_ref: None | DiagnosticConnection.PhysicalRequestRef = (
+    physical_request_ref: DiagnosticConnection.PhysicalRequestRef | None = (
         field(
             default=None,
             metadata={
@@ -196,7 +196,7 @@ class DiagnosticConnection:
             },
         )
     )
-    response_on_event_ref: None | DiagnosticConnection.ResponseOnEventRef = (
+    response_on_event_ref: DiagnosticConnection.ResponseOnEventRef | None = (
         field(
             default=None,
             metadata={
@@ -206,7 +206,7 @@ class DiagnosticConnection:
             },
         )
     )
-    response_ref: None | DiagnosticConnection.ResponseRef = field(
+    response_ref: DiagnosticConnection.ResponseRef | None = field(
         default=None,
         metadata={
             "name": "RESPONSE-REF",
@@ -214,14 +214,14 @@ class DiagnosticConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -229,7 +229,7 @@ class DiagnosticConnection:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

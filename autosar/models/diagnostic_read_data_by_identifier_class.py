@@ -106,7 +106,7 @@ class DiagnosticReadDataByIdentifierClass:
         }
     )
     short_name_fragments: (
-        None | DiagnosticReadDataByIdentifierClass.ShortNameFragments
+        DiagnosticReadDataByIdentifierClass.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -115,7 +115,7 @@ class DiagnosticReadDataByIdentifierClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -123,7 +123,7 @@ class DiagnosticReadDataByIdentifierClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -131,7 +131,7 @@ class DiagnosticReadDataByIdentifierClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -139,7 +139,7 @@ class DiagnosticReadDataByIdentifierClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -147,7 +147,7 @@ class DiagnosticReadDataByIdentifierClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -155,7 +155,7 @@ class DiagnosticReadDataByIdentifierClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticReadDataByIdentifierClass.Annotations = (
+    annotations: DiagnosticReadDataByIdentifierClass.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -165,7 +165,7 @@ class DiagnosticReadDataByIdentifierClass:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -174,7 +174,7 @@ class DiagnosticReadDataByIdentifierClass:
         },
     )
     access_permission_ref: (
-        None | DiagnosticReadDataByIdentifierClass.AccessPermissionRef
+        DiagnosticReadDataByIdentifierClass.AccessPermissionRef | None
     ) = field(
         default=None,
         metadata={
@@ -184,7 +184,7 @@ class DiagnosticReadDataByIdentifierClass:
         },
     )
     access_permission_validity: (
-        None | DiagnosticAccessPermissionValidityEnum
+        DiagnosticAccessPermissionValidityEnum | None
     ) = field(
         default=None,
         metadata={
@@ -193,7 +193,7 @@ class DiagnosticReadDataByIdentifierClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_did_to_read: None | PositiveInteger = field(
+    max_did_to_read: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-DID-TO-READ",
@@ -201,14 +201,14 @@ class DiagnosticReadDataByIdentifierClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -216,7 +216,7 @@ class DiagnosticReadDataByIdentifierClass:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

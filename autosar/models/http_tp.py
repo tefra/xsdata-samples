@@ -35,7 +35,7 @@ class HttpTp:
     class Meta:
         name = "HTTP-TP"
 
-    content_type: None | String = field(
+    content_type: String | None = field(
         default=None,
         metadata={
             "name": "CONTENT-TYPE",
@@ -43,7 +43,7 @@ class HttpTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_version: None | String = field(
+    protocol_version: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-VERSION",
@@ -51,7 +51,7 @@ class HttpTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    request_method: None | RequestMethodEnum = field(
+    request_method: RequestMethodEnum | None = field(
         default=None,
         metadata={
             "name": "REQUEST-METHOD",
@@ -59,7 +59,7 @@ class HttpTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_tp_config: None | TcpTp = field(
+    tcp_tp_config: TcpTp | None = field(
         default=None,
         metadata={
             "name": "TCP-TP-CONFIG",
@@ -67,7 +67,7 @@ class HttpTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uri: None | UriString = field(
+    uri: UriString | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -75,14 +75,14 @@ class HttpTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

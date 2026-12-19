@@ -74,14 +74,14 @@ class VehicleUpsellOffer:
             "type": "Attribute",
         }
     )
-    door_count: None | TypeDoorCount = field(
+    door_count: TypeDoorCount | None = field(
         default=None,
         metadata={
             "name": "DoorCount",
             "type": "Attribute",
         },
     )
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",
@@ -89,14 +89,14 @@ class VehicleUpsellOffer:
             "max_length": 10,
         },
     )
-    rate_category: None | TypeRateCategory = field(
+    rate_category: TypeRateCategory | None = field(
         default=None,
         metadata={
             "name": "RateCategory",
             "type": "Attribute",
         },
     )
-    discount_number: None | str = field(
+    discount_number: str | None = field(
         default=None,
         metadata={
             "name": "DiscountNumber",
@@ -104,28 +104,28 @@ class VehicleUpsellOffer:
             "max_length": 25,
         },
     )
-    fuel_type: None | TypeFuel = field(
+    fuel_type: TypeFuel | None = field(
         default=None,
         metadata={
             "name": "FuelType",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

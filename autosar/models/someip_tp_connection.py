@@ -41,7 +41,7 @@ class SomeipTpConnection:
     class Meta:
         name = "SOMEIP-TP-CONNECTION"
 
-    separation_time: None | TimeValue = field(
+    separation_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SEPARATION-TIME",
@@ -49,7 +49,7 @@ class SomeipTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_channel_ref: None | SomeipTpConnection.TpChannelRef = field(
+    tp_channel_ref: SomeipTpConnection.TpChannelRef | None = field(
         default=None,
         metadata={
             "name": "TP-CHANNEL-REF",
@@ -57,7 +57,7 @@ class SomeipTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_sdu_ref: None | SomeipTpConnection.TpSduRef = field(
+    tp_sdu_ref: SomeipTpConnection.TpSduRef | None = field(
         default=None,
         metadata={
             "name": "TP-SDU-REF",
@@ -65,7 +65,7 @@ class SomeipTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transport_pdu_ref: None | SomeipTpConnection.TransportPduRef = field(
+    transport_pdu_ref: SomeipTpConnection.TransportPduRef | None = field(
         default=None,
         metadata={
             "name": "TRANSPORT-PDU-REF",
@@ -73,14 +73,14 @@ class SomeipTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

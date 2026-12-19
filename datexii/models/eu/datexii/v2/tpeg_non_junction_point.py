@@ -40,7 +40,7 @@ class TpegNonJunctionPoint(TpegPoint):
             "min_occurs": 1,
         },
     )
-    tpeg_non_junction_point_extension: None | ExtensionType = field(
+    tpeg_non_junction_point_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegNonJunctionPointExtension",

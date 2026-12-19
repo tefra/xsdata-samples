@@ -30,7 +30,7 @@ class OtherClockDriver(ClockDriverType):
             "type": "Attribute",
         }
     )
-    clock_source: None | str = field(
+    clock_source: str | None = field(
         default=None,
         metadata={
             "name": "clockSource",

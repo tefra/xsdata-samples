@@ -42,7 +42,7 @@ class GroupSelector:
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -53,7 +53,7 @@ class GroupSelector:
     @dataclass(kw_only=True)
     class Name:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

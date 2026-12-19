@@ -16,7 +16,7 @@ class GeneratorRef:
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
     value: str = field()
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

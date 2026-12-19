@@ -35,7 +35,7 @@ class CoctMt150007UvPerson:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -59,7 +59,7 @@ class CoctMt150007UvPerson:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -99,7 +99,7 @@ class CoctMt150007UvContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -122,7 +122,7 @@ class CoctMt150007UvContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -143,7 +143,7 @@ class CoctMt150007UvContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    contact_person: None | CoctMt150007UvPerson = field(
+    contact_person: CoctMt150007UvPerson | None = field(
         default=None,
         metadata={
             "name": "contactPerson",
@@ -152,7 +152,7 @@ class CoctMt150007UvContactParty:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -180,7 +180,7 @@ class CoctMt150007UvOrganization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -203,7 +203,7 @@ class CoctMt150007UvOrganization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -217,7 +217,7 @@ class CoctMt150007UvOrganization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    contact_party: list[None | CoctMt150007UvContactParty] = field(
+    contact_party: list[CoctMt150007UvContactParty | None] = field(
         default_factory=list,
         metadata={
             "name": "contactParty",
@@ -227,7 +227,7 @@ class CoctMt150007UvOrganization:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

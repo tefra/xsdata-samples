@@ -47,7 +47,7 @@ class PageType:
             "min_occurs": 1,
         },
     )
-    portal: None | PortalType = field(
+    portal: PortalType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -60,7 +60,7 @@ class PageType:
             "namespace": "urn:vpro:pages:2013",
         }
     )
-    sub_title: None | str = field(
+    sub_title: str | None = field(
         default=None,
         metadata={
             "name": "subTitle",
@@ -82,14 +82,14 @@ class PageType:
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    summary: None | str = field(
+    summary: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    paragraphs: None | PageType.Paragraphs = field(
+    paragraphs: PageType.Paragraphs | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -132,7 +132,7 @@ class PageType:
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    images: None | PageType.Images = field(
+    images: PageType.Images | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -157,56 +157,56 @@ class PageType:
             "type": "Attribute",
         }
     )
-    creation_date: None | XmlDateTime = field(
+    creation_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "creationDate",
             "type": "Attribute",
         },
     )
-    last_modified: None | XmlDateTime = field(
+    last_modified: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "lastModified",
             "type": "Attribute",
         },
     )
-    last_published: None | XmlDateTime = field(
+    last_published: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "lastPublished",
             "type": "Attribute",
         },
     )
-    publish_start: None | XmlDateTime = field(
+    publish_start: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStart",
             "type": "Attribute",
         },
     )
-    publish_stop: None | XmlDateTime = field(
+    publish_stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStop",
             "type": "Attribute",
         },
     )
-    ref_count: None | int = field(
+    ref_count: int | None = field(
         default=None,
         metadata={
             "name": "refCount",
             "type": "Attribute",
         },
     )
-    sort_date: None | XmlDateTime = field(
+    sort_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "sortDate",
             "type": "Attribute",
         },
     )
-    workflow: None | PageWorkflow = field(
+    workflow: PageWorkflow | None = field(
         default=None,
         metadata={
             "type": "Attribute",

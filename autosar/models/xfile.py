@@ -52,7 +52,7 @@ class Xfile:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | Xfile.ShortNameFragments = field(
+    short_name_fragments: Xfile.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -60,7 +60,7 @@ class Xfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name_1: None | SingleLanguageLongName = field(
+    long_name_1: SingleLanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME-1",
@@ -68,7 +68,7 @@ class Xfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    url: None | Url = field(
+    url: Url | None = field(
         default=None,
         metadata={
             "name": "URL",
@@ -76,7 +76,7 @@ class Xfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tool: None | String = field(
+    tool: String | None = field(
         default=None,
         metadata={
             "name": "TOOL",
@@ -84,7 +84,7 @@ class Xfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tool_version: None | String = field(
+    tool_version: String | None = field(
         default=None,
         metadata={
             "name": "TOOL-VERSION",
@@ -92,14 +92,14 @@ class Xfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

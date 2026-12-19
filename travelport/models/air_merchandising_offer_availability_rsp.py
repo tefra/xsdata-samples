@@ -36,7 +36,7 @@ class AirMerchandisingOfferAvailabilityRsp(BaseRsp1):
             "type": "Element",
         }
     )
-    remark: None | Remark1 = field(
+    remark: Remark1 | None = field(
         default=None,
         metadata={
             "name": "Remark",
@@ -44,14 +44,14 @@ class AirMerchandisingOfferAvailabilityRsp(BaseRsp1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
             "type": "Element",
         },
     )
-    embargo_list: None | EmbargoList = field(
+    embargo_list: EmbargoList | None = field(
         default=None,
         metadata={
             "name": "EmbargoList",

@@ -37,7 +37,7 @@ class PortGroupInSystemInstanceRef:
         name = "PORT-GROUP-IN-SYSTEM-INSTANCE-REF"
 
     context_composition_ref: (
-        None | PortGroupInSystemInstanceRef.ContextCompositionRef
+        PortGroupInSystemInstanceRef.ContextCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -56,7 +56,7 @@ class PortGroupInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_ref: None | PortGroupInSystemInstanceRef.TargetRef = field(
+    target_ref: PortGroupInSystemInstanceRef.TargetRef | None = field(
         default=None,
         metadata={
             "name": "TARGET-REF",
@@ -64,14 +64,14 @@ class PortGroupInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

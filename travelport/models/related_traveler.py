@@ -41,28 +41,28 @@ class RelatedTraveler:
             "max_occurs": 999,
         },
     )
-    person_name: None | PersonName = field(
+    person_name: PersonName | None = field(
         default=None,
         metadata={
             "name": "PersonName",
             "type": "Element",
         },
     )
-    credits_used: None | RelatedTraveler.CreditsUsed = field(
+    credits_used: RelatedTraveler.CreditsUsed | None = field(
         default=None,
         metadata={
             "name": "CreditsUsed",
             "type": "Element",
         },
     )
-    status_code: None | str = field(
+    status_code: str | None = field(
         default=None,
         metadata={
             "name": "StatusCode",
             "type": "Attribute",
         },
     )
-    relation: None | str = field(
+    relation: str | None = field(
         default=None,
         metadata={
             "name": "Relation",
@@ -72,14 +72,14 @@ class RelatedTraveler:
 
     @dataclass(kw_only=True)
     class CreditsUsed:
-        used_credit: None | Decimal = field(
+        used_credit: Decimal | None = field(
             default=None,
             metadata={
                 "name": "UsedCredit",
                 "type": "Attribute",
             },
         )
-        currency_code: None | str = field(
+        currency_code: str | None = field(
             default=None,
             metadata={
                 "name": "CurrencyCode",

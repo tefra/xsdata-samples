@@ -47,7 +47,7 @@ class TypeProfileParentWithData1:
     class Meta:
         name = "typeProfileParentWithData"
 
-    base_info: None | BaseInfo1 = field(
+    base_info: BaseInfo1 | None = field(
         default=None,
         metadata={
             "name": "BaseInfo",
@@ -55,7 +55,7 @@ class TypeProfileParentWithData1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    profile_parent: None | ProfileParent1 = field(
+    profile_parent: ProfileParent1 | None = field(
         default=None,
         metadata={
             "name": "ProfileParent",
@@ -63,7 +63,7 @@ class TypeProfileParentWithData1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    profile_data: None | ProfileData1 = field(
+    profile_data: ProfileData1 | None = field(
         default=None,
         metadata={
             "name": "ProfileData",

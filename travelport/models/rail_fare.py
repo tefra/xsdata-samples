@@ -116,7 +116,7 @@ class RailFare:
             "max_occurs": 999,
         },
     )
-    host_token: None | HostToken1 = field(
+    host_token: HostToken1 | None = field(
         default=None,
         metadata={
             "name": "HostToken",
@@ -146,7 +146,7 @@ class RailFare:
             "type": "Attribute",
         }
     )
-    fare_basis: None | str = field(
+    fare_basis: str | None = field(
         default=None,
         metadata={
             "name": "FareBasis",
@@ -161,7 +161,7 @@ class RailFare:
             "max_length": 128,
         }
     )
-    passenger_type_code: None | str = field(
+    passenger_type_code: str | None = field(
         default=None,
         metadata={
             "name": "PassengerTypeCode",
@@ -170,7 +170,7 @@ class RailFare:
             "max_length": 5,
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -179,7 +179,7 @@ class RailFare:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -194,28 +194,28 @@ class RailFare:
             "type": "Attribute",
         }
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    route_description: None | str = field(
+    route_description: str | None = field(
         default=None,
         metadata={
             "name": "RouteDescription",
             "type": "Attribute",
         },
     )
-    ticket_type_code: None | str = field(
+    ticket_type_code: str | None = field(
         default=None,
         metadata={
             "name": "TicketTypeCode",
             "type": "Attribute",
         },
     )
-    fare_reference: None | str = field(
+    fare_reference: str | None = field(
         default=None,
         metadata={
             "name": "FareReference",
@@ -231,35 +231,35 @@ class RailFare:
             "type": "Attribute",
         },
     )
-    origin_station_name: None | str = field(
+    origin_station_name: str | None = field(
         default=None,
         metadata={
             "name": "OriginStationName",
             "type": "Attribute",
         },
     )
-    destination_station_name: None | str = field(
+    destination_station_name: str | None = field(
         default=None,
         metadata={
             "name": "DestinationStationName",
             "type": "Attribute",
         },
     )
-    reservation_required: None | bool = field(
+    reservation_required: bool | None = field(
         default=None,
         metadata={
             "name": "ReservationRequired",
             "type": "Attribute",
         },
     )
-    journey_direction: None | TypeJourneyDirection = field(
+    journey_direction: TypeJourneyDirection | None = field(
         default=None,
         metadata={
             "name": "JourneyDirection",
             "type": "Attribute",
         },
     )
-    rail_loc_origin: None | str = field(
+    rail_loc_origin: str | None = field(
         default=None,
         metadata={
             "name": "RailLocOrigin",
@@ -269,7 +269,7 @@ class RailFare:
             "white_space": "collapse",
         },
     )
-    rail_loc_destination: None | str = field(
+    rail_loc_destination: str | None = field(
         default=None,
         metadata={
             "name": "RailLocDestination",
@@ -279,14 +279,14 @@ class RailFare:
             "white_space": "collapse",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

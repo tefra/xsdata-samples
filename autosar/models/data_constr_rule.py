@@ -39,7 +39,7 @@ class DataConstrRule:
     class Meta:
         name = "DATA-CONSTR-RULE"
 
-    constr_level: None | Integer = field(
+    constr_level: Integer | None = field(
         default=None,
         metadata={
             "name": "CONSTR-LEVEL",
@@ -47,7 +47,7 @@ class DataConstrRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    phys_constrs: None | PhysConstrs = field(
+    phys_constrs: PhysConstrs | None = field(
         default=None,
         metadata={
             "name": "PHYS-CONSTRS",
@@ -55,7 +55,7 @@ class DataConstrRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    internal_constrs: None | InternalConstrs = field(
+    internal_constrs: InternalConstrs | None = field(
         default=None,
         metadata={
             "name": "INTERNAL-CONSTRS",
@@ -63,14 +63,14 @@ class DataConstrRule:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

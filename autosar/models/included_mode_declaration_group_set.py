@@ -41,7 +41,7 @@ class IncludedModeDeclarationGroupSet:
         name = "INCLUDED-MODE-DECLARATION-GROUP-SET"
 
     mode_declaration_group_refs: (
-        None | IncludedModeDeclarationGroupSet.ModeDeclarationGroupRefs
+        IncludedModeDeclarationGroupSet.ModeDeclarationGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -50,7 +50,7 @@ class IncludedModeDeclarationGroupSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    prefix: None | Identifier = field(
+    prefix: Identifier | None = field(
         default=None,
         metadata={
             "name": "PREFIX",
@@ -58,14 +58,14 @@ class IncludedModeDeclarationGroupSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

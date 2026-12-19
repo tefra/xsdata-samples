@@ -284,7 +284,7 @@ obj = PublicationDelivery(
                                                                     12345.76,
                                                                 ]
                                                             ),
-                                                            precision=Decimal('12')
+                                                            precision=Decimal(12)
                                                         )
                                                     ),
                                                     transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
@@ -316,7 +316,7 @@ obj = PublicationDelivery(
                                                                     12345.76,
                                                                 ]
                                                             ),
-                                                            precision=Decimal('12')
+                                                            precision=Decimal(12)
                                                         )
                                                     ),
                                                     transport_mode=AllVehicleModesOfTransportEnumeration.BUS,

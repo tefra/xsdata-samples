@@ -48,7 +48,7 @@ class FrameMapping:
     class Meta:
         name = "FRAME-MAPPING"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -56,7 +56,7 @@ class FrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_frame_ref: None | FrameMapping.SourceFrameRef = field(
+    source_frame_ref: FrameMapping.SourceFrameRef | None = field(
         default=None,
         metadata={
             "name": "SOURCE-FRAME-REF",
@@ -64,7 +64,7 @@ class FrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_frame_ref: None | FrameMapping.TargetFrameRef = field(
+    target_frame_ref: FrameMapping.TargetFrameRef | None = field(
         default=None,
         metadata={
             "name": "TARGET-FRAME-REF",
@@ -72,7 +72,7 @@ class FrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -80,14 +80,14 @@ class FrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -34,21 +34,21 @@ class UniversalRecordHistorySearchResult:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    old: None | str = field(
+    old: str | None = field(
         default=None,
         metadata={
             "name": "Old",
             "type": "Element",
         },
     )
-    new: None | str = field(
+    new: str | None = field(
         default=None,
         metadata={
             "name": "New",
             "type": "Element",
         },
     )
-    modified_by: None | str = field(
+    modified_by: str | None = field(
         default=None,
         metadata={
             "name": "ModifiedBy",
@@ -73,14 +73,14 @@ class UniversalRecordHistorySearchResult:
             "type": "Attribute",
         }
     )
-    transaction_id: None | str = field(
+    transaction_id: str | None = field(
         default=None,
         metadata={
             "name": "TransactionId",
             "type": "Attribute",
         },
     )
-    agent_override: None | str = field(
+    agent_override: str | None = field(
         default=None,
         metadata={
             "name": "AgentOverride",

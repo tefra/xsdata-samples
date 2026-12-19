@@ -18,7 +18,7 @@ class RailRefundRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    payment: None | Payment1 = field(
+    payment: Payment1 | None = field(
         default=None,
         metadata={
             "name": "Payment",
@@ -26,7 +26,7 @@ class RailRefundRsp(BaseRsp1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    mco: None | Mco1 = field(
+    mco: Mco1 | None = field(
         default=None,
         metadata={
             "name": "MCO",

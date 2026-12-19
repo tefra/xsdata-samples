@@ -54,7 +54,7 @@ class ProfileParentSearchSummary2:
             "type": "Attribute",
         }
     )
-    provisioning_code: None | str = field(
+    provisioning_code: str | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
@@ -78,7 +78,7 @@ class ProfileParentSearchSummary2:
             "min_inclusive": 0,
         }
     )
-    hierarchy_level_id: None | str = field(
+    hierarchy_level_id: str | None = field(
         default=None,
         metadata={
             "name": "HierarchyLevelID",
@@ -91,7 +91,7 @@ class ProfileParentSearchSummary2:
             "type": "Attribute",
         }
     )
-    immediate_parent_ref: None | str = field(
+    immediate_parent_ref: str | None = field(
         default=None,
         metadata={
             "name": "ImmediateParentRef",

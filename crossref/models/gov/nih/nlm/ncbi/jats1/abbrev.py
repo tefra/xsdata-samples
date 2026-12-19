@@ -228,54 +228,54 @@ class CompoundKwd:
             "type": "Element",
         },
     )
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -301,54 +301,54 @@ class CompoundSubject:
             "type": "Element",
         },
     )
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -367,53 +367,53 @@ class Abbrev:
         name = "abbrev"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    alt: None | str = field(
+    alt: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -421,14 +421,14 @@ class Abbrev:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -444,14 +444,14 @@ class Abbrev:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -491,13 +491,13 @@ class Abstract:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -515,34 +515,34 @@ class Abstract:
             "type": "Element",
         },
     )
-    abstract_type: None | str = field(
+    abstract_type: str | None = field(
         default=None,
         metadata={
             "name": "abstract-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -667,13 +667,13 @@ class Alternatives:
             "namespace": "http://www.w3.org/1998/Math/MathML",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -698,34 +698,34 @@ class Annotation:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -744,7 +744,7 @@ class AuthorComment:
         name = "author-comment"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -756,34 +756,34 @@ class AuthorComment:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -843,13 +843,13 @@ class BlockAlternatives:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -868,7 +868,7 @@ class Caption:
         name = "caption"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -880,40 +880,40 @@ class Caption:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -960,13 +960,13 @@ class CitationAlternatives:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -985,34 +985,34 @@ class ConfSponsor:
         name = "conf-sponsor"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1049,34 +1049,34 @@ class CopyrightHolder:
         name = "copyright-holder"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1127,7 +1127,7 @@ class Def:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1140,21 +1140,21 @@ class Def:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1173,40 +1173,40 @@ class Edition:
         name = "edition"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    designator: None | str = field(
+    designator: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1243,7 +1243,7 @@ class Fn:
         name = "fn"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1255,47 +1255,47 @@ class Fn:
             "type": "Element",
         },
     )
-    custom_type: None | str = field(
+    custom_type: str | None = field(
         default=None,
         metadata={
             "name": "custom-type",
             "type": "Attribute",
         },
     )
-    fn_type: None | FnFnType = field(
+    fn_type: FnFnType | None = field(
         default=None,
         metadata={
             "name": "fn-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    symbol: None | str = field(
+    symbol: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1319,7 +1319,7 @@ class IndexTerm:
             "type": "Element",
         }
     )
-    index_term: None | IndexTerm = field(
+    index_term: IndexTerm | None = field(
         default=None,
         metadata={
             "name": "index-term",
@@ -1339,14 +1339,14 @@ class IndexTerm:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1360,48 +1360,48 @@ class IndexTerm:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1420,47 +1420,47 @@ class Institution:
         name = "institution"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1468,14 +1468,14 @@ class Institution:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1491,14 +1491,14 @@ class Institution:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1549,47 +1549,47 @@ class License:
             "type": "Element",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    license_type: None | str = field(
+    license_type: str | None = field(
         default=None,
         metadata={
             "name": "license-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1597,14 +1597,14 @@ class License:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1620,14 +1620,14 @@ class License:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1652,27 +1652,27 @@ class OpenAccess:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1691,34 +1691,34 @@ class AddrLine:
         name = "addr-line"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1883,34 +1883,34 @@ class AltTitle:
         name = "alt-title"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    alt_title_type: None | str = field(
+    alt_title_type: str | None = field(
         default=None,
         metadata={
             "name": "alt-title-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2143,7 +2143,7 @@ class Array:
             "type": "Element",
         },
     )
-    tbody: None | Tbody = field(
+    tbody: Tbody | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2161,14 +2161,14 @@ class Array:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2180,21 +2180,21 @@ class Array:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2213,20 +2213,20 @@ class ArticleTitle:
         name = "article-title"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2408,27 +2408,27 @@ class Attrib:
         name = "attrib"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2606,34 +2606,34 @@ class AwardId:
         name = "award-id"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    award_id_type: None | str = field(
+    award_id_type: str | None = field(
         default=None,
         metadata={
             "name": "award-id-type",
             "type": "Attribute",
         },
     )
-    award_type: None | str = field(
+    award_type: str | None = field(
         default=None,
         metadata={
             "name": "award-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2646,28 +2646,28 @@ class AwardId:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2675,14 +2675,14 @@ class AwardId:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2698,14 +2698,14 @@ class AwardId:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2838,26 +2838,26 @@ class Bold:
         name = "bold"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    toggle: None | BoldToggle = field(
+    toggle: BoldToggle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3047,27 +3047,27 @@ class DefItem:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3086,13 +3086,13 @@ class FnGroup:
         name = "fn-group"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3104,34 +3104,34 @@ class FnGroup:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3163,13 +3163,13 @@ class InstitutionWrap:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3188,34 +3188,34 @@ class Speaker:
         name = "speaker"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3352,34 +3352,34 @@ class Address:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3398,14 +3398,14 @@ class Aff:
         name = "aff"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3418,21 +3418,21 @@ class Aff:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3593,27 +3593,27 @@ class ChapterTitle:
         name = "chapter-title"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3763,47 +3763,47 @@ class ChemStruct:
         name = "chem-struct"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3811,14 +3811,14 @@ class ChemStruct:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3834,14 +3834,14 @@ class ChemStruct:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4011,39 +4011,39 @@ class Code:
         name = "code"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    code_type: None | str = field(
+    code_type: str | None = field(
         default=None,
         metadata={
             "name": "code-type",
             "type": "Attribute",
         },
     )
-    code_version: None | str = field(
+    code_version: str | None = field(
         default=None,
         metadata={
             "name": "code-version",
             "type": "Attribute",
         },
     )
-    executable: None | CodeExecutable = field(
+    executable: CodeExecutable | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    language_version: None | str = field(
+    language_version: str | None = field(
         default=None,
         metadata={
             "name": "language-version",
@@ -4056,7 +4056,7 @@ class Code:
             "type": "Attribute",
         },
     )
-    platforms: None | str = field(
+    platforms: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4068,21 +4068,21 @@ class Code:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4235,34 +4235,34 @@ class ConfLoc:
         name = "conf-loc"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4327,34 +4327,34 @@ class CopyrightStatement:
         name = "copyright-statement"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4455,34 +4455,34 @@ class DataTitle:
         name = "data-title"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4595,54 +4595,54 @@ class ExtLink:
         name = "ext-link"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    ext_link_type: None | str = field(
+    ext_link_type: str | None = field(
         default=None,
         metadata={
             "name": "ext-link-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4650,14 +4650,14 @@ class ExtLink:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4673,14 +4673,14 @@ class ExtLink:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4769,27 +4769,27 @@ class PublisherName:
         name = "publisher-name"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4832,13 +4832,13 @@ class AffAlternatives:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -4864,13 +4864,13 @@ class Answer:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5139,14 +5139,14 @@ class Answer:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5160,21 +5160,21 @@ class Answer:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5200,13 +5200,13 @@ class ChemStructWrap:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    caption: None | Caption = field(
+    caption: Caption | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5321,14 +5321,14 @@ class ChemStructWrap:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5346,21 +5346,21 @@ class ChemStructWrap:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5379,34 +5379,34 @@ class Comment:
         name = "comment"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5584,13 +5584,13 @@ class DefHead:
         name = "def-head"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5768,34 +5768,34 @@ class DispFormula:
         name = "disp-formula"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -5985,27 +5985,27 @@ class FixedCase:
         name = "fixed-case"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6273,33 +6273,33 @@ class Graphic:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mime_subtype: None | str = field(
+    mime_subtype: str | None = field(
         default=None,
         metadata={
             "name": "mime-subtype",
             "type": "Attribute",
         },
     )
-    mimetype: None | str = field(
+    mimetype: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6317,14 +6317,14 @@ class Graphic:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6337,7 +6337,7 @@ class Graphic:
             "namespace": "http://www.w3.org/1999/xlink",
         }
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6345,14 +6345,14 @@ class Graphic:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6368,14 +6368,14 @@ class Graphic:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6428,13 +6428,13 @@ class Permissions:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6453,27 +6453,27 @@ class PublisherLoc:
         name = "publisher-loc"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6557,13 +6557,13 @@ class AnswerSet:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -6600,34 +6600,34 @@ class AnswerSet:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6646,26 +6646,26 @@ class DefList:
         name = "def-list"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    term_head: None | TermHead = field(
+    term_head: TermHead | None = field(
         default=None,
         metadata={
             "name": "term-head",
             "type": "Element",
         },
     )
-    def_head: None | DefHead = field(
+    def_head: DefHead | None = field(
         default=None,
         metadata={
             "name": "def-head",
@@ -6686,55 +6686,55 @@ class DefList:
             "type": "Element",
         },
     )
-    continued_from: None | str = field(
+    continued_from: str | None = field(
         default=None,
         metadata={
             "name": "continued-from",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    list_content: None | str = field(
+    list_content: str | None = field(
         default=None,
         metadata={
             "name": "list-content",
             "type": "Attribute",
         },
     )
-    list_type: None | str = field(
+    list_type: str | None = field(
         default=None,
         metadata={
             "name": "list-type",
             "type": "Attribute",
         },
     )
-    prefix_word: None | str = field(
+    prefix_word: str | None = field(
         default=None,
         metadata={
             "name": "prefix-word",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6760,13 +6760,13 @@ class DispFormulaGroup:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    caption: None | Caption = field(
+    caption: Caption | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -6839,34 +6839,34 @@ class DispFormulaGroup:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6885,19 +6885,19 @@ class FundingSource:
         name = "funding-source"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6910,35 +6910,35 @@ class FundingSource:
             "tokens": True,
         },
     )
-    source_type: None | str = field(
+    source_type: str | None = field(
         default=None,
         metadata={
             "name": "source-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6946,14 +6946,14 @@ class FundingSource:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -6969,14 +6969,14 @@ class FundingSource:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7117,34 +7117,34 @@ class Gov:
         name = "gov"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7233,34 +7233,34 @@ class InlineFormula:
         name = "inline-formula"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7390,73 +7390,73 @@ class InlineMedia:
         name = "inline-media"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mime_subtype: None | str = field(
+    mime_subtype: str | None = field(
         default=None,
         metadata={
             "name": "mime-subtype",
             "type": "Attribute",
         },
     )
-    mimetype: None | str = field(
+    mimetype: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7469,7 +7469,7 @@ class InlineMedia:
             "namespace": "http://www.w3.org/1999/xlink",
         }
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7477,14 +7477,14 @@ class InlineMedia:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7500,14 +7500,14 @@ class InlineMedia:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7616,60 +7616,60 @@ class InlineSupplementaryMaterial:
         name = "inline-supplementary-material"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mime_subtype: None | str = field(
+    mime_subtype: str | None = field(
         default=None,
         metadata={
             "name": "mime-subtype",
             "type": "Attribute",
         },
     )
-    mimetype: None | str = field(
+    mimetype: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7677,14 +7677,14 @@ class InlineSupplementaryMaterial:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7700,14 +7700,14 @@ class InlineSupplementaryMaterial:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -7816,20 +7816,20 @@ class Bio:
         name = "bio"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    sec_meta: None | SecMeta = field(
+    sec_meta: SecMeta | None = field(
         default=None,
         metadata={
             "name": "sec-meta",
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -8085,20 +8085,20 @@ class Bio:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8111,28 +8111,28 @@ class Bio:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8140,14 +8140,14 @@ class Bio:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title_attribute: None | str = field(
+    title_attribute: str | None = field(
         default=None,
         metadata={
             "name": "title",
@@ -8164,14 +8164,14 @@ class Bio:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8197,20 +8197,20 @@ class BoxedText:
             "type": "Element",
         },
     )
-    sec_meta: None | SecMeta = field(
+    sec_meta: SecMeta | None = field(
         default=None,
         metadata={
             "name": "sec-meta",
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    caption: None | Caption = field(
+    caption: Caption | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -8478,14 +8478,14 @@ class BoxedText:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8503,21 +8503,21 @@ class BoxedText:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8536,13 +8536,13 @@ class Italic:
         name = "italic"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
@@ -8555,7 +8555,7 @@ class Italic:
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8733,53 +8733,53 @@ class Collab:
         name = "collab"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    collab_type: None | str = field(
+    collab_type: str | None = field(
         default=None,
         metadata={
             "name": "collab-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    symbol: None | str = field(
+    symbol: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "namespace": "http://www.w3.org/1999/xlink",
-        },
-    )
-    href: None | str = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "namespace": "http://www.w3.org/1999/xlink",
+        },
+    )
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8787,14 +8787,14 @@ class Collab:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -8810,14 +8810,14 @@ class Collab:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -9038,13 +9038,13 @@ class DispQuote:
         name = "disp-quote"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -9286,34 +9286,34 @@ class DispQuote:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -9332,54 +9332,54 @@ class Kwd:
         name = "kwd"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -9468,26 +9468,26 @@ class Label:
         name = "label"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    alt: None | str = field(
+    alt: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -9592,26 +9592,26 @@ class Monospace:
         name = "monospace"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    toggle: None | MonospaceToggle = field(
+    toggle: MonospaceToggle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -9795,13 +9795,13 @@ class CollabAlternatives:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -9827,13 +9827,13 @@ class Explanation:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -10096,14 +10096,14 @@ class Explanation:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10117,21 +10117,21 @@ class Explanation:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10350,14 +10350,14 @@ class Fig:
             "type": "Element",
         },
     )
-    fig_type: None | str = field(
+    fig_type: str | None = field(
         default=None,
         metadata={
             "name": "fig-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10375,21 +10375,21 @@ class Fig:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10415,13 +10415,13 @@ class List:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -10434,55 +10434,55 @@ class List:
             "type": "Element",
         },
     )
-    continued_from: None | str = field(
+    continued_from: str | None = field(
         default=None,
         metadata={
             "name": "continued-from",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    list_content: None | str = field(
+    list_content: str | None = field(
         default=None,
         metadata={
             "name": "list-content",
             "type": "Attribute",
         },
     )
-    list_type: None | str = field(
+    list_type: str | None = field(
         default=None,
         metadata={
             "name": "list-type",
             "type": "Attribute",
         },
     )
-    prefix_word: None | str = field(
+    prefix_word: str | None = field(
         default=None,
         metadata={
             "name": "prefix-word",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10521,54 +10521,54 @@ class NestedKwd:
             "type": "Element",
         },
     )
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10614,90 +10614,90 @@ class NlmCitation:
             "type": "Element",
         },
     )
-    source: None | Source = field(
+    source: Source | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    patent: None | Patent = field(
+    patent: Patent | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    trans_source: None | TransSource = field(
+    trans_source: TransSource | None = field(
         default=None,
         metadata={
             "name": "trans-source",
             "type": "Element",
         },
     )
-    year: None | Year = field(
+    year: Year | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    month: None | Month = field(
+    month: Month | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    day: None | Day = field(
+    day: Day | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    time_stamp: None | TimeStamp = field(
+    time_stamp: TimeStamp | None = field(
         default=None,
         metadata={
             "name": "time-stamp",
             "type": "Element",
         },
     )
-    season: None | Season = field(
+    season: Season | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    access_date: None | AccessDate = field(
+    access_date: AccessDate | None = field(
         default=None,
         metadata={
             "name": "access-date",
             "type": "Element",
         },
     )
-    volume: None | Volume = field(
+    volume: Volume | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    edition: None | Edition = field(
+    edition: Edition | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    conf_name: None | ConfName = field(
+    conf_name: ConfName | None = field(
         default=None,
         metadata={
             "name": "conf-name",
             "type": "Element",
         },
     )
-    conf_date: None | ConfDate = field(
+    conf_date: ConfDate | None = field(
         default=None,
         metadata={
             "name": "conf-date",
             "type": "Element",
         },
     )
-    conf_loc: None | ConfLoc = field(
+    conf_loc: ConfLoc | None = field(
         default=None,
         metadata={
             "name": "conf-loc",
@@ -10716,14 +10716,14 @@ class NlmCitation:
             "type": "Element",
         },
     )
-    publisher_loc: None | PublisherLoc = field(
+    publisher_loc: PublisherLoc | None = field(
         default=None,
         metadata={
             "name": "publisher-loc",
             "type": "Element",
         },
     )
-    publisher_name: None | PublisherName = field(
+    publisher_name: PublisherName | None = field(
         default=None,
         metadata={
             "name": "publisher-name",
@@ -10742,14 +10742,14 @@ class NlmCitation:
             "type": "Element",
         },
     )
-    page_count: None | PageCount = field(
+    page_count: PageCount | None = field(
         default=None,
         metadata={
             "name": "page-count",
             "type": "Element",
         },
     )
-    series: None | Series = field(
+    series: Series | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -10768,67 +10768,67 @@ class NlmCitation:
             "type": "Element",
         },
     )
-    annotation: None | Annotation = field(
+    annotation: Annotation | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publication_format: None | str = field(
+    publication_format: str | None = field(
         default=None,
         metadata={
             "name": "publication-format",
             "type": "Attribute",
         },
     )
-    publication_type: None | str = field(
+    publication_type: str | None = field(
         default=None,
         metadata={
             "name": "publication-type",
             "type": "Attribute",
         },
     )
-    publisher_type: None | str = field(
+    publisher_type: str | None = field(
         default=None,
         metadata={
             "name": "publisher-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10836,14 +10836,14 @@ class NlmCitation:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10859,14 +10859,14 @@ class NlmCitation:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -10885,7 +10885,7 @@ class Note:
         name = "note"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -10903,34 +10903,34 @@ class Note:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -11071,39 +11071,39 @@ class Contrib:
             "type": "Element",
         },
     )
-    contrib_type: None | str = field(
+    contrib_type: str | None = field(
         default=None,
         metadata={
             "name": "contrib-type",
             "type": "Attribute",
         },
     )
-    corresp: None | ContribCorresp = field(
+    corresp: ContribCorresp | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    deceased: None | ContribDeceased = field(
+    deceased: ContribDeceased | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    equal_contrib: None | ContribEqualContrib = field(
+    equal_contrib: ContribEqualContrib | None = field(
         default=None,
         metadata={
             "name": "equal-contrib",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -11116,28 +11116,28 @@ class Contrib:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role_attribute: None | str = field(
+    role_attribute: str | None = field(
         default=None,
         metadata={
             "name": "role",
@@ -11146,14 +11146,14 @@ class Contrib:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -11169,7 +11169,7 @@ class Contrib:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -11754,68 +11754,68 @@ class ElementCitation:
             "type": "Element",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publication_format: None | str = field(
+    publication_format: str | None = field(
         default=None,
         metadata={
             "name": "publication-format",
             "type": "Attribute",
         },
     )
-    publication_type: None | str = field(
+    publication_type: str | None = field(
         default=None,
         metadata={
             "name": "publication-type",
             "type": "Attribute",
         },
     )
-    publisher_type: None | str = field(
+    publisher_type: str | None = field(
         default=None,
         metadata={
             "name": "publisher-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    use_type: None | str = field(
+    use_type: str | None = field(
         default=None,
         metadata={
             "name": "use-type",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role_attribute: None | str = field(
+    role_attribute: str | None = field(
         default=None,
         metadata={
             "name": "role",
@@ -11824,14 +11824,14 @@ class ElementCitation:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -11847,14 +11847,14 @@ class ElementCitation:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -11982,14 +11982,14 @@ class FigGroup:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12007,21 +12007,21 @@ class FigGroup:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12040,13 +12040,13 @@ class KwdGroup:
         name = "kwd-group"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -12072,54 +12072,54 @@ class KwdGroup:
             "type": "Element",
         },
     )
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    kwd_group_type: None | str = field(
+    kwd_group_type: str | None = field(
         default=None,
         metadata={
             "name": "kwd-group-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12138,68 +12138,68 @@ class MixedCitation:
         name = "mixed-citation"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publication_format: None | str = field(
+    publication_format: str | None = field(
         default=None,
         metadata={
             "name": "publication-format",
             "type": "Attribute",
         },
     )
-    publication_type: None | str = field(
+    publication_type: str | None = field(
         default=None,
         metadata={
             "name": "publication-type",
             "type": "Attribute",
         },
     )
-    publisher_type: None | str = field(
+    publisher_type: str | None = field(
         default=None,
         metadata={
             "name": "publisher-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    use_type: None | str = field(
+    use_type: str | None = field(
         default=None,
         metadata={
             "name": "use-type",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12207,14 +12207,14 @@ class MixedCitation:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12230,14 +12230,14 @@ class MixedCitation:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12614,41 +12614,41 @@ class PersonGroup:
         name = "person-group"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    custom_type: None | str = field(
+    custom_type: str | None = field(
         default=None,
         metadata={
             "name": "custom-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    person_group_type: None | PersonGroupPersonGroupType = field(
+    person_group_type: PersonGroupPersonGroupType | None = field(
         default=None,
         metadata={
             "name": "person-group-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12793,27 +12793,27 @@ class ContribGroup:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -12839,13 +12839,13 @@ class Glossary:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -13081,34 +13081,34 @@ class Glossary:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13217,33 +13217,33 @@ class Media:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mime_subtype: None | str = field(
+    mime_subtype: str | None = field(
         default=None,
         metadata={
             "name": "mime-subtype",
             "type": "Attribute",
         },
     )
-    mimetype: None | str = field(
+    mimetype: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13261,14 +13261,14 @@ class Media:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13281,7 +13281,7 @@ class Media:
             "namespace": "http://www.w3.org/1999/xlink",
         }
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13289,14 +13289,14 @@ class Media:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13312,14 +13312,14 @@ class Media:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13338,7 +13338,7 @@ class Ref:
         name = "ref"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -13378,34 +13378,34 @@ class Ref:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13424,7 +13424,7 @@ class NamedContent:
         name = "named-content"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    alt: None | str = field(
+    alt: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13436,13 +13436,13 @@ class NamedContent:
             "type": "Attribute",
         }
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13455,55 +13455,55 @@ class NamedContent:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13511,14 +13511,14 @@ class NamedContent:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13534,14 +13534,14 @@ class NamedContent:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -13838,13 +13838,13 @@ class Option:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -14113,40 +14113,40 @@ class Option:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    correct: None | OptionCorrect = field(
+    correct: OptionCorrect | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -14165,26 +14165,26 @@ class Overline:
         name = "overline"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    toggle: None | OverlineToggle = field(
+    toggle: OverlineToggle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -14362,34 +14362,34 @@ class P:
         name = "p"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -14707,27 +14707,27 @@ class PartTitle:
         name = "part-title"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -14877,7 +14877,7 @@ class Preformat:
         name = "preformat"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -14895,28 +14895,28 @@ class Preformat:
             "type": "Attribute",
         },
     )
-    preformat_type: None | str = field(
+    preformat_type: str | None = field(
         default=None,
         metadata={
             "name": "preformat-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15061,34 +15061,34 @@ class Rb:
         name = "rb"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15164,20 +15164,20 @@ class Question:
             "type": "Element",
         },
     )
-    sec_meta: None | SecMeta = field(
+    sec_meta: SecMeta | None = field(
         default=None,
         metadata={
             "name": "sec-meta",
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -15452,41 +15452,41 @@ class Question:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    question_response_type: None | QuestionQuestionResponseType = field(
+    question_response_type: QuestionQuestionResponseType | None = field(
         default=None,
         metadata={
             "name": "question-response-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15515,27 +15515,27 @@ class Ruby:
             "type": "Element",
         }
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15572,34 +15572,34 @@ class Speech:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15618,13 +15618,13 @@ class Statement:
         name = "statement"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -15674,34 +15674,34 @@ class Statement:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15732,13 +15732,13 @@ class QuestionWrap:
             "type": "Element",
         }
     )
-    answer: None | Answer = field(
+    answer: Answer | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    answer_set: None | AnswerSet = field(
+    answer_set: AnswerSet | None = field(
         default=None,
         metadata={
             "name": "answer-set",
@@ -15751,40 +15751,40 @@ class QuestionWrap:
             "type": "Element",
         },
     )
-    audience: None | str = field(
+    audience: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15803,53 +15803,53 @@ class RelatedArticle:
         name = "related-article"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    elocation_id: None | str = field(
+    elocation_id: str | None = field(
         default=None,
         metadata={
             "name": "elocation-id",
             "type": "Attribute",
         },
     )
-    ext_link_type: None | str = field(
+    ext_link_type: str | None = field(
         default=None,
         metadata={
             "name": "ext-link-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    issue: None | str = field(
+    issue: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    journal_id: None | str = field(
+    journal_id: str | None = field(
         default=None,
         metadata={
             "name": "journal-id",
             "type": "Attribute",
         },
     )
-    journal_id_type: None | str = field(
+    journal_id_type: str | None = field(
         default=None,
         metadata={
             "name": "journal-id-type",
             "type": "Attribute",
         },
     )
-    page: None | str = field(
+    page: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15861,34 +15861,34 @@ class RelatedArticle:
             "type": "Attribute",
         }
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    vol: None | str = field(
+    vol: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "namespace": "http://www.w3.org/1999/xlink",
-        },
-    )
-    href: None | str = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "namespace": "http://www.w3.org/1999/xlink",
+        },
+    )
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15896,14 +15896,14 @@ class RelatedArticle:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -15919,14 +15919,14 @@ class RelatedArticle:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -16259,124 +16259,124 @@ class RelatedObject:
         name = "related-object"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    document_id: None | str = field(
+    document_id: str | None = field(
         default=None,
         metadata={
             "name": "document-id",
             "type": "Attribute",
         },
     )
-    document_id_type: None | str = field(
+    document_id_type: str | None = field(
         default=None,
         metadata={
             "name": "document-id-type",
             "type": "Attribute",
         },
     )
-    document_type: None | str = field(
+    document_type: str | None = field(
         default=None,
         metadata={
             "name": "document-type",
             "type": "Attribute",
         },
     )
-    ext_link_type: None | str = field(
+    ext_link_type: str | None = field(
         default=None,
         metadata={
             "name": "ext-link-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    link_type: None | str = field(
+    link_type: str | None = field(
         default=None,
         metadata={
             "name": "link-type",
             "type": "Attribute",
         },
     )
-    object_id: None | str = field(
+    object_id: str | None = field(
         default=None,
         metadata={
             "name": "object-id",
             "type": "Attribute",
         },
     )
-    object_id_type: None | str = field(
+    object_id_type: str | None = field(
         default=None,
         metadata={
             "name": "object-id-type",
             "type": "Attribute",
         },
     )
-    object_type: None | str = field(
+    object_type: str | None = field(
         default=None,
         metadata={
             "name": "object-type",
             "type": "Attribute",
         },
     )
-    source_id: None | str = field(
+    source_id: str | None = field(
         default=None,
         metadata={
             "name": "source-id",
             "type": "Attribute",
         },
     )
-    source_id_type: None | str = field(
+    source_id_type: str | None = field(
         default=None,
         metadata={
             "name": "source-id-type",
             "type": "Attribute",
         },
     )
-    source_type: None | str = field(
+    source_type: str | None = field(
         default=None,
         metadata={
             "name": "source-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -16384,14 +16384,14 @@ class RelatedObject:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -16407,14 +16407,14 @@ class RelatedObject:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -16750,13 +16750,13 @@ class QuestionPreamble:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -17005,34 +17005,34 @@ class QuestionPreamble:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -17051,13 +17051,13 @@ class Roman:
         name = "roman"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
@@ -17070,7 +17070,7 @@ class Roman:
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -17255,13 +17255,13 @@ class QuestionWrapGroup:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -17280,7 +17280,7 @@ class QuestionWrapGroup:
             "type": "Element",
         },
     )
-    question_preamble: None | QuestionPreamble = field(
+    question_preamble: QuestionPreamble | None = field(
         default=None,
         metadata={
             "name": "question-preamble",
@@ -17294,40 +17294,40 @@ class QuestionWrapGroup:
             "type": "Element",
         },
     )
-    audience: None | str = field(
+    audience: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -17346,26 +17346,26 @@ class SansSerif:
         name = "sans-serif"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    toggle: None | SansSerifToggle = field(
+    toggle: SansSerifToggle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -17543,26 +17543,26 @@ class Sc:
         name = "sc"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    toggle: None | ScToggle = field(
+    toggle: ScToggle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -17740,26 +17740,26 @@ class Strike:
         name = "strike"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    toggle: None | StrikeToggle = field(
+    toggle: StrikeToggle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -17937,59 +17937,59 @@ class StyledContent:
         name = "styled-content"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    alt: None | str = field(
+    alt: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style_detail: None | str = field(
+    style_detail: str | None = field(
         default=None,
         metadata={
             "name": "style-detail",
             "type": "Attribute",
         },
     )
-    style_type: None | str = field(
+    style_type: str | None = field(
         default=None,
         metadata={
             "name": "style-type",
             "type": "Attribute",
         },
     )
-    toggle: None | StyledContentToggle = field(
+    toggle: StyledContentToggle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -18279,26 +18279,26 @@ class Sub:
         name = "sub"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    arrange: None | SubArrange = field(
+    arrange: SubArrange | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -18476,26 +18476,26 @@ class Sup:
         name = "sup"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    arrange: None | SupArrange = field(
+    arrange: SupArrange | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -18673,34 +18673,34 @@ class StdOrganization:
         name = "std-organization"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -18750,28 +18750,28 @@ class Target:
             "type": "Attribute",
         }
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    target_type: None | str = field(
+    target_type: str | None = field(
         default=None,
         metadata={
             "name": "target-type",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -18860,40 +18860,40 @@ class Version:
         name = "version"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    designator: None | str = field(
+    designator: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -18930,33 +18930,33 @@ class Underline:
         name = "underline"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    toggle: None | UnderlineToggle = field(
+    toggle: UnderlineToggle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    underline_style: None | str = field(
+    underline_style: str | None = field(
         default=None,
         metadata={
             "name": "underline-style",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -19134,20 +19134,20 @@ class CompoundSubjectPart:
         name = "compound-subject-part"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -19260,40 +19260,40 @@ class Price:
         name = "price"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -19366,75 +19366,75 @@ class Role:
         name = "role"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    degree_contribution: None | str = field(
+    degree_contribution: str | None = field(
         default=None,
         metadata={
             "name": "degree-contribution",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -19523,34 +19523,34 @@ class Series:
         name = "series"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -19639,54 +19639,54 @@ class Subject:
         name = "subject"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -19799,27 +19799,27 @@ class TextualForm:
         name = "textual-form"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -19929,26 +19929,26 @@ class Xref:
         name = "xref"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    alt: None | str = field(
+    alt: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    custom_type: None | str = field(
+    custom_type: str | None = field(
         default=None,
         metadata={
             "name": "custom-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ref_type: None | XrefRefType = field(
+    ref_type: XrefRefType | None = field(
         default=None,
         metadata={
             "name": "ref-type",
@@ -19962,21 +19962,21 @@ class Xref:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -20065,20 +20065,20 @@ class CompoundKwdPart:
         name = "compound-kwd-part"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -20203,27 +20203,27 @@ class OnBehalfOf:
         name = "on-behalf-of"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -20332,14 +20332,14 @@ class See:
         name = "see"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -20352,21 +20352,21 @@ class See:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -20572,14 +20572,14 @@ class SeeAlso:
         name = "see-also"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -20592,48 +20592,48 @@ class SeeAlso:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -20839,34 +20839,34 @@ class Source:
         name = "source"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21032,54 +21032,54 @@ class SubjGroup:
             "type": "Element",
         },
     )
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    subj_group_type: None | str = field(
+    subj_group_type: str | None = field(
         default=None,
         metadata={
             "name": "subj-group-type",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21098,34 +21098,34 @@ class Subtitle:
         name = "subtitle"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21307,7 +21307,7 @@ class Term:
         name = "term"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21320,62 +21320,62 @@ class Term:
             "tokens": True,
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    term_status: None | str = field(
+    term_status: str | None = field(
         default=None,
         metadata={
             "name": "term-status",
             "type": "Attribute",
         },
     )
-    term_type: None | str = field(
+    term_type: str | None = field(
         default=None,
         metadata={
             "name": "term-type",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    vocab_term: None | str = field(
+    vocab_term: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term",
             "type": "Attribute",
         },
     )
-    vocab_term_identifier: None | str = field(
+    vocab_term_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-term-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21581,13 +21581,13 @@ class TermHead:
         name = "term-head"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21765,27 +21765,27 @@ class Title:
         name = "title"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -21983,34 +21983,34 @@ class TransSource:
         name = "trans-source"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -22160,34 +22160,34 @@ class TransTitle:
         name = "trans-title"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -22369,61 +22369,61 @@ class VerseLine:
         name = "verse-line"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indent_level: None | str = field(
+    indent_level: str | None = field(
         default=None,
         metadata={
             "name": "indent-level",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style_detail: None | str = field(
+    style_detail: str | None = field(
         default=None,
         metadata={
             "name": "style-detail",
             "type": "Attribute",
         },
     )
-    style_type: None | str = field(
+    style_type: str | None = field(
         default=None,
         metadata={
             "name": "style-type",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -22568,13 +22568,13 @@ class ListItem:
         name = "list-item"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -22600,27 +22600,27 @@ class ListItem:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -22673,19 +22673,19 @@ class SecMeta:
             "type": "Element",
         },
     )
-    permissions: None | Permissions = field(
+    permissions: Permissions | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -22704,34 +22704,34 @@ class Std:
         name = "std"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -22856,34 +22856,34 @@ class Supplement:
         name = "supplement"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    supplement_type: None | str = field(
+    supplement_type: str | None = field(
         default=None,
         metadata={
             "name": "supplement-type",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23024,7 +23024,7 @@ class TableWrapFoot:
         name = "table-wrap-foot"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -23061,13 +23061,13 @@ class TableWrapFoot:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23086,19 +23086,19 @@ class VerseGroup:
         name = "verse-group"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    subtitle: None | Subtitle = field(
+    subtitle: Subtitle | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -23130,54 +23130,54 @@ class VerseGroup:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style_detail: None | str = field(
+    style_detail: str | None = field(
         default=None,
         metadata={
             "name": "style-detail",
             "type": "Attribute",
         },
     )
-    style_type: None | str = field(
+    style_type: str | None = field(
         default=None,
         metadata={
             "name": "style-type",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23196,47 +23196,47 @@ class Product:
         name = "product"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    product_type: None | str = field(
+    product_type: str | None = field(
         default=None,
         metadata={
             "name": "product-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23244,14 +23244,14 @@ class Product:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23267,14 +23267,14 @@ class Product:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23675,31 +23675,31 @@ class Td:
         name = "td"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    abbr: None | str = field(
+    abbr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: None | TdAlign = field(
+    align: TdAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    axis: None | str = field(
+    axis: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23711,7 +23711,7 @@ class Td:
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
@@ -23725,7 +23725,7 @@ class Td:
             "tokens": True,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -23737,25 +23737,25 @@ class Td:
             "type": "Attribute",
         },
     )
-    scope: None | TdScope = field(
+    scope: TdScope | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | TdValign = field(
+    valign: TdValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24033,31 +24033,31 @@ class Th:
         name = "th"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    abbr: None | str = field(
+    abbr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: None | ThAlign = field(
+    align: ThAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    axis: None | str = field(
+    axis: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24069,7 +24069,7 @@ class Th:
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
@@ -24083,7 +24083,7 @@ class Th:
             "tokens": True,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24095,25 +24095,25 @@ class Th:
             "type": "Attribute",
         },
     )
-    scope: None | ThScope = field(
+    scope: ThScope | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | ThValign = field(
+    valign: ThValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24403,50 +24403,50 @@ class Tr:
             "type": "Element",
         },
     )
-    align: None | TrAlign = field(
+    align: TrAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | TrValign = field(
+    valign: TrValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24467,50 +24467,50 @@ class Tbody:
             "type": "Element",
         },
     )
-    align: None | TbodyAlign = field(
+    align: TbodyAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | TbodyValign = field(
+    valign: TbodyValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24531,50 +24531,50 @@ class Tfoot:
             "type": "Element",
         },
     )
-    align: None | TfootAlign = field(
+    align: TfootAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | TfootValign = field(
+    valign: TfootValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24595,50 +24595,50 @@ class Thead:
             "type": "Element",
         },
     )
-    align: None | TheadAlign = field(
+    align: TheadAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | TheadValign = field(
+    valign: TheadValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24670,13 +24670,13 @@ class Table:
             "type": "Element",
         },
     )
-    thead: None | Thead = field(
+    thead: Thead | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    tfoot: None | Tfoot = field(
+    tfoot: Tfoot | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -24694,75 +24694,75 @@ class Table:
             "type": "Element",
         },
     )
-    border: None | str = field(
+    border: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    cellpadding: None | str = field(
+    cellpadding: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    cellspacing: None | str = field(
+    cellspacing: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    frame: None | TableFrame = field(
+    frame: TableFrame | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    rules: None | TableRules = field(
+    rules: TableRules | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    summary: None | str = field(
+    summary: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24968,14 +24968,14 @@ class TableWrap:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -24993,21 +24993,21 @@ class TableWrap:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25226,33 +25226,33 @@ class SupplementaryMaterial:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mime_subtype: None | str = field(
+    mime_subtype: str | None = field(
         default=None,
         metadata={
             "name": "mime-subtype",
             "type": "Attribute",
         },
     )
-    mimetype: None | str = field(
+    mimetype: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25270,28 +25270,28 @@ class SupplementaryMaterial:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25299,14 +25299,14 @@ class SupplementaryMaterial:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25322,14 +25322,14 @@ class SupplementaryMaterial:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25433,14 +25433,14 @@ class TableWrapGroup:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25458,21 +25458,21 @@ class TableWrapGroup:
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25491,27 +25491,27 @@ class LicenseP:
         name = "license-p"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -25840,13 +25840,13 @@ class RefList:
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -26089,34 +26089,34 @@ class RefList:
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -26135,20 +26135,20 @@ class Sec:
         name = "sec"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    sec_meta: None | SecMeta = field(
+    sec_meta: SecMeta | None = field(
         default=None,
         metadata={
             "name": "sec-meta",
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -26404,34 +26404,34 @@ class Sec:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    sec_type: None | str = field(
+    sec_type: str | None = field(
         default=None,
         metadata={
             "name": "sec-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -19,39 +19,39 @@ class TexMath:
         name = "tex-math"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    notation: None | TexMathNotation = field(
+    notation: TexMathNotation | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    version: None | str = field(
+    version: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

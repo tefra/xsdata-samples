@@ -25,7 +25,7 @@ class PassiveReservationServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        passive_create_reservation_rsp: None | PassiveCreateReservationRsp = (
+        passive_create_reservation_rsp: PassiveCreateReservationRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class PassiveReservationServicePortTypeServiceOutput:
             )
         )
         fault: (
-            None | PassiveReservationServicePortTypeServiceOutput.Body.Fault
+            PassiveReservationServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class PassiveReservationServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class PassiveReservationServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | PassiveReservationServicePortTypeServiceOutput.Body.Fault.Detail
+                PassiveReservationServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class PassiveReservationServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -33,7 +33,7 @@ class GdsExitQueueReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/gdsQueue_v52_0"
 
-    queue_pseudo_city_selector: None | QueuePseudoCitySelector = field(
+    queue_pseudo_city_selector: QueuePseudoCitySelector | None = field(
         default=None,
         metadata={
             "name": "QueuePseudoCitySelector",
@@ -46,7 +46,7 @@ class GdsExitQueueReq(BaseReq1):
             "type": "Attribute",
         }
     )
-    queue_session_token: None | str = field(
+    queue_session_token: str | None = field(
         default=None,
         metadata={
             "name": "QueueSessionToken",

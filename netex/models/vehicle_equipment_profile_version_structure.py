@@ -83,7 +83,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "VehicleEquipmentProfile_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -91,7 +91,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -100,8 +100,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
         },
     )
     choice: (
-        None
-        | RetailDeviceRef
+        RetailDeviceRef
         | OnlineServiceRef
         | VehicleRentalServiceRef
         | VehicleSharingServiceRef
@@ -164,6 +163,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
         | VehicleEquipmentRef
         | PassengerEquipmentRef
         | EquipmentRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -487,7 +487,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    units: None | int = field(
+    units: int | None = field(
         default=None,
         metadata={
             "name": "Units",
@@ -495,7 +495,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    manufacturer: None | MultilingualString = field(
+    manufacturer: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Manufacturer",
@@ -503,7 +503,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_equipment_ref: None | TypeOfEquipmentRef = field(
+    type_of_equipment_ref: TypeOfEquipmentRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfEquipmentRef",
@@ -511,7 +511,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    purpose_of_equipment_profile_ref: None | PurposeOfEquipmentProfileRef = (
+    purpose_of_equipment_profile_ref: PurposeOfEquipmentProfileRef | None = (
         field(
             default=None,
             metadata={
@@ -522,7 +522,7 @@ class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
         )
     )
     vehicle_equipment_profile_members: (
-        None | VehicleEquipmentProfileMembersRelStructure
+        VehicleEquipmentProfileMembersRelStructure | None
     ) = field(
         default=None,
         metadata={

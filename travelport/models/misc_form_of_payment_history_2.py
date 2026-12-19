@@ -37,7 +37,7 @@ class MiscFormOfPaymentHistory2:
         name = "MiscFormOfPaymentHistory"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    credit_card_type: None | str = field(
+    credit_card_type: str | None = field(
         default=None,
         metadata={
             "name": "CreditCardType",
@@ -45,7 +45,7 @@ class MiscFormOfPaymentHistory2:
             "length": 2,
         },
     )
-    credit_card_number: None | str = field(
+    credit_card_number: str | None = field(
         default=None,
         metadata={
             "name": "CreditCardNumber",
@@ -54,28 +54,28 @@ class MiscFormOfPaymentHistory2:
             "max_length": 128,
         },
     )
-    exp_date: None | XmlPeriod = field(
+    exp_date: XmlPeriod | None = field(
         default=None,
         metadata={
             "name": "ExpDate",
             "type": "Attribute",
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",
             "type": "Attribute",
         },
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    acceptance_override: None | bool = field(
+    acceptance_override: bool | None = field(
         default=None,
         metadata={
             "name": "AcceptanceOverride",

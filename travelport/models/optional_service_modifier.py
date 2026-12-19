@@ -41,7 +41,7 @@ class OptionalServiceModifier:
             "max_length": 128,
         }
     )
-    secondary_type: None | str = field(
+    secondary_type: str | None = field(
         default=None,
         metadata={
             "name": "SecondaryType",

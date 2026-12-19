@@ -29,7 +29,7 @@ class BookingTravelerInformation3:
             "type": "Element",
         }
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

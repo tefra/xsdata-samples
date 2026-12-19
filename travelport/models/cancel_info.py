@@ -66,7 +66,7 @@ class CancelInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    cancellation_policy: None | str = field(
+    cancellation_policy: str | None = field(
         default=None,
         metadata={
             "name": "CancellationPolicy",
@@ -81,84 +81,84 @@ class CancelInfo:
             "max_occurs": 99,
         },
     )
-    non_refundable_stay_indicator: None | TypeTrinary = field(
+    non_refundable_stay_indicator: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "NonRefundableStayIndicator",
             "type": "Attribute",
         },
     )
-    cancel_deadline: None | XmlDateTime = field(
+    cancel_deadline: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "CancelDeadline",
             "type": "Attribute",
         },
     )
-    tax_inclusive: None | bool = field(
+    tax_inclusive: bool | None = field(
         default=None,
         metadata={
             "name": "TaxInclusive",
             "type": "Attribute",
         },
     )
-    fee_inclusive: None | bool = field(
+    fee_inclusive: bool | None = field(
         default=None,
         metadata={
             "name": "FeeInclusive",
             "type": "Attribute",
         },
     )
-    cancel_penalty_amount: None | str = field(
+    cancel_penalty_amount: str | None = field(
         default=None,
         metadata={
             "name": "CancelPenaltyAmount",
             "type": "Attribute",
         },
     )
-    number_of_nights: None | int = field(
+    number_of_nights: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfNights",
             "type": "Attribute",
         },
     )
-    cancel_penalty_percent: None | float = field(
+    cancel_penalty_percent: float | None = field(
         default=None,
         metadata={
             "name": "CancelPenaltyPercent",
             "type": "Attribute",
         },
     )
-    cancel_penalty_percent_applies_to: None | str = field(
+    cancel_penalty_percent_applies_to: str | None = field(
         default=None,
         metadata={
             "name": "CancelPenaltyPercentAppliesTo",
             "type": "Attribute",
         },
     )
-    method: None | str = field(
+    method: str | None = field(
         default=None,
         metadata={
             "name": "Method",
             "type": "Attribute",
         },
     )
-    supported: None | bool = field(
+    supported: bool | None = field(
         default=None,
         metadata={
             "name": "Supported",
             "type": "Attribute",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "URL",
             "type": "Attribute",
         },
     )
-    offset_time_unit: None | str = field(
+    offset_time_unit: str | None = field(
         default=None,
         metadata={
             "name": "OffsetTimeUnit",
@@ -167,7 +167,7 @@ class CancelInfo:
             "max_length": 16,
         },
     )
-    offset_unit_multiplier: None | int = field(
+    offset_unit_multiplier: int | None = field(
         default=None,
         metadata={
             "name": "OffsetUnitMultiplier",
@@ -176,7 +176,7 @@ class CancelInfo:
             "max_inclusive": 999,
         },
     )
-    offset_drop_time: None | str = field(
+    offset_drop_time: str | None = field(
         default=None,
         metadata={
             "name": "OffsetDropTime",

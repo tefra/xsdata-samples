@@ -30,21 +30,21 @@ class IdentifiableType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[A-Za-z0-9_@$\-]+",
         },
     )
-    urn: None | str = field(
+    urn: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?",
         },
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

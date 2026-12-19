@@ -31,14 +31,14 @@ class EthernetPhysicalLayerTypeEnum:
         name = "ETHERNET-PHYSICAL-LAYER-TYPE-ENUM"
 
     value: EthernetPhysicalLayerTypeEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

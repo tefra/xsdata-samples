@@ -10,7 +10,7 @@ class TypeKeyElement1:
     class Meta:
         name = "typeKeyElement"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

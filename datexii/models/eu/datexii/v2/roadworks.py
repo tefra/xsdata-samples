@@ -42,7 +42,7 @@ class Roadworks(OperatorAction):
     :ivar roadworks_extension:
     """
 
-    roadworks_duration: None | RoadworksDurationEnum = field(
+    roadworks_duration: RoadworksDurationEnum | None = field(
         default=None,
         metadata={
             "name": "roadworksDuration",
@@ -50,7 +50,7 @@ class Roadworks(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    roadworks_scale: None | RoadworksScaleEnum = field(
+    roadworks_scale: RoadworksScaleEnum | None = field(
         default=None,
         metadata={
             "name": "roadworksScale",
@@ -58,7 +58,7 @@ class Roadworks(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    under_traffic: None | bool = field(
+    under_traffic: bool | None = field(
         default=None,
         metadata={
             "name": "underTraffic",
@@ -66,7 +66,7 @@ class Roadworks(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    urgent_roadworks: None | bool = field(
+    urgent_roadworks: bool | None = field(
         default=None,
         metadata={
             "name": "urgentRoadworks",
@@ -74,21 +74,21 @@ class Roadworks(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    mobility: None | Mobility = field(
+    mobility: Mobility | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    subjects: None | Subjects = field(
+    subjects: Subjects | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    maintenance_vehicles: None | MaintenanceVehicles = field(
+    maintenance_vehicles: MaintenanceVehicles | None = field(
         default=None,
         metadata={
             "name": "maintenanceVehicles",
@@ -96,7 +96,7 @@ class Roadworks(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    roadworks_extension: None | ExtensionType = field(
+    roadworks_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "roadworksExtension",

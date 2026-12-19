@@ -23,14 +23,14 @@ class BaseInfo1:
         name = "BaseInfo"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    agency_base_info: None | AgencyBaseInfo1 = field(
+    agency_base_info: AgencyBaseInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyBaseInfo",
             "type": "Element",
         },
     )
-    branch_base_info: None | BranchBaseInfo1 = field(
+    branch_base_info: BranchBaseInfo1 | None = field(
         default=None,
         metadata={
             "name": "BranchBaseInfo",

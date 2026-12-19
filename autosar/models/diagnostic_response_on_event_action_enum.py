@@ -32,14 +32,14 @@ class DiagnosticResponseOnEventActionEnum:
         name = "DIAGNOSTIC-RESPONSE-ON-EVENT-ACTION-ENUM"
 
     value: DiagnosticResponseOnEventActionEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

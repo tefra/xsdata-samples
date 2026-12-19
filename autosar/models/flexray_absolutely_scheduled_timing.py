@@ -47,7 +47,7 @@ class FlexrayAbsolutelyScheduledTiming:
         name = "FLEXRAY-ABSOLUTELY-SCHEDULED-TIMING"
 
     communication_cycle: (
-        None | FlexrayAbsolutelyScheduledTiming.CommunicationCycle
+        FlexrayAbsolutelyScheduledTiming.CommunicationCycle | None
     ) = field(
         default=None,
         metadata={
@@ -56,7 +56,7 @@ class FlexrayAbsolutelyScheduledTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    slot_id: None | PositiveInteger = field(
+    slot_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SLOT-ID",
@@ -64,14 +64,14 @@ class FlexrayAbsolutelyScheduledTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -82,7 +82,7 @@ class FlexrayAbsolutelyScheduledTiming:
 
     @dataclass(kw_only=True)
     class CommunicationCycle:
-        cycle_counter: None | CycleCounter = field(
+        cycle_counter: CycleCounter | None = field(
             default=None,
             metadata={
                 "name": "CYCLE-COUNTER",
@@ -90,7 +90,7 @@ class FlexrayAbsolutelyScheduledTiming:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        cycle_repetition: None | CycleRepetition = field(
+        cycle_repetition: CycleRepetition | None = field(
             default=None,
             metadata={
                 "name": "CYCLE-REPETITION",

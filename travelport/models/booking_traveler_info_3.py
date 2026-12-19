@@ -47,98 +47,98 @@ class BookingTravelerInfo3:
         name = "BookingTravelerInfo"
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
-    booking_traveler_name: None | BookingTravelerName3 = field(
+    booking_traveler_name: BookingTravelerName3 | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerName",
             "type": "Element",
         },
     )
-    name_remark: None | NameRemark3 = field(
+    name_remark: NameRemark3 | None = field(
         default=None,
         metadata={
             "name": "NameRemark",
             "type": "Element",
         },
     )
-    dob: None | XmlDate = field(
+    dob: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DOB",
             "type": "Element",
         },
     )
-    travel_info: None | TravelInfo3 = field(
+    travel_info: TravelInfo3 | None = field(
         default=None,
         metadata={
             "name": "TravelInfo",
             "type": "Element",
         },
     )
-    email: None | Email3 = field(
+    email: Email3 | None = field(
         default=None,
         metadata={
             "name": "Email",
             "type": "Element",
         },
     )
-    phone_number: None | PhoneNumber4 = field(
+    phone_number: PhoneNumber4 | None = field(
         default=None,
         metadata={
             "name": "PhoneNumber",
             "type": "Element",
         },
     )
-    address: None | TypeStructuredAddress4 = field(
+    address: TypeStructuredAddress4 | None = field(
         default=None,
         metadata={
             "name": "Address",
             "type": "Element",
         },
     )
-    emergency_info: None | str = field(
+    emergency_info: str | None = field(
         default=None,
         metadata={
             "name": "EmergencyInfo",
             "type": "Element",
         },
     )
-    delivery_info: None | DeliveryInfo3 = field(
+    delivery_info: DeliveryInfo3 | None = field(
         default=None,
         metadata={
             "name": "DeliveryInfo",
             "type": "Element",
         },
     )
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",
             "type": "Element",
         },
     )
-    customized_name_data: None | CustomizedNameData3 = field(
+    customized_name_data: CustomizedNameData3 | None = field(
         default=None,
         metadata={
             "name": "CustomizedNameData",
             "type": "Element",
         },
     )
-    applied_profile: None | AppliedProfile3 = field(
+    applied_profile: AppliedProfile3 | None = field(
         default=None,
         metadata={
             "name": "AppliedProfile",
             "type": "Element",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    traveler_type: None | str = field(
+    traveler_type: str | None = field(
         default=None,
         metadata={
             "name": "TravelerType",
@@ -147,7 +147,7 @@ class BookingTravelerInfo3:
             "max_length": 5,
         },
     )
-    gender: None | str = field(
+    gender: str | None = field(
         default=None,
         metadata={
             "name": "Gender",

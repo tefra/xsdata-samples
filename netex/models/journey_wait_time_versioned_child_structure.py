@@ -26,14 +26,14 @@ class JourneyWaitTimeVersionedChildStructure(
         name = "JourneyWaitTime_VersionedChildStructure"
 
     choice: (
-        None
-        | BorderPointRef
+        BorderPointRef
         | FareScheduledStopPointRef
         | ScheduledStopPointRef
         | GaragePointRef
         | ParkingPointRef
         | ReliefPointRef
         | TimingPointRef
+        | None
     ) = field(
         default=None,
         metadata={

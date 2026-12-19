@@ -20,7 +20,7 @@ class VoluntaryChangesType:
             response.
     """
 
-    penalty: None | VoluntaryChangesType.Penalty = field(
+    penalty: VoluntaryChangesType.Penalty | None = field(
         default=None,
         metadata={
             "name": "Penalty",
@@ -28,7 +28,7 @@ class VoluntaryChangesType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    vol_change_ind: None | bool = field(
+    vol_change_ind: bool | None = field(
         default=None,
         metadata={
             "name": "VolChangeInd",
@@ -54,21 +54,21 @@ class VoluntaryChangesType:
                 total fare.
         """
 
-        penalty_type: None | str = field(
+        penalty_type: str | None = field(
             default=None,
             metadata={
                 "name": "PenaltyType",
                 "type": "Attribute",
             },
         )
-        departure_status: None | str = field(
+        departure_status: str | None = field(
             default=None,
             metadata={
                 "name": "DepartureStatus",
                 "type": "Attribute",
             },
         )
-        amount: None | Decimal = field(
+        amount: Decimal | None = field(
             default=None,
             metadata={
                 "name": "Amount",
@@ -76,7 +76,7 @@ class VoluntaryChangesType:
                 "fraction_digits": 3,
             },
         )
-        currency_code: None | str = field(
+        currency_code: str | None = field(
             default=None,
             metadata={
                 "name": "CurrencyCode",
@@ -84,14 +84,14 @@ class VoluntaryChangesType:
                 "pattern": r"[a-zA-Z]{3}",
             },
         )
-        decimal_places: None | int = field(
+        decimal_places: int | None = field(
             default=None,
             metadata={
                 "name": "DecimalPlaces",
                 "type": "Attribute",
             },
         )
-        percent: None | Decimal = field(
+        percent: Decimal | None = field(
             default=None,
             metadata={
                 "name": "Percent",

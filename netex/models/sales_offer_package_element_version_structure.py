@@ -31,7 +31,7 @@ class SalesOfferPackageElementVersionStructure(
     class Meta:
         name = "SalesOfferPackageElement_VersionStructure"
 
-    requires_validation: None | bool = field(
+    requires_validation: bool | None = field(
         default=None,
         metadata={
             "name": "RequiresValidation",
@@ -39,7 +39,7 @@ class SalesOfferPackageElementVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    condition_summary: None | ConditionSummary = field(
+    condition_summary: ConditionSummary | None = field(
         default=None,
         metadata={
             "name": "ConditionSummary",
@@ -47,7 +47,7 @@ class SalesOfferPackageElementVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sales_offer_package_ref: None | SalesOfferPackageRef = field(
+    sales_offer_package_ref: SalesOfferPackageRef | None = field(
         default=None,
         metadata={
             "name": "SalesOfferPackageRef",
@@ -55,7 +55,7 @@ class SalesOfferPackageElementVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_travel_document_ref: None | TypeOfTravelDocumentRef = field(
+    type_of_travel_document_ref: TypeOfTravelDocumentRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfTravelDocumentRef",
@@ -64,8 +64,7 @@ class SalesOfferPackageElementVersionStructure(
         },
     )
     preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref: (
-        None
-        | SupplementProductRef
+        SupplementProductRef
         | PreassignedFareProductRef
         | AmountOfPriceUnitProductRef
         | UsageDiscountRightRef
@@ -73,6 +72,7 @@ class SalesOfferPackageElementVersionStructure(
         | CappedDiscountRightRef
         | SaleDiscountRightRef
         | FareProductRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -122,7 +122,7 @@ class SalesOfferPackageElementVersionStructure(
         },
     )
     validity_parameter_assignments: (
-        None | GenericParameterAssignmentsRelStructure
+        GenericParameterAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -131,14 +131,14 @@ class SalesOfferPackageElementVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | SalesOfferPackagePricesRelStructure = field(
+    prices: SalesOfferPackagePricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

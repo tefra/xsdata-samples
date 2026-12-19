@@ -54,7 +54,7 @@ class AccessRightParameterAssignmentVersionStructure(
     class Meta:
         name = "AccessRightParameterAssignment_VersionStructure"
 
-    is_allowed: None | bool = field(
+    is_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "IsAllowed",
@@ -64,7 +64,7 @@ class AccessRightParameterAssignmentVersionStructure(
         },
     )
     type_of_access_right_assignment_ref: (
-        None | TypeOfAccessRightAssignmentRef
+        TypeOfAccessRightAssignmentRef | None
     ) = field(
         default=None,
         metadata={
@@ -73,7 +73,7 @@ class AccessRightParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    charging_basis: None | ChargingBasisEnumeration = field(
+    charging_basis: ChargingBasisEnumeration | None = field(
         default=None,
         metadata={
             "name": "ChargingBasis",
@@ -82,7 +82,7 @@ class AccessRightParameterAssignmentVersionStructure(
             "empty_value": "any",
         },
     )
-    validable_element_ref: None | ValidableElementRef = field(
+    validable_element_ref: ValidableElementRef | None = field(
         default=None,
         metadata={
             "name": "ValidableElementRef",
@@ -90,7 +90,7 @@ class AccessRightParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    controllable_element_ref: None | ControllableElementRef = field(
+    controllable_element_ref: ControllableElementRef | None = field(
         default=None,
         metadata={
             "name": "ControllableElementRef",
@@ -99,8 +99,7 @@ class AccessRightParameterAssignmentVersionStructure(
         },
     )
     preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref: (
-        None
-        | SupplementProductRef
+        SupplementProductRef
         | PreassignedFareProductRef
         | AmountOfPriceUnitProductRef
         | UsageDiscountRightRef
@@ -108,6 +107,7 @@ class AccessRightParameterAssignmentVersionStructure(
         | CappedDiscountRightRef
         | SaleDiscountRightRef
         | FareProductRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -156,7 +156,7 @@ class AccessRightParameterAssignmentVersionStructure(
             ),
         },
     )
-    tariff_ref: None | ParkingTariffRef | TariffRef = field(
+    tariff_ref: ParkingTariffRef | TariffRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -174,7 +174,7 @@ class AccessRightParameterAssignmentVersionStructure(
             ),
         },
     )
-    fare_structure_element_ref: None | FareStructureElementRef = field(
+    fare_structure_element_ref: FareStructureElementRef | None = field(
         default=None,
         metadata={
             "name": "FareStructureElementRef",
@@ -183,10 +183,10 @@ class AccessRightParameterAssignmentVersionStructure(
         },
     )
     fare_element_in_sequence_ref: (
-        None
-        | ControllableElementInSequenceRef
+        ControllableElementInSequenceRef
         | FareStructureElementInSequenceRef
         | AccessRightInProductRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -210,7 +210,7 @@ class AccessRightParameterAssignmentVersionStructure(
             ),
         },
     )
-    distance_matrix_element_ref: None | DistanceMatrixElementRef = field(
+    distance_matrix_element_ref: DistanceMatrixElementRef | None = field(
         default=None,
         metadata={
             "name": "DistanceMatrixElementRef",
@@ -219,7 +219,7 @@ class AccessRightParameterAssignmentVersionStructure(
         },
     )
     distance_matrix_element_inverse_ref: (
-        None | DistanceMatrixElementInverseRef
+        DistanceMatrixElementInverseRef | None
     ) = field(
         default=None,
         metadata={
@@ -228,7 +228,7 @@ class AccessRightParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distance_matrix_element_view: None | DistanceMatrixElementView = field(
+    distance_matrix_element_view: DistanceMatrixElementView | None = field(
         default=None,
         metadata={
             "name": "DistanceMatrixElementView",
@@ -236,7 +236,7 @@ class AccessRightParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sales_offer_package_ref: None | SalesOfferPackageRef = field(
+    sales_offer_package_ref: SalesOfferPackageRef | None = field(
         default=None,
         metadata={
             "name": "SalesOfferPackageRef",
@@ -245,7 +245,7 @@ class AccessRightParameterAssignmentVersionStructure(
         },
     )
     group_of_distance_matrix_elements_ref: (
-        None | GroupOfDistanceMatrixElementsRef
+        GroupOfDistanceMatrixElementsRef | None
     ) = field(
         default=None,
         metadata={
@@ -254,7 +254,7 @@ class AccessRightParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    group_of_sales_offer_packages_ref: None | GroupOfSalesOfferPackagesRef = (
+    group_of_sales_offer_packages_ref: GroupOfSalesOfferPackagesRef | None = (
         field(
             default=None,
             metadata={
@@ -264,7 +264,7 @@ class AccessRightParameterAssignmentVersionStructure(
             },
         )
     )
-    limitation_grouping_type: None | LogicalOperationEnumeration = field(
+    limitation_grouping_type: LogicalOperationEnumeration | None = field(
         default=None,
         metadata={
             "name": "LimitationGroupingType",
@@ -273,7 +273,7 @@ class AccessRightParameterAssignmentVersionStructure(
             "empty_value": "AND",
         },
     )
-    limitation_set_selection_type: None | SetOperatorEnumeration = field(
+    limitation_set_selection_type: SetOperatorEnumeration | None = field(
         default=None,
         metadata={
             "name": "LimitationSetSelectionType",
@@ -281,14 +281,14 @@ class AccessRightParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    limitations: None | UsageParametersRelStructure = field(
+    limitations: UsageParametersRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    validity_parameter_assignment_type: None | RelativeOperatorEnumeration = (
+    validity_parameter_assignment_type: RelativeOperatorEnumeration | None = (
         field(
             default=None,
             metadata={
@@ -299,7 +299,7 @@ class AccessRightParameterAssignmentVersionStructure(
             },
         )
     )
-    validity_parameter_grouping_type: None | LogicalOperationEnumeration = (
+    validity_parameter_grouping_type: LogicalOperationEnumeration | None = (
         field(
             default=None,
             metadata={
@@ -310,7 +310,7 @@ class AccessRightParameterAssignmentVersionStructure(
             },
         )
     )
-    validity_parameter_set_selection_type: None | SetOperatorEnumeration = (
+    validity_parameter_set_selection_type: SetOperatorEnumeration | None = (
         field(
             default=None,
             metadata={
@@ -321,7 +321,7 @@ class AccessRightParameterAssignmentVersionStructure(
         )
     )
     temporal_validity_parameters: (
-        None | TemporalValidityParametersRelStructure
+        TemporalValidityParametersRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -330,7 +330,7 @@ class AccessRightParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    validity_parameters: None | ValidityParametersRelStructure = field(
+    validity_parameters: ValidityParametersRelStructure | None = field(
         default=None,
         metadata={
             "name": "validityParameters",

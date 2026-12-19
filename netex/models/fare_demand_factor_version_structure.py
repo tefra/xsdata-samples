@@ -20,7 +20,7 @@ class FareDemandFactorVersionStructure(QualityStructureFactorVersionStructure):
     class Meta:
         name = "FareDemandFactor_VersionStructure"
 
-    fare_demand_type: None | FareDemandTypeEnumeration = field(
+    fare_demand_type: FareDemandTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "FareDemandType",
@@ -28,7 +28,7 @@ class FareDemandFactorVersionStructure(QualityStructureFactorVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_demand_type_ref: None | TimeDemandTypeRef = field(
+    time_demand_type_ref: TimeDemandTypeRef | None = field(
         default=None,
         metadata={
             "name": "TimeDemandTypeRef",
@@ -36,7 +36,7 @@ class FareDemandFactorVersionStructure(QualityStructureFactorVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stop_use_constraint: None | StopUseConstraintEnumeration = field(
+    stop_use_constraint: StopUseConstraintEnumeration | None = field(
         default=None,
         metadata={
             "name": "StopUseConstraint",
@@ -44,7 +44,7 @@ class FareDemandFactorVersionStructure(QualityStructureFactorVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_times_at_stop_points: None | StartTimeAtStopPointsRelStructure = (
+    start_times_at_stop_points: StartTimeAtStopPointsRelStructure | None = (
         field(
             default=None,
             metadata={

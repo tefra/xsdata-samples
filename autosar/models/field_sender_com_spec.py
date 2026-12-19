@@ -87,7 +87,7 @@ class FieldSenderComSpec:
         name = "FIELD-SENDER-COM-SPEC"
 
     composite_network_representations: (
-        None | FieldSenderComSpec.CompositeNetworkRepresentations
+        FieldSenderComSpec.CompositeNetworkRepresentations | None
     ) = field(
         default=None,
         metadata={
@@ -96,7 +96,7 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_element_ref: None | FieldSenderComSpec.DataElementRef = field(
+    data_element_ref: FieldSenderComSpec.DataElementRef | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-REF",
@@ -104,7 +104,7 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_update_period: None | TimeValue = field(
+    data_update_period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DATA-UPDATE-PERIOD",
@@ -112,7 +112,7 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    handle_out_of_range: None | HandleOutOfRangeEnum = field(
+    handle_out_of_range: HandleOutOfRangeEnum | None = field(
         default=None,
         metadata={
             "name": "HANDLE-OUT-OF-RANGE",
@@ -120,7 +120,7 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_representation: None | SwDataDefProps = field(
+    network_representation: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "NETWORK-REPRESENTATION",
@@ -128,7 +128,7 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sender_intent: None | SenderIntentEnum = field(
+    sender_intent: SenderIntentEnum | None = field(
         default=None,
         metadata={
             "name": "SENDER-INTENT",
@@ -136,7 +136,7 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmission_acknowledge: None | TransmissionAcknowledgementRequest = (
+    transmission_acknowledge: TransmissionAcknowledgementRequest | None = (
         field(
             default=None,
             metadata={
@@ -146,7 +146,7 @@ class FieldSenderComSpec:
             },
         )
     )
-    transmission_props: None | TransmissionComSpecProps = field(
+    transmission_props: TransmissionComSpecProps | None = field(
         default=None,
         metadata={
             "name": "TRANSMISSION-PROPS",
@@ -154,7 +154,7 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uses_end_to_end_protection: None | BooleanValueVariationPoint = field(
+    uses_end_to_end_protection: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "USES-END-TO-END-PROTECTION",
@@ -162,7 +162,7 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    init_value: None | FieldSenderComSpec.InitValue = field(
+    init_value: FieldSenderComSpec.InitValue | None = field(
         default=None,
         metadata={
             "name": "INIT-VALUE",
@@ -170,14 +170,14 @@ class FieldSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -211,7 +211,7 @@ class FieldSenderComSpec:
     @dataclass(kw_only=True)
     class InitValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -221,7 +221,7 @@ class FieldSenderComSpec:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -231,7 +231,7 @@ class FieldSenderComSpec:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -240,7 +240,7 @@ class FieldSenderComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -249,7 +249,7 @@ class FieldSenderComSpec:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -258,7 +258,7 @@ class FieldSenderComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -267,7 +267,7 @@ class FieldSenderComSpec:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -277,7 +277,7 @@ class FieldSenderComSpec:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -286,7 +286,7 @@ class FieldSenderComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -296,7 +296,7 @@ class FieldSenderComSpec:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -304,7 +304,7 @@ class FieldSenderComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -314,7 +314,7 @@ class FieldSenderComSpec:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",

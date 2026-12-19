@@ -95,7 +95,7 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -103,7 +103,7 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
@@ -111,7 +111,7 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -125,7 +125,7 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    abstraction_types: None | AbstractionTypes = field(
+    abstraction_types: AbstractionTypes | None = field(
         default=None,
         metadata={
             "name": "abstractionTypes",
@@ -133,28 +133,28 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    initiator: None | BusInterfaceType.Initiator = field(
+    initiator: BusInterfaceType.Initiator | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    target: None | BusInterfaceType.Target = field(
+    target: BusInterfaceType.Target | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    system: None | BusInterfaceType.System = field(
+    system: BusInterfaceType.System | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    mirrored_target: None | BusInterfaceType.MirroredTarget = field(
+    mirrored_target: BusInterfaceType.MirroredTarget | None = field(
         default=None,
         metadata={
             "name": "mirroredTarget",
@@ -162,7 +162,7 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    mirrored_initiator: None | object = field(
+    mirrored_initiator: object | None = field(
         default=None,
         metadata={
             "name": "mirroredInitiator",
@@ -170,7 +170,7 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    mirrored_system: None | BusInterfaceType.MirroredSystem = field(
+    mirrored_system: BusInterfaceType.MirroredSystem | None = field(
         default=None,
         metadata={
             "name": "mirroredSystem",
@@ -178,14 +178,14 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    monitor: None | BusInterfaceType.Monitor = field(
+    monitor: BusInterfaceType.Monitor | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    connection_required: None | bool = field(
+    connection_required: bool | None = field(
         default=None,
         metadata={
             "name": "connectionRequired",
@@ -194,7 +194,7 @@ class BusInterfaceType:
             "empty_value": "false",
         },
     )
-    bits_in_lau: None | BitsInLau = field(
+    bits_in_lau: BitsInLau | None = field(
         default=None,
         metadata={
             "name": "bitsInLau",
@@ -202,7 +202,7 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    bit_steering: None | UnsignedBitExpression = field(
+    bit_steering: UnsignedBitExpression | None = field(
         default=None,
         metadata={
             "name": "bitSteering",
@@ -211,21 +211,21 @@ class BusInterfaceType:
             "empty_value": "0",
         },
     )
-    endianness: None | EndianessType = field(
+    endianness: EndianessType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -233,7 +233,7 @@ class BusInterfaceType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -257,7 +257,7 @@ class BusInterfaceType:
         """
 
         address_space_ref: (
-            None | BusInterfaceType.Initiator.AddressSpaceRef
+            BusInterfaceType.Initiator.AddressSpaceRef | None
         ) = field(
             default=None,
             metadata={
@@ -274,7 +274,7 @@ class BusInterfaceType:
             :ivar mode_ref:
             """
 
-            base_address: None | SignedLongintExpression = field(
+            base_address: SignedLongintExpression | None = field(
                 default=None,
                 metadata={
                     "name": "baseAddress",
@@ -300,7 +300,7 @@ class BusInterfaceType:
                 """
 
                 value: str = field()
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",
@@ -320,7 +320,7 @@ class BusInterfaceType:
             different ports.
         """
 
-        memory_map_ref: None | MemoryMapRef = field(
+        memory_map_ref: MemoryMapRef | None = field(
             default=None,
             metadata={
                 "name": "memoryMapRef",
@@ -356,7 +356,7 @@ class BusInterfaceType:
             :ivar id:
             """
 
-            group: None | str = field(
+            group: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -371,7 +371,7 @@ class BusInterfaceType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -395,7 +395,7 @@ class BusInterfaceType:
         """
 
         base_addresses: (
-            None | BusInterfaceType.MirroredTarget.BaseAddresses
+            BusInterfaceType.MirroredTarget.BaseAddresses | None
         ) = field(
             default=None,
             metadata={
@@ -458,7 +458,7 @@ class BusInterfaceType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",
@@ -484,7 +484,7 @@ class BusInterfaceType:
         :ivar interface_mode:
         """
 
-        group: None | Group = field(
+        group: Group | None = field(
             default=None,
             metadata={
                 "type": "Element",

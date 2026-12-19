@@ -23,7 +23,7 @@ class RailExchangeCreateReservationPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        rail_exchange_rsp: None | RailExchangeRsp = field(
+        rail_exchange_rsp: RailExchangeRsp | None = field(
             default=None,
             metadata={
                 "name": "RailExchangeRsp",
@@ -32,8 +32,8 @@ class RailExchangeCreateReservationPortTypeServiceOutput:
             },
         )
         fault: (
-            None
-            | RailExchangeCreateReservationPortTypeServiceOutput.Body.Fault
+            RailExchangeCreateReservationPortTypeServiceOutput.Body.Fault
+            | None
         ) = field(
             default=None,
             metadata={
@@ -56,7 +56,7 @@ class RailExchangeCreateReservationPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -64,8 +64,8 @@ class RailExchangeCreateReservationPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | RailExchangeCreateReservationPortTypeServiceOutput.Body.Fault.Detail
+                RailExchangeCreateReservationPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -76,7 +76,7 @@ class RailExchangeCreateReservationPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

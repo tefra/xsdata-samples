@@ -118,7 +118,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SwcBswMapping.ShortNameFragments = field(
+    short_name_fragments: SwcBswMapping.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -126,7 +126,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -134,7 +134,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -142,7 +142,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -150,7 +150,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -158,7 +158,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -166,7 +166,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SwcBswMapping.Annotations = field(
+    annotations: SwcBswMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -174,7 +174,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -182,7 +182,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bsw_behavior_ref: None | SwcBswMapping.BswBehaviorRef = field(
+    bsw_behavior_ref: SwcBswMapping.BswBehaviorRef | None = field(
         default=None,
         metadata={
             "name": "BSW-BEHAVIOR-REF",
@@ -190,7 +190,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    runnable_mappings: None | SwcBswMapping.RunnableMappings = field(
+    runnable_mappings: SwcBswMapping.RunnableMappings | None = field(
         default=None,
         metadata={
             "name": "RUNNABLE-MAPPINGS",
@@ -198,7 +198,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    swc_behavior_ref: None | SwcBswMapping.SwcBehaviorRef = field(
+    swc_behavior_ref: SwcBswMapping.SwcBehaviorRef | None = field(
         default=None,
         metadata={
             "name": "SWC-BEHAVIOR-REF",
@@ -206,7 +206,7 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    synchronized_mode_groups: None | SwcBswMapping.SynchronizedModeGroups = (
+    synchronized_mode_groups: SwcBswMapping.SynchronizedModeGroups | None = (
         field(
             default=None,
             metadata={
@@ -216,7 +216,7 @@ class SwcBswMapping:
             },
         )
     )
-    synchronized_triggers: None | SwcBswMapping.SynchronizedTriggers = field(
+    synchronized_triggers: SwcBswMapping.SynchronizedTriggers | None = field(
         default=None,
         metadata={
             "name": "SYNCHRONIZED-TRIGGERS",
@@ -224,14 +224,14 @@ class SwcBswMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -239,7 +239,7 @@ class SwcBswMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

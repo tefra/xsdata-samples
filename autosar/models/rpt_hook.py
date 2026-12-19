@@ -49,7 +49,7 @@ class RptHook:
     class Meta:
         name = "RPT-HOOK"
 
-    code_label: None | CIdentifier = field(
+    code_label: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "CODE-LABEL",
@@ -57,7 +57,7 @@ class RptHook:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mcd_identifier: None | NmtokenString = field(
+    mcd_identifier: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "MCD-IDENTIFIER",
@@ -65,7 +65,7 @@ class RptHook:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_ar_hook_iref: None | AnyInstanceRef = field(
+    rpt_ar_hook_iref: AnyInstanceRef | None = field(
         default=None,
         metadata={
             "name": "RPT-AR-HOOK-IREF",
@@ -73,7 +73,7 @@ class RptHook:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdgs: None | RptHook.Sdgs = field(
+    sdgs: RptHook.Sdgs | None = field(
         default=None,
         metadata={
             "name": "SDGS",
@@ -81,7 +81,7 @@ class RptHook:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -89,14 +89,14 @@ class RptHook:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -67,7 +67,7 @@ class PersonNameType:
             "max_length": 64,
         },
     )
-    surname_prefix: None | str = field(
+    surname_prefix: str | None = field(
         default=None,
         metadata={
             "name": "SurnamePrefix",
@@ -108,21 +108,21 @@ class PersonNameType:
             "max_length": 16,
         },
     )
-    share_synch_ind: None | PersonNameTypeShareSynchInd = field(
+    share_synch_ind: PersonNameTypeShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: None | PersonNameTypeShareMarketInd = field(
+    share_market_ind: PersonNameTypeShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
             "type": "Attribute",
         },
     )
-    name_type: None | str = field(
+    name_type: str | None = field(
         default=None,
         metadata={
             "name": "NameType",

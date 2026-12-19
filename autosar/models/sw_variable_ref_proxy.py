@@ -38,7 +38,7 @@ class SwVariableRefProxy:
     class Meta:
         name = "SW-VARIABLE-REF-PROXY"
 
-    autosar_variable: None | AutosarVariableRef = field(
+    autosar_variable: AutosarVariableRef | None = field(
         default=None,
         metadata={
             "name": "AUTOSAR-VARIABLE",
@@ -47,7 +47,7 @@ class SwVariableRefProxy:
         },
     )
     mc_data_instance_var_ref: (
-        None | SwVariableRefProxy.McDataInstanceVarRef
+        SwVariableRefProxy.McDataInstanceVarRef | None
     ) = field(
         default=None,
         metadata={
@@ -56,14 +56,14 @@ class SwVariableRefProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

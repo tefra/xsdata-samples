@@ -23,7 +23,7 @@ class VehicleRulesServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        vehicle_rules_rsp: None | VehicleRulesRsp = field(
+        vehicle_rules_rsp: VehicleRulesRsp | None = field(
             default=None,
             metadata={
                 "name": "VehicleRulesRsp",
@@ -31,7 +31,7 @@ class VehicleRulesServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
             },
         )
-        fault: None | VehicleRulesServicePortTypeServiceOutput.Body.Fault = (
+        fault: VehicleRulesServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class VehicleRulesServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class VehicleRulesServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | VehicleRulesServicePortTypeServiceOutput.Body.Fault.Detail
+                VehicleRulesServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class VehicleRulesServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

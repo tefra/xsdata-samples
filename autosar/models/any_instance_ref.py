@@ -45,7 +45,7 @@ class AnyInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_ref: None | AnyInstanceRef.TargetRef = field(
+    target_ref: AnyInstanceRef.TargetRef | None = field(
         default=None,
         metadata={
             "name": "TARGET-REF",
@@ -53,7 +53,7 @@ class AnyInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -61,14 +61,14 @@ class AnyInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

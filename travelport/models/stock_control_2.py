@@ -23,14 +23,14 @@ class StockControl2:
         name = "StockControl"
         namespace = "http://www.travelport.com/schema/common_v32_0"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",

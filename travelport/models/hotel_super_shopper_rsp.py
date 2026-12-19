@@ -43,7 +43,7 @@ class HotelSuperShopperRsp(BaseSearchRsp1):
             "max_occurs": 999,
         },
     )
-    quick_response: None | QuickResponse = field(
+    quick_response: QuickResponse | None = field(
         default=None,
         metadata={
             "name": "QuickResponse",

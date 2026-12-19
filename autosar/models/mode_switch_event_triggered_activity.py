@@ -37,7 +37,7 @@ class ModeSwitchEventTriggeredActivity:
     class Meta:
         name = "MODE-SWITCH-EVENT-TRIGGERED-ACTIVITY"
 
-    role: None | Identifier = field(
+    role: Identifier | None = field(
         default=None,
         metadata={
             "name": "ROLE",
@@ -46,7 +46,7 @@ class ModeSwitchEventTriggeredActivity:
         },
     )
     swc_mode_switch_event_ref: (
-        None | ModeSwitchEventTriggeredActivity.SwcModeSwitchEventRef
+        ModeSwitchEventTriggeredActivity.SwcModeSwitchEventRef | None
     ) = field(
         default=None,
         metadata={
@@ -55,7 +55,7 @@ class ModeSwitchEventTriggeredActivity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -63,14 +63,14 @@ class ModeSwitchEventTriggeredActivity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -11,25 +11,25 @@ class CouponOfferType:
     Not used.
     """
 
-    promo_id: None | object = field(
+    promo_id: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    corp_id: None | object = field(
+    corp_id: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    headline: None | object = field(
+    headline: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    discount_pctg: None | object = field(
+    discount_pctg: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",

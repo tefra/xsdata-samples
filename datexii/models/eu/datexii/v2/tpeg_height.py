@@ -22,7 +22,7 @@ class TpegHeight:
     :ivar tpeg_height_extension:
     """
 
-    height: None | float = field(
+    height: float | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -36,7 +36,7 @@ class TpegHeight:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    tpeg_height_extension: None | ExtensionType = field(
+    tpeg_height_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegHeightExtension",

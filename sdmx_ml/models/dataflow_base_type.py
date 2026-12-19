@@ -18,7 +18,7 @@ class DataflowBaseType(StructureUsageType):
         change.
     """
 
-    dimension_constraint: None | DimensionConstraintType = field(
+    dimension_constraint: DimensionConstraintType | None = field(
         default=None,
         metadata={
             "name": "DimensionConstraint",

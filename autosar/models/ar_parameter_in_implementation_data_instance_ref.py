@@ -54,8 +54,8 @@ class ArParameterInImplementationDataInstanceRef:
         name = "AR-PARAMETER-IN-IMPLEMENTATION-DATA-INSTANCE-REF"
 
     context_data_prototype_refs: (
-        None
-        | ArParameterInImplementationDataInstanceRef.ContextDataPrototypeRefs
+        ArParameterInImplementationDataInstanceRef.ContextDataPrototypeRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -65,7 +65,7 @@ class ArParameterInImplementationDataInstanceRef:
         },
     )
     port_prototype_ref: (
-        None | ArParameterInImplementationDataInstanceRef.PortPrototypeRef
+        ArParameterInImplementationDataInstanceRef.PortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -75,8 +75,8 @@ class ArParameterInImplementationDataInstanceRef:
         },
     )
     root_parameter_data_prototype_ref: (
-        None
-        | ArParameterInImplementationDataInstanceRef.RootParameterDataPrototypeRef
+        ArParameterInImplementationDataInstanceRef.RootParameterDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -86,8 +86,8 @@ class ArParameterInImplementationDataInstanceRef:
         },
     )
     target_data_prototype_ref: (
-        None
-        | ArParameterInImplementationDataInstanceRef.TargetDataPrototypeRef
+        ArParameterInImplementationDataInstanceRef.TargetDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -96,14 +96,14 @@ class ArParameterInImplementationDataInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

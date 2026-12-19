@@ -38,7 +38,7 @@ class FieldInExecutableInstanceRef:
         name = "FIELD-IN-EXECUTABLE-INSTANCE-REF"
 
     context_root_sw_component_prototype_ref: (
-        None | FieldInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        FieldInExecutableInstanceRef.ContextRootSwComponentPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -58,7 +58,7 @@ class FieldInExecutableInstanceRef:
         },
     )
     context_r_port_prototype_ref: (
-        None | FieldInExecutableInstanceRef.ContextRPortPrototypeRef
+        FieldInExecutableInstanceRef.ContextRPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -67,7 +67,7 @@ class FieldInExecutableInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_field_ref: None | FieldInExecutableInstanceRef.TargetFieldRef = (
+    target_field_ref: FieldInExecutableInstanceRef.TargetFieldRef | None = (
         field(
             default=None,
             metadata={
@@ -77,14 +77,14 @@ class FieldInExecutableInstanceRef:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

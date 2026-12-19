@@ -54,7 +54,7 @@ class EcucAddInfoParamValue:
     class Meta:
         name = "ECUC-ADD-INFO-PARAM-VALUE"
 
-    index: None | PositiveInteger = field(
+    index: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "INDEX",
@@ -62,7 +62,7 @@ class EcucAddInfoParamValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    definition_ref: None | EcucAddInfoParamValue.DefinitionRef = field(
+    definition_ref: EcucAddInfoParamValue.DefinitionRef | None = field(
         default=None,
         metadata={
             "name": "DEFINITION-REF",
@@ -70,7 +70,7 @@ class EcucAddInfoParamValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EcucAddInfoParamValue.Annotations = field(
+    annotations: EcucAddInfoParamValue.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -78,7 +78,7 @@ class EcucAddInfoParamValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_auto_value: None | Boolean = field(
+    is_auto_value: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-AUTO-VALUE",
@@ -86,7 +86,7 @@ class EcucAddInfoParamValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -94,7 +94,7 @@ class EcucAddInfoParamValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value: None | DocumentationBlock = field(
+    value: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "VALUE",
@@ -102,14 +102,14 @@ class EcucAddInfoParamValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -17,7 +17,7 @@ class ServiceJourneyInterchangeVersionStructure(InterchangeVersionStructure):
     class Meta:
         name = "ServiceJourneyInterchange_VersionStructure"
 
-    from_point_ref: None | ScheduledStopPointRefStructure = field(
+    from_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "FromPointRef",
@@ -25,7 +25,7 @@ class ServiceJourneyInterchangeVersionStructure(InterchangeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    from_visit_number: None | int = field(
+    from_visit_number: int | None = field(
         default=None,
         metadata={
             "name": "FromVisitNumber",
@@ -34,7 +34,7 @@ class ServiceJourneyInterchangeVersionStructure(InterchangeVersionStructure):
             "empty_value": "1",
         },
     )
-    to_point_ref: None | ScheduledStopPointRefStructure = field(
+    to_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ToPointRef",
@@ -42,7 +42,7 @@ class ServiceJourneyInterchangeVersionStructure(InterchangeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_visit_number: None | int = field(
+    to_visit_number: int | None = field(
         default=None,
         metadata={
             "name": "ToVisitNumber",
@@ -66,7 +66,7 @@ class ServiceJourneyInterchangeVersionStructure(InterchangeVersionStructure):
         }
     )
     service_journey_pattern_interchange_ref: (
-        None | ServiceJourneyPatternInterchangeRef
+        ServiceJourneyPatternInterchangeRef | None
     ) = field(
         default=None,
         metadata={

@@ -113,7 +113,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SupervisedEntityNeeds.ShortNameFragments = (
+    short_name_fragments: SupervisedEntityNeeds.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -123,7 +123,7 @@ class SupervisedEntityNeeds:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -131,7 +131,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -139,7 +139,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -147,7 +147,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -155,7 +155,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -163,7 +163,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SupervisedEntityNeeds.Annotations = field(
+    annotations: SupervisedEntityNeeds.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -171,7 +171,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    activate_at_start: None | Boolean = field(
+    activate_at_start: Boolean | None = field(
         default=None,
         metadata={
             "name": "ACTIVATE-AT-START",
@@ -179,7 +179,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    checkpointss: None | SupervisedEntityNeeds.Checkpointss = field(
+    checkpointss: SupervisedEntityNeeds.Checkpointss | None = field(
         default=None,
         metadata={
             "name": "CHECKPOINTSS",
@@ -187,7 +187,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    enable_deactivation: None | Boolean = field(
+    enable_deactivation: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENABLE-DEACTIVATION",
@@ -195,7 +195,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    expected_alive_cycle: None | TimeValue = field(
+    expected_alive_cycle: TimeValue | None = field(
         default=None,
         metadata={
             "name": "EXPECTED-ALIVE-CYCLE",
@@ -203,7 +203,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_alive_cycle: None | TimeValue = field(
+    max_alive_cycle: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MAX-ALIVE-CYCLE",
@@ -211,7 +211,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_alive_cycle: None | TimeValue = field(
+    min_alive_cycle: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MIN-ALIVE-CYCLE",
@@ -219,7 +219,7 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tolerated_failed_cycles: None | PositiveInteger = field(
+    tolerated_failed_cycles: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TOLERATED-FAILED-CYCLES",
@@ -227,14 +227,14 @@ class SupervisedEntityNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -242,7 +242,7 @@ class SupervisedEntityNeeds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

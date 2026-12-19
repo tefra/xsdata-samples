@@ -37,7 +37,7 @@ class GdsQueuePlaceReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",

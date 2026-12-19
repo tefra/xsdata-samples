@@ -40,12 +40,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class NetworkFrameTopicStructure(TopicStructure):
     choice: (
-        None
-        | EmptyType2
+        EmptyType2
         | NetworkFrameTopicStructure.ChangedSince
         | NetworkFrameTopicStructure.CurrentAt
         | ClosedTimestampRangeStructure
         | NetworkFrameTopicStructure.SelectionValidityConditions
+        | None
     ) = field(
         default=None,
         metadata={
@@ -83,7 +83,7 @@ class NetworkFrameTopicStructure(TopicStructure):
             ),
         },
     )
-    type_of_frame_ref: None | TypeOfFrameRef = field(
+    type_of_frame_ref: TypeOfFrameRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfFrameRef",

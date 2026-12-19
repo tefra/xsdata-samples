@@ -107,7 +107,7 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PassThroughSwConnector.ShortNameFragments = (
+    short_name_fragments: PassThroughSwConnector.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -117,7 +117,7 @@ class PassThroughSwConnector:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -125,7 +125,7 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -133,7 +133,7 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -141,7 +141,7 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -149,7 +149,7 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -157,7 +157,7 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PassThroughSwConnector.Annotations = field(
+    annotations: PassThroughSwConnector.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -165,7 +165,7 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mapping_ref: None | PassThroughSwConnector.MappingRef = field(
+    mapping_ref: PassThroughSwConnector.MappingRef | None = field(
         default=None,
         metadata={
             "name": "MAPPING-REF",
@@ -173,7 +173,7 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -182,7 +182,7 @@ class PassThroughSwConnector:
         },
     )
     provided_outer_port_ref: (
-        None | PassThroughSwConnector.ProvidedOuterPortRef
+        PassThroughSwConnector.ProvidedOuterPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -192,7 +192,7 @@ class PassThroughSwConnector:
         },
     )
     required_outer_port_ref: (
-        None | PassThroughSwConnector.RequiredOuterPortRef
+        PassThroughSwConnector.RequiredOuterPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -201,14 +201,14 @@ class PassThroughSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -216,7 +216,7 @@ class PassThroughSwConnector:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

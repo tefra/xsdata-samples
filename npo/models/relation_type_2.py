@@ -11,7 +11,7 @@ class RelationType2:
         name = "relationType"
 
     value: str = field()
-    uri_ref: None | str = field(
+    uri_ref: str | None = field(
         default=None,
         metadata={
             "name": "uriRef",

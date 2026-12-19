@@ -21,7 +21,7 @@ class SavedTripDeleteReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    locator_code: None | str = field(
+    locator_code: str | None = field(
         default=None,
         metadata={
             "name": "LocatorCode",

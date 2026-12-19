@@ -11,26 +11,26 @@ class RedirectEntry:
         name = "redirectEntry"
         namespace = "urn:vpro:api:2013"
 
-    from_value: None | str = field(
+    from_value: str | None = field(
         default=None,
         metadata={
             "name": "from",
             "type": "Attribute",
         },
     )
-    to: None | str = field(
+    to: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ultimate: None | str = field(
+    ultimate: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    circular: None | bool = field(
+    circular: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

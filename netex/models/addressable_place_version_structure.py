@@ -14,7 +14,7 @@ class AddressablePlaceVersionStructure(PlaceVersionStructure):
     class Meta:
         name = "AddressablePlace_VersionStructure"
 
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "Url",
@@ -22,7 +22,7 @@ class AddressablePlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    image: None | str = field(
+    image: str | None = field(
         default=None,
         metadata={
             "name": "Image",
@@ -30,7 +30,7 @@ class AddressablePlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    postal_address: None | PostalAddress = field(
+    postal_address: PostalAddress | None = field(
         default=None,
         metadata={
             "name": "PostalAddress",
@@ -38,7 +38,7 @@ class AddressablePlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    road_address: None | RoadAddress = field(
+    road_address: RoadAddress | None = field(
         default=None,
         metadata={
             "name": "RoadAddress",

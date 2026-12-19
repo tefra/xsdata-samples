@@ -58,7 +58,7 @@ class BswVariableAccess:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswVariableAccess.ShortNameFragments = field(
+    short_name_fragments: BswVariableAccess.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -66,7 +66,7 @@ class BswVariableAccess:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    accessed_variable_ref: None | BswVariableAccess.AccessedVariableRef = (
+    accessed_variable_ref: BswVariableAccess.AccessedVariableRef | None = (
         field(
             default=None,
             metadata={
@@ -76,7 +76,7 @@ class BswVariableAccess:
             },
         )
     )
-    context_limitation_refs: None | BswVariableAccess.ContextLimitationRefs = (
+    context_limitation_refs: BswVariableAccess.ContextLimitationRefs | None = (
         field(
             default=None,
             metadata={
@@ -86,7 +86,7 @@ class BswVariableAccess:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -94,14 +94,14 @@ class BswVariableAccess:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

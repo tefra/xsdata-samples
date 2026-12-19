@@ -54,7 +54,7 @@ class J1939TpPg:
     class Meta:
         name = "J-1939-TP-PG"
 
-    direct_pdu_ref: None | J1939TpPg.DirectPduRef = field(
+    direct_pdu_ref: J1939TpPg.DirectPduRef | None = field(
         default=None,
         metadata={
             "name": "DIRECT-PDU-REF",
@@ -62,7 +62,7 @@ class J1939TpPg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pgn: None | Integer = field(
+    pgn: Integer | None = field(
         default=None,
         metadata={
             "name": "PGN",
@@ -70,7 +70,7 @@ class J1939TpPg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    requestable: None | Boolean = field(
+    requestable: Boolean | None = field(
         default=None,
         metadata={
             "name": "REQUESTABLE",
@@ -78,7 +78,7 @@ class J1939TpPg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdu_refs: None | J1939TpPg.SduRefs = field(
+    sdu_refs: J1939TpPg.SduRefs | None = field(
         default=None,
         metadata={
             "name": "SDU-REFS",
@@ -86,7 +86,7 @@ class J1939TpPg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_sdu_ref: None | J1939TpPg.TpSduRef = field(
+    tp_sdu_ref: J1939TpPg.TpSduRef | None = field(
         default=None,
         metadata={
             "name": "TP-SDU-REF",
@@ -94,14 +94,14 @@ class J1939TpPg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

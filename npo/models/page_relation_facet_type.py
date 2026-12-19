@@ -13,7 +13,7 @@ class PageRelationFacetType(ExtendedPageFacetType):
     class Meta:
         name = "pageRelationFacetType"
 
-    sub_search: None | PageRelationSearchType = field(
+    sub_search: PageRelationSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",
@@ -21,7 +21,7 @@ class PageRelationFacetType(ExtendedPageFacetType):
             "namespace": "urn:vpro:api:2013",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

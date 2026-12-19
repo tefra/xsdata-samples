@@ -23,7 +23,7 @@ class VehicleLocationServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        vehicle_location_rsp: None | VehicleLocationRsp = field(
+        vehicle_location_rsp: VehicleLocationRsp | None = field(
             default=None,
             metadata={
                 "name": "VehicleLocationRsp",
@@ -32,7 +32,7 @@ class VehicleLocationServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | VehicleLocationServicePortTypeServiceOutput.Body.Fault
+            VehicleLocationServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class VehicleLocationServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class VehicleLocationServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | VehicleLocationServicePortTypeServiceOutput.Body.Fault.Detail
+                VehicleLocationServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class VehicleLocationServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

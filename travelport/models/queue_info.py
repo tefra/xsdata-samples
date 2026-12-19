@@ -58,7 +58,7 @@ class QueueInfo:
             "type": "Attribute",
         }
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "name": "Title",

@@ -43,7 +43,7 @@ class Emdcommission:
             "type": "Attribute",
         }
     )
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",

@@ -292,7 +292,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "PriceableObject_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -300,7 +300,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -308,7 +308,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "Url",
@@ -316,7 +316,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    info_links: None | InfoLinksRelStructure = field(
+    info_links: InfoLinksRelStructure | None = field(
         default=None,
         metadata={
             "name": "infoLinks",
@@ -324,7 +324,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_names: None | AlternativeNamesRelStructure = field(
+    alternative_names: AlternativeNamesRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeNames",
@@ -332,7 +332,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -340,7 +340,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pricing_service_ref: None | PricingServiceRef = field(
+    pricing_service_ref: PricingServiceRef | None = field(
         default=None,
         metadata={
             "name": "PricingServiceRef",
@@ -349,7 +349,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
         },
     )
     discounting_rule_ref_or_pricing_rule_ref: (
-        None | LimitingRuleRef | DiscountingRuleRef | PricingRuleRef
+        LimitingRuleRef | DiscountingRuleRef | PricingRuleRef | None
     ) = field(
         default=None,
         metadata={
@@ -373,7 +373,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    price_groups: None | PriceGroupsRelStructure = field(
+    price_groups: PriceGroupsRelStructure | None = field(
         default=None,
         metadata={
             "name": "priceGroups",
@@ -381,7 +381,7 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_tables: None | FareTablesRelStructure = field(
+    fare_tables: FareTablesRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareTables",
@@ -674,7 +674,7 @@ class FareStructureFactorVersionStructure(PriceableObjectVersionStructure):
     class Meta:
         name = "FareStructureFactor_VersionStructure"
 
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -682,7 +682,7 @@ class FareStructureFactorVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_fare_structure_factor_ref: None | TypeOfFareStructureFactorRef = (
+    type_of_fare_structure_factor_ref: TypeOfFareStructureFactorRef | None = (
         field(
             default=None,
             metadata={
@@ -692,7 +692,7 @@ class FareStructureFactorVersionStructure(PriceableObjectVersionStructure):
             },
         )
     )
-    factor: None | object = field(
+    factor: object | None = field(
         default=None,
         metadata={
             "name": "Factor",
@@ -707,7 +707,7 @@ class PriceGroupVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "PriceGroup_VersionStructure"
 
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -715,7 +715,7 @@ class PriceGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -723,7 +723,7 @@ class PriceGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rounding_ref: None | RoundingRef = field(
+    rounding_ref: RoundingRef | None = field(
         default=None,
         metadata={
             "name": "RoundingRef",
@@ -731,7 +731,7 @@ class PriceGroupVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    members: None | FarePricesRelStructure = field(
+    members: FarePricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -739,8 +739,7 @@ class PriceGroupVersionStructure(GroupOfEntitiesVersionStructure):
         },
     )
     fare_price_ref: (
-        None
-        | CustomerPurchasePackagePriceRef
+        CustomerPurchasePackagePriceRef
         | ParkingPriceRef
         | TimeIntervalPriceRef
         | TimeUnitPriceRef
@@ -758,6 +757,7 @@ class PriceGroupVersionStructure(GroupOfEntitiesVersionStructure):
         | CappingRulePriceRef
         | FareProductPriceRef
         | FarePriceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -869,7 +869,7 @@ class TimeStructureFactorVersionStructure(FareStructureFactorVersionStructure):
     class Meta:
         name = "TimeStructureFactor_VersionStructure"
 
-    tariff_ref: None | ParkingTariffRef | TariffRef = field(
+    tariff_ref: ParkingTariffRef | TariffRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -887,7 +887,7 @@ class TimeStructureFactorVersionStructure(FareStructureFactorVersionStructure):
             ),
         },
     )
-    time_interval_ref: None | TimeIntervalRef = field(
+    time_interval_ref: TimeIntervalRef | None = field(
         default=None,
         metadata={
             "name": "TimeIntervalRef",
@@ -895,7 +895,7 @@ class TimeStructureFactorVersionStructure(FareStructureFactorVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_unit_ref: None | TimeUnitRef = field(
+    time_unit_ref: TimeUnitRef | None = field(
         default=None,
         metadata={
             "name": "TimeUnitRef",
@@ -904,10 +904,10 @@ class TimeStructureFactorVersionStructure(FareStructureFactorVersionStructure):
         },
     )
     quality_structure_factor_ref: (
-        None
-        | FareQuotaFactorRef
+        FareQuotaFactorRef
         | FareDemandFactorRef
         | QualityStructureFactorRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -938,7 +938,7 @@ class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
     class Meta:
         name = "ParkingChargeBand_VersionStructure"
 
-    parking_properties_ref: None | ParkingPropertiesRef = field(
+    parking_properties_ref: ParkingPropertiesRef | None = field(
         default=None,
         metadata={
             "name": "ParkingPropertiesRef",
@@ -946,7 +946,7 @@ class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_vehicle_type: None | ParkingVehicleEnumeration = field(
+    parking_vehicle_type: ParkingVehicleEnumeration | None = field(
         default=None,
         metadata={
             "name": "ParkingVehicleType",
@@ -955,12 +955,12 @@ class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
         },
     )
     transport_type_ref_or_vehicle_type_ref: (
-        None
-        | SimpleVehicleTypeRef
+        SimpleVehicleTypeRef
         | CompoundTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -994,7 +994,7 @@ class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
             ),
         },
     )
-    maximum_stay: None | XmlDuration = field(
+    maximum_stay: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumStay",
@@ -1002,7 +1002,7 @@ class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | FarePricesRelStructure = field(
+    prices: FarePricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1050,7 +1050,7 @@ class ParkingPriceVersionedChildStructure(FarePriceVersionedChildStructure):
         name = "ParkingPrice_VersionedChildStructure"
 
     parking_tariff_ref_or_parking_charge_band: (
-        None | ParkingTariffRef | ParkingChargeBand
+        ParkingTariffRef | ParkingChargeBand | None
     ) = field(
         default=None,
         metadata={
@@ -1082,7 +1082,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "Cell_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -1090,7 +1090,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -1099,8 +1099,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     choice: (
-        None
-        | FarePriceVersionedChildStructure
+        FarePriceVersionedChildStructure
         | CustomerPurchasePackagePriceRef
         | ParkingPriceRef
         | TimeIntervalPriceRef
@@ -1137,6 +1136,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         | GeographicalUnitPrice
         | SeriesConstraintPrice
         | PriceGroupRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -1736,7 +1736,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     group_of_distance_matrix_elements_ref: (
-        None | GroupOfDistanceMatrixElementsRef
+        GroupOfDistanceMatrixElementsRef | None
     ) = field(
         default=None,
         metadata={
@@ -1745,7 +1745,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_type: None | RelativeDirectionEnumeration = field(
+    direction_type: RelativeDirectionEnumeration | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -1754,7 +1754,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "empty_value": "both",
         },
     )
-    routing_type: None | RoutingTypeEnumeration = field(
+    routing_type: RoutingTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "RoutingType",
@@ -1763,7 +1763,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "empty_value": "both",
         },
     )
-    transport_organisation_ref: None | AuthorityRef | OperatorRef = field(
+    transport_organisation_ref: AuthorityRef | OperatorRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -1781,7 +1781,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    group_of_lines_ref: None | NetworkRef | GroupOfLinesRef = field(
+    group_of_lines_ref: NetworkRef | GroupOfLinesRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -1799,7 +1799,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    line_ref: None | FlexibleLineRef | LineRef = field(
+    line_ref: FlexibleLineRef | LineRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -1818,13 +1818,13 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     stop_place_ref_or_site_ref: (
-        None
-        | TaxiRankRef
+        TaxiRankRef
         | StopPlaceRef
         | ParkingRef
         | PointOfInterestRef
         | ServiceSiteRef
         | SiteRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -1864,7 +1864,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     vehicle_meeting_place_ref: (
-        None | VehiclePoolingMeetingPlaceRef | VehicleMeetingPlaceRef
+        VehiclePoolingMeetingPlaceRef | VehicleMeetingPlaceRef | None
     ) = field(
         default=None,
         metadata={
@@ -1883,7 +1883,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    type_of_parking_ref: None | TypeOfParkingRef = field(
+    type_of_parking_ref: TypeOfParkingRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfParkingRef",
@@ -1891,7 +1891,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tariff_zone_ref: None | TariffZoneRef = field(
+    tariff_zone_ref: TariffZoneRef | None = field(
         default=None,
         metadata={
             "name": "TariffZoneRef",
@@ -1899,7 +1899,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_section_ref: None | FareSectionRef = field(
+    fare_section_ref: FareSectionRef | None = field(
         default=None,
         metadata={
             "name": "FareSectionRef",
@@ -1907,7 +1907,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_class: None | FareClass = field(
+    fare_class: FareClass | None = field(
         default=None,
         metadata={
             "name": "FareClass",
@@ -1915,7 +1915,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    class_of_use_ref: None | ClassOfUseRef = field(
+    class_of_use_ref: ClassOfUseRef | None = field(
         default=None,
         metadata={
             "name": "ClassOfUseRef",
@@ -1924,7 +1924,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     facility_set_ref: (
-        None | ServiceFacilitySetRef | SiteFacilitySetRef | FacilitySetRef
+        ServiceFacilitySetRef | SiteFacilitySetRef | FacilitySetRef | None
     ) = field(
         default=None,
         metadata={
@@ -1948,7 +1948,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    type_of_product_category_ref: None | TypeOfProductCategoryRef = field(
+    type_of_product_category_ref: TypeOfProductCategoryRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfProductCategoryRef",
@@ -1956,7 +1956,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_service_ref: None | TypeOfServiceRef = field(
+    type_of_service_ref: TypeOfServiceRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfServiceRef",
@@ -1965,13 +1965,13 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     choice_2: (
-        None
-        | TemplateServiceJourneyRef
+        TemplateServiceJourneyRef
         | ServiceJourneyRef
         | SingleJourneyRef
         | TrainNumberRef
         | GroupOfServicesRef
         | GroupOfSingleJourneysRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -2011,12 +2011,12 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     transport_type_ref_or_vehicle_type_ref: (
-        None
-        | SimpleVehicleTypeRef
+        SimpleVehicleTypeRef
         | CompoundTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -2050,7 +2050,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    vehicle_model_ref: None | VehicleModelRef = field(
+    vehicle_model_ref: VehicleModelRef | None = field(
         default=None,
         metadata={
             "name": "VehicleModelRef",
@@ -2059,7 +2059,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     vehicle_model_profile_ref: (
-        None | CycleModelProfileRef | CarModelProfileRef
+        CycleModelProfileRef | CarModelProfileRef | None
     ) = field(
         default=None,
         metadata={
@@ -2079,8 +2079,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     choice_3: (
-        None
-        | RetailDeviceRef
+        RetailDeviceRef
         | OnlineServiceRef
         | VehicleRentalServiceRef
         | VehicleSharingServiceRef
@@ -2143,6 +2142,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         | VehicleEquipmentRef
         | PassengerEquipmentRef
         | EquipmentRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -2466,7 +2466,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    type_of_fare_product_ref: None | TypeOfFareProductRef = field(
+    type_of_fare_product_ref: TypeOfFareProductRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfFareProductRef",
@@ -2475,7 +2475,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
         },
     )
     distribution_channel_ref_or_group_of_distribution_channels_ref: (
-        None | DistributionChannelRef | GroupOfDistributionChannelsRef
+        DistributionChannelRef | GroupOfDistributionChannelsRef | None
     ) = field(
         default=None,
         metadata={
@@ -2494,7 +2494,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    payment_method: None | PaymentMethodEnumeration = field(
+    payment_method: PaymentMethodEnumeration | None = field(
         default=None,
         metadata={
             "name": "PaymentMethod",
@@ -2502,7 +2502,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_payment_method_ref: None | TypeOfPaymentMethodRef = field(
+    type_of_payment_method_ref: TypeOfPaymentMethodRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfPaymentMethodRef",
@@ -2510,7 +2510,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_travel_document_ref: None | TypeOfTravelDocumentRef = field(
+    type_of_travel_document_ref: TypeOfTravelDocumentRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfTravelDocumentRef",
@@ -2518,7 +2518,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_table_ref: None | StandardFareTableRef | FareTableRef = field(
+    fare_table_ref: StandardFareTableRef | FareTableRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -2536,7 +2536,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    column_ref: None | FareTableColumnRefStructure = field(
+    column_ref: FareTableColumnRefStructure | None = field(
         default=None,
         metadata={
             "name": "ColumnRef",
@@ -2544,7 +2544,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    row_ref: None | FareTableRowRefStructure = field(
+    row_ref: FareTableRowRefStructure | None = field(
         default=None,
         metadata={
             "name": "RowRef",
@@ -2552,7 +2552,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -2560,7 +2560,7 @@ class CellVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2855,7 +2855,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "FareTable_VersionStructure"
 
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -2863,7 +2863,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -2871,7 +2871,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rounding_ref: None | RoundingRef = field(
+    rounding_ref: RoundingRef | None = field(
         default=None,
         metadata={
             "name": "RoundingRef",
@@ -2879,7 +2879,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_fare_table_ref: None | TypeOfFareTableRef = field(
+    type_of_fare_table_ref: TypeOfFareTableRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfFareTableRef",
@@ -2887,7 +2887,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices_for: None | PriceableObjectRefsRelStructure = field(
+    prices_for: PriceableObjectRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "pricesFor",
@@ -2895,7 +2895,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    used_in: None | UsedInRefsRelStructure = field(
+    used_in: UsedInRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "usedIn",
@@ -2904,8 +2904,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -2915,6 +2914,7 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -2973,42 +2973,42 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
             ),
         },
     )
-    limitations: None | UsageParameterRefsRelStructure = field(
+    limitations: UsageParameterRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    specifics: None | FareTableSpecificsStructure = field(
+    specifics: FareTableSpecificsStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    columns: None | FareTableColumnsRelStructure = field(
+    columns: FareTableColumnsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rows: None | FareTableRowsRelStructure = field(
+    rows: FareTableRowsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    includes: None | FareTablesRelStructure = field(
+    includes: FareTablesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    embargo_until: None | XmlDateTime = field(
+    embargo_until: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "EmbargoUntil",
@@ -3016,21 +3016,21 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | FarePricesRelStructure = field(
+    prices: FarePricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    cells: None | CellsRelStructure = field(
+    cells: CellsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",

@@ -40,7 +40,7 @@ class SubscriptionTerminatedNotificationStructure(ProducerResponseStructure):
             "min_occurs": 1,
         },
     )
-    description: None | ErrorDescriptionStructure = field(
+    description: ErrorDescriptionStructure | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -48,7 +48,7 @@ class SubscriptionTerminatedNotificationStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    extensions: None | Extensions1 = field(
+    extensions: Extensions1 | None = field(
         default=None,
         metadata={
             "name": "Extensions",

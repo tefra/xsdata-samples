@@ -23,7 +23,7 @@ class ServiceJourneyPatternInterchangeVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    from_visit_number: None | int = field(
+    from_visit_number: int | None = field(
         default=None,
         metadata={
             "name": "FromVisitNumber",
@@ -39,7 +39,7 @@ class ServiceJourneyPatternInterchangeVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    to_visit_number: None | int = field(
+    to_visit_number: int | None = field(
         default=None,
         metadata={
             "name": "ToVisitNumber",

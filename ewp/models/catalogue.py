@@ -181,7 +181,7 @@ class HttpwithOptionalLang:
             "pattern": r"https?://.+",
         }
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -206,7 +206,7 @@ class MultilineStringWithOptionalLang(MultilineString):
     class Meta:
         target_namespace = "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd"
 
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -240,7 +240,7 @@ class StringWithOptionalLang:
         target_namespace = "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd"
 
     value: str = field()
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -368,7 +368,7 @@ class ManifestApiEntryBase:
             "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
         },
     )
-    admin_notes: None | AdminNotes = field(
+    admin_notes: AdminNotes | None = field(
         default=None,
         metadata={
             "name": "admin-notes",
@@ -552,7 +552,7 @@ class Host:
             "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
         },
     )
-    admin_notes: None | AdminNotes = field(
+    admin_notes: AdminNotes | None = field(
         default=None,
         metadata={
             "name": "admin-notes",
@@ -560,7 +560,7 @@ class Host:
             "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
         },
     )
-    apis_implemented: None | ApisImplemented = field(
+    apis_implemented: ApisImplemented | None = field(
         default=None,
         metadata={
             "name": "apis-implemented",
@@ -568,21 +568,21 @@ class Host:
             "namespace": "https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1",
         },
     )
-    institutions_covered: None | Host.InstitutionsCovered = field(
+    institutions_covered: Host.InstitutionsCovered | None = field(
         default=None,
         metadata={
             "name": "institutions-covered",
             "type": "Element",
         },
     )
-    client_credentials_in_use: None | Host.ClientCredentialsInUse = field(
+    client_credentials_in_use: Host.ClientCredentialsInUse | None = field(
         default=None,
         metadata={
             "name": "client-credentials-in-use",
             "type": "Element",
         },
     )
-    server_credentials_in_use: None | Host.ServerCredentialsInUse = field(
+    server_credentials_in_use: Host.ServerCredentialsInUse | None = field(
         default=None,
         metadata={
             "name": "server-credentials-in-use",
@@ -695,7 +695,7 @@ class Catalogue:
             "type": "Element",
         }
     )
-    binaries: None | Catalogue.Binaries = field(
+    binaries: Catalogue.Binaries | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -750,7 +750,7 @@ class Catalogue:
                 "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
             },
         )
-        admin_notes: None | AdminNotes = field(
+        admin_notes: AdminNotes | None = field(
             default=None,
             metadata={
                 "name": "admin-notes",
@@ -758,14 +758,14 @@ class Catalogue:
                 "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
             },
         )
-        apis_implemented: None | ApisImplemented = field(
+        apis_implemented: ApisImplemented | None = field(
             default=None,
             metadata={
                 "name": "apis-implemented",
                 "type": "Element",
             },
         )
-        institutions_covered: None | Catalogue.Host.InstitutionsCovered = (
+        institutions_covered: Catalogue.Host.InstitutionsCovered | None = (
             field(
                 default=None,
                 metadata={
@@ -775,7 +775,7 @@ class Catalogue:
             )
         )
         client_credentials_in_use: (
-            None | Catalogue.Host.ClientCredentialsInUse
+            Catalogue.Host.ClientCredentialsInUse | None
         ) = field(
             default=None,
             metadata={
@@ -784,7 +784,7 @@ class Catalogue:
             },
         )
         server_credentials_in_use: (
-            None | Catalogue.Host.ServerCredentialsInUse
+            Catalogue.Host.ServerCredentialsInUse | None
         ) = field(
             default=None,
             metadata={

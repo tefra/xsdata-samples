@@ -70,7 +70,7 @@ class AirFareDisplayModifiers:
             "max_occurs": 3,
         },
     )
-    cabin_class: None | CabinClass1 = field(
+    cabin_class: CabinClass1 | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
@@ -78,7 +78,7 @@ class AirFareDisplayModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    penalty_fare_information: None | PenaltyFareInformation = field(
+    penalty_fare_information: PenaltyFareInformation | None = field(
         default=None,
         metadata={
             "name": "PenaltyFareInformation",
@@ -100,21 +100,21 @@ class AirFareDisplayModifiers:
             "type": "Attribute",
         },
     )
-    departure_date: None | XmlDate = field(
+    departure_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",
             "type": "Attribute",
         },
     )
-    ticketing_date: None | XmlDate = field(
+    ticketing_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TicketingDate",
             "type": "Attribute",
         },
     )
-    return_date: None | XmlDate = field(
+    return_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ReturnDate",
@@ -135,14 +135,14 @@ class AirFareDisplayModifiers:
             "type": "Attribute",
         },
     )
-    fares_indicator: None | TypeFaresIndicator = field(
+    fares_indicator: TypeFaresIndicator | None = field(
         default=None,
         metadata={
             "name": "FaresIndicator",
             "type": "Attribute",
         },
     )
-    currency_type: None | str = field(
+    currency_type: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyType",
@@ -150,28 +150,28 @@ class AirFareDisplayModifiers:
             "length": 3,
         },
     )
-    include_taxes: None | bool = field(
+    include_taxes: bool | None = field(
         default=None,
         metadata={
             "name": "IncludeTaxes",
             "type": "Attribute",
         },
     )
-    include_estimated_taxes: None | bool = field(
+    include_estimated_taxes: bool | None = field(
         default=None,
         metadata={
             "name": "IncludeEstimatedTaxes",
             "type": "Attribute",
         },
     )
-    include_surcharges: None | bool = field(
+    include_surcharges: bool | None = field(
         default=None,
         metadata={
             "name": "IncludeSurcharges",
             "type": "Attribute",
         },
     )
-    global_indicator: None | TypeAtpcoglobalIndicator = field(
+    global_indicator: TypeAtpcoglobalIndicator | None = field(
         default=None,
         metadata={
             "name": "GlobalIndicator",
@@ -206,7 +206,7 @@ class AirFareDisplayModifiers:
             "type": "Attribute",
         },
     )
-    validated_fares_only: None | bool = field(
+    validated_fares_only: bool | None = field(
         default=None,
         metadata={
             "name": "ValidatedFaresOnly",
@@ -220,7 +220,7 @@ class AirFareDisplayModifiers:
             "type": "Attribute",
         },
     )
-    filed_currency: None | str = field(
+    filed_currency: str | None = field(
         default=None,
         metadata={
             "name": "FiledCurrency",

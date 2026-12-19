@@ -38,14 +38,14 @@ class Embargo:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",
@@ -53,14 +53,14 @@ class Embargo:
             "length": 2,
         },
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -68,21 +68,21 @@ class Embargo:
             "max_length": 30,
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",
             "type": "Attribute",
         },
     )
-    secondary_type: None | str = field(
+    secondary_type: str | None = field(
         default=None,
         metadata={
             "name": "SecondaryType",
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -91,14 +91,14 @@ class Embargo:
             "max_length": 128,
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "Url",
             "type": "Attribute",
         },
     )
-    service_sub_code: None | str = field(
+    service_sub_code: str | None = field(
         default=None,
         metadata={
             "name": "ServiceSubCode",

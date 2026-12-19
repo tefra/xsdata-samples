@@ -13,20 +13,20 @@ class TError(TRootElement):
     class Meta:
         name = "tError"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    error_code: None | str = field(
+    error_code: str | None = field(
         default=None,
         metadata={
             "name": "errorCode",
             "type": "Attribute",
         },
     )
-    structure_ref: None | QName = field(
+    structure_ref: QName | None = field(
         default=None,
         metadata={
             "name": "structureRef",

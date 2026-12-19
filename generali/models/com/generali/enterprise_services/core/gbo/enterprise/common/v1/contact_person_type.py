@@ -35,7 +35,7 @@ class ContactPersonType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         }
     )
-    contact_points: None | ContactPersonTypeContactPoints = field(
+    contact_points: ContactPersonTypeContactPoints | None = field(
         default=None,
         metadata={
             "name": "ContactPoints",

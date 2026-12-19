@@ -28,7 +28,7 @@ class DsakeyValueType:
     class Meta:
         name = "DSAKeyValueType"
 
-    p: None | bytes = field(
+    p: bytes | None = field(
         default=None,
         metadata={
             "name": "P",
@@ -37,7 +37,7 @@ class DsakeyValueType:
             "format": "base64",
         },
     )
-    q: None | bytes = field(
+    q: bytes | None = field(
         default=None,
         metadata={
             "name": "Q",
@@ -46,7 +46,7 @@ class DsakeyValueType:
             "format": "base64",
         },
     )
-    g: None | bytes = field(
+    g: bytes | None = field(
         default=None,
         metadata={
             "name": "G",
@@ -63,7 +63,7 @@ class DsakeyValueType:
             "format": "base64",
         }
     )
-    j: None | bytes = field(
+    j: bytes | None = field(
         default=None,
         metadata={
             "name": "J",
@@ -72,7 +72,7 @@ class DsakeyValueType:
             "format": "base64",
         },
     )
-    seed: None | bytes = field(
+    seed: bytes | None = field(
         default=None,
         metadata={
             "name": "Seed",
@@ -81,7 +81,7 @@ class DsakeyValueType:
             "format": "base64",
         },
     )
-    pgen_counter: None | bytes = field(
+    pgen_counter: bytes | None = field(
         default=None,
         metadata={
             "name": "PgenCounter",
@@ -140,21 +140,21 @@ class MgmtData:
 
 @dataclass(frozen=True, kw_only=True)
 class ObjectType:
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
             "type": "Attribute",
         },
     )
-    mime_type: None | str = field(
+    mime_type: str | None = field(
         default=None,
         metadata={
             "name": "MimeType",
             "type": "Attribute",
         },
     )
-    encoding: None | str = field(
+    encoding: str | None = field(
         default=None,
         metadata={
             "name": "Encoding",
@@ -176,7 +176,7 @@ class PgpdataType:
     class Meta:
         name = "PGPDataType"
 
-    pgpkey_id: None | bytes = field(
+    pgpkey_id: bytes | None = field(
         default=None,
         metadata={
             "name": "PGPKeyID",
@@ -185,7 +185,7 @@ class PgpdataType:
             "format": "base64",
         },
     )
-    pgpkey_packet: None | bytes = field(
+    pgpkey_packet: bytes | None = field(
         default=None,
         metadata={
             "name": "PGPKeyPacket",
@@ -285,7 +285,7 @@ class SignaturePropertyType:
             "type": "Attribute",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -309,7 +309,7 @@ class SignatureValueType:
             "format": "base64",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -526,7 +526,7 @@ class SignaturePropertiesType:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -574,7 +574,7 @@ class Transforms(TransformsType):
 
 @dataclass(frozen=True, kw_only=True)
 class ReferenceType:
-    transforms: None | Transforms = field(
+    transforms: Transforms | None = field(
         default=None,
         metadata={
             "name": "Transforms",
@@ -596,21 +596,21 @@ class ReferenceType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
             "type": "Attribute",
         },
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "name": "URI",
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -621,7 +621,7 @@ class ReferenceType:
 
 @dataclass(frozen=True, kw_only=True)
 class RetrievalMethodType:
-    transforms: None | Transforms = field(
+    transforms: Transforms | None = field(
         default=None,
         metadata={
             "name": "Transforms",
@@ -629,14 +629,14 @@ class RetrievalMethodType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         },
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "name": "URI",
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -659,7 +659,7 @@ class RetrievalMethod(RetrievalMethodType):
 
 @dataclass(frozen=True, kw_only=True)
 class KeyInfoType:
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -724,7 +724,7 @@ class ManifestType:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -758,7 +758,7 @@ class SignedInfoType:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -801,7 +801,7 @@ class SignatureType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         }
     )
-    key_info: None | KeyInfo = field(
+    key_info: KeyInfo | None = field(
         default=None,
         metadata={
             "name": "KeyInfo",
@@ -817,7 +817,7 @@ class SignatureType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",

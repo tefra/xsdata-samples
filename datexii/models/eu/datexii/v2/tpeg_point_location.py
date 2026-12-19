@@ -25,7 +25,7 @@ class TpegPointLocation:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    tpeg_point_location_extension: None | ExtensionType = field(
+    tpeg_point_location_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegPointLocationExtension",

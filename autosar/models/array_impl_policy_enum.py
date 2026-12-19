@@ -30,14 +30,14 @@ class ArrayImplPolicyEnum:
         name = "ARRAY-IMPL-POLICY-ENUM"
 
     value: ArrayImplPolicyEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

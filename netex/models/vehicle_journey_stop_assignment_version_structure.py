@@ -43,10 +43,10 @@ class VehicleJourneyStopAssignmentVersionStructure(
         },
     )
     passenger_stop_assignment_ref: (
-        None
-        | VehicleJourneyStopAssignmentRef
+        VehicleJourneyStopAssignmentRef
         | DynamicStopAssignmentRef
         | PassengerStopAssignmentRef
+        | None
     ) = field(
         default=None,
         metadata={

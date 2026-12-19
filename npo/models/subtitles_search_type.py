@@ -14,35 +14,35 @@ class SubtitlesSearchType:
     class Meta:
         name = "subtitlesSearchType"
 
-    text: None | SimpleMatcherType = field(
+    text: SimpleMatcherType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    mids: None | TextMatcherListType = field(
+    mids: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    types: None | TextMatcherListType = field(
+    types: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    languages: None | TextMatcherListType = field(
+    languages: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

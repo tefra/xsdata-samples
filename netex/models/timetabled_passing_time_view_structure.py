@@ -15,7 +15,7 @@ class TimetabledPassingTimeViewStructure(PassingTimeViewStructure):
     class Meta:
         name = "TimetabledPassingTime_ViewStructure"
 
-    arrival_time: None | XmlTime = field(
+    arrival_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
@@ -23,7 +23,7 @@ class TimetabledPassingTimeViewStructure(PassingTimeViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    arrival_day_offset: None | int = field(
+    arrival_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "ArrivalDayOffset",
@@ -31,7 +31,7 @@ class TimetabledPassingTimeViewStructure(PassingTimeViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_time: None | XmlTime = field(
+    departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
@@ -39,7 +39,7 @@ class TimetabledPassingTimeViewStructure(PassingTimeViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_day_offset: None | int = field(
+    departure_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DepartureDayOffset",
@@ -48,7 +48,7 @@ class TimetabledPassingTimeViewStructure(PassingTimeViewStructure):
             "empty_value": "0",
         },
     )
-    waiting_time: None | XmlDuration = field(
+    waiting_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "WaitingTime",
@@ -56,7 +56,7 @@ class TimetabledPassingTimeViewStructure(PassingTimeViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    headway: None | HeadwayIntervalStructure = field(
+    headway: HeadwayIntervalStructure | None = field(
         default=None,
         metadata={
             "name": "Headway",

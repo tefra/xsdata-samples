@@ -113,8 +113,8 @@ class TransformationPropsToServiceInterfaceElementMapping:
         }
     )
     short_name_fragments: (
-        None
-        | TransformationPropsToServiceInterfaceElementMapping.ShortNameFragments
+        TransformationPropsToServiceInterfaceElementMapping.ShortNameFragments
+        | None
     ) = field(
         default=None,
         metadata={
@@ -123,7 +123,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -131,7 +131,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -139,7 +139,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -147,7 +147,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -155,7 +155,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -164,7 +164,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
         },
     )
     annotations: (
-        None | TransformationPropsToServiceInterfaceElementMapping.Annotations
+        TransformationPropsToServiceInterfaceElementMapping.Annotations | None
     ) = field(
         default=None,
         metadata={
@@ -174,7 +174,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
         },
     )
     event_refs: (
-        None | TransformationPropsToServiceInterfaceElementMapping.EventRefs
+        TransformationPropsToServiceInterfaceElementMapping.EventRefs | None
     ) = field(
         default=None,
         metadata={
@@ -184,7 +184,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
         },
     )
     field_refs: (
-        None | TransformationPropsToServiceInterfaceElementMapping.FieldRefs
+        TransformationPropsToServiceInterfaceElementMapping.FieldRefs | None
     ) = field(
         default=None,
         metadata={
@@ -194,7 +194,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
         },
     )
     method_refs: (
-        None | TransformationPropsToServiceInterfaceElementMapping.MethodRefs
+        TransformationPropsToServiceInterfaceElementMapping.MethodRefs | None
     ) = field(
         default=None,
         metadata={
@@ -204,8 +204,8 @@ class TransformationPropsToServiceInterfaceElementMapping:
         },
     )
     tlv_data_id_definition_refs: (
-        None
-        | TransformationPropsToServiceInterfaceElementMapping.TlvDataIdDefinitionRefs
+        TransformationPropsToServiceInterfaceElementMapping.TlvDataIdDefinitionRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -215,8 +215,8 @@ class TransformationPropsToServiceInterfaceElementMapping:
         },
     )
     transformation_props_ref: (
-        None
-        | TransformationPropsToServiceInterfaceElementMapping.TransformationPropsRef
+        TransformationPropsToServiceInterfaceElementMapping.TransformationPropsRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -225,14 +225,14 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -240,7 +240,7 @@ class TransformationPropsToServiceInterfaceElementMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

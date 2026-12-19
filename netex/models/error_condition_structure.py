@@ -22,8 +22,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 @dataclass(kw_only=True)
 class ErrorConditionStructure:
     choice: (
-        None
-        | ServiceNotAvailableError
+        ServiceNotAvailableError
         | CapabilityNotSupportedError
         | AccessNotAllowedError
         | InvalidDataReferencesError
@@ -33,6 +32,7 @@ class ErrorConditionStructure:
         | UnknownExtensionsError
         | AllowedResourceUsageExceededError
         | OtherError
+        | None
     ) = field(
         default=None,
         metadata={
@@ -91,7 +91,7 @@ class ErrorConditionStructure:
             ),
         },
     )
-    description: None | NaturalLanguageStringStructure = field(
+    description: NaturalLanguageStringStructure | None = field(
         default=None,
         metadata={
             "name": "Description",

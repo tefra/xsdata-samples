@@ -14,7 +14,7 @@ class DescriptionType:
         name = "descriptionType"
 
     value: str = field()
-    type_value: None | TextualTypeEnum = field(
+    type_value: TextualTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",

@@ -33,7 +33,7 @@ class BinaryManifestItemPointerValue:
     class Meta:
         name = "BINARY-MANIFEST-ITEM-POINTER-VALUE"
 
-    address: None | Address = field(
+    address: Address | None = field(
         default=None,
         metadata={
             "name": "ADDRESS",
@@ -41,7 +41,7 @@ class BinaryManifestItemPointerValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol: None | SymbolString = field(
+    symbol: SymbolString | None = field(
         default=None,
         metadata={
             "name": "SYMBOL",
@@ -49,14 +49,14 @@ class BinaryManifestItemPointerValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

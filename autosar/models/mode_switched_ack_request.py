@@ -30,7 +30,7 @@ class ModeSwitchedAckRequest:
     class Meta:
         name = "MODE-SWITCHED-ACK-REQUEST"
 
-    timeout: None | TimeValue = field(
+    timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT",
@@ -38,14 +38,14 @@ class ModeSwitchedAckRequest:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

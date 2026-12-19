@@ -15,7 +15,7 @@ class ContactVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Contact_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -23,7 +23,7 @@ class ContactVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    contact_details: None | ContactDetailsStructure = field(
+    contact_details: ContactDetailsStructure | None = field(
         default=None,
         metadata={
             "name": "ContactDetails",
@@ -31,7 +31,7 @@ class ContactVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    contact_type: None | ContactTypeEnumeration = field(
+    contact_type: ContactTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "ContactType",

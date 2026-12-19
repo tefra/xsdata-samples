@@ -23,7 +23,7 @@ class BrandedFareAdminPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        branded_fare_admin_rsp: None | BrandedFareAdminRsp = field(
+        branded_fare_admin_rsp: BrandedFareAdminRsp | None = field(
             default=None,
             metadata={
                 "name": "BrandedFareAdminRsp",
@@ -31,7 +31,7 @@ class BrandedFareAdminPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | BrandedFareAdminPortTypeServiceOutput.Body.Fault = field(
+        fault: BrandedFareAdminPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class BrandedFareAdminPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class BrandedFareAdminPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | BrandedFareAdminPortTypeServiceOutput.Body.Fault.Detail
+                BrandedFareAdminPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class BrandedFareAdminPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

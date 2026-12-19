@@ -108,7 +108,7 @@ class CompositionPPortToExecutablePPortMapping:
         }
     )
     short_name_fragments: (
-        None | CompositionPPortToExecutablePPortMapping.ShortNameFragments
+        CompositionPPortToExecutablePPortMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -117,7 +117,7 @@ class CompositionPPortToExecutablePPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -125,7 +125,7 @@ class CompositionPPortToExecutablePPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -133,7 +133,7 @@ class CompositionPPortToExecutablePPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -141,7 +141,7 @@ class CompositionPPortToExecutablePPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -149,7 +149,7 @@ class CompositionPPortToExecutablePPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -158,7 +158,7 @@ class CompositionPPortToExecutablePPortMapping:
         },
     )
     annotations: (
-        None | CompositionPPortToExecutablePPortMapping.Annotations
+        CompositionPPortToExecutablePPortMapping.Annotations | None
     ) = field(
         default=None,
         metadata={
@@ -167,7 +167,7 @@ class CompositionPPortToExecutablePPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -176,7 +176,7 @@ class CompositionPPortToExecutablePPortMapping:
         },
     )
     process_design_ref: (
-        None | CompositionPPortToExecutablePPortMapping.ProcessDesignRef
+        CompositionPPortToExecutablePPortMapping.ProcessDesignRef | None
     ) = field(
         default=None,
         metadata={
@@ -186,7 +186,7 @@ class CompositionPPortToExecutablePPortMapping:
         },
     )
     executable_provided_port_iref: (
-        None | PPortPrototypeInExecutableInstanceRef
+        PPortPrototypeInExecutableInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -196,7 +196,7 @@ class CompositionPPortToExecutablePPortMapping:
         },
     )
     sw_cluster_design_provided_port_iref: (
-        None | PPortPrototypeInSoftwareClusterDesignInstanceRef
+        PPortPrototypeInSoftwareClusterDesignInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -205,14 +205,14 @@ class CompositionPPortToExecutablePPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -220,7 +220,7 @@ class CompositionPPortToExecutablePPortMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

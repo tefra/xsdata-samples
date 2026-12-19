@@ -157,7 +157,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswCompositionTiming.ShortNameFragments = (
+    short_name_fragments: BswCompositionTiming.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -167,7 +167,7 @@ class BswCompositionTiming:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -175,7 +175,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -183,7 +183,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -191,7 +191,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -199,7 +199,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -207,7 +207,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BswCompositionTiming.Annotations = field(
+    annotations: BswCompositionTiming.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -215,7 +215,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -223,7 +223,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_conditions: None | BswCompositionTiming.TimingConditions = field(
+    timing_conditions: BswCompositionTiming.TimingConditions | None = field(
         default=None,
         metadata={
             "name": "TIMING-CONDITIONS",
@@ -231,7 +231,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_descriptions: None | BswCompositionTiming.TimingDescriptions = (
+    timing_descriptions: BswCompositionTiming.TimingDescriptions | None = (
         field(
             default=None,
             metadata={
@@ -241,7 +241,7 @@ class BswCompositionTiming:
             },
         )
     )
-    timing_guarantees: None | BswCompositionTiming.TimingGuarantees = field(
+    timing_guarantees: BswCompositionTiming.TimingGuarantees | None = field(
         default=None,
         metadata={
             "name": "TIMING-GUARANTEES",
@@ -249,7 +249,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_requirements: None | BswCompositionTiming.TimingRequirements = (
+    timing_requirements: BswCompositionTiming.TimingRequirements | None = (
         field(
             default=None,
             metadata={
@@ -259,7 +259,7 @@ class BswCompositionTiming:
             },
         )
     )
-    timing_resource: None | TimingExtensionResource = field(
+    timing_resource: TimingExtensionResource | None = field(
         default=None,
         metadata={
             "name": "TIMING-RESOURCE",
@@ -267,7 +267,7 @@ class BswCompositionTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    implementation_refs: None | BswCompositionTiming.ImplementationRefs = (
+    implementation_refs: BswCompositionTiming.ImplementationRefs | None = (
         field(
             default=None,
             metadata={
@@ -277,14 +277,14 @@ class BswCompositionTiming:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -292,7 +292,7 @@ class BswCompositionTiming:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

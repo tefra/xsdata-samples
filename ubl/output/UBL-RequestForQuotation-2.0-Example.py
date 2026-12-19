@@ -357,7 +357,7 @@ obj = RequestForQuotation(
                     value='1'
                 ),
                 quantity=Quantity(
-                    value=Decimal('100'),
+                    value=Decimal(100),
                     unit_code='KGM'
                 ),
                 item=Item(

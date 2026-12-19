@@ -21,7 +21,7 @@ class RequestLocationType:
     """
 
     value: str = field()
-    location_code: None | str = field(
+    location_code: str | None = field(
         default=None,
         metadata={
             "name": "LocationCode",
@@ -29,7 +29,7 @@ class RequestLocationType:
             "pattern": r"[A-Z]{1,8}",
         },
     )
-    airports_group: None | str = field(
+    airports_group: str | None = field(
         default=None,
         metadata={
             "name": "AirportsGroup",

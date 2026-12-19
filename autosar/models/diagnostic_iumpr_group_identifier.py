@@ -36,7 +36,7 @@ class DiagnosticIumprGroupIdentifier:
     class Meta:
         name = "DIAGNOSTIC-IUMPR-GROUP-IDENTIFIER"
 
-    group_id: None | NmtokenString = field(
+    group_id: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "GROUP-ID",
@@ -44,7 +44,7 @@ class DiagnosticIumprGroupIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -52,14 +52,14 @@ class DiagnosticIumprGroupIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

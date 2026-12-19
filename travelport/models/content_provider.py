@@ -77,7 +77,7 @@ class ContentProvider:
             "type": "Attribute",
         }
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -102,7 +102,7 @@ class ContentProvider:
             "type": "Attribute",
         }
     )
-    merchandising_achadapter: None | str = field(
+    merchandising_achadapter: str | None = field(
         default=None,
         metadata={
             "name": "MerchandisingACHAdapter",

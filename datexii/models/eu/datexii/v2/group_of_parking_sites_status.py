@@ -23,7 +23,7 @@ class GroupOfParkingSitesStatus(ParkingRecordStatus):
     :ivar group_of_parking_sites_status_extension:
     """
 
-    group_of_parking_sites_status: None | GroupOfParkingSitesStatusEnum = (
+    group_of_parking_sites_status: GroupOfParkingSitesStatusEnum | None = (
         field(
             default=None,
             metadata={
@@ -33,7 +33,7 @@ class GroupOfParkingSitesStatus(ParkingRecordStatus):
             },
         )
     )
-    group_of_parking_sites_status_extension: None | ExtensionType = field(
+    group_of_parking_sites_status_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "groupOfParkingSitesStatusExtension",

@@ -17,7 +17,7 @@ class FreeTextType:
     """
 
     value: str = field()
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "name": "Language",

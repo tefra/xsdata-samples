@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeltaStructure:
-    simple_object_ref: None | SimpleObjectRef = field(
+    simple_object_ref: SimpleObjectRef | None = field(
         default=None,
         metadata={
             "name": "SimpleObjectRef",
@@ -22,7 +22,7 @@ class DeltaStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    from_version_ref: None | SimpleObjectRefStructure = field(
+    from_version_ref: SimpleObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "FromVersionRef",
@@ -37,7 +37,7 @@ class DeltaStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    modification: None | ModificationEnumeration = field(
+    modification: ModificationEnumeration | None = field(
         default=None,
         metadata={
             "name": "Modification",
@@ -46,7 +46,7 @@ class DeltaStructure:
             "empty_value": "revise",
         },
     )
-    delta_values: None | DeltaValuesRelStructure = field(
+    delta_values: DeltaValuesRelStructure | None = field(
         default=None,
         metadata={
             "name": "deltaValues",
@@ -54,13 +54,13 @@ class DeltaStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    created: None | XmlDateTime = field(
+    created: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",

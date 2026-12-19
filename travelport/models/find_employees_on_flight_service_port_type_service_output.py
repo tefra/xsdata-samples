@@ -25,7 +25,7 @@ class FindEmployeesOnFlightServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        find_employees_on_flight_rsp: None | FindEmployeesOnFlightRsp = field(
+        find_employees_on_flight_rsp: FindEmployeesOnFlightRsp | None = field(
             default=None,
             metadata={
                 "name": "FindEmployeesOnFlightRsp",
@@ -34,7 +34,7 @@ class FindEmployeesOnFlightServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | FindEmployeesOnFlightServicePortTypeServiceOutput.Body.Fault
+            FindEmployeesOnFlightServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class FindEmployeesOnFlightServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class FindEmployeesOnFlightServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | FindEmployeesOnFlightServicePortTypeServiceOutput.Body.Fault.Detail
+                FindEmployeesOnFlightServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class FindEmployeesOnFlightServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

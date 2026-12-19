@@ -32,14 +32,14 @@ class AvailableDiscount:
             "max_occurs": 999,
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    percent: None | str = field(
+    percent: str | None = field(
         default=None,
         metadata={
             "name": "Percent",
@@ -47,14 +47,14 @@ class AvailableDiscount:
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
             "type": "Attribute",
         },
     )
-    discount_qualifier: None | str = field(
+    discount_qualifier: str | None = field(
         default=None,
         metadata={
             "name": "DiscountQualifier",

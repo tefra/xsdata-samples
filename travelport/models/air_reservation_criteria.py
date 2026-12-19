@@ -31,21 +31,21 @@ class AirReservationCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    departure_date: None | TypeDateSpec = field(
+    departure_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",
             "type": "Element",
         },
     )
-    arrival_date: None | TypeDateSpec = field(
+    arrival_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "ArrivalDate",
             "type": "Element",
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -54,7 +54,7 @@ class AirReservationCriteria:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -63,14 +63,14 @@ class AirReservationCriteria:
             "white_space": "collapse",
         },
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",
             "type": "Attribute",
         },
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",

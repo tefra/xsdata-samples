@@ -25,7 +25,7 @@ class AlertCMethod2SecondaryPointLocation:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    alert_cmethod2_secondary_point_location_extension: None | ExtensionType = (
+    alert_cmethod2_secondary_point_location_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

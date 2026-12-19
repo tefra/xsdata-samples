@@ -56,7 +56,7 @@ class TimeRangeValueType:
             "max_occurs": 2,
         },
     )
-    valid_from: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    valid_from: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "validFrom",
@@ -64,7 +64,7 @@ class TimeRangeValueType:
             "pattern": r".{5}A1.*",
         },
     )
-    valid_to: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    valid_to: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "validTo",

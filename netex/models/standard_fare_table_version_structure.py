@@ -33,7 +33,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "StandardFareTable_VersionStructure"
 
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -41,7 +41,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -49,7 +49,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rounding_ref: None | RoundingRef = field(
+    rounding_ref: RoundingRef | None = field(
         default=None,
         metadata={
             "name": "RoundingRef",
@@ -57,7 +57,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_fare_table_ref: None | TypeOfFareTableRef = field(
+    type_of_fare_table_ref: TypeOfFareTableRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfFareTableRef",
@@ -65,7 +65,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices_for: None | PriceableObjectRefsRelStructure = field(
+    prices_for: PriceableObjectRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "pricesFor",
@@ -73,7 +73,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    used_in: None | UsedInRefsRelStructure = field(
+    used_in: UsedInRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "usedIn",
@@ -82,8 +82,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -93,6 +92,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -151,7 +151,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
             ),
         },
     )
-    first_class_single: None | Decimal = field(
+    first_class_single: Decimal | None = field(
         default=None,
         metadata={
             "name": "FirstClassSingle",
@@ -166,7 +166,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    first_class_return: None | Decimal = field(
+    first_class_return: Decimal | None = field(
         default=None,
         metadata={
             "name": "FirstClassReturn",
@@ -174,7 +174,7 @@ class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    second_class_return: None | Decimal = field(
+    second_class_return: Decimal | None = field(
         default=None,
         metadata={
             "name": "SecondClassReturn",

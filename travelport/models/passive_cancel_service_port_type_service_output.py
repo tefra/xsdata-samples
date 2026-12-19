@@ -23,7 +23,7 @@ class PassiveCancelServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        passive_cancel_rsp: None | PassiveCancelRsp = field(
+        passive_cancel_rsp: PassiveCancelRsp | None = field(
             default=None,
             metadata={
                 "name": "PassiveCancelRsp",
@@ -31,7 +31,7 @@ class PassiveCancelServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/universal_v52_0",
             },
         )
-        fault: None | PassiveCancelServicePortTypeServiceOutput.Body.Fault = (
+        fault: PassiveCancelServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class PassiveCancelServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class PassiveCancelServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | PassiveCancelServicePortTypeServiceOutput.Body.Fault.Detail
+                PassiveCancelServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class PassiveCancelServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

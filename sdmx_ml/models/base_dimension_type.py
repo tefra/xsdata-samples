@@ -32,7 +32,7 @@ class BaseDimensionType(BaseDimensionBaseType):
             "pattern": r".+\.conceptscheme\.Concept=.+",
         },
     )
-    position: None | int = field(
+    position: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

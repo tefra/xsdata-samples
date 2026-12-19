@@ -27,21 +27,21 @@ class Requisition2:
         name = "Requisition"
         namespace = "http://www.travelport.com/schema/uprofileCommon_v30_0"
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
             "type": "Attribute",
         },
     )
-    category: None | RequisitionCategory2 = field(
+    category: RequisitionCategory2 | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    type_value: None | RequisitionType2 = field(
+    type_value: RequisitionType2 | None = field(
         default=None,
         metadata={
             "name": "Type",

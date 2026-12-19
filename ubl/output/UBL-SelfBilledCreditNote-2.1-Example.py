@@ -470,7 +470,7 @@ obj = SelfBilledCreditNote(
                 ),
             ],
             amount=Amount(
-                value=Decimal('100'),
+                value=Decimal(100),
                 currency_id='EUR'
             )
         ),
@@ -484,7 +484,7 @@ obj = SelfBilledCreditNote(
                 ),
             ],
             amount=Amount(
-                value=Decimal('100'),
+                value=Decimal(100),
                 currency_id='EUR'
             )
         ),
@@ -512,7 +512,7 @@ obj = SelfBilledCreditNote(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('20')
+                            value=Decimal(20)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -525,7 +525,7 @@ obj = SelfBilledCreditNote(
                 ),
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         currency_id='EUR'
                     ),
                     tax_amount=TaxAmount(
@@ -539,7 +539,7 @@ obj = SelfBilledCreditNote(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('10')
+                            value=Decimal(10)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -552,11 +552,11 @@ obj = SelfBilledCreditNote(
                 ),
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
-                        value=Decimal('-25'),
+                        value=Decimal(-25),
                         currency_id='EUR'
                     ),
                     tax_amount=TaxAmount(
-                        value=Decimal('0'),
+                        value=Decimal(0),
                         currency_id='EUR'
                     ),
                     tax_category=TaxCategory(
@@ -566,7 +566,7 @@ obj = SelfBilledCreditNote(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('0')
+                            value=Decimal(0)
                         ),
                         tax_exemption_reason_code=TaxExemptionReasonCode(
                             value='AAM',
@@ -600,19 +600,19 @@ obj = SelfBilledCreditNote(
             currency_id='EUR'
         ),
         tax_inclusive_amount=TaxInclusiveAmount(
-            value=Decimal('1729'),
+            value=Decimal(1729),
             currency_id='EUR'
         ),
         allowance_total_amount=AllowanceTotalAmount(
-            value=Decimal('100'),
+            value=Decimal(100),
             currency_id='EUR'
         ),
         charge_total_amount=ChargeTotalAmount(
-            value=Decimal('100'),
+            value=Decimal(100),
             currency_id='EUR'
         ),
         prepaid_amount=PrepaidAmount(
-            value=Decimal('1000'),
+            value=Decimal(1000),
             currency_id='EUR'
         ),
         payable_rounding_amount=PayableRoundingAmount(
@@ -620,7 +620,7 @@ obj = SelfBilledCreditNote(
             currency_id='EUR'
         ),
         payable_amount=PayableAmount(
-            value=Decimal('729'),
+            value=Decimal(729),
             currency_id='EUR'
         )
     ),
@@ -635,11 +635,11 @@ obj = SelfBilledCreditNote(
                 ),
             ],
             credited_quantity=CreditedQuantity(
-                value=Decimal('1'),
+                value=Decimal(1),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
-                value=Decimal('1273'),
+                value=Decimal(1273),
                 currency_id='EUR'
             ),
             accounting_cost=AccountingCost(
@@ -699,7 +699,7 @@ obj = SelfBilledCreditNote(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('20')
+                            value=Decimal(20)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -723,11 +723,11 @@ obj = SelfBilledCreditNote(
             ),
             price=Price(
                 price_amount=PriceAmount(
-                    value=Decimal('1273'),
+                    value=Decimal(1273),
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 ),
                 allowance_charge=[
@@ -744,11 +744,11 @@ obj = SelfBilledCreditNote(
                             value=Decimal('0.15')
                         ),
                         amount=Amount(
-                            value=Decimal('225'),
+                            value=Decimal(225),
                             currency_id='EUR'
                         ),
                         base_amount=BaseAmount(
-                            value=Decimal('1500'),
+                            value=Decimal(1500),
                             currency_id='EUR'
                         )
                     ),
@@ -765,7 +765,7 @@ obj = SelfBilledCreditNote(
                 ),
             ],
             credited_quantity=CreditedQuantity(
-                value=Decimal('-1'),
+                value=Decimal(-1),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
@@ -820,7 +820,7 @@ obj = SelfBilledCreditNote(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('10')
+                            value=Decimal(10)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -838,7 +838,7 @@ obj = SelfBilledCreditNote(
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 )
             )
@@ -848,7 +848,7 @@ obj = SelfBilledCreditNote(
                 value='3'
             ),
             credited_quantity=CreditedQuantity(
-                value=Decimal('2'),
+                value=Decimal(2),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
@@ -903,7 +903,7 @@ obj = SelfBilledCreditNote(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('10')
+                            value=Decimal(10)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -921,7 +921,7 @@ obj = SelfBilledCreditNote(
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 ),
                 allowance_charge=[
@@ -954,17 +954,17 @@ obj = SelfBilledCreditNote(
                 value='4'
             ),
             credited_quantity=CreditedQuantity(
-                value=Decimal('-1'),
+                value=Decimal(-1),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
-                value=Decimal('-25'),
+                value=Decimal(-25),
                 currency_id='EUR'
             ),
             tax_total=[
                 TaxTotal(
                     tax_amount=TaxAmount(
-                        value=Decimal('0'),
+                        value=Decimal(0),
                         currency_id='EUR'
                     )
                 ),
@@ -1009,7 +1009,7 @@ obj = SelfBilledCreditNote(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('0')
+                            value=Decimal(0)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -1023,11 +1023,11 @@ obj = SelfBilledCreditNote(
             ),
             price=Price(
                 price_amount=PriceAmount(
-                    value=Decimal('25'),
+                    value=Decimal(25),
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 )
             )
@@ -1037,7 +1037,7 @@ obj = SelfBilledCreditNote(
                 value='5'
             ),
             credited_quantity=CreditedQuantity(
-                value=Decimal('250'),
+                value=Decimal(250),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
@@ -1095,7 +1095,7 @@ obj = SelfBilledCreditNote(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('20')
+                            value=Decimal(20)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -1123,7 +1123,7 @@ obj = SelfBilledCreditNote(
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 )
             )

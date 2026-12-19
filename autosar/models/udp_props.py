@@ -29,7 +29,7 @@ class UdpProps:
     class Meta:
         name = "UDP-PROPS"
 
-    udp_ttl: None | PositiveInteger = field(
+    udp_ttl: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UDP-TTL",
@@ -37,14 +37,14 @@ class UdpProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

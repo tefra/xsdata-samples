@@ -53,7 +53,7 @@ class PowerDomainLinks:
                 "min_occurs": 1,
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -64,7 +64,7 @@ class PowerDomainLinks:
         @dataclass(kw_only=True)
         class InternalPowerDomainReference:
             value: str = field()
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

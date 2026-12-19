@@ -34,7 +34,7 @@ class EmdtravelerInfo:
             "type": "Element",
         }
     )
-    traveler_type: None | str = field(
+    traveler_type: str | None = field(
         default=None,
         metadata={
             "name": "TravelerType",
@@ -43,7 +43,7 @@ class EmdtravelerInfo:
             "max_length": 5,
         },
     )
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",
@@ -68,7 +68,7 @@ class EmdtravelerInfo:
             Name suffix.
         """
 
-        prefix: None | str = field(
+        prefix: str | None = field(
             default=None,
             metadata={
                 "name": "Prefix",
@@ -85,7 +85,7 @@ class EmdtravelerInfo:
                 "max_length": 256,
             }
         )
-        middle: None | str = field(
+        middle: str | None = field(
             default=None,
             metadata={
                 "name": "Middle",
@@ -102,7 +102,7 @@ class EmdtravelerInfo:
                 "max_length": 256,
             }
         )
-        suffix: None | str = field(
+        suffix: str | None = field(
             default=None,
             metadata={
                 "name": "Suffix",

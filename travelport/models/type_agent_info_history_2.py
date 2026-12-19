@@ -39,7 +39,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
     class Meta:
         name = "typeAgentInfoHistory"
 
-    user_name: None | str = field(
+    user_name: str | None = field(
         default=None,
         metadata={
             "name": "UserName",
@@ -48,7 +48,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    occupational_title: None | str = field(
+    occupational_title: str | None = field(
         default=None,
         metadata={
             "name": "OccupationalTitle",
@@ -57,7 +57,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 255,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "name": "Title",
@@ -66,7 +66,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    nickname: None | str = field(
+    nickname: str | None = field(
         default=None,
         metadata={
             "name": "Nickname",
@@ -75,7 +75,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
@@ -84,7 +84,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    other_name: None | str = field(
+    other_name: str | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -93,7 +93,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
@@ -102,7 +102,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    suffix: None | str = field(
+    suffix: str | None = field(
         default=None,
         metadata={
             "name": "Suffix",
@@ -111,14 +111,14 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    default_branch_id: None | int = field(
+    default_branch_id: int | None = field(
         default=None,
         metadata={
             "name": "DefaultBranchID",
             "type": "Attribute",
         },
     )
-    default_branch_code: None | str = field(
+    default_branch_code: str | None = field(
         default=None,
         metadata={
             "name": "DefaultBranchCode",
@@ -127,7 +127,7 @@ class TypeAgentInfoHistory2(TypeProfileInfo2):
             "max_length": 25,
         },
     )
-    alternate_agent_id: None | str = field(
+    alternate_agent_id: str | None = field(
         default=None,
         metadata={
             "name": "AlternateAgentID",

@@ -36,7 +36,7 @@ class ReceptionComSpecProps:
     class Meta:
         name = "RECEPTION-COM-SPEC-PROPS"
 
-    data_update_period: None | TimeValue = field(
+    data_update_period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DATA-UPDATE-PERIOD",
@@ -44,7 +44,7 @@ class ReceptionComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout: None | TimeValue = field(
+    timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT",
@@ -52,14 +52,14 @@ class ReceptionComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

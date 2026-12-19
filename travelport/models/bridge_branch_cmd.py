@@ -17,14 +17,14 @@ class BridgeBranchCmd:
     class Meta:
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    bridge_branch_add: None | BridgeBranchAdd = field(
+    bridge_branch_add: BridgeBranchAdd | None = field(
         default=None,
         metadata={
             "name": "BridgeBranchAdd",
             "type": "Element",
         },
     )
-    bridge_branch_delete: None | BridgeBranchDelete = field(
+    bridge_branch_delete: BridgeBranchDelete | None = field(
         default=None,
         metadata={
             "name": "BridgeBranchDelete",

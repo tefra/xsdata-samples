@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilitiesRequestStructure(RequestStructure):
-    data_object_capabilities_request: None | DataObjectCapabilitiesRequest = (
+    data_object_capabilities_request: DataObjectCapabilitiesRequest | None = (
         field(
             default=None,
             metadata={

@@ -16,7 +16,7 @@ class GeographicalUnitVersionStructure(FareUnitVersionStructure):
     class Meta:
         name = "GeographicalUnit_VersionStructure"
 
-    distance: None | Decimal = field(
+    distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -24,7 +24,7 @@ class GeographicalUnitVersionStructure(FareUnitVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | GeographicalUnitPricesRelStructure = field(
+    prices: GeographicalUnitPricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

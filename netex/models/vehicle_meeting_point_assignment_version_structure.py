@@ -65,8 +65,7 @@ class VehicleMeetingPointAssignmentVersionStructure(
         }
     )
     choice: (
-        None
-        | VehiclePoolingMeetingPlaceRef
+        VehiclePoolingMeetingPlaceRef
         | VehicleMeetingPlaceRef
         | GarageRef
         | VehicleStoppingPositionRef
@@ -103,6 +102,7 @@ class VehicleMeetingPointAssignmentVersionStructure(
         | SiteRef
         | SiteElementRef
         | AddressablePlaceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -296,7 +296,7 @@ class VehicleMeetingPointAssignmentVersionStructure(
             ),
         },
     )
-    usage: None | MeetingUsageEnumeration = field(
+    usage: MeetingUsageEnumeration | None = field(
         default=None,
         metadata={
             "name": "Usage",

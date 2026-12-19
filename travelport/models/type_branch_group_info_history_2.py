@@ -26,7 +26,7 @@ class TypeBranchGroupInfoHistory2(TypeProfileInfo2):
     class Meta:
         name = "typeBranchGroupInfoHistory"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -35,7 +35,7 @@ class TypeBranchGroupInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    branch_group_code: None | str = field(
+    branch_group_code: str | None = field(
         default=None,
         metadata={
             "name": "BranchGroupCode",
@@ -44,7 +44,7 @@ class TypeBranchGroupInfoHistory2(TypeProfileInfo2):
             "max_length": 25,
         },
     )
-    ursync_to: None | bool = field(
+    ursync_to: bool | None = field(
         default=None,
         metadata={
             "name": "URSyncTo",

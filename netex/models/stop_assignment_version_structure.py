@@ -16,7 +16,7 @@ class StopAssignmentVersionStructure(AssignmentVersionStructure1):
     class Meta:
         name = "StopAssignment_VersionStructure"
 
-    boarding_use: None | bool = field(
+    boarding_use: bool | None = field(
         default=None,
         metadata={
             "name": "BoardingUse",
@@ -25,7 +25,7 @@ class StopAssignmentVersionStructure(AssignmentVersionStructure1):
             "empty_value": "true",
         },
     )
-    alighting_use: None | bool = field(
+    alighting_use: bool | None = field(
         default=None,
         metadata={
             "name": "AlightingUse",
@@ -34,7 +34,7 @@ class StopAssignmentVersionStructure(AssignmentVersionStructure1):
             "empty_value": "true",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -43,10 +43,10 @@ class StopAssignmentVersionStructure(AssignmentVersionStructure1):
         },
     )
     fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point: (
-        None
-        | FareScheduledStopPointRef
+        FareScheduledStopPointRef
         | ScheduledStopPointRef
         | ScheduledStopPoint
+        | None
     ) = field(
         default=None,
         metadata={

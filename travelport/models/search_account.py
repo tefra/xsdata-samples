@@ -21,14 +21,14 @@ class SearchAccount:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    client_id: None | str = field(
+    client_id: str | None = field(
         default=None,
         metadata={
             "name": "ClientID",
             "type": "Attribute",
         },
     )
-    branch_id: None | str = field(
+    branch_id: str | None = field(
         default=None,
         metadata={
             "name": "BranchID",

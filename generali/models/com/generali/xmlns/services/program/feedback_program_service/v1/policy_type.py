@@ -26,7 +26,7 @@ class PolicyType:
             "namespace": "http://xmlns.generali.com/services/program/FeedbackProgramService/v1",
         }
     )
-    status: None | Status = field(
+    status: Status | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -41,7 +41,7 @@ class PolicyType:
             "namespace": "http://xmlns.generali.com/services/program/FeedbackProgramService/v1",
         }
     )
-    errors: None | ErrorsType = field(
+    errors: ErrorsType | None = field(
         default=None,
         metadata={
             "name": "Errors",

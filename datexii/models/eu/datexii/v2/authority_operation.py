@@ -28,7 +28,7 @@ class AuthorityOperation(Activity):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    authority_operation_extension: None | ExtensionType = field(
+    authority_operation_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "authorityOperationExtension",

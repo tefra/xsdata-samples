@@ -66,7 +66,7 @@ class HostReservation:
             "max_length": 15,
         }
     )
-    universal_locator_code: None | str = field(
+    universal_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalLocatorCode",

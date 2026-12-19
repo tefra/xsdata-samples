@@ -42,7 +42,7 @@ class ArvlUnknSegment:
             "type": "Attribute",
         }
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -51,7 +51,7 @@ class ArvlUnknSegment:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -60,7 +60,7 @@ class ArvlUnknSegment:
             "white_space": "collapse",
         },
     )
-    travel_order: None | int = field(
+    travel_order: int | None = field(
         default=None,
         metadata={
             "name": "TravelOrder",

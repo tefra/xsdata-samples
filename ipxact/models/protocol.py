@@ -26,7 +26,7 @@ class Protocol:
             "type": "Element",
         }
     )
-    payload: None | Payload = field(
+    payload: Payload | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -36,7 +36,7 @@ class Protocol:
     @dataclass(kw_only=True)
     class ProtocolType:
         value: ProtocolTypeType = field()
-        custom: None | str = field(
+        custom: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

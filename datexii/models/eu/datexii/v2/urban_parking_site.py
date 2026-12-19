@@ -31,7 +31,7 @@ class UrbanParkingSite(ParkingSite):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    parking_zone: None | MultilingualString = field(
+    parking_zone: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "parkingZone",
@@ -39,7 +39,7 @@ class UrbanParkingSite(ParkingSite):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    urban_parking_site_extension: None | ExtensionType = field(
+    urban_parking_site_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "urbanParkingSiteExtension",

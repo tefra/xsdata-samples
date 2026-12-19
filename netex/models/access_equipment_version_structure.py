@@ -14,7 +14,7 @@ class AccessEquipmentVersionStructure(PlaceEquipmentVersionStructure):
     class Meta:
         name = "AccessEquipment_VersionStructure"
 
-    width: None | Decimal = field(
+    width: Decimal | None = field(
         default=None,
         metadata={
             "name": "Width",
@@ -22,7 +22,7 @@ class AccessEquipmentVersionStructure(PlaceEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    height: None | Decimal = field(
+    height: Decimal | None = field(
         default=None,
         metadata={
             "name": "Height",
@@ -30,7 +30,7 @@ class AccessEquipmentVersionStructure(PlaceEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_of_use: None | DirectionOfUseEnumeration = field(
+    direction_of_use: DirectionOfUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "DirectionOfUse",
@@ -39,7 +39,7 @@ class AccessEquipmentVersionStructure(PlaceEquipmentVersionStructure):
             "empty_value": "both",
         },
     )
-    passengers_per_minute: None | int = field(
+    passengers_per_minute: int | None = field(
         default=None,
         metadata={
             "name": "PassengersPerMinute",
@@ -47,7 +47,7 @@ class AccessEquipmentVersionStructure(PlaceEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    relative_weighting: None | int = field(
+    relative_weighting: int | None = field(
         default=None,
         metadata={
             "name": "RelativeWeighting",
@@ -55,7 +55,7 @@ class AccessEquipmentVersionStructure(PlaceEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    safe_for_guide_dog: None | bool = field(
+    safe_for_guide_dog: bool | None = field(
         default=None,
         metadata={
             "name": "SafeForGuideDog",

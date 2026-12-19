@@ -38,7 +38,7 @@ class ActorRoleReferenceType(BaseReferenceComponentType):
     :ivar contact_points:
     """
 
-    organisation: None | OrganisationActorType = field(
+    organisation: OrganisationActorType | None = field(
         default=None,
         metadata={
             "name": "Organisation",
@@ -46,7 +46,7 @@ class ActorRoleReferenceType(BaseReferenceComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    individual: None | IndividualActorType = field(
+    individual: IndividualActorType | None = field(
         default=None,
         metadata={
             "name": "Individual",
@@ -54,7 +54,7 @@ class ActorRoleReferenceType(BaseReferenceComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    thing: None | ThingActorType = field(
+    thing: ThingActorType | None = field(
         default=None,
         metadata={
             "name": "Thing",
@@ -62,7 +62,7 @@ class ActorRoleReferenceType(BaseReferenceComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    contact_points: None | ActorRoleReferenceTypeContactPoints = field(
+    contact_points: ActorRoleReferenceTypeContactPoints | None = field(
         default=None,
         metadata={
             "name": "ContactPoints",

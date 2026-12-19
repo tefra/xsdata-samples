@@ -22,7 +22,7 @@ class ServiceSubGroup:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",

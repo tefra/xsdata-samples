@@ -176,9 +176,9 @@ obj = PublicationDelivery(
                                         fuel_type_or_type_of_fuel=TransportTypeVersionStructure.FuelType(
                                             value=FuelTypeEnumeration.DIESEL
                                         ),
-                                        maximum_range=Decimal('845'),
+                                        maximum_range=Decimal(845),
                                         transport_mode=AllVehicleModesOfTransportEnumeration.SELF_DRIVE,
-                                        length=Decimal('4'),
+                                        length=Decimal(4),
                                         width=Decimal('1.9'),
                                         height=Decimal('1.4'),
                                         vehicle_category=SimpleVehicleCategoryEnumeration.CAR

@@ -57,7 +57,7 @@ class AirExchangeQuoteRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    air_exchange_bundle_total: None | AirExchangeBundleTotal = field(
+    air_exchange_bundle_total: AirExchangeBundleTotal | None = field(
         default=None,
         metadata={
             "name": "AirExchangeBundleTotal",
@@ -81,7 +81,7 @@ class AirExchangeQuoteRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",

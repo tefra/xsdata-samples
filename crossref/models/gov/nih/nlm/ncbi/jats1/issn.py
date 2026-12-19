@@ -15,48 +15,48 @@ class Issn:
         name = "issn"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    pub_type: None | str = field(
+    pub_type: str | None = field(
         default=None,
         metadata={
             "name": "pub-type",
             "type": "Attribute",
         },
     )
-    publication_format: None | str = field(
+    publication_format: str | None = field(
         default=None,
         metadata={
             "name": "publication-format",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

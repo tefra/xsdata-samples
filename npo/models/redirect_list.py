@@ -21,7 +21,7 @@ class RedirectList:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    last_update: None | XmlDateTime = field(
+    last_update: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "lastUpdate",

@@ -13,7 +13,7 @@ class AwardShoppingType:
         use_ras: Use Redemption Availability Service
     """
 
-    enable: None | bool = field(
+    enable: bool | None = field(
         default=None,
         metadata={
             "name": "Enable",

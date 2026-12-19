@@ -66,7 +66,7 @@ class AdministrativeZoneVersionStructure(ZoneVersionStructure):
     class Meta:
         name = "AdministrativeZone_VersionStructure"
 
-    public_code: None | PrivateCodeStructure = field(
+    public_code: PrivateCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -75,8 +75,7 @@ class AdministrativeZoneVersionStructure(ZoneVersionStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -86,6 +85,7 @@ class AdministrativeZoneVersionStructure(ZoneVersionStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -144,14 +144,14 @@ class AdministrativeZoneVersionStructure(ZoneVersionStructure):
             ),
         },
     )
-    responsibilities: None | ResponsibilitySetsRelStructure = field(
+    responsibilities: ResponsibilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    codespace_assignments: None | CodespaceAssignmentsRelStructure = field(
+    codespace_assignments: CodespaceAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "codespaceAssignments",
@@ -159,7 +159,7 @@ class AdministrativeZoneVersionStructure(ZoneVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    subzones: None | AdministrativeZonesRelStructure = field(
+    subzones: AdministrativeZonesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

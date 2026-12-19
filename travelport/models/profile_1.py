@@ -52,7 +52,7 @@ class Profile1:
         name = "Profile"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_data: None | ProfileData1 = field(
+    profile_data: ProfileData1 | None = field(
         default=None,
         metadata={
             "name": "ProfileData",
@@ -66,7 +66,7 @@ class Profile1:
             "type": "Element",
         },
     )
-    profile_parent: None | ProfileParent1 = field(
+    profile_parent: ProfileParent1 | None = field(
         default=None,
         metadata={
             "name": "ProfileParent",

@@ -38,7 +38,7 @@ class Distance1:
             "type": "Attribute",
         }
     )
-    direction: None | str = field(
+    direction: str | None = field(
         default=None,
         metadata={
             "name": "Direction",

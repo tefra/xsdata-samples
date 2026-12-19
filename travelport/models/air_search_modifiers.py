@@ -108,7 +108,7 @@ class AirSearchModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    disfavored_providers: None | AirSearchModifiers.DisfavoredProviders = (
+    disfavored_providers: AirSearchModifiers.DisfavoredProviders | None = (
         field(
             default=None,
             metadata={
@@ -117,63 +117,63 @@ class AirSearchModifiers:
             },
         )
     )
-    preferred_providers: None | AirSearchModifiers.PreferredProviders = field(
+    preferred_providers: AirSearchModifiers.PreferredProviders | None = field(
         default=None,
         metadata={
             "name": "PreferredProviders",
             "type": "Element",
         },
     )
-    disfavored_carriers: None | AirSearchModifiers.DisfavoredCarriers = field(
+    disfavored_carriers: AirSearchModifiers.DisfavoredCarriers | None = field(
         default=None,
         metadata={
             "name": "DisfavoredCarriers",
             "type": "Element",
         },
     )
-    permitted_carriers: None | PermittedCarriers = field(
+    permitted_carriers: PermittedCarriers | None = field(
         default=None,
         metadata={
             "name": "PermittedCarriers",
             "type": "Element",
         },
     )
-    prohibited_carriers: None | ProhibitedCarriers = field(
+    prohibited_carriers: ProhibitedCarriers | None = field(
         default=None,
         metadata={
             "name": "ProhibitedCarriers",
             "type": "Element",
         },
     )
-    preferred_carriers: None | PreferredCarriers = field(
+    preferred_carriers: PreferredCarriers | None = field(
         default=None,
         metadata={
             "name": "PreferredCarriers",
             "type": "Element",
         },
     )
-    permitted_cabins: None | PermittedCabins = field(
+    permitted_cabins: PermittedCabins | None = field(
         default=None,
         metadata={
             "name": "PermittedCabins",
             "type": "Element",
         },
     )
-    preferred_cabins: None | PreferredCabins = field(
+    preferred_cabins: PreferredCabins | None = field(
         default=None,
         metadata={
             "name": "PreferredCabins",
             "type": "Element",
         },
     )
-    preferred_alliances: None | AirSearchModifiers.PreferredAlliances = field(
+    preferred_alliances: AirSearchModifiers.PreferredAlliances | None = field(
         default=None,
         metadata={
             "name": "PreferredAlliances",
             "type": "Element",
         },
     )
-    disfavored_alliances: None | AirSearchModifiers.DisfavoredAlliances = (
+    disfavored_alliances: AirSearchModifiers.DisfavoredAlliances | None = (
         field(
             default=None,
             metadata={
@@ -183,7 +183,7 @@ class AirSearchModifiers:
         )
     )
     permitted_booking_codes: (
-        None | AirSearchModifiers.PermittedBookingCodes
+        AirSearchModifiers.PermittedBookingCodes | None
     ) = field(
         default=None,
         metadata={
@@ -191,7 +191,7 @@ class AirSearchModifiers:
             "type": "Element",
         },
     )
-    preferred_booking_codes: None | PreferredBookingCodes = field(
+    preferred_booking_codes: PreferredBookingCodes | None = field(
         default=None,
         metadata={
             "name": "PreferredBookingCodes",
@@ -199,7 +199,7 @@ class AirSearchModifiers:
         },
     )
     prohibited_booking_codes: (
-        None | AirSearchModifiers.ProhibitedBookingCodes
+        AirSearchModifiers.ProhibitedBookingCodes | None
     ) = field(
         default=None,
         metadata={
@@ -207,21 +207,21 @@ class AirSearchModifiers:
             "type": "Element",
         },
     )
-    flight_type: None | FlightType = field(
+    flight_type: FlightType | None = field(
         default=None,
         metadata={
             "name": "FlightType",
             "type": "Element",
         },
     )
-    max_layover_duration: None | MaxLayoverDurationType = field(
+    max_layover_duration: MaxLayoverDurationType | None = field(
         default=None,
         metadata={
             "name": "MaxLayoverDuration",
             "type": "Element",
         },
     )
-    native_search_modifier: None | TypeNativeSearchModifier = field(
+    native_search_modifier: TypeNativeSearchModifier | None = field(
         default=None,
         metadata={
             "name": "NativeSearchModifier",
@@ -256,35 +256,35 @@ class AirSearchModifiers:
             "type": "Attribute",
         },
     )
-    max_solutions: None | int = field(
+    max_solutions: int | None = field(
         default=None,
         metadata={
             "name": "MaxSolutions",
             "type": "Attribute",
         },
     )
-    max_connection_time: None | int = field(
+    max_connection_time: int | None = field(
         default=None,
         metadata={
             "name": "MaxConnectionTime",
             "type": "Attribute",
         },
     )
-    search_weekends: None | bool = field(
+    search_weekends: bool | None = field(
         default=None,
         metadata={
             "name": "SearchWeekends",
             "type": "Attribute",
         },
     )
-    include_extra_solutions: None | bool = field(
+    include_extra_solutions: bool | None = field(
         default=None,
         metadata={
             "name": "IncludeExtraSolutions",
             "type": "Attribute",
         },
     )
-    prohibit_multi_airport_connection: None | bool = field(
+    prohibit_multi_airport_connection: bool | None = field(
         default=None,
         metadata={
             "name": "ProhibitMultiAirportConnection",
@@ -298,7 +298,7 @@ class AirSearchModifiers:
             "type": "Attribute",
         },
     )
-    order_by: None | AirSearchModifiersOrderBy = field(
+    order_by: AirSearchModifiersOrderBy | None = field(
         default=None,
         metadata={
             "name": "OrderBy",
@@ -319,7 +319,7 @@ class AirSearchModifiers:
             "type": "Attribute",
         },
     )
-    max_journey_time: None | int = field(
+    max_journey_time: int | None = field(
         default=None,
         metadata={
             "name": "MaxJourneyTime",
@@ -328,7 +328,7 @@ class AirSearchModifiers:
             "max_inclusive": 99,
         },
     )
-    jet_service_only: None | bool = field(
+    jet_service_only: bool | None = field(
         default=None,
         metadata={
             "name": "JetServiceOnly",

@@ -32,28 +32,28 @@ class LocationInformation:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    address: None | TypeStructuredAddress1 = field(
+    address: TypeStructuredAddress1 | None = field(
         default=None,
         metadata={
             "name": "Address",
             "type": "Element",
         },
     )
-    location_type: None | TypeVehicleLocation = field(
+    location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "LocationType",
             "type": "Attribute",
         },
     )
-    area_group: None | str = field(
+    area_group: str | None = field(
         default=None,
         metadata={
             "name": "AreaGroup",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -62,7 +62,7 @@ class LocationInformation:
             "white_space": "collapse",
         },
     )
-    area_type: None | TypeAreaInfo = field(
+    area_type: TypeAreaInfo | None = field(
         default=None,
         metadata={
             "name": "AreaType",

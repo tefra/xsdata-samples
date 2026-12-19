@@ -107,7 +107,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_occurs": 999,
         },
     )
-    traveler_identity_information: None | TravelerIdentityInformation2 = field(
+    traveler_identity_information: TravelerIdentityInformation2 | None = field(
         default=None,
         metadata={
             "name": "TravelerIdentityInformation",
@@ -140,7 +140,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_occurs": 999,
         },
     )
-    unique_profile_id: None | str = field(
+    unique_profile_id: str | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
@@ -149,7 +149,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "name": "Title",
@@ -158,7 +158,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         },
     )
-    nickname: None | str = field(
+    nickname: str | None = field(
         default=None,
         metadata={
             "name": "Nickname",
@@ -167,7 +167,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         },
     )
-    other_name: None | str = field(
+    other_name: str | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -176,7 +176,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         },
     )
-    suffix: None | str = field(
+    suffix: str | None = field(
         default=None,
         metadata={
             "name": "Suffix",
@@ -185,14 +185,14 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         },
     )
-    birth_date: None | XmlDate = field(
+    birth_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BirthDate",
             "type": "Attribute",
         },
     )
-    gender: None | str = field(
+    gender: str | None = field(
         default=None,
         metadata={
             "name": "Gender",
@@ -208,7 +208,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "type": "Attribute",
         },
     )
-    job_title: None | str = field(
+    job_title: str | None = field(
         default=None,
         metadata={
             "name": "JobTitle",
@@ -217,7 +217,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 50,
         },
     )
-    disability: None | str = field(
+    disability: str | None = field(
         default=None,
         metadata={
             "name": "Disability",
@@ -226,7 +226,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 255,
         },
     )
-    home_city_or_airport: None | str = field(
+    home_city_or_airport: str | None = field(
         default=None,
         metadata={
             "name": "HomeCityOrAirport",
@@ -234,7 +234,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 6,
         },
     )
-    local_language: None | str = field(
+    local_language: str | None = field(
         default=None,
         metadata={
             "name": "LocalLanguage",
@@ -243,7 +243,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 5,
         },
     )
-    local_language_given_name: None | str = field(
+    local_language_given_name: str | None = field(
         default=None,
         metadata={
             "name": "LocalLanguageGivenName",
@@ -252,7 +252,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         },
     )
-    local_language_surname: None | str = field(
+    local_language_surname: str | None = field(
         default=None,
         metadata={
             "name": "LocalLanguageSurname",
@@ -261,7 +261,7 @@ class TravelerInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         },
     )
-    local_language_username: None | str = field(
+    local_language_username: str | None = field(
         default=None,
         metadata={
             "name": "LocalLanguageUsername",

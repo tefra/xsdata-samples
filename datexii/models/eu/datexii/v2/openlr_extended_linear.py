@@ -27,7 +27,7 @@ class OpenlrExtendedLinear:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    opposite_direction: None | OpenlrLineLocationReference = field(
+    opposite_direction: OpenlrLineLocationReference | None = field(
         default=None,
         metadata={
             "name": "oppositeDirection",

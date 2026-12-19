@@ -30,7 +30,7 @@ class ReferenceDataSearchModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    rail_station_location_modifiers: None | RailStationLocationModifiers = (
+    rail_station_location_modifiers: RailStationLocationModifiers | None = (
         field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class ReferenceDataSearchModifiers:
             "min_inclusive": 0,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",

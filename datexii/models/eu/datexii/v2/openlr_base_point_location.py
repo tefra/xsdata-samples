@@ -48,7 +48,7 @@ class OpenlrBasePointLocation:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    openlr_positive_offset: None | int = field(
+    openlr_positive_offset: int | None = field(
         default=None,
         metadata={
             "name": "openlrPositiveOffset",
@@ -72,7 +72,7 @@ class OpenlrBasePointLocation:
             }
         )
     )
-    openlr_base_point_location_extension: None | ExtensionType = field(
+    openlr_base_point_location_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "openlrBasePointLocationExtension",

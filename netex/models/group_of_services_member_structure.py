@@ -28,7 +28,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfServicesMemberStructure(
     AbstractGroupMemberVersionedChildStructure
 ):
-    group_of_services_ref: None | GroupOfServicesRefStructure = field(
+    group_of_services_ref: GroupOfServicesRefStructure | None = field(
         default=None,
         metadata={
             "name": "GroupOfServicesRef",
@@ -37,8 +37,7 @@ class GroupOfServicesMemberStructure(
         },
     )
     choice: (
-        None
-        | SingleJourneyRef
+        SingleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -49,6 +48,7 @@ class GroupOfServicesMemberStructure(
         | TrainNumberRef
         | JourneyDesignator
         | ServiceDesignator
+        | None
     ) = field(
         default=None,
         metadata={
@@ -112,7 +112,7 @@ class GroupOfServicesMemberStructure(
             ),
         },
     )
-    notice_assignments: None | NoticeAssignmentViewsRelStructure = field(
+    notice_assignments: NoticeAssignmentViewsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",

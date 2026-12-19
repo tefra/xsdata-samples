@@ -17,7 +17,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CompoundBlockStructure(DataManagedObjectStructure):
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -25,7 +25,7 @@ class CompoundBlockStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -33,7 +33,7 @@ class CompoundBlockStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_type_ref: None | CompoundTrainRef | TrainRef | VehicleTypeRef = (
+    vehicle_type_ref: CompoundTrainRef | TrainRef | VehicleTypeRef | None = (
         field(
             default=None,
             metadata={
@@ -58,7 +58,7 @@ class CompoundBlockStructure(DataManagedObjectStructure):
             },
         )
     )
-    start_point_ref: None | TimingPointInJourneyPatternRefStructure = field(
+    start_point_ref: TimingPointInJourneyPatternRefStructure | None = field(
         default=None,
         metadata={
             "name": "StartPointRef",
@@ -66,7 +66,7 @@ class CompoundBlockStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_point_ref: None | TimingPointInJourneyPatternRefStructure = field(
+    end_point_ref: TimingPointInJourneyPatternRefStructure | None = field(
         default=None,
         metadata={
             "name": "EndPointRef",
@@ -74,7 +74,7 @@ class CompoundBlockStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parts: None | BlockPartsRelStructure = field(
+    parts: BlockPartsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

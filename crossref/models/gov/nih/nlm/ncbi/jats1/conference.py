@@ -49,14 +49,14 @@ class Conference:
             "type": "Element",
         },
     )
-    conf_num: None | ConfNum = field(
+    conf_num: ConfNum | None = field(
         default=None,
         metadata={
             "name": "conf-num",
             "type": "Element",
         },
     )
-    conf_loc: None | ConfLoc = field(
+    conf_loc: ConfLoc | None = field(
         default=None,
         metadata={
             "name": "conf-loc",
@@ -70,54 +70,54 @@ class Conference:
             "type": "Element",
         },
     )
-    conf_theme: None | ConfTheme = field(
+    conf_theme: ConfTheme | None = field(
         default=None,
         metadata={
             "name": "conf-theme",
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -125,14 +125,14 @@ class Conference:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -148,14 +148,14 @@ class Conference:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

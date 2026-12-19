@@ -23,7 +23,7 @@ class BookingAirSegmentPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        booking_air_segment_rsp: None | BookingAirSegmentRsp = field(
+        booking_air_segment_rsp: BookingAirSegmentRsp | None = field(
             default=None,
             metadata={
                 "name": "BookingAirSegmentRsp",
@@ -31,7 +31,7 @@ class BookingAirSegmentPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/sharedBooking_v52_0",
             },
         )
-        fault: None | BookingAirSegmentPortTypeServiceOutput.Body.Fault = (
+        fault: BookingAirSegmentPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class BookingAirSegmentPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,7 +63,7 @@ class BookingAirSegmentPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | BookingAirSegmentPortTypeServiceOutput.Body.Fault.Detail
+                BookingAirSegmentPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -74,7 +74,7 @@ class BookingAirSegmentPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

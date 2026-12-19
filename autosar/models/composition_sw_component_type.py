@@ -201,7 +201,7 @@ class CompositionSwComponentType:
         }
     )
     short_name_fragments: (
-        None | CompositionSwComponentType.ShortNameFragments
+        CompositionSwComponentType.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -210,7 +210,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -218,7 +218,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -226,7 +226,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -234,7 +234,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -242,7 +242,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -250,7 +250,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CompositionSwComponentType.Annotations = field(
+    annotations: CompositionSwComponentType.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -258,7 +258,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -266,7 +266,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | CompositionSwComponentType.BlueprintPolicys = (
+    blueprint_policys: CompositionSwComponentType.BlueprintPolicys | None = (
         field(
             default=None,
             metadata={
@@ -276,7 +276,7 @@ class CompositionSwComponentType:
             },
         )
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -285,7 +285,7 @@ class CompositionSwComponentType:
         },
     )
     sw_component_documentations: (
-        None | CompositionSwComponentType.SwComponentDocumentations
+        CompositionSwComponentType.SwComponentDocumentations | None
     ) = field(
         default=None,
         metadata={
@@ -294,7 +294,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    consistency_needss: None | CompositionSwComponentType.ConsistencyNeedss = (
+    consistency_needss: CompositionSwComponentType.ConsistencyNeedss | None = (
         field(
             default=None,
             metadata={
@@ -304,7 +304,7 @@ class CompositionSwComponentType:
             },
         )
     )
-    ports: None | CompositionSwComponentType.Ports = field(
+    ports: CompositionSwComponentType.Ports | None = field(
         default=None,
         metadata={
             "name": "PORTS",
@@ -312,7 +312,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_groups: None | CompositionSwComponentType.PortGroups = field(
+    port_groups: CompositionSwComponentType.PortGroups | None = field(
         default=None,
         metadata={
             "name": "PORT-GROUPS",
@@ -320,7 +320,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unit_group_refs: None | CompositionSwComponentType.UnitGroupRefs = field(
+    unit_group_refs: CompositionSwComponentType.UnitGroupRefs | None = field(
         default=None,
         metadata={
             "name": "UNIT-GROUP-REFS",
@@ -328,7 +328,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    components: None | CompositionSwComponentType.Components = field(
+    components: CompositionSwComponentType.Components | None = field(
         default=None,
         metadata={
             "name": "COMPONENTS",
@@ -336,7 +336,7 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    connectors: None | CompositionSwComponentType.Connectors = field(
+    connectors: CompositionSwComponentType.Connectors | None = field(
         default=None,
         metadata={
             "name": "CONNECTORS",
@@ -345,7 +345,7 @@ class CompositionSwComponentType:
         },
     )
     constant_value_mapping_refs: (
-        None | CompositionSwComponentType.ConstantValueMappingRefs
+        CompositionSwComponentType.ConstantValueMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -355,7 +355,7 @@ class CompositionSwComponentType:
         },
     )
     data_type_mapping_refs: (
-        None | CompositionSwComponentType.DataTypeMappingRefs
+        CompositionSwComponentType.DataTypeMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -365,7 +365,7 @@ class CompositionSwComponentType:
         },
     )
     instantiation_rte_event_propss: (
-        None | CompositionSwComponentType.InstantiationRteEventPropss
+        CompositionSwComponentType.InstantiationRteEventPropss | None
     ) = field(
         default=None,
         metadata={
@@ -374,14 +374,14 @@ class CompositionSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -389,7 +389,7 @@ class CompositionSwComponentType:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

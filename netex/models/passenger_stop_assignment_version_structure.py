@@ -24,7 +24,7 @@ class PassengerStopAssignmentVersionStructure(StopAssignmentVersionStructure):
         name = "PassengerStopAssignment_VersionStructure"
 
     taxi_rank_ref_or_stop_place_ref_or_stop_place: (
-        None | TaxiRankRef | StopPlaceRef | StopPlace
+        TaxiRankRef | StopPlaceRef | StopPlace | None
     ) = field(
         default=None,
         metadata={
@@ -49,7 +49,7 @@ class PassengerStopAssignmentVersionStructure(StopAssignmentVersionStructure):
         },
     )
     taxi_stand_ref_or_quay_ref_or_quay: (
-        None | TaxiStandRef | QuayRef | Quay
+        TaxiStandRef | QuayRef | Quay | None
     ) = field(
         default=None,
         metadata={
@@ -74,7 +74,7 @@ class PassengerStopAssignmentVersionStructure(StopAssignmentVersionStructure):
         },
     )
     boarding_position_ref_or_boarding_position: (
-        None | BoardingPositionRef | BoardingPosition
+        BoardingPositionRef | BoardingPosition | None
     ) = field(
         default=None,
         metadata={
@@ -93,7 +93,7 @@ class PassengerStopAssignmentVersionStructure(StopAssignmentVersionStructure):
             ),
         },
     )
-    train_elements: None | TrainStopAssignmentsRelStructure = field(
+    train_elements: TrainStopAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "trainElements",

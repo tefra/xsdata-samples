@@ -117,7 +117,7 @@ class RestHttpPortPrototypeMapping:
         }
     )
     short_name_fragments: (
-        None | RestHttpPortPrototypeMapping.ShortNameFragments
+        RestHttpPortPrototypeMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -126,7 +126,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -134,7 +134,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -142,7 +142,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -150,7 +150,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -158,7 +158,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -166,7 +166,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RestHttpPortPrototypeMapping.Annotations = field(
+    annotations: RestHttpPortPrototypeMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -174,7 +174,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -182,7 +182,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    accepts_encodings: None | RestHttpPortPrototypeMapping.AcceptsEncodings = (
+    accepts_encodings: RestHttpPortPrototypeMapping.AcceptsEncodings | None = (
         field(
             default=None,
             metadata={
@@ -192,7 +192,7 @@ class RestHttpPortPrototypeMapping:
             },
         )
     )
-    host_ref: None | RestHttpPortPrototypeMapping.HostRef = field(
+    host_ref: RestHttpPortPrototypeMapping.HostRef | None = field(
         default=None,
         metadata={
             "name": "HOST-REF",
@@ -200,7 +200,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_iref: None | PortPrototypeInExecutableInstanceRef = field(
+    port_prototype_iref: PortPrototypeInExecutableInstanceRef | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-IREF",
@@ -208,7 +208,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_slug_fragment: None | String = field(
+    port_prototype_slug_fragment: String | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-SLUG-FRAGMENT",
@@ -216,7 +216,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: None | RestHttpPortPrototypeMapping.ProcessRef = field(
+    process_ref: RestHttpPortPrototypeMapping.ProcessRef | None = field(
         default=None,
         metadata={
             "name": "PROCESS-REF",
@@ -224,7 +224,7 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_port: None | PositiveInteger = field(
+    tcp_port: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TCP-PORT",
@@ -233,7 +233,7 @@ class RestHttpPortPrototypeMapping:
         },
     )
     tls_secure_com_props_ref: (
-        None | RestHttpPortPrototypeMapping.TlsSecureComPropsRef
+        RestHttpPortPrototypeMapping.TlsSecureComPropsRef | None
     ) = field(
         default=None,
         metadata={
@@ -242,14 +242,14 @@ class RestHttpPortPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -257,7 +257,7 @@ class RestHttpPortPrototypeMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

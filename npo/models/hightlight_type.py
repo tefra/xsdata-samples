@@ -10,7 +10,7 @@ class HightlightType:
     class Meta:
         name = "hightlightType"
 
-    body: list[None | str] = field(
+    body: list[str | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -18,7 +18,7 @@ class HightlightType:
             "nillable": True,
         },
     )
-    term: None | str = field(
+    term: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

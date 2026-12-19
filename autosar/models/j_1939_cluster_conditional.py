@@ -67,7 +67,7 @@ class J1939ClusterConditional:
     class Meta:
         name = "J-1939-CLUSTER-CONDITIONAL"
 
-    baudrate: None | PositiveUnlimitedInteger = field(
+    baudrate: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "BAUDRATE",
@@ -75,7 +75,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_channels: None | J1939ClusterConditional.PhysicalChannels = field(
+    physical_channels: J1939ClusterConditional.PhysicalChannels | None = field(
         default=None,
         metadata={
             "name": "PHYSICAL-CHANNELS",
@@ -83,7 +83,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_name: None | String = field(
+    protocol_name: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-NAME",
@@ -91,7 +91,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_version: None | String = field(
+    protocol_version: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-VERSION",
@@ -99,7 +99,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    speed: None | Integer = field(
+    speed: Integer | None = field(
         default=None,
         metadata={
             "name": "SPEED",
@@ -107,7 +107,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bus_off_recovery: None | CanClusterBusOffRecovery = field(
+    bus_off_recovery: CanClusterBusOffRecovery | None = field(
         default=None,
         metadata={
             "name": "BUS-OFF-RECOVERY",
@@ -115,7 +115,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    can_fd_baudrate: None | PositiveUnlimitedInteger = field(
+    can_fd_baudrate: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "CAN-FD-BAUDRATE",
@@ -123,7 +123,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_id: None | PositiveInteger = field(
+    network_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NETWORK-ID",
@@ -131,7 +131,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    request_2_support: None | Boolean = field(
+    request_2_support: Boolean | None = field(
         default=None,
         metadata={
             "name": "REQUEST-2-SUPPORT",
@@ -139,7 +139,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uses_address_arbitration: None | Boolean = field(
+    uses_address_arbitration: Boolean | None = field(
         default=None,
         metadata={
             "name": "USES-ADDRESS-ARBITRATION",
@@ -147,7 +147,7 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -155,14 +155,14 @@ class J1939ClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

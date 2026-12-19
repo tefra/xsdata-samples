@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 @dataclass(kw_only=True)
 class GeometricPrimitivePropertyType:
     abstract_surface_or_abstract_curve_or_abstract_geometric_primitive: (
-        None | Polygon | LineString | Point1
+        Polygon | LineString | Point1 | None
     ) = field(
         default=None,
         metadata={
@@ -43,7 +43,7 @@ class GeometricPrimitivePropertyType:
             "type": "Attribute",
         },
     )
-    nil_reason: None | str | NilReasonEnumerationValue = field(
+    nil_reason: str | NilReasonEnumerationValue | None = field(
         default=None,
         metadata={
             "name": "nilReason",

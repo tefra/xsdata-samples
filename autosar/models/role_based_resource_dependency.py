@@ -34,7 +34,7 @@ class RoleBasedResourceDependency:
     class Meta:
         name = "ROLE-BASED-RESOURCE-DEPENDENCY"
 
-    resource_ref: None | RoleBasedResourceDependency.ResourceRef = field(
+    resource_ref: RoleBasedResourceDependency.ResourceRef | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-REF",
@@ -42,7 +42,7 @@ class RoleBasedResourceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    role: None | Identifier = field(
+    role: Identifier | None = field(
         default=None,
         metadata={
             "name": "ROLE",
@@ -50,14 +50,14 @@ class RoleBasedResourceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

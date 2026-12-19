@@ -27,7 +27,7 @@ class TrafficStatusValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    traffic_status_value_extension: None | ExtensionType = field(
+    traffic_status_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "trafficStatusValueExtension",

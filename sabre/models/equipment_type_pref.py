@@ -23,7 +23,7 @@ class EquipmentTypePref(EquipmentType):
             "type": "Attribute",
         },
     )
-    wide_body: None | bool = field(
+    wide_body: bool | None = field(
         default=None,
         metadata={
             "name": "WideBody",

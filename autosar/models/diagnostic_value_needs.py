@@ -129,7 +129,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DiagnosticValueNeeds.ShortNameFragments = (
+    short_name_fragments: DiagnosticValueNeeds.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -139,7 +139,7 @@ class DiagnosticValueNeeds:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -147,7 +147,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -155,7 +155,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -163,7 +163,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -171,7 +171,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -179,7 +179,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticValueNeeds.Annotations = field(
+    annotations: DiagnosticValueNeeds.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -187,7 +187,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    audiences: None | DiagnosticValueNeeds.Audiences = field(
+    audiences: DiagnosticValueNeeds.Audiences | None = field(
         default=None,
         metadata={
             "name": "AUDIENCES",
@@ -195,7 +195,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diag_requirement: None | DiagRequirementIdString = field(
+    diag_requirement: DiagRequirementIdString | None = field(
         default=None,
         metadata={
             "name": "DIAG-REQUIREMENT",
@@ -203,7 +203,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    security_access_level: None | PositiveInteger = field(
+    security_access_level: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SECURITY-ACCESS-LEVEL",
@@ -211,7 +211,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_length: None | PositiveInteger = field(
+    data_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DATA-LENGTH",
@@ -219,7 +219,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diagnostic_value_access: None | DiagnosticValueAccessEnum = field(
+    diagnostic_value_access: DiagnosticValueAccessEnum | None = field(
         default=None,
         metadata={
             "name": "DIAGNOSTIC-VALUE-ACCESS",
@@ -227,7 +227,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    did_number: None | PositiveInteger = field(
+    did_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DID-NUMBER",
@@ -235,7 +235,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fixed_length: None | Boolean = field(
+    fixed_length: Boolean | None = field(
         default=None,
         metadata={
             "name": "FIXED-LENGTH",
@@ -243,7 +243,7 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    processing_style: None | DiagnosticProcessingStyleEnum = field(
+    processing_style: DiagnosticProcessingStyleEnum | None = field(
         default=None,
         metadata={
             "name": "PROCESSING-STYLE",
@@ -251,14 +251,14 @@ class DiagnosticValueNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -266,7 +266,7 @@ class DiagnosticValueNeeds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

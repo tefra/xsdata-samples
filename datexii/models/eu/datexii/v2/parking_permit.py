@@ -27,7 +27,7 @@ class ParkingPermit:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    parking_permit_scheme: None | str = field(
+    parking_permit_scheme: str | None = field(
         default=None,
         metadata={
             "name": "parkingPermitScheme",
@@ -36,7 +36,7 @@ class ParkingPermit:
             "max_length": 1024,
         },
     )
-    parking_permit_identifier: None | str = field(
+    parking_permit_identifier: str | None = field(
         default=None,
         metadata={
             "name": "parkingPermitIdentifier",
@@ -45,7 +45,7 @@ class ParkingPermit:
             "max_length": 1024,
         },
     )
-    parking_permit_extension: None | ExtensionType = field(
+    parking_permit_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingPermitExtension",

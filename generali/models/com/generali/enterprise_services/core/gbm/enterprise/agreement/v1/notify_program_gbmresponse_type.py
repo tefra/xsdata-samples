@@ -28,7 +28,7 @@ class NotifyProgramGbmresponseType(BaseGbmtype):
             "namespace": "http://generali.com/enterprise-services/core/gbm/enterprise/agreement/v1",
         }
     )
-    error_message: None | str = field(
+    error_message: str | None = field(
         default=None,
         metadata={
             "name": "ErrorMessage",

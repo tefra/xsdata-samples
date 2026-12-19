@@ -35,7 +35,7 @@ class IpSecConfig:
     class Meta:
         name = "IP-SEC-CONFIG"
 
-    ip_sec_config_props_ref: None | IpSecConfig.IpSecConfigPropsRef = field(
+    ip_sec_config_props_ref: IpSecConfig.IpSecConfigPropsRef | None = field(
         default=None,
         metadata={
             "name": "IP-SEC-CONFIG-PROPS-REF",
@@ -43,7 +43,7 @@ class IpSecConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ip_sec_rules: None | IpSecConfig.IpSecRules = field(
+    ip_sec_rules: IpSecConfig.IpSecRules | None = field(
         default=None,
         metadata={
             "name": "IP-SEC-RULES",
@@ -51,14 +51,14 @@ class IpSecConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

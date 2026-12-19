@@ -30,7 +30,7 @@ class AirFeeType:
             "max_length": 16,
         }
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -38,7 +38,7 @@ class AirFeeType:
             "fraction_digits": 3,
         },
     )
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",
@@ -46,7 +46,7 @@ class AirFeeType:
             "pattern": r"[a-zA-Z]{3}",
         },
     )
-    decimal_places: None | int = field(
+    decimal_places: int | None = field(
         default=None,
         metadata={
             "name": "DecimalPlaces",

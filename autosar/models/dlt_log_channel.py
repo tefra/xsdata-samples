@@ -146,7 +146,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DltLogChannel.ShortNameFragments = field(
+    short_name_fragments: DltLogChannel.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -154,7 +154,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -162,7 +162,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -170,7 +170,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -178,7 +178,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -186,7 +186,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -194,7 +194,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DltLogChannel.Annotations = field(
+    annotations: DltLogChannel.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -202,7 +202,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    application_description: None | String = field(
+    application_description: String | None = field(
         default=None,
         metadata={
             "name": "APPLICATION-DESCRIPTION",
@@ -210,7 +210,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    application_id: None | String = field(
+    application_id: String | None = field(
         default=None,
         metadata={
             "name": "APPLICATION-ID",
@@ -218,7 +218,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    context_description: None | String = field(
+    context_description: String | None = field(
         default=None,
         metadata={
             "name": "CONTEXT-DESCRIPTION",
@@ -226,7 +226,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    context_id: None | String = field(
+    context_id: String | None = field(
         default=None,
         metadata={
             "name": "CONTEXT-ID",
@@ -234,7 +234,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dlt_log_channel_design_ref: None | DltLogChannel.DltLogChannelDesignRef = (
+    dlt_log_channel_design_ref: DltLogChannel.DltLogChannelDesignRef | None = (
         field(
             default=None,
             metadata={
@@ -244,7 +244,7 @@ class DltLogChannel:
             },
         )
     )
-    dlt_message_refs: None | DltLogChannel.DltMessageRefs = field(
+    dlt_message_refs: DltLogChannel.DltMessageRefs | None = field(
         default=None,
         metadata={
             "name": "DLT-MESSAGE-REFS",
@@ -253,7 +253,7 @@ class DltLogChannel:
         },
     )
     endpoint_configuration_ref: (
-        None | DltLogChannel.EndpointConfigurationRef
+        DltLogChannel.EndpointConfigurationRef | None
     ) = field(
         default=None,
         metadata={
@@ -262,7 +262,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    log_trace_default_log_level: None | LogTraceDefaultLogLevelEnum = field(
+    log_trace_default_log_level: LogTraceDefaultLogLevelEnum | None = field(
         default=None,
         metadata={
             "name": "LOG-TRACE-DEFAULT-LOG-LEVEL",
@@ -270,7 +270,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    log_trace_file_path: None | UriString = field(
+    log_trace_file_path: UriString | None = field(
         default=None,
         metadata={
             "name": "LOG-TRACE-FILE-PATH",
@@ -278,7 +278,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    log_trace_log_modes: None | DltLogChannel.LogTraceLogModes = field(
+    log_trace_log_modes: DltLogChannel.LogTraceLogModes | None = field(
         default=None,
         metadata={
             "name": "LOG-TRACE-LOG-MODES",
@@ -286,7 +286,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    non_verbose_mode: None | Boolean = field(
+    non_verbose_mode: Boolean | None = field(
         default=None,
         metadata={
             "name": "NON-VERBOSE-MODE",
@@ -294,7 +294,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rx_pdu_triggering_ref: None | DltLogChannel.RxPduTriggeringRef = field(
+    rx_pdu_triggering_ref: DltLogChannel.RxPduTriggeringRef | None = field(
         default=None,
         metadata={
             "name": "RX-PDU-TRIGGERING-REF",
@@ -303,7 +303,7 @@ class DltLogChannel:
         },
     )
     service_instance_to_port_prototype_mapping_ref: (
-        None | DltLogChannel.ServiceInstanceToPortPrototypeMappingRef
+        DltLogChannel.ServiceInstanceToPortPrototypeMappingRef | None
     ) = field(
         default=None,
         metadata={
@@ -312,7 +312,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    session_id: None | PositiveInteger = field(
+    session_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SESSION-ID",
@@ -320,7 +320,7 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tx_pdu_triggering_ref: None | DltLogChannel.TxPduTriggeringRef = field(
+    tx_pdu_triggering_ref: DltLogChannel.TxPduTriggeringRef | None = field(
         default=None,
         metadata={
             "name": "TX-PDU-TRIGGERING-REF",
@@ -328,14 +328,14 @@ class DltLogChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -343,7 +343,7 @@ class DltLogChannel:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

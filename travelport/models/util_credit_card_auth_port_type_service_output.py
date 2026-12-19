@@ -23,7 +23,7 @@ class UtilCreditCardAuthPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        credit_card_auth_rsp: None | CreditCardAuthRsp = field(
+        credit_card_auth_rsp: CreditCardAuthRsp | None = field(
             default=None,
             metadata={
                 "name": "CreditCardAuthRsp",
@@ -31,7 +31,7 @@ class UtilCreditCardAuthPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | UtilCreditCardAuthPortTypeServiceOutput.Body.Fault = (
+        fault: UtilCreditCardAuthPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class UtilCreditCardAuthPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class UtilCreditCardAuthPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | UtilCreditCardAuthPortTypeServiceOutput.Body.Fault.Detail
+                UtilCreditCardAuthPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class UtilCreditCardAuthPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

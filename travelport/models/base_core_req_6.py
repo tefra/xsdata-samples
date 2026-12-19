@@ -59,7 +59,7 @@ class BaseCoreReq6:
             "max_occurs": 999,
         },
     )
-    terminal_session_info: None | TerminalSessionInfo6 = field(
+    terminal_session_info: TerminalSessionInfo6 | None = field(
         default=None,
         metadata={
             "name": "TerminalSessionInfo",
@@ -67,28 +67,28 @@ class BaseCoreReq6:
             "namespace": "http://www.travelport.com/schema/common_v34_0",
         },
     )
-    trace_id: None | str = field(
+    trace_id: str | None = field(
         default=None,
         metadata={
             "name": "TraceId",
             "type": "Attribute",
         },
     )
-    token_id: None | str = field(
+    token_id: str | None = field(
         default=None,
         metadata={
             "name": "TokenId",
             "type": "Attribute",
         },
     )
-    authorized_by: None | str = field(
+    authorized_by: str | None = field(
         default=None,
         metadata={
             "name": "AuthorizedBy",
             "type": "Attribute",
         },
     )
-    target_branch: None | str = field(
+    target_branch: str | None = field(
         default=None,
         metadata={
             "name": "TargetBranch",
@@ -97,14 +97,14 @@ class BaseCoreReq6:
             "max_length": 25,
         },
     )
-    override_logging: None | TypeLoggingLevel6 = field(
+    override_logging: TypeLoggingLevel6 | None = field(
         default=None,
         metadata={
             "name": "OverrideLogging",
             "type": "Attribute",
         },
     )
-    language_code: None | str = field(
+    language_code: str | None = field(
         default=None,
         metadata={
             "name": "LanguageCode",

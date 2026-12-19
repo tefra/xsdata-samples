@@ -34,7 +34,7 @@ class SequenceCounterMapping:
     class Meta:
         name = "SEQUENCE-COUNTER-MAPPING"
 
-    system_signal_ref: None | SequenceCounterMapping.SystemSignalRef = field(
+    system_signal_ref: SequenceCounterMapping.SystemSignalRef | None = field(
         default=None,
         metadata={
             "name": "SYSTEM-SIGNAL-REF",
@@ -42,14 +42,14 @@ class SequenceCounterMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

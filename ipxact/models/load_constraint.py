@@ -30,7 +30,7 @@ class LoadConstraint:
             "type": "Element",
         }
     )
-    count: None | UnsignedPositiveIntExpression = field(
+    count: UnsignedPositiveIntExpression | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -30,7 +30,7 @@ class BillingPointOfSaleInfo4:
             "type": "Attribute",
         }
     )
-    cidbnumber: None | str = field(
+    cidbnumber: str | None = field(
         default=None,
         metadata={
             "name": "CIDBNumber",

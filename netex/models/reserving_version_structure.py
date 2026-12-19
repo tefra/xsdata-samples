@@ -31,7 +31,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "tokens": True,
         },
     )
-    minimum_number_to_reserve: None | int = field(
+    minimum_number_to_reserve: int | None = field(
         default=None,
         metadata={
             "name": "MinimumNumberToReserve",
@@ -39,7 +39,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_number_to_reserve: None | int = field(
+    maximum_number_to_reserve: int | None = field(
         default=None,
         metadata={
             "name": "MaximumNumberToReserve",
@@ -47,7 +47,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    must_reserve_whole_compartment: None | bool = field(
+    must_reserve_whole_compartment: bool | None = field(
         default=None,
         metadata={
             "name": "MustReserveWholeCompartment",
@@ -56,7 +56,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "empty_value": "false",
         },
     )
-    reservation_charge_type: None | ReservationChargeTypeEnumeration = field(
+    reservation_charge_type: ReservationChargeTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "ReservationChargeType",
@@ -64,7 +64,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fee_basis: None | PerBasisEnumeration = field(
+    fee_basis: PerBasisEnumeration | None = field(
         default=None,
         metadata={
             "name": "FeeBasis",
@@ -72,7 +72,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    has_free_connecting_reservations: None | bool = field(
+    has_free_connecting_reservations: bool | None = field(
         default=None,
         metadata={
             "name": "HasFreeConnectingReservations",
@@ -80,7 +80,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    number_of_free_connecting_reservations: None | int = field(
+    number_of_free_connecting_reservations: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfFreeConnectingReservations",
@@ -88,7 +88,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_fee_refundable: None | bool = field(
+    is_fee_refundable: bool | None = field(
         default=None,
         metadata={
             "name": "IsFeeRefundable",
@@ -97,7 +97,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "empty_value": "false",
         },
     )
-    booking_arrangements: None | BookingArrangementsStructure = field(
+    booking_arrangements: BookingArrangementsStructure | None = field(
         default=None,
         metadata={
             "name": "BookingArrangements",
@@ -105,7 +105,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    seat_allocation_method: None | SeatAllocationMethodEnumeration = field(
+    seat_allocation_method: SeatAllocationMethodEnumeration | None = field(
         default=None,
         metadata={
             "name": "SeatAllocationMethod",
@@ -113,7 +113,7 @@ class ReservingVersionStructure(BookingPolicyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    reservation_expiry_period: None | XmlDuration = field(
+    reservation_expiry_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ReservationExpiryPeriod",

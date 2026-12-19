@@ -27,25 +27,25 @@ class Item:
         name = "item"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    doi: None | Doi = field(
+    doi: Doi | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    resource: None | Resource = field(
+    resource: Resource | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    crawler: None | ItemCrawler = field(
+    crawler: ItemCrawler | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -53,13 +53,13 @@ class Item:
             "max_length": 128,
         },
     )
-    country: None | ItemCountry = field(
+    country: ItemCountry | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    link_header_relationship: None | ItemLinkHeaderRelationship = field(
+    link_header_relationship: ItemLinkHeaderRelationship | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -26,7 +26,7 @@ class MobilityServiceConstraintZoneVersionStructure(ZoneVersionStructure):
     class Meta:
         name = "MobilityServiceConstraintZone_VersionStructure"
 
-    rule_applicability: None | ZoneRuleApplicabilityEnumeration = field(
+    rule_applicability: ZoneRuleApplicabilityEnumeration | None = field(
         default=None,
         metadata={
             "name": "RuleApplicability",
@@ -35,7 +35,7 @@ class MobilityServiceConstraintZoneVersionStructure(ZoneVersionStructure):
             "empty_value": "inside",
         },
     )
-    zone_use: None | TransportZoneUseEnumeration = field(
+    zone_use: TransportZoneUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "ZoneUse",
@@ -43,7 +43,7 @@ class MobilityServiceConstraintZoneVersionStructure(ZoneVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_speed: None | Decimal = field(
+    maximum_speed: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumSpeed",
@@ -52,13 +52,13 @@ class MobilityServiceConstraintZoneVersionStructure(ZoneVersionStructure):
         },
     )
     mobility_service_ref_or_common_vehicle_service_ref_or_vehicle_pooling_service_ref: (
-        None
-        | OnlineServiceRef
+        OnlineServiceRef
         | VehicleRentalServiceRef
         | VehicleSharingServiceRef
         | ChauffeuredVehicleServiceRef
         | TaxiServiceRef
         | CarPoolingServiceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -97,7 +97,7 @@ class MobilityServiceConstraintZoneVersionStructure(ZoneVersionStructure):
             ),
         },
     )
-    vehicle_restrictions: None | VehicleTypeZoneRestrictionsRelStructure = (
+    vehicle_restrictions: VehicleTypeZoneRestrictionsRelStructure | None = (
         field(
             default=None,
             metadata={

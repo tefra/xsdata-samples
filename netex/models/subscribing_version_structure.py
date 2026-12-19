@@ -24,7 +24,7 @@ class SubscribingVersionStructure(UsageParameterVersionStructure):
     class Meta:
         name = "Subscribing_VersionStructure"
 
-    subscription_term_type: None | SubscriptionTermTypeEnumeration = field(
+    subscription_term_type: SubscriptionTermTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "SubscriptionTermType",
@@ -33,7 +33,7 @@ class SubscribingVersionStructure(UsageParameterVersionStructure):
             "empty_value": "fixed",
         },
     )
-    minimum_subscription_period: None | XmlDuration = field(
+    minimum_subscription_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumSubscriptionPeriod",
@@ -41,7 +41,7 @@ class SubscribingVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_subscription_period: None | XmlDuration = field(
+    maximum_subscription_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumSubscriptionPeriod",
@@ -50,7 +50,7 @@ class SubscribingVersionStructure(UsageParameterVersionStructure):
         },
     )
     subscription_renewal_policy: (
-        None | SubscriptionRenewalPolicyEnumeration
+        SubscriptionRenewalPolicyEnumeration | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class SubscribingVersionStructure(UsageParameterVersionStructure):
             "empty_value": "automatic",
         },
     )
-    possible_installmentt_intervals: None | TimeIntervalRefsRelStructure = (
+    possible_installmentt_intervals: TimeIntervalRefsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -80,7 +80,7 @@ class SubscribingVersionStructure(UsageParameterVersionStructure):
         },
     )
     installment_types_of_payment_method: (
-        None | TypeOfPaymentMethodRefsRelStructure
+        TypeOfPaymentMethodRefsRelStructure | None
     ) = field(
         default=None,
         metadata={

@@ -24,31 +24,31 @@ class Name:
         name = "name"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    surname: None | Surname = field(
+    surname: Surname | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    given_name: None | GivenName = field(
+    given_name: GivenName | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    prefix: None | Prefix = field(
+    prefix: Prefix | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    suffix: None | Suffix = field(
+    suffix: Suffix | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    content_type: None | object = field(
+    content_type: object | None = field(
         default=None,
         metadata={
             "name": "content-type",
@@ -62,14 +62,14 @@ class Name:
             "type": "Attribute",
         },
     )
-    specific_use: None | object = field(
+    specific_use: object | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    language: None | NameLanguage = field(
+    language: NameLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

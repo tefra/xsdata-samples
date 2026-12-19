@@ -32,7 +32,7 @@ class McoSearchResult:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    name: None | Name1 = field(
+    name: Name1 | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -64,7 +64,7 @@ class McoSearchResult:
             "type": "Attribute",
         }
     )
-    locator_code: None | str = field(
+    locator_code: str | None = field(
         default=None,
         metadata={
             "name": "LocatorCode",

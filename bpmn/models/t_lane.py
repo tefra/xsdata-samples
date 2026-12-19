@@ -13,7 +13,7 @@ class TLane(TBaseElement):
     class Meta:
         name = "tLane"
 
-    partition_element: None | TBaseElement = field(
+    partition_element: TBaseElement | None = field(
         default=None,
         metadata={
             "name": "partitionElement",
@@ -29,7 +29,7 @@ class TLane(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    child_lane_set: None | TLaneSet = field(
+    child_lane_set: TLaneSet | None = field(
         default=None,
         metadata={
             "name": "childLaneSet",
@@ -37,13 +37,13 @@ class TLane(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    partition_element_ref: None | QName = field(
+    partition_element_ref: QName | None = field(
         default=None,
         metadata={
             "name": "partitionElementRef",
@@ -71,7 +71,7 @@ class TLaneSet(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

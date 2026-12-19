@@ -96,7 +96,7 @@ class ServiceInterfaceEventMapping:
         }
     )
     short_name_fragments: (
-        None | ServiceInterfaceEventMapping.ShortNameFragments
+        ServiceInterfaceEventMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -105,7 +105,7 @@ class ServiceInterfaceEventMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -113,7 +113,7 @@ class ServiceInterfaceEventMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -121,7 +121,7 @@ class ServiceInterfaceEventMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -129,7 +129,7 @@ class ServiceInterfaceEventMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -137,7 +137,7 @@ class ServiceInterfaceEventMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -145,7 +145,7 @@ class ServiceInterfaceEventMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ServiceInterfaceEventMapping.Annotations = field(
+    annotations: ServiceInterfaceEventMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -153,7 +153,7 @@ class ServiceInterfaceEventMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_event_ref: None | ServiceInterfaceEventMapping.SourceEventRef = (
+    source_event_ref: ServiceInterfaceEventMapping.SourceEventRef | None = (
         field(
             default=None,
             metadata={
@@ -163,7 +163,7 @@ class ServiceInterfaceEventMapping:
             },
         )
     )
-    target_event_ref: None | ServiceInterfaceEventMapping.TargetEventRef = (
+    target_event_ref: ServiceInterfaceEventMapping.TargetEventRef | None = (
         field(
             default=None,
             metadata={
@@ -173,14 +173,14 @@ class ServiceInterfaceEventMapping:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -188,7 +188,7 @@ class ServiceInterfaceEventMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

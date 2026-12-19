@@ -18,7 +18,7 @@ class ProfileModifyRsp1(BaseRsp2):
         name = "ProfileModifyRsp"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile: None | Profile1 = field(
+    profile: Profile1 | None = field(
         default=None,
         metadata={
             "name": "Profile",

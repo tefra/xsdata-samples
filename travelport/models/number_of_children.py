@@ -39,7 +39,7 @@ class NumberOfChildren:
             "type": "Attribute",
         }
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",

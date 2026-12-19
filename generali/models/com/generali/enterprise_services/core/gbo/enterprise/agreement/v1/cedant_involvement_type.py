@@ -32,7 +32,7 @@ class CedantInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    policy_identifier: None | Idtype = field(
+    policy_identifier: Idtype | None = field(
         default=None,
         metadata={
             "name": "PolicyIdentifier",
@@ -40,7 +40,7 @@ class CedantInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    sequence_number: None | NumericType = field(
+    sequence_number: NumericType | None = field(
         default=None,
         metadata={
             "name": "SequenceNumber",
@@ -48,7 +48,7 @@ class CedantInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    ceded_risk_share: None | PercentType = field(
+    ceded_risk_share: PercentType | None = field(
         default=None,
         metadata={
             "name": "CededRiskShare",
@@ -56,7 +56,7 @@ class CedantInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    retained_risk_share: None | PercentType = field(
+    retained_risk_share: PercentType | None = field(
         default=None,
         metadata={
             "name": "RetainedRiskShare",

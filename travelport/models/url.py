@@ -12,7 +12,7 @@ class Url:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
     value: str = field()
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

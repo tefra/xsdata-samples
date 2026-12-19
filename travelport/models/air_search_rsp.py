@@ -31,7 +31,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
     Base Response for Air Search.
     """
 
-    fare_note_list: None | FareNoteList = field(
+    fare_note_list: FareNoteList | None = field(
         default=None,
         metadata={
             "name": "FareNoteList",
@@ -39,7 +39,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    expert_solution_list: None | ExpertSolutionList = field(
+    expert_solution_list: ExpertSolutionList | None = field(
         default=None,
         metadata={
             "name": "ExpertSolutionList",
@@ -47,7 +47,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    route_list: None | RouteList = field(
+    route_list: RouteList | None = field(
         default=None,
         metadata={
             "name": "RouteList",
@@ -55,7 +55,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    alternate_route_list: None | AlternateRouteList = field(
+    alternate_route_list: AlternateRouteList | None = field(
         default=None,
         metadata={
             "name": "AlternateRouteList",
@@ -63,7 +63,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    alternate_location_distance_list: None | AlternateLocationDistanceList = (
+    alternate_location_distance_list: AlternateLocationDistanceList | None = (
         field(
             default=None,
             metadata={
@@ -91,7 +91,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "max_occurs": 999,
         },
     )
-    air_price_point_list: None | AirPricePointList = field(
+    air_price_point_list: AirPricePointList | None = field(
         default=None,
         metadata={
             "name": "AirPricePointList",
@@ -99,7 +99,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    rail_segment_list: None | RailSegmentList = field(
+    rail_segment_list: RailSegmentList | None = field(
         default=None,
         metadata={
             "name": "RailSegmentList",
@@ -107,7 +107,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/rail_v52_0",
         },
     )
-    rail_journey_list: None | RailJourneyList = field(
+    rail_journey_list: RailJourneyList | None = field(
         default=None,
         metadata={
             "name": "RailJourneyList",
@@ -115,7 +115,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/rail_v52_0",
         },
     )
-    rail_fare_note_list: None | RailFareNoteList = field(
+    rail_fare_note_list: RailFareNoteList | None = field(
         default=None,
         metadata={
             "name": "RailFareNoteList",
@@ -123,7 +123,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/rail_v52_0",
         },
     )
-    rail_fare_idlist: None | RailFareIdlist = field(
+    rail_fare_idlist: RailFareIdlist | None = field(
         default=None,
         metadata={
             "name": "RailFareIDList",
@@ -131,7 +131,7 @@ class AirSearchRsp(BaseAvailabilitySearchRsp):
             "namespace": "http://www.travelport.com/schema/rail_v52_0",
         },
     )
-    rail_fare_list: None | RailFareList = field(
+    rail_fare_list: RailFareList | None = field(
         default=None,
         metadata={
             "name": "RailFareList",

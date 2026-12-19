@@ -119,7 +119,7 @@ class ArbitraryEventTriggering:
         }
     )
     short_name_fragments: (
-        None | ArbitraryEventTriggering.ShortNameFragments
+        ArbitraryEventTriggering.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -128,7 +128,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -136,7 +136,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -144,7 +144,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -152,7 +152,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -160,7 +160,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -168,7 +168,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ArbitraryEventTriggering.Annotations = field(
+    annotations: ArbitraryEventTriggering.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -176,7 +176,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | ArbitraryEventTriggering.TraceRefs = field(
+    trace_refs: ArbitraryEventTriggering.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -185,7 +185,7 @@ class ArbitraryEventTriggering:
         },
     )
     timing_condition_ref: (
-        None | ArbitraryEventTriggering.TimingConditionRef
+        ArbitraryEventTriggering.TimingConditionRef | None
     ) = field(
         default=None,
         metadata={
@@ -194,7 +194,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -202,7 +202,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | ArbitraryEventTriggering.EventRef = field(
+    event_ref: ArbitraryEventTriggering.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -210,7 +210,7 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_distances: None | ArbitraryEventTriggering.MinimumDistances = (
+    minimum_distances: ArbitraryEventTriggering.MinimumDistances | None = (
         field(
             default=None,
             metadata={
@@ -220,7 +220,7 @@ class ArbitraryEventTriggering:
             },
         )
     )
-    maximum_distances: None | ArbitraryEventTriggering.MaximumDistances = (
+    maximum_distances: ArbitraryEventTriggering.MaximumDistances | None = (
         field(
             default=None,
             metadata={
@@ -231,7 +231,7 @@ class ArbitraryEventTriggering:
         )
     )
     confidence_intervals: (
-        None | ArbitraryEventTriggering.ConfidenceIntervals
+        ArbitraryEventTriggering.ConfidenceIntervals | None
     ) = field(
         default=None,
         metadata={
@@ -240,14 +240,14 @@ class ArbitraryEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -255,7 +255,7 @@ class ArbitraryEventTriggering:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

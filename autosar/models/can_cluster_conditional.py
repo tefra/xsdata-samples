@@ -54,7 +54,7 @@ class CanClusterConditional:
     class Meta:
         name = "CAN-CLUSTER-CONDITIONAL"
 
-    baudrate: None | PositiveUnlimitedInteger = field(
+    baudrate: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "BAUDRATE",
@@ -62,7 +62,7 @@ class CanClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_channels: None | CanClusterConditional.PhysicalChannels = field(
+    physical_channels: CanClusterConditional.PhysicalChannels | None = field(
         default=None,
         metadata={
             "name": "PHYSICAL-CHANNELS",
@@ -70,7 +70,7 @@ class CanClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_name: None | String = field(
+    protocol_name: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-NAME",
@@ -78,7 +78,7 @@ class CanClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_version: None | String = field(
+    protocol_version: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-VERSION",
@@ -86,7 +86,7 @@ class CanClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    speed: None | Integer = field(
+    speed: Integer | None = field(
         default=None,
         metadata={
             "name": "SPEED",
@@ -94,7 +94,7 @@ class CanClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bus_off_recovery: None | CanClusterBusOffRecovery = field(
+    bus_off_recovery: CanClusterBusOffRecovery | None = field(
         default=None,
         metadata={
             "name": "BUS-OFF-RECOVERY",
@@ -102,7 +102,7 @@ class CanClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    can_fd_baudrate: None | PositiveUnlimitedInteger = field(
+    can_fd_baudrate: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "CAN-FD-BAUDRATE",
@@ -110,7 +110,7 @@ class CanClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -118,14 +118,14 @@ class CanClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

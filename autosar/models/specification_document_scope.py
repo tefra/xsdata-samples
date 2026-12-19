@@ -105,7 +105,7 @@ class SpecificationDocumentScope:
         }
     )
     short_name_fragments: (
-        None | SpecificationDocumentScope.ShortNameFragments
+        SpecificationDocumentScope.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -114,7 +114,7 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -122,7 +122,7 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -130,7 +130,7 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -138,7 +138,7 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -146,7 +146,7 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -154,7 +154,7 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SpecificationDocumentScope.Annotations = field(
+    annotations: SpecificationDocumentScope.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -162,7 +162,7 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alternative_name: None | String = field(
+    alternative_name: String | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-NAME",
@@ -170,7 +170,7 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    in_scope: None | Boolean = field(
+    in_scope: Boolean | None = field(
         default=None,
         metadata={
             "name": "IN-SCOPE",
@@ -179,7 +179,7 @@ class SpecificationDocumentScope:
         },
     )
     custom_documentation_ref: (
-        None | SpecificationDocumentScope.CustomDocumentationRef
+        SpecificationDocumentScope.CustomDocumentationRef | None
     ) = field(
         default=None,
         metadata={
@@ -189,7 +189,7 @@ class SpecificationDocumentScope:
         },
     )
     document_element_scopes: (
-        None | SpecificationDocumentScope.DocumentElementScopes
+        SpecificationDocumentScope.DocumentElementScopes | None
     ) = field(
         default=None,
         metadata={
@@ -198,14 +198,14 @@ class SpecificationDocumentScope:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -213,7 +213,7 @@ class SpecificationDocumentScope:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

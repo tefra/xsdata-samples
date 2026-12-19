@@ -13,14 +13,14 @@ class VideoAttributesType:
     class Meta:
         name = "videoAttributesType"
 
-    color: None | ColorType = field(
+    color: ColorType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    video_coding: None | str = field(
+    video_coding: str | None = field(
         default=None,
         metadata={
             "name": "videoCoding",
@@ -28,7 +28,7 @@ class VideoAttributesType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    aspect_ratio: None | AspectRatioEnum = field(
+    aspect_ratio: AspectRatioEnum | None = field(
         default=None,
         metadata={
             "name": "aspectRatio",
@@ -36,20 +36,20 @@ class VideoAttributesType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    height: None | int = field(
+    height: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    heigth: None | int = field(
+    heigth: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "doc": "This obviously is a typo.",
         },
     )
-    width: None | int = field(
+    width: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

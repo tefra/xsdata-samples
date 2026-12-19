@@ -39,7 +39,7 @@ class SearchRailLeg:
             "max_occurs": 999,
         },
     )
-    rail_segment_list: None | RailSegmentList = field(
+    rail_segment_list: RailSegmentList | None = field(
         default=None,
         metadata={
             "name": "RailSegmentList",
@@ -62,7 +62,7 @@ class SearchRailLeg:
             "max_occurs": 999,
         },
     )
-    rail_leg_modifiers: None | RailLegModifiers = field(
+    rail_leg_modifiers: RailLegModifiers | None = field(
         default=None,
         metadata={
             "name": "RailLegModifiers",

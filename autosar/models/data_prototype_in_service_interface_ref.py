@@ -42,7 +42,7 @@ class DataPrototypeInServiceInterfaceRef:
     class Meta:
         name = "DATA-PROTOTYPE-IN-SERVICE-INTERFACE-REF"
 
-    data_prototype_iref: None | DataPrototypeInServiceInterfaceInstanceRef = (
+    data_prototype_iref: DataPrototypeInServiceInterfaceInstanceRef | None = (
         field(
             default=None,
             metadata={
@@ -53,7 +53,7 @@ class DataPrototypeInServiceInterfaceRef:
         )
     )
     element_in_impl_datatype: (
-        None | PortInterfaceElementInImplementationDatatypeRef
+        PortInterfaceElementInImplementationDatatypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -62,14 +62,14 @@ class DataPrototypeInServiceInterfaceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

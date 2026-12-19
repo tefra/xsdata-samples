@@ -34,35 +34,35 @@ class AirExchangeModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    contract_codes: None | AirExchangeModifiers.ContractCodes = field(
+    contract_codes: AirExchangeModifiers.ContractCodes | None = field(
         default=None,
         metadata={
             "name": "ContractCodes",
             "type": "Element",
         },
     )
-    booking_date: None | str = field(
+    booking_date: str | None = field(
         default=None,
         metadata={
             "name": "BookingDate",
             "type": "Attribute",
         },
     )
-    ticketing_date: None | str = field(
+    ticketing_date: str | None = field(
         default=None,
         metadata={
             "name": "TicketingDate",
             "type": "Attribute",
         },
     )
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
             "type": "Attribute",
         },
     )
-    ticket_designator: None | str = field(
+    ticket_designator: str | None = field(
         default=None,
         metadata={
             "name": "TicketDesignator",
@@ -85,7 +85,7 @@ class AirExchangeModifiers:
             "type": "Attribute",
         },
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
@@ -94,7 +94,7 @@ class AirExchangeModifiers:
             "max_length": 8,
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
@@ -103,7 +103,7 @@ class AirExchangeModifiers:
             "max_length": 8,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",

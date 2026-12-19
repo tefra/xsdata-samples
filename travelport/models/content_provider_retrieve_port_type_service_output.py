@@ -25,7 +25,7 @@ class ContentProviderRetrievePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        content_provider_retrieve_rsp: None | ContentProviderRetrieveRsp = (
+        content_provider_retrieve_rsp: ContentProviderRetrieveRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class ContentProviderRetrievePortTypeServiceOutput:
             )
         )
         fault: (
-            None | ContentProviderRetrievePortTypeServiceOutput.Body.Fault
+            ContentProviderRetrievePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class ContentProviderRetrievePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class ContentProviderRetrievePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ContentProviderRetrievePortTypeServiceOutput.Body.Fault.Detail
+                ContentProviderRetrievePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class ContentProviderRetrievePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

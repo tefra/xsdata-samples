@@ -38,21 +38,21 @@ class QueryCriteriaType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    start_index: None | int = field(
+    start_index: int | None = field(
         default=None,
         metadata={
             "name": "startIndex",
             "type": "Attribute",
         },
     )
-    index_per_page: None | int = field(
+    index_per_page: int | None = field(
         default=None,
         metadata={
             "name": "indexPerPage",
             "type": "Attribute",
         },
     )
-    matching_algorithm: None | QueryAlgorithmCodeType = field(
+    matching_algorithm: QueryAlgorithmCodeType | None = field(
         default=None,
         metadata={
             "name": "matchingAlgorithm",

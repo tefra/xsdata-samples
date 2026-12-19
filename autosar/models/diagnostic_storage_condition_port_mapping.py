@@ -115,7 +115,7 @@ class DiagnosticStorageConditionPortMapping:
         }
     )
     short_name_fragments: (
-        None | DiagnosticStorageConditionPortMapping.ShortNameFragments
+        DiagnosticStorageConditionPortMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -124,7 +124,7 @@ class DiagnosticStorageConditionPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -132,7 +132,7 @@ class DiagnosticStorageConditionPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -140,7 +140,7 @@ class DiagnosticStorageConditionPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -148,7 +148,7 @@ class DiagnosticStorageConditionPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -156,7 +156,7 @@ class DiagnosticStorageConditionPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -164,7 +164,7 @@ class DiagnosticStorageConditionPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticStorageConditionPortMapping.Annotations = (
+    annotations: DiagnosticStorageConditionPortMapping.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -174,7 +174,7 @@ class DiagnosticStorageConditionPortMapping:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -183,8 +183,8 @@ class DiagnosticStorageConditionPortMapping:
         },
     )
     diagnostic_storage_condition_ref: (
-        None
-        | DiagnosticStorageConditionPortMapping.DiagnosticStorageConditionRef
+        DiagnosticStorageConditionPortMapping.DiagnosticStorageConditionRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -194,8 +194,8 @@ class DiagnosticStorageConditionPortMapping:
         },
     )
     swc_flat_service_dependency_ref: (
-        None
-        | DiagnosticStorageConditionPortMapping.SwcFlatServiceDependencyRef
+        DiagnosticStorageConditionPortMapping.SwcFlatServiceDependencyRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -205,7 +205,7 @@ class DiagnosticStorageConditionPortMapping:
         },
     )
     swc_service_dependency_in_system_iref: (
-        None | SwcServiceDependencyInSystemInstanceRef
+        SwcServiceDependencyInSystemInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -215,7 +215,7 @@ class DiagnosticStorageConditionPortMapping:
         },
     )
     swc_service_dependency_iref: (
-        None | SwcServiceDependencyInCompositionInstanceRef
+        SwcServiceDependencyInCompositionInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -224,14 +224,14 @@ class DiagnosticStorageConditionPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -239,7 +239,7 @@ class DiagnosticStorageConditionPortMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

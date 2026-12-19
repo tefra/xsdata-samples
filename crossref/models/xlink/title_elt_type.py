@@ -31,7 +31,7 @@ class TitleEltType:
             "required": True,
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

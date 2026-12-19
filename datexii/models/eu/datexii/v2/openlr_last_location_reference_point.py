@@ -17,7 +17,7 @@ class OpenlrLastLocationReferencePoint(OpenlrBaseLocationReferencePoint):
     location reference point.
     """
 
-    openlr_last_location_reference_point_extension: None | ExtensionType = (
+    openlr_last_location_reference_point_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

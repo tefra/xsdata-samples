@@ -35,14 +35,14 @@ class ResponseMessage4:
             "type": "Attribute",
         }
     )
-    type_value: None | ResponseMessageType4 = field(
+    type_value: ResponseMessageType4 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -51,7 +51,7 @@ class ResponseMessage4:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",

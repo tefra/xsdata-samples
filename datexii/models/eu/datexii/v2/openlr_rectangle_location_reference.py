@@ -25,7 +25,7 @@ class OpenlrRectangleLocationReference(OpenlrAreaLocationReference):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    openlr_rectangle_location_reference_extension: None | ExtensionType = (
+    openlr_rectangle_location_reference_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

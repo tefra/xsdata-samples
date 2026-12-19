@@ -23,13 +23,13 @@ class Funcsym:
             "type": "Element",
         }
     )
-    theory: None | Theory = field(
+    theory: Theory | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    replacementmap: None | Replacementmap = field(
+    replacementmap: Replacementmap | None = field(
         default=None,
         metadata={
             "type": "Element",

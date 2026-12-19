@@ -37,7 +37,7 @@ class AirlineLowestFaresType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    itinerary_count: None | object = field(
+    itinerary_count: object | None = field(
         default=None,
         metadata={
             "name": "ItineraryCount",

@@ -52,7 +52,7 @@ class TicketFailureInfo:
             "type": "Attribute",
         }
     )
-    message: None | str = field(
+    message: str | None = field(
         default=None,
         metadata={
             "name": "Message",

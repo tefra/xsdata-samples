@@ -44,7 +44,7 @@ class XrefTarget:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | XrefTarget.ShortNameFragments = field(
+    short_name_fragments: XrefTarget.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -52,7 +52,7 @@ class XrefTarget:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name_1: None | SingleLanguageLongName = field(
+    long_name_1: SingleLanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME-1",
@@ -60,14 +60,14 @@ class XrefTarget:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

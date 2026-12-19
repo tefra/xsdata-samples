@@ -57,7 +57,7 @@ class ImplementationDataTypeElementInPortInterfaceRef:
     class Meta:
         name = "IMPLEMENTATION-DATA-TYPE-ELEMENT-IN-PORT-INTERFACE-REF"
 
-    tag_id: None | PositiveInteger = field(
+    tag_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TAG-ID",
@@ -66,8 +66,8 @@ class ImplementationDataTypeElementInPortInterfaceRef:
         },
     )
     root_data_prototype_ref: (
-        None
-        | ImplementationDataTypeElementInPortInterfaceRef.RootDataPrototypeRef
+        ImplementationDataTypeElementInPortInterfaceRef.RootDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -77,8 +77,8 @@ class ImplementationDataTypeElementInPortInterfaceRef:
         },
     )
     context_implementation_data_element_refs: (
-        None
-        | ImplementationDataTypeElementInPortInterfaceRef.ContextImplementationDataElementRefs
+        ImplementationDataTypeElementInPortInterfaceRef.ContextImplementationDataElementRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -88,8 +88,8 @@ class ImplementationDataTypeElementInPortInterfaceRef:
         },
     )
     target_implementation_data_type_element_ref: (
-        None
-        | ImplementationDataTypeElementInPortInterfaceRef.TargetImplementationDataTypeElementRef
+        ImplementationDataTypeElementInPortInterfaceRef.TargetImplementationDataTypeElementRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -98,14 +98,14 @@ class ImplementationDataTypeElementInPortInterfaceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

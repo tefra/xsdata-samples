@@ -40,8 +40,8 @@ class RequiredMethodInExecutableInstanceRef:
         name = "REQUIRED-METHOD-IN-EXECUTABLE-INSTANCE-REF"
 
     context_root_sw_component_prototype_ref: (
-        None
-        | RequiredMethodInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        RequiredMethodInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -61,7 +61,7 @@ class RequiredMethodInExecutableInstanceRef:
         },
     )
     context_r_port_prototype_ref: (
-        None | RequiredMethodInExecutableInstanceRef.ContextRPortPrototypeRef
+        RequiredMethodInExecutableInstanceRef.ContextRPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -71,7 +71,7 @@ class RequiredMethodInExecutableInstanceRef:
         },
     )
     target_method_ref: (
-        None | RequiredMethodInExecutableInstanceRef.TargetMethodRef
+        RequiredMethodInExecutableInstanceRef.TargetMethodRef | None
     ) = field(
         default=None,
         metadata={
@@ -80,14 +80,14 @@ class RequiredMethodInExecutableInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

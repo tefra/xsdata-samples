@@ -35,7 +35,7 @@ class BundledService:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",
@@ -43,42 +43,42 @@ class BundledService:
             "length": 2,
         },
     )
-    carrier_sub_code: None | bool = field(
+    carrier_sub_code: bool | None = field(
         default=None,
         metadata={
             "name": "CarrierSubCode",
             "type": "Attribute",
         },
     )
-    service_type: None | str = field(
+    service_type: str | None = field(
         default=None,
         metadata={
             "name": "ServiceType",
             "type": "Attribute",
         },
     )
-    service_sub_code: None | str = field(
+    service_sub_code: str | None = field(
         default=None,
         metadata={
             "name": "ServiceSubCode",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    booking: None | TypeBooking = field(
+    booking: TypeBooking | None = field(
         default=None,
         metadata={
             "name": "Booking",
             "type": "Attribute",
         },
     )
-    occurrence: None | int = field(
+    occurrence: int | None = field(
         default=None,
         metadata={
             "name": "Occurrence",

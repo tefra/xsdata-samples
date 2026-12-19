@@ -56,7 +56,7 @@ class BaseCoreReq2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    terminal_session_info: None | TerminalSessionInfo2 = field(
+    terminal_session_info: TerminalSessionInfo2 | None = field(
         default=None,
         metadata={
             "name": "TerminalSessionInfo",
@@ -64,28 +64,28 @@ class BaseCoreReq2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    trace_id: None | str = field(
+    trace_id: str | None = field(
         default=None,
         metadata={
             "name": "TraceId",
             "type": "Attribute",
         },
     )
-    token_id: None | str = field(
+    token_id: str | None = field(
         default=None,
         metadata={
             "name": "TokenId",
             "type": "Attribute",
         },
     )
-    authorized_by: None | str = field(
+    authorized_by: str | None = field(
         default=None,
         metadata={
             "name": "AuthorizedBy",
             "type": "Attribute",
         },
     )
-    target_branch: None | str = field(
+    target_branch: str | None = field(
         default=None,
         metadata={
             "name": "TargetBranch",
@@ -94,14 +94,14 @@ class BaseCoreReq2:
             "max_length": 25,
         },
     )
-    override_logging: None | TypeLoggingLevel2 = field(
+    override_logging: TypeLoggingLevel2 | None = field(
         default=None,
         metadata={
             "name": "OverrideLogging",
             "type": "Attribute",
         },
     )
-    language_code: None | str = field(
+    language_code: str | None = field(
         default=None,
         metadata={
             "name": "LanguageCode",

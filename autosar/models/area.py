@@ -98,14 +98,14 @@ class Area:
     class Meta:
         name = "AREA"
 
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -113,154 +113,154 @@ class Area:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    accesskey: None | str = field(
+    accesskey: str | None = field(
         default=None,
         metadata={
             "name": "ACCESSKEY",
             "type": "Attribute",
         },
     )
-    alt: None | str = field(
+    alt: str | None = field(
         default=None,
         metadata={
             "name": "ALT",
             "type": "Attribute",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "CLASS",
             "type": "Attribute",
         },
     )
-    coords: None | str = field(
+    coords: str | None = field(
         default=None,
         metadata={
             "name": "COORDS",
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "name": "HREF",
             "type": "Attribute",
         },
     )
-    nohref: None | AreaEnumNohrefSimple = field(
+    nohref: AreaEnumNohrefSimple | None = field(
         default=None,
         metadata={
             "name": "NOHREF",
             "type": "Attribute",
         },
     )
-    onblur: None | str = field(
+    onblur: str | None = field(
         default=None,
         metadata={
             "name": "ONBLUR",
             "type": "Attribute",
         },
     )
-    onclick: None | str = field(
+    onclick: str | None = field(
         default=None,
         metadata={
             "name": "ONCLICK",
             "type": "Attribute",
         },
     )
-    ondblclick: None | str = field(
+    ondblclick: str | None = field(
         default=None,
         metadata={
             "name": "ONDBLCLICK",
             "type": "Attribute",
         },
     )
-    onfocus: None | str = field(
+    onfocus: str | None = field(
         default=None,
         metadata={
             "name": "ONFOCUS",
             "type": "Attribute",
         },
     )
-    onkeydown: None | str = field(
+    onkeydown: str | None = field(
         default=None,
         metadata={
             "name": "ONKEYDOWN",
             "type": "Attribute",
         },
     )
-    onkeypress: None | str = field(
+    onkeypress: str | None = field(
         default=None,
         metadata={
             "name": "ONKEYPRESS",
             "type": "Attribute",
         },
     )
-    onkeyup: None | str = field(
+    onkeyup: str | None = field(
         default=None,
         metadata={
             "name": "ONKEYUP",
             "type": "Attribute",
         },
     )
-    onmousedown: None | str = field(
+    onmousedown: str | None = field(
         default=None,
         metadata={
             "name": "ONMOUSEDOWN",
             "type": "Attribute",
         },
     )
-    onmousemove: None | str = field(
+    onmousemove: str | None = field(
         default=None,
         metadata={
             "name": "ONMOUSEMOVE",
             "type": "Attribute",
         },
     )
-    onmouseout: None | str = field(
+    onmouseout: str | None = field(
         default=None,
         metadata={
             "name": "ONMOUSEOUT",
             "type": "Attribute",
         },
     )
-    onmouseover: None | str = field(
+    onmouseover: str | None = field(
         default=None,
         metadata={
             "name": "ONMOUSEOVER",
             "type": "Attribute",
         },
     )
-    onmouseup: None | str = field(
+    onmouseup: str | None = field(
         default=None,
         metadata={
             "name": "ONMOUSEUP",
             "type": "Attribute",
         },
     )
-    shape: None | AreaEnumShapeSimple = field(
+    shape: AreaEnumShapeSimple | None = field(
         default=None,
         metadata={
             "name": "SHAPE",
             "type": "Attribute",
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "name": "STYLE",
             "type": "Attribute",
         },
     )
-    tabindex: None | str = field(
+    tabindex: str | None = field(
         default=None,
         metadata={
             "name": "TABINDEX",
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "name": "TITLE",

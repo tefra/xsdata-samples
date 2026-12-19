@@ -29,7 +29,7 @@ class TypeRateDescription3:
             "max_occurs": 999,
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",

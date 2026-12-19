@@ -13,7 +13,7 @@ class PlaceVersionStructure(ZoneVersionStructure):
     class Meta:
         name = "Place_VersionStructure"
 
-    place_types: None | TypeOfPlaceRefsRelStructure = field(
+    place_types: TypeOfPlaceRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "placeTypes",

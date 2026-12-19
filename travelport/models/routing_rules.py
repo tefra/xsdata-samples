@@ -35,21 +35,21 @@ class RoutingRules:
                 "max_occurs": 999,
             },
         )
-        routing_constructed_ind: None | bool = field(
+        routing_constructed_ind: bool | None = field(
             default=None,
             metadata={
                 "name": "RoutingConstructedInd",
                 "type": "Attribute",
             },
         )
-        number: None | str = field(
+        number: str | None = field(
             default=None,
             metadata={
                 "name": "Number",
                 "type": "Attribute",
             },
         )
-        routing_restriction: None | str = field(
+        routing_restriction: str | None = field(
             default=None,
             metadata={
                 "name": "RoutingRestriction",
@@ -59,7 +59,7 @@ class RoutingRules:
 
         @dataclass(kw_only=True)
         class DirectionInfo:
-            location_code: None | str = field(
+            location_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "LocationCode",
@@ -68,7 +68,7 @@ class RoutingRules:
                     "white_space": "collapse",
                 },
             )
-            direction: None | DirectionInfoDirection = field(
+            direction: DirectionInfoDirection | None = field(
                 default=None,
                 metadata={
                     "name": "Direction",

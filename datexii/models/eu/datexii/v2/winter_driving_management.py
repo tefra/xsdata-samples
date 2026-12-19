@@ -31,7 +31,7 @@ class WinterDrivingManagement(NetworkManagement):
             }
         )
     )
-    winter_driving_management_extension: None | ExtensionType = field(
+    winter_driving_management_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "winterDrivingManagementExtension",

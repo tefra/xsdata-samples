@@ -126,7 +126,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ApplicationEndpoint.ShortNameFragments = (
+    short_name_fragments: ApplicationEndpoint.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -136,7 +136,7 @@ class ApplicationEndpoint:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -144,7 +144,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -152,7 +152,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -160,7 +160,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -168,7 +168,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -176,7 +176,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ApplicationEndpoint.Annotations = field(
+    annotations: ApplicationEndpoint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -185,7 +185,7 @@ class ApplicationEndpoint:
         },
     )
     consumed_service_instances: (
-        None | ApplicationEndpoint.ConsumedServiceInstances
+        ApplicationEndpoint.ConsumedServiceInstances | None
     ) = field(
         default=None,
         metadata={
@@ -194,7 +194,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    discovery_technology: None | DiscoveryTechnology = field(
+    discovery_technology: DiscoveryTechnology | None = field(
         default=None,
         metadata={
             "name": "DISCOVERY-TECHNOLOGY",
@@ -202,7 +202,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_number_of_connections: None | PositiveInteger = field(
+    max_number_of_connections: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-NUMBER-OF-CONNECTIONS",
@@ -210,7 +210,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_endpoint_ref: None | ApplicationEndpoint.NetworkEndpointRef = (
+    network_endpoint_ref: ApplicationEndpoint.NetworkEndpointRef | None = (
         field(
             default=None,
             metadata={
@@ -220,7 +220,7 @@ class ApplicationEndpoint:
             },
         )
     )
-    priority: None | PositiveInteger = field(
+    priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PRIORITY",
@@ -229,7 +229,7 @@ class ApplicationEndpoint:
         },
     )
     provided_service_instances: (
-        None | ApplicationEndpoint.ProvidedServiceInstances
+        ApplicationEndpoint.ProvidedServiceInstances | None
     ) = field(
         default=None,
         metadata={
@@ -238,7 +238,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remoting_technology: None | RemotingTechnology = field(
+    remoting_technology: RemotingTechnology | None = field(
         default=None,
         metadata={
             "name": "REMOTING-TECHNOLOGY",
@@ -247,7 +247,7 @@ class ApplicationEndpoint:
         },
     )
     serialization_technology_ref: (
-        None | ApplicationEndpoint.SerializationTechnologyRef
+        ApplicationEndpoint.SerializationTechnologyRef | None
     ) = field(
         default=None,
         metadata={
@@ -256,7 +256,7 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tls_crypto_mapping_ref: None | ApplicationEndpoint.TlsCryptoMappingRef = (
+    tls_crypto_mapping_ref: ApplicationEndpoint.TlsCryptoMappingRef | None = (
         field(
             default=None,
             metadata={
@@ -266,7 +266,7 @@ class ApplicationEndpoint:
             },
         )
     )
-    tp_configuration: None | ApplicationEndpoint.TpConfiguration = field(
+    tp_configuration: ApplicationEndpoint.TpConfiguration | None = field(
         default=None,
         metadata={
             "name": "TP-CONFIGURATION",
@@ -274,14 +274,14 @@ class ApplicationEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -289,7 +289,7 @@ class ApplicationEndpoint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -370,7 +370,7 @@ class ApplicationEndpoint:
 
     @dataclass(kw_only=True)
     class TpConfiguration:
-        generic_tp: None | GenericTp = field(
+        generic_tp: GenericTp | None = field(
             default=None,
             metadata={
                 "name": "GENERIC-TP",
@@ -378,7 +378,7 @@ class ApplicationEndpoint:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        http_tp: None | HttpTp = field(
+        http_tp: HttpTp | None = field(
             default=None,
             metadata={
                 "name": "HTTP-TP",
@@ -386,7 +386,7 @@ class ApplicationEndpoint:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        ieee_1722_tp: None | Ieee1722Tp = field(
+        ieee_1722_tp: Ieee1722Tp | None = field(
             default=None,
             metadata={
                 "name": "IEEE-1722-TP",
@@ -394,7 +394,7 @@ class ApplicationEndpoint:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        rtp_tp: None | RtpTp = field(
+        rtp_tp: RtpTp | None = field(
             default=None,
             metadata={
                 "name": "RTP-TP",
@@ -402,7 +402,7 @@ class ApplicationEndpoint:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        tcp_tp: None | TcpTp = field(
+        tcp_tp: TcpTp | None = field(
             default=None,
             metadata={
                 "name": "TCP-TP",
@@ -410,7 +410,7 @@ class ApplicationEndpoint:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        udp_tp: None | UdpTp = field(
+        udp_tp: UdpTp | None = field(
             default=None,
             metadata={
                 "name": "UDP-TP",

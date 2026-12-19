@@ -29,14 +29,14 @@ class PriceChangeType:
             "type": "Attribute",
         }
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",
             "type": "Attribute",
         },
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",

@@ -334,7 +334,7 @@ class AsnpartialOrder:
             "type": "Element",
         }
     )
-    asnpartial_order_coded_other: None | AsnpartialOrderCodedOther = field(
+    asnpartial_order_coded_other: AsnpartialOrderCodedOther | None = field(
         default=None,
         metadata={
             "name": "ASNPartialOrderCodedOther",
@@ -355,14 +355,14 @@ class ActualAmount:
 
 @dataclass(kw_only=True)
 class ActualPaymentStatus:
-    actual_payment_status_coded: None | ActualPaymentStatusCoded = field(
+    actual_payment_status_coded: ActualPaymentStatusCoded | None = field(
         default=None,
         metadata={
             "name": "ActualPaymentStatusCoded",
             "type": "Element",
         },
     )
-    actual_payment_status_coded_other: None | ActualPaymentStatusCodedOther = (
+    actual_payment_status_coded_other: ActualPaymentStatusCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -491,7 +491,7 @@ class DeliveryNoteNumber:
 
 @dataclass(kw_only=True)
 class EncryptedField:
-    sequence: None | Sequence = field(
+    sequence: Sequence | None = field(
         default=None,
         metadata={
             "name": "Sequence",
@@ -535,7 +535,7 @@ class FinancialInstitutionCoded:
         }
     )
     financial_institution_qaulifier_coded_other: (
-        None | FinancialInstitutionQaulifierCodedOther
+        FinancialInstitutionQaulifierCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -589,7 +589,7 @@ class InvoiceType:
             "type": "Element",
         }
     )
-    invoice_type_coded_other: None | InvoiceTypeCodedOther = field(
+    invoice_type_coded_other: InvoiceTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "InvoiceTypeCodedOther",
@@ -717,21 +717,21 @@ class OtherAsnreferences:
 
 @dataclass(kw_only=True)
 class OtherInvoiceParties:
-    bill_to_party: None | BillToParty = field(
+    bill_to_party: BillToParty | None = field(
         default=None,
         metadata={
             "name": "BillToParty",
             "type": "Element",
         },
     )
-    remit_to_party: None | RemitToParty = field(
+    remit_to_party: RemitToParty | None = field(
         default=None,
         metadata={
             "name": "RemitToParty",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
@@ -778,63 +778,63 @@ class PayerParty:
             "type": "Element",
         }
     )
-    list_of_identifier: None | ListOfIdentifier = field(
+    list_of_identifier: ListOfIdentifier | None = field(
         default=None,
         metadata={
             "name": "ListOfIdentifier",
             "type": "Element",
         },
     )
-    mdfbusiness: None | Mdfbusiness = field(
+    mdfbusiness: Mdfbusiness | None = field(
         default=None,
         metadata={
             "name": "MDFBusiness",
             "type": "Element",
         },
     )
-    name_address: None | NameAddress = field(
+    name_address: NameAddress | None = field(
         default=None,
         metadata={
             "name": "NameAddress",
             "type": "Element",
         },
     )
-    order_contact: None | OrderContact = field(
+    order_contact: OrderContact | None = field(
         default=None,
         metadata={
             "name": "OrderContact",
             "type": "Element",
         },
     )
-    receiving_contact: None | ReceivingContact = field(
+    receiving_contact: ReceivingContact | None = field(
         default=None,
         metadata={
             "name": "ReceivingContact",
             "type": "Element",
         },
     )
-    shipping_contact: None | ShippingContact = field(
+    shipping_contact: ShippingContact | None = field(
         default=None,
         metadata={
             "name": "ShippingContact",
             "type": "Element",
         },
     )
-    other_contacts: None | OtherContacts = field(
+    other_contacts: OtherContacts | None = field(
         default=None,
         metadata={
             "name": "OtherContacts",
             "type": "Element",
         },
     )
-    correspondence_language: None | CorrespondenceLanguage = field(
+    correspondence_language: CorrespondenceLanguage | None = field(
         default=None,
         metadata={
             "name": "CorrespondenceLanguage",
             "type": "Element",
         },
     )
-    certificate_authority: None | CertificateAuthority = field(
+    certificate_authority: CertificateAuthority | None = field(
         default=None,
         metadata={
             "name": "CertificateAuthority",
@@ -1058,7 +1058,7 @@ class Unusable:
 
 @dataclass(kw_only=True)
 class Adjustment:
-    line_item_reference: None | LineItemReference = field(
+    line_item_reference: LineItemReference | None = field(
         default=None,
         metadata={
             "name": "LineItemReference",
@@ -1071,35 +1071,35 @@ class Adjustment:
             "type": "Element",
         }
     )
-    adjustment_reason_coded_other: None | AdjustmentReasonCodedOther = field(
+    adjustment_reason_coded_other: AdjustmentReasonCodedOther | None = field(
         default=None,
         metadata={
             "name": "AdjustmentReasonCodedOther",
             "type": "Element",
         },
     )
-    adjustment_date: None | AdjustmentDate = field(
+    adjustment_date: AdjustmentDate | None = field(
         default=None,
         metadata={
             "name": "AdjustmentDate",
             "type": "Element",
         },
     )
-    expected_amount: None | ExpectedAmount = field(
+    expected_amount: ExpectedAmount | None = field(
         default=None,
         metadata={
             "name": "ExpectedAmount",
             "type": "Element",
         },
     )
-    adjustment_amount: None | AdjustmentAmount = field(
+    adjustment_amount: AdjustmentAmount | None = field(
         default=None,
         metadata={
             "name": "AdjustmentAmount",
             "type": "Element",
         },
     )
-    adjustment_percent: None | AdjustmentPercent = field(
+    adjustment_percent: AdjustmentPercent | None = field(
         default=None,
         metadata={
             "name": "AdjustmentPercent",
@@ -1112,7 +1112,7 @@ class Adjustment:
             "type": "Element",
         }
     )
-    adjustment_note: None | AdjustmentNote = field(
+    adjustment_note: AdjustmentNote | None = field(
         default=None,
         metadata={
             "name": "AdjustmentNote",
@@ -1129,7 +1129,7 @@ class AuthorizationReference:
             "type": "Element",
         }
     )
-    authorization_assigned_by: None | AuthorizationAssignedBy = field(
+    authorization_assigned_by: AuthorizationAssignedBy | None = field(
         default=None,
         metadata={
             "name": "AuthorizationAssignedBy",
@@ -1162,14 +1162,14 @@ class CostAllocation:
             "type": "Element",
         }
     )
-    work_breakdown_structure: None | WorkBreakdownStructure = field(
+    work_breakdown_structure: WorkBreakdownStructure | None = field(
         default=None,
         metadata={
             "name": "WorkBreakdownStructure",
             "type": "Element",
         },
     )
-    fixed_asset: None | FixedAsset = field(
+    fixed_asset: FixedAsset | None = field(
         default=None,
         metadata={
             "name": "FixedAsset",
@@ -1180,35 +1180,35 @@ class CostAllocation:
 
 @dataclass(kw_only=True)
 class ExceptionQuantities:
-    ordered: None | Ordered = field(
+    ordered: Ordered | None = field(
         default=None,
         metadata={
             "name": "Ordered",
             "type": "Element",
         },
     )
-    damaged: None | Damaged = field(
+    damaged: Damaged | None = field(
         default=None,
         metadata={
             "name": "Damaged",
             "type": "Element",
         },
     )
-    unusable: None | Unusable = field(
+    unusable: Unusable | None = field(
         default=None,
         metadata={
             "name": "Unusable",
             "type": "Element",
         },
     )
-    returned: None | Returned = field(
+    returned: Returned | None = field(
         default=None,
         metadata={
             "name": "Returned",
             "type": "Element",
         },
     )
-    shipped_to_date: None | ShippedToDate = field(
+    shipped_to_date: ShippedToDate | None = field(
         default=None,
         metadata={
             "name": "ShippedToDate",
@@ -1219,49 +1219,49 @@ class ExceptionQuantities:
 
 @dataclass(kw_only=True)
 class InvoiceDates:
-    invoice_due_date: None | InvoiceDueDate = field(
+    invoice_due_date: InvoiceDueDate | None = field(
         default=None,
         metadata={
             "name": "InvoiceDueDate",
             "type": "Element",
         },
     )
-    expected_ship_to_date_time: None | ExpectedShipToDateTime = field(
+    expected_ship_to_date_time: ExpectedShipToDateTime | None = field(
         default=None,
         metadata={
             "name": "ExpectedShipToDateTime",
             "type": "Element",
         },
     )
-    actual_ship_to_date_time: None | ActualShipToDateTime = field(
+    actual_ship_to_date_time: ActualShipToDateTime | None = field(
         default=None,
         metadata={
             "name": "ActualShipToDateTime",
             "type": "Element",
         },
     )
-    receipt_date_time: None | ReceiptDateTime = field(
+    receipt_date_time: ReceiptDateTime | None = field(
         default=None,
         metadata={
             "name": "ReceiptDateTime",
             "type": "Element",
         },
     )
-    tax_period: None | TaxPeriod = field(
+    tax_period: TaxPeriod | None = field(
         default=None,
         metadata={
             "name": "TaxPeriod",
             "type": "Element",
         },
     )
-    invoicing_period: None | InvoicingPeriod = field(
+    invoicing_period: InvoicingPeriod | None = field(
         default=None,
         metadata={
             "name": "InvoicingPeriod",
             "type": "Element",
         },
     )
-    list_of_other_invoice_dates: None | ListOfOtherInvoiceDates = field(
+    list_of_other_invoice_dates: ListOfOtherInvoiceDates | None = field(
         default=None,
         metadata={
             "name": "ListOfOtherInvoiceDates",
@@ -1285,14 +1285,14 @@ class InvoicePricingDetail:
             "type": "Element",
         },
     )
-    item_allowances_or_charges: None | ItemAllowancesOrCharges = field(
+    item_allowances_or_charges: ItemAllowancesOrCharges | None = field(
         default=None,
         metadata={
             "name": "ItemAllowancesOrCharges",
             "type": "Element",
         },
     )
-    total_value: None | TotalValue = field(
+    total_value: TotalValue | None = field(
         default=None,
         metadata={
             "name": "TotalValue",
@@ -1305,28 +1305,28 @@ class InvoicePricingDetail:
             "type": "Element",
         }
     )
-    payment_currency_total_value: None | PaymentCurrencyTotalValue = field(
+    payment_currency_total_value: PaymentCurrencyTotalValue | None = field(
         default=None,
         metadata={
             "name": "PaymentCurrencyTotalValue",
             "type": "Element",
         },
     )
-    tax_accounting_sub_total_value: None | TaxAccountingSubTotalValue = field(
+    tax_accounting_sub_total_value: TaxAccountingSubTotalValue | None = field(
         default=None,
         metadata={
             "name": "TaxAccountingSubTotalValue",
             "type": "Element",
         },
     )
-    actual_payment_status: None | ActualPaymentStatus = field(
+    actual_payment_status: ActualPaymentStatus | None = field(
         default=None,
         metadata={
             "name": "ActualPaymentStatus",
             "type": "Element",
         },
     )
-    total_tax_amount: None | TotalTaxAmount = field(
+    total_tax_amount: TotalTaxAmount | None = field(
         default=None,
         metadata={
             "name": "TotalTaxAmount",
@@ -1383,28 +1383,28 @@ class PaymentParty:
             "type": "Element",
         }
     )
-    buyer_party: None | BuyerParty = field(
+    buyer_party: BuyerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerParty",
             "type": "Element",
         },
     )
-    supplier_party: None | SupplierParty = field(
+    supplier_party: SupplierParty | None = field(
         default=None,
         metadata={
             "name": "SupplierParty",
             "type": "Element",
         },
     )
-    bill_to_party: None | BillToParty = field(
+    bill_to_party: BillToParty | None = field(
         default=None,
         metadata={
             "name": "BillToParty",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
@@ -1421,14 +1421,14 @@ class PurchaseOrderReference:
             "type": "Element",
         }
     )
-    purchase_order_date: None | PurchaseOrderDate = field(
+    purchase_order_date: PurchaseOrderDate | None = field(
         default=None,
         metadata={
             "name": "PurchaseOrderDate",
             "type": "Element",
         },
     )
-    purchase_order_line_item_number: None | PurchaseOrderLineItemNumber = (
+    purchase_order_line_item_number: PurchaseOrderLineItemNumber | None = (
         field(
             default=None,
             metadata={
@@ -1437,14 +1437,14 @@ class PurchaseOrderReference:
             },
         )
     )
-    partial_order_coded: None | PartialOrderCoded = field(
+    partial_order_coded: PartialOrderCoded | None = field(
         default=None,
         metadata={
             "name": "PartialOrderCoded",
             "type": "Element",
         },
     )
-    partial_order_coded_other: None | PartialOrderCodedOther = field(
+    partial_order_coded_other: PartialOrderCodedOther | None = field(
         default=None,
         metadata={
             "name": "PartialOrderCodedOther",
@@ -1471,14 +1471,14 @@ class TraceType:
             "type": "Element",
         }
     )
-    trace_type_coded_other: None | TraceTypeCodedOther = field(
+    trace_type_coded_other: TraceTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "TraceTypeCodedOther",
             "type": "Element",
         },
     )
-    trace_reference: None | TraceReference = field(
+    trace_reference: TraceReference | None = field(
         default=None,
         metadata={
             "name": "TraceReference",
@@ -1495,7 +1495,7 @@ class TrackingInformation:
             "type": "Element",
         }
     )
-    tracking_call_url: None | TrackingCallUrl = field(
+    tracking_call_url: TrackingCallUrl | None = field(
         default=None,
         metadata={
             "name": "TrackingCallURL",
@@ -1506,7 +1506,7 @@ class TrackingInformation:
 
 @dataclass(kw_only=True)
 class EncryptedInfo:
-    certificate_authority: None | CertificateAuthority = field(
+    certificate_authority: CertificateAuthority | None = field(
         default=None,
         metadata={
             "name": "CertificateAuthority",
@@ -1569,7 +1569,7 @@ class RelatedInvoiceRef:
             "type": "Element",
         }
     )
-    invoice_line_item_number: None | InvoiceLineItemNumber = field(
+    invoice_line_item_number: InvoiceLineItemNumber | None = field(
         default=None,
         metadata={
             "name": "InvoiceLineItemNumber",
@@ -1598,7 +1598,7 @@ class RemittanceAdviceHeader:
             "type": "Element",
         }
     )
-    remittance_advice_status_coded: None | RemittanceAdviceStatusCoded = field(
+    remittance_advice_status_coded: RemittanceAdviceStatusCoded | None = field(
         default=None,
         metadata={
             "name": "RemittanceAdviceStatusCoded",
@@ -1606,7 +1606,7 @@ class RemittanceAdviceHeader:
         },
     )
     remittance_advice_status_coded_other: (
-        None | RemittanceAdviceStatusCodedOther
+        RemittanceAdviceStatusCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -1614,14 +1614,14 @@ class RemittanceAdviceHeader:
             "type": "Element",
         },
     )
-    payment_settlement_date: None | PaymentSettlementDate = field(
+    payment_settlement_date: PaymentSettlementDate | None = field(
         default=None,
         metadata={
             "name": "PaymentSettlementDate",
             "type": "Element",
         },
     )
-    total_amount_due: None | TotalAmountDue = field(
+    total_amount_due: TotalAmountDue | None = field(
         default=None,
         metadata={
             "name": "TotalAmountDue",
@@ -1640,14 +1640,14 @@ class RemittanceAdviceHeader:
             "type": "Element",
         }
     )
-    list_of_rate_of_exchange_detail: None | ListOfRateOfExchangeDetail = field(
+    list_of_rate_of_exchange_detail: ListOfRateOfExchangeDetail | None = field(
         default=None,
         metadata={
             "name": "ListOfRateOfExchangeDetail",
             "type": "Element",
         },
     )
-    list_of_price: None | ListOfPrice = field(
+    list_of_price: ListOfPrice | None = field(
         default=None,
         metadata={
             "name": "ListOfPrice",
@@ -1660,14 +1660,14 @@ class RemittanceAdviceHeader:
             "type": "Element",
         }
     )
-    is_credit: None | IsCredit = field(
+    is_credit: IsCredit | None = field(
         default=None,
         metadata={
             "name": "IsCredit",
             "type": "Element",
         },
     )
-    payment_instructions: None | PaymentInstructions = field(
+    payment_instructions: PaymentInstructions | None = field(
         default=None,
         metadata={
             "name": "PaymentInstructions",
@@ -1675,7 +1675,7 @@ class RemittanceAdviceHeader:
         },
     )
     list_of_financial_institution_coded: (
-        None | ListOfFinancialInstitutionCoded
+        ListOfFinancialInstitutionCoded | None
     ) = field(
         default=None,
         metadata={
@@ -1689,28 +1689,28 @@ class RemittanceAdviceHeader:
             "type": "Element",
         }
     )
-    payment_reason_coded: None | PaymentReasonCoded = field(
+    payment_reason_coded: PaymentReasonCoded | None = field(
         default=None,
         metadata={
             "name": "PaymentReasonCoded",
             "type": "Element",
         },
     )
-    payment_reason_coded_other: None | PaymentReasonCodedOther = field(
+    payment_reason_coded_other: PaymentReasonCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentReasonCodedOther",
             "type": "Element",
         },
     )
-    transaction_handling_coded: None | TransactionHandlingCoded = field(
+    transaction_handling_coded: TransactionHandlingCoded | None = field(
         default=None,
         metadata={
             "name": "TransactionHandlingCoded",
             "type": "Element",
         },
     )
-    transaction_handling_coded_other: None | TransactionHandlingCodedOther = (
+    transaction_handling_coded_other: TransactionHandlingCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -1719,7 +1719,7 @@ class RemittanceAdviceHeader:
             },
         )
     )
-    trace_type: None | TraceType = field(
+    trace_type: TraceType | None = field(
         default=None,
         metadata={
             "name": "TraceType",
@@ -1727,7 +1727,7 @@ class RemittanceAdviceHeader:
         },
     )
     list_of_remittance_advice_reference: (
-        None | ListOfRemittanceAdviceReference
+        ListOfRemittanceAdviceReference | None
     ) = field(
         default=None,
         metadata={
@@ -1735,14 +1735,14 @@ class RemittanceAdviceHeader:
             "type": "Element",
         },
     )
-    remittance_advice_attachment: None | RemittanceAdviceAttachment = field(
+    remittance_advice_attachment: RemittanceAdviceAttachment | None = field(
         default=None,
         metadata={
             "name": "RemittanceAdviceAttachment",
             "type": "Element",
         },
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",
@@ -1756,84 +1756,84 @@ class Asnreferences:
     class Meta:
         name = "ASNReferences"
 
-    shipment_identifier: None | ShipmentIdentifier = field(
+    shipment_identifier: ShipmentIdentifier | None = field(
         default=None,
         metadata={
             "name": "ShipmentIdentifier",
             "type": "Element",
         },
     )
-    packing_list_number: None | PackingListNumber = field(
+    packing_list_number: PackingListNumber | None = field(
         default=None,
         metadata={
             "name": "PackingListNumber",
             "type": "Element",
         },
     )
-    contract_number: None | ContractNumber = field(
+    contract_number: ContractNumber | None = field(
         default=None,
         metadata={
             "name": "ContractNumber",
             "type": "Element",
         },
     )
-    bill_of_lading_number: None | BillOfLadingNumber = field(
+    bill_of_lading_number: BillOfLadingNumber | None = field(
         default=None,
         metadata={
             "name": "BillOfLadingNumber",
             "type": "Element",
         },
     )
-    air_waybill_number: None | AirWaybillNumber2 = field(
+    air_waybill_number: AirWaybillNumber2 | None = field(
         default=None,
         metadata={
             "name": "AirWaybillNumber",
             "type": "Element",
         },
     )
-    import_licence_number: None | ImportLicenceNumber = field(
+    import_licence_number: ImportLicenceNumber | None = field(
         default=None,
         metadata={
             "name": "ImportLicenceNumber",
             "type": "Element",
         },
     )
-    export_licence_number: None | ExportLicenceNumber = field(
+    export_licence_number: ExportLicenceNumber | None = field(
         default=None,
         metadata={
             "name": "ExportLicenceNumber",
             "type": "Element",
         },
     )
-    letter_of_credit_number: None | LetterOfCreditNumber = field(
+    letter_of_credit_number: LetterOfCreditNumber | None = field(
         default=None,
         metadata={
             "name": "LetterOfCreditNumber",
             "type": "Element",
         },
     )
-    url: None | Url = field(
+    url: Url | None = field(
         default=None,
         metadata={
             "name": "URL",
             "type": "Element",
         },
     )
-    tracking_information: None | TrackingInformation = field(
+    tracking_information: TrackingInformation | None = field(
         default=None,
         metadata={
             "name": "TrackingInformation",
             "type": "Element",
         },
     )
-    list_of_carrier_reference: None | ListOfCarrierReference = field(
+    list_of_carrier_reference: ListOfCarrierReference | None = field(
         default=None,
         metadata={
             "name": "ListOfCarrierReference",
             "type": "Element",
         },
     )
-    other_asnreferences: None | OtherAsnreferences = field(
+    other_asnreferences: OtherAsnreferences | None = field(
         default=None,
         metadata={
             "name": "OtherASNReferences",
@@ -1856,42 +1856,42 @@ class ListOfRelatedInvoiceRef:
 
 @dataclass(kw_only=True)
 class PaymentRequestSummary:
-    total_payment_documents: None | TotalPaymentDocuments = field(
+    total_payment_documents: TotalPaymentDocuments | None = field(
         default=None,
         metadata={
             "name": "TotalPaymentDocuments",
             "type": "Element",
         },
     )
-    total_line_item: None | TotalLineItem = field(
+    total_line_item: TotalLineItem | None = field(
         default=None,
         metadata={
             "name": "TotalLineItem",
             "type": "Element",
         },
     )
-    total_settlement_amount: None | TotalSettlementAmount = field(
+    total_settlement_amount: TotalSettlementAmount | None = field(
         default=None,
         metadata={
             "name": "TotalSettlementAmount",
             "type": "Element",
         },
     )
-    encrypted_info: None | EncryptedInfo = field(
+    encrypted_info: EncryptedInfo | None = field(
         default=None,
         metadata={
             "name": "EncryptedInfo",
             "type": "Element",
         },
     )
-    list_of_summary_items: None | ListOfSummaryItems = field(
+    list_of_summary_items: ListOfSummaryItems | None = field(
         default=None,
         metadata={
             "name": "ListOfSummaryItems",
             "type": "Element",
         },
     )
-    summary_note: None | SummaryNote = field(
+    summary_note: SummaryNote | None = field(
         default=None,
         metadata={
             "name": "SummaryNote",
@@ -1911,28 +1911,28 @@ class AsnorderNumber:
             "type": "Element",
         }
     )
-    seller_order_number: None | SellerOrderNumber = field(
+    seller_order_number: SellerOrderNumber | None = field(
         default=None,
         metadata={
             "name": "SellerOrderNumber",
             "type": "Element",
         },
     )
-    list_of_message_id: None | ListOfMessageId = field(
+    list_of_message_id: ListOfMessageId | None = field(
         default=None,
         metadata={
             "name": "ListOfMessageID",
             "type": "Element",
         },
     )
-    asnpartial_order: None | AsnpartialOrder = field(
+    asnpartial_order: AsnpartialOrder | None = field(
         default=None,
         metadata={
             "name": "ASNPartialOrder",
             "type": "Element",
         },
     )
-    asnreferences: None | Asnreferences = field(
+    asnreferences: Asnreferences | None = field(
         default=None,
         metadata={
             "name": "ASNReferences",
@@ -1953,126 +1953,126 @@ class RemittanceAdviceSummary:
 
 @dataclass(kw_only=True)
 class InvoiceReferences:
-    purchase_order_reference: None | PurchaseOrderReference = field(
+    purchase_order_reference: PurchaseOrderReference | None = field(
         default=None,
         metadata={
             "name": "PurchaseOrderReference",
             "type": "Element",
         },
     )
-    contract_reference: None | ContractReference = field(
+    contract_reference: ContractReference | None = field(
         default=None,
         metadata={
             "name": "ContractReference",
             "type": "Element",
         },
     )
-    account_number: None | AccountNumber = field(
+    account_number: AccountNumber | None = field(
         default=None,
         metadata={
             "name": "AccountNumber",
             "type": "Element",
         },
     )
-    proforma_invoice_number: None | ProformaInvoiceNumber = field(
+    proforma_invoice_number: ProformaInvoiceNumber | None = field(
         default=None,
         metadata={
             "name": "ProformaInvoiceNumber",
             "type": "Element",
         },
     )
-    asnnumber: None | Asnnumber = field(
+    asnnumber: Asnnumber | None = field(
         default=None,
         metadata={
             "name": "ASNNumber",
             "type": "Element",
         },
     )
-    asnorder_number: None | AsnorderNumber = field(
+    asnorder_number: AsnorderNumber | None = field(
         default=None,
         metadata={
             "name": "ASNOrderNumber",
             "type": "Element",
         },
     )
-    supplier_order_number: None | SupplierOrderNumber = field(
+    supplier_order_number: SupplierOrderNumber | None = field(
         default=None,
         metadata={
             "name": "SupplierOrderNumber",
             "type": "Element",
         },
     )
-    price_list_number: None | PriceListNumber = field(
+    price_list_number: PriceListNumber | None = field(
         default=None,
         metadata={
             "name": "PriceListNumber",
             "type": "Element",
         },
     )
-    price_list_version_number: None | PriceListVersionNumber = field(
+    price_list_version_number: PriceListVersionNumber | None = field(
         default=None,
         metadata={
             "name": "PriceListVersionNumber",
             "type": "Element",
         },
     )
-    buyers_catalog_number: None | BuyersCatalogNumber = field(
+    buyers_catalog_number: BuyersCatalogNumber | None = field(
         default=None,
         metadata={
             "name": "BuyersCatalogNumber",
             "type": "Element",
         },
     )
-    bill_of_lading_number: None | BillOfLadingNumber = field(
+    bill_of_lading_number: BillOfLadingNumber | None = field(
         default=None,
         metadata={
             "name": "BillOfLadingNumber",
             "type": "Element",
         },
     )
-    air_way_bill_number: None | AirWayBillNumber1 = field(
+    air_way_bill_number: AirWayBillNumber1 | None = field(
         default=None,
         metadata={
             "name": "AirWayBillNumber",
             "type": "Element",
         },
     )
-    letter_of_credit_number: None | LetterOfCreditNumber = field(
+    letter_of_credit_number: LetterOfCreditNumber | None = field(
         default=None,
         metadata={
             "name": "LetterOfCreditNumber",
             "type": "Element",
         },
     )
-    authorization_reference: None | AuthorizationReference = field(
+    authorization_reference: AuthorizationReference | None = field(
         default=None,
         metadata={
             "name": "AuthorizationReference",
             "type": "Element",
         },
     )
-    delivery_note_number: None | DeliveryNoteNumber = field(
+    delivery_note_number: DeliveryNoteNumber | None = field(
         default=None,
         metadata={
             "name": "DeliveryNoteNumber",
             "type": "Element",
         },
     )
-    cost_allocation: None | CostAllocation = field(
+    cost_allocation: CostAllocation | None = field(
         default=None,
         metadata={
             "name": "CostAllocation",
             "type": "Element",
         },
     )
-    list_of_related_invoice_ref: None | ListOfRelatedInvoiceRef = field(
+    list_of_related_invoice_ref: ListOfRelatedInvoiceRef | None = field(
         default=None,
         metadata={
             "name": "ListOfRelatedInvoiceRef",
             "type": "Element",
         },
     )
-    other_invoice_references: None | OtherInvoiceReferences = field(
+    other_invoice_references: OtherInvoiceReferences | None = field(
         default=None,
         metadata={
             "name": "OtherInvoiceReferences",
@@ -2099,133 +2099,133 @@ class InvoiceBaseItemDetail:
             "type": "Element",
         }
     )
-    line_item_type: None | LineItemType = field(
+    line_item_type: LineItemType | None = field(
         default=None,
         metadata={
             "name": "LineItemType",
             "type": "Element",
         },
     )
-    parent_item_number: None | ParentItemNumber = field(
+    parent_item_number: ParentItemNumber | None = field(
         default=None,
         metadata={
             "name": "ParentItemNumber",
             "type": "Element",
         },
     )
-    item_identifiers: None | ItemIdentifiers = field(
+    item_identifiers: ItemIdentifiers | None = field(
         default=None,
         metadata={
             "name": "ItemIdentifiers",
             "type": "Element",
         },
     )
-    list_of_dimension: None | ListOfDimension = field(
+    list_of_dimension: ListOfDimension | None = field(
         default=None,
         metadata={
             "name": "ListOfDimension",
             "type": "Element",
         },
     )
-    total_quantity: None | TotalQuantity = field(
+    total_quantity: TotalQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalQuantity",
             "type": "Element",
         },
     )
-    max_back_order_quantity: None | MaxBackOrderQuantity = field(
+    max_back_order_quantity: MaxBackOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MaxBackOrderQuantity",
             "type": "Element",
         },
     )
-    list_of_quantity_coded: None | ListOfQuantityCoded = field(
+    list_of_quantity_coded: ListOfQuantityCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfQuantityCoded",
             "type": "Element",
         },
     )
-    off_catalog_flag: None | OffCatalogFlag = field(
+    off_catalog_flag: OffCatalogFlag | None = field(
         default=None,
         metadata={
             "name": "OffCatalogFlag",
             "type": "Element",
         },
     )
-    catalog_reference: None | CatalogReference = field(
+    catalog_reference: CatalogReference | None = field(
         default=None,
         metadata={
             "name": "CatalogReference",
             "type": "Element",
         },
     )
-    item_contract_references: None | ItemContractReferences = field(
+    item_contract_references: ItemContractReferences | None = field(
         default=None,
         metadata={
             "name": "ItemContractReferences",
             "type": "Element",
         },
     )
-    list_of_item_references: None | ListOfItemReferences = field(
+    list_of_item_references: ListOfItemReferences | None = field(
         default=None,
         metadata={
             "name": "ListOfItemReferences",
             "type": "Element",
         },
     )
-    country_of_origin: None | CountryOfOrigin = field(
+    country_of_origin: CountryOfOrigin | None = field(
         default=None,
         metadata={
             "name": "CountryOfOrigin",
             "type": "Element",
         },
     )
-    country_of_destination: None | CountryOfDestination = field(
+    country_of_destination: CountryOfDestination | None = field(
         default=None,
         metadata={
             "name": "CountryOfDestination",
             "type": "Element",
         },
     )
-    final_recipient: None | FinalRecipient = field(
+    final_recipient: FinalRecipient | None = field(
         default=None,
         metadata={
             "name": "FinalRecipient",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
             "type": "Element",
         },
     )
-    conditions_of_sale: None | ConditionsOfSale = field(
+    conditions_of_sale: ConditionsOfSale | None = field(
         default=None,
         metadata={
             "name": "ConditionsOfSale",
             "type": "Element",
         },
     )
-    hazardous_materials: None | HazardousMaterials = field(
+    hazardous_materials: HazardousMaterials | None = field(
         default=None,
         metadata={
             "name": "HazardousMaterials",
             "type": "Element",
         },
     )
-    line_item_references: None | LineItemReferences = field(
+    line_item_references: LineItemReferences | None = field(
         default=None,
         metadata={
             "name": "LineItemReferences",
             "type": "Element",
         },
     )
-    exception_quantities: None | ExceptionQuantities = field(
+    exception_quantities: ExceptionQuantities | None = field(
         default=None,
         metadata={
             "name": "ExceptionQuantities",
@@ -2248,49 +2248,49 @@ class InvoiceItemDetail:
             "type": "Element",
         }
     )
-    line_item_dates: None | LineItemDates = field(
+    line_item_dates: LineItemDates | None = field(
         default=None,
         metadata={
             "name": "LineItemDates",
             "type": "Element",
         },
     )
-    other_invoice_parties: None | OtherInvoiceParties = field(
+    other_invoice_parties: OtherInvoiceParties | None = field(
         default=None,
         metadata={
             "name": "OtherInvoiceParties",
             "type": "Element",
         },
     )
-    delivery_detail: None | DeliveryDetail = field(
+    delivery_detail: DeliveryDetail | None = field(
         default=None,
         metadata={
             "name": "DeliveryDetail",
             "type": "Element",
         },
     )
-    line_item_note: None | LineItemNote = field(
+    line_item_note: LineItemNote | None = field(
         default=None,
         metadata={
             "name": "LineItemNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    line_item_attachments: None | LineItemAttachments = field(
+    line_item_attachments: LineItemAttachments | None = field(
         default=None,
         metadata={
             "name": "LineItemAttachments",
@@ -2317,28 +2317,28 @@ class InvoicingDetail:
             "type": "Element",
         }
     )
-    invoicing_detail_amount_due: None | InvoicingDetailAmountDue = field(
+    invoicing_detail_amount_due: InvoicingDetailAmountDue | None = field(
         default=None,
         metadata={
             "name": "InvoicingDetailAmountDue",
             "type": "Element",
         },
     )
-    invoicing_detail_amount_paid: None | InvoicingDetailAmountPaid = field(
+    invoicing_detail_amount_paid: InvoicingDetailAmountPaid | None = field(
         default=None,
         metadata={
             "name": "InvoicingDetailAmountPaid",
             "type": "Element",
         },
     )
-    invoicing_item_detail: None | InvoicingItemDetail = field(
+    invoicing_item_detail: InvoicingItemDetail | None = field(
         default=None,
         metadata={
             "name": "InvoicingItemDetail",
             "type": "Element",
         },
     )
-    list_of_adjustments: None | ListOfAdjustments = field(
+    list_of_adjustments: ListOfAdjustments | None = field(
         default=None,
         metadata={
             "name": "ListOfAdjustments",
@@ -2367,56 +2367,56 @@ class Subsidiary:
             "type": "Element",
         }
     )
-    list_of_identifier: None | ListOfIdentifier = field(
+    list_of_identifier: ListOfIdentifier | None = field(
         default=None,
         metadata={
             "name": "ListOfIdentifier",
             "type": "Element",
         },
     )
-    mdfbusiness: None | Mdfbusiness = field(
+    mdfbusiness: Mdfbusiness | None = field(
         default=None,
         metadata={
             "name": "MDFBusiness",
             "type": "Element",
         },
     )
-    name_address: None | NameAddress = field(
+    name_address: NameAddress | None = field(
         default=None,
         metadata={
             "name": "NameAddress",
             "type": "Element",
         },
     )
-    order_contact: None | OrderContact = field(
+    order_contact: OrderContact | None = field(
         default=None,
         metadata={
             "name": "OrderContact",
             "type": "Element",
         },
     )
-    receiving_contact: None | ReceivingContact = field(
+    receiving_contact: ReceivingContact | None = field(
         default=None,
         metadata={
             "name": "ReceivingContact",
             "type": "Element",
         },
     )
-    shipping_contact: None | ShippingContact = field(
+    shipping_contact: ShippingContact | None = field(
         default=None,
         metadata={
             "name": "ShippingContact",
             "type": "Element",
         },
     )
-    other_contacts: None | OtherContacts = field(
+    other_contacts: OtherContacts | None = field(
         default=None,
         metadata={
             "name": "OtherContacts",
             "type": "Element",
         },
     )
-    correspondence_language: None | CorrespondenceLanguage = field(
+    correspondence_language: CorrespondenceLanguage | None = field(
         default=None,
         metadata={
             "name": "CorrespondenceLanguage",
@@ -2445,42 +2445,42 @@ class ListOfSubsidiary:
 
 @dataclass(kw_only=True)
 class RemittanceAdviceDetail:
-    list_of_subsidiary: None | ListOfSubsidiary = field(
+    list_of_subsidiary: ListOfSubsidiary | None = field(
         default=None,
         metadata={
             "name": "ListOfSubsidiary",
             "type": "Element",
         },
     )
-    list_of_invoicing_detail: None | ListOfInvoicingDetail = field(
+    list_of_invoicing_detail: ListOfInvoicingDetail | None = field(
         default=None,
         metadata={
             "name": "ListOfInvoicingDetail",
             "type": "Element",
         },
     )
-    list_of_adjustments: None | ListOfAdjustments = field(
+    list_of_adjustments: ListOfAdjustments | None = field(
         default=None,
         metadata={
             "name": "ListOfAdjustments",
             "type": "Element",
         },
     )
-    remittance_advice_id: None | RemittanceAdviceId = field(
+    remittance_advice_id: RemittanceAdviceId | None = field(
         default=None,
         metadata={
             "name": "RemittanceAdviceID",
             "type": "Element",
         },
     )
-    contact_number: None | ContactNumber = field(
+    contact_number: ContactNumber | None = field(
         default=None,
         metadata={
             "name": "ContactNumber",
             "type": "Element",
         },
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",

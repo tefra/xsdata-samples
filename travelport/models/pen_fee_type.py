@@ -51,91 +51,91 @@ class PenFeeType:
         Currency code of penalty (e.g. USD).
     """
 
-    dep_required: None | bool = field(
+    dep_required: bool | None = field(
         default=None,
         metadata={
             "name": "DepRequired",
             "type": "Attribute",
         },
     )
-    dep_non_ref: None | bool = field(
+    dep_non_ref: bool | None = field(
         default=None,
         metadata={
             "name": "DepNonRef",
             "type": "Attribute",
         },
     )
-    tk_non_ref: None | bool = field(
+    tk_non_ref: bool | None = field(
         default=None,
         metadata={
             "name": "TkNonRef",
             "type": "Attribute",
         },
     )
-    air_vfee: None | bool = field(
+    air_vfee: bool | None = field(
         default=None,
         metadata={
             "name": "AirVFee",
             "type": "Attribute",
         },
     )
-    cancellation: None | bool = field(
+    cancellation: bool | None = field(
         default=None,
         metadata={
             "name": "Cancellation",
             "type": "Attribute",
         },
     )
-    fail_confirm_space: None | bool = field(
+    fail_confirm_space: bool | None = field(
         default=None,
         metadata={
             "name": "FailConfirmSpace",
             "type": "Attribute",
         },
     )
-    itin_chg: None | bool = field(
+    itin_chg: bool | None = field(
         default=None,
         metadata={
             "name": "ItinChg",
             "type": "Attribute",
         },
     )
-    replace_tk: None | bool = field(
+    replace_tk: bool | None = field(
         default=None,
         metadata={
             "name": "ReplaceTk",
             "type": "Attribute",
         },
     )
-    applicable: None | bool = field(
+    applicable: bool | None = field(
         default=None,
         metadata={
             "name": "Applicable",
             "type": "Attribute",
         },
     )
-    applicable_to: None | bool = field(
+    applicable_to: bool | None = field(
         default=None,
         metadata={
             "name": "ApplicableTo",
             "type": "Attribute",
         },
     )
-    amt: None | Decimal = field(
+    amt: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amt",
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",

@@ -20,10 +20,10 @@ class IdentifiableObjectEventType:
     """
 
     all_or_urn_or_id: (
-        None
-        | EmptyType
+        EmptyType
         | IdentifiableObjectEventType.Urn
         | IdentifiableObjectEventType.Id
+        | None
     ) = field(
         default=None,
         metadata={

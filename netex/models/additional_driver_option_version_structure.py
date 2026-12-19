@@ -14,7 +14,7 @@ class AdditionalDriverOptionVersionStructure(RentalOptionVersionStructure):
     class Meta:
         name = "AdditionalDriverOption_VersionStructure"
 
-    additional_driver: None | AdditionalDriverTypeEnumeration = field(
+    additional_driver: AdditionalDriverTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "AdditionalDriver",
@@ -23,7 +23,7 @@ class AdditionalDriverOptionVersionStructure(RentalOptionVersionStructure):
             "empty_value": "none",
         },
     )
-    driver_fee_basis: None | DriverTypeFeeBasisEnumeration = field(
+    driver_fee_basis: DriverTypeFeeBasisEnumeration | None = field(
         default=None,
         metadata={
             "name": "DriverFeeBasis",
@@ -32,7 +32,7 @@ class AdditionalDriverOptionVersionStructure(RentalOptionVersionStructure):
             "empty_value": "perAddtionalDriver",
         },
     )
-    number_ofdrivers: None | int = field(
+    number_ofdrivers: int | None = field(
         default=None,
         metadata={
             "name": "NumberOFDrivers",

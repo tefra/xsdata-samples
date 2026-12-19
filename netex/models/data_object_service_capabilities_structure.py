@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
     topic_filtering: (
-        None | DataObjectServiceCapabilitiesStructure.TopicFiltering
+        DataObjectServiceCapabilitiesStructure.TopicFiltering | None
     ) = field(
         default=None,
         metadata={
@@ -22,7 +22,7 @@ class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    request_policy: None | DataObjectCapabilityRequestPolicyStructure = field(
+    request_policy: DataObjectCapabilityRequestPolicyStructure | None = field(
         default=None,
         metadata={
             "name": "RequestPolicy",
@@ -31,7 +31,7 @@ class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
         },
     )
     subscription_policy: (
-        None | DataObjectServiceCapabilitiesStructure.SubscriptionPolicy
+        DataObjectServiceCapabilitiesStructure.SubscriptionPolicy | None
     ) = field(
         default=None,
         metadata={
@@ -40,7 +40,7 @@ class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    response_features: None | object = field(
+    response_features: object | None = field(
         default=None,
         metadata={
             "name": "ResponseFeatures",
@@ -51,7 +51,7 @@ class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
 
     @dataclass(kw_only=True)
     class TopicFiltering:
-        filter_by_frame: None | bool = field(
+        filter_by_frame: bool | None = field(
             default=None,
             metadata={
                 "name": "FilterByFrame",
@@ -63,7 +63,7 @@ class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
 
     @dataclass(kw_only=True)
     class SubscriptionPolicy:
-        has_incremental_updates: None | bool = field(
+        has_incremental_updates: bool | None = field(
             default=None,
             metadata={
                 "name": "HasIncrementalUpdates",

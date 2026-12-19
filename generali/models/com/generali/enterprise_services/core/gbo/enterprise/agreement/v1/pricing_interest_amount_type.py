@@ -13,7 +13,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PricingInterestAmountType:
-    value: None | ValueType = field(
+    value: ValueType | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -21,7 +21,7 @@ class PricingInterestAmountType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

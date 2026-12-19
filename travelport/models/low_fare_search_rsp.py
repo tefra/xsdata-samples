@@ -23,7 +23,7 @@ class LowFareSearchRsp(AirSearchRsp):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    brand_list: None | BrandList = field(
+    brand_list: BrandList | None = field(
         default=None,
         metadata={
             "name": "BrandList",

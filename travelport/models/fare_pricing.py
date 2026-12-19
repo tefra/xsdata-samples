@@ -38,7 +38,7 @@ class FarePricing:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    passenger_type: None | str = field(
+    passenger_type: str | None = field(
         default=None,
         metadata={
             "name": "PassengerType",
@@ -47,56 +47,56 @@ class FarePricing:
             "max_length": 5,
         },
     )
-    total_fare_amount: None | str = field(
+    total_fare_amount: str | None = field(
         default=None,
         metadata={
             "name": "TotalFareAmount",
             "type": "Attribute",
         },
     )
-    private_fare: None | bool = field(
+    private_fare: bool | None = field(
         default=None,
         metadata={
             "name": "PrivateFare",
             "type": "Attribute",
         },
     )
-    negotiated_fare: None | bool = field(
+    negotiated_fare: bool | None = field(
         default=None,
         metadata={
             "name": "NegotiatedFare",
             "type": "Attribute",
         },
     )
-    auto_priceable: None | bool = field(
+    auto_priceable: bool | None = field(
         default=None,
         metadata={
             "name": "AutoPriceable",
             "type": "Attribute",
         },
     )
-    total_net_fare_amount: None | str = field(
+    total_net_fare_amount: str | None = field(
         default=None,
         metadata={
             "name": "TotalNetFareAmount",
             "type": "Attribute",
         },
     )
-    base_fare: None | str = field(
+    base_fare: str | None = field(
         default=None,
         metadata={
             "name": "BaseFare",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    mmid: None | str = field(
+    mmid: str | None = field(
         default=None,
         metadata={
             "name": "MMid",

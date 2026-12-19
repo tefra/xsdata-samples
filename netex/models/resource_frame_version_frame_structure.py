@@ -66,7 +66,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "ResourceFrame_VersionFrameStructure"
 
-    data_sources: None | DataSourcesInFrameRelStructure = field(
+    data_sources: DataSourcesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "dataSources",
@@ -74,7 +74,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    responsibility_roles: None | ResponsibilityRolesInFrameRelStructure = (
+    responsibility_roles: ResponsibilityRolesInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -84,7 +84,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    responsibility_sets: None | ResponsibilitySetsInFrameRelStructure = field(
+    responsibility_sets: ResponsibilitySetsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "responsibilitySets",
@@ -92,7 +92,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    types_of_value: None | TypesOfValueInFrameRelStructure = field(
+    types_of_value: TypesOfValueInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "typesOfValue",
@@ -100,21 +100,21 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    contacts: None | ContactsRelStructure = field(
+    contacts: ContactsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    organisations: None | OrganisationsInFrameRelStructure = field(
+    organisations: OrganisationsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    groups_of_operators: None | GroupsOfOperatorsInFrameRelStructure = field(
+    groups_of_operators: GroupsOfOperatorsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "groupsOfOperators",
@@ -122,7 +122,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operational_contexts: None | OperationalContextsInFrameRelStructure = (
+    operational_contexts: OperationalContextsInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -132,7 +132,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    control_centres: None | ControlCentresInFrameRelStructure = field(
+    control_centres: ControlCentresInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "controlCentres",
@@ -140,7 +140,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    open_modes: None | OpenModesRelStructure = field(
+    open_modes: OpenModesRelStructure | None = field(
         default=None,
         metadata={
             "name": "openModes",
@@ -148,7 +148,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    modes_of_operation: None | ModesOfOperationRelStructure = field(
+    modes_of_operation: ModesOfOperationRelStructure | None = field(
         default=None,
         metadata={
             "name": "modesOfOperation",
@@ -156,14 +156,14 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    equipments: None | EquipmentsInFrameRelStructure = field(
+    equipments: EquipmentsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    site_facility_sets: None | SiteFacilitySetsInFrameRelStructure = field(
+    site_facility_sets: SiteFacilitySetsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "siteFacilitySets",
@@ -171,7 +171,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    service_facility_sets: None | ServiceFacilitySetsInFrameRelStructure = (
+    service_facility_sets: ServiceFacilitySetsInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -181,7 +181,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    vehicle_types: None | VehicleTypesInFrameRelStructure = field(
+    vehicle_types: VehicleTypesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleTypes",
@@ -189,7 +189,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_models: None | VehicleModelsInFrameRelStructure = field(
+    vehicle_models: VehicleModelsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleModels",
@@ -198,7 +198,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     vehicle_equipment_profiles: (
-        None | VehicleEquipmenProfilesInFrameRelStructure
+        VehicleEquipmenProfilesInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -207,7 +207,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_model_profiles: None | VehicleModelProfilesInFrameRelStructure = (
+    vehicle_model_profiles: VehicleModelProfilesInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -217,14 +217,14 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    vehicles: None | VehiclesInFrameRelStructure = field(
+    vehicles: VehiclesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    schematic_maps: None | SchematicMapsInFrameRelStructure = field(
+    schematic_maps: SchematicMapsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "schematicMaps",
@@ -232,7 +232,7 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    groups_of_entities: None | GroupOfEntitiesInFrameRelStructure = field(
+    groups_of_entities: GroupOfEntitiesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "groupsOfEntities",
@@ -240,21 +240,21 @@ class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    zones: None | ZonesInFrameRelStructure = field(
+    zones: ZonesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    blacklists: None | BlacklistsInFrameRelStructure = field(
+    blacklists: BlacklistsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    whitelists: None | WhitelistsInFrameRelStructure = field(
+    whitelists: WhitelistsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

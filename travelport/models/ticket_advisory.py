@@ -33,14 +33,14 @@ class TicketAdvisory:
             "max_length": 500,
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    language_code: None | str = field(
+    language_code: str | None = field(
         default=None,
         metadata={
             "name": "LanguageCode",

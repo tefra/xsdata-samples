@@ -36,7 +36,7 @@ class DhcpServerConfiguration:
     class Meta:
         name = "DHCP-SERVER-CONFIGURATION"
 
-    ipv_4_dhcp_server_configuration: None | Ipv4DhcpServerConfiguration = (
+    ipv_4_dhcp_server_configuration: Ipv4DhcpServerConfiguration | None = (
         field(
             default=None,
             metadata={
@@ -46,7 +46,7 @@ class DhcpServerConfiguration:
             },
         )
     )
-    ipv_6_dhcp_server_configuration: None | Ipv6DhcpServerConfiguration = (
+    ipv_6_dhcp_server_configuration: Ipv6DhcpServerConfiguration | None = (
         field(
             default=None,
             metadata={
@@ -56,14 +56,14 @@ class DhcpServerConfiguration:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

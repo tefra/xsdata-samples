@@ -38,7 +38,7 @@ class LGraphic:
     class Meta:
         name = "L-GRAPHIC"
 
-    graphic: None | Graphic = field(
+    graphic: Graphic | None = field(
         default=None,
         metadata={
             "name": "GRAPHIC",
@@ -46,7 +46,7 @@ class LGraphic:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    map: None | Map = field(
+    map: Map | None = field(
         default=None,
         metadata={
             "name": "MAP",
@@ -54,14 +54,14 @@ class LGraphic:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

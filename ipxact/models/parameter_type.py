@@ -84,7 +84,7 @@ class ParameterType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -92,7 +92,7 @@ class ParameterType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
@@ -100,21 +100,21 @@ class ParameterType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vectors: None | Vectors = field(
+    vectors: Vectors | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    arrays: None | ConfigurableArrays = field(
+    arrays: ConfigurableArrays | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -127,7 +127,7 @@ class ParameterType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -135,34 +135,34 @@ class ParameterType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    parameter_id: None | str = field(
+    parameter_id: str | None = field(
         default=None,
         metadata={
             "name": "parameterId",
             "type": "Attribute",
         },
     )
-    prompt: None | str = field(
+    prompt: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    choice_ref: None | str = field(
+    choice_ref: str | None = field(
         default=None,
         metadata={
             "name": "choiceRef",
             "type": "Attribute",
         },
     )
-    order: None | float = field(
+    order: float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -176,13 +176,13 @@ class ParameterType:
             "tokens": True,
         },
     )
-    minimum: None | str = field(
+    minimum: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    maximum: None | str = field(
+    maximum: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -195,19 +195,19 @@ class ParameterType:
             "type": "Attribute",
         },
     )
-    sign: None | SignType = field(
+    sign: SignType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    prefix: None | ParameterTypePrefix = field(
+    prefix: ParameterTypePrefix | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    unit: None | ParameterTypeUnit = field(
+    unit: ParameterTypeUnit | None = field(
         default=None,
         metadata={
             "type": "Attribute",

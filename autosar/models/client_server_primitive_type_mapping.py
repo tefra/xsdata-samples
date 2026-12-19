@@ -35,7 +35,7 @@ class ClientServerPrimitiveTypeMapping:
     class Meta:
         name = "CLIENT-SERVER-PRIMITIVE-TYPE-MAPPING"
 
-    argument_ref: None | ClientServerPrimitiveTypeMapping.ArgumentRef = field(
+    argument_ref: ClientServerPrimitiveTypeMapping.ArgumentRef | None = field(
         default=None,
         metadata={
             "name": "ARGUMENT-REF",
@@ -44,7 +44,7 @@ class ClientServerPrimitiveTypeMapping:
         },
     )
     system_signal_ref: (
-        None | ClientServerPrimitiveTypeMapping.SystemSignalRef
+        ClientServerPrimitiveTypeMapping.SystemSignalRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,14 +53,14 @@ class ClientServerPrimitiveTypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

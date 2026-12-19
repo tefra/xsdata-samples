@@ -60,7 +60,7 @@ class AirTicketingModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    document_modifiers: None | DocumentModifiers = field(
+    document_modifiers: DocumentModifiers | None = field(
         default=None,
         metadata={
             "name": "DocumentModifiers",
@@ -75,7 +75,7 @@ class AirTicketingModifiers:
             "max_occurs": 999,
         },
     )
-    tour_code: None | TourCode = field(
+    tour_code: TourCode | None = field(
         default=None,
         metadata={
             "name": "TourCode",
@@ -90,7 +90,7 @@ class AirTicketingModifiers:
             "max_occurs": 3,
         },
     )
-    commission: None | Commission1 = field(
+    commission: Commission1 | None = field(
         default=None,
         metadata={
             "name": "Commission",
@@ -125,7 +125,7 @@ class AirTicketingModifiers:
             "max_occurs": 999,
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",

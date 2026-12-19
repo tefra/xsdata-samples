@@ -30,7 +30,7 @@ class DeleteOverrideDefinition:
             "type": "Attribute",
         }
     )
-    template_field_type: None | TypeCustomFieldOrGroupType = field(
+    template_field_type: TypeCustomFieldOrGroupType | None = field(
         default=None,
         metadata={
             "name": "TemplateFieldType",

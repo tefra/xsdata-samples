@@ -35,7 +35,7 @@ class IdsmTrafficLimitationRefConditional:
         name = "IDSM-TRAFFIC-LIMITATION-REF-CONDITIONAL"
 
     idsm_traffic_limitation_ref: (
-        None | IdsmTrafficLimitationRefConditional.IdsmTrafficLimitationRef
+        IdsmTrafficLimitationRefConditional.IdsmTrafficLimitationRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class IdsmTrafficLimitationRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -52,14 +52,14 @@ class IdsmTrafficLimitationRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

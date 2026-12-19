@@ -85,7 +85,7 @@ class BrandingInfo:
             "max_occurs": 3,
         },
     )
-    service_group: None | ServiceGroup = field(
+    service_group: ServiceGroup | None = field(
         default=None,
         metadata={
             "name": "ServiceGroup",
@@ -101,28 +101,28 @@ class BrandingInfo:
             "max_occurs": 99,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    service_sub_code: None | str = field(
+    service_sub_code: str | None = field(
         default=None,
         metadata={
             "name": "ServiceSubCode",
             "type": "Attribute",
         },
     )
-    external_service_name: None | str = field(
+    external_service_name: str | None = field(
         default=None,
         metadata={
             "name": "ExternalServiceName",
             "type": "Attribute",
         },
     )
-    service_type: None | str = field(
+    service_type: str | None = field(
         default=None,
         metadata={
             "name": "ServiceType",
@@ -135,7 +135,7 @@ class BrandingInfo:
             "type": "Attribute",
         }
     )
-    chargeable: None | str = field(
+    chargeable: str | None = field(
         default=None,
         metadata={
             "name": "Chargeable",

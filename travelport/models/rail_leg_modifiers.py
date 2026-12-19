@@ -13,7 +13,7 @@ class RailLegModifiers:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
     permitted_connection_points: (
-        None | RailLegModifiers.PermittedConnectionPoints
+        RailLegModifiers.PermittedConnectionPoints | None
     ) = field(
         default=None,
         metadata={
@@ -22,7 +22,7 @@ class RailLegModifiers:
         },
     )
     prohibited_connection_points: (
-        None | RailLegModifiers.ProhibitedConnectionPoints
+        RailLegModifiers.ProhibitedConnectionPoints | None
     ) = field(
         default=None,
         metadata={
@@ -30,7 +30,7 @@ class RailLegModifiers:
             "type": "Element",
         },
     )
-    class_value: None | str = field(
+    class_value: str | None = field(
         default=None,
         metadata={
             "name": "Class",

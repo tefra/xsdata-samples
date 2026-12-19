@@ -31,7 +31,7 @@ class Subart:
     class Meta:
         name = "subart"
 
-    mrk: None | str = field(
+    mrk: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

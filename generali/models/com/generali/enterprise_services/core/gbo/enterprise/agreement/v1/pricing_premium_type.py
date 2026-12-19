@@ -13,7 +13,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PricingPremiumType:
-    gross: None | NumericType = field(
+    gross: NumericType | None = field(
         default=None,
         metadata={
             "name": "Gross",
@@ -21,7 +21,7 @@ class PricingPremiumType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    actual: None | NumericType = field(
+    actual: NumericType | None = field(
         default=None,
         metadata={
             "name": "Actual",
@@ -29,7 +29,7 @@ class PricingPremiumType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    minimum_acceptable: None | NumericType = field(
+    minimum_acceptable: NumericType | None = field(
         default=None,
         metadata={
             "name": "MinimumAcceptable",

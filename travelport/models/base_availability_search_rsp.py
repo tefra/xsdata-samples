@@ -21,7 +21,7 @@ class BaseAvailabilitySearchRsp(BaseSearchRsp1):
     Availability Search response.
     """
 
-    flight_details_list: None | FlightDetailsList = field(
+    flight_details_list: FlightDetailsList | None = field(
         default=None,
         metadata={
             "name": "FlightDetailsList",
@@ -29,7 +29,7 @@ class BaseAvailabilitySearchRsp(BaseSearchRsp1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    air_segment_list: None | AirSegmentList = field(
+    air_segment_list: AirSegmentList | None = field(
         default=None,
         metadata={
             "name": "AirSegmentList",
@@ -37,7 +37,7 @@ class BaseAvailabilitySearchRsp(BaseSearchRsp1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    fare_info_list: None | FareInfoList = field(
+    fare_info_list: FareInfoList | None = field(
         default=None,
         metadata={
             "name": "FareInfoList",
@@ -45,7 +45,7 @@ class BaseAvailabilitySearchRsp(BaseSearchRsp1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    fare_remark_list: None | FareRemarkList = field(
+    fare_remark_list: FareRemarkList | None = field(
         default=None,
         metadata={
             "name": "FareRemarkList",
@@ -62,7 +62,7 @@ class BaseAvailabilitySearchRsp(BaseSearchRsp1):
             "max_occurs": 999,
         },
     )
-    host_token_list: None | HostTokenList2 = field(
+    host_token_list: HostTokenList2 | None = field(
         default=None,
         metadata={
             "name": "HostTokenList",
@@ -70,7 +70,7 @@ class BaseAvailabilitySearchRsp(BaseSearchRsp1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    apisrequirements_list: None | ApisrequirementsList = field(
+    apisrequirements_list: ApisrequirementsList | None = field(
         default=None,
         metadata={
             "name": "APISRequirementsList",
@@ -78,7 +78,7 @@ class BaseAvailabilitySearchRsp(BaseSearchRsp1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    distance_units: None | TypeDistance = field(
+    distance_units: TypeDistance | None = field(
         default=None,
         metadata={
             "name": "DistanceUnits",

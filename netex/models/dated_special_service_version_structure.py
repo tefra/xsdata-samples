@@ -27,8 +27,7 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
         name = "DatedSpecialService_VersionStructure"
 
     choice: (
-        None
-        | SingleJourneyRef
+        SingleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -36,6 +35,7 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
         | ServiceJourneyRef
         | DeadRunRef
         | VehicleJourneyRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -91,7 +91,7 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    external_dated_vehicle_journey_ref: None | ExternalObjectRefStructure = (
+    external_dated_vehicle_journey_ref: ExternalObjectRefStructure | None = (
         field(
             default=None,
             metadata={
@@ -101,7 +101,7 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
             },
         )
     )
-    dated_journey_pattern_ref: None | JourneyPatternRefStructure = field(
+    dated_journey_pattern_ref: JourneyPatternRefStructure | None = field(
         default=None,
         metadata={
             "name": "DatedJourneyPatternRef",
@@ -109,7 +109,7 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    driver_ref: None | DriverRef = field(
+    driver_ref: DriverRef | None = field(
         default=None,
         metadata={
             "name": "DriverRef",
@@ -117,7 +117,7 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    dated_passing_times: None | TargetPassingTimesRelStructure = field(
+    dated_passing_times: TargetPassingTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "datedPassingTimes",
@@ -125,7 +125,7 @@ class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    dated_calls: None | DatedCallsRelStructure = field(
+    dated_calls: DatedCallsRelStructure | None = field(
         default=None,
         metadata={
             "name": "datedCalls",

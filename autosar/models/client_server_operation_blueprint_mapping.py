@@ -45,7 +45,7 @@ class ClientServerOperationBlueprintMapping:
     class Meta:
         name = "CLIENT-SERVER-OPERATION-BLUEPRINT-MAPPING"
 
-    blueprint_mapping_guide: None | DocumentationBlock = field(
+    blueprint_mapping_guide: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-MAPPING-GUIDE",
@@ -54,7 +54,7 @@ class ClientServerOperationBlueprintMapping:
         },
     )
     bsw_module_entry_ref: (
-        None | ClientServerOperationBlueprintMapping.BswModuleEntryRef
+        ClientServerOperationBlueprintMapping.BswModuleEntryRef | None
     ) = field(
         default=None,
         metadata={
@@ -64,7 +64,7 @@ class ClientServerOperationBlueprintMapping:
         },
     )
     client_server_operation_ref: (
-        None | ClientServerOperationBlueprintMapping.ClientServerOperationRef
+        ClientServerOperationBlueprintMapping.ClientServerOperationRef | None
     ) = field(
         default=None,
         metadata={
@@ -73,7 +73,7 @@ class ClientServerOperationBlueprintMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -81,14 +81,14 @@ class ClientServerOperationBlueprintMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

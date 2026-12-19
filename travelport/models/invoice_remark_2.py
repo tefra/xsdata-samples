@@ -30,28 +30,28 @@ class InvoiceRemark2(TypeAssociatedRemark2):
         name = "InvoiceRemark"
         namespace = "http://www.travelport.com/schema/common_v32_0"
 
-    air_segment_ref: None | TypeSegmentRef3 = field(
+    air_segment_ref: TypeSegmentRef3 | None = field(
         default=None,
         metadata={
             "name": "AirSegmentRef",
             "type": "Element",
         },
     )
-    hotel_reservation_ref: None | TypeNonAirReservationRef3 = field(
+    hotel_reservation_ref: TypeNonAirReservationRef3 | None = field(
         default=None,
         metadata={
             "name": "HotelReservationRef",
             "type": "Element",
         },
     )
-    vehicle_reservation_ref: None | TypeNonAirReservationRef3 = field(
+    vehicle_reservation_ref: TypeNonAirReservationRef3 | None = field(
         default=None,
         metadata={
             "name": "VehicleReservationRef",
             "type": "Element",
         },
     )
-    passive_segment_ref: None | TypeSegmentRef3 = field(
+    passive_segment_ref: TypeSegmentRef3 | None = field(
         default=None,
         metadata={
             "name": "PassiveSegmentRef",

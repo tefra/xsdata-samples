@@ -23,7 +23,7 @@ class AckScheduleChangeServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        ack_schedule_change_rsp: None | AckScheduleChangeRsp = field(
+        ack_schedule_change_rsp: AckScheduleChangeRsp | None = field(
             default=None,
             metadata={
                 "name": "AckScheduleChangeRsp",
@@ -32,7 +32,7 @@ class AckScheduleChangeServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | AckScheduleChangeServicePortTypeServiceOutput.Body.Fault
+            AckScheduleChangeServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class AckScheduleChangeServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class AckScheduleChangeServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | AckScheduleChangeServicePortTypeServiceOutput.Body.Fault.Detail
+                AckScheduleChangeServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class AckScheduleChangeServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

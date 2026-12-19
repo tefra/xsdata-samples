@@ -791,8 +791,8 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90')
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90)
                                             )
                                         ),
                                         place_types=TypeOfPlaceRefsRelStructure(
@@ -2559,7 +2559,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Olympic Stadium'
                                                     ),
-                                                    distance=Decimal('500'),
+                                                    distance=Decimal(500),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2591,7 +2591,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Handball Arena'
                                                     ),
-                                                    distance=Decimal('1000'),
+                                                    distance=Decimal(1000),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2628,7 +2628,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Hockey Centre '
                                                     ),
-                                                    distance=Decimal('1500'),
+                                                    distance=Decimal(1500),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2665,7 +2665,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Aquatics Centre '
                                                     ),
-                                                    distance=Decimal('100'),
+                                                    distance=Decimal(100),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2702,7 +2702,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Water Polo Arena '
                                                     ),
-                                                    distance=Decimal('100'),
+                                                    distance=Decimal(100),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2739,7 +2739,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Velodrome'
                                                     ),
-                                                    distance=Decimal('1750'),
+                                                    distance=Decimal(1750),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2776,7 +2776,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Basketball'
                                                     ),
-                                                    distance=Decimal('1750'),
+                                                    distance=Decimal(1750),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2813,7 +2813,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='FromStratford  entrance E3 to BMX Track'
                                                     ),
-                                                    distance=Decimal('1850'),
+                                                    distance=Decimal(1850),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2850,7 +2850,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Eton Manor'
                                                     ),
-                                                    distance=Decimal('2000'),
+                                                    distance=Decimal(2000),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2887,7 +2887,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Press Centre'
                                                     ),
-                                                    distance=Decimal('1700'),
+                                                    distance=Decimal(1700),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2924,7 +2924,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Stratford  entrance E3 to Warm Um area'
                                                     ),
-                                                    distance=Decimal('1200'),
+                                                    distance=Decimal(1200),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2956,7 +2956,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Olympic Stadium to Stratford  entrance E3  '
                                                     ),
-                                                    distance=Decimal('500'),
+                                                    distance=Decimal(500),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -2988,7 +2988,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Handball Arena to Stratford  entrance E3 '
                                                     ),
-                                                    distance=Decimal('1000'),
+                                                    distance=Decimal(1000),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3025,7 +3025,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Hockey Centre to Stratford  entrance E3 '
                                                     ),
-                                                    distance=Decimal('1500'),
+                                                    distance=Decimal(1500),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3062,7 +3062,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Aquatics Centre to Stratford  entrance E3 '
                                                     ),
-                                                    distance=Decimal('100'),
+                                                    distance=Decimal(100),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3099,7 +3099,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Water Polo to Stratford  entrance E3 Arena '
                                                     ),
-                                                    distance=Decimal('100'),
+                                                    distance=Decimal(100),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3136,7 +3136,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From   Velodrome to Stratford  entrance E3 '
                                                     ),
-                                                    distance=Decimal('1750'),
+                                                    distance=Decimal(1750),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3173,7 +3173,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Basketball to Stratford  entrance E3 '
                                                     ),
-                                                    distance=Decimal('1750'),
+                                                    distance=Decimal(1750),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3210,7 +3210,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From BMX Track to Stratford Entrance  E3  '
                                                     ),
-                                                    distance=Decimal('1850'),
+                                                    distance=Decimal(1850),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3247,7 +3247,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Eton Manor to Stratford entrance E3 '
                                                     ),
-                                                    distance=Decimal('2000'),
+                                                    distance=Decimal(2000),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3284,7 +3284,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Press Centre to Stratford  entrance E3 '
                                                     ),
-                                                    distance=Decimal('1700'),
+                                                    distance=Decimal(1700),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -3321,7 +3321,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From  Warm Um area to Stratford  entrance E3 '
                                                     ),
-                                                    distance=Decimal('1200'),
+                                                    distance=Decimal(1200),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PointOfInterestRefStructure(
                                                             value='',
@@ -4259,9 +4259,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
-                                                            longitude=Decimal('-180'),
-                                                            latitude=Decimal('-90'),
-                                                            altitude=Decimal('-1000'),
+                                                            longitude=Decimal(-180),
+                                                            latitude=Decimal(-90),
+                                                            altitude=Decimal(-1000),
                                                             precision=Decimal('0.0')
                                                         )
                                                     ),
@@ -4292,9 +4292,9 @@ obj = PublicationDelivery(
                                                     ),
                                                     centroid=SimplePointVersionStructure(
                                                         location=LocationStructure2(
-                                                            longitude=Decimal('-180'),
-                                                            latitude=Decimal('-90'),
-                                                            altitude=Decimal('-1000'),
+                                                            longitude=Decimal(-180),
+                                                            latitude=Decimal(-90),
+                                                            altitude=Decimal(-1000),
                                                             precision=Decimal('0.0')
                                                         )
                                                     ),

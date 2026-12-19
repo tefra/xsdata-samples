@@ -92,7 +92,7 @@ class CanTpConnection:
     class Meta:
         name = "CAN-TP-CONNECTION"
 
-    ident: None | TpConnectionIdent = field(
+    ident: TpConnectionIdent | None = field(
         default=None,
         metadata={
             "name": "IDENT",
@@ -100,7 +100,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    addressing_format: None | CanTpAddressingFormatType = field(
+    addressing_format: CanTpAddressingFormatType | None = field(
         default=None,
         metadata={
             "name": "ADDRESSING-FORMAT",
@@ -108,7 +108,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    can_tp_channel_ref: None | CanTpConnection.CanTpChannelRef = field(
+    can_tp_channel_ref: CanTpConnection.CanTpChannelRef | None = field(
         default=None,
         metadata={
             "name": "CAN-TP-CHANNEL-REF",
@@ -116,7 +116,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cancellation: None | Boolean = field(
+    cancellation: Boolean | None = field(
         default=None,
         metadata={
             "name": "CANCELLATION",
@@ -124,7 +124,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_pdu_ref: None | CanTpConnection.DataPduRef = field(
+    data_pdu_ref: CanTpConnection.DataPduRef | None = field(
         default=None,
         metadata={
             "name": "DATA-PDU-REF",
@@ -132,7 +132,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    flow_control_pdu_ref: None | CanTpConnection.FlowControlPduRef = field(
+    flow_control_pdu_ref: CanTpConnection.FlowControlPduRef | None = field(
         default=None,
         metadata={
             "name": "FLOW-CONTROL-PDU-REF",
@@ -140,7 +140,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_block_size: None | Integer = field(
+    max_block_size: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-BLOCK-SIZE",
@@ -148,7 +148,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multicast_ref: None | CanTpConnection.MulticastRef = field(
+    multicast_ref: CanTpConnection.MulticastRef | None = field(
         default=None,
         metadata={
             "name": "MULTICAST-REF",
@@ -156,7 +156,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    padding_activation: None | Boolean = field(
+    padding_activation: Boolean | None = field(
         default=None,
         metadata={
             "name": "PADDING-ACTIVATION",
@@ -164,7 +164,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    receiver_refs: None | CanTpConnection.ReceiverRefs = field(
+    receiver_refs: CanTpConnection.ReceiverRefs | None = field(
         default=None,
         metadata={
             "name": "RECEIVER-REFS",
@@ -172,7 +172,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ta_type: None | NetworkTargetAddressType = field(
+    ta_type: NetworkTargetAddressType | None = field(
         default=None,
         metadata={
             "name": "TA-TYPE",
@@ -180,7 +180,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_br: None | TimeValue = field(
+    timeout_br: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-BR",
@@ -188,7 +188,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_bs: None | TimeValue = field(
+    timeout_bs: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-BS",
@@ -196,7 +196,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_cr: None | TimeValue = field(
+    timeout_cr: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-CR",
@@ -204,7 +204,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_cs: None | TimeValue = field(
+    timeout_cs: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-CS",
@@ -212,7 +212,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_sdu_ref: None | CanTpConnection.TpSduRef = field(
+    tp_sdu_ref: CanTpConnection.TpSduRef | None = field(
         default=None,
         metadata={
             "name": "TP-SDU-REF",
@@ -220,7 +220,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmit_cancellation: None | Boolean = field(
+    transmit_cancellation: Boolean | None = field(
         default=None,
         metadata={
             "name": "TRANSMIT-CANCELLATION",
@@ -228,7 +228,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmitter_ref: None | CanTpConnection.TransmitterRef = field(
+    transmitter_ref: CanTpConnection.TransmitterRef | None = field(
         default=None,
         metadata={
             "name": "TRANSMITTER-REF",
@@ -236,7 +236,7 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -244,14 +244,14 @@ class CanTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

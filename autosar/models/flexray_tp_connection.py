@@ -76,7 +76,7 @@ class FlexrayTpConnection:
     class Meta:
         name = "FLEXRAY-TP-CONNECTION"
 
-    ident: None | TpConnectionIdent = field(
+    ident: TpConnectionIdent | None = field(
         default=None,
         metadata={
             "name": "IDENT",
@@ -84,7 +84,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bandwidth_limitation: None | Boolean = field(
+    bandwidth_limitation: Boolean | None = field(
         default=None,
         metadata={
             "name": "BANDWIDTH-LIMITATION",
@@ -92,7 +92,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    direct_tp_sdu_ref: None | FlexrayTpConnection.DirectTpSduRef = field(
+    direct_tp_sdu_ref: FlexrayTpConnection.DirectTpSduRef | None = field(
         default=None,
         metadata={
             "name": "DIRECT-TP-SDU-REF",
@@ -100,7 +100,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multicast_ref: None | FlexrayTpConnection.MulticastRef = field(
+    multicast_ref: FlexrayTpConnection.MulticastRef | None = field(
         default=None,
         metadata={
             "name": "MULTICAST-REF",
@@ -108,7 +108,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    receiver_refs: None | FlexrayTpConnection.ReceiverRefs = field(
+    receiver_refs: FlexrayTpConnection.ReceiverRefs | None = field(
         default=None,
         metadata={
             "name": "RECEIVER-REFS",
@@ -116,7 +116,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reversed_tp_sdu_ref: None | FlexrayTpConnection.ReversedTpSduRef = field(
+    reversed_tp_sdu_ref: FlexrayTpConnection.ReversedTpSduRef | None = field(
         default=None,
         metadata={
             "name": "REVERSED-TP-SDU-REF",
@@ -124,7 +124,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rx_pdu_pool_ref: None | FlexrayTpConnection.RxPduPoolRef = field(
+    rx_pdu_pool_ref: FlexrayTpConnection.RxPduPoolRef | None = field(
         default=None,
         metadata={
             "name": "RX-PDU-POOL-REF",
@@ -133,7 +133,7 @@ class FlexrayTpConnection:
         },
     )
     tp_connection_control_ref: (
-        None | FlexrayTpConnection.TpConnectionControlRef
+        FlexrayTpConnection.TpConnectionControlRef | None
     ) = field(
         default=None,
         metadata={
@@ -142,7 +142,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmitter_ref: None | FlexrayTpConnection.TransmitterRef = field(
+    transmitter_ref: FlexrayTpConnection.TransmitterRef | None = field(
         default=None,
         metadata={
             "name": "TRANSMITTER-REF",
@@ -150,7 +150,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tx_pdu_pool_ref: None | FlexrayTpConnection.TxPduPoolRef = field(
+    tx_pdu_pool_ref: FlexrayTpConnection.TxPduPoolRef | None = field(
         default=None,
         metadata={
             "name": "TX-PDU-POOL-REF",
@@ -158,7 +158,7 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -166,14 +166,14 @@ class FlexrayTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

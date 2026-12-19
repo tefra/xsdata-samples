@@ -20,7 +20,7 @@ class FareRuleLookup:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    account_code: None | AccountCode1 = field(
+    account_code: AccountCode1 | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
@@ -28,7 +28,7 @@ class FareRuleLookup:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",
@@ -73,14 +73,14 @@ class FareRuleLookup:
             "max_length": 5,
         }
     )
-    departure_date: None | XmlDate = field(
+    departure_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",
             "type": "Attribute",
         },
     )
-    ticketing_date: None | XmlDate = field(
+    ticketing_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TicketingDate",

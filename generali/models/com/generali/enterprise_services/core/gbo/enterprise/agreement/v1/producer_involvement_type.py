@@ -26,7 +26,7 @@ class ProducerInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    producer_agreement_identifier: None | Idtype = field(
+    producer_agreement_identifier: Idtype | None = field(
         default=None,
         metadata={
             "name": "ProducerAgreementIdentifier",

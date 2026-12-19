@@ -11,7 +11,7 @@ class PositionType:
     Used to identify geospatial postion of the requesting entity.
     """
 
-    latitude: None | str = field(
+    latitude: str | None = field(
         default=None,
         metadata={
             "name": "Latitude",
@@ -20,7 +20,7 @@ class PositionType:
             "max_length": 16,
         },
     )
-    longitude: None | str = field(
+    longitude: str | None = field(
         default=None,
         metadata={
             "name": "Longitude",
@@ -29,7 +29,7 @@ class PositionType:
             "max_length": 16,
         },
     )
-    altitude: None | str = field(
+    altitude: str | None = field(
         default=None,
         metadata={
             "name": "Altitude",

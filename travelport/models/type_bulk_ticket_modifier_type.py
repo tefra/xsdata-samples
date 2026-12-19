@@ -22,7 +22,7 @@ class TypeBulkTicketModifierType:
     class Meta:
         name = "typeBulkTicketModifierType"
 
-    suppress_on_fare_calc: None | bool = field(
+    suppress_on_fare_calc: bool | None = field(
         default=None,
         metadata={
             "name": "SuppressOnFareCalc",

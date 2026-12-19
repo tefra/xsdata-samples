@@ -23,7 +23,7 @@ class MctLookupPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        mct_lookup_rsp: None | MctLookupRsp = field(
+        mct_lookup_rsp: MctLookupRsp | None = field(
             default=None,
             metadata={
                 "name": "MctLookupRsp",
@@ -31,7 +31,7 @@ class MctLookupPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | MctLookupPortTypeServiceOutput.Body.Fault = field(
+        fault: MctLookupPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,14 +53,14 @@ class MctLookupPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "",
                 },
             )
-            detail: None | MctLookupPortTypeServiceOutput.Body.Fault.Detail = (
+            detail: MctLookupPortTypeServiceOutput.Body.Fault.Detail | None = (
                 field(
                     default=None,
                     metadata={
@@ -72,7 +72,7 @@ class MctLookupPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

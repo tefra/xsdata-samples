@@ -107,7 +107,7 @@ class EndToEndTransformationComSpecProps:
     class Meta:
         name = "END-TO-END-TRANSFORMATION-COM-SPEC-PROPS"
 
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -115,7 +115,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -123,7 +123,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -131,7 +131,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -139,7 +139,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    clear_from_valid_to_invalid: None | Boolean = field(
+    clear_from_valid_to_invalid: Boolean | None = field(
         default=None,
         metadata={
             "name": "CLEAR-FROM-VALID-TO-INVALID",
@@ -147,7 +147,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    disable_end_to_end_check: None | Boolean = field(
+    disable_end_to_end_check: Boolean | None = field(
         default=None,
         metadata={
             "name": "DISABLE-END-TO-END-CHECK",
@@ -155,7 +155,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    disable_end_to_end_state_machine: None | Boolean = field(
+    disable_end_to_end_state_machine: Boolean | None = field(
         default=None,
         metadata={
             "name": "DISABLE-END-TO-END-STATE-MACHINE",
@@ -164,8 +164,8 @@ class EndToEndTransformationComSpecProps:
         },
     )
     e_2_e_profile_compatibility_props_ref: (
-        None
-        | EndToEndTransformationComSpecProps.E2EProfileCompatibilityPropsRef
+        EndToEndTransformationComSpecProps.E2EProfileCompatibilityPropsRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -174,7 +174,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_delta_counter: None | PositiveInteger = field(
+    max_delta_counter: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-DELTA-COUNTER",
@@ -182,7 +182,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_error_state_init: None | PositiveInteger = field(
+    max_error_state_init: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-ERROR-STATE-INIT",
@@ -190,7 +190,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_error_state_invalid: None | PositiveInteger = field(
+    max_error_state_invalid: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-ERROR-STATE-INVALID",
@@ -198,7 +198,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_error_state_valid: None | PositiveInteger = field(
+    max_error_state_valid: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-ERROR-STATE-VALID",
@@ -206,7 +206,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_no_new_or_repeated_data: None | PositiveInteger = field(
+    max_no_new_or_repeated_data: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-NO-NEW-OR-REPEATED-DATA",
@@ -214,7 +214,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_ok_state_init: None | PositiveInteger = field(
+    min_ok_state_init: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN-OK-STATE-INIT",
@@ -222,7 +222,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_ok_state_invalid: None | PositiveInteger = field(
+    min_ok_state_invalid: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN-OK-STATE-INVALID",
@@ -230,7 +230,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_ok_state_valid: None | PositiveInteger = field(
+    min_ok_state_valid: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN-OK-STATE-VALID",
@@ -238,7 +238,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sync_counter_init: None | PositiveInteger = field(
+    sync_counter_init: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SYNC-COUNTER-INIT",
@@ -246,7 +246,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    window_size: None | PositiveInteger = field(
+    window_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "WINDOW-SIZE",
@@ -254,7 +254,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    window_size_init: None | PositiveInteger = field(
+    window_size_init: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "WINDOW-SIZE-INIT",
@@ -262,7 +262,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    window_size_invalid: None | PositiveInteger = field(
+    window_size_invalid: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "WINDOW-SIZE-INVALID",
@@ -270,7 +270,7 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    window_size_valid: None | PositiveInteger = field(
+    window_size_valid: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "WINDOW-SIZE-VALID",
@@ -278,14 +278,14 @@ class EndToEndTransformationComSpecProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -52,7 +52,7 @@ class LifeCycleInfo:
     class Meta:
         name = "LIFE-CYCLE-INFO"
 
-    lc_object_ref: None | LifeCycleInfo.LcObjectRef = field(
+    lc_object_ref: LifeCycleInfo.LcObjectRef | None = field(
         default=None,
         metadata={
             "name": "LC-OBJECT-REF",
@@ -60,7 +60,7 @@ class LifeCycleInfo:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    lc_state_ref: None | LifeCycleInfo.LcStateRef = field(
+    lc_state_ref: LifeCycleInfo.LcStateRef | None = field(
         default=None,
         metadata={
             "name": "LC-STATE-REF",
@@ -68,7 +68,7 @@ class LifeCycleInfo:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    period_begin: None | LifeCyclePeriod = field(
+    period_begin: LifeCyclePeriod | None = field(
         default=None,
         metadata={
             "name": "PERIOD-BEGIN",
@@ -76,7 +76,7 @@ class LifeCycleInfo:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    period_end: None | LifeCyclePeriod = field(
+    period_end: LifeCyclePeriod | None = field(
         default=None,
         metadata={
             "name": "PERIOD-END",
@@ -84,7 +84,7 @@ class LifeCycleInfo:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remark: None | DocumentationBlock = field(
+    remark: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "REMARK",
@@ -92,7 +92,7 @@ class LifeCycleInfo:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    use_instead_refs: None | LifeCycleInfo.UseInsteadRefs = field(
+    use_instead_refs: LifeCycleInfo.UseInsteadRefs | None = field(
         default=None,
         metadata={
             "name": "USE-INSTEAD-REFS",
@@ -100,14 +100,14 @@ class LifeCycleInfo:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -19,7 +19,7 @@ class VersionVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Version_VersionStructure"
 
-    start_date: None | XmlDateTime = field(
+    start_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -27,7 +27,7 @@ class VersionVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDateTime = field(
+    end_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -35,7 +35,7 @@ class VersionVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    status: None | VersionStatusEnumeration = field(
+    status: VersionStatusEnumeration | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -44,7 +44,7 @@ class VersionVersionStructure(DataManagedObjectStructure):
             "empty_value": "versioned",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -52,7 +52,7 @@ class VersionVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    version_type: None | VersionTypeEnumeration = field(
+    version_type: VersionTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "VersionType",
@@ -61,7 +61,7 @@ class VersionVersionStructure(DataManagedObjectStructure):
             "empty_value": "point",
         },
     )
-    type_of_version_ref: None | TypeOfVersionRef = field(
+    type_of_version_ref: TypeOfVersionRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfVersionRef",
@@ -69,7 +69,7 @@ class VersionVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    derived_from_version_ref: None | VersionRefStructure = field(
+    derived_from_version_ref: VersionRefStructure | None = field(
         default=None,
         metadata={
             "name": "DerivedFromVersionRef",

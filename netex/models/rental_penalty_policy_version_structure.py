@@ -15,7 +15,7 @@ class RentalPenaltyPolicyVersionStructure(UsageParameterVersionStructure):
     class Meta:
         name = "RentalPenaltyPolicy_VersionStructure"
 
-    rental_penalty_policy_type: None | RentalPenaltyPolicyTypeEnumeration = (
+    rental_penalty_policy_type: RentalPenaltyPolicyTypeEnumeration | None = (
         field(
             default=None,
             metadata={
@@ -25,7 +25,7 @@ class RentalPenaltyPolicyVersionStructure(UsageParameterVersionStructure):
             },
         )
     )
-    penalty_fee: None | bool = field(
+    penalty_fee: bool | None = field(
         default=None,
         metadata={
             "name": "PenaltyFee",
@@ -33,7 +33,7 @@ class RentalPenaltyPolicyVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    immobilisation: None | bool = field(
+    immobilisation: bool | None = field(
         default=None,
         metadata={
             "name": "Immobilisation",
@@ -41,7 +41,7 @@ class RentalPenaltyPolicyVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    disbarring: None | bool = field(
+    disbarring: bool | None = field(
         default=None,
         metadata={
             "name": "Disbarring",
@@ -49,7 +49,7 @@ class RentalPenaltyPolicyVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    suspension: None | bool = field(
+    suspension: bool | None = field(
         default=None,
         metadata={
             "name": "Suspension",

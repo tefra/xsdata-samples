@@ -21,7 +21,7 @@ class PointByCoordinates:
     :ivar point_by_coordinates_extension:
     """
 
-    bearing: None | int = field(
+    bearing: int | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -35,7 +35,7 @@ class PointByCoordinates:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    point_by_coordinates_extension: None | ExtensionType = field(
+    point_by_coordinates_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "pointByCoordinatesExtension",

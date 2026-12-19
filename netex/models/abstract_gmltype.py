@@ -15,7 +15,7 @@ class AbstractGmltype:
     class Meta:
         name = "AbstractGMLType"
 
-    description_reference: None | DescriptionReference = field(
+    description_reference: DescriptionReference | None = field(
         default=None,
         metadata={
             "name": "descriptionReference",
@@ -23,7 +23,7 @@ class AbstractGmltype:
             "namespace": "http://www.opengis.net/gml/3.2",
         },
     )
-    identifier: None | Identifier = field(
+    identifier: Identifier | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class EngineeringMbType:
-    machinery_manufacturer: None | str = field(
+    machinery_manufacturer: str | None = field(
         default=None,
         metadata={
             "name": "MachineryManufacturer",
@@ -24,7 +24,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    machinery_model: None | str = field(
+    machinery_model: str | None = field(
         default=None,
         metadata={
             "name": "MachineryModel",
@@ -32,7 +32,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    machinery_serial_number: None | str = field(
+    machinery_serial_number: str | None = field(
         default=None,
         metadata={
             "name": "MachinerySerialNumber",
@@ -40,7 +40,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    insured_values_machinery: None | AmountType = field(
+    insured_values_machinery: AmountType | None = field(
         default=None,
         metadata={
             "name": "InsuredValuesMachinery",
@@ -48,7 +48,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    rate_mbmachinery: None | NumericType = field(
+    rate_mbmachinery: NumericType | None = field(
         default=None,
         metadata={
             "name": "RateMBMachinery",
@@ -56,7 +56,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    mflmachinery: None | AmountType = field(
+    mflmachinery: AmountType | None = field(
         default=None,
         metadata={
             "name": "MFLMachinery",
@@ -64,7 +64,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    rate_all_risks_machinery: None | NumericType = field(
+    rate_all_risks_machinery: NumericType | None = field(
         default=None,
         metadata={
             "name": "RateAllRisksMachinery",
@@ -72,7 +72,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    rate_mbbi: None | NumericType = field(
+    rate_mbbi: NumericType | None = field(
         default=None,
         metadata={
             "name": "RateMBBI",
@@ -80,7 +80,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    rate_all_risks_bi: None | NumericType = field(
+    rate_all_risks_bi: NumericType | None = field(
         default=None,
         metadata={
             "name": "RateAllRisksBI",
@@ -88,7 +88,7 @@ class EngineeringMbType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    mflother: None | NumericType = field(
+    mflother: NumericType | None = field(
         default=None,
         metadata={
             "name": "MFLOther",

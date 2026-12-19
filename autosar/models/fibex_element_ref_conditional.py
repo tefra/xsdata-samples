@@ -32,7 +32,7 @@ class FibexElementRefConditional:
     class Meta:
         name = "FIBEX-ELEMENT-REF-CONDITIONAL"
 
-    fibex_element_ref: None | FibexElementRefConditional.FibexElementRef = (
+    fibex_element_ref: FibexElementRefConditional.FibexElementRef | None = (
         field(
             default=None,
             metadata={
@@ -42,7 +42,7 @@ class FibexElementRefConditional:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -50,14 +50,14 @@ class FibexElementRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

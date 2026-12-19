@@ -24,7 +24,7 @@ class AccountCriteria1(TypeAccountTypeProfileSearchCriteria1):
         name = "AccountCriteria"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",

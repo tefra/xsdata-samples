@@ -31,7 +31,7 @@ class ExchangePenaltyInfo:
             "max_occurs": 999,
         },
     )
-    ptc: None | str = field(
+    ptc: str | None = field(
         default=None,
         metadata={
             "name": "PTC",
@@ -40,14 +40,14 @@ class ExchangePenaltyInfo:
             "max_length": 5,
         },
     )
-    minimum_change_fee: None | str = field(
+    minimum_change_fee: str | None = field(
         default=None,
         metadata={
             "name": "MinimumChangeFee",
             "type": "Attribute",
         },
     )
-    maximum_change_fee: None | str = field(
+    maximum_change_fee: str | None = field(
         default=None,
         metadata={
             "name": "MaximumChangeFee",

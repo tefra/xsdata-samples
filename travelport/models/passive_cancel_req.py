@@ -44,7 +44,7 @@ class PassiveCancelReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    file_finishing_info: None | FileFinishingInfo1 = field(
+    file_finishing_info: FileFinishingInfo1 | None = field(
         default=None,
         metadata={
             "name": "FileFinishingInfo",

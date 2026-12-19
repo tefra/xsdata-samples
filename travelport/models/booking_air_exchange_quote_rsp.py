@@ -52,7 +52,7 @@ class BookingAirExchangeQuoteRsp(BookingBaseRsp):
             "max_occurs": 99,
         },
     )
-    air_exchange_bundle_total: None | AirExchangeBundleTotal = field(
+    air_exchange_bundle_total: AirExchangeBundleTotal | None = field(
         default=None,
         metadata={
             "name": "AirExchangeBundleTotal",

@@ -60,7 +60,7 @@ class ProfileChildSummary1:
             "max_length": 128,
         }
     )
-    provisioning_code: None | str = field(
+    provisioning_code: str | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
@@ -89,7 +89,7 @@ class ProfileChildSummary1:
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

@@ -39,7 +39,7 @@ class PublicHoliday:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    country_subdivision: None | str = field(
+    country_subdivision: str | None = field(
         default=None,
         metadata={
             "name": "countrySubdivision",
@@ -48,7 +48,7 @@ class PublicHoliday:
             "max_length": 1024,
         },
     )
-    region: None | MultilingualString = field(
+    region: MultilingualString | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -62,7 +62,7 @@ class PublicHoliday:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    public_holiday_name: None | MultilingualString = field(
+    public_holiday_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "publicHolidayName",
@@ -70,7 +70,7 @@ class PublicHoliday:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    public_holiday_extension: None | ExtensionType = field(
+    public_holiday_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "publicHolidayExtension",

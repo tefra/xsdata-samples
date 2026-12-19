@@ -43,7 +43,7 @@ class ModeRequestTypeMap:
         name = "MODE-REQUEST-TYPE-MAP"
 
     implementation_data_type_ref: (
-        None | ModeRequestTypeMap.ImplementationDataTypeRef
+        ModeRequestTypeMap.ImplementationDataTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -52,7 +52,7 @@ class ModeRequestTypeMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_group_ref: None | ModeRequestTypeMap.ModeGroupRef = field(
+    mode_group_ref: ModeRequestTypeMap.ModeGroupRef | None = field(
         default=None,
         metadata={
             "name": "MODE-GROUP-REF",
@@ -60,14 +60,14 @@ class ModeRequestTypeMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

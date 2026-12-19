@@ -29,28 +29,28 @@ class AgentCriteria1(TypeProfileSearchCriteria1):
         name = "AgentCriteria"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    username: None | str = field(
+    username: str | None = field(
         default=None,
         metadata={
             "name": "Username",
             "type": "Attribute",
         },
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
             "type": "Attribute",
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
             "type": "Attribute",
         },
     )
-    alternate_agent_id: None | str = field(
+    alternate_agent_id: str | None = field(
         default=None,
         metadata={
             "name": "AlternateAgentID",

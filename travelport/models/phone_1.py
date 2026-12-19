@@ -33,7 +33,7 @@ class Phone1(TypeTaggablePhone1):
             "type": "Attribute",
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

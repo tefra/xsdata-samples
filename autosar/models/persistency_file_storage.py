@@ -115,7 +115,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PersistencyFileStorage.ShortNameFragments = (
+    short_name_fragments: PersistencyFileStorage.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -125,7 +125,7 @@ class PersistencyFileStorage:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -133,7 +133,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -141,7 +141,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -149,7 +149,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -157,7 +157,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -165,7 +165,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PersistencyFileStorage.Annotations = field(
+    annotations: PersistencyFileStorage.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -173,7 +173,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -181,7 +181,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_allowed_size: None | PositiveUnlimitedInteger = field(
+    maximum_allowed_size: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-ALLOWED-SIZE",
@@ -189,7 +189,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_sustained_size: None | PositiveInteger = field(
+    minimum_sustained_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-SUSTAINED-SIZE",
@@ -197,7 +197,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    redundancy_handlings: None | PersistencyFileStorage.RedundancyHandlings = (
+    redundancy_handlings: PersistencyFileStorage.RedundancyHandlings | None = (
         field(
             default=None,
             metadata={
@@ -207,7 +207,7 @@ class PersistencyFileStorage:
             },
         )
     )
-    update_strategy: None | PersistencyCollectionLevelUpdateStrategyEnum = (
+    update_strategy: PersistencyCollectionLevelUpdateStrategyEnum | None = (
         field(
             default=None,
             metadata={
@@ -217,7 +217,7 @@ class PersistencyFileStorage:
             },
         )
     )
-    files: None | PersistencyFileStorage.Files = field(
+    files: PersistencyFileStorage.Files | None = field(
         default=None,
         metadata={
             "name": "FILES",
@@ -225,7 +225,7 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uri: None | UriString = field(
+    uri: UriString | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -233,14 +233,14 @@ class PersistencyFileStorage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -248,7 +248,7 @@ class PersistencyFileStorage:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

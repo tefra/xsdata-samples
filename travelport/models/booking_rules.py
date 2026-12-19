@@ -65,7 +65,7 @@ class BookingRules:
             "max_occurs": 999,
         },
     )
-    gender_dob_required: None | bool = field(
+    gender_dob_required: bool | None = field(
         default=None,
         metadata={
             "name": "GenderDobRequired",
@@ -75,7 +75,7 @@ class BookingRules:
 
     @dataclass(kw_only=True)
     class RuleInfo:
-        charges_rules: None | ChargesRules = field(
+        charges_rules: ChargesRules | None = field(
             default=None,
             metadata={
                 "name": "ChargesRules",

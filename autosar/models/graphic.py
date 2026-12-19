@@ -93,7 +93,7 @@ class Graphic:
     class Meta:
         name = "GRAPHIC"
 
-    short_label: None | NmtokenString = field(
+    short_label: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -101,7 +101,7 @@ class Graphic:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | NmtokenString = field(
+    category: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -109,7 +109,7 @@ class Graphic:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    revision_labels: None | Graphic.RevisionLabels = field(
+    revision_labels: Graphic.RevisionLabels | None = field(
         default=None,
         metadata={
             "name": "REVISION-LABELS",
@@ -117,7 +117,7 @@ class Graphic:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    domain: None | NmtokenString = field(
+    domain: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "DOMAIN",
@@ -125,14 +125,14 @@ class Graphic:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -140,105 +140,105 @@ class Graphic:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    edit_height: None | str = field(
+    edit_height: str | None = field(
         default=None,
         metadata={
             "name": "EDIT-HEIGHT",
             "type": "Attribute",
         },
     )
-    edit_width: None | str = field(
+    edit_width: str | None = field(
         default=None,
         metadata={
             "name": "EDIT-WIDTH",
             "type": "Attribute",
         },
     )
-    editfit: None | GraphicFitEnumSimple = field(
+    editfit: GraphicFitEnumSimple | None = field(
         default=None,
         metadata={
             "name": "EDITFIT",
             "type": "Attribute",
         },
     )
-    editscale: None | str = field(
+    editscale: str | None = field(
         default=None,
         metadata={
             "name": "EDITSCALE",
             "type": "Attribute",
         },
     )
-    filename: None | str = field(
+    filename: str | None = field(
         default=None,
         metadata={
             "name": "FILENAME",
             "type": "Attribute",
         },
     )
-    fit: None | GraphicFitEnumSimple = field(
+    fit: GraphicFitEnumSimple | None = field(
         default=None,
         metadata={
             "name": "FIT",
             "type": "Attribute",
         },
     )
-    generator: None | str = field(
+    generator: str | None = field(
         default=None,
         metadata={
             "name": "GENERATOR",
             "type": "Attribute",
         },
     )
-    height: None | str = field(
+    height: str | None = field(
         default=None,
         metadata={
             "name": "HEIGHT",
             "type": "Attribute",
         },
     )
-    html_fit: None | GraphicFitEnumSimple = field(
+    html_fit: GraphicFitEnumSimple | None = field(
         default=None,
         metadata={
             "name": "HTML-FIT",
             "type": "Attribute",
         },
     )
-    html_height: None | str = field(
+    html_height: str | None = field(
         default=None,
         metadata={
             "name": "HTML-HEIGHT",
             "type": "Attribute",
         },
     )
-    html_scale: None | str = field(
+    html_scale: str | None = field(
         default=None,
         metadata={
             "name": "HTML-SCALE",
             "type": "Attribute",
         },
     )
-    html_width: None | str = field(
+    html_width: str | None = field(
         default=None,
         metadata={
             "name": "HTML-WIDTH",
             "type": "Attribute",
         },
     )
-    notation: None | GraphicNotationEnumSimple = field(
+    notation: GraphicNotationEnumSimple | None = field(
         default=None,
         metadata={
             "name": "NOTATION",
             "type": "Attribute",
         },
     )
-    scale: None | str = field(
+    scale: str | None = field(
         default=None,
         metadata={
             "name": "SCALE",
             "type": "Attribute",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "name": "WIDTH",

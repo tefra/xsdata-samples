@@ -53,7 +53,7 @@ class SomeipRequiredEventGroup:
         }
     )
     short_name_fragments: (
-        None | SomeipRequiredEventGroup.ShortNameFragments
+        SomeipRequiredEventGroup.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class SomeipRequiredEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_group_ref: None | SomeipRequiredEventGroup.EventGroupRef = field(
+    event_group_ref: SomeipRequiredEventGroup.EventGroupRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-GROUP-REF",
@@ -71,7 +71,7 @@ class SomeipRequiredEventGroup:
         },
     )
     sd_client_event_group_timing_config_ref: (
-        None | SomeipRequiredEventGroup.SdClientEventGroupTimingConfigRef
+        SomeipRequiredEventGroup.SdClientEventGroupTimingConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -80,14 +80,14 @@ class SomeipRequiredEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

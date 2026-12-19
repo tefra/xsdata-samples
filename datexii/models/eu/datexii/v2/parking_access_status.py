@@ -31,7 +31,7 @@ class ParkingAccessStatus:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    access_opening_status: None | OpeningStatusEnum = field(
+    access_opening_status: OpeningStatusEnum | None = field(
         default=None,
         metadata={
             "name": "accessOpeningStatus",
@@ -47,7 +47,7 @@ class ParkingAccessStatus:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    parking_access_status_extension: None | ExtensionType = field(
+    parking_access_status_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingAccessStatusExtension",

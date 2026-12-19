@@ -37,21 +37,21 @@ class TypeCreditCardType7(TypePaymentCard7):
     class Meta:
         name = "typeCreditCardType"
 
-    extended_payment: None | str = field(
+    extended_payment: str | None = field(
         default=None,
         metadata={
             "name": "ExtendedPayment",
             "type": "Attribute",
         },
     )
-    customer_reference: None | str = field(
+    customer_reference: str | None = field(
         default=None,
         metadata={
             "name": "CustomerReference",
             "type": "Attribute",
         },
     )
-    acceptance_override: None | bool = field(
+    acceptance_override: bool | None = field(
         default=None,
         metadata={
             "name": "AcceptanceOverride",
@@ -65,14 +65,14 @@ class TypeCreditCardType7(TypePaymentCard7):
             "type": "Attribute",
         },
     )
-    bank_name: None | str = field(
+    bank_name: str | None = field(
         default=None,
         metadata={
             "name": "BankName",
             "type": "Attribute",
         },
     )
-    bank_country_code: None | str = field(
+    bank_country_code: str | None = field(
         default=None,
         metadata={
             "name": "BankCountryCode",
@@ -80,7 +80,7 @@ class TypeCreditCardType7(TypePaymentCard7):
             "length": 2,
         },
     )
-    bank_state_code: None | str = field(
+    bank_state_code: str | None = field(
         default=None,
         metadata={
             "name": "BankStateCode",

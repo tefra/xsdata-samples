@@ -21,7 +21,7 @@ class ControllableElementInSequenceVersionedChildStructure(
     class Meta:
         name = "ControllableElementInSequence_VersionedChildStructure"
 
-    controllable_element_ref: None | ControllableElementRef = field(
+    controllable_element_ref: ControllableElementRef | None = field(
         default=None,
         metadata={
             "name": "ControllableElementRef",
@@ -29,7 +29,7 @@ class ControllableElementInSequenceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_structure_element_ref: None | FareStructureElementRef = field(
+    fare_structure_element_ref: FareStructureElementRef | None = field(
         default=None,
         metadata={
             "name": "FareStructureElementRef",
@@ -38,7 +38,7 @@ class ControllableElementInSequenceVersionedChildStructure(
         },
     )
     access_right_parameter_assignments: (
-        None | AccessRightParameterAssignmentsRelStructure
+        AccessRightParameterAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={

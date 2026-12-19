@@ -16,7 +16,7 @@ class RoundingVersionedStructure(DataManagedObjectStructure):
     class Meta:
         name = "Rounding_VersionedStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -24,7 +24,7 @@ class RoundingVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rounding_method: None | RoundingMethodEnumeration = field(
+    rounding_method: RoundingMethodEnumeration | None = field(
         default=None,
         metadata={
             "name": "RoundingMethod",
@@ -32,7 +32,7 @@ class RoundingVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rounding_modulus: None | Decimal = field(
+    rounding_modulus: Decimal | None = field(
         default=None,
         metadata={
             "name": "RoundingModulus",
@@ -40,7 +40,7 @@ class RoundingVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rounding_steps: None | RoundingStepsRelStructure = field(
+    rounding_steps: RoundingStepsRelStructure | None = field(
         default=None,
         metadata={
             "name": "roundingSteps",

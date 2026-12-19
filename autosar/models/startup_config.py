@@ -114,7 +114,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | StartupConfig.ShortNameFragments = field(
+    short_name_fragments: StartupConfig.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -122,7 +122,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -130,7 +130,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -138,7 +138,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -146,7 +146,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -154,7 +154,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -162,7 +162,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | StartupConfig.Annotations = field(
+    annotations: StartupConfig.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -170,7 +170,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    environment_variables: None | StartupConfig.EnvironmentVariables = field(
+    environment_variables: StartupConfig.EnvironmentVariables | None = field(
         default=None,
         metadata={
             "name": "ENVIRONMENT-VARIABLES",
@@ -178,7 +178,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    execution_error_ref: None | StartupConfig.ExecutionErrorRef = field(
+    execution_error_ref: StartupConfig.ExecutionErrorRef | None = field(
         default=None,
         metadata={
             "name": "EXECUTION-ERROR-REF",
@@ -186,7 +186,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_arguments: None | StartupConfig.ProcessArguments = field(
+    process_arguments: StartupConfig.ProcessArguments | None = field(
         default=None,
         metadata={
             "name": "PROCESS-ARGUMENTS",
@@ -194,7 +194,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    scheduling_policy: None | String = field(
+    scheduling_policy: String | None = field(
         default=None,
         metadata={
             "name": "SCHEDULING-POLICY",
@@ -202,7 +202,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    scheduling_priority: None | Integer = field(
+    scheduling_priority: Integer | None = field(
         default=None,
         metadata={
             "name": "SCHEDULING-PRIORITY",
@@ -210,7 +210,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    termination_behavior: None | TerminationBehaviorEnum = field(
+    termination_behavior: TerminationBehaviorEnum | None = field(
         default=None,
         metadata={
             "name": "TERMINATION-BEHAVIOR",
@@ -218,7 +218,7 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout: None | EnterExitTimeout = field(
+    timeout: EnterExitTimeout | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT",
@@ -226,14 +226,14 @@ class StartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -241,7 +241,7 @@ class StartupConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

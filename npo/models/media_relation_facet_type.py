@@ -13,7 +13,7 @@ class MediaRelationFacetType(ExtendedMediaFacetType):
     class Meta:
         name = "mediaRelationFacetType"
 
-    sub_search: None | MediaRelationSearchType = field(
+    sub_search: MediaRelationSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",
@@ -21,7 +21,7 @@ class MediaRelationFacetType(ExtendedMediaFacetType):
             "namespace": "urn:vpro:api:2013",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

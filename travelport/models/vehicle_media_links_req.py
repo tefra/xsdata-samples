@@ -19,7 +19,7 @@ class VehicleMediaLinksReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    vehicle_search_id: None | VehicleSearchId = field(
+    vehicle_search_id: VehicleSearchId | None = field(
         default=None,
         metadata={
             "name": "VehicleSearchId",

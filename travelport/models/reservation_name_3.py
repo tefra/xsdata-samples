@@ -25,14 +25,14 @@ class ReservationName3:
         name = "ReservationName"
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
-    booking_traveler_ref: None | BookingTravelerRef3 = field(
+    booking_traveler_ref: BookingTravelerRef3 | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
             "type": "Element",
         },
     )
-    name_override: None | NameOverride3 = field(
+    name_override: NameOverride3 | None = field(
         default=None,
         metadata={
             "name": "NameOverride",

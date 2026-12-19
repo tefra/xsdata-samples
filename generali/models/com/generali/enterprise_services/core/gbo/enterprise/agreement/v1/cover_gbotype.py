@@ -97,7 +97,7 @@ class CoverGbotype(AgreementType):
     class Meta:
         name = "CoverGBOType"
 
-    declaration_number: None | Idtype = field(
+    declaration_number: Idtype | None = field(
         default=None,
         metadata={
             "name": "DeclarationNumber",
@@ -127,7 +127,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    layer: None | NumberType = field(
+    layer: NumberType | None = field(
         default=None,
         metadata={
             "name": "Layer",
@@ -135,7 +135,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    share: None | PercentType = field(
+    share: PercentType | None = field(
         default=None,
         metadata={
             "name": "Share",
@@ -150,7 +150,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    country_of_business: None | str = field(
+    country_of_business: str | None = field(
         default=None,
         metadata={
             "name": "CountryOfBusiness",
@@ -159,7 +159,7 @@ class CoverGbotype(AgreementType):
             "pattern": r"[A-Z][A-Z]",
         },
     )
-    cedants: None | CoverGbotypeCedants = field(
+    cedants: CoverGbotypeCedants | None = field(
         default=None,
         metadata={
             "name": "Cedants",
@@ -167,7 +167,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    front: None | FrontingInvolvementType = field(
+    front: FrontingInvolvementType | None = field(
         default=None,
         metadata={
             "name": "Front",
@@ -175,7 +175,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    reinsurers: None | CoverGbotypeReinsurers = field(
+    reinsurers: CoverGbotypeReinsurers | None = field(
         default=None,
         metadata={
             "name": "Reinsurers",
@@ -183,7 +183,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    insurance_flows: None | CoverGbotypeInsuranceFlows = field(
+    insurance_flows: CoverGbotypeInsuranceFlows | None = field(
         default=None,
         metadata={
             "name": "InsuranceFlows",
@@ -191,7 +191,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    risks: None | CoverGbotypeRisks = field(
+    risks: CoverGbotypeRisks | None = field(
         default=None,
         metadata={
             "name": "Risks",
@@ -199,7 +199,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    vessels: None | CoverGbotypeVessels = field(
+    vessels: CoverGbotypeVessels | None = field(
         default=None,
         metadata={
             "name": "Vessels",
@@ -221,7 +221,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    policy_holder_involvement: None | PolicyholderInvolvement = field(
+    policy_holder_involvement: PolicyholderInvolvement | None = field(
         default=None,
         metadata={
             "name": "PolicyHolderInvolvement",
@@ -229,7 +229,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductibles: None | DeductiblesType = field(
+    deductibles: DeductiblesType | None = field(
         default=None,
         metadata={
             "name": "Deductibles",
@@ -251,7 +251,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    extensions: None | ExtensionsType = field(
+    extensions: ExtensionsType | None = field(
         default=None,
         metadata={
             "name": "Extensions",
@@ -259,7 +259,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    limits: None | LimitsType = field(
+    limits: LimitsType | None = field(
         default=None,
         metadata={
             "name": "Limits",
@@ -267,7 +267,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    exposures: None | ExposuresType = field(
+    exposures: ExposuresType | None = field(
         default=None,
         metadata={
             "name": "Exposures",
@@ -282,7 +282,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    total_premium: None | TotalPremiumType = field(
+    total_premium: TotalPremiumType | None = field(
         default=None,
         metadata={
             "name": "TotalPremium",
@@ -290,7 +290,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    clauses: None | ClausesType = field(
+    clauses: ClausesType | None = field(
         default=None,
         metadata={
             "name": "Clauses",
@@ -298,7 +298,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    exchange_rate: None | NumericType = field(
+    exchange_rate: NumericType | None = field(
         default=None,
         metadata={
             "name": "ExchangeRate",
@@ -307,7 +307,7 @@ class CoverGbotype(AgreementType):
             "empty_value": "1.00",
         },
     )
-    is_centralised_premium_payment: None | bool = field(
+    is_centralised_premium_payment: bool | None = field(
         default=None,
         metadata={
             "name": "IsCentralisedPremiumPayment",
@@ -315,7 +315,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    instruct_date: None | DateTimeType = field(
+    instruct_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "InstructDate",
@@ -323,7 +323,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    date_sent_to_broker: None | DateTimeType = field(
+    date_sent_to_broker: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "DateSentToBroker",
@@ -331,7 +331,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    date_policy_issued: None | DateTimeType = field(
+    date_policy_issued: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "DatePolicyIssued",
@@ -339,7 +339,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    payment_date: None | DateTimeType = field(
+    payment_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "PaymentDate",
@@ -347,7 +347,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    documents: None | CoverGbotypeDocuments = field(
+    documents: CoverGbotypeDocuments | None = field(
         default=None,
         metadata={
             "name": "Documents",
@@ -363,7 +363,7 @@ class CoverGbotype(AgreementType):
             "pattern": r"[A-Z][A-Z]",
         }
     )
-    claims: None | CoverGbotypeClaims = field(
+    claims: CoverGbotypeClaims | None = field(
         default=None,
         metadata={
             "name": "Claims",
@@ -371,7 +371,7 @@ class CoverGbotype(AgreementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    engineering: None | EngineeringType = field(
+    engineering: EngineeringType | None = field(
         default=None,
         metadata={
             "name": "Engineering",

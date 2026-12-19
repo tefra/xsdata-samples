@@ -32,28 +32,28 @@ class Charges:
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    air_charge: None | str = field(
+    air_charge: str | None = field(
         default=None,
         metadata={
             "name": "AirCharge",
             "type": "Attribute",
         },
     )
-    optional_charge: None | str = field(
+    optional_charge: str | None = field(
         default=None,
         metadata={
             "name": "OptionalCharge",
             "type": "Attribute",
         },
     )
-    waiver_charge: None | str = field(
+    waiver_charge: str | None = field(
         default=None,
         metadata={
             "name": "WaiverCharge",
             "type": "Attribute",
         },
     )
-    waiver_charge_type: None | str = field(
+    waiver_charge_type: str | None = field(
         default=None,
         metadata={
             "name": "WaiverChargeType",
@@ -61,14 +61,14 @@ class Charges:
             "length": 1,
         },
     )
-    port_charge: None | str = field(
+    port_charge: str | None = field(
         default=None,
         metadata={
             "name": "PortCharge",
             "type": "Attribute",
         },
     )
-    port_charge_description: None | str = field(
+    port_charge_description: str | None = field(
         default=None,
         metadata={
             "name": "PortChargeDescription",
@@ -77,7 +77,7 @@ class Charges:
             "max_length": 13,
         },
     )
-    penalty_charge: None | str = field(
+    penalty_charge: str | None = field(
         default=None,
         metadata={
             "name": "PenaltyCharge",

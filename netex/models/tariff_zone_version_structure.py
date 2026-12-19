@@ -14,7 +14,7 @@ class TariffZoneVersionStructure(ZoneVersionStructure):
     class Meta:
         name = "TariffZone_VersionStructure"
 
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",
@@ -22,7 +22,7 @@ class TariffZoneVersionStructure(ZoneVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    printed_presentation: None | PrintPresentationStructure = field(
+    printed_presentation: PrintPresentationStructure | None = field(
         default=None,
         metadata={
             "name": "PrintedPresentation",

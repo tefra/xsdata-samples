@@ -25,7 +25,7 @@ class D2LogicalModel1:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    payload_publication: None | PayloadPublication = field(
+    payload_publication: PayloadPublication | None = field(
         default=None,
         metadata={
             "name": "payloadPublication",
@@ -33,7 +33,7 @@ class D2LogicalModel1:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    d2_logical_model_extension: None | ExtensionType = field(
+    d2_logical_model_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "d2LogicalModelExtension",

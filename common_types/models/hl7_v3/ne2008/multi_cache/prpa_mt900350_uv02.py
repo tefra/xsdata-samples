@@ -36,7 +36,7 @@ class PrpaMt900350Uv02Admitter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -58,7 +58,7 @@ class PrpaMt900350Uv02Admitter:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -66,7 +66,7 @@ class PrpaMt900350Uv02Admitter:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -97,7 +97,7 @@ class PrpaMt900350Uv02Attender:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -113,7 +113,7 @@ class PrpaMt900350Uv02Attender:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    sequence_number: None | Int = field(
+    sequence_number: Int | None = field(
         default=None,
         metadata={
             "name": "sequenceNumber",
@@ -127,7 +127,7 @@ class PrpaMt900350Uv02Attender:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -135,7 +135,7 @@ class PrpaMt900350Uv02Attender:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -143,7 +143,7 @@ class PrpaMt900350Uv02Attender:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -174,7 +174,7 @@ class PrpaMt900350Uv02ResponsibleParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -196,7 +196,7 @@ class PrpaMt900350Uv02ResponsibleParty:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -204,7 +204,7 @@ class PrpaMt900350Uv02ResponsibleParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_organization: None | CoctMt090200Uv01AssignedOrganization = field(
+    assigned_organization: CoctMt090200Uv01AssignedOrganization | None = field(
         metadata={
             "name": "assignedOrganization",
             "type": "Element",
@@ -212,7 +212,7 @@ class PrpaMt900350Uv02ResponsibleParty:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -243,7 +243,7 @@ class PrpaMt900350Uv02Subject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -265,7 +265,7 @@ class PrpaMt900350Uv02Subject:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -293,7 +293,7 @@ class PrpaMt900350Uv02EncounterEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -343,7 +343,7 @@ class PrpaMt900350Uv02EncounterEvent:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    responsible_party: list[None | PrpaMt900350Uv02ResponsibleParty] = field(
+    responsible_party: list[PrpaMt900350Uv02ResponsibleParty | None] = field(
         default_factory=list,
         metadata={
             "name": "responsibleParty",
@@ -352,14 +352,14 @@ class PrpaMt900350Uv02EncounterEvent:
             "nillable": True,
         },
     )
-    admitter: None | PrpaMt900350Uv02Admitter = field(
+    admitter: PrpaMt900350Uv02Admitter | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "nillable": True,
         }
     )
-    attender: list[None | PrpaMt900350Uv02Attender] = field(
+    attender: list[PrpaMt900350Uv02Attender | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -367,7 +367,7 @@ class PrpaMt900350Uv02EncounterEvent:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

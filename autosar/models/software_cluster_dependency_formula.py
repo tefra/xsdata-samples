@@ -40,7 +40,7 @@ class SoftwareClusterDependencyFormula:
     class Meta:
         name = "SOFTWARE-CLUSTER-DEPENDENCY-FORMULA"
 
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -48,7 +48,7 @@ class SoftwareClusterDependencyFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    operator: None | SoftwareClusterDependencyLogicalOperatorEnum = field(
+    operator: SoftwareClusterDependencyLogicalOperatorEnum | None = field(
         default=None,
         metadata={
             "name": "OPERATOR",
@@ -56,7 +56,7 @@ class SoftwareClusterDependencyFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    parts: None | SoftwareClusterDependencyFormula.Parts = field(
+    parts: SoftwareClusterDependencyFormula.Parts | None = field(
         default=None,
         metadata={
             "name": "PARTS",
@@ -64,14 +64,14 @@ class SoftwareClusterDependencyFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

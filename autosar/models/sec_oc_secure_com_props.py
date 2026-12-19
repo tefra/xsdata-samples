@@ -101,7 +101,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SecOcSecureComProps.ShortNameFragments = (
+    short_name_fragments: SecOcSecureComProps.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -111,7 +111,7 @@ class SecOcSecureComProps:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -119,7 +119,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -127,7 +127,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -135,7 +135,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -143,7 +143,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -151,7 +151,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SecOcSecureComProps.Annotations = field(
+    annotations: SecOcSecureComProps.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -159,7 +159,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auth_algorithm: None | String = field(
+    auth_algorithm: String | None = field(
         default=None,
         metadata={
             "name": "AUTH-ALGORITHM",
@@ -167,7 +167,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auth_info_tx_length: None | PositiveInteger = field(
+    auth_info_tx_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "AUTH-INFO-TX-LENGTH",
@@ -175,7 +175,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freshness_value_length: None | PositiveInteger = field(
+    freshness_value_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FRESHNESS-VALUE-LENGTH",
@@ -183,7 +183,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freshness_value_tx_length: None | PositiveInteger = field(
+    freshness_value_tx_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FRESHNESS-VALUE-TX-LENGTH",
@@ -191,7 +191,7 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    job_requirements: None | SecOcSecureComProps.JobRequirements = field(
+    job_requirements: SecOcSecureComProps.JobRequirements | None = field(
         default=None,
         metadata={
             "name": "JOB-REQUIREMENTS",
@@ -199,14 +199,14 @@ class SecOcSecureComProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -214,7 +214,7 @@ class SecOcSecureComProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

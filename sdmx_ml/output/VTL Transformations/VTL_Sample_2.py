@@ -227,8 +227,8 @@ obj = Structure(
                                 text_format_or_enumeration_or_enumeration_format=[
                                     TextFormatType(
                                         text_type=DataType.NUMERIC,
-                                        min_value=Decimal('0'),
-                                        max_value=Decimal('100')
+                                        min_value=Decimal(0),
+                                        max_value=Decimal(100)
                                     ),
                                 ]
                             )
@@ -244,8 +244,8 @@ obj = Structure(
                                 text_format_or_enumeration_or_enumeration_format=[
                                     TextFormatType(
                                         text_type=DataType.NUMERIC,
-                                        min_value=Decimal('0'),
-                                        max_value=Decimal('100')
+                                        min_value=Decimal(0),
+                                        max_value=Decimal(100)
                                     ),
                                 ]
                             )

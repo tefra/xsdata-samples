@@ -80,7 +80,7 @@ class RailReservation(BaseReservation1):
             "max_occurs": 999,
         },
     )
-    rail_fare_note_list: None | RailFareNoteList = field(
+    rail_fare_note_list: RailFareNoteList | None = field(
         default=None,
         metadata={
             "name": "RailFareNoteList",

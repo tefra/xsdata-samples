@@ -102,7 +102,7 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | IdsmModuleInstantiation.ShortNameFragments = (
+    short_name_fragments: IdsmModuleInstantiation.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -112,7 +112,7 @@ class IdsmModuleInstantiation:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | IdsmModuleInstantiation.Annotations = field(
+    annotations: IdsmModuleInstantiation.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class IdsmModuleInstantiation:
         },
     )
     network_interface_ref: (
-        None | IdsmModuleInstantiation.NetworkInterfaceRef
+        IdsmModuleInstantiation.NetworkInterfaceRef | None
     ) = field(
         default=None,
         metadata={
@@ -170,7 +170,7 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_bases: None | IdsmModuleInstantiation.TimeBases = field(
+    time_bases: IdsmModuleInstantiation.TimeBases | None = field(
         default=None,
         metadata={
             "name": "TIME-BASES",
@@ -179,7 +179,7 @@ class IdsmModuleInstantiation:
         },
     )
     reportable_security_event_refs: (
-        None | IdsmModuleInstantiation.ReportableSecurityEventRefs
+        IdsmModuleInstantiation.ReportableSecurityEventRefs | None
     ) = field(
         default=None,
         metadata={
@@ -188,14 +188,14 @@ class IdsmModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -203,7 +203,7 @@ class IdsmModuleInstantiation:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

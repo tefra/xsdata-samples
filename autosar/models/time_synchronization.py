@@ -32,7 +32,7 @@ class TimeSynchronization:
     class Meta:
         name = "TIME-SYNCHRONIZATION"
 
-    time_sync_client: None | TimeSyncClientConfiguration = field(
+    time_sync_client: TimeSyncClientConfiguration | None = field(
         default=None,
         metadata={
             "name": "TIME-SYNC-CLIENT",
@@ -40,7 +40,7 @@ class TimeSynchronization:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_sync_server: None | TimeSyncServerConfiguration = field(
+    time_sync_server: TimeSyncServerConfiguration | None = field(
         default=None,
         metadata={
             "name": "TIME-SYNC-SERVER",
@@ -48,14 +48,14 @@ class TimeSynchronization:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -38,7 +38,7 @@ class TypeElectronicAddressHistory1(TypeKeyTaggedElement1):
     class Meta:
         name = "typeElectronicAddressHistory"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -47,7 +47,7 @@ class TypeElectronicAddressHistory1(TypeKeyTaggedElement1):
             "max_length": 1000,
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -63,21 +63,21 @@ class TypeElectronicAddressHistory1(TypeKeyTaggedElement1):
             "type": "Attribute",
         },
     )
-    purpose: None | TypeContactPurpose1 = field(
+    purpose: TypeContactPurpose1 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    provisioned: None | bool = field(
+    provisioned: bool | None = field(
         default=None,
         metadata={
             "name": "Provisioned",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -86,7 +86,7 @@ class TypeElectronicAddressHistory1(TypeKeyTaggedElement1):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

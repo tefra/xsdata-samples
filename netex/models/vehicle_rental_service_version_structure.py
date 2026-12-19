@@ -27,7 +27,7 @@ class VehicleRentalServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    maximum_rental_period: None | XmlDuration = field(
+    maximum_rental_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumRentalPeriod",
@@ -35,7 +35,7 @@ class VehicleRentalServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_rental_period: None | XmlDuration = field(
+    minimum_rental_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumRentalPeriod",
@@ -43,7 +43,7 @@ class VehicleRentalServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rental_policy_url: None | str = field(
+    rental_policy_url: str | None = field(
         default=None,
         metadata={
             "name": "RentalPolicyUrl",
@@ -51,7 +51,7 @@ class VehicleRentalServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fleets: None | FleetRefsRelStructure = field(
+    fleets: FleetRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

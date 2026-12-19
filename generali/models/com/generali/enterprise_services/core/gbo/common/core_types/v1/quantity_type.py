@@ -58,28 +58,28 @@ class QuantityType:
     """
 
     value: Decimal = field()
-    unit_code: None | str = field(
+    unit_code: str | None = field(
         default=None,
         metadata={
             "name": "unitCode",
             "type": "Attribute",
         },
     )
-    unit_code_list_id: None | str = field(
+    unit_code_list_id: str | None = field(
         default=None,
         metadata={
             "name": "unitCodeListID",
             "type": "Attribute",
         },
     )
-    unit_code_list_agency_id: None | str = field(
+    unit_code_list_agency_id: str | None = field(
         default=None,
         metadata={
             "name": "unitCodeListAgencyID",
             "type": "Attribute",
         },
     )
-    unit_code_list_agency_name: None | str = field(
+    unit_code_list_agency_name: str | None = field(
         default=None,
         metadata={
             "name": "unitCodeListAgencyName",

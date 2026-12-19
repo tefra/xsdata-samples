@@ -75,7 +75,7 @@ class CoctMt260003UvAssignedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -97,7 +97,7 @@ class CoctMt260003UvAssignedEntity:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -125,7 +125,7 @@ class CoctMt260003UvDetectedMedicationIssueDefinition:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -148,7 +148,7 @@ class CoctMt260003UvDetectedMedicationIssueDefinition:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -188,7 +188,7 @@ class CoctMt260003UvManufacturedMaterialKind:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -204,14 +204,14 @@ class CoctMt260003UvManufacturedMaterialKind:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -245,7 +245,7 @@ class CoctMt260003UvPharmacy:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -267,7 +267,7 @@ class CoctMt260003UvPharmacy:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -315,7 +315,7 @@ class CoctMt260003UvSeverityObservation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -343,7 +343,7 @@ class CoctMt260003UvSeverityObservation:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -380,7 +380,7 @@ class CoctMt260003UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -396,7 +396,7 @@ class CoctMt260003UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_entity: None | CoctMt260003UvAssignedEntity = field(
+    assigned_entity: CoctMt260003UvAssignedEntity | None = field(
         metadata={
             "name": "assignedEntity",
             "type": "Element",
@@ -404,7 +404,7 @@ class CoctMt260003UvAuthor:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -435,7 +435,7 @@ class CoctMt260003UvDefinition:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -452,7 +452,7 @@ class CoctMt260003UvDefinition:
         },
     )
     detected_medication_issue_definition: (
-        None | CoctMt260003UvDetectedMedicationIssueDefinition
+        CoctMt260003UvDetectedMedicationIssueDefinition | None
     ) = field(
         metadata={
             "name": "detectedMedicationIssueDefinition",
@@ -461,7 +461,7 @@ class CoctMt260003UvDefinition:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -511,7 +511,7 @@ class CoctMt260003UvLocation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -527,14 +527,14 @@ class CoctMt260003UvLocation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    pharmacy: None | CoctMt260003UvPharmacy = field(
+    pharmacy: CoctMt260003UvPharmacy | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -562,7 +562,7 @@ class CoctMt260003UvManufacturedProduct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -579,7 +579,7 @@ class CoctMt260003UvManufacturedProduct:
         },
     )
     manufactured_material_kind: (
-        None | CoctMt260003UvManufacturedMaterialKind
+        CoctMt260003UvManufacturedMaterialKind | None
     ) = field(
         default=None,
         metadata={
@@ -589,7 +589,7 @@ class CoctMt260003UvManufacturedProduct:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -617,7 +617,7 @@ class CoctMt260003UvSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -633,7 +633,7 @@ class CoctMt260003UvSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    severity_observation: None | CoctMt260003UvSeverityObservation = field(
+    severity_observation: CoctMt260003UvSeverityObservation | None = field(
         metadata={
             "name": "severityObservation",
             "type": "Element",
@@ -641,7 +641,7 @@ class CoctMt260003UvSubject:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -693,7 +693,7 @@ class CoctMt260003UvConsumable:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -716,7 +716,7 @@ class CoctMt260003UvConsumable:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -747,7 +747,7 @@ class CoctMt260003UvManagement:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -769,7 +769,7 @@ class CoctMt260003UvManagement:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    author: None | CoctMt260003UvAuthor = field(
+    author: CoctMt260003UvAuthor | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -777,7 +777,7 @@ class CoctMt260003UvManagement:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -814,7 +814,7 @@ class CoctMt260003UvOtherSupply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -830,7 +830,7 @@ class CoctMt260003UvOtherSupply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | TsExplicit = field(
+    effective_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -838,14 +838,14 @@ class CoctMt260003UvOtherSupply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    quantity: None | PqExplicit = field(
+    quantity: PqExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    expected_use_time: None | IvlTsExplicit = field(
+    expected_use_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "expectedUseTime",
@@ -853,7 +853,7 @@ class CoctMt260003UvOtherSupply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    location: None | CoctMt260003UvLocation = field(
+    location: CoctMt260003UvLocation | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -861,7 +861,7 @@ class CoctMt260003UvOtherSupply:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -898,7 +898,7 @@ class CoctMt260003UvMitigates:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -914,14 +914,14 @@ class CoctMt260003UvMitigates:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    management: None | CoctMt260003UvManagement = field(
+    management: CoctMt260003UvManagement | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -949,7 +949,7 @@ class CoctMt260003UvOtherMedication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -971,7 +971,7 @@ class CoctMt260003UvOtherMedication:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1011,7 +1011,7 @@ class CoctMt260003UvSubject2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1027,7 +1027,7 @@ class CoctMt260003UvSubject2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    other_medication: None | CoctMt260003UvOtherMedication = field(
+    other_medication: CoctMt260003UvOtherMedication | None = field(
         default=None,
         metadata={
             "name": "otherMedication",
@@ -1036,7 +1036,7 @@ class CoctMt260003UvSubject2:
             "nillable": True,
         },
     )
-    other_supply: None | CoctMt260003UvOtherSupply = field(
+    other_supply: CoctMt260003UvOtherSupply | None = field(
         default=None,
         metadata={
             "name": "otherSupply",
@@ -1045,7 +1045,7 @@ class CoctMt260003UvSubject2:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1097,7 +1097,7 @@ class CoctMt260003UvDetectedMedicationIssue:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1119,14 +1119,14 @@ class CoctMt260003UvDetectedMedicationIssue:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    value: None | Ce = field(
+    value: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    definition: list[None | CoctMt260003UvDefinition] = field(
+    definition: list[CoctMt260003UvDefinition | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -1134,7 +1134,7 @@ class CoctMt260003UvDetectedMedicationIssue:
             "nillable": True,
         },
     )
-    subject: list[None | CoctMt260003UvSubject2] = field(
+    subject: list[CoctMt260003UvSubject2 | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -1142,7 +1142,7 @@ class CoctMt260003UvDetectedMedicationIssue:
             "nillable": True,
         },
     )
-    mitigated_by: list[None | CoctMt260003UvMitigates] = field(
+    mitigated_by: list[CoctMt260003UvMitigates | None] = field(
         default_factory=list,
         metadata={
             "name": "mitigatedBy",
@@ -1151,7 +1151,7 @@ class CoctMt260003UvDetectedMedicationIssue:
             "nillable": True,
         },
     )
-    subject_of: list[None | CoctMt260003UvSubject] = field(
+    subject_of: list[CoctMt260003UvSubject | None] = field(
         default_factory=list,
         metadata={
             "name": "subjectOf",
@@ -1160,7 +1160,7 @@ class CoctMt260003UvDetectedMedicationIssue:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

@@ -25,8 +25,7 @@ class FlexibleLinkPropertiesVersionedChildStructure(VersionedChildStructure):
         name = "FlexibleLinkProperties_VersionedChildStructure"
 
     link_ref_or_infrastructure_link_ref: (
-        None
-        | OnwardVehicleMeetingLinkRef
+        OnwardVehicleMeetingLinkRef
         | VehicleMeetingLinkRef
         | ServiceLinkRef
         | LineLinkRef
@@ -37,6 +36,7 @@ class FlexibleLinkPropertiesVersionedChildStructure(VersionedChildStructure):
         | ActivationLinkRef
         | PathLinkRef
         | RouteLinkRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -100,7 +100,7 @@ class FlexibleLinkPropertiesVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    may_be_skipped: None | bool = field(
+    may_be_skipped: bool | None = field(
         default=None,
         metadata={
             "name": "MayBeSkipped",
@@ -108,7 +108,7 @@ class FlexibleLinkPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    on_main_route: None | bool = field(
+    on_main_route: bool | None = field(
         default=None,
         metadata={
             "name": "OnMainRoute",
@@ -116,7 +116,7 @@ class FlexibleLinkPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    unscheduled_path: None | bool = field(
+    unscheduled_path: bool | None = field(
         default=None,
         metadata={
             "name": "UnscheduledPath",
@@ -124,7 +124,7 @@ class FlexibleLinkPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_link_type: None | FlexibleLinkTypeEnumeration = field(
+    flexible_link_type: FlexibleLinkTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "FlexibleLinkType",

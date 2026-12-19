@@ -12,14 +12,14 @@ class TermFacetResultItemType(FacetResultItem):
     class Meta:
         name = "termFacetResultItemType"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -35,8 +35,8 @@ class BswInternalTriggeringPointRefConditional:
         name = "BSW-INTERNAL-TRIGGERING-POINT-REF-CONDITIONAL"
 
     bsw_internal_triggering_point_ref: (
-        None
-        | BswInternalTriggeringPointRefConditional.BswInternalTriggeringPointRef
+        BswInternalTriggeringPointRefConditional.BswInternalTriggeringPointRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -45,7 +45,7 @@ class BswInternalTriggeringPointRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -53,14 +53,14 @@ class BswInternalTriggeringPointRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

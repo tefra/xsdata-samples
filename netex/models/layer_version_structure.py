@@ -16,7 +16,7 @@ class LayerVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "Layer_VersionStructure"
 
-    location_system: None | str = field(
+    location_system: str | None = field(
         default=None,
         metadata={
             "name": "LocationSystem",
@@ -24,7 +24,7 @@ class LayerVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    version_frames: None | VersionFrameRefsRelStructure = field(
+    version_frames: VersionFrameRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "versionFrames",
@@ -32,7 +32,7 @@ class LayerVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    members: None | ObjectRefsRelStructure = field(
+    members: ObjectRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

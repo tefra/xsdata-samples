@@ -27,28 +27,28 @@ class TravelerCriteria1:
         name = "TravelerCriteria"
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    name_criteria: None | NameCriteria = field(
+    name_criteria: NameCriteria | None = field(
         default=None,
         metadata={
             "name": "NameCriteria",
             "type": "Element",
         },
     )
-    applied_profile_criteria: None | AppliedProfileCriteria = field(
+    applied_profile_criteria: AppliedProfileCriteria | None = field(
         default=None,
         metadata={
             "name": "AppliedProfileCriteria",
             "type": "Element",
         },
     )
-    phone_number: None | str = field(
+    phone_number: str | None = field(
         default=None,
         metadata={
             "name": "PhoneNumber",
             "type": "Attribute",
         },
     )
-    viponly: None | bool = field(
+    viponly: bool | None = field(
         default=None,
         metadata={
             "name": "VIPOnly",

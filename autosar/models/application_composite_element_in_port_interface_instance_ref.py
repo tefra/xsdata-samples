@@ -39,8 +39,8 @@ class ApplicationCompositeElementInPortInterfaceInstanceRef:
         name = "APPLICATION-COMPOSITE-ELEMENT-IN-PORT-INTERFACE-INSTANCE-REF"
 
     root_data_prototype_ref: (
-        None
-        | ApplicationCompositeElementInPortInterfaceInstanceRef.RootDataPrototypeRef
+        ApplicationCompositeElementInPortInterfaceInstanceRef.RootDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -60,8 +60,8 @@ class ApplicationCompositeElementInPortInterfaceInstanceRef:
         },
     )
     target_data_prototype_ref: (
-        None
-        | ApplicationCompositeElementInPortInterfaceInstanceRef.TargetDataPrototypeRef
+        ApplicationCompositeElementInPortInterfaceInstanceRef.TargetDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -70,14 +70,14 @@ class ApplicationCompositeElementInPortInterfaceInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

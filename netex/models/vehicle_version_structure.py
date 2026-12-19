@@ -27,7 +27,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Vehicle_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -35,7 +35,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -43,7 +43,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -51,7 +51,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    registration_number: None | str = field(
+    registration_number: str | None = field(
         default=None,
         metadata={
             "name": "RegistrationNumber",
@@ -59,7 +59,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    registration_date: None | XmlDate = field(
+    registration_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "RegistrationDate",
@@ -67,7 +67,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operational_number: None | str = field(
+    operational_number: str | None = field(
         default=None,
         metadata={
             "name": "OperationalNumber",
@@ -75,7 +75,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -83,7 +83,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_organisation_ref: None | AuthorityRef | OperatorRef = field(
+    transport_organisation_ref: AuthorityRef | OperatorRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -102,12 +102,12 @@ class VehicleVersionStructure(DataManagedObjectStructure):
         },
     )
     transport_type_ref_or_vehicle_type_ref: (
-        None
-        | SimpleVehicleTypeRef
+        SimpleVehicleTypeRef
         | CompoundTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -141,7 +141,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    vehicle_model_ref: None | VehicleModelRef = field(
+    vehicle_model_ref: VehicleModelRef | None = field(
         default=None,
         metadata={
             "name": "VehicleModelRef",
@@ -150,7 +150,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
         },
     )
     vehicle_model_profile_ref: (
-        None | CycleModelProfileRef | CarModelProfileRef
+        CycleModelProfileRef | CarModelProfileRef | None
     ) = field(
         default=None,
         metadata={
@@ -169,7 +169,7 @@ class VehicleVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    actual_vehicle_equipments: None | EquipmentsRelStructure = field(
+    actual_vehicle_equipments: EquipmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "actualVehicleEquipments",

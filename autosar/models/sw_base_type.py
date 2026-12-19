@@ -134,7 +134,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SwBaseType.ShortNameFragments = field(
+    short_name_fragments: SwBaseType.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -142,7 +142,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -150,7 +150,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -158,7 +158,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -166,7 +166,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -174,7 +174,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -182,7 +182,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SwBaseType.Annotations = field(
+    annotations: SwBaseType.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -190,7 +190,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | SwBaseType.BlueprintPolicys = field(
+    blueprint_policys: SwBaseType.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -198,7 +198,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -206,7 +206,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -214,7 +214,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_type_size: None | PositiveInteger = field(
+    base_type_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "BASE-TYPE-SIZE",
@@ -222,7 +222,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_base_type_size: None | PositiveInteger = field(
+    max_base_type_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-BASE-TYPE-SIZE",
@@ -230,7 +230,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_type_encoding: None | BaseTypeEncodingString = field(
+    base_type_encoding: BaseTypeEncodingString | None = field(
         default=None,
         metadata={
             "name": "BASE-TYPE-ENCODING",
@@ -238,7 +238,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mem_alignment: None | PositiveInteger = field(
+    mem_alignment: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MEM-ALIGNMENT",
@@ -246,7 +246,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    byte_order: None | ByteOrderEnum = field(
+    byte_order: ByteOrderEnum | None = field(
         default=None,
         metadata={
             "name": "BYTE-ORDER",
@@ -254,7 +254,7 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    native_declaration: None | NativeDeclarationString = field(
+    native_declaration: NativeDeclarationString | None = field(
         default=None,
         metadata={
             "name": "NATIVE-DECLARATION",
@@ -262,14 +262,14 @@ class SwBaseType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -277,7 +277,7 @@ class SwBaseType:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

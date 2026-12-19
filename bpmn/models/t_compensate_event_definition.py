@@ -13,14 +13,14 @@ class TCompensateEventDefinition(TEventDefinition):
     class Meta:
         name = "tCompensateEventDefinition"
 
-    wait_for_completion: None | bool = field(
+    wait_for_completion: bool | None = field(
         default=None,
         metadata={
             "name": "waitForCompletion",
             "type": "Attribute",
         },
     )
-    activity_ref: None | QName = field(
+    activity_ref: QName | None = field(
         default=None,
         metadata={
             "name": "activityRef",

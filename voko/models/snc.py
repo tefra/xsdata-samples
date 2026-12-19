@@ -39,20 +39,20 @@ class Snc:
     class Meta:
         name = "snc"
 
-    mrk: None | str = field(
+    mrk: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ref_attribute: None | str = field(
+    ref_attribute: str | None = field(
         default=None,
         metadata={
             "name": "ref",
             "type": "Attribute",
         },
     )
-    num: None | str = field(
+    num: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -167,7 +167,7 @@ class Dif:
     class Meta:
         name = "dif"
 
-    lng: None | str = field(
+    lng: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -266,13 +266,13 @@ class Subsnc:
     class Meta:
         name = "subsnc"
 
-    mrk: None | str = field(
+    mrk: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ref_attribute: None | str = field(
+    ref_attribute: str | None = field(
         default=None,
         metadata={
             "name": "ref",

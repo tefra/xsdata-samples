@@ -84,21 +84,21 @@ class Mco5(Mcoinformation5):
             "max_occurs": 999,
         },
     )
-    endorsement: None | Endorsement5 = field(
+    endorsement: Endorsement5 | None = field(
         default=None,
         metadata={
             "name": "Endorsement",
             "type": "Element",
         },
     )
-    mcoexchange_info: None | McoexchangeInfo5 = field(
+    mcoexchange_info: McoexchangeInfo5 | None = field(
         default=None,
         metadata={
             "name": "MCOExchangeInfo",
             "type": "Element",
         },
     )
-    mcofee_info: None | McofeeInfo5 = field(
+    mcofee_info: McofeeInfo5 | None = field(
         default=None,
         metadata={
             "name": "MCOFeeInfo",
@@ -113,7 +113,7 @@ class Mco5(Mcoinformation5):
             "max_occurs": 999,
         },
     )
-    mcoprice_data: None | McopriceData5 = field(
+    mcoprice_data: McopriceData5 | None = field(
         default=None,
         metadata={
             "name": "MCOPriceData",
@@ -136,14 +136,14 @@ class Mco5(Mcoinformation5):
             "max_occurs": 999,
         },
     )
-    ticket_type: None | str = field(
+    ticket_type: str | None = field(
         default=None,
         metadata={
             "name": "TicketType",
             "type": "Attribute",
         },
     )
-    ticket_number: None | str = field(
+    ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
@@ -156,28 +156,28 @@ class Mco5(Mcoinformation5):
             "type": "Attribute",
         }
     )
-    mcoissue_date: None | XmlDateTime = field(
+    mcoissue_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "MCOIssueDate",
             "type": "Attribute",
         },
     )
-    mcodoc_num: None | str = field(
+    mcodoc_num: str | None = field(
         default=None,
         metadata={
             "name": "MCODocNum",
             "type": "Attribute",
         },
     )
-    issue_reason_code: None | str = field(
+    issue_reason_code: str | None = field(
         default=None,
         metadata={
             "name": "IssueReasonCode",
             "type": "Attribute",
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",
@@ -185,28 +185,28 @@ class Mco5(Mcoinformation5):
             "length": 2,
         },
     )
-    tour_operator: None | str = field(
+    tour_operator: str | None = field(
         default=None,
         metadata={
             "name": "TourOperator",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
             "type": "Attribute",
         },
     )
-    tour_code: None | str = field(
+    tour_code: str | None = field(
         default=None,
         metadata={
             "name": "TourCode",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -215,7 +215,7 @@ class Mco5(Mcoinformation5):
             "max_length": 5,
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
@@ -223,7 +223,7 @@ class Mco5(Mcoinformation5):
             "max_length": 15,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -232,7 +232,7 @@ class Mco5(Mcoinformation5):
             "max_length": 10,
         },
     )
-    expiry_date: None | XmlDate = field(
+    expiry_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpiryDate",

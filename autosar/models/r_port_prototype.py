@@ -129,7 +129,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | RPortPrototype.ShortNameFragments = field(
+    short_name_fragments: RPortPrototype.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -137,7 +137,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -145,7 +145,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -153,7 +153,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -161,7 +161,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -169,7 +169,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -177,7 +177,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RPortPrototype.Annotations = field(
+    annotations: RPortPrototype.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -186,7 +186,7 @@ class RPortPrototype:
         },
     )
     client_server_annotations: (
-        None | RPortPrototype.ClientServerAnnotations
+        RPortPrototype.ClientServerAnnotations | None
     ) = field(
         default=None,
         metadata={
@@ -195,7 +195,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    delegated_port_annotation: None | DelegatedPortAnnotation = field(
+    delegated_port_annotation: DelegatedPortAnnotation | None = field(
         default=None,
         metadata={
             "name": "DELEGATED-PORT-ANNOTATION",
@@ -204,7 +204,7 @@ class RPortPrototype:
         },
     )
     io_hw_abstraction_server_annotations: (
-        None | RPortPrototype.IoHwAbstractionServerAnnotations
+        RPortPrototype.IoHwAbstractionServerAnnotations | None
     ) = field(
         default=None,
         metadata={
@@ -213,7 +213,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_port_annotations: None | RPortPrototype.ModePortAnnotations = field(
+    mode_port_annotations: RPortPrototype.ModePortAnnotations | None = field(
         default=None,
         metadata={
             "name": "MODE-PORT-ANNOTATIONS",
@@ -221,7 +221,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nv_data_port_annotations: None | RPortPrototype.NvDataPortAnnotations = (
+    nv_data_port_annotations: RPortPrototype.NvDataPortAnnotations | None = (
         field(
             default=None,
             metadata={
@@ -232,7 +232,7 @@ class RPortPrototype:
         )
     )
     parameter_port_annotations: (
-        None | RPortPrototype.ParameterPortAnnotations
+        RPortPrototype.ParameterPortAnnotations | None
     ) = field(
         default=None,
         metadata={
@@ -241,7 +241,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_props: None | RPortPrototypeProps = field(
+    port_prototype_props: RPortPrototypeProps | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-PROPS",
@@ -250,7 +250,7 @@ class RPortPrototype:
         },
     )
     sender_receiver_annotations: (
-        None | RPortPrototype.SenderReceiverAnnotations
+        RPortPrototype.SenderReceiverAnnotations | None
     ) = field(
         default=None,
         metadata={
@@ -259,7 +259,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trigger_port_annotations: None | RPortPrototype.TriggerPortAnnotations = (
+    trigger_port_annotations: RPortPrototype.TriggerPortAnnotations | None = (
         field(
             default=None,
             metadata={
@@ -269,7 +269,7 @@ class RPortPrototype:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -277,7 +277,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_com_specs: None | RPortPrototype.RequiredComSpecs = field(
+    required_com_specs: RPortPrototype.RequiredComSpecs | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-COM-SPECS",
@@ -285,7 +285,7 @@ class RPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_interface_tref: None | RPortPrototype.RequiredInterfaceTref = (
+    required_interface_tref: RPortPrototype.RequiredInterfaceTref | None = (
         field(
             default=None,
             metadata={
@@ -295,14 +295,14 @@ class RPortPrototype:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -310,7 +310,7 @@ class RPortPrototype:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

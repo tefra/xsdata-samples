@@ -37,7 +37,7 @@ class PortPrototypeBlueprintMapping:
         name = "PORT-PROTOTYPE-BLUEPRINT-MAPPING"
 
     port_prototype_blueprint_ref: (
-        None | PortPrototypeBlueprintMapping.PortPrototypeBlueprintRef
+        PortPrototypeBlueprintMapping.PortPrototypeBlueprintRef | None
     ) = field(
         default=None,
         metadata={
@@ -47,7 +47,7 @@ class PortPrototypeBlueprintMapping:
         },
     )
     derived_port_prototype_ref: (
-        None | PortPrototypeBlueprintMapping.DerivedPortPrototypeRef
+        PortPrototypeBlueprintMapping.DerivedPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -56,14 +56,14 @@ class PortPrototypeBlueprintMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

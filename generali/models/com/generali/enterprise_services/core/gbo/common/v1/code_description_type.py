@@ -21,7 +21,7 @@ class CodeDescriptionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    description: None | TextType = field(
+    description: TextType | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -29,7 +29,7 @@ class CodeDescriptionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    subtype: None | TextType = field(
+    subtype: TextType | None = field(
         default=None,
         metadata={
             "name": "Subtype",

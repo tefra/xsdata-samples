@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ConnectionEndStructure:
-    transport_mode: None | AllModesEnumeration = field(
+    transport_mode: AllModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -22,7 +22,7 @@ class ConnectionEndStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    submode: None | Submode = field(
+    submode: Submode | None = field(
         default=None,
         metadata={
             "name": "Submode",
@@ -30,7 +30,7 @@ class ConnectionEndStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_organisation_ref: None | AuthorityRef | OperatorRef = field(
+    transport_organisation_ref: AuthorityRef | OperatorRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -49,7 +49,7 @@ class ConnectionEndStructure:
         },
     )
     scheduled_stop_point_ref_or_vehicle_meeting_point_ref: (
-        None | ScheduledStopPointRefStructure | PointRefStructure
+        ScheduledStopPointRefStructure | PointRefStructure | None
     ) = field(
         default=None,
         metadata={

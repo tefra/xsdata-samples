@@ -19,7 +19,7 @@ class PagesFacetsType:
     class Meta:
         name = "pagesFacetsType"
 
-    sort_dates: None | DateRangeFacetsType = field(
+    sort_dates: DateRangeFacetsType | None = field(
         default=None,
         metadata={
             "name": "sortDates",
@@ -27,63 +27,63 @@ class PagesFacetsType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    broadcasters: None | PageFacetType = field(
+    broadcasters: PageFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    types: None | PageFacetType = field(
+    types: PageFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    tags: None | ExtendedPageFacetType = field(
+    tags: ExtendedPageFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    keywords: None | ExtendedPageFacetType = field(
+    keywords: ExtendedPageFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    genres: None | PageSearchableTermFacetType = field(
+    genres: PageSearchableTermFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    portals: None | PageFacetType = field(
+    portals: PageFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sections: None | PageFacetType = field(
+    sections: PageFacetType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    relations: None | PageRelationFacetListType = field(
+    relations: PageRelationFacetListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    filter: None | PagesSearchType = field(
+    filter: PagesSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",

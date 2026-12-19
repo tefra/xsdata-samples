@@ -14,7 +14,7 @@ class DirectionDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "Direction_DerivedViewStructure"
 
-    direction_ref: None | DirectionRef = field(
+    direction_ref: DirectionRef | None = field(
         default=None,
         metadata={
             "name": "DirectionRef",
@@ -22,7 +22,7 @@ class DirectionDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",

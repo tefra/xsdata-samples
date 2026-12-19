@@ -34,7 +34,7 @@ class Ieee1722Tp:
     class Meta:
         name = "IEEE-1722-TP"
 
-    relative_representation_time: None | TimeValue = field(
+    relative_representation_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "RELATIVE-REPRESENTATION-TIME",
@@ -42,7 +42,7 @@ class Ieee1722Tp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    stream_identifier: None | PositiveInteger = field(
+    stream_identifier: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "STREAM-IDENTIFIER",
@@ -50,7 +50,7 @@ class Ieee1722Tp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_type: None | PositiveInteger = field(
+    sub_type: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SUB-TYPE",
@@ -58,7 +58,7 @@ class Ieee1722Tp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    version: None | PositiveInteger = field(
+    version: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "VERSION",
@@ -66,14 +66,14 @@ class Ieee1722Tp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

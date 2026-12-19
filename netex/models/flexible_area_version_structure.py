@@ -15,7 +15,7 @@ class FlexibleAreaVersionStructure(FlexibleQuayVersionStructure):
     class Meta:
         name = "FlexibleArea_VersionStructure"
 
-    destinations: None | DestinationDisplayViewsRelStructure = field(
+    destinations: DestinationDisplayViewsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

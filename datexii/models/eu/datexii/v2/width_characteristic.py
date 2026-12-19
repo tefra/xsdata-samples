@@ -36,7 +36,7 @@ class WidthCharacteristic:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    width_characteristic_extension: None | ExtensionType = field(
+    width_characteristic_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "widthCharacteristicExtension",

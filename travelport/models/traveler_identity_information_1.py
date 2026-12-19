@@ -45,7 +45,7 @@ class TravelerIdentityInformation1(TypeKeyElement1):
         name = "TravelerIdentityInformation"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    secondary_id_code: None | str = field(
+    secondary_id_code: str | None = field(
         default=None,
         metadata={
             "name": "SecondaryIdCode",
@@ -54,14 +54,14 @@ class TravelerIdentityInformation1(TypeKeyElement1):
             "max_length": 50,
         },
     )
-    mask_secondary_id_code: None | TypeMasked1 = field(
+    mask_secondary_id_code: TypeMasked1 | None = field(
         default=None,
         metadata={
             "name": "MaskSecondaryIdCode",
             "type": "Attribute",
         },
     )
-    security_question1: None | str = field(
+    security_question1: str | None = field(
         default=None,
         metadata={
             "name": "SecurityQuestion1",
@@ -70,7 +70,7 @@ class TravelerIdentityInformation1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    security_answer1: None | str = field(
+    security_answer1: str | None = field(
         default=None,
         metadata={
             "name": "SecurityAnswer1",
@@ -79,7 +79,7 @@ class TravelerIdentityInformation1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    security_question2: None | str = field(
+    security_question2: str | None = field(
         default=None,
         metadata={
             "name": "SecurityQuestion2",
@@ -88,7 +88,7 @@ class TravelerIdentityInformation1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    security_answer2: None | str = field(
+    security_answer2: str | None = field(
         default=None,
         metadata={
             "name": "SecurityAnswer2",

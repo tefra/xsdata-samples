@@ -108,7 +108,7 @@ class AgencyInfo6(TypeProfileInfo2):
             "max_length": 128,
         }
     )
-    iata_number: None | str = field(
+    iata_number: str | None = field(
         default=None,
         metadata={
             "name": "IataNumber",
@@ -132,14 +132,14 @@ class AgencyInfo6(TypeProfileInfo2):
             "type": "Attribute",
         },
     )
-    profile_sync_to: None | bool = field(
+    profile_sync_to: bool | None = field(
         default=None,
         metadata={
             "name": "ProfileSyncTo",
             "type": "Attribute",
         },
     )
-    profile_sync_from: None | bool = field(
+    profile_sync_from: bool | None = field(
         default=None,
         metadata={
             "name": "ProfileSyncFrom",

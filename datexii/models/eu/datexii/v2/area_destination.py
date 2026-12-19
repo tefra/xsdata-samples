@@ -22,7 +22,7 @@ class AreaDestination(Destination):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    area_destination_extension: None | ExtensionType = field(
+    area_destination_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "areaDestinationExtension",

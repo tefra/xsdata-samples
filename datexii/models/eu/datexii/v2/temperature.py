@@ -25,7 +25,7 @@ class Temperature:
     :ivar temperature_extension:
     """
 
-    air_temperature: None | TemperatureValue = field(
+    air_temperature: TemperatureValue | None = field(
         default=None,
         metadata={
             "name": "airTemperature",
@@ -33,7 +33,7 @@ class Temperature:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    dew_point_temperature: None | TemperatureValue = field(
+    dew_point_temperature: TemperatureValue | None = field(
         default=None,
         metadata={
             "name": "dewPointTemperature",
@@ -41,7 +41,7 @@ class Temperature:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    maximum_temperature: None | TemperatureValue = field(
+    maximum_temperature: TemperatureValue | None = field(
         default=None,
         metadata={
             "name": "maximumTemperature",
@@ -49,7 +49,7 @@ class Temperature:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    minimum_temperature: None | TemperatureValue = field(
+    minimum_temperature: TemperatureValue | None = field(
         default=None,
         metadata={
             "name": "minimumTemperature",
@@ -57,7 +57,7 @@ class Temperature:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    temperature_extension: None | ExtensionType = field(
+    temperature_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "temperatureExtension",

@@ -43,7 +43,7 @@ class EquipmentOrSystemFault(TrafficElement):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    equipment_or_system_fault_extension: None | ExtensionType = field(
+    equipment_or_system_fault_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "equipmentOrSystemFaultExtension",

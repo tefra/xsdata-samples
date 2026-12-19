@@ -50,7 +50,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "FarePrice_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -58,7 +58,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -66,7 +66,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -74,7 +74,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -82,7 +82,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -90,7 +90,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -98,7 +98,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -109,7 +109,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "pattern": r"[A-Z][A-Z][A-Z]",
         },
     )
-    price_unit_ref: None | PriceUnitRef = field(
+    price_unit_ref: PriceUnitRef | None = field(
         default=None,
         metadata={
             "name": "PriceUnitRef",
@@ -117,7 +117,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    units: None | Decimal = field(
+    units: Decimal | None = field(
         default=None,
         metadata={
             "name": "Units",
@@ -125,7 +125,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rule_step_results: None | PriceRuleStepResultsRelStructure = field(
+    rule_step_results: PriceRuleStepResultsRelStructure | None = field(
         default=None,
         metadata={
             "name": "ruleStepResults",
@@ -133,7 +133,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_allowed: None | bool = field(
+    is_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "IsAllowed",
@@ -141,7 +141,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pricing_service_ref: None | PricingServiceRef = field(
+    pricing_service_ref: PricingServiceRef | None = field(
         default=None,
         metadata={
             "name": "PricingServiceRef",
@@ -150,8 +150,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
         },
     )
     fare_price_ref: (
-        None
-        | CustomerPurchasePackagePriceRef
+        CustomerPurchasePackagePriceRef
         | ParkingPriceRef
         | TimeIntervalPriceRef
         | TimeUnitPriceRef
@@ -169,6 +168,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
         | CappingRulePriceRef
         | FareProductPriceRef
         | FarePriceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -268,14 +268,14 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
         },
     )
     discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule: (
-        None
-        | LimitingRuleRef
+        LimitingRuleRef
         | DiscountingRuleRef
         | PricingRuleRef
         | LimitingRuleInContext
         | LimitingRule
         | DiscountingRule
         | PricingRule
+        | None
     ) = field(
         default=None,
         metadata={
@@ -319,7 +319,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    can_be_cumulative: None | bool = field(
+    can_be_cumulative: bool | None = field(
         default=None,
         metadata={
             "name": "CanBeCumulative",
@@ -328,7 +328,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "empty_value": "true",
         },
     )
-    rounding_ref: None | RoundingRef = field(
+    rounding_ref: RoundingRef | None = field(
         default=None,
         metadata={
             "name": "RoundingRef",
@@ -336,7 +336,7 @@ class FarePriceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    ranking: None | int = field(
+    ranking: int | None = field(
         default=None,
         metadata={
             "name": "Ranking",

@@ -31,14 +31,14 @@ class ContainedIPduCollectionSemanticsEnum:
         name = "CONTAINED-I-PDU-COLLECTION-SEMANTICS-ENUM"
 
     value: ContainedIPduCollectionSemanticsEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

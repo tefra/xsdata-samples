@@ -22,7 +22,7 @@ class VehicleTypeAtPointVersionStructure(NetworkRestrictionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    capacity: None | int = field(
+    capacity: int | None = field(
         default=None,
         metadata={
             "name": "Capacity",

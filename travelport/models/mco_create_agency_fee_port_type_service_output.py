@@ -23,7 +23,7 @@ class McoCreateAgencyFeePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        create_agency_fee_mco_rsp: None | CreateAgencyFeeMcoRsp = field(
+        create_agency_fee_mco_rsp: CreateAgencyFeeMcoRsp | None = field(
             default=None,
             metadata={
                 "name": "CreateAgencyFeeMcoRsp",
@@ -31,7 +31,7 @@ class McoCreateAgencyFeePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | McoCreateAgencyFeePortTypeServiceOutput.Body.Fault = (
+        fault: McoCreateAgencyFeePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class McoCreateAgencyFeePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class McoCreateAgencyFeePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | McoCreateAgencyFeePortTypeServiceOutput.Body.Fault.Detail
+                McoCreateAgencyFeePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class McoCreateAgencyFeePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -42,7 +42,7 @@ class RailUpdate:
             ticket an existing booking)
         """
 
-        form_of_payment: None | FormOfPayment1 = field(
+        form_of_payment: FormOfPayment1 | None = field(
             default=None,
             metadata={
                 "name": "FormOfPayment",
@@ -50,7 +50,7 @@ class RailUpdate:
                 "namespace": "http://www.travelport.com/schema/common_v52_0",
             },
         )
-        payment: None | Payment1 = field(
+        payment: Payment1 | None = field(
             default=None,
             metadata={
                 "name": "Payment",

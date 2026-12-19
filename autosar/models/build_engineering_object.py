@@ -67,7 +67,7 @@ class BuildEngineeringObject:
     class Meta:
         name = "BUILD-ENGINEERING-OBJECT"
 
-    short_label: None | NmtokenString = field(
+    short_label: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -75,7 +75,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | NmtokenString = field(
+    category: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -83,7 +83,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    revision_labels: None | BuildEngineeringObject.RevisionLabels = field(
+    revision_labels: BuildEngineeringObject.RevisionLabels | None = field(
         default=None,
         metadata={
             "name": "REVISION-LABELS",
@@ -91,7 +91,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    domain: None | NmtokenString = field(
+    domain: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "DOMAIN",
@@ -99,7 +99,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    file_type: None | NmtokenString = field(
+    file_type: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "FILE-TYPE",
@@ -107,7 +107,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    intended_filename: None | UriString = field(
+    intended_filename: UriString | None = field(
         default=None,
         metadata={
             "name": "INTENDED-FILENAME",
@@ -115,7 +115,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    parent_category: None | NmtokenString = field(
+    parent_category: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "PARENT-CATEGORY",
@@ -123,7 +123,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    parent_short_label: None | NmtokenString = field(
+    parent_short_label: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "PARENT-SHORT-LABEL",
@@ -131,7 +131,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_label_pattern: None | RegularExpression = field(
+    short_label_pattern: RegularExpression | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL-PATTERN",
@@ -139,7 +139,7 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    file_type_pattern: None | RegularExpression = field(
+    file_type_pattern: RegularExpression | None = field(
         default=None,
         metadata={
             "name": "FILE-TYPE-PATTERN",
@@ -147,14 +147,14 @@ class BuildEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

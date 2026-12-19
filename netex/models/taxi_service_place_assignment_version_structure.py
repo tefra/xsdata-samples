@@ -32,7 +32,7 @@ class TaxiServicePlaceAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    taxi_parking_area_ref: None | TaxiParkingAreaRef = field(
+    taxi_parking_area_ref: TaxiParkingAreaRef | None = field(
         default=None,
         metadata={
             "name": "TaxiParkingAreaRef",
@@ -40,7 +40,7 @@ class TaxiServicePlaceAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    taxi_stand_ref: None | TaxiStandRef = field(
+    taxi_stand_ref: TaxiStandRef | None = field(
         default=None,
         metadata={
             "name": "TaxiStandRef",
@@ -49,11 +49,11 @@ class TaxiServicePlaceAssignmentVersionStructure(
         },
     )
     parking_bay_ref_or_vehicle_sharing_parking_bay_ref: (
-        None
-        | VehiclePoolingParkingBayRef
+        VehiclePoolingParkingBayRef
         | MonitoredVehicleSharingParkingBayRef
         | VehicleSharingParkingBayRef
         | ParkingBayRef
+        | None
     ) = field(
         default=None,
         metadata={

@@ -27,7 +27,7 @@ class ProfileSearch1:
         name = "ProfileSearch"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    contract_number: None | str = field(
+    contract_number: str | None = field(
         default=None,
         metadata={
             "name": "ContractNumber",
@@ -36,7 +36,7 @@ class ProfileSearch1:
             "max_length": 50,
         },
     )
-    travel_document_number: None | str = field(
+    travel_document_number: str | None = field(
         default=None,
         metadata={
             "name": "TravelDocumentNumber",
@@ -45,28 +45,28 @@ class ProfileSearch1:
             "max_length": 128,
         },
     )
-    accounting_reference: None | TypeSearchAccountingReference1 = field(
+    accounting_reference: TypeSearchAccountingReference1 | None = field(
         default=None,
         metadata={
             "name": "AccountingReference",
             "type": "Element",
         },
     )
-    alternate_contact: None | TypeSearchContact1 = field(
+    alternate_contact: TypeSearchContact1 | None = field(
         default=None,
         metadata={
             "name": "AlternateContact",
             "type": "Element",
         },
     )
-    loyalty_program: None | TypeSearchLoyaltyProgram1 = field(
+    loyalty_program: TypeSearchLoyaltyProgram1 | None = field(
         default=None,
         metadata={
             "name": "LoyaltyProgram",
             "type": "Element",
         },
     )
-    payment_details: None | TypeSearchPaymentDetails1 = field(
+    payment_details: TypeSearchPaymentDetails1 | None = field(
         default=None,
         metadata={
             "name": "PaymentDetails",

@@ -440,7 +440,7 @@ obj = Order(
                     value='NoStatus'
                 ),
                 quantity=Quantity(
-                    value=Decimal('100'),
+                    value=Decimal(100),
                     unit_code='KGM'
                 ),
                 line_extension_amount=LineExtensionAmount(
@@ -457,7 +457,7 @@ obj = Order(
                         currency_id='GBP'
                     ),
                     base_quantity=BaseQuantity(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         unit_code='KGM'
                     )
                 ),

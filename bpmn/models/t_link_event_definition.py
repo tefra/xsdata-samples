@@ -20,7 +20,7 @@ class TLinkEventDefinition(TEventDefinition):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    target: None | QName = field(
+    target: QName | None = field(
         default=None,
         metadata={
             "type": "Element",

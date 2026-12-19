@@ -37,7 +37,7 @@ class FileFinishingInfo6:
         name = "FileFinishingInfo"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    shop_information: None | ShopInformation6 = field(
+    shop_information: ShopInformation6 | None = field(
         default=None,
         metadata={
             "name": "ShopInformation",
@@ -52,14 +52,14 @@ class FileFinishingInfo6:
             "max_occurs": 999,
         },
     )
-    account_information: None | AccountInformation6 = field(
+    account_information: AccountInformation6 | None = field(
         default=None,
         metadata={
             "name": "AccountInformation",
             "type": "Element",
         },
     )
-    agency_information: None | AgencyInformation6 = field(
+    agency_information: AgencyInformation6 | None = field(
         default=None,
         metadata={
             "name": "AgencyInformation",
@@ -74,7 +74,7 @@ class FileFinishingInfo6:
             "max_occurs": 999,
         },
     )
-    custom_profile_information: None | CustomProfileInformation6 = field(
+    custom_profile_information: CustomProfileInformation6 | None = field(
         default=None,
         metadata={
             "name": "CustomProfileInformation",

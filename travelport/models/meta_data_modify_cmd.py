@@ -19,21 +19,21 @@ class MetaDataModifyCmd:
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    meta_data_add: None | MetaDataAdd = field(
+    meta_data_add: MetaDataAdd | None = field(
         default=None,
         metadata={
             "name": "MetaDataAdd",
             "type": "Element",
         },
     )
-    meta_data_update: None | MetaDataUpdate = field(
+    meta_data_update: MetaDataUpdate | None = field(
         default=None,
         metadata={
             "name": "MetaDataUpdate",
             "type": "Element",
         },
     )
-    meta_data_delete: None | MetaDataDelete = field(
+    meta_data_delete: MetaDataDelete | None = field(
         default=None,
         metadata={
             "name": "MetaDataDelete",

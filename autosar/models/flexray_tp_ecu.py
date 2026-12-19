@@ -47,7 +47,7 @@ class FlexrayTpEcu:
     class Meta:
         name = "FLEXRAY-TP-ECU"
 
-    cancellation: None | Boolean = field(
+    cancellation: Boolean | None = field(
         default=None,
         metadata={
             "name": "CANCELLATION",
@@ -55,7 +55,7 @@ class FlexrayTpEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cycle_time_main_function: None | TimeValue = field(
+    cycle_time_main_function: TimeValue | None = field(
         default=None,
         metadata={
             "name": "CYCLE-TIME-MAIN-FUNCTION",
@@ -63,7 +63,7 @@ class FlexrayTpEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ecu_instance_ref: None | FlexrayTpEcu.EcuInstanceRef = field(
+    ecu_instance_ref: FlexrayTpEcu.EcuInstanceRef | None = field(
         default=None,
         metadata={
             "name": "ECU-INSTANCE-REF",
@@ -71,7 +71,7 @@ class FlexrayTpEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    full_duplex_enabled: None | Boolean = field(
+    full_duplex_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "FULL-DUPLEX-ENABLED",
@@ -79,7 +79,7 @@ class FlexrayTpEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmit_cancellation: None | Boolean = field(
+    transmit_cancellation: Boolean | None = field(
         default=None,
         metadata={
             "name": "TRANSMIT-CANCELLATION",
@@ -87,7 +87,7 @@ class FlexrayTpEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -95,14 +95,14 @@ class FlexrayTpEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

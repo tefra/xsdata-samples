@@ -35,8 +35,8 @@ class DiagnosticEnableConditionRefConditional:
         name = "DIAGNOSTIC-ENABLE-CONDITION-REF-CONDITIONAL"
 
     diagnostic_enable_condition_ref: (
-        None
-        | DiagnosticEnableConditionRefConditional.DiagnosticEnableConditionRef
+        DiagnosticEnableConditionRefConditional.DiagnosticEnableConditionRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -45,7 +45,7 @@ class DiagnosticEnableConditionRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -53,14 +53,14 @@ class DiagnosticEnableConditionRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

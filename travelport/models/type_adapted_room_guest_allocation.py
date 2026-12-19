@@ -39,7 +39,7 @@ class TypeAdaptedRoomGuestAllocation:
             "max_occurs": 6,
         },
     )
-    number_of_adults: None | int = field(
+    number_of_adults: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfAdults",

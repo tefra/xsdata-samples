@@ -20,7 +20,7 @@ class TOperation(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         }
     )
-    out_message_ref: None | QName = field(
+    out_message_ref: QName | None = field(
         default=None,
         metadata={
             "name": "outMessageRef",
@@ -41,7 +41,7 @@ class TOperation(TBaseElement):
             "type": "Attribute",
         }
     )
-    implementation_ref: None | QName = field(
+    implementation_ref: QName | None = field(
         default=None,
         metadata={
             "name": "implementationRef",

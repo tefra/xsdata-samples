@@ -40,7 +40,7 @@ class CarParks(NonRoadEventInformation):
     :ivar car_parks_extension:
     """
 
-    car_park_configuration: None | CarParkConfigurationEnum = field(
+    car_park_configuration: CarParkConfigurationEnum | None = field(
         default=None,
         metadata={
             "name": "carParkConfiguration",
@@ -56,7 +56,7 @@ class CarParks(NonRoadEventInformation):
             "max_length": 1024,
         }
     )
-    car_park_occupancy: None | float = field(
+    car_park_occupancy: float | None = field(
         default=None,
         metadata={
             "name": "carParkOccupancy",
@@ -64,7 +64,7 @@ class CarParks(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    car_park_status: None | CarParkStatusEnum = field(
+    car_park_status: CarParkStatusEnum | None = field(
         default=None,
         metadata={
             "name": "carParkStatus",
@@ -72,7 +72,7 @@ class CarParks(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    exit_rate: None | int = field(
+    exit_rate: int | None = field(
         default=None,
         metadata={
             "name": "exitRate",
@@ -80,7 +80,7 @@ class CarParks(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    fill_rate: None | int = field(
+    fill_rate: int | None = field(
         default=None,
         metadata={
             "name": "fillRate",
@@ -88,7 +88,7 @@ class CarParks(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    number_of_vacant_parking_spaces: None | int = field(
+    number_of_vacant_parking_spaces: int | None = field(
         default=None,
         metadata={
             "name": "numberOfVacantParkingSpaces",
@@ -96,7 +96,7 @@ class CarParks(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    occupied_spaces: None | int = field(
+    occupied_spaces: int | None = field(
         default=None,
         metadata={
             "name": "occupiedSpaces",
@@ -104,7 +104,7 @@ class CarParks(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    queuing_time: None | float = field(
+    queuing_time: float | None = field(
         default=None,
         metadata={
             "name": "queuingTime",
@@ -112,7 +112,7 @@ class CarParks(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    total_capacity: None | int = field(
+    total_capacity: int | None = field(
         default=None,
         metadata={
             "name": "totalCapacity",
@@ -120,7 +120,7 @@ class CarParks(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    car_parks_extension: None | ExtensionType = field(
+    car_parks_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "carParksExtension",

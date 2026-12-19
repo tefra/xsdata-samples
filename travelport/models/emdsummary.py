@@ -65,14 +65,14 @@ class Emdsummary:
             "length": 13,
         }
     )
-    primary_document_indicator: None | bool = field(
+    primary_document_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "PrimaryDocumentIndicator",
             "type": "Attribute",
         },
     )
-    in_conjunction_with: None | str = field(
+    in_conjunction_with: str | None = field(
         default=None,
         metadata={
             "name": "InConjunctionWith",
@@ -80,7 +80,7 @@ class Emdsummary:
             "length": 13,
         },
     )
-    associated_ticket_number: None | str = field(
+    associated_ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "AssociatedTicketNumber",
@@ -88,7 +88,7 @@ class Emdsummary:
             "length": 13,
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",
@@ -96,28 +96,28 @@ class Emdsummary:
             "length": 2,
         },
     )
-    issue_date: None | XmlDateTime = field(
+    issue_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

@@ -31,14 +31,14 @@ class ServiceVersionAcceptanceKindEnum:
         name = "SERVICE-VERSION-ACCEPTANCE-KIND-ENUM"
 
     value: ServiceVersionAcceptanceKindEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

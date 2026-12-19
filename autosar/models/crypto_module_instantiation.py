@@ -99,7 +99,7 @@ class CryptoModuleInstantiation:
         }
     )
     short_name_fragments: (
-        None | CryptoModuleInstantiation.ShortNameFragments
+        CryptoModuleInstantiation.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -108,7 +108,7 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -116,7 +116,7 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -124,7 +124,7 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -132,7 +132,7 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -140,7 +140,7 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -148,7 +148,7 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CryptoModuleInstantiation.Annotations = field(
+    annotations: CryptoModuleInstantiation.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -157,7 +157,7 @@ class CryptoModuleInstantiation:
         },
     )
     certificate_to_key_slot_mappings: (
-        None | CryptoModuleInstantiation.CertificateToKeySlotMappings
+        CryptoModuleInstantiation.CertificateToKeySlotMappings | None
     ) = field(
         default=None,
         metadata={
@@ -167,7 +167,7 @@ class CryptoModuleInstantiation:
         },
     )
     crypto_certificates: (
-        None | CryptoModuleInstantiation.CryptoCertificates
+        CryptoModuleInstantiation.CryptoCertificates | None
     ) = field(
         default=None,
         metadata={
@@ -176,7 +176,7 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    crypto_providers: None | CryptoModuleInstantiation.CryptoProviders = field(
+    crypto_providers: CryptoModuleInstantiation.CryptoProviders | None = field(
         default=None,
         metadata={
             "name": "CRYPTO-PROVIDERS",
@@ -184,14 +184,14 @@ class CryptoModuleInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -199,7 +199,7 @@ class CryptoModuleInstantiation:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

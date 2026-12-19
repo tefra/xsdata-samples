@@ -39,21 +39,21 @@ class DeliveryInfo1:
         name = "DeliveryInfo"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    shipping_address: None | TypeStructuredAddress1 = field(
+    shipping_address: TypeStructuredAddress1 | None = field(
         default=None,
         metadata={
             "name": "ShippingAddress",
             "type": "Element",
         },
     )
-    phone_number: None | PhoneNumber1 = field(
+    phone_number: PhoneNumber1 | None = field(
         default=None,
         metadata={
             "name": "PhoneNumber",
             "type": "Element",
         },
     )
-    email: None | Email1 = field(
+    email: Email1 | None = field(
         default=None,
         metadata={
             "name": "Email",
@@ -76,14 +76,14 @@ class DeliveryInfo1:
             "max_occurs": 999,
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    signature_required: None | str = field(
+    signature_required: str | None = field(
         default=None,
         metadata={
             "name": "SignatureRequired",
@@ -91,7 +91,7 @@ class DeliveryInfo1:
             "max_length": 10,
         },
     )
-    tracking_number: None | str = field(
+    tracking_number: str | None = field(
         default=None,
         metadata={
             "name": "TrackingNumber",

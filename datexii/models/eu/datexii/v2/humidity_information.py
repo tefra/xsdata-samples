@@ -21,7 +21,7 @@ class HumidityInformation(WeatherData):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    humidity_information_extension: None | ExtensionType = field(
+    humidity_information_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "humidityInformationExtension",

@@ -28,7 +28,7 @@ class OriginDestinationOptionType:
             "max_occurs": 4,
         },
     )
-    elapsed_time: None | int = field(
+    elapsed_time: int | None = field(
         default=None,
         metadata={
             "name": "ElapsedTime",

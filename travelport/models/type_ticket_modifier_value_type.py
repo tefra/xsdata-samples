@@ -27,7 +27,7 @@ class TypeTicketModifierValueType:
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         }
     )
-    net_fare_value: None | bool = field(
+    net_fare_value: bool | None = field(
         default=None,
         metadata={
             "name": "NetFareValue",

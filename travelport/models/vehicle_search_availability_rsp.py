@@ -25,7 +25,7 @@ class VehicleSearchAvailabilityRsp(BaseVehicleSearchAvailabilityRsp):
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    marketing_information: None | MarketingInformation1 = field(
+    marketing_information: MarketingInformation1 | None = field(
         default=None,
         metadata={
             "name": "MarketingInformation",
@@ -33,7 +33,7 @@ class VehicleSearchAvailabilityRsp(BaseVehicleSearchAvailabilityRsp):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    media_links_search_id: None | str = field(
+    media_links_search_id: str | None = field(
         default=None,
         metadata={
             "name": "MediaLinksSearchId",

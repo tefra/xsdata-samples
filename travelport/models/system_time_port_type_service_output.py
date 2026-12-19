@@ -23,7 +23,7 @@ class SystemTimePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        time_rsp: None | TimeRsp = field(
+        time_rsp: TimeRsp | None = field(
             default=None,
             metadata={
                 "name": "TimeRsp",
@@ -31,7 +31,7 @@ class SystemTimePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/system_v32_0",
             },
         )
-        fault: None | SystemTimePortTypeServiceOutput.Body.Fault = field(
+        fault: SystemTimePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class SystemTimePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class SystemTimePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | SystemTimePortTypeServiceOutput.Body.Fault.Detail
+                SystemTimePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class SystemTimePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -39,7 +39,7 @@ class TypeProviderReservationDetail1:
             "max_length": 15,
         }
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",

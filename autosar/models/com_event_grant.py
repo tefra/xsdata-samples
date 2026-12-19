@@ -112,7 +112,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ComEventGrant.ShortNameFragments = field(
+    short_name_fragments: ComEventGrant.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -120,7 +120,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -128,7 +128,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -136,7 +136,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -144,7 +144,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -152,7 +152,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -160,7 +160,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ComEventGrant.Annotations = field(
+    annotations: ComEventGrant.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -168,7 +168,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -176,7 +176,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_subject_refs: None | ComEventGrant.RemoteSubjectRefs = field(
+    remote_subject_refs: ComEventGrant.RemoteSubjectRefs | None = field(
         default=None,
         metadata={
             "name": "REMOTE-SUBJECT-REFS",
@@ -184,7 +184,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_instance_ref: None | ComEventGrant.ServiceInstanceRef = field(
+    service_instance_ref: ComEventGrant.ServiceInstanceRef | None = field(
         default=None,
         metadata={
             "name": "SERVICE-INSTANCE-REF",
@@ -192,7 +192,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    design_ref: None | ComEventGrant.DesignRef = field(
+    design_ref: ComEventGrant.DesignRef | None = field(
         default=None,
         metadata={
             "name": "DESIGN-REF",
@@ -200,7 +200,7 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_deployment_ref: None | ComEventGrant.ServiceDeploymentRef = field(
+    service_deployment_ref: ComEventGrant.ServiceDeploymentRef | None = field(
         default=None,
         metadata={
             "name": "SERVICE-DEPLOYMENT-REF",
@@ -208,14 +208,14 @@ class ComEventGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -223,7 +223,7 @@ class ComEventGrant:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -98,7 +98,7 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | AutosarVariableInstance.ShortNameFragments = (
+    short_name_fragments: AutosarVariableInstance.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -108,7 +108,7 @@ class AutosarVariableInstance:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -116,7 +116,7 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -124,7 +124,7 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -132,7 +132,7 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -140,7 +140,7 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -148,7 +148,7 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | AutosarVariableInstance.Annotations = field(
+    annotations: AutosarVariableInstance.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -156,7 +156,7 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variable_instance_iref: None | VariableInComponentInstanceRef = field(
+    variable_instance_iref: VariableInComponentInstanceRef | None = field(
         default=None,
         metadata={
             "name": "VARIABLE-INSTANCE-IREF",
@@ -164,7 +164,7 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -172,14 +172,14 @@ class AutosarVariableInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -187,7 +187,7 @@ class AutosarVariableInstance:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

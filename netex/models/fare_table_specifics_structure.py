@@ -111,7 +111,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareTableSpecificsStructure:
-    transport_organisation_ref: None | AuthorityRef | OperatorRef = field(
+    transport_organisation_ref: AuthorityRef | OperatorRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -129,7 +129,7 @@ class FareTableSpecificsStructure:
             ),
         },
     )
-    group_of_lines_ref: None | NetworkRef | GroupOfLinesRef = field(
+    group_of_lines_ref: NetworkRef | GroupOfLinesRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -147,7 +147,7 @@ class FareTableSpecificsStructure:
             ),
         },
     )
-    line_ref: None | FlexibleLineRef | LineRef = field(
+    line_ref: FlexibleLineRef | LineRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -166,13 +166,13 @@ class FareTableSpecificsStructure:
         },
     )
     stop_place_ref_or_site_ref: (
-        None
-        | TaxiRankRef
+        TaxiRankRef
         | StopPlaceRef
         | ParkingRef
         | PointOfInterestRef
         | ServiceSiteRef
         | SiteRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -212,7 +212,7 @@ class FareTableSpecificsStructure:
         },
     )
     vehicle_meeting_place_ref: (
-        None | VehiclePoolingMeetingPlaceRef | VehicleMeetingPlaceRef
+        VehiclePoolingMeetingPlaceRef | VehicleMeetingPlaceRef | None
     ) = field(
         default=None,
         metadata={
@@ -231,7 +231,7 @@ class FareTableSpecificsStructure:
             ),
         },
     )
-    type_of_parking_ref: None | TypeOfParkingRef = field(
+    type_of_parking_ref: TypeOfParkingRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfParkingRef",
@@ -239,7 +239,7 @@ class FareTableSpecificsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tariff_zone_ref: None | TariffZoneRef = field(
+    tariff_zone_ref: TariffZoneRef | None = field(
         default=None,
         metadata={
             "name": "TariffZoneRef",
@@ -247,7 +247,7 @@ class FareTableSpecificsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_section_ref: None | FareSectionRef = field(
+    fare_section_ref: FareSectionRef | None = field(
         default=None,
         metadata={
             "name": "FareSectionRef",
@@ -255,7 +255,7 @@ class FareTableSpecificsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_type: None | RelativeDirectionEnumeration = field(
+    direction_type: RelativeDirectionEnumeration | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -264,7 +264,7 @@ class FareTableSpecificsStructure:
             "empty_value": "both",
         },
     )
-    routing_type: None | RoutingTypeEnumeration = field(
+    routing_type: RoutingTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "RoutingType",
@@ -273,7 +273,7 @@ class FareTableSpecificsStructure:
             "empty_value": "both",
         },
     )
-    fare_class: None | FareClass = field(
+    fare_class: FareClass | None = field(
         default=None,
         metadata={
             "name": "FareClass",
@@ -281,7 +281,7 @@ class FareTableSpecificsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    class_of_use_ref: None | ClassOfUseRef = field(
+    class_of_use_ref: ClassOfUseRef | None = field(
         default=None,
         metadata={
             "name": "ClassOfUseRef",
@@ -290,7 +290,7 @@ class FareTableSpecificsStructure:
         },
     )
     facility_set_ref: (
-        None | ServiceFacilitySetRef | SiteFacilitySetRef | FacilitySetRef
+        ServiceFacilitySetRef | SiteFacilitySetRef | FacilitySetRef | None
     ) = field(
         default=None,
         metadata={
@@ -314,7 +314,7 @@ class FareTableSpecificsStructure:
             ),
         },
     )
-    type_of_product_category_ref: None | TypeOfProductCategoryRef = field(
+    type_of_product_category_ref: TypeOfProductCategoryRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfProductCategoryRef",
@@ -322,7 +322,7 @@ class FareTableSpecificsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_service_ref: None | TypeOfServiceRef = field(
+    type_of_service_ref: TypeOfServiceRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfServiceRef",
@@ -331,13 +331,13 @@ class FareTableSpecificsStructure:
         },
     )
     choice: (
-        None
-        | TemplateServiceJourneyRef
+        TemplateServiceJourneyRef
         | ServiceJourneyRef
         | SingleJourneyRef
         | TrainNumberRef
         | GroupOfServicesRef
         | GroupOfSingleJourneysRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -377,8 +377,7 @@ class FareTableSpecificsStructure:
         },
     )
     choice_1: (
-        None
-        | RetailDeviceRef
+        RetailDeviceRef
         | OnlineServiceRef
         | VehicleRentalServiceRef
         | VehicleSharingServiceRef
@@ -441,6 +440,7 @@ class FareTableSpecificsStructure:
         | VehicleEquipmentRef
         | PassengerEquipmentRef
         | EquipmentRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -764,7 +764,7 @@ class FareTableSpecificsStructure:
             ),
         },
     )
-    type_of_fare_product_ref: None | TypeOfFareProductRef = field(
+    type_of_fare_product_ref: TypeOfFareProductRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfFareProductRef",
@@ -773,7 +773,7 @@ class FareTableSpecificsStructure:
         },
     )
     distribution_channel_ref_or_group_of_distribution_channels_ref: (
-        None | DistributionChannelRef | GroupOfDistributionChannelsRef
+        DistributionChannelRef | GroupOfDistributionChannelsRef | None
     ) = field(
         default=None,
         metadata={
@@ -792,7 +792,7 @@ class FareTableSpecificsStructure:
             ),
         },
     )
-    payment_method: None | PaymentMethodEnumeration = field(
+    payment_method: PaymentMethodEnumeration | None = field(
         default=None,
         metadata={
             "name": "PaymentMethod",
@@ -800,7 +800,7 @@ class FareTableSpecificsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_payment_method_ref: None | TypeOfPaymentMethodRef = field(
+    type_of_payment_method_ref: TypeOfPaymentMethodRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfPaymentMethodRef",
@@ -808,7 +808,7 @@ class FareTableSpecificsStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_travel_document_ref: None | TypeOfTravelDocumentRef = field(
+    type_of_travel_document_ref: TypeOfTravelDocumentRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfTravelDocumentRef",

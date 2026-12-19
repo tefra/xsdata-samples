@@ -40,7 +40,7 @@ class TpegJunction(TpegPoint):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    name: None | TpegJunctionPointDescriptor = field(
+    name: TpegJunctionPointDescriptor | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -64,7 +64,7 @@ class TpegJunction(TpegPoint):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    tpeg_junction_extension: None | ExtensionType = field(
+    tpeg_junction_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegJunctionExtension",

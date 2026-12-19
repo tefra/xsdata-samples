@@ -23,7 +23,7 @@ class EmdretrievePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        emdretrieve_rsp: None | EmdretrieveRsp = field(
+        emdretrieve_rsp: EmdretrieveRsp | None = field(
             default=None,
             metadata={
                 "name": "EMDRetrieveRsp",
@@ -31,7 +31,7 @@ class EmdretrievePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | EmdretrievePortTypeServiceOutput.Body.Fault = field(
+        fault: EmdretrievePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class EmdretrievePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class EmdretrievePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | EmdretrievePortTypeServiceOutput.Body.Fault.Detail
+                EmdretrievePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class EmdretrievePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

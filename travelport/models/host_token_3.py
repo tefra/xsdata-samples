@@ -43,7 +43,7 @@ class HostToken3:
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
     value: str = field()
-    host: None | str = field(
+    host: str | None = field(
         default=None,
         metadata={
             "name": "Host",
@@ -52,21 +52,21 @@ class HostToken3:
             "max_length": 5,
         },
     )
-    key: None | object = field(
+    key: object | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus4 = field(
+    el_stat: TypeElementStatus4 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

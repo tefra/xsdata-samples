@@ -23,7 +23,7 @@ class UimetaDataRetrievePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        uimeta_data_retrieve_rsp: None | UimetaDataRetrieveRsp = field(
+        uimeta_data_retrieve_rsp: UimetaDataRetrieveRsp | None = field(
             default=None,
             metadata={
                 "name": "UIMetaDataRetrieveRsp",
@@ -31,7 +31,7 @@ class UimetaDataRetrievePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
             },
         )
-        fault: None | UimetaDataRetrievePortTypeServiceOutput.Body.Fault = (
+        fault: UimetaDataRetrievePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class UimetaDataRetrievePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class UimetaDataRetrievePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | UimetaDataRetrievePortTypeServiceOutput.Body.Fault.Detail
+                UimetaDataRetrievePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class UimetaDataRetrievePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

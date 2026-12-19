@@ -59,7 +59,7 @@ class Row:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -67,14 +67,14 @@ class Row:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -90,7 +90,7 @@ class Row:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -98,21 +98,21 @@ class Row:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    rowsep: None | str = field(
+    rowsep: str | None = field(
         default=None,
         metadata={
             "name": "ROWSEP",
@@ -120,7 +120,7 @@ class Row:
             "pattern": r"[0-1]",
         },
     )
-    valign: None | ValignEnumSimple = field(
+    valign: ValignEnumSimple | None = field(
         default=None,
         metadata={
             "name": "VALIGN",

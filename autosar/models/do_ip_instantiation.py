@@ -121,7 +121,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DoIpInstantiation.ShortNameFragments = field(
+    short_name_fragments: DoIpInstantiation.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -129,7 +129,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -137,7 +137,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -145,7 +145,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -153,7 +153,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -161,7 +161,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -169,7 +169,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DoIpInstantiation.Annotations = field(
+    annotations: DoIpInstantiation.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -177,7 +177,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    eid: None | PositiveUnlimitedInteger = field(
+    eid: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "EID",
@@ -185,7 +185,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    entity_status_max_byte_field_use: None | Boolean = field(
+    entity_status_max_byte_field_use: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENTITY-STATUS-MAX-BYTE-FIELD-USE",
@@ -193,7 +193,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    gid: None | PositiveUnlimitedInteger = field(
+    gid: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "GID",
@@ -201,7 +201,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    gid_invalidity_pattern: None | PositiveInteger = field(
+    gid_invalidity_pattern: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "GID-INVALIDITY-PATTERN",
@@ -209,7 +209,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    logical_address: None | PositiveInteger = field(
+    logical_address: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOGICAL-ADDRESS",
@@ -217,7 +217,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_request_bytes: None | PositiveInteger = field(
+    max_request_bytes: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-REQUEST-BYTES",
@@ -225,7 +225,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_interfaces: None | DoIpInstantiation.NetworkInterfaces = field(
+    network_interfaces: DoIpInstantiation.NetworkInterfaces | None = field(
         default=None,
         metadata={
             "name": "NETWORK-INTERFACES",
@@ -233,7 +233,7 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    request_configurations: None | DoIpInstantiation.RequestConfigurations = (
+    request_configurations: DoIpInstantiation.RequestConfigurations | None = (
         field(
             default=None,
             metadata={
@@ -243,7 +243,7 @@ class DoIpInstantiation:
             },
         )
     )
-    vin_invalidity_pattern: None | PositiveInteger = field(
+    vin_invalidity_pattern: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "VIN-INVALIDITY-PATTERN",
@@ -251,14 +251,14 @@ class DoIpInstantiation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -266,7 +266,7 @@ class DoIpInstantiation:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

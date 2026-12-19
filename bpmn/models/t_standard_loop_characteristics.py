@@ -13,7 +13,7 @@ class TStandardLoopCharacteristics(TLoopCharacteristics):
     class Meta:
         name = "tStandardLoopCharacteristics"
 
-    loop_condition: None | TExpression = field(
+    loop_condition: TExpression | None = field(
         default=None,
         metadata={
             "name": "loopCondition",
@@ -28,7 +28,7 @@ class TStandardLoopCharacteristics(TLoopCharacteristics):
             "type": "Attribute",
         },
     )
-    loop_maximum: None | int = field(
+    loop_maximum: int | None = field(
         default=None,
         metadata={
             "name": "loopMaximum",

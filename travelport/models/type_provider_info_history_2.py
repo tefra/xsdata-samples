@@ -25,7 +25,7 @@ class TypeProviderInfoHistory2(TypeKeyElement2):
     class Meta:
         name = "typeProviderInfoHistory"
 
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -34,7 +34,7 @@ class TypeProviderInfoHistory2(TypeKeyElement2):
             "max_length": 5,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -43,7 +43,7 @@ class TypeProviderInfoHistory2(TypeKeyElement2):
             "max_length": 10,
         },
     )
-    iatacode: None | str = field(
+    iatacode: str | None = field(
         default=None,
         metadata={
             "name": "IATACode",

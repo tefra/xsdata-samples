@@ -15,7 +15,7 @@ class ScheduledStopPointRefsRelStructure(OneToManyRelationshipStructure):
         name = "scheduledStopPointRefs_RelStructure"
 
     scheduled_stop_point_ref: (
-        None | FareScheduledStopPointRef | ScheduledStopPointRef
+        FareScheduledStopPointRef | ScheduledStopPointRef | None
     ) = field(
         default=None,
         metadata={

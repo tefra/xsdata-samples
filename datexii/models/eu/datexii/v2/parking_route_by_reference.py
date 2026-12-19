@@ -27,7 +27,7 @@ class ParkingRouteByReference(ParkingRoute):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    parking_route_by_reference_extension: None | ExtensionType = field(
+    parking_route_by_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingRouteByReferenceExtension",

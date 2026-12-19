@@ -120,7 +120,7 @@ class AirCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_occurs": 999,
         },
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",
@@ -156,7 +156,7 @@ class AirCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_occurs": 999,
         },
     )
-    delivery_info: None | DeliveryInfo1 = field(
+    delivery_info: DeliveryInfo1 | None = field(
         default=None,
         metadata={
             "name": "DeliveryInfo",
@@ -227,7 +227,7 @@ class AirCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "type": "Attribute",
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",
@@ -256,7 +256,7 @@ class AirCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "type": "Attribute",
         },
     )
-    channel_id: None | str = field(
+    channel_id: str | None = field(
         default=None,
         metadata={
             "name": "ChannelId",
@@ -265,7 +265,7 @@ class AirCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_length": 4,
         },
     )
-    nscc: None | str = field(
+    nscc: str | None = field(
         default=None,
         metadata={
             "name": "NSCC",

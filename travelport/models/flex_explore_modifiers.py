@@ -55,14 +55,14 @@ class FlexExploreModifiers:
             "type": "Attribute",
         }
     )
-    radius: None | int = field(
+    radius: int | None = field(
         default=None,
         metadata={
             "name": "Radius",
             "type": "Attribute",
         },
     )
-    group_name: None | str = field(
+    group_name: str | None = field(
         default=None,
         metadata={
             "name": "GroupName",

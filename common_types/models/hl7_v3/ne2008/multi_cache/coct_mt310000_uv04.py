@@ -46,7 +46,7 @@ class CoctMt310000Uv04AcommodationRequestor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -68,7 +68,7 @@ class CoctMt310000Uv04AcommodationRequestor:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -108,7 +108,7 @@ class CoctMt310000Uv04Location:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -131,7 +131,7 @@ class CoctMt310000Uv04Location:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -159,7 +159,7 @@ class CoctMt310000Uv04MedicalService:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -181,7 +181,7 @@ class CoctMt310000Uv04MedicalService:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -218,7 +218,7 @@ class CoctMt310000Uv04MinimumAvailableAccommodation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -240,7 +240,7 @@ class CoctMt310000Uv04MinimumAvailableAccommodation:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -277,7 +277,7 @@ class CoctMt310000Uv04AccommodationRequestorRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -293,14 +293,14 @@ class CoctMt310000Uv04AccommodationRequestorRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cs = field(
+    code: Cs | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    accommodation_requestor: None | CoctMt310000Uv04AcommodationRequestor = (
+    accommodation_requestor: CoctMt310000Uv04AcommodationRequestor | None = (
         field(
             default=None,
             metadata={
@@ -311,7 +311,7 @@ class CoctMt310000Uv04AccommodationRequestorRole:
             },
         )
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -339,7 +339,7 @@ class CoctMt310000Uv04PertinentInformation1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -356,7 +356,7 @@ class CoctMt310000Uv04PertinentInformation1:
         },
     )
     minimum_available_accommodation: (
-        None | CoctMt310000Uv04MinimumAvailableAccommodation
+        CoctMt310000Uv04MinimumAvailableAccommodation | None
     ) = field(
         metadata={
             "name": "minimumAvailableAccommodation",
@@ -365,7 +365,7 @@ class CoctMt310000Uv04PertinentInformation1:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -401,7 +401,7 @@ class CoctMt310000Uv04PertinentInformation3:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -424,7 +424,7 @@ class CoctMt310000Uv04PertinentInformation3:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -460,7 +460,7 @@ class CoctMt310000Uv04Author:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -483,7 +483,7 @@ class CoctMt310000Uv04Author:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -514,7 +514,7 @@ class CoctMt310000Uv04Encounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -530,7 +530,7 @@ class CoctMt310000Uv04Encounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | Ii = field(
+    id: Ii | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -551,7 +551,7 @@ class CoctMt310000Uv04Encounter:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -591,7 +591,7 @@ class CoctMt310000Uv04AccommodationRequested:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -613,7 +613,7 @@ class CoctMt310000Uv04AccommodationRequested:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    effective_time: None | TsExplicit = field(
+    effective_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -627,7 +627,7 @@ class CoctMt310000Uv04AccommodationRequested:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -664,7 +664,7 @@ class CoctMt310000Uv04PertinentInformation2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -686,7 +686,7 @@ class CoctMt310000Uv04PertinentInformation2:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -722,7 +722,7 @@ class CoctMt310000Uv04InFulfillmentOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -745,7 +745,7 @@ class CoctMt310000Uv04InFulfillmentOf:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -773,7 +773,7 @@ class CoctMt310000Uv04AccomodationSupplied:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -822,7 +822,7 @@ class CoctMt310000Uv04AccomodationSupplied:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    pertinent_information1: None | CoctMt310000Uv04PertinentInformation1 = (
+    pertinent_information1: CoctMt310000Uv04PertinentInformation1 | None = (
         field(
             default=None,
             metadata={
@@ -840,7 +840,7 @@ class CoctMt310000Uv04AccomodationSupplied:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

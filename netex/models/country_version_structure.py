@@ -14,7 +14,7 @@ class CountryVersionStructure(PlaceVersionStructure):
     class Meta:
         name = "Country_VersionStructure"
 
-    uic_code: None | PrivateCodeStructure = field(
+    uic_code: PrivateCodeStructure | None = field(
         default=None,
         metadata={
             "name": "UicCode",
@@ -22,7 +22,7 @@ class CountryVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_names: None | AlternativeNamesRelStructure = field(
+    alternative_names: AlternativeNamesRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeNames",
@@ -30,7 +30,7 @@ class CountryVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    principality: None | str = field(
+    principality: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -15,14 +15,14 @@ class PagesFormType:
     class Meta:
         name = "pagesFormType"
 
-    searches: None | PagesSearchType = field(
+    searches: PagesSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sort_fields: None | PageSortListType = field(
+    sort_fields: PageSortListType | None = field(
         default=None,
         metadata={
             "name": "sortFields",
@@ -30,14 +30,14 @@ class PagesFormType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    facets: None | PagesFacetsType = field(
+    facets: PagesFacetsType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    media_form: None | MediaForm = field(
+    media_form: MediaForm | None = field(
         default=None,
         metadata={
             "name": "mediaForm",
@@ -45,7 +45,7 @@ class PagesFormType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    highlight: None | bool = field(
+    highlight: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

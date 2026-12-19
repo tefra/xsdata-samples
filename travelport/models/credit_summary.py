@@ -15,7 +15,7 @@ class CreditSummary:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",

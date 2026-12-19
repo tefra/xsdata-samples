@@ -12,14 +12,14 @@ class TypeWeight:
     class Meta:
         name = "typeWeight"
 
-    value: None | int = field(
+    value: int | None = field(
         default=None,
         metadata={
             "name": "Value",
             "type": "Attribute",
         },
     )
-    unit: None | TypeUnitWeight = field(
+    unit: TypeUnitWeight | None = field(
         default=None,
         metadata={
             "name": "Unit",

@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class PercValueType:
-    amount: None | AmountType = field(
+    amount: AmountType | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -22,7 +22,7 @@ class PercValueType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    percentage: None | PercentType = field(
+    percentage: PercentType | None = field(
         default=None,
         metadata={
             "name": "Percentage",

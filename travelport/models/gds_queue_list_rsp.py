@@ -32,7 +32,7 @@ class GdsQueueListRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/gdsQueue_v52_0"
 
-    next_result_reference: None | NextResultReference1 = field(
+    next_result_reference: NextResultReference1 | None = field(
         default=None,
         metadata={
             "name": "NextResultReference",
@@ -48,14 +48,14 @@ class GdsQueueListRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    more_pnrexists: None | bool = field(
+    more_pnrexists: bool | None = field(
         default=None,
         metadata={
             "name": "MorePNRExists",
             "type": "Attribute",
         },
     )
-    queue_session_token: None | str = field(
+    queue_session_token: str | None = field(
         default=None,
         metadata={
             "name": "QueueSessionToken",

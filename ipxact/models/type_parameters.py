@@ -67,14 +67,14 @@ class ServiceTypeDef:
             "type": "Element",
         },
     )
-    type_parameters: None | TypeParameters = field(
+    type_parameters: TypeParameters | None = field(
         default=None,
         metadata={
             "name": "typeParameters",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -102,7 +102,7 @@ class ServiceTypeDef:
     @dataclass(kw_only=True)
     class TypeDefinition:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

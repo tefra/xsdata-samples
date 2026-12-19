@@ -22,7 +22,7 @@ class TypeAssociatedRemarkWithSegmentRef6(TypeAssociatedRemark6):
     class Meta:
         name = "typeAssociatedRemarkWithSegmentRef"
 
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",

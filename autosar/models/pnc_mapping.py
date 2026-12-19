@@ -124,7 +124,7 @@ class PncMapping:
     class Meta:
         name = "PNC-MAPPING"
 
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -132,7 +132,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -140,7 +140,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -148,7 +148,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -157,7 +157,7 @@ class PncMapping:
         },
     )
     dynamic_pnc_mapping_pdu_group_refs: (
-        None | PncMapping.DynamicPncMappingPduGroupRefs
+        PncMapping.DynamicPncMappingPduGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -166,7 +166,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ident: None | PncMappingIdent = field(
+    ident: PncMappingIdent | None = field(
         default=None,
         metadata={
             "name": "IDENT",
@@ -174,7 +174,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_channel_refs: None | PncMapping.PhysicalChannelRefs = field(
+    physical_channel_refs: PncMapping.PhysicalChannelRefs | None = field(
         default=None,
         metadata={
             "name": "PHYSICAL-CHANNEL-REFS",
@@ -183,7 +183,7 @@ class PncMapping:
         },
     )
     pnc_consumed_provided_service_instance_groups: (
-        None | PncMapping.PncConsumedProvidedServiceInstanceGroups
+        PncMapping.PncConsumedProvidedServiceInstanceGroups | None
     ) = field(
         default=None,
         metadata={
@@ -192,7 +192,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_group_refs: None | PncMapping.PncGroupRefs = field(
+    pnc_group_refs: PncMapping.PncGroupRefs | None = field(
         default=None,
         metadata={
             "name": "PNC-GROUP-REFS",
@@ -200,7 +200,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_identifier: None | PositiveInteger = field(
+    pnc_identifier: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PNC-IDENTIFIER",
@@ -208,7 +208,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_pdur_group_refs: None | PncMapping.PncPdurGroupRefs = field(
+    pnc_pdur_group_refs: PncMapping.PncPdurGroupRefs | None = field(
         default=None,
         metadata={
             "name": "PNC-PDUR-GROUP-REFS",
@@ -216,7 +216,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_wakeup_enable: None | Boolean = field(
+    pnc_wakeup_enable: Boolean | None = field(
         default=None,
         metadata={
             "name": "PNC-WAKEUP-ENABLE",
@@ -225,7 +225,7 @@ class PncMapping:
         },
     )
     relevant_for_dynamic_pnc_mapping_refs: (
-        None | PncMapping.RelevantForDynamicPncMappingRefs
+        PncMapping.RelevantForDynamicPncMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -234,7 +234,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_instance_refs: None | PncMapping.ServiceInstanceRefs = field(
+    service_instance_refs: PncMapping.ServiceInstanceRefs | None = field(
         default=None,
         metadata={
             "name": "SERVICE-INSTANCE-REFS",
@@ -242,7 +242,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -250,7 +250,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vfc_irefs: None | PncMapping.VfcIrefs = field(
+    vfc_irefs: PncMapping.VfcIrefs | None = field(
         default=None,
         metadata={
             "name": "VFC-IREFS",
@@ -258,7 +258,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_frame_refs: None | PncMapping.WakeupFrameRefs = field(
+    wakeup_frame_refs: PncMapping.WakeupFrameRefs | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-FRAME-REFS",
@@ -266,7 +266,7 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -274,14 +274,14 @@ class PncMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

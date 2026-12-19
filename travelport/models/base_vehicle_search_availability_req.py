@@ -23,7 +23,7 @@ class BaseVehicleSearchAvailabilityReq(BaseSearchReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         }
     )
-    vehicle_search_modifiers: None | VehicleSearchModifiers = field(
+    vehicle_search_modifiers: VehicleSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "VehicleSearchModifiers",
@@ -31,7 +31,7 @@ class BaseVehicleSearchAvailabilityReq(BaseSearchReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",

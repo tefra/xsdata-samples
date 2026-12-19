@@ -114,7 +114,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
         }
     )
     short_name_fragments: (
-        None | DiagnosticRequestOnBoardMonitoringTestResults.ShortNameFragments
+        DiagnosticRequestOnBoardMonitoringTestResults.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -123,7 +123,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -131,7 +131,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -139,7 +139,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -147,7 +147,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -155,7 +155,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -164,7 +164,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
         },
     )
     annotations: (
-        None | DiagnosticRequestOnBoardMonitoringTestResults.Annotations
+        DiagnosticRequestOnBoardMonitoringTestResults.Annotations | None
     ) = field(
         default=None,
         metadata={
@@ -173,7 +173,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -182,8 +182,8 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
         },
     )
     access_permission_ref: (
-        None
-        | DiagnosticRequestOnBoardMonitoringTestResults.AccessPermissionRef
+        DiagnosticRequestOnBoardMonitoringTestResults.AccessPermissionRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -193,8 +193,8 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
         },
     )
     diagnostic_test_result_refs: (
-        None
-        | DiagnosticRequestOnBoardMonitoringTestResults.DiagnosticTestResultRefs
+        DiagnosticRequestOnBoardMonitoringTestResults.DiagnosticTestResultRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -204,8 +204,8 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
         },
     )
     request_on_board_monitoring_test_results_class_ref: (
-        None
-        | DiagnosticRequestOnBoardMonitoringTestResults.RequestOnBoardMonitoringTestResultsClassRef
+        DiagnosticRequestOnBoardMonitoringTestResults.RequestOnBoardMonitoringTestResultsClassRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -215,7 +215,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
         },
     )
     test_result_ref: (
-        None | DiagnosticRequestOnBoardMonitoringTestResults.TestResultRef
+        DiagnosticRequestOnBoardMonitoringTestResults.TestResultRef | None
     ) = field(
         default=None,
         metadata={
@@ -224,14 +224,14 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -239,7 +239,7 @@ class DiagnosticRequestOnBoardMonitoringTestResults:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

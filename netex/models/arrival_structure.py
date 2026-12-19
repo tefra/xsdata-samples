@@ -31,7 +31,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ArrivalStructure:
-    time: None | XmlTime = field(
+    time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "Time",
@@ -39,7 +39,7 @@ class ArrivalStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_offset: None | int = field(
+    day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DayOffset",
@@ -48,7 +48,7 @@ class ArrivalStructure:
             "empty_value": "0",
         },
     )
-    for_alighting: None | bool = field(
+    for_alighting: bool | None = field(
         default=None,
         metadata={
             "name": "ForAlighting",
@@ -57,7 +57,7 @@ class ArrivalStructure:
             "empty_value": "true",
         },
     )
-    is_flexible: None | bool = field(
+    is_flexible: bool | None = field(
         default=None,
         metadata={
             "name": "IsFlexible",
@@ -66,7 +66,7 @@ class ArrivalStructure:
             "empty_value": "false",
         },
     )
-    journey_part_ref: None | JourneyPartRef = field(
+    journey_part_ref: JourneyPartRef | None = field(
         default=None,
         metadata={
             "name": "JourneyPartRef",
@@ -74,7 +74,7 @@ class ArrivalStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_meetings: None | JourneyMeetingViewsRelStructure = field(
+    journey_meetings: JourneyMeetingViewsRelStructure | None = field(
         default=None,
         metadata={
             "name": "journeyMeetings",
@@ -82,14 +82,14 @@ class ArrivalStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    interchanges: None | ServiceJourneyInterchangesRelStructure = field(
+    interchanges: ServiceJourneyInterchangesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    interchange_rules: None | InterchangeRulesRelStructure = field(
+    interchange_rules: InterchangeRulesRelStructure | None = field(
         default=None,
         metadata={
             "name": "interchangeRules",
@@ -98,7 +98,7 @@ class ArrivalStructure:
         },
     )
     time_demand_type_ref_or_timeband_ref: (
-        None | TimeDemandTypeRef | TimebandRef
+        TimeDemandTypeRef | TimebandRef | None
     ) = field(
         default=None,
         metadata={
@@ -117,7 +117,7 @@ class ArrivalStructure:
             ),
         },
     )
-    duty_part_ref: None | DutyPartRef = field(
+    duty_part_ref: DutyPartRef | None = field(
         default=None,
         metadata={
             "name": "DutyPartRef",
@@ -126,11 +126,11 @@ class ArrivalStructure:
         },
     )
     choice: (
-        None
-        | VehicleJourneyStopAssignmentRef
+        VehicleJourneyStopAssignmentRef
         | DynamicStopAssignmentRef
         | PassengerStopAssignmentRef
         | QuayAssignmentView
+        | None
     ) = field(
         default=None,
         metadata={
@@ -159,7 +159,7 @@ class ArrivalStructure:
             ),
         },
     )
-    dynamic_stop_assignment: None | DynamicStopAssignment = field(
+    dynamic_stop_assignment: DynamicStopAssignment | None = field(
         default=None,
         metadata={
             "name": "DynamicStopAssignment",
@@ -167,7 +167,7 @@ class ArrivalStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accessibility_assessment: None | AccessibilityAssessment = field(
+    accessibility_assessment: AccessibilityAssessment | None = field(
         default=None,
         metadata={
             "name": "AccessibilityAssessment",
@@ -175,7 +175,7 @@ class ArrivalStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    check_constraint: None | CheckConstraint = field(
+    check_constraint: CheckConstraint | None = field(
         default=None,
         metadata={
             "name": "CheckConstraint",
@@ -183,7 +183,7 @@ class ArrivalStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",

@@ -30,7 +30,7 @@ class PixconsumerPrpaIn201301UvrequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",
@@ -52,7 +52,7 @@ class PixconsumerPrpaIn201301UvsecuredRequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",
@@ -80,7 +80,7 @@ class PixconsumerPrpaIn201302UvrequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",
@@ -102,7 +102,7 @@ class PixconsumerPrpaIn201302UvsecuredRequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",

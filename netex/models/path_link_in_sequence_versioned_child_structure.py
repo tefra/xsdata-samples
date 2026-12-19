@@ -28,7 +28,7 @@ class PathLinkInSequenceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    reverse: None | bool = field(
+    reverse: bool | None = field(
         default=None,
         metadata={
             "name": "Reverse",
@@ -36,7 +36,7 @@ class PathLinkInSequenceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    heading: None | PathHeadingEnumeration = field(
+    heading: PathHeadingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Heading",
@@ -44,7 +44,7 @@ class PathLinkInSequenceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transition: None | TransitionEnumeration = field(
+    transition: TransitionEnumeration | None = field(
         default=None,
         metadata={
             "name": "Transition",
@@ -52,7 +52,7 @@ class PathLinkInSequenceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    instruction: None | MultilingualString = field(
+    instruction: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Instruction",
@@ -60,7 +60,7 @@ class PathLinkInSequenceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -68,7 +68,7 @@ class PathLinkInSequenceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    views: None | PathLinkInSequenceVersionedChildStructure.Views = field(
+    views: PathLinkInSequenceVersionedChildStructure.Views | None = field(
         default=None,
         metadata={
             "type": "Element",

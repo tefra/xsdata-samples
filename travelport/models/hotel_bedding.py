@@ -33,21 +33,21 @@ class HotelBedding:
             "max_length": 15,
         }
     )
-    number_of_beds: None | int = field(
+    number_of_beds: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfBeds",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    content: None | str = field(
+    content: str | None = field(
         default=None,
         metadata={
             "name": "Content",

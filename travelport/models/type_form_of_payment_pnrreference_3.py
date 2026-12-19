@@ -20,7 +20,7 @@ class TypeFormOfPaymentPnrreference3:
     class Meta:
         name = "typeFormOfPaymentPNRReference"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

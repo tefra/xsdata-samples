@@ -26,7 +26,7 @@ class VehicleSearchServicePortTypeServiceOutput:
     @dataclass(kw_only=True)
     class Body:
         vehicle_search_availability_rsp: (
-            None | VehicleSearchAvailabilityRsp
+            VehicleSearchAvailabilityRsp | None
         ) = field(
             default=None,
             metadata={
@@ -35,7 +35,7 @@ class VehicleSearchServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
             },
         )
-        fault: None | VehicleSearchServicePortTypeServiceOutput.Body.Fault = (
+        fault: VehicleSearchServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -59,7 +59,7 @@ class VehicleSearchServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class VehicleSearchServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | VehicleSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                VehicleSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class VehicleSearchServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

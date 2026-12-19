@@ -78,7 +78,7 @@ class RailPreference2(TypeBasePreference2):
         name = "RailPreference"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
@@ -86,14 +86,14 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 25,
         },
     )
-    arrival_geo_political_area_type: None | TypeGeoPoliticalAreaType2 = field(
+    arrival_geo_political_area_type: TypeGeoPoliticalAreaType2 | None = field(
         default=None,
         metadata={
             "name": "ArrivalGeoPoliticalAreaType",
             "type": "Attribute",
         },
     )
-    arrival_geo_political_area_code: None | str = field(
+    arrival_geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalGeoPoliticalAreaCode",
@@ -101,14 +101,14 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 6,
         },
     )
-    bench_mark_amount: None | str = field(
+    bench_mark_amount: str | None = field(
         default=None,
         metadata={
             "name": "BenchMarkAmount",
             "type": "Attribute",
         },
     )
-    connection_geo_political_area_type: None | TypeGeoPoliticalAreaType2 = (
+    connection_geo_political_area_type: TypeGeoPoliticalAreaType2 | None = (
         field(
             default=None,
             metadata={
@@ -117,7 +117,7 @@ class RailPreference2(TypeBasePreference2):
             },
         )
     )
-    connection_geo_political_area_code: None | str = field(
+    connection_geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "ConnectionGeoPoliticalAreaCode",
@@ -125,7 +125,7 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 6,
         },
     )
-    contract_code: None | str = field(
+    contract_code: str | None = field(
         default=None,
         metadata={
             "name": "ContractCode",
@@ -133,7 +133,7 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 25,
         },
     )
-    corporate_id: None | str = field(
+    corporate_id: str | None = field(
         default=None,
         metadata={
             "name": "CorporateID",
@@ -141,7 +141,7 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 25,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -150,28 +150,28 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 10,
         },
     )
-    travel_start_date: None | XmlDate = field(
+    travel_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TravelStartDate",
             "type": "Attribute",
         },
     )
-    travel_end_date: None | XmlDate = field(
+    travel_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TravelEndDate",
             "type": "Attribute",
         },
     )
-    domestic_trip_journey_hours: None | int = field(
+    domestic_trip_journey_hours: int | None = field(
         default=None,
         metadata={
             "name": "DomesticTripJourneyHours",
             "type": "Attribute",
         },
     )
-    starting_train_number: None | str = field(
+    starting_train_number: str | None = field(
         default=None,
         metadata={
             "name": "StartingTrainNumber",
@@ -179,7 +179,7 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 10,
         },
     )
-    ending_train_number: None | str = field(
+    ending_train_number: str | None = field(
         default=None,
         metadata={
             "name": "EndingTrainNumber",
@@ -187,28 +187,28 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 10,
         },
     )
-    international_trip_journey_hours: None | int = field(
+    international_trip_journey_hours: int | None = field(
         default=None,
         metadata={
             "name": "InternationalTripJourneyHours",
             "type": "Attribute",
         },
     )
-    max_employees_per_train: None | int = field(
+    max_employees_per_train: int | None = field(
         default=None,
         metadata={
             "name": "MaxEmployeesPerTrain",
             "type": "Attribute",
         },
     )
-    max_fare_amount: None | str = field(
+    max_fare_amount: str | None = field(
         default=None,
         metadata={
             "name": "MaxFareAmount",
             "type": "Attribute",
         },
     )
-    cabin_type: None | str = field(
+    cabin_type: str | None = field(
         default=None,
         metadata={
             "name": "CabinType",
@@ -217,35 +217,35 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 128,
         },
     )
-    gender_compartment_type: None | TypeRailGenderCompartment2 = field(
+    gender_compartment_type: TypeRailGenderCompartment2 | None = field(
         default=None,
         metadata={
             "name": "GenderCompartmentType",
             "type": "Attribute",
         },
     )
-    coach_compartment_type: None | TypeRailCoachCompartment2 = field(
+    coach_compartment_type: TypeRailCoachCompartment2 | None = field(
         default=None,
         metadata={
             "name": "CoachCompartmentType",
             "type": "Attribute",
         },
     )
-    seat_arrangement_type: None | TypeRailSeatArrangement2 = field(
+    seat_arrangement_type: TypeRailSeatArrangement2 | None = field(
         default=None,
         metadata={
             "name": "SeatArrangementType",
             "type": "Attribute",
         },
     )
-    seating_type: None | TypeRailSeating2 = field(
+    seating_type: TypeRailSeating2 | None = field(
         default=None,
         metadata={
             "name": "SeatingType",
             "type": "Attribute",
         },
     )
-    seat_position_misc_travel: None | str = field(
+    seat_position_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "SeatPositionMiscTravel",
@@ -253,7 +253,7 @@ class RailPreference2(TypeBasePreference2):
             "max_length": 6,
         },
     )
-    seat_position_ref_category: None | str = field(
+    seat_position_ref_category: str | None = field(
         default=None,
         metadata={
             "name": "SeatPositionRefCategory",
@@ -268,7 +268,7 @@ class RailPreference2(TypeBasePreference2):
             "type": "Attribute",
         },
     )
-    ticket_fulfillment_type: None | TypeRailTicketFulfillmentOption2 = field(
+    ticket_fulfillment_type: TypeRailTicketFulfillmentOption2 | None = field(
         default=None,
         metadata={
             "name": "TicketFulfillmentType",

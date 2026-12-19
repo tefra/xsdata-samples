@@ -35,7 +35,7 @@ class CabinInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
@@ -44,7 +44,7 @@ class CabinInfo:
             "max_length": 3,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -53,7 +53,7 @@ class CabinInfo:
             "max_length": 5,
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -61,7 +61,7 @@ class CabinInfo:
             "length": 1,
         },
     )
-    relative_location: None | str = field(
+    relative_location: str | None = field(
         default=None,
         metadata={
             "name": "RelativeLocation",
@@ -70,7 +70,7 @@ class CabinInfo:
             "max_length": 12,
         },
     )
-    deck_name: None | str = field(
+    deck_name: str | None = field(
         default=None,
         metadata={
             "name": "DeckName",
@@ -79,7 +79,7 @@ class CabinInfo:
             "max_length": 15,
         },
     )
-    bed_configuration: None | str = field(
+    bed_configuration: str | None = field(
         default=None,
         metadata={
             "name": "BedConfiguration",
@@ -88,7 +88,7 @@ class CabinInfo:
             "max_length": 10,
         },
     )
-    smoking_indicator: None | bool = field(
+    smoking_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "SmokingIndicator",

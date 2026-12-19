@@ -58,14 +58,14 @@ class AccountingRemark2:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
@@ -73,7 +73,7 @@ class AccountingRemark2:
             "max_length": 14,
         },
     )
-    type_in_gds: None | str = field(
+    type_in_gds: str | None = field(
         default=None,
         metadata={
             "name": "TypeInGds",
@@ -81,14 +81,14 @@ class AccountingRemark2:
             "max_length": 30,
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -104,14 +104,14 @@ class AccountingRemark2:
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus3 = field(
+    el_stat: TypeElementStatus3 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

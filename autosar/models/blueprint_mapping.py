@@ -33,7 +33,7 @@ class BlueprintMapping:
     class Meta:
         name = "BLUEPRINT-MAPPING"
 
-    blueprint_ref: None | BlueprintMapping.BlueprintRef = field(
+    blueprint_ref: BlueprintMapping.BlueprintRef | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-REF",
@@ -41,7 +41,7 @@ class BlueprintMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    derived_object_ref: None | BlueprintMapping.DerivedObjectRef = field(
+    derived_object_ref: BlueprintMapping.DerivedObjectRef | None = field(
         default=None,
         metadata={
             "name": "DERIVED-OBJECT-REF",
@@ -49,14 +49,14 @@ class BlueprintMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

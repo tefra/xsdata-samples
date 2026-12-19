@@ -35,7 +35,7 @@ class DataFormatTailoring:
     class Meta:
         name = "DATA-FORMAT-TAILORING"
 
-    class_tailorings: None | DataFormatTailoring.ClassTailorings = field(
+    class_tailorings: DataFormatTailoring.ClassTailorings | None = field(
         default=None,
         metadata={
             "name": "CLASS-TAILORINGS",
@@ -43,7 +43,7 @@ class DataFormatTailoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    constraint_tailorings: None | DataFormatTailoring.ConstraintTailorings = (
+    constraint_tailorings: DataFormatTailoring.ConstraintTailorings | None = (
         field(
             default=None,
             metadata={
@@ -53,14 +53,14 @@ class DataFormatTailoring:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

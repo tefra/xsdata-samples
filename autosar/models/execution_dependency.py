@@ -31,7 +31,7 @@ class ExecutionDependency:
     class Meta:
         name = "EXECUTION-DEPENDENCY"
 
-    process_state_iref: None | ModeInProcessInstanceRef = field(
+    process_state_iref: ModeInProcessInstanceRef | None = field(
         default=None,
         metadata={
             "name": "PROCESS-STATE-IREF",
@@ -39,14 +39,14 @@ class ExecutionDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

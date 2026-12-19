@@ -19,7 +19,7 @@ class Pcc:
         name = "PCC"
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    override_pcc: None | OverridePcc1 = field(
+    override_pcc: OverridePcc1 | None = field(
         default=None,
         metadata={
             "name": "OverridePCC",
@@ -36,7 +36,7 @@ class Pcc:
             "max_occurs": 5,
         },
     )
-    ticket_agency: None | TicketAgency = field(
+    ticket_agency: TicketAgency | None = field(
         default=None,
         metadata={
             "name": "TicketAgency",

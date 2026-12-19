@@ -43,7 +43,7 @@ class FieldGroupData2(TypeKeyTaggedElement2):
             "type": "Attribute",
         }
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

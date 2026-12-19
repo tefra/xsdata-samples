@@ -120,7 +120,7 @@ class BaseHeaderType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
         },
     )
-    data_provider: None | str = field(
+    data_provider: str | None = field(
         default=None,
         metadata={
             "name": "DataProvider",
@@ -129,7 +129,7 @@ class BaseHeaderType:
             "pattern": r".+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+",
         },
     )
-    metadata_provider: None | str = field(
+    metadata_provider: str | None = field(
         default=None,
         metadata={
             "name": "MetadataProvider",
@@ -138,7 +138,7 @@ class BaseHeaderType:
             "pattern": r".+\.base\.MetadataProvider=.+:METADATA_PROVIDERS\(.+\).+",
         },
     )
-    data_set_action: None | ActionType = field(
+    data_set_action: ActionType | None = field(
         default=None,
         metadata={
             "name": "DataSetAction",
@@ -155,7 +155,7 @@ class BaseHeaderType:
             "pattern": r"[A-Za-z0-9_@$\-]+",
         },
     )
-    extracted: None | XmlDateTime = field(
+    extracted: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "Extracted",
@@ -163,7 +163,7 @@ class BaseHeaderType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
         },
     )
-    reporting_begin: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    reporting_begin: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "ReportingBegin",
@@ -172,7 +172,7 @@ class BaseHeaderType:
             "pattern": r".{5}A1.*",
         },
     )
-    reporting_end: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    reporting_end: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "ReportingEnd",
@@ -181,7 +181,7 @@ class BaseHeaderType:
             "pattern": r".{5}A1.*",
         },
     )
-    embargo_date: None | XmlDateTime = field(
+    embargo_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "EmbargoDate",

@@ -220,7 +220,7 @@ class QuotePricingDetail:
 
 @dataclass(kw_only=True)
 class QuoteSummary:
-    total_number_of_line_items: None | TotalNumberOfLineItems = field(
+    total_number_of_line_items: TotalNumberOfLineItems | None = field(
         default=None,
         metadata={
             "name": "TotalNumberOfLineItems",
@@ -267,7 +267,7 @@ class QuoteType:
             "type": "Element",
         }
     )
-    quote_type_coded_other: None | QuoteTypeCodedOther = field(
+    quote_type_coded_other: QuoteTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "QuoteTypeCodedOther",
@@ -285,7 +285,7 @@ class TaxReference:
         }
     )
     tax_function_qualifier_coded_other: (
-        None | TaxFunctionQualifierCodedOther
+        TaxFunctionQualifierCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -299,21 +299,21 @@ class TaxReference:
             "type": "Element",
         }
     )
-    tax_category_coded_other: None | TaxCategoryCodedOther = field(
+    tax_category_coded_other: TaxCategoryCodedOther | None = field(
         default=None,
         metadata={
             "name": "TaxCategoryCodedOther",
             "type": "Element",
         },
     )
-    reason_tax_exempt_coded: None | ReasonTaxExemptCoded = field(
+    reason_tax_exempt_coded: ReasonTaxExemptCoded | None = field(
         default=None,
         metadata={
             "name": "ReasonTaxExemptCoded",
             "type": "Element",
         },
     )
-    reason_tax_exempt_coded_other: None | ReasonTaxExemptCodedOther = field(
+    reason_tax_exempt_coded_other: ReasonTaxExemptCodedOther | None = field(
         default=None,
         metadata={
             "name": "ReasonTaxExemptCodedOther",
@@ -326,35 +326,35 @@ class TaxReference:
             "type": "Element",
         }
     )
-    tax_type_coded_other: None | TaxTypeCodedOther = field(
+    tax_type_coded_other: TaxTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "TaxTypeCodedOther",
             "type": "Element",
         },
     )
-    tax_percent: None | TaxPercent = field(
+    tax_percent: TaxPercent | None = field(
         default=None,
         metadata={
             "name": "TaxPercent",
             "type": "Element",
         },
     )
-    tax_payment_method_coded: None | TaxPaymentMethodCoded = field(
+    tax_payment_method_coded: TaxPaymentMethodCoded | None = field(
         default=None,
         metadata={
             "name": "TaxPaymentMethodCoded",
             "type": "Element",
         },
     )
-    tax_payment_method_coded_other: None | TaxPaymentMethodCodedOther = field(
+    tax_payment_method_coded_other: TaxPaymentMethodCodedOther | None = field(
         default=None,
         metadata={
             "name": "TaxPaymentMethodCodedOther",
             "type": "Element",
         },
     )
-    taxable_amount: None | TaxableAmount = field(
+    taxable_amount: TaxableAmount | None = field(
         default=None,
         metadata={
             "name": "TaxableAmount",
@@ -362,7 +362,7 @@ class TaxReference:
         },
     )
     taxable_amount_in_tax_accounting_currency: (
-        None | TaxableAmountInTaxAccountingCurrency
+        TaxableAmountInTaxAccountingCurrency | None
     ) = field(
         default=None,
         metadata={
@@ -377,7 +377,7 @@ class TaxReference:
         }
     )
     tax_amount_in_tax_accounting_currency: (
-        None | TaxAmountInTaxAccountingCurrency
+        TaxAmountInTaxAccountingCurrency | None
     ) = field(
         default=None,
         metadata={
@@ -385,7 +385,7 @@ class TaxReference:
             "type": "Element",
         },
     )
-    tax_location: None | TaxLocation = field(
+    tax_location: TaxLocation | None = field(
         default=None,
         metadata={
             "name": "TaxLocation",
@@ -398,7 +398,7 @@ class TaxReference:
             "type": "Element",
         }
     )
-    tax_treatment_coded_other: None | TaxTreatmentCodedOther = field(
+    tax_treatment_coded_other: TaxTreatmentCodedOther | None = field(
         default=None,
         metadata={
             "name": "TaxTreatmentCodedOther",
@@ -415,7 +415,7 @@ class QuotationRequestReference:
             "type": "Element",
         }
     )
-    reference_release_number: None | ReferenceReleaseNumber = field(
+    reference_release_number: ReferenceReleaseNumber | None = field(
         default=None,
         metadata={
             "name": "ReferenceReleaseNumber",
@@ -432,133 +432,133 @@ class QuoteItemDetail:
             "type": "Element",
         }
     )
-    line_item_type: None | LineItemType = field(
+    line_item_type: LineItemType | None = field(
         default=None,
         metadata={
             "name": "LineItemType",
             "type": "Element",
         },
     )
-    parent_item_number: None | ParentItemNumber = field(
+    parent_item_number: ParentItemNumber | None = field(
         default=None,
         metadata={
             "name": "ParentItemNumber",
             "type": "Element",
         },
     )
-    item_identifiers: None | ItemIdentifiers = field(
+    item_identifiers: ItemIdentifiers | None = field(
         default=None,
         metadata={
             "name": "ItemIdentifiers",
             "type": "Element",
         },
     )
-    list_of_dimension: None | ListOfDimension = field(
+    list_of_dimension: ListOfDimension | None = field(
         default=None,
         metadata={
             "name": "ListOfDimension",
             "type": "Element",
         },
     )
-    total_quantity: None | TotalQuantity = field(
+    total_quantity: TotalQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalQuantity",
             "type": "Element",
         },
     )
-    max_back_order_quantity: None | MaxBackOrderQuantity = field(
+    max_back_order_quantity: MaxBackOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MaxBackOrderQuantity",
             "type": "Element",
         },
     )
-    list_of_quantity_coded: None | ListOfQuantityCoded = field(
+    list_of_quantity_coded: ListOfQuantityCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfQuantityCoded",
             "type": "Element",
         },
     )
-    off_catalog_flag: None | OffCatalogFlag = field(
+    off_catalog_flag: OffCatalogFlag | None = field(
         default=None,
         metadata={
             "name": "OffCatalogFlag",
             "type": "Element",
         },
     )
-    catalog_reference: None | CatalogReference = field(
+    catalog_reference: CatalogReference | None = field(
         default=None,
         metadata={
             "name": "CatalogReference",
             "type": "Element",
         },
     )
-    item_contract_references: None | ItemContractReferences = field(
+    item_contract_references: ItemContractReferences | None = field(
         default=None,
         metadata={
             "name": "ItemContractReferences",
             "type": "Element",
         },
     )
-    list_of_item_references: None | ListOfItemReferences = field(
+    list_of_item_references: ListOfItemReferences | None = field(
         default=None,
         metadata={
             "name": "ListOfItemReferences",
             "type": "Element",
         },
     )
-    country_of_origin: None | CountryOfOrigin = field(
+    country_of_origin: CountryOfOrigin | None = field(
         default=None,
         metadata={
             "name": "CountryOfOrigin",
             "type": "Element",
         },
     )
-    country_of_destination: None | CountryOfDestination = field(
+    country_of_destination: CountryOfDestination | None = field(
         default=None,
         metadata={
             "name": "CountryOfDestination",
             "type": "Element",
         },
     )
-    final_recipient: None | FinalRecipient = field(
+    final_recipient: FinalRecipient | None = field(
         default=None,
         metadata={
             "name": "FinalRecipient",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
             "type": "Element",
         },
     )
-    conditions_of_sale: None | ConditionsOfSale = field(
+    conditions_of_sale: ConditionsOfSale | None = field(
         default=None,
         metadata={
             "name": "ConditionsOfSale",
             "type": "Element",
         },
     )
-    hazardous_materials: None | HazardousMaterials = field(
+    hazardous_materials: HazardousMaterials | None = field(
         default=None,
         metadata={
             "name": "HazardousMaterials",
             "type": "Element",
         },
     )
-    quote_item_references: None | QuoteItemReferences = field(
+    quote_item_references: QuoteItemReferences | None = field(
         default=None,
         metadata={
             "name": "QuoteItemReferences",
             "type": "Element",
         },
     )
-    quote_item_party: None | QuoteItemParty = field(
+    quote_item_party: QuoteItemParty | None = field(
         default=None,
         metadata={
             "name": "QuoteItemParty",
@@ -601,28 +601,28 @@ class QuoteDetails:
             "type": "Element",
         }
     )
-    quote_pricing_detail: None | QuotePricingDetail = field(
+    quote_pricing_detail: QuotePricingDetail | None = field(
         default=None,
         metadata={
             "name": "QuotePricingDetail",
             "type": "Element",
         },
     )
-    quote_delivery_detail: None | QuoteDeliveryDetail = field(
+    quote_delivery_detail: QuoteDeliveryDetail | None = field(
         default=None,
         metadata={
             "name": "QuoteDeliveryDetail",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    quote_item_list_of_attachment: None | QuoteItemListOfAttachment = field(
+    quote_item_list_of_attachment: QuoteItemListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "QuoteItemListOfAttachment",
@@ -645,21 +645,21 @@ class QuoteHeader:
             "type": "Element",
         }
     )
-    quotation_request_reference: None | QuotationRequestReference = field(
+    quotation_request_reference: QuotationRequestReference | None = field(
         default=None,
         metadata={
             "name": "QuotationRequestReference",
             "type": "Element",
         },
     )
-    quote_type: None | QuoteType = field(
+    quote_type: QuoteType | None = field(
         default=None,
         metadata={
             "name": "QuoteType",
             "type": "Element",
         },
     )
-    purpose: None | Purpose = field(
+    purpose: Purpose | None = field(
         default=None,
         metadata={
             "name": "Purpose",
@@ -672,35 +672,35 @@ class QuoteHeader:
             "type": "Element",
         }
     )
-    quote_transport: None | QuoteTransport = field(
+    quote_transport: QuoteTransport | None = field(
         default=None,
         metadata={
             "name": "QuoteTransport",
             "type": "Element",
         },
     )
-    quote_currency: None | QuoteCurrency = field(
+    quote_currency: QuoteCurrency | None = field(
         default=None,
         metadata={
             "name": "QuoteCurrency",
             "type": "Element",
         },
     )
-    quote_allowance_or_charge: None | QuoteAllowanceOrCharge = field(
+    quote_allowance_or_charge: QuoteAllowanceOrCharge | None = field(
         default=None,
         metadata={
             "name": "QuoteAllowanceOrCharge",
             "type": "Element",
         },
     )
-    quote_terms_of_payment: None | QuoteTermsOfPayment = field(
+    quote_terms_of_payment: QuoteTermsOfPayment | None = field(
         default=None,
         metadata={
             "name": "QuoteTermsOfPayment",
             "type": "Element",
         },
     )
-    quote_terms_of_delivery: None | QuoteTermsOfDelivery = field(
+    quote_terms_of_delivery: QuoteTermsOfDelivery | None = field(
         default=None,
         metadata={
             "name": "QuoteTermsOfDelivery",
@@ -714,28 +714,28 @@ class QuoteHeader:
             "type": "Element",
         },
     )
-    quote_language: None | QuoteLanguage = field(
+    quote_language: QuoteLanguage | None = field(
         default=None,
         metadata={
             "name": "QuoteLanguage",
             "type": "Element",
         },
     )
-    general_notes: None | GeneralNotes = field(
+    general_notes: GeneralNotes | None = field(
         default=None,
         metadata={
             "name": "GeneralNotes",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    quote_list_of_attachment: None | QuoteListOfAttachment = field(
+    quote_list_of_attachment: QuoteListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "QuoteListOfAttachment",
@@ -764,21 +764,21 @@ class Quote:
             "type": "Element",
         }
     )
-    list_of_quote_details: None | ListOfQuoteDetails = field(
+    list_of_quote_details: ListOfQuoteDetails | None = field(
         default=None,
         metadata={
             "name": "ListOfQuoteDetails",
             "type": "Element",
         },
     )
-    list_of_quote_package_detail: None | ListOfQuotePackageDetail = field(
+    list_of_quote_package_detail: ListOfQuotePackageDetail | None = field(
         default=None,
         metadata={
             "name": "ListOfQuotePackageDetail",
             "type": "Element",
         },
     )
-    quote_summary: None | QuoteSummary = field(
+    quote_summary: QuoteSummary | None = field(
         default=None,
         metadata={
             "name": "QuoteSummary",

@@ -15,7 +15,7 @@ class A:
         name = "a"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

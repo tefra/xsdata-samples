@@ -20,7 +20,7 @@ class LineOfBusinessType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         }
     )
-    sub_line_of_business: None | LineOfBusinessDetailType = field(
+    sub_line_of_business: LineOfBusinessDetailType | None = field(
         default=None,
         metadata={
             "name": "SubLineOfBusiness",

@@ -66,7 +66,7 @@ class TypeGuestRoomInformation:
             The value is arbitrary.
         """
 
-        booking_traveler_ref: None | BookingTravelerRef1 = field(
+        booking_traveler_ref: BookingTravelerRef1 | None = field(
             default=None,
             metadata={
                 "name": "BookingTravelerRef",

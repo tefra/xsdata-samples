@@ -30,7 +30,7 @@ class Name4:
         name = "Name"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    prefix: None | str = field(
+    prefix: str | None = field(
         default=None,
         metadata={
             "name": "Prefix",
@@ -47,7 +47,7 @@ class Name4:
             "max_length": 256,
         }
     )
-    middle: None | str = field(
+    middle: str | None = field(
         default=None,
         metadata={
             "name": "Middle",
@@ -64,7 +64,7 @@ class Name4:
             "max_length": 256,
         }
     )
-    suffix: None | str = field(
+    suffix: str | None = field(
         default=None,
         metadata={
             "name": "Suffix",
@@ -73,7 +73,7 @@ class Name4:
             "max_length": 256,
         },
     )
-    traveler_profile_id: None | int = field(
+    traveler_profile_id: int | None = field(
         default=None,
         metadata={
             "name": "TravelerProfileId",

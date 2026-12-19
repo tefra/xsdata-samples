@@ -36,14 +36,14 @@ class TpegGeometricArea(TpegAreaLocation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    name: None | TpegAreaDescriptor = field(
+    name: TpegAreaDescriptor | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    tpeg_geometric_area_extension: None | ExtensionType = field(
+    tpeg_geometric_area_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegGeometricAreaExtension",

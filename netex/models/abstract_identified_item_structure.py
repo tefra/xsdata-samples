@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractIdentifiedItemStructure(AbstractItemStructure):
-    item_identifier: None | str = field(
+    item_identifier: str | None = field(
         default=None,
         metadata={
             "name": "ItemIdentifier",

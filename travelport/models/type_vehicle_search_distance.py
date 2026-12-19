@@ -26,14 +26,14 @@ class TypeVehicleSearchDistance:
     class Meta:
         name = "typeVehicleSearchDistance"
 
-    units: None | TypeDistance = field(
+    units: TypeDistance | None = field(
         default=None,
         metadata={
             "name": "Units",
             "type": "Attribute",
         },
     )
-    direction: None | str = field(
+    direction: str | None = field(
         default=None,
         metadata={
             "name": "Direction",
@@ -41,7 +41,7 @@ class TypeVehicleSearchDistance:
             "max_length": 2,
         },
     )
-    min_distance: None | int = field(
+    min_distance: int | None = field(
         default=None,
         metadata={
             "name": "MinDistance",

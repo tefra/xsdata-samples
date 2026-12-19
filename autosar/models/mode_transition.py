@@ -92,7 +92,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ModeTransition.ShortNameFragments = field(
+    short_name_fragments: ModeTransition.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -100,7 +100,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -108,7 +108,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -116,7 +116,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -124,7 +124,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -132,7 +132,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -140,7 +140,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ModeTransition.Annotations = field(
+    annotations: ModeTransition.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -148,7 +148,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    entered_mode_ref: None | ModeTransition.EnteredModeRef = field(
+    entered_mode_ref: ModeTransition.EnteredModeRef | None = field(
         default=None,
         metadata={
             "name": "ENTERED-MODE-REF",
@@ -156,7 +156,7 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    exited_mode_ref: None | ModeTransition.ExitedModeRef = field(
+    exited_mode_ref: ModeTransition.ExitedModeRef | None = field(
         default=None,
         metadata={
             "name": "EXITED-MODE-REF",
@@ -164,14 +164,14 @@ class ModeTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -179,7 +179,7 @@ class ModeTransition:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -108,7 +108,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TraceableTable.ShortNameFragments = field(
+    short_name_fragments: TraceableTable.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -116,7 +116,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -124,7 +124,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -132,7 +132,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -140,7 +140,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -148,7 +148,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -156,7 +156,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TraceableTable.Annotations = field(
+    annotations: TraceableTable.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -164,7 +164,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | TraceableTable.TraceRefs = field(
+    trace_refs: TraceableTable.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -172,7 +172,7 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    table: None | Table = field(
+    table: Table | None = field(
         default=None,
         metadata={
             "name": "TABLE",
@@ -180,14 +180,14 @@ class TraceableTable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -195,7 +195,7 @@ class TraceableTable:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -210,7 +210,7 @@ class TraceableTable:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -218,14 +218,14 @@ class TraceableTable:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",

@@ -41,14 +41,14 @@ class Colspec:
     class Meta:
         name = "COLSPEC"
 
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -56,28 +56,28 @@ class Colspec:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    align: None | AlignEnumSimple = field(
+    align: AlignEnumSimple | None = field(
         default=None,
         metadata={
             "name": "ALIGN",
             "type": "Attribute",
         },
     )
-    colname: None | str = field(
+    colname: str | None = field(
         default=None,
         metadata={
             "name": "COLNAME",
             "type": "Attribute",
         },
     )
-    colnum: None | str = field(
+    colnum: str | None = field(
         default=None,
         metadata={
             "name": "COLNUM",
             "type": "Attribute",
         },
     )
-    colsep: None | str = field(
+    colsep: str | None = field(
         default=None,
         metadata={
             "name": "COLSEP",
@@ -85,14 +85,14 @@ class Colspec:
             "pattern": r"[0-1]",
         },
     )
-    colwidth: None | str = field(
+    colwidth: str | None = field(
         default=None,
         metadata={
             "name": "COLWIDTH",
             "type": "Attribute",
         },
     )
-    rowsep: None | str = field(
+    rowsep: str | None = field(
         default=None,
         metadata={
             "name": "ROWSEP",

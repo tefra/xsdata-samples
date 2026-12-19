@@ -28,7 +28,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class RiskInvolvement(BaseIdentifiedComponentType):
-    exposures_for: None | ExposuresType = field(
+    exposures_for: ExposuresType | None = field(
         default=None,
         metadata={
             "name": "ExposuresFor",
@@ -36,7 +36,7 @@ class RiskInvolvement(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    limits: None | LimitsType = field(
+    limits: LimitsType | None = field(
         default=None,
         metadata={
             "name": "Limits",
@@ -44,7 +44,7 @@ class RiskInvolvement(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductibles: None | DeductiblesType = field(
+    deductibles: DeductiblesType | None = field(
         default=None,
         metadata={
             "name": "Deductibles",
@@ -52,7 +52,7 @@ class RiskInvolvement(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    perils_structure: None | PerilsStructureType = field(
+    perils_structure: PerilsStructureType | None = field(
         default=None,
         metadata={
             "name": "PerilsStructure",
@@ -60,7 +60,7 @@ class RiskInvolvement(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    local_asset_group: None | CodeType = field(
+    local_asset_group: CodeType | None = field(
         default=None,
         metadata={
             "name": "LocalAssetGroup",

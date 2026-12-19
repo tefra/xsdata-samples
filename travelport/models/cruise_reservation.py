@@ -37,7 +37,7 @@ class CruiseReservation(BaseReservation1):
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    cruise_segment: None | CruiseSegment = field(
+    cruise_segment: CruiseSegment | None = field(
         default=None,
         metadata={
             "name": "CruiseSegment",
@@ -52,7 +52,7 @@ class CruiseReservation(BaseReservation1):
             "max_occurs": 999,
         },
     )
-    cruise_pricing_info: None | CruisePricingInfo = field(
+    cruise_pricing_info: CruisePricingInfo | None = field(
         default=None,
         metadata={
             "name": "CruisePricingInfo",
@@ -77,7 +77,7 @@ class CruiseReservation(BaseReservation1):
             "max_occurs": 999,
         },
     )
-    provider_reservation_info_ref: None | ProviderReservationInfoRef1 = field(
+    provider_reservation_info_ref: ProviderReservationInfoRef1 | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",

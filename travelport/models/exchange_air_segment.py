@@ -38,7 +38,7 @@ class ExchangeAirSegment:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         }
     )
-    fare_basis_code: None | str = field(
+    fare_basis_code: str | None = field(
         default=None,
         metadata={
             "name": "FareBasisCode",

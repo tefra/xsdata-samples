@@ -28,7 +28,7 @@ class RoutingDefinitionType:
             "min_occurs": 1,
         },
     )
-    add_wildcards: None | bool = field(
+    add_wildcards: bool | None = field(
         default=None,
         metadata={
             "name": "AddWildcards",

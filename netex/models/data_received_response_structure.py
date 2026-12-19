@@ -22,7 +22,7 @@ class DataReceivedResponseStructure(ConsumerResponseEndpointStructure):
             "namespace": "http://www.siri.org.uk/siri",
         }
     )
-    error_condition: None | DataReceivedResponseStructure.ErrorCondition = (
+    error_condition: DataReceivedResponseStructure.ErrorCondition | None = (
         field(
             default=None,
             metadata={
@@ -36,7 +36,7 @@ class DataReceivedResponseStructure(ConsumerResponseEndpointStructure):
     @dataclass(kw_only=True)
     class ErrorCondition:
         unknown_subscription_error_or_other_error: (
-            None | UnknownSubscriptionError | OtherError
+            UnknownSubscriptionError | OtherError | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class DataReceivedResponseStructure(ConsumerResponseEndpointStructure):
                 ),
             },
         )
-        description: None | ErrorDescriptionStructure = field(
+        description: ErrorDescriptionStructure | None = field(
             default=None,
             metadata={
                 "name": "Description",

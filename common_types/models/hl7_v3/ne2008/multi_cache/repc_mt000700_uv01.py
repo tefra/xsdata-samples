@@ -54,7 +54,7 @@ class RepcMt000700Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -77,7 +77,7 @@ class RepcMt000700Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTs = field(
+    effective_time: IvlTs | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -85,7 +85,7 @@ class RepcMt000700Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    location: None | CoctMt710000Uv01Place = field(
+    location: CoctMt710000Uv01Place | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -93,7 +93,7 @@ class RepcMt000700Uv01LocatedEntity:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -121,7 +121,7 @@ class RepcMt000700Uv01Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -165,7 +165,7 @@ class RepcMt000700Uv01Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -202,7 +202,7 @@ class RepcMt000700Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -225,14 +225,14 @@ class RepcMt000700Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufacturer_model_name: None | Sc = field(
+    manufacturer_model_name: Sc | None = field(
         default=None,
         metadata={
             "name": "manufacturerModelName",
@@ -240,7 +240,7 @@ class RepcMt000700Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    as_located_entity: list[None | RepcMt000700Uv01LocatedEntity] = field(
+    as_located_entity: list[RepcMt000700Uv01LocatedEntity | None] = field(
         default_factory=list,
         metadata={
             "name": "asLocatedEntity",
@@ -249,7 +249,7 @@ class RepcMt000700Uv01Device:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -286,7 +286,7 @@ class RepcMt000700Uv01MaintainedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -309,7 +309,7 @@ class RepcMt000700Uv01MaintainedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -330,7 +330,7 @@ class RepcMt000700Uv01MaintainedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    maintained_device: None | RepcMt000700Uv01Device = field(
+    maintained_device: RepcMt000700Uv01Device | None = field(
         default=None,
         metadata={
             "name": "maintainedDevice",
@@ -339,7 +339,7 @@ class RepcMt000700Uv01MaintainedEntity:
             "nillable": True,
         },
     )
-    maintained_place: None | CoctMt710000Uv01Place = field(
+    maintained_place: CoctMt710000Uv01Place | None = field(
         default=None,
         metadata={
             "name": "maintainedPlace",
@@ -348,7 +348,7 @@ class RepcMt000700Uv01MaintainedEntity:
             "nillable": True,
         },
     )
-    maintaining_organization: None | RepcMt000700Uv01Organization = field(
+    maintaining_organization: RepcMt000700Uv01Organization | None = field(
         default=None,
         metadata={
             "name": "maintainingOrganization",
@@ -357,7 +357,7 @@ class RepcMt000700Uv01MaintainedEntity:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

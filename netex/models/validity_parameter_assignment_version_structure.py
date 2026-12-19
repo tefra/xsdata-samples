@@ -25,7 +25,7 @@ class ValidityParameterAssignmentVersionStructure(
         name = "ValidityParameterAssignment_VersionStructure"
 
     time_interval_ref_or_parking_charge_band_ref_or_time_structure_factor_ref: (
-        None | TimeIntervalRef | ParkingChargeBandRef | TimeStructureFactorRef
+        TimeIntervalRef | ParkingChargeBandRef | TimeStructureFactorRef | None
     ) = field(
         default=None,
         metadata={
@@ -50,7 +50,7 @@ class ValidityParameterAssignmentVersionStructure(
         },
     )
     geographical_interval_ref_or_geographical_structure_factor_ref: (
-        None | GeographicalIntervalRef | GeographicalStructureFactorRef
+        GeographicalIntervalRef | GeographicalStructureFactorRef | None
     ) = field(
         default=None,
         metadata={
@@ -70,10 +70,10 @@ class ValidityParameterAssignmentVersionStructure(
         },
     )
     quality_structure_factor_ref: (
-        None
-        | FareQuotaFactorRef
+        FareQuotaFactorRef
         | FareDemandFactorRef
         | QualityStructureFactorRef
+        | None
     ) = field(
         default=None,
         metadata={

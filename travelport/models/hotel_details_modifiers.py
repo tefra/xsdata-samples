@@ -64,7 +64,7 @@ class HotelDetailsModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    permitted_providers: None | PermittedProviders1 = field(
+    permitted_providers: PermittedProviders1 | None = field(
         default=None,
         metadata={
             "name": "PermittedProviders",
@@ -96,7 +96,7 @@ class HotelDetailsModifiers:
             "type": "Element",
         }
     )
-    number_of_children: None | NumberOfChildren = field(
+    number_of_children: NumberOfChildren | None = field(
         default=None,
         metadata={
             "name": "NumberOfChildren",
@@ -119,14 +119,14 @@ class HotelDetailsModifiers:
             "max_occurs": 8,
         },
     )
-    booking_guest_information: None | BookingGuestInformation = field(
+    booking_guest_information: BookingGuestInformation | None = field(
         default=None,
         metadata={
             "name": "BookingGuestInformation",
             "type": "Element",
         },
     )
-    number_of_adults: None | int = field(
+    number_of_adults: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfAdults",
@@ -147,14 +147,14 @@ class HotelDetailsModifiers:
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    preferred_currency: None | str = field(
+    preferred_currency: str | None = field(
         default=None,
         metadata={
             "name": "PreferredCurrency",
@@ -162,7 +162,7 @@ class HotelDetailsModifiers:
             "length": 3,
         },
     )
-    total_occupants: None | int = field(
+    total_occupants: int | None = field(
         default=None,
         metadata={
             "name": "TotalOccupants",
@@ -176,7 +176,7 @@ class HotelDetailsModifiers:
             "type": "Attribute",
         },
     )
-    max_wait: None | int = field(
+    max_wait: int | None = field(
         default=None,
         metadata={
             "name": "MaxWait",

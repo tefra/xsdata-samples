@@ -109,7 +109,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SwcModeSwitchEvent.ShortNameFragments = field(
+    short_name_fragments: SwcModeSwitchEvent.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -117,7 +117,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -125,7 +125,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -133,7 +133,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -141,7 +141,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -149,7 +149,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -157,7 +157,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SwcModeSwitchEvent.Annotations = field(
+    annotations: SwcModeSwitchEvent.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -166,7 +166,7 @@ class SwcModeSwitchEvent:
         },
     )
     activation_reason_representation_ref: (
-        None | SwcModeSwitchEvent.ActivationReasonRepresentationRef
+        SwcModeSwitchEvent.ActivationReasonRepresentationRef | None
     ) = field(
         default=None,
         metadata={
@@ -175,7 +175,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    disabled_mode_irefs: None | SwcModeSwitchEvent.DisabledModeIrefs = field(
+    disabled_mode_irefs: SwcModeSwitchEvent.DisabledModeIrefs | None = field(
         default=None,
         metadata={
             "name": "DISABLED-MODE-IREFS",
@@ -183,7 +183,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    start_on_event_ref: None | SwcModeSwitchEvent.StartOnEventRef = field(
+    start_on_event_ref: SwcModeSwitchEvent.StartOnEventRef | None = field(
         default=None,
         metadata={
             "name": "START-ON-EVENT-REF",
@@ -191,7 +191,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -199,7 +199,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    activation: None | ModeActivationKind = field(
+    activation: ModeActivationKind | None = field(
         default=None,
         metadata={
             "name": "ACTIVATION",
@@ -207,7 +207,7 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_irefs: None | SwcModeSwitchEvent.ModeIrefs = field(
+    mode_irefs: SwcModeSwitchEvent.ModeIrefs | None = field(
         default=None,
         metadata={
             "name": "MODE-IREFS",
@@ -215,14 +215,14 @@ class SwcModeSwitchEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -230,7 +230,7 @@ class SwcModeSwitchEvent:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

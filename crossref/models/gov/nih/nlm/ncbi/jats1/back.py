@@ -28,7 +28,7 @@ class Back:
         name = "back"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -91,13 +91,13 @@ class Back:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

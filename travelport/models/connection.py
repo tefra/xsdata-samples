@@ -44,7 +44,7 @@ class Connection:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    fare_note: None | FareNote = field(
+    fare_note: FareNote | None = field(
         default=None,
         metadata={
             "name": "FareNote",
@@ -79,35 +79,35 @@ class Connection:
             "type": "Attribute",
         },
     )
-    min_connection_time: None | int = field(
+    min_connection_time: int | None = field(
         default=None,
         metadata={
             "name": "MinConnectionTime",
             "type": "Attribute",
         },
     )
-    duration: None | int = field(
+    duration: int | None = field(
         default=None,
         metadata={
             "name": "Duration",
             "type": "Attribute",
         },
     )
-    segment_index: None | int = field(
+    segment_index: int | None = field(
         default=None,
         metadata={
             "name": "SegmentIndex",
             "type": "Attribute",
         },
     )
-    flight_details_index: None | int = field(
+    flight_details_index: int | None = field(
         default=None,
         metadata={
             "name": "FlightDetailsIndex",
             "type": "Attribute",
         },
     )
-    include_stop_over_to_fare_quote: None | TypeIgnoreStopOver = field(
+    include_stop_over_to_fare_quote: TypeIgnoreStopOver | None = field(
         default=None,
         metadata={
             "name": "IncludeStopOverToFareQuote",

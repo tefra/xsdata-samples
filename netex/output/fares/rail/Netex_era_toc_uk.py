@@ -474,7 +474,7 @@ obj = PublicationDelivery(
                                         DiscountingRule(
                                             id='atc:ATOC@Common@rate@disabled',
                                             version='any',
-                                            discount_as_percentage=Decimal('1')
+                                            discount_as_percentage=Decimal(1)
                                         ),
                                         DiscountingRule(
                                             id='atc:ATOC@Common@rate@youth',
@@ -1307,9 +1307,9 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     url='http://www.nationalrail.co.uk/National%20Rail%20Conditions%20of%20Travel.pdf',
                                                                     baggage_type=BaggageTypeEnumeration.ANIMAL,
-                                                                    maximum_bag_height=Decimal('60'),
-                                                                    maximum_bag_width=Decimal('85'),
-                                                                    maximum_bag_depth=Decimal('60')
+                                                                    maximum_bag_height=Decimal(60),
+                                                                    maximum_bag_width=Decimal(85),
+                                                                    maximum_bag_depth=Decimal(60)
                                                                 ),
                                                             ]
                                                         )

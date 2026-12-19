@@ -26,7 +26,7 @@ class VehicleReservationServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        vehicle_create_reservation_rsp: None | VehicleCreateReservationRsp = (
+        vehicle_create_reservation_rsp: VehicleCreateReservationRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -37,7 +37,7 @@ class VehicleReservationServicePortTypeServiceOutput:
             )
         )
         fault: (
-            None | VehicleReservationServicePortTypeServiceOutput.Body.Fault
+            VehicleReservationServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -60,7 +60,7 @@ class VehicleReservationServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -68,8 +68,8 @@ class VehicleReservationServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | VehicleReservationServicePortTypeServiceOutput.Body.Fault.Detail
+                VehicleReservationServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -80,7 +80,7 @@ class VehicleReservationServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",
@@ -88,7 +88,7 @@ class VehicleReservationServicePortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v52_0",
                     },
                 )
-                price_match_error: None | PriceMatchError = field(
+                price_match_error: PriceMatchError | None = field(
                     default=None,
                     metadata={
                         "name": "PriceMatchError",

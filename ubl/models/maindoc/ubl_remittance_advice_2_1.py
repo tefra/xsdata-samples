@@ -43,7 +43,7 @@ __NAMESPACE__ = (
 
 @dataclass(frozen=True, kw_only=True)
 class RemittanceAdviceType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -51,7 +51,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -59,7 +59,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -67,7 +67,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -75,7 +75,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -90,7 +90,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -98,7 +98,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -113,7 +113,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -129,7 +129,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_currency_code: None | DocumentCurrencyCode = field(
+    document_currency_code: DocumentCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "DocumentCurrencyCode",
@@ -137,7 +137,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_debit_amount: None | TotalDebitAmount = field(
+    total_debit_amount: TotalDebitAmount | None = field(
         default=None,
         metadata={
             "name": "TotalDebitAmount",
@@ -145,7 +145,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_credit_amount: None | TotalCreditAmount = field(
+    total_credit_amount: TotalCreditAmount | None = field(
         default=None,
         metadata={
             "name": "TotalCreditAmount",
@@ -153,7 +153,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_payment_amount: None | TotalPaymentAmount = field(
+    total_payment_amount: TotalPaymentAmount | None = field(
         default=None,
         metadata={
             "name": "TotalPaymentAmount",
@@ -161,7 +161,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_order_reference: None | PaymentOrderReference = field(
+    payment_order_reference: PaymentOrderReference | None = field(
         default=None,
         metadata={
             "name": "PaymentOrderReference",
@@ -169,7 +169,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payer_reference: None | PayerReference = field(
+    payer_reference: PayerReference | None = field(
         default=None,
         metadata={
             "name": "PayerReference",
@@ -177,7 +177,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    invoicing_party_reference: None | InvoicingPartyReference = field(
+    invoicing_party_reference: InvoicingPartyReference | None = field(
         default=None,
         metadata={
             "name": "InvoicingPartyReference",
@@ -185,7 +185,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_count_numeric: None | LineCountNumeric = field(
+    line_count_numeric: LineCountNumeric | None = field(
         default=None,
         metadata={
             "name": "LineCountNumeric",
@@ -201,7 +201,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    billing_reference: None | BillingReference = field(
+    billing_reference: BillingReference | None = field(
         default=None,
         metadata={
             "name": "BillingReference",
@@ -241,7 +241,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    payee_party: None | PayeeParty = field(
+    payee_party: PayeeParty | None = field(
         default=None,
         metadata={
             "name": "PayeeParty",
@@ -249,7 +249,7 @@ class RemittanceAdviceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payment_means: None | PaymentMeans = field(
+    payment_means: PaymentMeans | None = field(
         default=None,
         metadata={
             "name": "PaymentMeans",

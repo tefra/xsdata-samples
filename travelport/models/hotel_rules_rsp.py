@@ -46,7 +46,7 @@ class HotelRulesRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    hotel_type: None | HotelType = field(
+    hotel_type: HotelType | None = field(
         default=None,
         metadata={
             "name": "HotelType",

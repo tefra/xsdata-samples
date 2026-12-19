@@ -17,7 +17,7 @@ class RoughSurfaceStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    visual_contrast: None | bool = field(
+    visual_contrast: bool | None = field(
         default=None,
         metadata={
             "name": "VisualContrast",
@@ -25,7 +25,7 @@ class RoughSurfaceStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    suitable_for_cycles: None | bool = field(
+    suitable_for_cycles: bool | None = field(
         default=None,
         metadata={
             "name": "SuitableForCycles",

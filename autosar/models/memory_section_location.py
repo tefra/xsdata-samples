@@ -34,7 +34,7 @@ class MemorySectionLocation:
     class Meta:
         name = "MEMORY-SECTION-LOCATION"
 
-    provided_memory_ref: None | MemorySectionLocation.ProvidedMemoryRef = (
+    provided_memory_ref: MemorySectionLocation.ProvidedMemoryRef | None = (
         field(
             default=None,
             metadata={
@@ -45,7 +45,7 @@ class MemorySectionLocation:
         )
     )
     software_memory_section_ref: (
-        None | MemorySectionLocation.SoftwareMemorySectionRef
+        MemorySectionLocation.SoftwareMemorySectionRef | None
     ) = field(
         default=None,
         metadata={
@@ -54,14 +54,14 @@ class MemorySectionLocation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

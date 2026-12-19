@@ -23,7 +23,7 @@ class SavedTripSearchModifiers(BaseSearchModifiers):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    saved_trip_name: None | str = field(
+    saved_trip_name: str | None = field(
         default=None,
         metadata={
             "name": "SavedTripName",

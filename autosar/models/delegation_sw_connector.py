@@ -106,7 +106,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DelegationSwConnector.ShortNameFragments = (
+    short_name_fragments: DelegationSwConnector.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -116,7 +116,7 @@ class DelegationSwConnector:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -124,7 +124,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -132,7 +132,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -140,7 +140,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -148,7 +148,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -156,7 +156,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DelegationSwConnector.Annotations = field(
+    annotations: DelegationSwConnector.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -164,7 +164,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mapping_ref: None | DelegationSwConnector.MappingRef = field(
+    mapping_ref: DelegationSwConnector.MappingRef | None = field(
         default=None,
         metadata={
             "name": "MAPPING-REF",
@@ -172,7 +172,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -180,7 +180,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    inner_port_iref: None | DelegationSwConnector.InnerPortIref = field(
+    inner_port_iref: DelegationSwConnector.InnerPortIref | None = field(
         default=None,
         metadata={
             "name": "INNER-PORT-IREF",
@@ -188,7 +188,7 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    outer_port_ref: None | DelegationSwConnector.OuterPortRef = field(
+    outer_port_ref: DelegationSwConnector.OuterPortRef | None = field(
         default=None,
         metadata={
             "name": "OUTER-PORT-REF",
@@ -196,14 +196,14 @@ class DelegationSwConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -211,7 +211,7 @@ class DelegationSwConnector:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -253,7 +253,7 @@ class DelegationSwConnector:
     @dataclass(kw_only=True)
     class InnerPortIref:
         p_port_in_composition_instance_ref: (
-            None | PPortInCompositionInstanceRef
+            PPortInCompositionInstanceRef | None
         ) = field(
             default=None,
             metadata={
@@ -263,7 +263,7 @@ class DelegationSwConnector:
             },
         )
         r_port_in_composition_instance_ref: (
-            None | RPortInCompositionInstanceRef
+            RPortInCompositionInstanceRef | None
         ) = field(
             default=None,
             metadata={

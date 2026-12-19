@@ -63,7 +63,7 @@ class SingleProfileMigrationReq1(BaseReq2):
             "max_length": 50,
         }
     )
-    traveler_profile_title: None | str = field(
+    traveler_profile_title: str | None = field(
         default=None,
         metadata={
             "name": "TravelerProfileTitle",

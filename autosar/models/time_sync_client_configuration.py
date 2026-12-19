@@ -33,7 +33,7 @@ class TimeSyncClientConfiguration:
         name = "TIME-SYNC-CLIENT-CONFIGURATION"
 
     ordered_master_list: (
-        None | TimeSyncClientConfiguration.OrderedMasterList
+        TimeSyncClientConfiguration.OrderedMasterList | None
     ) = field(
         default=None,
         metadata={
@@ -42,7 +42,7 @@ class TimeSyncClientConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_sync_technology: None | TimeSyncTechnologyEnum = field(
+    time_sync_technology: TimeSyncTechnologyEnum | None = field(
         default=None,
         metadata={
             "name": "TIME-SYNC-TECHNOLOGY",
@@ -50,14 +50,14 @@ class TimeSyncClientConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

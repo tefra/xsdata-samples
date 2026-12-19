@@ -25,7 +25,7 @@ class AirExchangeEligibilityPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_exchange_eligibility_rsp: None | AirExchangeEligibilityRsp = field(
+        air_exchange_eligibility_rsp: AirExchangeEligibilityRsp | None = field(
             default=None,
             metadata={
                 "name": "AirExchangeEligibilityRsp",
@@ -34,7 +34,7 @@ class AirExchangeEligibilityPortTypeServiceOutput:
             },
         )
         fault: (
-            None | AirExchangeEligibilityPortTypeServiceOutput.Body.Fault
+            AirExchangeEligibilityPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class AirExchangeEligibilityPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class AirExchangeEligibilityPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | AirExchangeEligibilityPortTypeServiceOutput.Body.Fault.Detail
+                AirExchangeEligibilityPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class AirExchangeEligibilityPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

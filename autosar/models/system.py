@@ -152,7 +152,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | System.ShortNameFragments = field(
+    short_name_fragments: System.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -160,7 +160,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -168,7 +168,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -176,7 +176,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -184,7 +184,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -192,7 +192,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -200,7 +200,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | System.Annotations = field(
+    annotations: System.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -208,7 +208,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -216,7 +216,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    system_documentations: None | System.SystemDocumentations = field(
+    system_documentations: System.SystemDocumentations | None = field(
         default=None,
         metadata={
             "name": "SYSTEM-DOCUMENTATIONS",
@@ -224,7 +224,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    client_id_definition_set_refs: None | System.ClientIdDefinitionSetRefs = (
+    client_id_definition_set_refs: System.ClientIdDefinitionSetRefs | None = (
         field(
             default=None,
             metadata={
@@ -234,7 +234,7 @@ class System:
             },
         )
     )
-    container_i_pdu_header_byte_order: None | ByteOrderEnum = field(
+    container_i_pdu_header_byte_order: ByteOrderEnum | None = field(
         default=None,
         metadata={
             "name": "CONTAINER-I-PDU-HEADER-BYTE-ORDER",
@@ -242,7 +242,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ecu_extract_version: None | RevisionLabelString = field(
+    ecu_extract_version: RevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "ECU-EXTRACT-VERSION",
@@ -250,7 +250,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fibex_elements: None | System.FibexElements = field(
+    fibex_elements: System.FibexElements | None = field(
         default=None,
         metadata={
             "name": "FIBEX-ELEMENTS",
@@ -259,7 +259,7 @@ class System:
         },
     )
     interpolation_routine_mapping_set_refs: (
-        None | System.InterpolationRoutineMappingSetRefs
+        System.InterpolationRoutineMappingSetRefs | None
     ) = field(
         default=None,
         metadata={
@@ -269,7 +269,7 @@ class System:
         },
     )
     j_1939_shared_address_clusters: (
-        None | System.J1939SharedAddressClusters
+        System.J1939SharedAddressClusters | None
     ) = field(
         default=None,
         metadata={
@@ -278,7 +278,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mappings: None | System.Mappings = field(
+    mappings: System.Mappings | None = field(
         default=None,
         metadata={
             "name": "MAPPINGS",
@@ -286,7 +286,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_vector_length: None | PositiveInteger = field(
+    pnc_vector_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PNC-VECTOR-LENGTH",
@@ -294,7 +294,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_vector_offset: None | PositiveInteger = field(
+    pnc_vector_offset: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PNC-VECTOR-OFFSET",
@@ -302,7 +302,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    root_software_compositions: None | System.RootSoftwareCompositions = field(
+    root_software_compositions: System.RootSoftwareCompositions | None = field(
         default=None,
         metadata={
             "name": "ROOT-SOFTWARE-COMPOSITIONS",
@@ -310,7 +310,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_clusters: None | System.SwClusters = field(
+    sw_clusters: System.SwClusters | None = field(
         default=None,
         metadata={
             "name": "SW-CLUSTERS",
@@ -318,7 +318,7 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    system_version: None | RevisionLabelString = field(
+    system_version: RevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "SYSTEM-VERSION",
@@ -326,14 +326,14 @@ class System:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -341,7 +341,7 @@ class System:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

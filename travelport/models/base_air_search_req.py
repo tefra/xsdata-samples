@@ -38,7 +38,7 @@ class BaseAirSearchReq(BaseCoreSearchReq1):
             "max_occurs": 999,
         },
     )
-    air_search_modifiers: None | AirSearchModifiers = field(
+    air_search_modifiers: AirSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "AirSearchModifiers",
@@ -46,7 +46,7 @@ class BaseAirSearchReq(BaseCoreSearchReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    split_ticketing_search: None | SplitTicketingSearch = field(
+    split_ticketing_search: SplitTicketingSearch | None = field(
         default=None,
         metadata={
             "name": "SplitTicketingSearch",
@@ -54,7 +54,7 @@ class BaseAirSearchReq(BaseCoreSearchReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    journey_data: None | JourneyData = field(
+    journey_data: JourneyData | None = field(
         default=None,
         metadata={
             "name": "JourneyData",

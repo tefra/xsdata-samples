@@ -16,7 +16,7 @@ class MediumAccessDeviceRefsRelStructure(OneToManyRelationshipStructure):
         name = "mediumAccessDeviceRefs_RelStructure"
 
     medium_access_device_ref: (
-        None | MobileDeviceRef | EmvCardRef | SmartcardRef
+        MobileDeviceRef | EmvCardRef | SmartcardRef | None
     ) = field(
         default=None,
         metadata={

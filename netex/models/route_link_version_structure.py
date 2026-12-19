@@ -31,7 +31,7 @@ class RouteLinkVersionStructure(LinkVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    operational_context_ref: None | OperationalContextRef = field(
+    operational_context_ref: OperationalContextRef | None = field(
         default=None,
         metadata={
             "name": "OperationalContextRef",
@@ -40,7 +40,7 @@ class RouteLinkVersionStructure(LinkVersionStructure):
         },
     )
     mode_restriction_assessments: (
-        None | ModeRestrictionAssessmentsRelStructure
+        ModeRestrictionAssessmentsRelStructure | None
     ) = field(
         default=None,
         metadata={

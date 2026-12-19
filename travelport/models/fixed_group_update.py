@@ -28,14 +28,14 @@ class FixedGroupUpdate(TypeCommonEditableGroup2):
     class Meta:
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    max_occurs: None | int = field(
+    max_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccurs",
             "type": "Attribute",
         },
     )
-    min_occurs: None | int = field(
+    min_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MinOccurs",

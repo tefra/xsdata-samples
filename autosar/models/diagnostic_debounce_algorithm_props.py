@@ -59,7 +59,7 @@ class DiagnosticDebounceAlgorithmProps:
         }
     )
     short_name_fragments: (
-        None | DiagnosticDebounceAlgorithmProps.ShortNameFragments
+        DiagnosticDebounceAlgorithmProps.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -69,7 +69,7 @@ class DiagnosticDebounceAlgorithmProps:
         },
     )
     debounce_algorithm: (
-        None | DiagnosticDebounceAlgorithmProps.DebounceAlgorithm
+        DiagnosticDebounceAlgorithmProps.DebounceAlgorithm | None
     ) = field(
         default=None,
         metadata={
@@ -79,7 +79,7 @@ class DiagnosticDebounceAlgorithmProps:
         },
     )
     debounce_behavior: (
-        None | DiagnosticDebounceBehaviorEnumValueVariationPoint
+        DiagnosticDebounceBehaviorEnumValueVariationPoint | None
     ) = field(
         default=None,
         metadata={
@@ -88,7 +88,7 @@ class DiagnosticDebounceAlgorithmProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    debounce_counter_storage: None | Boolean = field(
+    debounce_counter_storage: Boolean | None = field(
         default=None,
         metadata={
             "name": "DEBOUNCE-COUNTER-STORAGE",
@@ -96,14 +96,14 @@ class DiagnosticDebounceAlgorithmProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -126,7 +126,7 @@ class DiagnosticDebounceAlgorithmProps:
     @dataclass(kw_only=True)
     class DebounceAlgorithm:
         diag_event_debounce_counter_based: (
-            None | DiagEventDebounceCounterBased
+            DiagEventDebounceCounterBased | None
         ) = field(
             default=None,
             metadata={
@@ -136,7 +136,7 @@ class DiagnosticDebounceAlgorithmProps:
             },
         )
         diag_event_debounce_monitor_internal: (
-            None | DiagEventDebounceMonitorInternal
+            DiagEventDebounceMonitorInternal | None
         ) = field(
             default=None,
             metadata={
@@ -145,7 +145,7 @@ class DiagnosticDebounceAlgorithmProps:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diag_event_debounce_time_based: None | DiagEventDebounceTimeBased = (
+        diag_event_debounce_time_based: DiagEventDebounceTimeBased | None = (
             field(
                 default=None,
                 metadata={

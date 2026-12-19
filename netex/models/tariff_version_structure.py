@@ -84,7 +84,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Tariff_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -92,7 +92,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_names: None | AlternativeNamesRelStructure = field(
+    alternative_names: AlternativeNamesRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeNames",
@@ -100,7 +100,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -108,7 +108,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -116,7 +116,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    document_links: None | InfoLinksRelStructure = field(
+    document_links: InfoLinksRelStructure | None = field(
         default=None,
         metadata={
             "name": "documentLinks",
@@ -124,7 +124,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -133,8 +133,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
         },
     )
     choice: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -145,6 +144,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
         | OperatorRef
         | OrganisationRef
         | GroupOfOperatorsRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -209,7 +209,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
         },
     )
     line_ref_or_group_of_lines_ref: (
-        None | FlexibleLineRef | LineRef | NetworkRef | GroupOfLinesRef
+        FlexibleLineRef | LineRef | NetworkRef | GroupOfLinesRef | None
     ) = field(
         default=None,
         metadata={
@@ -239,8 +239,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
         },
     )
     choice_1: (
-        None
-        | OnlineServiceRef
+        OnlineServiceRef
         | VehicleRentalServiceRef
         | VehicleSharingServiceRef
         | ChauffeuredVehicleServiceRef
@@ -261,6 +260,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
         | AssistanceServiceRef
         | TicketingServiceRef
         | LocalServiceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -374,7 +374,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    type_of_tariff_ref: None | TypeOfTariffRef = field(
+    type_of_tariff_ref: TypeOfTariffRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfTariffRef",
@@ -382,7 +382,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tariff_basis: None | TariffBasisEnumeration = field(
+    tariff_basis: TariffBasisEnumeration | None = field(
         default=None,
         metadata={
             "name": "TariffBasis",
@@ -391,7 +391,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "empty_value": "route",
         },
     )
-    return_fare_twice_single: None | bool = field(
+    return_fare_twice_single: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnFareTwiceSingle",
@@ -400,7 +400,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    geographical_unit_ref: None | GeographicalUnitRef = field(
+    geographical_unit_ref: GeographicalUnitRef | None = field(
         default=None,
         metadata={
             "name": "GeographicalUnitRef",
@@ -408,7 +408,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    geographical_intervals: None | GeographicalIntervalsRelStructure = field(
+    geographical_intervals: GeographicalIntervalsRelStructure | None = field(
         default=None,
         metadata={
             "name": "geographicalIntervals",
@@ -417,7 +417,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
         },
     )
     geographical_structure_factors: (
-        None | GeographicalStructureFactorsRelStructure
+        GeographicalStructureFactorsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -426,7 +426,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_unit_ref: None | TimeUnitRef = field(
+    time_unit_ref: TimeUnitRef | None = field(
         default=None,
         metadata={
             "name": "TimeUnitRef",
@@ -434,7 +434,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_intervals: None | TimeIntervalsRelStructure = field(
+    time_intervals: TimeIntervalsRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeIntervals",
@@ -442,7 +442,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_structure_factors: None | TimeStructureFactorsRelStructure = field(
+    time_structure_factors: TimeStructureFactorsRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeStructureFactors",
@@ -450,7 +450,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    quality_structure_factors: None | QualityStructureFactorsRelStructure = (
+    quality_structure_factors: QualityStructureFactorsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -460,7 +460,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             },
         )
     )
-    fare_structure_elements: None | FareStructureElementsRelStructure = field(
+    fare_structure_elements: FareStructureElementsRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareStructureElements",
@@ -468,7 +468,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distance_matrix_elements: None | DistanceMatrixElementsRelStructure = (
+    distance_matrix_elements: DistanceMatrixElementsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -479,7 +479,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
         )
     )
     groups_of_distance_matrix_elements: (
-        None | GroupsOfDistanceMatrixElementsRelStructure
+        GroupsOfDistanceMatrixElementsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -488,7 +488,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    price_unit_ref: None | PriceUnitRef = field(
+    price_unit_ref: PriceUnitRef | None = field(
         default=None,
         metadata={
             "name": "PriceUnitRef",
@@ -496,7 +496,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    price_groups: None | PriceGroupsRelStructure = field(
+    price_groups: PriceGroupsRelStructure | None = field(
         default=None,
         metadata={
             "name": "priceGroups",
@@ -504,7 +504,7 @@ class TariffVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_tables: None | FareTablesRelStructure = field(
+    fare_tables: FareTablesRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareTables",

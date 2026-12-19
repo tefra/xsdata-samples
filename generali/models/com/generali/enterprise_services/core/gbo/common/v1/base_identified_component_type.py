@@ -69,7 +69,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
     :ivar notes:
     """
 
-    ids: None | BaseIdentifiedComponentTypeIds = field(
+    ids: BaseIdentifiedComponentTypeIds | None = field(
         default=None,
         metadata={
             "name": "IDs",
@@ -77,7 +77,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    name_text: None | TextType = field(
+    name_text: TextType | None = field(
         default=None,
         metadata={
             "name": "NameText",
@@ -85,7 +85,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    desc_text: None | TextType = field(
+    desc_text: TextType | None = field(
         default=None,
         metadata={
             "name": "DescText",
@@ -93,7 +93,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    full_name: None | TextType = field(
+    full_name: TextType | None = field(
         default=None,
         metadata={
             "name": "FullName",
@@ -101,7 +101,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    status_code: None | CodeType = field(
+    status_code: CodeType | None = field(
         default=None,
         metadata={
             "name": "StatusCode",
@@ -109,7 +109,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    version_id: None | Idtype = field(
+    version_id: Idtype | None = field(
         default=None,
         metadata={
             "name": "VersionID",
@@ -117,7 +117,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    creation_date: None | DateTimeType = field(
+    creation_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "CreationDate",
@@ -125,7 +125,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    created_by_id: None | Idtype = field(
+    created_by_id: Idtype | None = field(
         default=None,
         metadata={
             "name": "CreatedByID",
@@ -133,7 +133,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    date_last_update: None | DateTimeType = field(
+    date_last_update: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "DateLastUpdate",
@@ -141,7 +141,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    last_modified_by_id: None | Idtype = field(
+    last_modified_by_id: Idtype | None = field(
         default=None,
         metadata={
             "name": "LastModifiedByID",
@@ -149,7 +149,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    notes: None | TextType = field(
+    notes: TextType | None = field(
         default=None,
         metadata={
             "name": "Notes",

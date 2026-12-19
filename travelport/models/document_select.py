@@ -29,35 +29,35 @@ class DocumentSelect:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    back_office_hand_off: None | BackOfficeHandOff = field(
+    back_office_hand_off: BackOfficeHandOff | None = field(
         default=None,
         metadata={
             "name": "BackOfficeHandOff",
             "type": "Element",
         },
     )
-    itinerary: None | Itinerary = field(
+    itinerary: Itinerary | None = field(
         default=None,
         metadata={
             "name": "Itinerary",
             "type": "Element",
         },
     )
-    issue_ticket_only: None | bool = field(
+    issue_ticket_only: bool | None = field(
         default=None,
         metadata={
             "name": "IssueTicketOnly",
             "type": "Attribute",
         },
     )
-    issue_electronic_ticket: None | bool = field(
+    issue_electronic_ticket: bool | None = field(
         default=None,
         metadata={
             "name": "IssueElectronicTicket",
             "type": "Attribute",
         },
     )
-    fax_indicator: None | bool = field(
+    fax_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "FaxIndicator",

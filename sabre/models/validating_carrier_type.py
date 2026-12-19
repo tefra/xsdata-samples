@@ -25,7 +25,7 @@ class ValidatingCarrierType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",

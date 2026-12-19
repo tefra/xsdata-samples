@@ -19,21 +19,21 @@ class BookingSeatAssignmentReq(BookingBaseReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    add_seats: None | AddSeats = field(
+    add_seats: AddSeats | None = field(
         default=None,
         metadata={
             "name": "AddSeats",
             "type": "Element",
         },
     )
-    update_seats: None | UpdateSeats = field(
+    update_seats: UpdateSeats | None = field(
         default=None,
         metadata={
             "name": "UpdateSeats",
             "type": "Element",
         },
     )
-    delete_seats: None | DeleteSeats = field(
+    delete_seats: DeleteSeats | None = field(
         default=None,
         metadata={
             "name": "DeleteSeats",

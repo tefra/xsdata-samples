@@ -54,7 +54,7 @@ class ProfileModifyTagsRsp1(BaseRsp2):
                 "max_length": 128,
             }
         )
-        label: None | str = field(
+        label: str | None = field(
             default=None,
             metadata={
                 "name": "Label",
@@ -63,7 +63,7 @@ class ProfileModifyTagsRsp1(BaseRsp2):
                 "max_length": 128,
             },
         )
-        description: None | str = field(
+        description: str | None = field(
             default=None,
             metadata={
                 "name": "Description",
@@ -72,7 +72,7 @@ class ProfileModifyTagsRsp1(BaseRsp2):
                 "max_length": 255,
             },
         )
-        display_order: None | int = field(
+        display_order: int | None = field(
             default=None,
             metadata={
                 "name": "DisplayOrder",

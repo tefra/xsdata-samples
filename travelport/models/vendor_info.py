@@ -18,7 +18,7 @@ class VendorInfo:
             "max_length": 5,
         }
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",

@@ -14,7 +14,7 @@ class ActivationLinkVersionStructure(LinkVersionStructure):
     class Meta:
         name = "ActivationLink_VersionStructure"
 
-    type_of_activation_ref: None | TypeOfActivationRef = field(
+    type_of_activation_ref: TypeOfActivationRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfActivationRef",

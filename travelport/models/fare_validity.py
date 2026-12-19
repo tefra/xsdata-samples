@@ -31,14 +31,14 @@ class FareValidity:
             "type": "Attribute",
         }
     )
-    not_valid_before: None | XmlDate = field(
+    not_valid_before: XmlDate | None = field(
         default=None,
         metadata={
             "name": "NotValidBefore",
             "type": "Attribute",
         },
     )
-    not_valid_after: None | XmlDate = field(
+    not_valid_after: XmlDate | None = field(
         default=None,
         metadata={
             "name": "NotValidAfter",

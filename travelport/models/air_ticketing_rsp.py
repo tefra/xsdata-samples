@@ -32,7 +32,7 @@ class AirTicketingRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    air_solution_changed_info: None | AirSolutionChangedInfo = field(
+    air_solution_changed_info: AirSolutionChangedInfo | None = field(
         default=None,
         metadata={
             "name": "AirSolutionChangedInfo",

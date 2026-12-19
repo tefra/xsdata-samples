@@ -44,14 +44,14 @@ class Guarantee2:
         name = "Guarantee"
         namespace = "http://www.travelport.com/schema/common_v32_0"
 
-    credit_card: None | CreditCard3 = field(
+    credit_card: CreditCard3 | None = field(
         default=None,
         metadata={
             "name": "CreditCard",
             "type": "Element",
         },
     )
-    other_guarantee_info: None | OtherGuaranteeInfo2 = field(
+    other_guarantee_info: OtherGuaranteeInfo2 | None = field(
         default=None,
         metadata={
             "name": "OtherGuaranteeInfo",
@@ -64,21 +64,21 @@ class Guarantee2:
             "type": "Attribute",
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    reuse_fop: None | str = field(
+    reuse_fop: str | None = field(
         default=None,
         metadata={
             "name": "ReuseFOP",
             "type": "Attribute",
         },
     )
-    external_reference: None | str = field(
+    external_reference: str | None = field(
         default=None,
         metadata={
             "name": "ExternalReference",
@@ -93,14 +93,14 @@ class Guarantee2:
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus3 = field(
+    el_stat: TypeElementStatus3 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

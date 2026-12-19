@@ -29,7 +29,7 @@ class Article:
         name = "article"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    processing_meta: None | ProcessingMeta = field(
+    processing_meta: ProcessingMeta | None = field(
         default=None,
         metadata={
             "name": "processing-meta",
@@ -41,19 +41,19 @@ class Article:
             "type": "Element",
         }
     )
-    body: None | Body = field(
+    body: Body | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    back: None | Back = field(
+    back: Back | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    floats_group: None | FloatsGroup = field(
+    floats_group: FloatsGroup | None = field(
         default=None,
         metadata={
             "name": "floats-group",
@@ -73,34 +73,34 @@ class Article:
             "type": "Element",
         },
     )
-    article_type: None | str = field(
+    article_type: str | None = field(
         default=None,
         metadata={
             "name": "article-type",
             "type": "Attribute",
         },
     )
-    dtd_version: None | ArticleDtdVersion = field(
+    dtd_version: ArticleDtdVersion | None = field(
         default=None,
         metadata={
             "name": "dtd-version",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -42,7 +42,7 @@ class TicketingInfoRsType:
             "max_occurs": 10,
         },
     )
-    tpa_extensions: None | str = field(
+    tpa_extensions: str | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -50,7 +50,7 @@ class TicketingInfoRsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    e_ticket_number: None | str = field(
+    e_ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "eTicketNumber",
@@ -58,7 +58,7 @@ class TicketingInfoRsType:
             "pattern": r"[0-9a-zA-Z]{1,14}",
         },
     )
-    ticket_time_limit: None | str = field(
+    ticket_time_limit: str | None = field(
         default=None,
         metadata={
             "name": "TicketTimeLimit",

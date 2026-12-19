@@ -151,7 +151,7 @@ obj = TransportServiceDescription(
     ),
     service_charge_payment_terms=ServiceChargePaymentTerms(
         amount=Amount(
-            value=Decimal('2500'),
+            value=Decimal(2500),
             currency_id='EUR'
         ),
         payment_due_date=PaymentDueDate(

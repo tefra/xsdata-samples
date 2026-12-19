@@ -82,7 +82,7 @@ class VehicleReservation(BaseReservation1):
             "max_occurs": 999,
         },
     )
-    reservation_name: None | ReservationName1 = field(
+    reservation_name: ReservationName1 | None = field(
         default=None,
         metadata={
             "name": "ReservationName",
@@ -129,42 +129,42 @@ class VehicleReservation(BaseReservation1):
             "max_occurs": 5,
         },
     )
-    vehicle_special_request: None | VehicleSpecialRequest = field(
+    vehicle_special_request: VehicleSpecialRequest | None = field(
         default=None,
         metadata={
             "name": "VehicleSpecialRequest",
             "type": "Element",
         },
     )
-    payment_information: None | PaymentInformation = field(
+    payment_information: PaymentInformation | None = field(
         default=None,
         metadata={
             "name": "PaymentInformation",
             "type": "Element",
         },
     )
-    delivery_address: None | DeliveryAddress = field(
+    delivery_address: DeliveryAddress | None = field(
         default=None,
         metadata={
             "name": "DeliveryAddress",
             "type": "Element",
         },
     )
-    collection_address: None | CollectionAddress = field(
+    collection_address: CollectionAddress | None = field(
         default=None,
         metadata={
             "name": "CollectionAddress",
             "type": "Element",
         },
     )
-    flight_arrival_information: None | FlightArrivalInformation = field(
+    flight_arrival_information: FlightArrivalInformation | None = field(
         default=None,
         metadata={
             "name": "FlightArrivalInformation",
             "type": "Element",
         },
     )
-    guarantee: None | Guarantee1 = field(
+    guarantee: Guarantee1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -180,7 +180,7 @@ class VehicleReservation(BaseReservation1):
             "max_occurs": 999,
         },
     )
-    booking_source: None | BookingSource1 = field(
+    booking_source: BookingSource1 | None = field(
         default=None,
         metadata={
             "name": "BookingSource",
@@ -188,7 +188,7 @@ class VehicleReservation(BaseReservation1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    third_party_information: None | ThirdPartyInformation1 = field(
+    third_party_information: ThirdPartyInformation1 | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyInformation",
@@ -211,7 +211,7 @@ class VehicleReservation(BaseReservation1):
             "type": "Attribute",
         }
     )
-    booking_confirmation: None | str = field(
+    booking_confirmation: str | None = field(
         default=None,
         metadata={
             "name": "BookingConfirmation",
@@ -224,28 +224,28 @@ class VehicleReservation(BaseReservation1):
             "type": "Attribute",
         }
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    passive_provider_reservation_info_ref: None | str = field(
+    passive_provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassiveProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    travel_order: None | int = field(
+    travel_order: int | None = field(
         default=None,
         metadata={
             "name": "TravelOrder",
             "type": "Attribute",
         },
     )
-    provider_segment_order: None | int = field(
+    provider_segment_order: int | None = field(
         default=None,
         metadata={
             "name": "ProviderSegmentOrder",

@@ -29,7 +29,7 @@ class GdsQueueRemoveReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/gdsQueue_v52_0"
 
-    queue_selector: None | QueueSelector1 = field(
+    queue_selector: QueueSelector1 | None = field(
         default=None,
         metadata={
             "name": "QueueSelector",
@@ -37,14 +37,14 @@ class GdsQueueRemoveReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    queue_session_token: None | str = field(
+    queue_session_token: str | None = field(
         default=None,
         metadata={
             "name": "QueueSessionToken",
             "type": "Attribute",
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -61,7 +61,7 @@ class GdsQueueRemoveReq(BaseReq1):
             "max_length": 5,
         }
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
@@ -70,7 +70,7 @@ class GdsQueueRemoveReq(BaseReq1):
             "max_length": 8,
         },
     )
-    remove_duplicates: None | bool = field(
+    remove_duplicates: bool | None = field(
         default=None,
         metadata={
             "name": "RemoveDuplicates",

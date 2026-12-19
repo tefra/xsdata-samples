@@ -36,7 +36,7 @@ class VariableAccessInEcuInstanceRef:
         name = "VARIABLE-ACCESS-IN-ECU-INSTANCE-REF"
 
     context_root_composition_ref: (
-        None | VariableAccessInEcuInstanceRef.ContextRootCompositionRef
+        VariableAccessInEcuInstanceRef.ContextRootCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -46,7 +46,7 @@ class VariableAccessInEcuInstanceRef:
         },
     )
     context_atomic_component_ref: (
-        None | VariableAccessInEcuInstanceRef.ContextAtomicComponentRef
+        VariableAccessInEcuInstanceRef.ContextAtomicComponentRef | None
     ) = field(
         default=None,
         metadata={
@@ -56,7 +56,7 @@ class VariableAccessInEcuInstanceRef:
         },
     )
     target_variable_access_ref: (
-        None | VariableAccessInEcuInstanceRef.TargetVariableAccessRef
+        VariableAccessInEcuInstanceRef.TargetVariableAccessRef | None
     ) = field(
         default=None,
         metadata={
@@ -65,14 +65,14 @@ class VariableAccessInEcuInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

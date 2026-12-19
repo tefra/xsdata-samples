@@ -37,7 +37,7 @@ class CategoryInfo:
             "max_occurs": 999,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "name": "Title",

@@ -26,7 +26,7 @@ class HotelUpsellQualifySearchCriteria(UpsellSearchCriteria):
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    corporate_discount_id: None | CorporateDiscountId1 = field(
+    corporate_discount_id: CorporateDiscountId1 | None = field(
         default=None,
         metadata={
             "name": "CorporateDiscountID",
@@ -41,7 +41,7 @@ class HotelUpsellQualifySearchCriteria(UpsellSearchCriteria):
             "length": 2,
         }
     )
-    hotel_code: None | str = field(
+    hotel_code: str | None = field(
         default=None,
         metadata={
             "name": "HotelCode",
@@ -49,7 +49,7 @@ class HotelUpsellQualifySearchCriteria(UpsellSearchCriteria):
             "max_length": 32,
         },
     )
-    hotel_location: None | str = field(
+    hotel_location: str | None = field(
         default=None,
         metadata={
             "name": "HotelLocation",
@@ -58,7 +58,7 @@ class HotelUpsellQualifySearchCriteria(UpsellSearchCriteria):
             "white_space": "collapse",
         },
     )
-    rate_plan_type: None | str = field(
+    rate_plan_type: str | None = field(
         default=None,
         metadata={
             "name": "RatePlanType",

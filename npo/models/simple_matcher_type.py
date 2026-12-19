@@ -14,20 +14,20 @@ class SimpleMatcherType:
         name = "simpleMatcherType"
 
     value: str = field()
-    fuzziness: None | str = field(
+    fuzziness: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    match_type: None | SimpleMatchType = field(
+    match_type: SimpleMatchType | None = field(
         default=None,
         metadata={
             "name": "matchType",
             "type": "Attribute",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

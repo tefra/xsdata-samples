@@ -58,7 +58,7 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | Xdoc.ShortNameFragments = field(
+    short_name_fragments: Xdoc.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -66,7 +66,7 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name_1: None | SingleLanguageLongName = field(
+    long_name_1: SingleLanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME-1",
@@ -74,7 +74,7 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    number: None | String = field(
+    number: String | None = field(
         default=None,
         metadata={
             "name": "NUMBER",
@@ -82,7 +82,7 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    state: None | String = field(
+    state: String | None = field(
         default=None,
         metadata={
             "name": "STATE",
@@ -90,7 +90,7 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    date: None | Date = field(
+    date: Date | None = field(
         default=None,
         metadata={
             "name": "DATE",
@@ -98,7 +98,7 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    publisher: None | String = field(
+    publisher: String | None = field(
         default=None,
         metadata={
             "name": "PUBLISHER",
@@ -106,7 +106,7 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    url: None | Url = field(
+    url: Url | None = field(
         default=None,
         metadata={
             "name": "URL",
@@ -114,7 +114,7 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    position: None | String = field(
+    position: String | None = field(
         default=None,
         metadata={
             "name": "POSITION",
@@ -122,14 +122,14 @@ class Xdoc:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

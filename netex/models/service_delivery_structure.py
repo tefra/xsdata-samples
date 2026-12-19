@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceDeliveryStructure(ProducerResponseStructure):
-    status: None | bool = field(
+    status: bool | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -23,7 +23,7 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
             "empty_value": "true",
         },
     )
-    error_condition: None | ServiceDeliveryStructure.ErrorCondition = field(
+    error_condition: ServiceDeliveryStructure.ErrorCondition | None = field(
         default=None,
         metadata={
             "name": "ErrorCondition",
@@ -31,7 +31,7 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    more_data: None | bool = field(
+    more_data: bool | None = field(
         default=None,
         metadata={
             "name": "MoreData",
@@ -48,7 +48,7 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    srs_name: None | str = field(
+    srs_name: str | None = field(
         default=None,
         metadata={
             "name": "srsName",
@@ -59,7 +59,7 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
     @dataclass(kw_only=True)
     class ErrorCondition:
         capability_not_supported_error_or_other_error: (
-            None | CapabilityNotSupportedError | OtherError
+            CapabilityNotSupportedError | OtherError | None
         ) = field(
             default=None,
             metadata={
@@ -78,7 +78,7 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
                 ),
             },
         )
-        description: None | ErrorDescriptionStructure = field(
+        description: ErrorDescriptionStructure | None = field(
             default=None,
             metadata={
                 "name": "Description",

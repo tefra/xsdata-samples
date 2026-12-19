@@ -36,7 +36,7 @@ class EmptySignalMapping:
     class Meta:
         name = "EMPTY-SIGNAL-MAPPING"
 
-    system_signal_ref: None | EmptySignalMapping.SystemSignalRef = field(
+    system_signal_ref: EmptySignalMapping.SystemSignalRef | None = field(
         default=None,
         metadata={
             "name": "SYSTEM-SIGNAL-REF",
@@ -44,14 +44,14 @@ class EmptySignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

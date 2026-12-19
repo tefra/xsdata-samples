@@ -32,7 +32,7 @@ class GenericMetadataType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
         },
     )
-    footer: None | Footer = field(
+    footer: Footer | None = field(
         default=None,
         metadata={
             "name": "Footer",

@@ -40,8 +40,8 @@ class ProvidedMethodInExecutableInstanceRef:
         name = "PROVIDED-METHOD-IN-EXECUTABLE-INSTANCE-REF"
 
     context_root_sw_component_prototype_ref: (
-        None
-        | ProvidedMethodInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        ProvidedMethodInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -61,7 +61,7 @@ class ProvidedMethodInExecutableInstanceRef:
         },
     )
     context_p_port_prototype_ref: (
-        None | ProvidedMethodInExecutableInstanceRef.ContextPPortPrototypeRef
+        ProvidedMethodInExecutableInstanceRef.ContextPPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -71,7 +71,7 @@ class ProvidedMethodInExecutableInstanceRef:
         },
     )
     target_method_ref: (
-        None | ProvidedMethodInExecutableInstanceRef.TargetMethodRef
+        ProvidedMethodInExecutableInstanceRef.TargetMethodRef | None
     ) = field(
         default=None,
         metadata={
@@ -80,14 +80,14 @@ class ProvidedMethodInExecutableInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

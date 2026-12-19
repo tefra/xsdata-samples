@@ -26,7 +26,7 @@ class Check1:
         name = "Check"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    micrnumber: None | str = field(
+    micrnumber: str | None = field(
         default=None,
         metadata={
             "name": "MICRNumber",
@@ -34,21 +34,21 @@ class Check1:
             "max_length": 29,
         },
     )
-    routing_number: None | str = field(
+    routing_number: str | None = field(
         default=None,
         metadata={
             "name": "RoutingNumber",
             "type": "Attribute",
         },
     )
-    account_number: None | str = field(
+    account_number: str | None = field(
         default=None,
         metadata={
             "name": "AccountNumber",
             "type": "Attribute",
         },
     )
-    check_number: None | str = field(
+    check_number: str | None = field(
         default=None,
         metadata={
             "name": "CheckNumber",

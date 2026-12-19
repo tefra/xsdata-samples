@@ -44,14 +44,14 @@ class RailAutoSeatAssignment:
             "max_length": 255,
         }
     )
-    rail_segment_ref: None | str = field(
+    rail_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "RailSegmentRef",
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

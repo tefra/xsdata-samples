@@ -22,14 +22,14 @@ class DepositAmount:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    approximate_amount: None | str = field(
+    approximate_amount: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateAmount",

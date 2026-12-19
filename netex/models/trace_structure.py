@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TraceStructure:
-    object_ref: None | VersionOfObjectRefStructure = field(
+    object_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "ObjectRef",
@@ -27,7 +27,7 @@ class TraceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    changed_by: None | str = field(
+    changed_by: str | None = field(
         default=None,
         metadata={
             "name": "ChangedBy",
@@ -35,7 +35,7 @@ class TraceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -43,7 +43,7 @@ class TraceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    delta: None | Delta = field(
+    delta: Delta | None = field(
         default=None,
         metadata={
             "name": "Delta",
@@ -51,13 +51,13 @@ class TraceStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    created: None | XmlDateTime = field(
+    created: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",

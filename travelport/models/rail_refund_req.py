@@ -35,7 +35,7 @@ class RailRefundReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    continuity_check_override: None | ContinuityCheckOverride1 = field(
+    continuity_check_override: ContinuityCheckOverride1 | None = field(
         default=None,
         metadata={
             "name": "ContinuityCheckOverride",
@@ -43,7 +43,7 @@ class RailRefundReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    form_of_payment: None | FormOfPayment1 = field(
+    form_of_payment: FormOfPayment1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -59,7 +59,7 @@ class RailRefundReq(BaseReq1):
             "max_length": 8,
         }
     )
-    refund_option: None | RailRefundReqRefundOption = field(
+    refund_option: RailRefundReqRefundOption | None = field(
         default=None,
         metadata={
             "name": "RefundOption",

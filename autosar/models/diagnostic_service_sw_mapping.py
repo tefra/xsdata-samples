@@ -144,7 +144,7 @@ class DiagnosticServiceSwMapping:
         }
     )
     short_name_fragments: (
-        None | DiagnosticServiceSwMapping.ShortNameFragments
+        DiagnosticServiceSwMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -153,7 +153,7 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -161,7 +161,7 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -169,7 +169,7 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -177,7 +177,7 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -185,7 +185,7 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -193,7 +193,7 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticServiceSwMapping.Annotations = field(
+    annotations: DiagnosticServiceSwMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -201,7 +201,7 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -210,7 +210,7 @@ class DiagnosticServiceSwMapping:
         },
     )
     diagnostic_data_element_ref: (
-        None | DiagnosticServiceSwMapping.DiagnosticDataElementRef
+        DiagnosticServiceSwMapping.DiagnosticDataElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -220,7 +220,7 @@ class DiagnosticServiceSwMapping:
         },
     )
     mapped_bsw_service_dependency_ref: (
-        None | DiagnosticServiceSwMapping.MappedBswServiceDependencyRef
+        DiagnosticServiceSwMapping.MappedBswServiceDependencyRef | None
     ) = field(
         default=None,
         metadata={
@@ -230,7 +230,7 @@ class DiagnosticServiceSwMapping:
         },
     )
     mapped_flat_swc_service_dependency_ref: (
-        None | DiagnosticServiceSwMapping.MappedFlatSwcServiceDependencyRef
+        DiagnosticServiceSwMapping.MappedFlatSwcServiceDependencyRef | None
     ) = field(
         default=None,
         metadata={
@@ -240,7 +240,7 @@ class DiagnosticServiceSwMapping:
         },
     )
     mapped_swc_service_dependency_in_executable_iref: (
-        None | SwcServiceDependencyInExecutableInstanceRef
+        SwcServiceDependencyInExecutableInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -250,7 +250,7 @@ class DiagnosticServiceSwMapping:
         },
     )
     mapped_swc_service_dependency_in_system_iref: (
-        None | SwcServiceDependencyInSystemInstanceRef
+        SwcServiceDependencyInSystemInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -260,7 +260,7 @@ class DiagnosticServiceSwMapping:
         },
     )
     mapped_swc_service_dependency_iref: (
-        None | SwcServiceDependencyInCompositionInstanceRef
+        SwcServiceDependencyInCompositionInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -269,7 +269,7 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: None | DiagnosticServiceSwMapping.ProcessRef = field(
+    process_ref: DiagnosticServiceSwMapping.ProcessRef | None = field(
         default=None,
         metadata={
             "name": "PROCESS-REF",
@@ -278,7 +278,7 @@ class DiagnosticServiceSwMapping:
         },
     )
     service_instance_ref: (
-        None | DiagnosticServiceSwMapping.ServiceInstanceRef
+        DiagnosticServiceSwMapping.ServiceInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -287,14 +287,14 @@ class DiagnosticServiceSwMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -302,7 +302,7 @@ class DiagnosticServiceSwMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

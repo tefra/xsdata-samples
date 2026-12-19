@@ -31,7 +31,7 @@ class ReferenceDataSearchItem:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",
@@ -40,7 +40,7 @@ class ReferenceDataSearchItem:
             "white_space": "collapse",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",

@@ -18,7 +18,7 @@ class CrestaZoneType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    cresta_zone_name: None | Idtype = field(
+    cresta_zone_name: Idtype | None = field(
         default=None,
         metadata={
             "name": "CrestaZoneName",
@@ -26,7 +26,7 @@ class CrestaZoneType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    cresta_sub_zone_identifier: None | Idtype = field(
+    cresta_sub_zone_identifier: Idtype | None = field(
         default=None,
         metadata={
             "name": "CrestaSubZoneIdentifier",
@@ -34,7 +34,7 @@ class CrestaZoneType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    cresta_sub_zone_name: None | Idtype = field(
+    cresta_sub_zone_name: Idtype | None = field(
         default=None,
         metadata={
             "name": "CrestaSubZoneName",

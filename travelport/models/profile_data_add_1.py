@@ -120,7 +120,7 @@ class ProfileDataAdd1:
             "type": "Element",
         },
     )
-    traveler_identity_information: None | TravelerIdentityInformation1 = field(
+    traveler_identity_information: TravelerIdentityInformation1 | None = field(
         default=None,
         metadata={
             "name": "TravelerIdentityInformation",

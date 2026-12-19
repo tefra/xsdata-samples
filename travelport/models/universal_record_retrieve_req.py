@@ -36,7 +36,7 @@ class UniversalRecordRetrieveReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
@@ -46,7 +46,7 @@ class UniversalRecordRetrieveReq(BaseReq1):
         },
     )
     provider_reservation_info: (
-        None | UniversalRecordRetrieveReq.ProviderReservationInfo
+        UniversalRecordRetrieveReq.ProviderReservationInfo | None
     ) = field(
         default=None,
         metadata={
@@ -61,7 +61,7 @@ class UniversalRecordRetrieveReq(BaseReq1):
             "type": "Attribute",
         },
     )
-    traveler_last_name: None | str = field(
+    traveler_last_name: str | None = field(
         default=None,
         metadata={
             "name": "TravelerLastName",
@@ -70,7 +70,7 @@ class UniversalRecordRetrieveReq(BaseReq1):
             "max_length": 256,
         },
     )
-    traveler_first_name: None | str = field(
+    traveler_first_name: str | None = field(
         default=None,
         metadata={
             "name": "TravelerFirstName",
@@ -79,7 +79,7 @@ class UniversalRecordRetrieveReq(BaseReq1):
             "max_length": 256,
         },
     )
-    return_unmasked_data: None | bool = field(
+    return_unmasked_data: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnUnmaskedData",
@@ -113,7 +113,7 @@ class UniversalRecordRetrieveReq(BaseReq1):
                 "max_length": 15,
             }
         )
-        supplier_code: None | str = field(
+        supplier_code: str | None = field(
             default=None,
             metadata={
                 "name": "SupplierCode",

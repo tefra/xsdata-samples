@@ -40,7 +40,7 @@ class MetaDataDetails:
             "max_length": 50,
         }
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -57,7 +57,7 @@ class MetaDataDetails:
             "max_length": 50,
         }
     )
-    key: None | int = field(
+    key: int | None = field(
         default=None,
         metadata={
             "name": "Key",

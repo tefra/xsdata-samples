@@ -58,7 +58,7 @@ class SenderAnnotation:
     class Meta:
         name = "SENDER-ANNOTATION"
 
-    label: None | MultilanguageLongName = field(
+    label: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LABEL",
@@ -66,7 +66,7 @@ class SenderAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_origin: None | String = field(
+    annotation_origin: String | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-ORIGIN",
@@ -74,7 +74,7 @@ class SenderAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_text: None | DocumentationBlock = field(
+    annotation_text: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-TEXT",
@@ -82,7 +82,7 @@ class SenderAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    computed: None | Boolean = field(
+    computed: Boolean | None = field(
         default=None,
         metadata={
             "name": "COMPUTED",
@@ -90,7 +90,7 @@ class SenderAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_element_ref: None | SenderAnnotation.DataElementRef = field(
+    data_element_ref: SenderAnnotation.DataElementRef | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-REF",
@@ -98,7 +98,7 @@ class SenderAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    limit_kind: None | DataLimitKindEnum = field(
+    limit_kind: DataLimitKindEnum | None = field(
         default=None,
         metadata={
             "name": "LIMIT-KIND",
@@ -106,7 +106,7 @@ class SenderAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    processing_kind: None | ProcessingKindEnum = field(
+    processing_kind: ProcessingKindEnum | None = field(
         default=None,
         metadata={
             "name": "PROCESSING-KIND",
@@ -114,14 +114,14 @@ class SenderAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

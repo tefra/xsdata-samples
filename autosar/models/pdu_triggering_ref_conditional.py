@@ -32,7 +32,7 @@ class PduTriggeringRefConditional:
     class Meta:
         name = "PDU-TRIGGERING-REF-CONDITIONAL"
 
-    pdu_triggering_ref: None | PduTriggeringRefConditional.PduTriggeringRef = (
+    pdu_triggering_ref: PduTriggeringRefConditional.PduTriggeringRef | None = (
         field(
             default=None,
             metadata={
@@ -42,7 +42,7 @@ class PduTriggeringRefConditional:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -50,14 +50,14 @@ class PduTriggeringRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

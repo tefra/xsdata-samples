@@ -77,7 +77,7 @@ class CoverageType:
     :ivar claims_trigger:
     """
 
-    limits: None | LimitsType = field(
+    limits: LimitsType | None = field(
         default=None,
         metadata={
             "name": "Limits",
@@ -85,7 +85,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductibles: None | DeductiblesType = field(
+    deductibles: DeductiblesType | None = field(
         default=None,
         metadata={
             "name": "Deductibles",
@@ -93,7 +93,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    exposures: None | ExposuresType = field(
+    exposures: ExposuresType | None = field(
         default=None,
         metadata={
             "name": "Exposures",
@@ -101,7 +101,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    premium: None | PremiumType = field(
+    premium: PremiumType | None = field(
         default=None,
         metadata={
             "name": "Premium",
@@ -116,7 +116,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    clauses: None | ClausesType = field(
+    clauses: ClausesType | None = field(
         default=None,
         metadata={
             "name": "Clauses",
@@ -124,7 +124,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    effective_date: None | DateTimeType = field(
+    effective_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
@@ -132,7 +132,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    end_date: None | DateTimeType = field(
+    end_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -140,7 +140,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    retroactive_date: None | DateTimeType = field(
+    retroactive_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "RetroactiveDate",
@@ -148,7 +148,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    term_date: None | DateTimeType = field(
+    term_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "TermDate",
@@ -156,7 +156,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    geographical_scope: None | GeographicalScope = field(
+    geographical_scope: GeographicalScope | None = field(
         default=None,
         metadata={
             "name": "GeographicalScope",
@@ -164,7 +164,7 @@ class CoverageType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    claims_trigger: None | str = field(
+    claims_trigger: str | None = field(
         default=None,
         metadata={
             "name": "ClaimsTrigger",
@@ -190,7 +190,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    premium: None | PremiumType = field(
+    premium: PremiumType | None = field(
         default=None,
         metadata={
             "name": "Premium",
@@ -198,7 +198,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    calculation_factor: None | NumericType = field(
+    calculation_factor: NumericType | None = field(
         default=None,
         metadata={
             "name": "CalculationFactor",
@@ -213,7 +213,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    unit: None | CodeDescriptionType = field(
+    unit: CodeDescriptionType | None = field(
         default=None,
         metadata={
             "name": "Unit",
@@ -221,7 +221,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    item: None | CodeDescriptionType = field(
+    item: CodeDescriptionType | None = field(
         default=None,
         metadata={
             "name": "Item",
@@ -229,7 +229,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    basis: None | ExposureTypeBasis = field(
+    basis: ExposureTypeBasis | None = field(
         default=None,
         metadata={
             "name": "Basis",
@@ -237,7 +237,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    calculation_rate_type: None | ExposureTypeCalculationRateType = field(
+    calculation_rate_type: ExposureTypeCalculationRateType | None = field(
         default=None,
         metadata={
             "name": "CalculationRateType",
@@ -245,7 +245,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    coverage: None | CoverageType = field(
+    coverage: CoverageType | None = field(
         default=None,
         metadata={
             "name": "Coverage",
@@ -253,7 +253,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    mfl: None | PercValueType = field(
+    mfl: PercValueType | None = field(
         default=None,
         metadata={
             "name": "MFL",
@@ -261,7 +261,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    unit_price: None | AmountType = field(
+    unit_price: AmountType | None = field(
         default=None,
         metadata={
             "name": "UnitPrice",
@@ -269,7 +269,7 @@ class ExposureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    indemnity: None | IndemnityType = field(
+    indemnity: IndemnityType | None = field(
         default=None,
         metadata={
             "name": "Indemnity",

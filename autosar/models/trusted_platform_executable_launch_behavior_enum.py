@@ -32,14 +32,14 @@ class TrustedPlatformExecutableLaunchBehaviorEnum:
         name = "TRUSTED-PLATFORM-EXECUTABLE-LAUNCH-BEHAVIOR-ENUM"
 
     value: TrustedPlatformExecutableLaunchBehaviorEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

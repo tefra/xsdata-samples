@@ -25,7 +25,7 @@ class TpegDescriptor:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    tpeg_descriptor_extension: None | ExtensionType = field(
+    tpeg_descriptor_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegDescriptorExtension",

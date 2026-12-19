@@ -58,7 +58,7 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "max_occurs": 3,
         },
     )
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -66,7 +66,7 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "max_length": 128,
         },
     )
-    state: None | str = field(
+    state: str | None = field(
         default=None,
         metadata={
             "name": "State",
@@ -75,7 +75,7 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "max_length": 255,
         },
     )
-    other_state_province: None | str = field(
+    other_state_province: str | None = field(
         default=None,
         metadata={
             "name": "OtherStateProvince",
@@ -84,7 +84,7 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "max_length": 128,
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -92,7 +92,7 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "length": 2,
         },
     )
-    postal: None | str = field(
+    postal: str | None = field(
         default=None,
         metadata={
             "name": "Postal",
@@ -100,7 +100,7 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "max_length": 12,
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -109,21 +109,21 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "max_length": 128,
         },
     )
-    purpose: None | TypeContactPurpose1 = field(
+    purpose: TypeContactPurpose1 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    provisioned: None | bool = field(
+    provisioned: bool | None = field(
         default=None,
         metadata={
             "name": "Provisioned",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -132,7 +132,7 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "max_inclusive": 99,
         },
     )
-    delivery_description: None | str = field(
+    delivery_description: str | None = field(
         default=None,
         metadata={
             "name": "DeliveryDescription",
@@ -141,7 +141,7 @@ class TypeAddressHistory1(TypeKeyTaggedElement1):
             "max_length": 255,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

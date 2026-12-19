@@ -123,7 +123,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | Process.ShortNameFragments = field(
+    short_name_fragments: Process.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -131,7 +131,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -139,7 +139,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -147,7 +147,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -155,7 +155,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -163,7 +163,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -171,7 +171,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | Process.Annotations = field(
+    annotations: Process.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -179,7 +179,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -187,7 +187,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    design_ref: None | Process.DesignRef = field(
+    design_ref: Process.DesignRef | None = field(
         default=None,
         metadata={
             "name": "DESIGN-REF",
@@ -195,7 +195,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    deterministic_client_ref: None | Process.DeterministicClientRef = field(
+    deterministic_client_ref: Process.DeterministicClientRef | None = field(
         default=None,
         metadata={
             "name": "DETERMINISTIC-CLIENT-REF",
@@ -203,7 +203,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    executable_ref: None | Process.ExecutableRef = field(
+    executable_ref: Process.ExecutableRef | None = field(
         default=None,
         metadata={
             "name": "EXECUTABLE-REF",
@@ -211,7 +211,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    function_cluster_affiliation: None | String = field(
+    function_cluster_affiliation: String | None = field(
         default=None,
         metadata={
             "name": "FUNCTION-CLUSTER-AFFILIATION",
@@ -219,7 +219,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    number_of_restart_attempts: None | PositiveInteger = field(
+    number_of_restart_attempts: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NUMBER-OF-RESTART-ATTEMPTS",
@@ -227,7 +227,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pre_mapping: None | Boolean = field(
+    pre_mapping: Boolean | None = field(
         default=None,
         metadata={
             "name": "PRE-MAPPING",
@@ -235,7 +235,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_state_machine: None | ModeDeclarationGroupPrototype = field(
+    process_state_machine: ModeDeclarationGroupPrototype | None = field(
         default=None,
         metadata={
             "name": "PROCESS-STATE-MACHINE",
@@ -243,7 +243,7 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    security_event_refs: None | Process.SecurityEventRefs = field(
+    security_event_refs: Process.SecurityEventRefs | None = field(
         default=None,
         metadata={
             "name": "SECURITY-EVENT-REFS",
@@ -252,7 +252,7 @@ class Process:
         },
     )
     state_dependent_startup_configs: (
-        None | Process.StateDependentStartupConfigs
+        Process.StateDependentStartupConfigs | None
     ) = field(
         default=None,
         metadata={
@@ -261,14 +261,14 @@ class Process:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -276,7 +276,7 @@ class Process:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

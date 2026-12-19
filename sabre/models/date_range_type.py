@@ -15,14 +15,14 @@ class DateRangeType:
         date_range: Number of date range
     """
 
-    outbound_date: None | XmlDate = field(
+    outbound_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "OutboundDate",
             "type": "Attribute",
         },
     )
-    date_range: None | int = field(
+    date_range: int | None = field(
         default=None,
         metadata={
             "name": "DateRange",

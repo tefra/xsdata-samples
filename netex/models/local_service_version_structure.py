@@ -15,7 +15,7 @@ class LocalServiceVersionStructure(EquipmentVersionStructure):
     class Meta:
         name = "LocalService_VersionStructure"
 
-    types_of_service_feature: None | TypeOfServiceFeatureRefsRelStructure = (
+    types_of_service_feature: TypeOfServiceFeatureRefsRelStructure | None = (
         field(
             default=None,
             metadata={

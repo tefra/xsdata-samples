@@ -28,7 +28,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class DeductibleType(BaseIdentifiedComponentType):
-    value: None | ValueType = field(
+    value: ValueType | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -36,7 +36,7 @@ class DeductibleType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    basis: None | CodeDescriptionType = field(
+    basis: CodeDescriptionType | None = field(
         default=None,
         metadata={
             "name": "Basis",
@@ -44,7 +44,7 @@ class DeductibleType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    value_applies_to: None | CodeDescriptionType = field(
+    value_applies_to: CodeDescriptionType | None = field(
         default=None,
         metadata={
             "name": "ValueAppliesTo",
@@ -52,7 +52,7 @@ class DeductibleType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    restricted_to_geography: None | DeductibleTypeRestrictedToGeography = (
+    restricted_to_geography: DeductibleTypeRestrictedToGeography | None = (
         field(
             default=None,
             metadata={
@@ -70,7 +70,7 @@ class DeductibleType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    maximum: None | AmountType = field(
+    maximum: AmountType | None = field(
         default=None,
         metadata={
             "name": "Maximum",
@@ -78,7 +78,7 @@ class DeductibleType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    minimum: None | AmountType = field(
+    minimum: AmountType | None = field(
         default=None,
         metadata={
             "name": "Minimum",
@@ -86,7 +86,7 @@ class DeductibleType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    separate_deductible: None | bool = field(
+    separate_deductible: bool | None = field(
         default=None,
         metadata={
             "name": "SeparateDeductible",

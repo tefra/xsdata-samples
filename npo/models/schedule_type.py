@@ -24,44 +24,44 @@ class ScheduleType:
             "min_occurs": 1,
         },
     )
-    channel: None | ChannelEnum = field(
+    channel: ChannelEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    net: None | str = field(
+    net: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    date: None | XmlDate = field(
+    date: XmlDate | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    release_version: None | int = field(
+    release_version: int | None = field(
         default=None,
         metadata={
             "name": "releaseVersion",
             "type": "Attribute",
         },
     )
-    start: None | XmlDateTime = field(
+    start: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    stop: None | XmlDateTime = field(
+    stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    reruns: None | bool = field(
+    reruns: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

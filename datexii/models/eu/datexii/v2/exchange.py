@@ -59,7 +59,7 @@ class Exchange:
     :ivar exchange_extension:
     """
 
-    changed_flag: None | ChangedFlagEnum = field(
+    changed_flag: ChangedFlagEnum | None = field(
         default=None,
         metadata={
             "name": "changedFlag",
@@ -67,7 +67,7 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    client_identification: None | str = field(
+    client_identification: str | None = field(
         default=None,
         metadata={
             "name": "clientIdentification",
@@ -76,7 +76,7 @@ class Exchange:
             "max_length": 1024,
         },
     )
-    delivery_break: None | bool = field(
+    delivery_break: bool | None = field(
         default=None,
         metadata={
             "name": "deliveryBreak",
@@ -84,7 +84,7 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    deny_reason: None | DenyReasonEnum = field(
+    deny_reason: DenyReasonEnum | None = field(
         default=None,
         metadata={
             "name": "denyReason",
@@ -92,7 +92,7 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    historical_start_date: None | XmlDateTime = field(
+    historical_start_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "historicalStartDate",
@@ -100,7 +100,7 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    historical_stop_date: None | XmlDateTime = field(
+    historical_stop_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "historicalStopDate",
@@ -108,7 +108,7 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    keep_alive: None | bool = field(
+    keep_alive: bool | None = field(
         default=None,
         metadata={
             "name": "keepAlive",
@@ -116,7 +116,7 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    request_type: None | RequestTypeEnum = field(
+    request_type: RequestTypeEnum | None = field(
         default=None,
         metadata={
             "name": "requestType",
@@ -124,14 +124,14 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    response: None | ResponseEnum = field(
+    response: ResponseEnum | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    subscription_reference: None | str = field(
+    subscription_reference: str | None = field(
         default=None,
         metadata={
             "name": "subscriptionReference",
@@ -147,14 +147,14 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    target: None | Target = field(
+    target: Target | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    subscription: None | Subscription = field(
+    subscription: Subscription | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -177,7 +177,7 @@ class Exchange:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    exchange_extension: None | ExtensionType = field(
+    exchange_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "exchangeExtension",

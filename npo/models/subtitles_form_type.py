@@ -12,7 +12,7 @@ class SubtitlesFormType:
     class Meta:
         name = "subtitlesFormType"
 
-    searches: None | SubtitlesSearchType = field(
+    searches: SubtitlesSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",

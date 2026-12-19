@@ -28,7 +28,7 @@ class WireTypeDef:
         name = "wireTypeDef"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    type_name: None | WireTypeDef.TypeName = field(
+    type_name: WireTypeDef.TypeName | None = field(
         default=None,
         metadata={
             "name": "typeName",
@@ -49,7 +49,7 @@ class WireTypeDef:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -77,7 +77,7 @@ class WireTypeDef:
     @dataclass(kw_only=True)
     class TypeDefinition:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -88,7 +88,7 @@ class WireTypeDef:
     @dataclass(kw_only=True)
     class ViewRef:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

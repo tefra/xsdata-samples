@@ -26,7 +26,7 @@ class UniversalRecordHistorySearchReq(BaseReq1):
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
     universal_record_history_search_modifiers: (
-        None | UniversalRecordHistorySearchModifiers
+        UniversalRecordHistorySearchModifiers | None
     ) = field(
         default=None,
         metadata={

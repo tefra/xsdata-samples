@@ -148,7 +148,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ConsumedEventGroup.ShortNameFragments = field(
+    short_name_fragments: ConsumedEventGroup.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -156,7 +156,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -164,7 +164,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -172,7 +172,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -180,7 +180,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -188,7 +188,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -196,7 +196,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ConsumedEventGroup.Annotations = field(
+    annotations: ConsumedEventGroup.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -205,7 +205,7 @@ class ConsumedEventGroup:
         },
     )
     application_endpoint_ref: (
-        None | ConsumedEventGroup.ApplicationEndpointRef
+        ConsumedEventGroup.ApplicationEndpointRef | None
     ) = field(
         default=None,
         metadata={
@@ -214,7 +214,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auto_require: None | Boolean = field(
+    auto_require: Boolean | None = field(
         default=None,
         metadata={
             "name": "AUTO-REQUIRE",
@@ -222,7 +222,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_group_identifier: None | PositiveInteger = field(
+    event_group_identifier: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "EVENT-GROUP-IDENTIFIER",
@@ -231,7 +231,7 @@ class ConsumedEventGroup:
         },
     )
     event_multicast_addresss: (
-        None | ConsumedEventGroup.EventMulticastAddresss
+        ConsumedEventGroup.EventMulticastAddresss | None
     ) = field(
         default=None,
         metadata={
@@ -240,7 +240,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    instance_identifier: None | PositiveInteger = field(
+    instance_identifier: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "INSTANCE-IDENTIFIER",
@@ -249,7 +249,7 @@ class ConsumedEventGroup:
         },
     )
     pdu_activation_routing_groups: (
-        None | ConsumedEventGroup.PduActivationRoutingGroups
+        ConsumedEventGroup.PduActivationRoutingGroups | None
     ) = field(
         default=None,
         metadata={
@@ -258,7 +258,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    priority: None | PositiveInteger = field(
+    priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PRIORITY",
@@ -266,7 +266,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    routing_group_refs: None | ConsumedEventGroup.RoutingGroupRefs = field(
+    routing_group_refs: ConsumedEventGroup.RoutingGroupRefs | None = field(
         default=None,
         metadata={
             "name": "ROUTING-GROUP-REFS",
@@ -274,7 +274,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sd_client_config: None | SdClientConfig = field(
+    sd_client_config: SdClientConfig | None = field(
         default=None,
         metadata={
             "name": "SD-CLIENT-CONFIG",
@@ -282,7 +282,7 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sd_client_timer_configs: None | ConsumedEventGroup.SdClientTimerConfigs = (
+    sd_client_timer_configs: ConsumedEventGroup.SdClientTimerConfigs | None = (
         field(
             default=None,
             metadata={
@@ -292,7 +292,7 @@ class ConsumedEventGroup:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -300,14 +300,14 @@ class ConsumedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -315,7 +315,7 @@ class ConsumedEventGroup:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

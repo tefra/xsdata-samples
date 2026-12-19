@@ -29,7 +29,7 @@ class DocumentOptions:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    passenger_receipt_override: None | PassengerReceiptOverride = field(
+    passenger_receipt_override: PassengerReceiptOverride | None = field(
         default=None,
         metadata={
             "name": "PassengerReceiptOverride",
@@ -45,14 +45,14 @@ class DocumentOptions:
             "max_length": 50,
         },
     )
-    suppress_itinerary_remarks: None | bool = field(
+    suppress_itinerary_remarks: bool | None = field(
         default=None,
         metadata={
             "name": "SuppressItineraryRemarks",
             "type": "Attribute",
         },
     )
-    generate_itin_numbers: None | bool = field(
+    generate_itin_numbers: bool | None = field(
         default=None,
         metadata={
             "name": "GenerateItinNumbers",

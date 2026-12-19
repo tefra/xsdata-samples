@@ -99,7 +99,7 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | LogicalSupervision.ShortNameFragments = field(
+    short_name_fragments: LogicalSupervision.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -107,7 +107,7 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -115,7 +115,7 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -123,7 +123,7 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -131,7 +131,7 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -139,7 +139,7 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -147,7 +147,7 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | LogicalSupervision.Annotations = field(
+    annotations: LogicalSupervision.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -156,7 +156,7 @@ class LogicalSupervision:
         },
     )
     initial_checkpoint_refs: (
-        None | LogicalSupervision.InitialCheckpointRefs
+        LogicalSupervision.InitialCheckpointRefs | None
     ) = field(
         default=None,
         metadata={
@@ -165,7 +165,7 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    final_checkpoint_refs: None | LogicalSupervision.FinalCheckpointRefs = (
+    final_checkpoint_refs: LogicalSupervision.FinalCheckpointRefs | None = (
         field(
             default=None,
             metadata={
@@ -175,7 +175,7 @@ class LogicalSupervision:
             },
         )
     )
-    transition_refs: None | LogicalSupervision.TransitionRefs = field(
+    transition_refs: LogicalSupervision.TransitionRefs | None = field(
         default=None,
         metadata={
             "name": "TRANSITION-REFS",
@@ -183,14 +183,14 @@ class LogicalSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -198,7 +198,7 @@ class LogicalSupervision:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

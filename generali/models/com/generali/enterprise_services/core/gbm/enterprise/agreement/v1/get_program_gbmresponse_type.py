@@ -32,7 +32,7 @@ class GetProgramGbmresponseType(BaseGbmtype):
     class Meta:
         name = "GetProgramGBMResponseType"
 
-    app_data: None | ProgramRespAppDataType = field(
+    app_data: ProgramRespAppDataType | None = field(
         default=None,
         metadata={
             "name": "AppData",

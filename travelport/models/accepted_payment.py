@@ -17,7 +17,7 @@ class AcceptedPayment:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    payment_code: None | str = field(
+    payment_code: str | None = field(
         default=None,
         metadata={
             "name": "PaymentCode",

@@ -122,7 +122,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | AnalyzedExecutionTime.ShortNameFragments = (
+    short_name_fragments: AnalyzedExecutionTime.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -132,7 +132,7 @@ class AnalyzedExecutionTime:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -140,7 +140,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -148,7 +148,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -156,7 +156,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -164,7 +164,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -172,7 +172,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | AnalyzedExecutionTime.Annotations = field(
+    annotations: AnalyzedExecutionTime.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -180,7 +180,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    exclusive_area_ref: None | AnalyzedExecutionTime.ExclusiveAreaRef = field(
+    exclusive_area_ref: AnalyzedExecutionTime.ExclusiveAreaRef | None = field(
         default=None,
         metadata={
             "name": "EXCLUSIVE-AREA-REF",
@@ -188,7 +188,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    executable_entity_ref: None | AnalyzedExecutionTime.ExecutableEntityRef = (
+    executable_entity_ref: AnalyzedExecutionTime.ExecutableEntityRef | None = (
         field(
             default=None,
             metadata={
@@ -198,7 +198,7 @@ class AnalyzedExecutionTime:
             },
         )
     )
-    hardware_configuration: None | HardwareConfiguration = field(
+    hardware_configuration: HardwareConfiguration | None = field(
         default=None,
         metadata={
             "name": "HARDWARE-CONFIGURATION",
@@ -206,7 +206,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_element_ref: None | AnalyzedExecutionTime.HwElementRef = field(
+    hw_element_ref: AnalyzedExecutionTime.HwElementRef | None = field(
         default=None,
         metadata={
             "name": "HW-ELEMENT-REF",
@@ -214,7 +214,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    included_library_refs: None | AnalyzedExecutionTime.IncludedLibraryRefs = (
+    included_library_refs: AnalyzedExecutionTime.IncludedLibraryRefs | None = (
         field(
             default=None,
             metadata={
@@ -225,7 +225,7 @@ class AnalyzedExecutionTime:
         )
     )
     memory_section_locations: (
-        None | AnalyzedExecutionTime.MemorySectionLocations
+        AnalyzedExecutionTime.MemorySectionLocations | None
     ) = field(
         default=None,
         metadata={
@@ -234,7 +234,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    software_context: None | SoftwareContext = field(
+    software_context: SoftwareContext | None = field(
         default=None,
         metadata={
             "name": "SOFTWARE-CONTEXT",
@@ -242,7 +242,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -250,7 +250,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    best_case_execution_time: None | MultidimensionalTime = field(
+    best_case_execution_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "BEST-CASE-EXECUTION-TIME",
@@ -258,7 +258,7 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    worst_case_execution_time: None | MultidimensionalTime = field(
+    worst_case_execution_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "WORST-CASE-EXECUTION-TIME",
@@ -266,14 +266,14 @@ class AnalyzedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -281,7 +281,7 @@ class AnalyzedExecutionTime:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

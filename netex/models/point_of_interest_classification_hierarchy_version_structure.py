@@ -20,7 +20,7 @@ class PointOfInterestClassificationHierarchyVersionStructure(
         name = "PointOfInterestClassificationHierarchy_VersionStructure"
 
     members: (
-        None | PointOfInterestClassificationHierarchyMembersRelStructure
+        PointOfInterestClassificationHierarchyMembersRelStructure | None
     ) = field(
         default=None,
         metadata={

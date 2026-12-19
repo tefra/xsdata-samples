@@ -21,7 +21,7 @@ class IndustryStandardSsr5:
         name = "IndustryStandardSSR"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",

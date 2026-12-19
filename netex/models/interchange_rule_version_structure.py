@@ -20,7 +20,7 @@ class InterchangeRuleVersionStructure(InterchangeVersionStructure):
     class Meta:
         name = "InterchangeRule_VersionStructure"
 
-    connection_zone_ref: None | ZoneRefStructure = field(
+    connection_zone_ref: ZoneRefStructure | None = field(
         default=None,
         metadata={
             "name": "ConnectionZoneRef",
@@ -28,7 +28,7 @@ class InterchangeRuleVersionStructure(InterchangeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    control_centre_ref: None | ControlCentreRef = field(
+    control_centre_ref: ControlCentreRef | None = field(
         default=None,
         metadata={
             "name": "ControlCentreRef",
@@ -36,7 +36,7 @@ class InterchangeRuleVersionStructure(InterchangeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    exclude: None | bool = field(
+    exclude: bool | None = field(
         default=None,
         metadata={
             "name": "Exclude",
@@ -45,14 +45,14 @@ class InterchangeRuleVersionStructure(InterchangeVersionStructure):
             "empty_value": "false",
         },
     )
-    timings: None | InterchangeRuleTimingsRelStructure = field(
+    timings: InterchangeRuleTimingsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    feeder_filter: None | InterchangeRuleParameterStructure = field(
+    feeder_filter: InterchangeRuleParameterStructure | None = field(
         default=None,
         metadata={
             "name": "FeederFilter",
@@ -60,7 +60,7 @@ class InterchangeRuleVersionStructure(InterchangeVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distributor_filter: None | InterchangeRuleParameterStructure = field(
+    distributor_filter: InterchangeRuleParameterStructure | None = field(
         default=None,
         metadata={
             "name": "DistributorFilter",

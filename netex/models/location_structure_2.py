@@ -13,44 +13,44 @@ class LocationStructure2:
     class Meta:
         name = "LocationStructure"
 
-    longitude: None | Decimal = field(
+    longitude: Decimal | None = field(
         default=None,
         metadata={
             "name": "Longitude",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-            "min_inclusive": Decimal("-180"),
-            "max_inclusive": Decimal("180"),
+            "min_inclusive": Decimal(-180),
+            "max_inclusive": Decimal(180),
         },
     )
-    latitude: None | Decimal = field(
+    latitude: Decimal | None = field(
         default=None,
         metadata={
             "name": "Latitude",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-            "min_inclusive": Decimal("-90"),
-            "max_inclusive": Decimal("90"),
+            "min_inclusive": Decimal(-90),
+            "max_inclusive": Decimal(90),
         },
     )
-    altitude: None | Decimal = field(
+    altitude: Decimal | None = field(
         default=None,
         metadata={
             "name": "Altitude",
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
-            "min_inclusive": Decimal("-1000"),
-            "max_inclusive": Decimal("5000"),
+            "min_inclusive": Decimal(-1000),
+            "max_inclusive": Decimal(5000),
         },
     )
-    pos: None | Pos = field(
+    pos: Pos | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.opengis.net/gml/3.2",
         },
     )
-    precision: None | Decimal = field(
+    precision: Decimal | None = field(
         default=None,
         metadata={
             "name": "Precision",
@@ -58,13 +58,13 @@ class LocationStructure2:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    srs_name: None | str = field(
+    srs_name: str | None = field(
         default=None,
         metadata={
             "name": "srsName",

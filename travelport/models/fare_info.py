@@ -175,21 +175,21 @@ class FareInfo:
             "max_occurs": 999,
         },
     )
-    baggage_allowance: None | BaggageAllowance = field(
+    baggage_allowance: BaggageAllowance | None = field(
         default=None,
         metadata={
             "name": "BaggageAllowance",
             "type": "Element",
         },
     )
-    fare_rule_key: None | FareRuleKey = field(
+    fare_rule_key: FareRuleKey | None = field(
         default=None,
         metadata={
             "name": "FareRuleKey",
             "type": "Element",
         },
     )
-    fare_rule_failure_info: None | FareRuleFailureInfo = field(
+    fare_rule_failure_info: FareRuleFailureInfo | None = field(
         default=None,
         metadata={
             "name": "FareRuleFailureInfo",
@@ -204,14 +204,14 @@ class FareInfo:
             "max_occurs": 999,
         },
     )
-    brand: None | Brand = field(
+    brand: Brand | None = field(
         default=None,
         metadata={
             "name": "Brand",
             "type": "Element",
         },
     )
-    commission: None | Commission1 = field(
+    commission: Commission1 | None = field(
         default=None,
         metadata={
             "name": "Commission",
@@ -219,28 +219,28 @@ class FareInfo:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    fare_attributes: None | str = field(
+    fare_attributes: str | None = field(
         default=None,
         metadata={
             "name": "FareAttributes",
             "type": "Element",
         },
     )
-    change_penalty: None | TypeFarePenalty = field(
+    change_penalty: TypeFarePenalty | None = field(
         default=None,
         metadata={
             "name": "ChangePenalty",
             "type": "Element",
         },
     )
-    cancel_penalty: None | TypeFarePenalty = field(
+    cancel_penalty: TypeFarePenalty | None = field(
         default=None,
         metadata={
             "name": "CancelPenalty",
             "type": "Element",
         },
     )
-    fare_rules_filter: None | FareRulesFilter = field(
+    fare_rules_filter: FareRulesFilter | None = field(
         default=None,
         metadata={
             "name": "FareRulesFilter",
@@ -289,42 +289,42 @@ class FareInfo:
             "type": "Attribute",
         }
     )
-    travel_date: None | XmlDate = field(
+    travel_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TravelDate",
             "type": "Attribute",
         },
     )
-    departure_date: None | XmlDate = field(
+    departure_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    private_fare: None | TypePrivateFare = field(
+    private_fare: TypePrivateFare | None = field(
         default=None,
         metadata={
             "name": "PrivateFare",
             "type": "Attribute",
         },
     )
-    negotiated_fare: None | bool = field(
+    negotiated_fare: bool | None = field(
         default=None,
         metadata={
             "name": "NegotiatedFare",
             "type": "Attribute",
         },
     )
-    tour_code: None | str = field(
+    tour_code: str | None = field(
         default=None,
         metadata={
             "name": "TourCode",
@@ -332,28 +332,28 @@ class FareInfo:
             "max_length": 15,
         },
     )
-    waiver_code: None | str = field(
+    waiver_code: str | None = field(
         default=None,
         metadata={
             "name": "WaiverCode",
             "type": "Attribute",
         },
     )
-    not_valid_before: None | XmlDate = field(
+    not_valid_before: XmlDate | None = field(
         default=None,
         metadata={
             "name": "NotValidBefore",
             "type": "Attribute",
         },
     )
-    not_valid_after: None | XmlDate = field(
+    not_valid_after: XmlDate | None = field(
         default=None,
         metadata={
             "name": "NotValidAfter",
             "type": "Attribute",
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -362,7 +362,7 @@ class FareInfo:
             "max_length": 10,
         },
     )
-    fare_family: None | str = field(
+    fare_family: str | None = field(
         default=None,
         metadata={
             "name": "FareFamily",
@@ -371,14 +371,14 @@ class FareInfo:
             "max_length": 32,
         },
     )
-    promotional_fare: None | bool = field(
+    promotional_fare: bool | None = field(
         default=None,
         metadata={
             "name": "PromotionalFare",
             "type": "Attribute",
         },
     )
-    car_code: None | str = field(
+    car_code: str | None = field(
         default=None,
         metadata={
             "name": "CarCode",
@@ -386,7 +386,7 @@ class FareInfo:
             "max_length": 15,
         },
     )
-    value_code: None | str = field(
+    value_code: str | None = field(
         default=None,
         metadata={
             "name": "ValueCode",
@@ -394,42 +394,42 @@ class FareInfo:
             "max_length": 15,
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    bulk_ticket: None | bool = field(
+    bulk_ticket: bool | None = field(
         default=None,
         metadata={
             "name": "BulkTicket",
             "type": "Attribute",
         },
     )
-    inclusive_tour: None | bool = field(
+    inclusive_tour: bool | None = field(
         default=None,
         metadata={
             "name": "InclusiveTour",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "name": "Value",
             "type": "Attribute",
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -438,7 +438,7 @@ class FareInfo:
             "max_length": 5,
         },
     )
-    tax_amount: None | str = field(
+    tax_amount: str | None = field(
         default=None,
         metadata={
             "name": "TaxAmount",

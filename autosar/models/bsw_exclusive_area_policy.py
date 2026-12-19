@@ -41,7 +41,7 @@ class BswExclusiveAreaPolicy:
     class Meta:
         name = "BSW-EXCLUSIVE-AREA-POLICY"
 
-    enable_take_address: None | Boolean = field(
+    enable_take_address: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENABLE-TAKE-ADDRESS",
@@ -49,7 +49,7 @@ class BswExclusiveAreaPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    api_principle: None | ApiPrincipleEnum = field(
+    api_principle: ApiPrincipleEnum | None = field(
         default=None,
         metadata={
             "name": "API-PRINCIPLE",
@@ -57,7 +57,7 @@ class BswExclusiveAreaPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    exclusive_area_ref: None | BswExclusiveAreaPolicy.ExclusiveAreaRef = field(
+    exclusive_area_ref: BswExclusiveAreaPolicy.ExclusiveAreaRef | None = field(
         default=None,
         metadata={
             "name": "EXCLUSIVE-AREA-REF",
@@ -65,7 +65,7 @@ class BswExclusiveAreaPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -73,14 +73,14 @@ class BswExclusiveAreaPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -23,7 +23,7 @@ class VehicleScheduleVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "VehicleSchedule_VersionFrameStructure"
 
-    service_calendar_frame_ref: None | ServiceCalendarFrameRef = field(
+    service_calendar_frame_ref: ServiceCalendarFrameRef | None = field(
         default=None,
         metadata={
             "name": "ServiceCalendarFrameRef",
@@ -31,14 +31,14 @@ class VehicleScheduleVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    blocks: None | BlocksInFrameRelStructure = field(
+    blocks: BlocksInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    courses_of_journeys: None | CoursesOfJourneysInFrameRelStructure = field(
+    courses_of_journeys: CoursesOfJourneysInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "coursesOfJourneys",
@@ -46,7 +46,7 @@ class VehicleScheduleVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_services: None | VehicleServicesInFrameRelStructure = field(
+    vehicle_services: VehicleServicesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleServices",
@@ -54,7 +54,7 @@ class VehicleScheduleVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    relief_opportunities: None | ReliefOpportunitiesInFrameRelStructure = (
+    relief_opportunities: ReliefOpportunitiesInFrameRelStructure | None = (
         field(
             default=None,
             metadata={

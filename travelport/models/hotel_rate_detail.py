@@ -110,7 +110,7 @@ class HotelRateDetail:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    policy_codes_list: None | TypePolicyCodesList1 = field(
+    policy_codes_list: TypePolicyCodesList1 | None = field(
         default=None,
         metadata={
             "name": "PolicyCodesList",
@@ -150,7 +150,7 @@ class HotelRateDetail:
             "max_occurs": 99,
         },
     )
-    commission: None | Commission2 = field(
+    commission: Commission2 | None = field(
         default=None,
         metadata={
             "name": "Commission",
@@ -165,49 +165,49 @@ class HotelRateDetail:
             "max_occurs": 999,
         },
     )
-    tax_details: None | TaxDetails = field(
+    tax_details: TaxDetails | None = field(
         default=None,
         metadata={
             "name": "TaxDetails",
             "type": "Element",
         },
     )
-    cancel_info: None | CancelInfo = field(
+    cancel_info: CancelInfo | None = field(
         default=None,
         metadata={
             "name": "CancelInfo",
             "type": "Element",
         },
     )
-    guarantee_info: None | GuaranteeInfo = field(
+    guarantee_info: GuaranteeInfo | None = field(
         default=None,
         metadata={
             "name": "GuaranteeInfo",
             "type": "Element",
         },
     )
-    supplemental_rate_info: None | str = field(
+    supplemental_rate_info: str | None = field(
         default=None,
         metadata={
             "name": "SupplementalRateInfo",
             "type": "Element",
         },
     )
-    room_capacity: None | HotelRateDetail.RoomCapacity = field(
+    room_capacity: HotelRateDetail.RoomCapacity | None = field(
         default=None,
         metadata={
             "name": "RoomCapacity",
             "type": "Element",
         },
     )
-    extra_charges: None | HotelRateDetail.ExtraCharges = field(
+    extra_charges: HotelRateDetail.ExtraCharges | None = field(
         default=None,
         metadata={
             "name": "ExtraCharges",
             "type": "Element",
         },
     )
-    inclusions: None | HotelRateDetail.Inclusions = field(
+    inclusions: HotelRateDetail.Inclusions | None = field(
         default=None,
         metadata={
             "name": "Inclusions",
@@ -220,91 +220,91 @@ class HotelRateDetail:
             "type": "Attribute",
         }
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "name": "Base",
             "type": "Attribute",
         },
     )
-    tax: None | str = field(
+    tax: str | None = field(
         default=None,
         metadata={
             "name": "Tax",
             "type": "Attribute",
         },
     )
-    total: None | str = field(
+    total: str | None = field(
         default=None,
         metadata={
             "name": "Total",
             "type": "Attribute",
         },
     )
-    surcharge: None | str = field(
+    surcharge: str | None = field(
         default=None,
         metadata={
             "name": "Surcharge",
             "type": "Attribute",
         },
     )
-    approximate_base: None | str = field(
+    approximate_base: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBase",
             "type": "Attribute",
         },
     )
-    approximate_tax: None | str = field(
+    approximate_tax: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTax",
             "type": "Attribute",
         },
     )
-    approximate_total: None | str = field(
+    approximate_total: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotal",
             "type": "Attribute",
         },
     )
-    approximate_surcharge: None | str = field(
+    approximate_surcharge: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateSurcharge",
             "type": "Attribute",
         },
     )
-    rate_guaranteed: None | bool = field(
+    rate_guaranteed: bool | None = field(
         default=None,
         metadata={
             "name": "RateGuaranteed",
             "type": "Attribute",
         },
     )
-    approximate_rate_guaranteed: None | bool = field(
+    approximate_rate_guaranteed: bool | None = field(
         default=None,
         metadata={
             "name": "ApproximateRateGuaranteed",
             "type": "Attribute",
         },
     )
-    rate_category: None | int = field(
+    rate_category: int | None = field(
         default=None,
         metadata={
             "name": "RateCategory",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    rate_supplier: None | str = field(
+    rate_supplier: str | None = field(
         default=None,
         metadata={
             "name": "RateSupplier",
@@ -312,35 +312,35 @@ class HotelRateDetail:
             "max_length": 64,
         },
     )
-    bookable_quantity: None | int = field(
+    bookable_quantity: int | None = field(
         default=None,
         metadata={
             "name": "BookableQuantity",
             "type": "Attribute",
         },
     )
-    rate_offer_id: None | str = field(
+    rate_offer_id: str | None = field(
         default=None,
         metadata={
             "name": "RateOfferId",
             "type": "Attribute",
         },
     )
-    in_policy: None | bool = field(
+    in_policy: bool | None = field(
         default=None,
         metadata={
             "name": "InPolicy",
             "type": "Attribute",
         },
     )
-    rate_change_indicator: None | TypeTrinary = field(
+    rate_change_indicator: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "RateChangeIndicator",
             "type": "Attribute",
         },
     )
-    extra_fees_included: None | TypeTrinary = field(
+    extra_fees_included: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "ExtraFeesIncluded",
@@ -367,7 +367,7 @@ class HotelRateDetail:
                 "max_occurs": 99,
             },
         )
-        is_package: None | bool = field(
+        is_package: bool | None = field(
             default=None,
             metadata={
                 "name": "IsPackage",
@@ -394,35 +394,35 @@ class HotelRateDetail:
             guest.
         """
 
-        extra_adult_amount: None | str = field(
+        extra_adult_amount: str | None = field(
             default=None,
             metadata={
                 "name": "ExtraAdultAmount",
                 "type": "Attribute",
             },
         )
-        extra_child_amount: None | str = field(
+        extra_child_amount: str | None = field(
             default=None,
             metadata={
                 "name": "ExtraChildAmount",
                 "type": "Attribute",
             },
         )
-        crib_amount: None | str = field(
+        crib_amount: str | None = field(
             default=None,
             metadata={
                 "name": "CribAmount",
                 "type": "Attribute",
             },
         )
-        adult_rollaway_charge: None | str = field(
+        adult_rollaway_charge: str | None = field(
             default=None,
             metadata={
                 "name": "AdultRollawayCharge",
                 "type": "Attribute",
             },
         )
-        child_rollaway_charge: None | str = field(
+        child_rollaway_charge: str | None = field(
             default=None,
             metadata={
                 "name": "ChildRollawayCharge",
@@ -455,21 +455,21 @@ class HotelRateDetail:
                 "max_occurs": 99,
             },
         )
-        meal_plans: None | HotelRateDetail.Inclusions.MealPlans = field(
+        meal_plans: HotelRateDetail.Inclusions.MealPlans | None = field(
             default=None,
             metadata={
                 "name": "MealPlans",
                 "type": "Element",
             },
         )
-        room_view: None | RoomView = field(
+        room_view: RoomView | None = field(
             default=None,
             metadata={
                 "name": "RoomView",
                 "type": "Element",
             },
         )
-        smoking_room_indicator: None | TypeTrinary = field(
+        smoking_room_indicator: TypeTrinary | None = field(
             default=None,
             metadata={
                 "name": "SmokingRoomIndicator",
@@ -490,14 +490,14 @@ class HotelRateDetail:
                 Bed Quantity.
             """
 
-            code: None | int = field(
+            code: int | None = field(
                 default=None,
                 metadata={
                     "name": "Code",
                     "type": "Attribute",
                 },
             )
-            quantity: None | int = field(
+            quantity: int | None = field(
                 default=None,
                 metadata={
                     "name": "Quantity",
@@ -539,21 +539,21 @@ class HotelRateDetail:
                     },
                 )
             )
-            breakfast: None | TypeTrinary = field(
+            breakfast: TypeTrinary | None = field(
                 default=None,
                 metadata={
                     "name": "Breakfast",
                     "type": "Attribute",
                 },
             )
-            lunch: None | TypeTrinary = field(
+            lunch: TypeTrinary | None = field(
                 default=None,
                 metadata={
                     "name": "Lunch",
                     "type": "Attribute",
                 },
             )
-            dinner: None | TypeTrinary = field(
+            dinner: TypeTrinary | None = field(
                 default=None,
                 metadata={
                     "name": "Dinner",
@@ -572,7 +572,7 @@ class HotelRateDetail:
                     ReferenceDataRetrieveReq TypeCode=“HotelMealPlans”.
                 """
 
-                code: None | int = field(
+                code: int | None = field(
                     default=None,
                     metadata={
                         "name": "Code",

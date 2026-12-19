@@ -25,7 +25,7 @@ class ProfileModifyTemplatePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        profile_modify_template_rsp: None | ProfileModifyTemplateRsp = field(
+        profile_modify_template_rsp: ProfileModifyTemplateRsp | None = field(
             default=None,
             metadata={
                 "name": "ProfileModifyTemplateRsp",
@@ -33,7 +33,7 @@ class ProfileModifyTemplatePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
             },
         )
-        fault: None | ProfileModifyTemplatePortTypeServiceOutput.Body.Fault = (
+        fault: ProfileModifyTemplatePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -57,7 +57,7 @@ class ProfileModifyTemplatePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class ProfileModifyTemplatePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileModifyTemplatePortTypeServiceOutput.Body.Fault.Detail
+                ProfileModifyTemplatePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class ProfileModifyTemplatePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

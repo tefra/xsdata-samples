@@ -116,7 +116,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | GlobalTimeEthSlave.ShortNameFragments = field(
+    short_name_fragments: GlobalTimeEthSlave.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -124,7 +124,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -132,7 +132,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -140,7 +140,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -148,7 +148,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -156,7 +156,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -164,7 +164,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | GlobalTimeEthSlave.Annotations = field(
+    annotations: GlobalTimeEthSlave.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -173,7 +173,7 @@ class GlobalTimeEthSlave:
         },
     )
     communication_connector_ref: (
-        None | GlobalTimeEthSlave.CommunicationConnectorRef
+        GlobalTimeEthSlave.CommunicationConnectorRef | None
     ) = field(
         default=None,
         metadata={
@@ -182,7 +182,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    follow_up_timeout_value: None | TimeValue = field(
+    follow_up_timeout_value: TimeValue | None = field(
         default=None,
         metadata={
             "name": "FOLLOW-UP-TIMEOUT-VALUE",
@@ -190,7 +190,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_leap_future_threshold: None | TimeValue = field(
+    time_leap_future_threshold: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-LEAP-FUTURE-THRESHOLD",
@@ -198,7 +198,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_leap_healing_counter: None | PositiveInteger = field(
+    time_leap_healing_counter: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TIME-LEAP-HEALING-COUNTER",
@@ -206,7 +206,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_leap_past_threshold: None | TimeValue = field(
+    time_leap_past_threshold: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-LEAP-PAST-THRESHOLD",
@@ -214,7 +214,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -222,7 +222,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    crc_validated: None | GlobalTimeCrcValidationEnum = field(
+    crc_validated: GlobalTimeCrcValidationEnum | None = field(
         default=None,
         metadata={
             "name": "CRC-VALIDATED",
@@ -230,7 +230,7 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_hardware_correction_threshold: None | TimeValue = field(
+    time_hardware_correction_threshold: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-HARDWARE-CORRECTION-THRESHOLD",
@@ -238,14 +238,14 @@ class GlobalTimeEthSlave:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -253,7 +253,7 @@ class GlobalTimeEthSlave:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -40,7 +40,7 @@ class GdsNextOnQueueReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/gdsQueue_v52_0"
 
-    queue_pseudo_city_selector: None | QueuePseudoCitySelector = field(
+    queue_pseudo_city_selector: QueuePseudoCitySelector | None = field(
         default=None,
         metadata={
             "name": "QueuePseudoCitySelector",
@@ -53,7 +53,7 @@ class GdsNextOnQueueReq(BaseReq1):
             "type": "Attribute",
         }
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
@@ -62,14 +62,14 @@ class GdsNextOnQueueReq(BaseReq1):
             "max_length": 8,
         },
     )
-    queue_session_token: None | str = field(
+    queue_session_token: str | None = field(
         default=None,
         metadata={
             "name": "QueueSessionToken",
             "type": "Attribute",
         },
     )
-    queue_continue: None | bool = field(
+    queue_continue: bool | None = field(
         default=None,
         metadata={
             "name": "QueueContinue",

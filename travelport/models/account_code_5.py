@@ -28,7 +28,7 @@ class AccountCode5:
         name = "AccountCode"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",
@@ -36,7 +36,7 @@ class AccountCode5:
             "max_length": 36,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -45,7 +45,7 @@ class AccountCode5:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -54,7 +54,7 @@ class AccountCode5:
             "max_length": 5,
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

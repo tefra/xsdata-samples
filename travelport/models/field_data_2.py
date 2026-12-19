@@ -38,14 +38,14 @@ class FieldData2(TypeKeyTaggedElement2):
             "max_length": 255,
         }
     )
-    field_id: None | str = field(
+    field_id: str | None = field(
         default=None,
         metadata={
             "name": "FieldID",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -54,7 +54,7 @@ class FieldData2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

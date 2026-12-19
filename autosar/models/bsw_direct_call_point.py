@@ -62,7 +62,7 @@ class BswDirectCallPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswDirectCallPoint.ShortNameFragments = field(
+    short_name_fragments: BswDirectCallPoint.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -71,7 +71,7 @@ class BswDirectCallPoint:
         },
     )
     context_limitation_refs: (
-        None | BswDirectCallPoint.ContextLimitationRefs
+        BswDirectCallPoint.ContextLimitationRefs | None
     ) = field(
         default=None,
         metadata={
@@ -80,7 +80,7 @@ class BswDirectCallPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -88,7 +88,7 @@ class BswDirectCallPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    called_entry_ref: None | BswDirectCallPoint.CalledEntryRef = field(
+    called_entry_ref: BswDirectCallPoint.CalledEntryRef | None = field(
         default=None,
         metadata={
             "name": "CALLED-ENTRY-REF",
@@ -97,7 +97,7 @@ class BswDirectCallPoint:
         },
     )
     called_from_within_exclusive_area_ref: (
-        None | BswDirectCallPoint.CalledFromWithinExclusiveAreaRef
+        BswDirectCallPoint.CalledFromWithinExclusiveAreaRef | None
     ) = field(
         default=None,
         metadata={
@@ -106,14 +106,14 @@ class BswDirectCallPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

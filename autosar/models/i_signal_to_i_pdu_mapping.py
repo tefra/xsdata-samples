@@ -155,7 +155,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ISignalToIPduMapping.ShortNameFragments = (
+    short_name_fragments: ISignalToIPduMapping.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -165,7 +165,7 @@ class ISignalToIPduMapping:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -173,7 +173,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -181,7 +181,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -189,7 +189,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -197,7 +197,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -205,7 +205,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ISignalToIPduMapping.Annotations = field(
+    annotations: ISignalToIPduMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -213,7 +213,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_signal_group_ref: None | ISignalToIPduMapping.ISignalGroupRef = field(
+    i_signal_group_ref: ISignalToIPduMapping.ISignalGroupRef | None = field(
         default=None,
         metadata={
             "name": "I-SIGNAL-GROUP-REF",
@@ -221,7 +221,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_signal_ref: None | ISignalToIPduMapping.ISignalRef = field(
+    i_signal_ref: ISignalToIPduMapping.ISignalRef | None = field(
         default=None,
         metadata={
             "name": "I-SIGNAL-REF",
@@ -229,7 +229,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    packing_byte_order: None | ByteOrderEnum = field(
+    packing_byte_order: ByteOrderEnum | None = field(
         default=None,
         metadata={
             "name": "PACKING-BYTE-ORDER",
@@ -237,7 +237,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    start_position: None | Integer = field(
+    start_position: Integer | None = field(
         default=None,
         metadata={
             "name": "START-POSITION",
@@ -245,7 +245,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transfer_property: None | TransferPropertyEnum = field(
+    transfer_property: TransferPropertyEnum | None = field(
         default=None,
         metadata={
             "name": "TRANSFER-PROPERTY",
@@ -253,7 +253,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    update_indication_bit_position: None | Integer = field(
+    update_indication_bit_position: Integer | None = field(
         default=None,
         metadata={
             "name": "UPDATE-INDICATION-BIT-POSITION",
@@ -261,7 +261,7 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -269,14 +269,14 @@ class ISignalToIPduMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -284,7 +284,7 @@ class ISignalToIPduMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -53,20 +53,20 @@ class LhsLambda:
             "type": "Element",
         }
     )
-    funapp: None | LhsFunapp = field(
+    funapp: LhsFunapp | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lambda_value: None | LhsLambda = field(
+    lambda_value: LhsLambda | None = field(
         default=None,
         metadata={
             "name": "lambda",
             "type": "Element",
         },
     )
-    application: None | LhsApplication = field(
+    application: LhsApplication | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -135,26 +135,26 @@ class LhsFunappArg:
     class Meta:
         global_type = False
 
-    funapp: None | LhsFunapp = field(
+    funapp: LhsFunapp | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    var: None | Var = field(
+    var: Var | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lambda_value: None | LhsLambda = field(
+    lambda_value: LhsLambda | None = field(
         default=None,
         metadata={
             "name": "lambda",
             "type": "Element",
         },
     )
-    application: None | LhsApplication = field(
+    application: LhsApplication | None = field(
         default=None,
         metadata={
             "type": "Element",

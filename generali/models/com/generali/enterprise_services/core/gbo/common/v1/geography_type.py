@@ -20,7 +20,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class GeographyType:
-    description: None | TextType = field(
+    description: TextType | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -35,7 +35,7 @@ class GeographyType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    country: None | CountryGbotype = field(
+    country: CountryGbotype | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -43,7 +43,7 @@ class GeographyType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    address: None | GeographyTypeAddress = field(
+    address: GeographyTypeAddress | None = field(
         default=None,
         metadata={
             "name": "Address",

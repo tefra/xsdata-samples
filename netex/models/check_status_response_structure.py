@@ -16,7 +16,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CheckStatusResponseStructure(ProducerResponseStructure):
-    status: None | Status = field(
+    status: Status | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -24,7 +24,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    data_ready: None | bool = field(
+    data_ready: bool | None = field(
         default=None,
         metadata={
             "name": "DataReady",
@@ -32,7 +32,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    error_condition: None | CheckStatusResponseStructure.ErrorCondition = (
+    error_condition: CheckStatusResponseStructure.ErrorCondition | None = (
         field(
             default=None,
             metadata={
@@ -42,7 +42,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
             },
         )
     )
-    valid_until: None | XmlDateTime = field(
+    valid_until: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "ValidUntil",
@@ -50,7 +50,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    shortest_possible_cycle: None | XmlDuration = field(
+    shortest_possible_cycle: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ShortestPossibleCycle",
@@ -58,7 +58,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    service_started_time: None | XmlDateTime = field(
+    service_started_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "ServiceStartedTime",
@@ -66,7 +66,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    extensions: None | Extensions1 = field(
+    extensions: Extensions1 | None = field(
         default=None,
         metadata={
             "name": "Extensions",
@@ -78,7 +78,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
     @dataclass(kw_only=True)
     class ErrorCondition:
         service_not_available_error_or_other_error: (
-            None | ServiceNotAvailableError | OtherError
+            ServiceNotAvailableError | OtherError | None
         ) = field(
             default=None,
             metadata={
@@ -97,7 +97,7 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
                 ),
             },
         )
-        description: None | ErrorDescriptionStructure = field(
+        description: ErrorDescriptionStructure | None = field(
             default=None,
             metadata={
                 "name": "Description",

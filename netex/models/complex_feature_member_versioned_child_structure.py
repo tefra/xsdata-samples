@@ -582,7 +582,7 @@ class ComplexFeatureMemberVersionedChildStructure(
     class Meta:
         name = "ComplexFeatureMember_VersionedChildStructure"
 
-    complex_feature_ref: None | ComplexFeatureRefStructure = field(
+    complex_feature_ref: ComplexFeatureRefStructure | None = field(
         default=None,
         metadata={
             "name": "ComplexFeatureRef",
@@ -591,8 +591,7 @@ class ComplexFeatureMemberVersionedChildStructure(
         },
     )
     choice: (
-        None
-        | SimpleFeatureRef
+        SimpleFeatureRef
         | TripLegRef
         | IndividualPassengerInfoRef
         | VehiclePoolingDriverInfoRef
@@ -1113,6 +1112,7 @@ class ComplexFeatureMemberVersionedChildStructure(
         | DataSourceRef
         | VersionRef
         | VersionOfObjectRef
+        | None
     ) = field(
         default=None,
         metadata={

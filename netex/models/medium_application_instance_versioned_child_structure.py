@@ -22,7 +22,7 @@ class MediumApplicationInstanceVersionedChildStructure(
     class Meta:
         name = "MediumApplicationInstance_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -30,7 +30,7 @@ class MediumApplicationInstanceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    identity_token: None | str = field(
+    identity_token: str | None = field(
         default=None,
         metadata={
             "name": "IdentityToken",
@@ -39,7 +39,7 @@ class MediumApplicationInstanceVersionedChildStructure(
         },
     )
     medium_access_device_ref: (
-        None | MobileDeviceRef | EmvCardRef | SmartcardRef
+        MobileDeviceRef | EmvCardRef | SmartcardRef | None
     ) = field(
         default=None,
         metadata={
@@ -63,7 +63,7 @@ class MediumApplicationInstanceVersionedChildStructure(
             ),
         },
     )
-    customer_account_ref: None | CustomerAccountRef = field(
+    customer_account_ref: CustomerAccountRef | None = field(
         default=None,
         metadata={
             "name": "CustomerAccountRef",
@@ -71,7 +71,7 @@ class MediumApplicationInstanceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_travel_document_ref: None | TypeOfTravelDocumentRef = field(
+    type_of_travel_document_ref: TypeOfTravelDocumentRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfTravelDocumentRef",
@@ -79,7 +79,7 @@ class MediumApplicationInstanceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    travel_document_ref: None | ServiceAccessCodeRef | TravelDocumentRef = (
+    travel_document_ref: ServiceAccessCodeRef | TravelDocumentRef | None = (
         field(
             default=None,
             metadata={

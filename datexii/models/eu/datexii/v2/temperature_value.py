@@ -24,7 +24,7 @@ class TemperatureValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    temperature_value_extension: None | ExtensionType = field(
+    temperature_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "temperatureValueExtension",

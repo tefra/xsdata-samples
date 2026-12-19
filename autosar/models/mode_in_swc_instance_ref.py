@@ -54,7 +54,7 @@ class ModeInSwcInstanceRef:
             },
         )
     )
-    context_port_ref: None | ModeInSwcInstanceRef.ContextPortRef = field(
+    context_port_ref: ModeInSwcInstanceRef.ContextPortRef | None = field(
         default=None,
         metadata={
             "name": "CONTEXT-PORT-REF",
@@ -63,7 +63,7 @@ class ModeInSwcInstanceRef:
         },
     )
     context_mode_declaration_group_prototype_ref: (
-        None | ModeInSwcInstanceRef.ContextModeDeclarationGroupPrototypeRef
+        ModeInSwcInstanceRef.ContextModeDeclarationGroupPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -73,7 +73,7 @@ class ModeInSwcInstanceRef:
         },
     )
     target_mode_declaration_ref: (
-        None | ModeInSwcInstanceRef.TargetModeDeclarationRef
+        ModeInSwcInstanceRef.TargetModeDeclarationRef | None
     ) = field(
         default=None,
         metadata={
@@ -82,14 +82,14 @@ class ModeInSwcInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

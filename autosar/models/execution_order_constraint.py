@@ -151,7 +151,7 @@ class ExecutionOrderConstraint:
         }
     )
     short_name_fragments: (
-        None | ExecutionOrderConstraint.ShortNameFragments
+        ExecutionOrderConstraint.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -160,7 +160,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -168,7 +168,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -176,7 +176,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -184,7 +184,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -192,7 +192,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -200,7 +200,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ExecutionOrderConstraint.Annotations = field(
+    annotations: ExecutionOrderConstraint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -208,7 +208,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | ExecutionOrderConstraint.TraceRefs = field(
+    trace_refs: ExecutionOrderConstraint.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -217,7 +217,7 @@ class ExecutionOrderConstraint:
         },
     )
     timing_condition_ref: (
-        None | ExecutionOrderConstraint.TimingConditionRef
+        ExecutionOrderConstraint.TimingConditionRef | None
     ) = field(
         default=None,
         metadata={
@@ -226,7 +226,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -235,7 +235,7 @@ class ExecutionOrderConstraint:
         },
     )
     base_composition_ref: (
-        None | ExecutionOrderConstraint.BaseCompositionRef
+        ExecutionOrderConstraint.BaseCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -245,7 +245,7 @@ class ExecutionOrderConstraint:
         },
     )
     execution_order_constraint_type: (
-        None | ExecutionOrderConstraintTypeEnum
+        ExecutionOrderConstraintTypeEnum | None
     ) = field(
         default=None,
         metadata={
@@ -254,7 +254,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ignore_order_allowed: None | Boolean = field(
+    ignore_order_allowed: Boolean | None = field(
         default=None,
         metadata={
             "name": "IGNORE-ORDER-ALLOWED",
@@ -262,7 +262,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_event: None | Boolean = field(
+    is_event: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-EVENT",
@@ -270,7 +270,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ordered_elements: None | ExecutionOrderConstraint.OrderedElements = field(
+    ordered_elements: ExecutionOrderConstraint.OrderedElements | None = field(
         default=None,
         metadata={
             "name": "ORDERED-ELEMENTS",
@@ -278,7 +278,7 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    permit_multiple_references_to_ee: None | Boolean = field(
+    permit_multiple_references_to_ee: Boolean | None = field(
         default=None,
         metadata={
             "name": "PERMIT-MULTIPLE-REFERENCES-TO-EE",
@@ -286,14 +286,14 @@ class ExecutionOrderConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -301,7 +301,7 @@ class ExecutionOrderConstraint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -38,7 +38,7 @@ class BswParameterPolicy:
     class Meta:
         name = "BSW-PARAMETER-POLICY"
 
-    enable_take_address: None | Boolean = field(
+    enable_take_address: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENABLE-TAKE-ADDRESS",
@@ -47,7 +47,7 @@ class BswParameterPolicy:
         },
     )
     per_instance_parameter_ref: (
-        None | BswParameterPolicy.PerInstanceParameterRef
+        BswParameterPolicy.PerInstanceParameterRef | None
     ) = field(
         default=None,
         metadata={
@@ -56,7 +56,7 @@ class BswParameterPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -64,14 +64,14 @@ class BswParameterPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

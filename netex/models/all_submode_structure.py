@@ -21,8 +21,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class AllSubmodeStructure:
     choice: (
-        None
-        | AirSubmode
+        AirSubmode
         | BusSubmode
         | CoachSubmode
         | FunicularSubmode
@@ -34,6 +33,7 @@ class AllSubmodeStructure:
         | SnowAndIceSubmode
         | TaxiSubmode
         | SelfDriveSubmode
+        | None
     ) = field(
         default=None,
         metadata={

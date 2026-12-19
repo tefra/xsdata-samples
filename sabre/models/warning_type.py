@@ -52,28 +52,28 @@ class WarningType(FreeTextType):
             "type": "Attribute",
         }
     )
-    short_text: None | str = field(
+    short_text: str | None = field(
         default=None,
         metadata={
             "name": "ShortText",
             "type": "Attribute",
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",
             "type": "Attribute",
         },
     )
-    doc_url: None | str = field(
+    doc_url: str | None = field(
         default=None,
         metadata={
             "name": "DocURL",
             "type": "Attribute",
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -82,14 +82,14 @@ class WarningType(FreeTextType):
             "max_length": 64,
         },
     )
-    tag: None | str = field(
+    tag: str | None = field(
         default=None,
         metadata={
             "name": "Tag",
             "type": "Attribute",
         },
     )
-    record_id: None | str = field(
+    record_id: str | None = field(
         default=None,
         metadata={
             "name": "RecordID",
@@ -98,7 +98,7 @@ class WarningType(FreeTextType):
             "max_length": 32,
         },
     )
-    message_class: None | MessageClassType = field(
+    message_class: MessageClassType | None = field(
         default=None,
         metadata={
             "name": "MessageClass",

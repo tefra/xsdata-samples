@@ -8,13 +8,13 @@ class Tld:
     class Meta:
         name = "tld"
 
-    lit: None | str = field(
+    lit: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    var: None | str = field(
+    var: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -25,7 +25,7 @@ class AirExchangeTicketingPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_exchange_ticketing_rsp: None | AirExchangeTicketingRsp = field(
+        air_exchange_ticketing_rsp: AirExchangeTicketingRsp | None = field(
             default=None,
             metadata={
                 "name": "AirExchangeTicketingRsp",
@@ -33,7 +33,7 @@ class AirExchangeTicketingPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirExchangeTicketingPortTypeServiceOutput.Body.Fault = (
+        fault: AirExchangeTicketingPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -57,7 +57,7 @@ class AirExchangeTicketingPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class AirExchangeTicketingPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | AirExchangeTicketingPortTypeServiceOutput.Body.Fault.Detail
+                AirExchangeTicketingPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class AirExchangeTicketingPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

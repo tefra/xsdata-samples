@@ -40,14 +40,14 @@ class ExtendedVectorsType:
                 "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
             }
         )
-        vector_id: None | str = field(
+        vector_id: str | None = field(
             default=None,
             metadata={
                 "name": "vectorId",
                 "type": "Attribute",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

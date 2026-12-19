@@ -22,7 +22,7 @@ class NameCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    first_name: None | str = field(
+    first_name: str | None = field(
         default=None,
         metadata={
             "name": "FirstName",
@@ -31,7 +31,7 @@ class NameCriteria:
             "max_length": 30,
         },
     )
-    last_name: None | str = field(
+    last_name: str | None = field(
         default=None,
         metadata={
             "name": "LastName",

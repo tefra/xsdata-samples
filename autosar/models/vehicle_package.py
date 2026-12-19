@@ -114,7 +114,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | VehiclePackage.ShortNameFragments = field(
+    short_name_fragments: VehiclePackage.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -122,7 +122,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -130,7 +130,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -138,7 +138,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -146,7 +146,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -154,7 +154,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -162,7 +162,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | VehiclePackage.Annotations = field(
+    annotations: VehiclePackage.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -170,7 +170,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -178,7 +178,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    driver_notifications: None | VehiclePackage.DriverNotifications = field(
+    driver_notifications: VehiclePackage.DriverNotifications | None = field(
         default=None,
         metadata={
             "name": "DRIVER-NOTIFICATIONS",
@@ -186,7 +186,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    packager_signature_ref: None | VehiclePackage.PackagerSignatureRef = field(
+    packager_signature_ref: VehiclePackage.PackagerSignatureRef | None = field(
         default=None,
         metadata={
             "name": "PACKAGER-SIGNATURE-REF",
@@ -194,7 +194,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    repository: None | UriString = field(
+    repository: UriString | None = field(
         default=None,
         metadata={
             "name": "REPOSITORY",
@@ -202,7 +202,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rollout_qualifications: None | VehiclePackage.RolloutQualifications = (
+    rollout_qualifications: VehiclePackage.RolloutQualifications | None = (
         field(
             default=None,
             metadata={
@@ -212,7 +212,7 @@ class VehiclePackage:
             },
         )
     )
-    ucms: None | VehiclePackage.Ucms = field(
+    ucms: VehiclePackage.Ucms | None = field(
         default=None,
         metadata={
             "name": "UCMS",
@@ -220,7 +220,7 @@ class VehiclePackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ucm_master_fallback_refs: None | VehiclePackage.UcmMasterFallbackRefs = (
+    ucm_master_fallback_refs: VehiclePackage.UcmMasterFallbackRefs | None = (
         field(
             default=None,
             metadata={
@@ -230,7 +230,7 @@ class VehiclePackage:
             },
         )
     )
-    vehicle_description_ref: None | VehiclePackage.VehicleDescriptionRef = (
+    vehicle_description_ref: VehiclePackage.VehicleDescriptionRef | None = (
         field(
             default=None,
             metadata={
@@ -240,14 +240,14 @@ class VehiclePackage:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -255,7 +255,7 @@ class VehiclePackage:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

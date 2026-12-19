@@ -40,7 +40,7 @@ class NvDataPortAnnotation:
     class Meta:
         name = "NV-DATA-PORT-ANNOTATION"
 
-    label: None | MultilanguageLongName = field(
+    label: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LABEL",
@@ -48,7 +48,7 @@ class NvDataPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_origin: None | String = field(
+    annotation_origin: String | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-ORIGIN",
@@ -56,7 +56,7 @@ class NvDataPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_text: None | DocumentationBlock = field(
+    annotation_text: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-TEXT",
@@ -64,7 +64,7 @@ class NvDataPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variable_ref: None | NvDataPortAnnotation.VariableRef = field(
+    variable_ref: NvDataPortAnnotation.VariableRef | None = field(
         default=None,
         metadata={
             "name": "VARIABLE-REF",
@@ -72,14 +72,14 @@ class NvDataPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

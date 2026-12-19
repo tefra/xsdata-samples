@@ -58,7 +58,7 @@ class TypeFeeInfo6:
             "max_occurs": 999,
         },
     )
-    included_in_base: None | IncludedInBase3 = field(
+    included_in_base: IncludedInBase3 | None = field(
         default=None,
         metadata={
             "name": "IncludedInBase",
@@ -66,21 +66,21 @@ class TypeFeeInfo6:
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    base_amount: None | str = field(
+    base_amount: str | None = field(
         default=None,
         metadata={
             "name": "BaseAmount",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
             "type": "Attribute",
         },
     )
-    sub_code: None | str = field(
+    sub_code: str | None = field(
         default=None,
         metadata={
             "name": "SubCode",
@@ -105,28 +105,28 @@ class TypeFeeInfo6:
             "type": "Attribute",
         }
     )
-    fee_token: None | str = field(
+    fee_token: str | None = field(
         default=None,
         metadata={
             "name": "FeeToken",
             "type": "Attribute",
         },
     )
-    payment_ref: None | str = field(
+    payment_ref: str | None = field(
         default=None,
         metadata={
             "name": "PaymentRef",
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
             "type": "Attribute",
         },
     )
-    passenger_type_code: None | str = field(
+    passenger_type_code: str | None = field(
         default=None,
         metadata={
             "name": "PassengerTypeCode",
@@ -135,7 +135,7 @@ class TypeFeeInfo6:
             "max_length": 5,
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",
@@ -144,7 +144,7 @@ class TypeFeeInfo6:
             "max_length": 64,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -153,7 +153,7 @@ class TypeFeeInfo6:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -162,14 +162,14 @@ class TypeFeeInfo6:
             "max_length": 5,
         },
     )
-    el_stat: None | TypeElementStatus7 = field(
+    el_stat: TypeElementStatus7 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

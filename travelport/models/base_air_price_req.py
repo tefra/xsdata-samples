@@ -97,7 +97,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         }
     )
-    air_pricing_modifiers: None | AirPricingModifiers = field(
+    air_pricing_modifiers: AirPricingModifiers | None = field(
         default=None,
         metadata={
             "name": "AirPricingModifiers",
@@ -125,7 +125,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "max_occurs": 16,
         },
     )
-    air_reservation_locator_code: None | AirReservationLocatorCode = field(
+    air_reservation_locator_code: AirReservationLocatorCode | None = field(
         default=None,
         metadata={
             "name": "AirReservationLocatorCode",
@@ -133,7 +133,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
@@ -150,7 +150,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "max_occurs": 999,
         },
     )
-    pcc: None | Pcc = field(
+    pcc: Pcc | None = field(
         default=None,
         metadata={
             "name": "PCC",
@@ -167,7 +167,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "max_occurs": 99,
         },
     )
-    check_obfees: None | str = field(
+    check_obfees: str | None = field(
         default=None,
         metadata={
             "name": "CheckOBFees",
@@ -181,7 +181,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "type": "Attribute",
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -190,7 +190,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "max_length": 5,
         },
     )
-    ticket_date: None | XmlDate = field(
+    ticket_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TicketDate",
@@ -211,7 +211,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "type": "Attribute",
         },
     )
-    nscc: None | str = field(
+    nscc: str | None = field(
         default=None,
         metadata={
             "name": "NSCC",
@@ -241,7 +241,7 @@ class BaseAirPriceReq(BaseCoreReq1):
             "type": "Attribute",
         },
     )
-    pricing_preference: None | str = field(
+    pricing_preference: str | None = field(
         default=None,
         metadata={
             "name": "PricingPreference",

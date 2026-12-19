@@ -16,7 +16,7 @@ class DistanceAlongLinearElement:
     direction of traffic flow.
     """
 
-    distance_along_linear_element_extension: None | ExtensionType = field(
+    distance_along_linear_element_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "distanceAlongLinearElementExtension",

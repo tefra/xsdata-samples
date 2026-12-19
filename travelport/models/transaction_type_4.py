@@ -36,42 +36,42 @@ class TransactionType4:
         name = "TransactionType"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    air: None | TransactionType4.Air = field(
+    air: TransactionType4.Air | None = field(
         default=None,
         metadata={
             "name": "Air",
             "type": "Element",
         },
     )
-    hotel: None | TypeTransactionsAllowed4 = field(
+    hotel: TypeTransactionsAllowed4 | None = field(
         default=None,
         metadata={
             "name": "Hotel",
             "type": "Element",
         },
     )
-    rail: None | TypeTransactionsAllowed4 = field(
+    rail: TypeTransactionsAllowed4 | None = field(
         default=None,
         metadata={
             "name": "Rail",
             "type": "Element",
         },
     )
-    vehicle: None | TypeTransactionsAllowed4 = field(
+    vehicle: TypeTransactionsAllowed4 | None = field(
         default=None,
         metadata={
             "name": "Vehicle",
             "type": "Element",
         },
     )
-    passive: None | TypeBookingTransactionsAllowed4 = field(
+    passive: TypeBookingTransactionsAllowed4 | None = field(
         default=None,
         metadata={
             "name": "Passive",
             "type": "Element",
         },
     )
-    background_passive: None | TypeBookingTransactionsAllowed4 = field(
+    background_passive: TypeBookingTransactionsAllowed4 | None = field(
         default=None,
         metadata={
             "name": "BackgroundPassive",
@@ -111,63 +111,63 @@ class TransactionType4:
             shop response.  Provider: 1G, 1V, 1P, 1J, ACH
         """
 
-        tier: None | AirTier4 = field(
+        tier: AirTier4 | None = field(
             default=None,
             metadata={
                 "name": "Tier",
                 "type": "Attribute",
             },
         )
-        days_enabled: None | bool = field(
+        days_enabled: bool | None = field(
             default=None,
             metadata={
                 "name": "DaysEnabled",
                 "type": "Attribute",
             },
         )
-        weekends_enabled: None | bool = field(
+        weekends_enabled: bool | None = field(
             default=None,
             metadata={
                 "name": "WeekendsEnabled",
                 "type": "Attribute",
             },
         )
-        airports_enabled: None | bool = field(
+        airports_enabled: bool | None = field(
             default=None,
             metadata={
                 "name": "AirportsEnabled",
                 "type": "Attribute",
             },
         )
-        odenabled: None | bool = field(
+        odenabled: bool | None = field(
             default=None,
             metadata={
                 "name": "ODEnabled",
                 "type": "Attribute",
             },
         )
-        one_way_shop: None | bool = field(
+        one_way_shop: bool | None = field(
             default=None,
             metadata={
                 "name": "OneWayShop",
                 "type": "Attribute",
             },
         )
-        flex_explore: None | bool = field(
+        flex_explore: bool | None = field(
             default=None,
             metadata={
                 "name": "FlexExplore",
                 "type": "Attribute",
             },
         )
-        rapid_reprice_enabled: None | bool = field(
+        rapid_reprice_enabled: bool | None = field(
             default=None,
             metadata={
                 "name": "RapidRepriceEnabled",
                 "type": "Attribute",
             },
         )
-        return_upsell_fare: None | bool = field(
+        return_upsell_fare: bool | None = field(
             default=None,
             metadata={
                 "name": "ReturnUpsellFare",

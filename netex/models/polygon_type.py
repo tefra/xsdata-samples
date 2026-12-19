@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class PolygonType(AbstractSurfaceType):
-    exterior: None | Exterior = field(
+    exterior: Exterior | None = field(
         default=None,
         metadata={
             "type": "Element",

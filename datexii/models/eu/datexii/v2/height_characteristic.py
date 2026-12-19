@@ -37,7 +37,7 @@ class HeightCharacteristic:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    height_characteristic_extension: None | ExtensionType = field(
+    height_characteristic_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "heightCharacteristicExtension",

@@ -25,14 +25,14 @@ class FeedbackProgramPoliciesResponse:
             "type": "Element",
         }
     )
-    response_text: None | str = field(
+    response_text: str | None = field(
         default=None,
         metadata={
             "name": "ResponseText",
             "type": "Element",
         },
     )
-    request_id: None | str = field(
+    request_id: str | None = field(
         default=None,
         metadata={
             "name": "RequestID",

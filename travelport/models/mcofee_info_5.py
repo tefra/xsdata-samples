@@ -29,14 +29,14 @@ class McofeeInfo5:
         name = "MCOFeeInfo"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    percentage: None | str = field(
+    percentage: str | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -44,7 +44,7 @@ class McofeeInfo5:
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    fee_applies_to_ind: None | McofeeInfoFeeAppliesToInd5 = field(
+    fee_applies_to_ind: McofeeInfoFeeAppliesToInd5 | None = field(
         default=None,
         metadata={
             "name": "FeeAppliesToInd",

@@ -14,21 +14,21 @@ class AirRefundModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    refund_date: None | str = field(
+    refund_date: str | None = field(
         default=None,
         metadata={
             "name": "RefundDate",
             "type": "Attribute",
         },
     )
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
             "type": "Attribute",
         },
     )
-    ticket_designator: None | str = field(
+    ticket_designator: str | None = field(
         default=None,
         metadata={
             "name": "TicketDesignator",

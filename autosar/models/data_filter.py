@@ -43,7 +43,7 @@ class DataFilter:
     class Meta:
         name = "DATA-FILTER"
 
-    data_filter_type: None | DataFilterTypeEnum = field(
+    data_filter_type: DataFilterTypeEnum | None = field(
         default=None,
         metadata={
             "name": "DATA-FILTER-TYPE",
@@ -51,7 +51,7 @@ class DataFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mask: None | UnlimitedInteger = field(
+    mask: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "MASK",
@@ -59,7 +59,7 @@ class DataFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max: None | UnlimitedInteger = field(
+    max: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "MAX",
@@ -67,7 +67,7 @@ class DataFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min: None | UnlimitedInteger = field(
+    min: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "MIN",
@@ -75,7 +75,7 @@ class DataFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    offset: None | PositiveInteger = field(
+    offset: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "OFFSET",
@@ -83,7 +83,7 @@ class DataFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    period: None | PositiveInteger = field(
+    period: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PERIOD",
@@ -91,7 +91,7 @@ class DataFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    x: None | UnlimitedInteger = field(
+    x: UnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "X",
@@ -99,14 +99,14 @@ class DataFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

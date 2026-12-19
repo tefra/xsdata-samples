@@ -28,14 +28,14 @@ class SingleProfileMigrationRsp2(BaseRsp5):
         name = "SingleProfileMigrationRsp"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Attribute",
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -44,7 +44,7 @@ class SingleProfileMigrationRsp2(BaseRsp5):
             "max_length": 128,
         },
     )
-    profile_type: None | TypeProfileType6 = field(
+    profile_type: TypeProfileType6 | None = field(
         default=None,
         metadata={
             "name": "ProfileType",

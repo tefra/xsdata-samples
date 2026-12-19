@@ -13,7 +13,7 @@ class VehicleRequirementVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "VehicleRequirement_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",

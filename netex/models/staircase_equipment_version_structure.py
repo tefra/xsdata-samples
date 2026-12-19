@@ -13,7 +13,7 @@ class StaircaseEquipmentVersionStructure(StairEquipmentVersionStructure):
     class Meta:
         name = "StaircaseEquipment_VersionStructure"
 
-    continuous_handrail: None | bool = field(
+    continuous_handrail: bool | None = field(
         default=None,
         metadata={
             "name": "ContinuousHandrail",
@@ -21,7 +21,7 @@ class StaircaseEquipmentVersionStructure(StairEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    without_riser: None | bool = field(
+    without_riser: bool | None = field(
         default=None,
         metadata={
             "name": "WithoutRiser",
@@ -29,7 +29,7 @@ class StaircaseEquipmentVersionStructure(StairEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    spiral_stair: None | bool = field(
+    spiral_stair: bool | None = field(
         default=None,
         metadata={
             "name": "SpiralStair",
@@ -37,7 +37,7 @@ class StaircaseEquipmentVersionStructure(StairEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    number_of_flights: None | int = field(
+    number_of_flights: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfFlights",
@@ -45,7 +45,7 @@ class StaircaseEquipmentVersionStructure(StairEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flights: None | StairFlightsRelStructure = field(
+    flights: StairFlightsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

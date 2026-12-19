@@ -47,7 +47,7 @@ class PricedItineraryType:
             multiple separate tickets
     """
 
-    air_itinerary: None | AirItineraryType = field(
+    air_itinerary: AirItineraryType | None = field(
         default=None,
         metadata={
             "name": "AirItinerary",
@@ -74,7 +74,7 @@ class PricedItineraryType:
             "max_occurs": 5,
         },
     )
-    ticketing_info: None | TicketingInfoRsType = field(
+    ticketing_info: TicketingInfoRsType | None = field(
         default=None,
         metadata={
             "name": "TicketingInfo",
@@ -82,7 +82,7 @@ class PricedItineraryType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    tpa_extensions: None | PricedItineraryType.TpaExtensions = field(
+    tpa_extensions: PricedItineraryType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -90,7 +90,7 @@ class PricedItineraryType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    is_from_custom_path: None | bool = field(
+    is_from_custom_path: bool | None = field(
         default=None,
         metadata={
             "name": "isFromCustomPath",
@@ -103,7 +103,7 @@ class PricedItineraryType:
             "type": "Attribute",
         }
     )
-    origin_destination_rph: None | str = field(
+    origin_destination_rph: str | None = field(
         default=None,
         metadata={
             "name": "OriginDestinationRPH",
@@ -111,21 +111,21 @@ class PricedItineraryType:
             "pattern": r"[0-9]{1,8}",
         },
     )
-    campaign_id: None | str = field(
+    campaign_id: str | None = field(
         default=None,
         metadata={
             "name": "CampaignID",
             "type": "Attribute",
         },
     )
-    alternate_airport: None | bool = field(
+    alternate_airport: bool | None = field(
         default=None,
         metadata={
             "name": "AlternateAirport",
             "type": "Attribute",
         },
     )
-    multiple_tickets: None | bool = field(
+    multiple_tickets: bool | None = field(
         default=None,
         metadata={
             "name": "MultipleTickets",
@@ -140,7 +140,7 @@ class PricedItineraryType:
             tickets: Pricing information for multiple separate tickets
         """
 
-        tickets: None | TicketsPricingType = field(
+        tickets: TicketsPricingType | None = field(
             default=None,
             metadata={
                 "name": "Tickets",
@@ -180,7 +180,7 @@ class PricedItineraryType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        ops: None | PricedItineraryType.TpaExtensions.Ops = field(
+        ops: PricedItineraryType.TpaExtensions.Ops | None = field(
             default=None,
             metadata={
                 "name": "Ops",
@@ -188,7 +188,7 @@ class PricedItineraryType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        itin_source: None | PricedItineraryType.TpaExtensions.ItinSource = (
+        itin_source: PricedItineraryType.TpaExtensions.ItinSource | None = (
             field(
                 default=None,
                 metadata={
@@ -198,7 +198,7 @@ class PricedItineraryType:
                 },
             )
         )
-        value_bucket: None | PricedItineraryType.TpaExtensions.ValueBucket = (
+        value_bucket: PricedItineraryType.TpaExtensions.ValueBucket | None = (
             field(
                 default=None,
                 metadata={
@@ -209,7 +209,7 @@ class PricedItineraryType:
             )
         )
         validating_carrier: (
-            None | PricedItineraryType.TpaExtensions.ValidatingCarrier
+            PricedItineraryType.TpaExtensions.ValidatingCarrier | None
         ) = field(
             default=None,
             metadata={
@@ -218,7 +218,7 @@ class PricedItineraryType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        unflown_price: None | UnflownPriceType = field(
+        unflown_price: UnflownPriceType | None = field(
             default=None,
             metadata={
                 "name": "UnflownPrice",
@@ -227,7 +227,7 @@ class PricedItineraryType:
             },
         )
         diversity_swapper: (
-            None | PricedItineraryType.TpaExtensions.DiversitySwapper
+            PricedItineraryType.TpaExtensions.DiversitySwapper | None
         ) = field(
             default=None,
             metadata={
@@ -236,7 +236,7 @@ class PricedItineraryType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        failed: None | PricedItineraryType.TpaExtensions.Failed = field(
+        failed: PricedItineraryType.TpaExtensions.Failed | None = field(
             default=None,
             metadata={
                 "name": "Failed",
@@ -260,8 +260,8 @@ class PricedItineraryType:
             """
 
             air_itinerary_pricing_info: (
-                None
-                | PricedItineraryType.TpaExtensions.AdditionalFares.AirItineraryPricingInfo
+                PricedItineraryType.TpaExtensions.AdditionalFares.AirItineraryPricingInfo
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -279,7 +279,7 @@ class PricedItineraryType:
                     "max_occurs": 5,
                 },
             )
-            ticketing_info: None | TicketingInfoRsType = field(
+            ticketing_info: TicketingInfoRsType | None = field(
                 default=None,
                 metadata={
                     "name": "TicketingInfo",
@@ -287,7 +287,7 @@ class PricedItineraryType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            multiple_tickets: None | bool = field(
+            multiple_tickets: bool | None = field(
                 default=None,
                 metadata={
                     "name": "MultipleTickets",
@@ -303,7 +303,7 @@ class PricedItineraryType:
                         tickets
                 """
 
-                tickets: None | TicketsPricingType = field(
+                tickets: TicketsPricingType | None = field(
                     default=None,
                     metadata={
                         "name": "Tickets",
@@ -323,7 +323,7 @@ class PricedItineraryType:
             """
 
             fare_types: (
-                None | PricedItineraryType.TpaExtensions.Ops.FareTypes
+                PricedItineraryType.TpaExtensions.Ops.FareTypes | None
             ) = field(
                 default=None,
                 metadata={
@@ -385,14 +385,14 @@ class PricedItineraryType:
                 value_bucket_number: Price Time Value Bucket number.
             """
 
-            price_time_value_rank: None | float = field(
+            price_time_value_rank: float | None = field(
                 default=None,
                 metadata={
                     "name": "PriceTimeValueRank",
                     "type": "Attribute",
                 },
             )
-            value_bucket_number: None | int = field(
+            value_bucket_number: int | None = field(
                 default=None,
                 metadata={
                     "name": "ValueBucketNumber",
@@ -439,7 +439,7 @@ class PricedItineraryType:
                     It cannot be sold.
             """
 
-            minimum_connect_time: None | bool = field(
+            minimum_connect_time: bool | None = field(
                 default=None,
                 metadata={
                     "name": "MinimumConnectTime",

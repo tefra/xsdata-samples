@@ -41,7 +41,7 @@ class PriceMatchError:
             "type": "Element",
         }
     )
-    vendor_code: None | str = field(
+    vendor_code: str | None = field(
         default=None,
         metadata={
             "name": "VendorCode",
@@ -50,7 +50,7 @@ class PriceMatchError:
             "max_length": 5,
         },
     )
-    hotel_chain: None | str = field(
+    hotel_chain: str | None = field(
         default=None,
         metadata={
             "name": "HotelChain",
@@ -58,7 +58,7 @@ class PriceMatchError:
             "length": 2,
         },
     )
-    hotel_code: None | str = field(
+    hotel_code: str | None = field(
         default=None,
         metadata={
             "name": "HotelCode",
@@ -66,42 +66,42 @@ class PriceMatchError:
             "max_length": 32,
         },
     )
-    req_base: None | Decimal = field(
+    req_base: Decimal | None = field(
         default=None,
         metadata={
             "name": "ReqBase",
             "type": "Attribute",
         },
     )
-    rsp_base: None | Decimal = field(
+    rsp_base: Decimal | None = field(
         default=None,
         metadata={
             "name": "RspBase",
             "type": "Attribute",
         },
     )
-    base_diff: None | Decimal = field(
+    base_diff: Decimal | None = field(
         default=None,
         metadata={
             "name": "BaseDiff",
             "type": "Attribute",
         },
     )
-    req_total: None | Decimal = field(
+    req_total: Decimal | None = field(
         default=None,
         metadata={
             "name": "ReqTotal",
             "type": "Attribute",
         },
     )
-    rsp_total: None | Decimal = field(
+    rsp_total: Decimal | None = field(
         default=None,
         metadata={
             "name": "RspTotal",
             "type": "Attribute",
         },
     )
-    total_diff: None | Decimal = field(
+    total_diff: Decimal | None = field(
         default=None,
         metadata={
             "name": "TotalDiff",

@@ -122,7 +122,7 @@ class Tcr:
             "max_occurs": 999,
         },
     )
-    agency_info: None | AgencyInfo1 = field(
+    agency_info: AgencyInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyInfo",
@@ -130,7 +130,7 @@ class Tcr:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    air_reservation_locator_code: None | AirReservationLocatorCode = field(
+    air_reservation_locator_code: AirReservationLocatorCode | None = field(
         default=None,
         metadata={
             "name": "AirReservationLocatorCode",
@@ -173,7 +173,7 @@ class Tcr:
             "type": "Attribute",
         }
     )
-    confirmed_date: None | str = field(
+    confirmed_date: str | None = field(
         default=None,
         metadata={
             "name": "ConfirmedDate",
@@ -237,7 +237,7 @@ class Tcr:
             "max_length": 15,
         }
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -246,7 +246,7 @@ class Tcr:
             "max_length": 5,
         },
     )
-    refund_access_code: None | str = field(
+    refund_access_code: str | None = field(
         default=None,
         metadata={
             "name": "RefundAccessCode",
@@ -256,21 +256,21 @@ class Tcr:
             "max_length": 32,
         },
     )
-    refund_amount: None | str = field(
+    refund_amount: str | None = field(
         default=None,
         metadata={
             "name": "RefundAmount",
             "type": "Attribute",
         },
     )
-    refund_fee: None | str = field(
+    refund_fee: str | None = field(
         default=None,
         metadata={
             "name": "RefundFee",
             "type": "Attribute",
         },
     )
-    forfeit_amount: None | str = field(
+    forfeit_amount: str | None = field(
         default=None,
         metadata={
             "name": "ForfeitAmount",

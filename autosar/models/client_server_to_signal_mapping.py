@@ -79,7 +79,7 @@ class ClientServerToSignalMapping:
     class Meta:
         name = "CLIENT-SERVER-TO-SIGNAL-MAPPING"
 
-    communication_direction: None | CommunicationDirectionType = field(
+    communication_direction: CommunicationDirectionType | None = field(
         default=None,
         metadata={
             "name": "COMMUNICATION-DIRECTION",
@@ -87,7 +87,7 @@ class ClientServerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_group_refs: None | ClientServerToSignalMapping.EventGroupRefs = (
+    event_group_refs: ClientServerToSignalMapping.EventGroupRefs | None = (
         field(
             default=None,
             metadata={
@@ -97,7 +97,7 @@ class ClientServerToSignalMapping:
             },
         )
     )
-    event_handler_refs: None | ClientServerToSignalMapping.EventHandlerRefs = (
+    event_handler_refs: ClientServerToSignalMapping.EventHandlerRefs | None = (
         field(
             default=None,
             metadata={
@@ -107,7 +107,7 @@ class ClientServerToSignalMapping:
             },
         )
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -116,7 +116,7 @@ class ClientServerToSignalMapping:
         },
     )
     service_instance_refs: (
-        None | ClientServerToSignalMapping.ServiceInstanceRefs
+        ClientServerToSignalMapping.ServiceInstanceRefs | None
     ) = field(
         default=None,
         metadata={
@@ -125,7 +125,7 @@ class ClientServerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -133,7 +133,7 @@ class ClientServerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    call_signal_ref: None | ClientServerToSignalMapping.CallSignalRef = field(
+    call_signal_ref: ClientServerToSignalMapping.CallSignalRef | None = field(
         default=None,
         metadata={
             "name": "CALL-SIGNAL-REF",
@@ -141,7 +141,7 @@ class ClientServerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    client_server_operation_iref: None | OperationInSystemInstanceRef = field(
+    client_server_operation_iref: OperationInSystemInstanceRef | None = field(
         default=None,
         metadata={
             "name": "CLIENT-SERVER-OPERATION-IREF",
@@ -149,7 +149,7 @@ class ClientServerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length_client_id: None | PositiveInteger = field(
+    length_client_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH-CLIENT-ID",
@@ -157,7 +157,7 @@ class ClientServerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length_sequence_counter: None | PositiveInteger = field(
+    length_sequence_counter: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH-SEQUENCE-COUNTER",
@@ -165,7 +165,7 @@ class ClientServerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    return_signal_ref: None | ClientServerToSignalMapping.ReturnSignalRef = (
+    return_signal_ref: ClientServerToSignalMapping.ReturnSignalRef | None = (
         field(
             default=None,
             metadata={
@@ -175,7 +175,7 @@ class ClientServerToSignalMapping:
             },
         )
     )
-    serializer_ref: None | ClientServerToSignalMapping.SerializerRef = field(
+    serializer_ref: ClientServerToSignalMapping.SerializerRef | None = field(
         default=None,
         metadata={
             "name": "SERIALIZER-REF",
@@ -183,14 +183,14 @@ class ClientServerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

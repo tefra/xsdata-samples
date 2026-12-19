@@ -17,7 +17,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class ValueTypeDeduction:
-    percentage: None | PercentType = field(
+    percentage: PercentType | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -25,7 +25,7 @@ class ValueTypeDeduction:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    amount: None | AmountType = field(
+    amount: AmountType | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -33,7 +33,7 @@ class ValueTypeDeduction:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    quantity: None | QuantityType = field(
+    quantity: QuantityType | None = field(
         default=None,
         metadata={
             "name": "Quantity",

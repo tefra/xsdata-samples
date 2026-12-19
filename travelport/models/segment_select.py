@@ -80,35 +80,35 @@ class SegmentSelect:
             "max_occurs": 999,
         },
     )
-    all_confirmed_air: None | bool = field(
+    all_confirmed_air: bool | None = field(
         default=None,
         metadata={
             "name": "AllConfirmedAir",
             "type": "Attribute",
         },
     )
-    all_waitlisted_air: None | bool = field(
+    all_waitlisted_air: bool | None = field(
         default=None,
         metadata={
             "name": "AllWaitlistedAir",
             "type": "Attribute",
         },
     )
-    all_hotel: None | bool = field(
+    all_hotel: bool | None = field(
         default=None,
         metadata={
             "name": "AllHotel",
             "type": "Attribute",
         },
     )
-    all_vehicle: None | bool = field(
+    all_vehicle: bool | None = field(
         default=None,
         metadata={
             "name": "AllVehicle",
             "type": "Attribute",
         },
     )
-    all_passive: None | bool = field(
+    all_passive: bool | None = field(
         default=None,
         metadata={
             "name": "AllPassive",

@@ -15,7 +15,7 @@ class ValidatingCarrierInfoType:
         new_vcx_process:
     """
 
-    default: None | ValidatingCarrierInfoType.Default = field(
+    default: ValidatingCarrierInfoType.Default | None = field(
         default=None,
         metadata={
             "name": "Default",
@@ -32,7 +32,7 @@ class ValidatingCarrierInfoType:
             "max_occurs": 24,
         },
     )
-    settlement_method: None | str = field(
+    settlement_method: str | None = field(
         default=None,
         metadata={
             "name": "SettlementMethod",
@@ -41,7 +41,7 @@ class ValidatingCarrierInfoType:
             "max_length": 3,
         },
     )
-    new_vcx_process: None | bool = field(
+    new_vcx_process: bool | None = field(
         default=None,
         metadata={
             "name": "NewVcxProcess",
@@ -59,7 +59,7 @@ class ValidatingCarrierInfoType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        code: None | str = field(
+        code: str | None = field(
             default=None,
             metadata={
                 "name": "Code",
@@ -88,7 +88,7 @@ class ValidatingCarrierInfoType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        code: None | str = field(
+        code: str | None = field(
             default=None,
             metadata={
                 "name": "Code",

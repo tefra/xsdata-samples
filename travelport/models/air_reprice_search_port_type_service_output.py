@@ -23,7 +23,7 @@ class AirRepriceSearchPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_reprice_rsp: None | AirRepriceRsp = field(
+        air_reprice_rsp: AirRepriceRsp | None = field(
             default=None,
             metadata={
                 "name": "AirRepriceRsp",
@@ -31,7 +31,7 @@ class AirRepriceSearchPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirRepriceSearchPortTypeServiceOutput.Body.Fault = field(
+        fault: AirRepriceSearchPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class AirRepriceSearchPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class AirRepriceSearchPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirRepriceSearchPortTypeServiceOutput.Body.Fault.Detail
+                AirRepriceSearchPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class AirRepriceSearchPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

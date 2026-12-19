@@ -79,7 +79,7 @@ class ObsType(AnnotableType):
             "namespace": "",
         },
     )
-    metadata: None | MetadataType = field(
+    metadata: MetadataType | None = field(
         default=None,
         metadata={
             "name": "Metadata",
@@ -87,7 +87,7 @@ class ObsType(AnnotableType):
             "namespace": "",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -95,7 +95,7 @@ class ObsType(AnnotableType):
             "pattern": r"[A-Za-z0-9_@$\-]+",
         },
     )
-    time_period: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    time_period: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "TIME_PERIOD",

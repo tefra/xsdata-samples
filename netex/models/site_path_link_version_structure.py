@@ -20,7 +20,7 @@ class SitePathLinkVersionStructure(PathLinkVersionStructure):
     class Meta:
         name = "SitePathLink_VersionStructure"
 
-    site_ref: None | SiteRefStructure = field(
+    site_ref: SiteRefStructure | None = field(
         default=None,
         metadata={
             "name": "SiteRef",
@@ -28,7 +28,7 @@ class SitePathLinkVersionStructure(PathLinkVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    level_ref: None | LevelRef = field(
+    level_ref: LevelRef | None = field(
         default=None,
         metadata={
             "name": "LevelRef",
@@ -36,7 +36,7 @@ class SitePathLinkVersionStructure(PathLinkVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    class_of_use_ref: None | ClassOfUseRef = field(
+    class_of_use_ref: ClassOfUseRef | None = field(
         default=None,
         metadata={
             "name": "ClassOfUseRef",
@@ -44,7 +44,7 @@ class SitePathLinkVersionStructure(PathLinkVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    check_constraints: None | CheckConstraintsRelStructure = field(
+    check_constraints: CheckConstraintsRelStructure | None = field(
         default=None,
         metadata={
             "name": "checkConstraints",
@@ -52,7 +52,7 @@ class SitePathLinkVersionStructure(PathLinkVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    equipment_places: None | EquipmentPlacesRelStructure = field(
+    equipment_places: EquipmentPlacesRelStructure | None = field(
         default=None,
         metadata={
             "name": "equipmentPlaces",
@@ -60,7 +60,7 @@ class SitePathLinkVersionStructure(PathLinkVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    place_equipments: None | PlaceEquipmentsRelStructure = field(
+    place_equipments: PlaceEquipmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "placeEquipments",
@@ -68,7 +68,7 @@ class SitePathLinkVersionStructure(PathLinkVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    local_services: None | LocalServicesRelStructure = field(
+    local_services: LocalServicesRelStructure | None = field(
         default=None,
         metadata={
             "name": "localServices",
@@ -76,7 +76,7 @@ class SitePathLinkVersionStructure(PathLinkVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",

@@ -36,70 +36,70 @@ class Restriction2:
 
     @dataclass(kw_only=True)
     class DaysOfWeekRestriction:
-        mon: None | bool = field(
+        mon: bool | None = field(
             default=None,
             metadata={
                 "name": "Mon",
                 "type": "Attribute",
             },
         )
-        tue: None | bool = field(
+        tue: bool | None = field(
             default=None,
             metadata={
                 "name": "Tue",
                 "type": "Attribute",
             },
         )
-        wed: None | bool = field(
+        wed: bool | None = field(
             default=None,
             metadata={
                 "name": "Wed",
                 "type": "Attribute",
             },
         )
-        thu: None | bool = field(
+        thu: bool | None = field(
             default=None,
             metadata={
                 "name": "Thu",
                 "type": "Attribute",
             },
         )
-        fri: None | bool = field(
+        fri: bool | None = field(
             default=None,
             metadata={
                 "name": "Fri",
                 "type": "Attribute",
             },
         )
-        sat: None | bool = field(
+        sat: bool | None = field(
             default=None,
             metadata={
                 "name": "Sat",
                 "type": "Attribute",
             },
         )
-        sun: None | bool = field(
+        sun: bool | None = field(
             default=None,
             metadata={
                 "name": "Sun",
                 "type": "Attribute",
             },
         )
-        restriction_exists_ind: None | bool = field(
+        restriction_exists_ind: bool | None = field(
             default=None,
             metadata={
                 "name": "RestrictionExistsInd",
                 "type": "Attribute",
             },
         )
-        application: None | str = field(
+        application: str | None = field(
             default=None,
             metadata={
                 "name": "Application",
                 "type": "Attribute",
             },
         )
-        include_exclude_use_ind: None | bool = field(
+        include_exclude_use_ind: bool | None = field(
             default=None,
             metadata={
                 "name": "IncludeExcludeUseInd",
@@ -109,14 +109,14 @@ class Restriction2:
 
     @dataclass(kw_only=True)
     class RestrictionPassengerTypes:
-        max_nbr_travelers: None | str = field(
+        max_nbr_travelers: str | None = field(
             default=None,
             metadata={
                 "name": "MaxNbrTravelers",
                 "type": "Attribute",
             },
         )
-        total_nbr_ptc: None | str = field(
+        total_nbr_ptc: str | None = field(
             default=None,
             metadata={
                 "name": "TotalNbrPTC",

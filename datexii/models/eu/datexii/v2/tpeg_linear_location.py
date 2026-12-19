@@ -54,7 +54,7 @@ class TpegLinearLocation:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    tpeg_linear_location_extension: None | ExtensionType = field(
+    tpeg_linear_location_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegLinearLocationExtension",

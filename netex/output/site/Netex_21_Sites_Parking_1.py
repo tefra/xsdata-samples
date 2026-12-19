@@ -221,8 +221,8 @@ obj = PublicationDelivery(
                             centroid=SimplePointVersionStructure(
                                 id='xyz',
                                 location=LocationStructure2(
-                                    longitude=Decimal('-180'),
-                                    latitude=Decimal('-90'),
+                                    longitude=Decimal(-180),
+                                    latitude=Decimal(-90),
                                     id='xyz12',
                                     srs_name='WGS84'
                                 )

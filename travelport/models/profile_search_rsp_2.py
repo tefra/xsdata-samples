@@ -49,7 +49,7 @@ class ProfileSearchRsp2(BaseRsp5):
             "max_occurs": 999,
         },
     )
-    search_token: None | str = field(
+    search_token: str | None = field(
         default=None,
         metadata={
             "name": "SearchToken",

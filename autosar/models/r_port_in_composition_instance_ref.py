@@ -34,7 +34,7 @@ class RPortInCompositionInstanceRef:
         name = "R-PORT-IN-COMPOSITION-INSTANCE-REF"
 
     context_component_ref: (
-        None | RPortInCompositionInstanceRef.ContextComponentRef
+        RPortInCompositionInstanceRef.ContextComponentRef | None
     ) = field(
         default=None,
         metadata={
@@ -43,7 +43,7 @@ class RPortInCompositionInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_r_port_ref: None | RPortInCompositionInstanceRef.TargetRPortRef = (
+    target_r_port_ref: RPortInCompositionInstanceRef.TargetRPortRef | None = (
         field(
             default=None,
             metadata={
@@ -53,14 +53,14 @@ class RPortInCompositionInstanceRef:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

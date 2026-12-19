@@ -32,7 +32,7 @@ class HotelDetailsRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    next_result_reference: None | NextResultReference1 = field(
+    next_result_reference: NextResultReference1 | None = field(
         default=None,
         metadata={
             "name": "NextResultReference",
@@ -40,7 +40,7 @@ class HotelDetailsRsp(BaseRsp1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    host_token: None | HostToken1 = field(
+    host_token: HostToken1 | None = field(
         default=None,
         metadata={
             "name": "HostToken",
@@ -48,21 +48,21 @@ class HotelDetailsRsp(BaseRsp1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    requested_hotel_details: None | RequestedHotelDetails = field(
+    requested_hotel_details: RequestedHotelDetails | None = field(
         default=None,
         metadata={
             "name": "RequestedHotelDetails",
             "type": "Element",
         },
     )
-    hotel_alternate_properties: None | HotelAlternateProperties = field(
+    hotel_alternate_properties: HotelAlternateProperties | None = field(
         default=None,
         metadata={
             "name": "HotelAlternateProperties",
             "type": "Element",
         },
     )
-    guest_reviews: None | GuestReviews = field(
+    guest_reviews: GuestReviews | None = field(
         default=None,
         metadata={
             "name": "GuestReviews",

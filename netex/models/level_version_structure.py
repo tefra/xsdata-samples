@@ -22,7 +22,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Level_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -30,7 +30,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -38,7 +38,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -46,7 +46,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: None | str = field(
+    public_code: str | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -54,7 +54,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_use: None | bool = field(
+    public_use: bool | None = field(
         default=None,
         metadata={
             "name": "PublicUse",
@@ -62,7 +62,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    relative_level_order: None | int = field(
+    relative_level_order: int | None = field(
         default=None,
         metadata={
             "name": "RelativeLevelOrder",
@@ -71,7 +71,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
         },
     )
     accessibility_assessment: (
-        None | AccessibilityAssessmentVersionedChildStructure
+        AccessibilityAssessmentVersionedChildStructure | None
     ) = field(
         default=None,
         metadata={
@@ -80,7 +80,7 @@ class LevelVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    all_areas_wheelchair_accessible: None | bool = field(
+    all_areas_wheelchair_accessible: bool | None = field(
         default=None,
         metadata={
             "name": "AllAreasWheelchairAccessible",
@@ -90,13 +90,13 @@ class LevelVersionStructure(DataManagedObjectStructure):
         },
     )
     stop_place_ref_or_site_ref: (
-        None
-        | TaxiRankRef
+        TaxiRankRef
         | StopPlaceRef
         | ParkingRef
         | PointOfInterestRef
         | ServiceSiteRef
         | SiteRef
+        | None
     ) = field(
         default=None,
         metadata={

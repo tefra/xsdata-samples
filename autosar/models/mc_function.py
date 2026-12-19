@@ -110,7 +110,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | McFunction.ShortNameFragments = field(
+    short_name_fragments: McFunction.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -118,7 +118,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -126,7 +126,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -134,7 +134,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -142,7 +142,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -150,7 +150,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -158,7 +158,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | McFunction.Annotations = field(
+    annotations: McFunction.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -166,7 +166,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -174,7 +174,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    def_calprm_set: None | McFunctionDataRefSet = field(
+    def_calprm_set: McFunctionDataRefSet | None = field(
         default=None,
         metadata={
             "name": "DEF-CALPRM-SET",
@@ -182,7 +182,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ref_calprm_set: None | McFunctionDataRefSet = field(
+    ref_calprm_set: McFunctionDataRefSet | None = field(
         default=None,
         metadata={
             "name": "REF-CALPRM-SET",
@@ -190,7 +190,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    in_measurement_set: None | McFunctionDataRefSet = field(
+    in_measurement_set: McFunctionDataRefSet | None = field(
         default=None,
         metadata={
             "name": "IN-MEASUREMENT-SET",
@@ -198,7 +198,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    out_measurment_set: None | McFunctionDataRefSet = field(
+    out_measurment_set: McFunctionDataRefSet | None = field(
         default=None,
         metadata={
             "name": "OUT-MEASURMENT-SET",
@@ -206,7 +206,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    loc_measurement_set: None | McFunctionDataRefSet = field(
+    loc_measurement_set: McFunctionDataRefSet | None = field(
         default=None,
         metadata={
             "name": "LOC-MEASUREMENT-SET",
@@ -214,7 +214,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    out_measurement_set: None | McFunctionDataRefSet = field(
+    out_measurement_set: McFunctionDataRefSet | None = field(
         default=None,
         metadata={
             "name": "OUT-MEASUREMENT-SET",
@@ -222,7 +222,7 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_function_refs: None | McFunction.SubFunctionRefs = field(
+    sub_function_refs: McFunction.SubFunctionRefs | None = field(
         default=None,
         metadata={
             "name": "SUB-FUNCTION-REFS",
@@ -230,14 +230,14 @@ class McFunction:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -245,7 +245,7 @@ class McFunction:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

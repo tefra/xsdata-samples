@@ -27,14 +27,14 @@ class MonitorInterfaceType(InterfaceType):
     class Meta:
         name = "monitorInterfaceType"
 
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -42,7 +42,7 @@ class MonitorInterfaceType(InterfaceType):
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    path: None | str = field(
+    path: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

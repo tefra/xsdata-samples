@@ -40,7 +40,7 @@ class EventInExecutableInstanceRef:
         name = "EVENT-IN-EXECUTABLE-INSTANCE-REF"
 
     context_root_sw_component_prototype_ref: (
-        None | EventInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        EventInExecutableInstanceRef.ContextRootSwComponentPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class EventInExecutableInstanceRef:
         },
     )
     context_r_port_prototype_ref: (
-        None | EventInExecutableInstanceRef.ContextRPortPrototypeRef
+        EventInExecutableInstanceRef.ContextRPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -69,7 +69,7 @@ class EventInExecutableInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_event_ref: None | EventInExecutableInstanceRef.TargetEventRef = (
+    target_event_ref: EventInExecutableInstanceRef.TargetEventRef | None = (
         field(
             default=None,
             metadata={
@@ -79,14 +79,14 @@ class EventInExecutableInstanceRef:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

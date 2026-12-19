@@ -106,7 +106,7 @@ class AvailabilityCheckResultHeader:
             "type": "Element",
         }
     )
-    supplier_idreference_date: None | SupplierIdreferenceDate = field(
+    supplier_idreference_date: SupplierIdreferenceDate | None = field(
         default=None,
         metadata={
             "name": "SupplierIDReferenceDate",
@@ -119,7 +119,7 @@ class AvailabilityCheckResultHeader:
             "type": "Element",
         }
     )
-    buyer_idreference_date: None | BuyerIdreferenceDate = field(
+    buyer_idreference_date: BuyerIdreferenceDate | None = field(
         default=None,
         metadata={
             "name": "BuyerIDReferenceDate",
@@ -133,7 +133,7 @@ class AvailabilityCheckResultHeader:
         }
     )
     availability_check_result_language: (
-        None | AvailabilityCheckResultLanguage
+        AvailabilityCheckResultLanguage | None
     ) = field(
         default=None,
         metadata={
@@ -141,14 +141,14 @@ class AvailabilityCheckResultHeader:
             "type": "Element",
         },
     )
-    availability_check_result_note: None | AvailabilityCheckResultNote = field(
+    availability_check_result_note: AvailabilityCheckResultNote | None = field(
         default=None,
         metadata={
             "name": "AvailabilityCheckResultNote",
             "type": "Element",
         },
     )
-    result_list_of_attachment: None | ResultListOfAttachment = field(
+    result_list_of_attachment: ResultListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ResultListOfAttachment",
@@ -171,28 +171,28 @@ class AvailabilityCheckResultItemDetail:
             "type": "Element",
         }
     )
-    delivery_date: None | DeliveryDate = field(
+    delivery_date: DeliveryDate | None = field(
         default=None,
         metadata={
             "name": "DeliveryDate",
             "type": "Element",
         },
     )
-    availability_error_info: None | AvailabilityErrorInfo = field(
+    availability_error_info: AvailabilityErrorInfo | None = field(
         default=None,
         metadata={
             "name": "AvailabilityErrorInfo",
             "type": "Element",
         },
     )
-    general_line_item_note: None | GeneralLineItemNote = field(
+    general_line_item_note: GeneralLineItemNote | None = field(
         default=None,
         metadata={
             "name": "GeneralLineItemNote",
             "type": "Element",
         },
     )
-    line_item_attachment: None | LineItemAttachment = field(
+    line_item_attachment: LineItemAttachment | None = field(
         default=None,
         metadata={
             "name": "LineItemAttachment",
@@ -209,14 +209,14 @@ class AvailabilityCheckResultSummary:
             "type": "Element",
         }
     )
-    summary_error_info: None | SummaryErrorInfo = field(
+    summary_error_info: SummaryErrorInfo | None = field(
         default=None,
         metadata={
             "name": "SummaryErrorInfo",
             "type": "Element",
         },
     )
-    total_number_of_line_item: None | TotalNumberOfLineItem = field(
+    total_number_of_line_item: TotalNumberOfLineItem | None = field(
         default=None,
         metadata={
             "name": "TotalNumberOfLineItem",
@@ -257,7 +257,7 @@ class AvailabilityCheckResult:
             "type": "Element",
         }
     )
-    availability_check_result_detail: None | AvailabilityCheckResultDetail = (
+    availability_check_result_detail: AvailabilityCheckResultDetail | None = (
         field(
             default=None,
             metadata={
@@ -267,7 +267,7 @@ class AvailabilityCheckResult:
         )
     )
     availability_check_result_summary: (
-        None | AvailabilityCheckResultSummary
+        AvailabilityCheckResultSummary | None
     ) = field(
         default=None,
         metadata={

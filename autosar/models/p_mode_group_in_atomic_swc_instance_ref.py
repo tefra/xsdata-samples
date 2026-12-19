@@ -34,7 +34,7 @@ class PModeGroupInAtomicSwcInstanceRef:
         name = "P-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF"
 
     context_p_port_ref: (
-        None | PModeGroupInAtomicSwcInstanceRef.ContextPPortRef
+        PModeGroupInAtomicSwcInstanceRef.ContextPPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class PModeGroupInAtomicSwcInstanceRef:
         },
     )
     target_mode_group_ref: (
-        None | PModeGroupInAtomicSwcInstanceRef.TargetModeGroupRef
+        PModeGroupInAtomicSwcInstanceRef.TargetModeGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,14 +53,14 @@ class PModeGroupInAtomicSwcInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

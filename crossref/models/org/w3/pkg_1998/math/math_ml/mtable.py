@@ -46,13 +46,13 @@ class Mtable:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    xref: None | object = field(
+    xref: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -66,19 +66,19 @@ class Mtable:
             "tokens": True,
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    other: None | object = field(
+    other: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -91,21 +91,21 @@ class Mtable:
             "namespace": "##other",
         },
     )
-    mathcolor: None | str = field(
+    mathcolor: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathbackground: None | str | MtableValue = field(
+    mathbackground: str | MtableValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    align: None | str = field(
+    align: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -126,7 +126,7 @@ class Mtable:
             "tokens": True,
         },
     )
-    groupalign: None | str = field(
+    groupalign: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -147,7 +147,7 @@ class Mtable:
             "tokens": True,
         },
     )
-    width: None | str | MtableValue = field(
+    width: str | MtableValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -186,7 +186,7 @@ class Mtable:
             "tokens": True,
         },
     )
-    frame: None | Linestyle = field(
+    frame: Linestyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -200,31 +200,31 @@ class Mtable:
             "tokens": True,
         },
     )
-    equalrows: None | MtableEqualrows = field(
+    equalrows: MtableEqualrows | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    equalcolumns: None | MtableEqualcolumns = field(
+    equalcolumns: MtableEqualcolumns | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    displaystyle: None | MtableDisplaystyle = field(
+    displaystyle: MtableDisplaystyle | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    side: None | MtableSide = field(
+    side: MtableSide | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    minlabelspacing: None | str = field(
+    minlabelspacing: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

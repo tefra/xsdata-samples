@@ -15,7 +15,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractServiceCapabilitiesResponseStructure(ResponseStructure):
-    request_message_ref: None | MessageQualifierStructure = field(
+    request_message_ref: MessageQualifierStructure | None = field(
         default=None,
         metadata={
             "name": "RequestMessageRef",
@@ -23,7 +23,7 @@ class AbstractServiceCapabilitiesResponseStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    delegator_address: None | str = field(
+    delegator_address: str | None = field(
         default=None,
         metadata={
             "name": "DelegatorAddress",
@@ -31,7 +31,7 @@ class AbstractServiceCapabilitiesResponseStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    delegator_ref: None | ParticipantRefStructure = field(
+    delegator_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={
             "name": "DelegatorRef",
@@ -39,7 +39,7 @@ class AbstractServiceCapabilitiesResponseStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    status: None | Status = field(
+    status: Status | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -47,7 +47,7 @@ class AbstractServiceCapabilitiesResponseStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    error_condition: None | ServiceDeliveryErrorConditionStructure = field(
+    error_condition: ServiceDeliveryErrorConditionStructure | None = field(
         default=None,
         metadata={
             "name": "ErrorCondition",

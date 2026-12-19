@@ -27,7 +27,7 @@ class EmdretrieveRsp(BaseRsp1):
         name = "EMDRetrieveRsp"
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    emdinfo: None | Emdinfo = field(
+    emdinfo: Emdinfo | None = field(
         default=None,
         metadata={
             "name": "EMDInfo",

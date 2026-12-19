@@ -15,7 +15,7 @@ class DirectPayment2:
         name = "DirectPayment"
         namespace = "http://www.travelport.com/schema/uprofileCommon_v30_0"
 
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",

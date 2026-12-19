@@ -43,7 +43,7 @@ class LocationStructure1:
             "max_occurs": 2,
         },
     )
-    precision: None | int = field(
+    precision: int | None = field(
         default=None,
         metadata={
             "name": "Precision",
@@ -51,13 +51,13 @@ class LocationStructure1:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    srs_name: None | str = field(
+    srs_name: str | None = field(
         default=None,
         metadata={
             "name": "srsName",
@@ -69,8 +69,8 @@ class LocationStructure1:
     class Longitude:
         value: Decimal = field(
             metadata={
-                "min_inclusive": Decimal("-180"),
-                "max_inclusive": Decimal("180"),
+                "min_inclusive": Decimal(-180),
+                "max_inclusive": Decimal(180),
             }
         )
 
@@ -78,7 +78,7 @@ class LocationStructure1:
     class Latitude:
         value: Decimal = field(
             metadata={
-                "min_inclusive": Decimal("-90"),
-                "max_inclusive": Decimal("90"),
+                "min_inclusive": Decimal(-90),
+                "max_inclusive": Decimal(90),
             }
         )

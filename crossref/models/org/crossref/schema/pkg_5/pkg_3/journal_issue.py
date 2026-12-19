@@ -34,13 +34,13 @@ class JournalIssue:
         name = "journal_issue"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    titles: None | Titles = field(
+    titles: Titles | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -54,31 +54,31 @@ class JournalIssue:
             "max_occurs": 10,
         },
     )
-    journal_volume: None | JournalVolume = field(
+    journal_volume: JournalVolume | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    issue: None | Issue = field(
+    issue: Issue | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    special_numbering: None | SpecialNumbering = field(
+    special_numbering: SpecialNumbering | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",

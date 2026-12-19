@@ -121,7 +121,7 @@ class BaseLowFareSearchReq(BaseAirSearchReq):
             "max_occurs": 18,
         },
     )
-    air_pricing_modifiers: None | AirPricingModifiers = field(
+    air_pricing_modifiers: AirPricingModifiers | None = field(
         default=None,
         metadata={
             "name": "AirPricingModifiers",
@@ -129,7 +129,7 @@ class BaseLowFareSearchReq(BaseAirSearchReq):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    enumeration: None | Enumeration = field(
+    enumeration: Enumeration | None = field(
         default=None,
         metadata={
             "name": "Enumeration",
@@ -137,7 +137,7 @@ class BaseLowFareSearchReq(BaseAirSearchReq):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    air_exchange_modifiers: None | AirExchangeModifiers = field(
+    air_exchange_modifiers: AirExchangeModifiers | None = field(
         default=None,
         metadata={
             "name": "AirExchangeModifiers",
@@ -145,7 +145,7 @@ class BaseLowFareSearchReq(BaseAirSearchReq):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    flex_explore_modifiers: None | FlexExploreModifiers = field(
+    flex_explore_modifiers: FlexExploreModifiers | None = field(
         default=None,
         metadata={
             "name": "FlexExploreModifiers",
@@ -153,7 +153,7 @@ class BaseLowFareSearchReq(BaseAirSearchReq):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    pcc: None | Pcc = field(
+    pcc: Pcc | None = field(
         default=None,
         metadata={
             "name": "PCC",
@@ -161,7 +161,7 @@ class BaseLowFareSearchReq(BaseAirSearchReq):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    fare_rules_filter_category: None | FareRulesFilterCategory = field(
+    fare_rules_filter_category: FareRulesFilterCategory | None = field(
         default=None,
         metadata={
             "name": "FareRulesFilterCategory",
@@ -213,7 +213,7 @@ class BaseLowFareSearchReq(BaseAirSearchReq):
             "type": "Attribute",
         },
     )
-    meta_option_identifier: None | str = field(
+    meta_option_identifier: str | None = field(
         default=None,
         metadata={
             "name": "MetaOptionIdentifier",
@@ -257,14 +257,14 @@ class BaseLowFareSearchReq(BaseAirSearchReq):
             "type": "Attribute",
         },
     )
-    check_obfees: None | str = field(
+    check_obfees: str | None = field(
         default=None,
         metadata={
             "name": "CheckOBFees",
             "type": "Attribute",
         },
     )
-    nscc: None | str = field(
+    nscc: str | None = field(
         default=None,
         metadata={
             "name": "NSCC",

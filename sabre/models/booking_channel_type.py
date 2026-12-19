@@ -22,14 +22,14 @@ class BookingChannelType:
             primary means of connectivity used by the source.
     """
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    primary: None | bool = field(
+    primary: bool | None = field(
         default=None,
         metadata={
             "name": "Primary",

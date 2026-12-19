@@ -28,7 +28,7 @@ class MediaFacetsResultType:
     class Meta:
         name = "mediaFacetsResultType"
 
-    titles: list[None | TermFacetResultItemType] = field(
+    titles: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -36,7 +36,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    types: list[None | TermFacetResultItemType] = field(
+    types: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -44,7 +44,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    av_types: list[None | TermFacetResultItemType] = field(
+    av_types: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "avTypes",
@@ -53,7 +53,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    sort_dates: list[None | DateFacetResultItemType] = field(
+    sort_dates: list[DateFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "sortDates",
@@ -62,7 +62,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    broadcasters: list[None | TermFacetResultItemType] = field(
+    broadcasters: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -70,7 +70,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    genres: list[None | MediaGenreFacetResultItemType] = field(
+    genres: list[MediaGenreFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -78,7 +78,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    geo_locations: list[None | MediaGeoLocationFacetResultItemType] = field(
+    geo_locations: list[MediaGeoLocationFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "geoLocations",
@@ -87,7 +87,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    tags: list[None | TermFacetResultItemType] = field(
+    tags: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -95,7 +95,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    durations: list[None | DurationFacetResultItemType] = field(
+    durations: list[DurationFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -103,7 +103,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    descendant_of: list[None | MemberRefFacetResultItemType] = field(
+    descendant_of: list[MemberRefFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "descendantOf",
@@ -112,7 +112,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    episode_of: list[None | MemberRefFacetResultItemType] = field(
+    episode_of: list[MemberRefFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "episodeOf",
@@ -121,7 +121,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    member_of: list[None | MemberRefFacetResultItemType] = field(
+    member_of: list[MemberRefFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "memberOf",
@@ -130,7 +130,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    relations: list[None | NamedTermFacetResultItemType] = field(
+    relations: list[NamedTermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -138,7 +138,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    age_ratings: list[None | TermFacetResultItemType] = field(
+    age_ratings: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "ageRatings",
@@ -147,7 +147,7 @@ class MediaFacetsResultType:
             "nillable": True,
         },
     )
-    content_ratings: list[None | TermFacetResultItemType] = field(
+    content_ratings: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "contentRatings",

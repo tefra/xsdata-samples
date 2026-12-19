@@ -73,14 +73,14 @@ class PassiveSegment:
     class Meta:
         namespace = "http://www.travelport.com/schema/passive_v52_0"
 
-    amount: None | PassiveSegment.Amount = field(
+    amount: PassiveSegment.Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Element",
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -89,28 +89,28 @@ class PassiveSegment:
             "max_length": 20,
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    start_date: None | str = field(
+    start_date: str | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    end_date: None | str = field(
+    end_date: str | None = field(
         default=None,
         metadata={
             "name": "EndDate",
             "type": "Attribute",
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -119,7 +119,7 @@ class PassiveSegment:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -128,42 +128,42 @@ class PassiveSegment:
             "white_space": "collapse",
         },
     )
-    availability_source: None | str = field(
+    availability_source: str | None = field(
         default=None,
         metadata={
             "name": "AvailabilitySource",
             "type": "Attribute",
         },
     )
-    polled_availability_option: None | str = field(
+    polled_availability_option: str | None = field(
         default=None,
         metadata={
             "name": "PolledAvailabilityOption",
             "type": "Attribute",
         },
     )
-    availability_display_type: None | str = field(
+    availability_display_type: str | None = field(
         default=None,
         metadata={
             "name": "AvailabilityDisplayType",
             "type": "Attribute",
         },
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",
             "type": "Attribute",
         },
     )
-    class_of_service: None | str = field(
+    class_of_service: str | None = field(
         default=None,
         metadata={
             "name": "ClassOfService",
             "type": "Attribute",
         },
     )
-    number_of_items: None | int = field(
+    number_of_items: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfItems",
@@ -176,42 +176,42 @@ class PassiveSegment:
             "type": "Attribute",
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    vehicle_type: None | str = field(
+    vehicle_type: str | None = field(
         default=None,
         metadata={
             "name": "VehicleType",
             "type": "Attribute",
         },
     )
-    passive_provider_reservation_info_ref: None | str = field(
+    passive_provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassiveProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    group: None | int = field(
+    group: int | None = field(
         default=None,
         metadata={
             "name": "Group",
             "type": "Attribute",
         },
     )
-    travel_order: None | int = field(
+    travel_order: int | None = field(
         default=None,
         metadata={
             "name": "TravelOrder",
             "type": "Attribute",
         },
     )
-    provider_segment_order: None | int = field(
+    provider_segment_order: int | None = field(
         default=None,
         metadata={
             "name": "ProviderSegmentOrder",
@@ -219,21 +219,21 @@ class PassiveSegment:
             "max_inclusive": 999,
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    passive_group: None | str = field(
+    passive_group: str | None = field(
         default=None,
         metadata={
             "name": "PassiveGroup",
@@ -243,14 +243,14 @@ class PassiveSegment:
 
     @dataclass(kw_only=True)
     class Amount:
-        type_value: None | AmountType = field(
+        type_value: AmountType | None = field(
             default=None,
             metadata={
                 "name": "Type",
                 "type": "Attribute",
             },
         )
-        amount_due_paid: None | str = field(
+        amount_due_paid: str | None = field(
             default=None,
             metadata={
                 "name": "AmountDuePaid",

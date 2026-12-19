@@ -45,14 +45,14 @@ class RailExchangeReq(BaseCreateWithFormOfPaymentReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    rail_exchange_solution: None | RailExchangeSolution = field(
+    rail_exchange_solution: RailExchangeSolution | None = field(
         default=None,
         metadata={
             "name": "RailExchangeSolution",
             "type": "Element",
         },
     )
-    payment: None | Payment1 = field(
+    payment: Payment1 | None = field(
         default=None,
         metadata={
             "name": "Payment",
@@ -60,14 +60,14 @@ class RailExchangeReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    rail_fare_note_list: None | RailFareNoteList = field(
+    rail_fare_note_list: RailFareNoteList | None = field(
         default=None,
         metadata={
             "name": "RailFareNoteList",
             "type": "Element",
         },
     )
-    host_token_list: None | HostTokenList1 = field(
+    host_token_list: HostTokenList1 | None = field(
         default=None,
         metadata={
             "name": "HostTokenList",
@@ -97,7 +97,7 @@ class RailExchangeReq(BaseCreateWithFormOfPaymentReq1):
             "type": "Attribute",
         }
     )
-    refund_option: None | str = field(
+    refund_option: str | None = field(
         default=None,
         metadata={
             "name": "RefundOption",

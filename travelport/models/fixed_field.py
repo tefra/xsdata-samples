@@ -98,14 +98,14 @@ class FixedField:
             "type": "Attribute",
         }
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
             "type": "Attribute",
         },
     )
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",
@@ -126,35 +126,35 @@ class FixedField:
             "type": "Attribute",
         },
     )
-    search_option_display_order: None | int = field(
+    search_option_display_order: int | None = field(
         default=None,
         metadata={
             "name": "SearchOptionDisplayOrder",
             "type": "Attribute",
         },
     )
-    min_occurs_override: None | int = field(
+    min_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MinOccursOverride",
             "type": "Attribute",
         },
     )
-    max_occurs_override: None | int = field(
+    max_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccursOverride",
             "type": "Attribute",
         },
     )
-    max_occurs: None | int = field(
+    max_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccurs",
             "type": "Attribute",
         },
     )
-    min_occurs: None | int = field(
+    min_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MinOccurs",
@@ -175,7 +175,7 @@ class FixedField:
             "type": "Attribute",
         }
     )
-    component: None | str = field(
+    component: str | None = field(
         default=None,
         metadata={
             "name": "Component",
@@ -183,7 +183,7 @@ class FixedField:
             "max_length": 50,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -219,7 +219,7 @@ class FixedField:
             "type": "Attribute",
         },
     )
-    read_only: None | bool = field(
+    read_only: bool | None = field(
         default=None,
         metadata={
             "name": "ReadOnly",

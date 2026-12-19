@@ -48,21 +48,21 @@ class ProfileModifyReq1(BaseReq2):
         name = "ProfileModifyReq"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    provisioning_code: None | ProfileModifyReq1.ProvisioningCode = field(
+    provisioning_code: ProfileModifyReq1.ProvisioningCode | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
             "type": "Element",
         },
     )
-    unique_profile_id: None | ProfileModifyReq1.UniqueProfileId = field(
+    unique_profile_id: ProfileModifyReq1.UniqueProfileId | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
@@ -151,7 +151,7 @@ class ProfileModifyReq1(BaseReq2):
                 "type": "Attribute",
             }
         )
-        agency_code: None | str = field(
+        agency_code: str | None = field(
             default=None,
             metadata={
                 "name": "AgencyCode",

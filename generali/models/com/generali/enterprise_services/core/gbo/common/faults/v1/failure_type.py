@@ -30,7 +30,7 @@ class FailureType:
         failure.</description>
     """
 
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",
@@ -45,7 +45,7 @@ class FailureType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/faults/v1",
         }
     )
-    data_ref: None | DataRefType = field(
+    data_ref: DataRefType | None = field(
         default=None,
         metadata={
             "name": "DataRef",

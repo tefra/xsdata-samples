@@ -661,7 +661,7 @@ obj = PublicationDelivery(
                                         ),
                                         length=Decimal('3.5'),
                                         height=Decimal('1.6'),
-                                        weight=Decimal('600'),
+                                        weight=Decimal(600),
                                         licence_requirements=LicenceRequirementsEnumeration.FULL,
                                         vehicle_category=SimpleVehicleCategoryEnumeration.SMALL_CAR,
                                         minimum_age=18
@@ -2222,7 +2222,7 @@ obj = PublicationDelivery(
                                                 value='Vat '
                                             ),
                                             method_name='tax',
-                                            discount_as_percentage=Decimal('-15')
+                                            discount_as_percentage=Decimal(-15)
                                         ),
                                     ]
                                 )

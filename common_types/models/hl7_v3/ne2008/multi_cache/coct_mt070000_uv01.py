@@ -31,7 +31,7 @@ class CoctMt070000Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -68,7 +68,7 @@ class CoctMt070000Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -76,7 +76,7 @@ class CoctMt070000Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -84,7 +84,7 @@ class CoctMt070000Uv01LocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    location: None | CoctMt710000Uv01Place = field(
+    location: CoctMt710000Uv01Place | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -92,7 +92,7 @@ class CoctMt070000Uv01LocatedEntity:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

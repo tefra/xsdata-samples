@@ -27,7 +27,7 @@ class Anonymous:
         name = "anonymous"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    affiliations: None | Affiliations = field(
+    affiliations: Affiliations | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -43,14 +43,14 @@ class Anonymous:
             "type": "Attribute",
         }
     )
-    name_style: None | AnonymousNameStyle = field(
+    name_style: AnonymousNameStyle | None = field(
         default=None,
         metadata={
             "name": "name-style",
             "type": "Attribute",
         },
     )
-    language: None | AnonymousLanguage = field(
+    language: AnonymousLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

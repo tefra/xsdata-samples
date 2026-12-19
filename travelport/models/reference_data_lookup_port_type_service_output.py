@@ -23,7 +23,7 @@ class ReferenceDataLookupPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        reference_data_search_rsp: None | ReferenceDataSearchRsp = field(
+        reference_data_search_rsp: ReferenceDataSearchRsp | None = field(
             default=None,
             metadata={
                 "name": "ReferenceDataSearchRsp",
@@ -31,7 +31,7 @@ class ReferenceDataLookupPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | ReferenceDataLookupPortTypeServiceOutput.Body.Fault = (
+        fault: ReferenceDataLookupPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class ReferenceDataLookupPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class ReferenceDataLookupPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ReferenceDataLookupPortTypeServiceOutput.Body.Fault.Detail
+                ReferenceDataLookupPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class ReferenceDataLookupPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -28,7 +28,7 @@ class Array:
             "min_occurs": 1,
         },
     )
-    stride: None | Stride = field(
+    stride: Stride | None = field(
         default=None,
         metadata={
             "type": "Element",

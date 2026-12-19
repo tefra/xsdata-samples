@@ -34,7 +34,7 @@ class McoSearchReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    name: None | Name1 = field(
+    name: Name1 | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -60,7 +60,7 @@ class McoSearchReq(BaseReq1):
             "max_occurs": 10,
         },
     )
-    ticket_number: None | TicketNumber1 = field(
+    ticket_number: TicketNumber1 | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
@@ -68,14 +68,14 @@ class McoSearchReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    mco_create_date: None | McoCreateDate = field(
+    mco_create_date: McoCreateDate | None = field(
         default=None,
         metadata={
             "name": "McoCreateDate",
             "type": "Element",
         },
     )
-    mco_search_modifiers: None | McoSearchModifiers = field(
+    mco_search_modifiers: McoSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "McoSearchModifiers",

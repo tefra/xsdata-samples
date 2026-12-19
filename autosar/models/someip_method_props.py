@@ -37,7 +37,7 @@ class SomeipMethodProps:
     class Meta:
         name = "SOMEIP-METHOD-PROPS"
 
-    collection_props: None | SomeipCollectionProps = field(
+    collection_props: SomeipCollectionProps | None = field(
         default=None,
         metadata={
             "name": "COLLECTION-PROPS",
@@ -45,7 +45,7 @@ class SomeipMethodProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    method_ref: None | SomeipMethodProps.MethodRef = field(
+    method_ref: SomeipMethodProps.MethodRef | None = field(
         default=None,
         metadata={
             "name": "METHOD-REF",
@@ -53,14 +53,14 @@ class SomeipMethodProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

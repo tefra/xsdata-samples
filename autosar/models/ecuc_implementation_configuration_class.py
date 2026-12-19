@@ -36,7 +36,7 @@ class EcucImplementationConfigurationClass:
     class Meta:
         name = "ECUC-IMPLEMENTATION-CONFIGURATION-CLASS"
 
-    config_class: None | EcucConfigurationClassEnum = field(
+    config_class: EcucConfigurationClassEnum | None = field(
         default=None,
         metadata={
             "name": "CONFIG-CLASS",
@@ -44,7 +44,7 @@ class EcucImplementationConfigurationClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    config_variant: None | EcucConfigurationVariantEnum = field(
+    config_variant: EcucConfigurationVariantEnum | None = field(
         default=None,
         metadata={
             "name": "CONFIG-VARIANT",
@@ -52,14 +52,14 @@ class EcucImplementationConfigurationClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

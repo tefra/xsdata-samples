@@ -80,7 +80,7 @@ class SeriesType(AnnotableType):
             "namespace": "",
         },
     )
-    metadata: None | MetadataType = field(
+    metadata: MetadataType | None = field(
         default=None,
         metadata={
             "name": "Metadata",
@@ -88,7 +88,7 @@ class SeriesType(AnnotableType):
             "namespace": "",
         },
     )
-    time_period: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    time_period: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "TIME_PERIOD",

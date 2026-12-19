@@ -23,7 +23,7 @@ class BaseHotelDetailsReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         }
     )
-    hotel_details_modifiers: None | HotelDetailsModifiers = field(
+    hotel_details_modifiers: HotelDetailsModifiers | None = field(
         default=None,
         metadata={
             "name": "HotelDetailsModifiers",
@@ -31,7 +31,7 @@ class BaseHotelDetailsReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",

@@ -23,7 +23,7 @@ class ExternalCacheAccessPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        external_cache_access_rsp: None | ExternalCacheAccessRsp = field(
+        external_cache_access_rsp: ExternalCacheAccessRsp | None = field(
             default=None,
             metadata={
                 "name": "ExternalCacheAccessRsp",
@@ -31,7 +31,7 @@ class ExternalCacheAccessPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/system_v32_0",
             },
         )
-        fault: None | ExternalCacheAccessPortTypeServiceOutput.Body.Fault = (
+        fault: ExternalCacheAccessPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class ExternalCacheAccessPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class ExternalCacheAccessPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ExternalCacheAccessPortTypeServiceOutput.Body.Fault.Detail
+                ExternalCacheAccessPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class ExternalCacheAccessPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

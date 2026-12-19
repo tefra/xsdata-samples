@@ -38,7 +38,7 @@ class BuildActionInvocator:
     class Meta:
         name = "BUILD-ACTION-INVOCATOR"
 
-    command: None | VerbatimString = field(
+    command: VerbatimString | None = field(
         default=None,
         metadata={
             "name": "COMMAND",
@@ -46,7 +46,7 @@ class BuildActionInvocator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdgs: None | BuildActionInvocator.Sdgs = field(
+    sdgs: BuildActionInvocator.Sdgs | None = field(
         default=None,
         metadata={
             "name": "SDGS",
@@ -54,14 +54,14 @@ class BuildActionInvocator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

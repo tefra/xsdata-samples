@@ -21,7 +21,7 @@ class FareRuleLong:
             "type": "Attribute",
         }
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

@@ -49,7 +49,7 @@ class SaveConfigurationEntry:
     class Meta:
         name = "SAVE-CONFIGURATION-ENTRY"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -57,7 +57,7 @@ class SaveConfigurationEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    delay: None | TimeValue = field(
+    delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DELAY",
@@ -65,7 +65,7 @@ class SaveConfigurationEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    position_in_table: None | Integer = field(
+    position_in_table: Integer | None = field(
         default=None,
         metadata={
             "name": "POSITION-IN-TABLE",
@@ -74,7 +74,7 @@ class SaveConfigurationEntry:
         },
     )
     assigned_controller_ref: (
-        None | SaveConfigurationEntry.AssignedControllerRef
+        SaveConfigurationEntry.AssignedControllerRef | None
     ) = field(
         default=None,
         metadata={
@@ -84,7 +84,7 @@ class SaveConfigurationEntry:
         },
     )
     assigned_lin_slave_config_ref: (
-        None | SaveConfigurationEntry.AssignedLinSlaveConfigRef
+        SaveConfigurationEntry.AssignedLinSlaveConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -93,14 +93,14 @@ class SaveConfigurationEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

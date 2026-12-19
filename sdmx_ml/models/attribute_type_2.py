@@ -64,7 +64,7 @@ class AttributeType2(AttributeBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         }
     )
-    measure_relationship: None | MeasureRelationshipType = field(
+    measure_relationship: MeasureRelationshipType | None = field(
         default=None,
         metadata={
             "name": "MeasureRelationship",

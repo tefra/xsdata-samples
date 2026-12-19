@@ -13,13 +13,13 @@ class TMessage(TRootElement):
     class Meta:
         name = "tMessage"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    item_ref: None | QName = field(
+    item_ref: QName | None = field(
         default=None,
         metadata={
             "name": "itemRef",

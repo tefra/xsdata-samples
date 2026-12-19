@@ -34,7 +34,7 @@ class SeatAssignment5:
     class Meta:
         name = "SeatAssignment"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -55,7 +55,7 @@ class SeatAssignment5:
             "type": "Attribute",
         }
     )
-    seat_type_code: None | str = field(
+    seat_type_code: str | None = field(
         default=None,
         metadata={
             "name": "SeatTypeCode",
@@ -64,35 +64,35 @@ class SeatAssignment5:
             "white_space": "collapse",
         },
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",
             "type": "Attribute",
         },
     )
-    flight_details_ref: None | str = field(
+    flight_details_ref: str | None = field(
         default=None,
         metadata={
             "name": "FlightDetailsRef",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus6 = field(
+    el_stat: TypeElementStatus6 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    rail_coach_number: None | str = field(
+    rail_coach_number: str | None = field(
         default=None,
         metadata={
             "name": "RailCoachNumber",

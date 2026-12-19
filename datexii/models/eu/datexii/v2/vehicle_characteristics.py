@@ -57,7 +57,7 @@ class VehicleCharacteristics:
     :ivar vehicle_characteristics_extension:
     """
 
-    fuel_type: None | FuelTypeEnum = field(
+    fuel_type: FuelTypeEnum | None = field(
         default=None,
         metadata={
             "name": "fuelType",
@@ -65,7 +65,7 @@ class VehicleCharacteristics:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    load_type: None | LoadTypeEnum = field(
+    load_type: LoadTypeEnum | None = field(
         default=None,
         metadata={
             "name": "loadType",
@@ -73,7 +73,7 @@ class VehicleCharacteristics:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vehicle_equipment: None | VehicleEquipmentEnum = field(
+    vehicle_equipment: VehicleEquipmentEnum | None = field(
         default=None,
         metadata={
             "name": "vehicleEquipment",
@@ -89,7 +89,7 @@ class VehicleCharacteristics:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vehicle_usage: None | VehicleUsageEnum = field(
+    vehicle_usage: VehicleUsageEnum | None = field(
         default=None,
         metadata={
             "name": "vehicleUsage",
@@ -154,7 +154,7 @@ class VehicleCharacteristics:
         },
     )
     vehicle_characteristics_extension: (
-        None | VehicleCharacteristicsExtensionType
+        VehicleCharacteristicsExtensionType | None
     ) = field(
         default=None,
         metadata={

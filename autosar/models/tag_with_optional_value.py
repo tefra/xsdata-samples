@@ -35,7 +35,7 @@ class TagWithOptionalValue:
     class Meta:
         name = "TAG-WITH-OPTIONAL-VALUE"
 
-    key: None | String = field(
+    key: String | None = field(
         default=None,
         metadata={
             "name": "KEY",
@@ -43,7 +43,7 @@ class TagWithOptionalValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value: None | String = field(
+    value: String | None = field(
         default=None,
         metadata={
             "name": "VALUE",
@@ -51,7 +51,7 @@ class TagWithOptionalValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -59,14 +59,14 @@ class TagWithOptionalValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

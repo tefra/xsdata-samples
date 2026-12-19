@@ -58,7 +58,7 @@ class GeneratorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -66,7 +66,7 @@ class GeneratorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
@@ -74,28 +74,28 @@ class GeneratorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    phase: None | Phase = field(
+    phase: Phase | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    api_type: None | GeneratorType.ApiType = field(
+    api_type: GeneratorType.ApiType | None = field(
         default=None,
         metadata={
             "name": "apiType",
@@ -103,7 +103,7 @@ class GeneratorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    api_service: None | GeneratorTypeApiService = field(
+    api_service: GeneratorTypeApiService | None = field(
         default=None,
         metadata={
             "name": "apiService",
@@ -112,7 +112,7 @@ class GeneratorType:
             "empty_value": "SOAP",
         },
     )
-    transport_methods: None | GeneratorType.TransportMethods = field(
+    transport_methods: GeneratorType.TransportMethods | None = field(
         default=None,
         metadata={
             "name": "transportMethods",
@@ -127,7 +127,7 @@ class GeneratorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -141,7 +141,7 @@ class GeneratorType:
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -152,7 +152,7 @@ class GeneratorType:
     @dataclass(kw_only=True)
     class ApiType:
         value: ApiTypeApiType = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -176,7 +176,7 @@ class GeneratorType:
                 "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
             }
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -187,7 +187,7 @@ class GeneratorType:
         @dataclass(kw_only=True)
         class TransportMethod:
             value: TransportMethodType = field()
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

@@ -38,14 +38,14 @@ class SavedTripSearchResult:
             "max_occurs": 999,
         },
     )
-    earliest_travel_date: None | str = field(
+    earliest_travel_date: str | None = field(
         default=None,
         metadata={
             "name": "EarliestTravelDate",
             "type": "Attribute",
         },
     )
-    created_date: None | str = field(
+    created_date: str | None = field(
         default=None,
         metadata={
             "name": "CreatedDate",
@@ -66,7 +66,7 @@ class SavedTripSearchResult:
             "max_length": 8,
         }
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",

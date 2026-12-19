@@ -12,7 +12,7 @@ class PointOnLinkRefStructure2(PointRefStructure):
     class Meta:
         name = "PointOnLinkRefStructure_"
 
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

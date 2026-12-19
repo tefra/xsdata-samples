@@ -52,8 +52,8 @@ class PortInterfaceElementInImplementationDatatypeRef:
         name = "PORT-INTERFACE-ELEMENT-IN-IMPLEMENTATION-DATATYPE-REF"
 
     context_data_prototype_refs: (
-        None
-        | PortInterfaceElementInImplementationDatatypeRef.ContextDataPrototypeRefs
+        PortInterfaceElementInImplementationDatatypeRef.ContextDataPrototypeRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -63,7 +63,7 @@ class PortInterfaceElementInImplementationDatatypeRef:
         },
     )
     port_interface_ref: (
-        None | PortInterfaceElementInImplementationDatatypeRef.PortInterfaceRef
+        PortInterfaceElementInImplementationDatatypeRef.PortInterfaceRef | None
     ) = field(
         default=None,
         metadata={
@@ -73,8 +73,8 @@ class PortInterfaceElementInImplementationDatatypeRef:
         },
     )
     root_data_prototype_ref: (
-        None
-        | PortInterfaceElementInImplementationDatatypeRef.RootDataPrototypeRef
+        PortInterfaceElementInImplementationDatatypeRef.RootDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -84,8 +84,8 @@ class PortInterfaceElementInImplementationDatatypeRef:
         },
     )
     target_data_prototype_ref: (
-        None
-        | PortInterfaceElementInImplementationDatatypeRef.TargetDataPrototypeRef
+        PortInterfaceElementInImplementationDatatypeRef.TargetDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -94,14 +94,14 @@ class PortInterfaceElementInImplementationDatatypeRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

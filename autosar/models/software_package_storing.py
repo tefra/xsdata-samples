@@ -35,7 +35,7 @@ class SoftwarePackageStoring:
     class Meta:
         name = "SOFTWARE-PACKAGE-STORING"
 
-    storing: None | SoftwarePackageStoringEnum = field(
+    storing: SoftwarePackageStoringEnum | None = field(
         default=None,
         metadata={
             "name": "STORING",
@@ -43,7 +43,7 @@ class SoftwarePackageStoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transfer_refs: None | SoftwarePackageStoring.TransferRefs = field(
+    transfer_refs: SoftwarePackageStoring.TransferRefs | None = field(
         default=None,
         metadata={
             "name": "TRANSFER-REFS",
@@ -51,14 +51,14 @@ class SoftwarePackageStoring:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -33,7 +33,7 @@ class HotelRating:
             "max_occurs": 999,
         },
     )
-    rating_range: None | RatingRange = field(
+    rating_range: RatingRange | None = field(
         default=None,
         metadata={
             "name": "RatingRange",

@@ -15,7 +15,7 @@ class CoupledJourneyVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "CoupledJourney_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -23,7 +23,7 @@ class CoupledJourneyVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -31,7 +31,7 @@ class CoupledJourneyVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_block_ref: None | TrainBlockRef = field(
+    train_block_ref: TrainBlockRef | None = field(
         default=None,
         metadata={
             "name": "TrainBlockRef",
@@ -39,7 +39,7 @@ class CoupledJourneyVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journeys: None | VehicleJourneyRefsRelStructure = field(
+    journeys: VehicleJourneyRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -24,7 +24,7 @@ class AgencyGroupCriteria1(TypeProfileSearchCriteria1):
         name = "AgencyGroupCriteria"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",

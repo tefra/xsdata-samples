@@ -35,8 +35,7 @@ class PointOnRouteVersionedChildStructure(
         name = "PointOnRoute_VersionedChildStructure"
 
     choice_1: (
-        None
-        | VehicleMeetingPointRef
+        VehicleMeetingPointRef
         | WirePointRef
         | RoadPointRef
         | RailwayPointRef
@@ -52,6 +51,7 @@ class PointOnRouteVersionedChildStructure(
         | TimingPointRef
         | RoutePointRef
         | PointRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -140,7 +140,7 @@ class PointOnRouteVersionedChildStructure(
             ),
         },
     )
-    onward_route_link_ref: None | RouteLinkRefStructure = field(
+    onward_route_link_ref: RouteLinkRefStructure | None = field(
         default=None,
         metadata={
             "name": "OnwardRouteLinkRef",
@@ -148,7 +148,7 @@ class PointOnRouteVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    route_instructions: None | RouteInstructionsRelStructure = field(
+    route_instructions: RouteInstructionsRelStructure | None = field(
         default=None,
         metadata={
             "name": "routeInstructions",

@@ -62,14 +62,14 @@ class FlightTimeDetail:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    days_of_operation: None | TypeDaysOfOperation = field(
+    days_of_operation: TypeDaysOfOperation | None = field(
         default=None,
         metadata={
             "name": "DaysOfOperation",
             "type": "Element",
         },
     )
-    connection: None | Connection = field(
+    connection: Connection | None = field(
         default=None,
         metadata={
             "name": "Connection",
@@ -82,14 +82,14 @@ class FlightTimeDetail:
             "type": "Attribute",
         }
     )
-    vendor_code: None | str = field(
+    vendor_code: str | None = field(
         default=None,
         metadata={
             "name": "VendorCode",
             "type": "Attribute",
         },
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",
@@ -97,7 +97,7 @@ class FlightTimeDetail:
             "max_length": 5,
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -105,7 +105,7 @@ class FlightTimeDetail:
             "length": 3,
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -113,28 +113,28 @@ class FlightTimeDetail:
             "length": 3,
         },
     )
-    departure_time: None | XmlTime = field(
+    departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
             "type": "Attribute",
         },
     )
-    arrival_time: None | XmlTime = field(
+    arrival_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
             "type": "Attribute",
         },
     )
-    stop_count: None | int = field(
+    stop_count: int | None = field(
         default=None,
         metadata={
             "name": "StopCount",
             "type": "Attribute",
         },
     )
-    equipment: None | str = field(
+    equipment: str | None = field(
         default=None,
         metadata={
             "name": "Equipment",
@@ -142,70 +142,70 @@ class FlightTimeDetail:
             "length": 3,
         },
     )
-    schedule_start_date: None | XmlDate = field(
+    schedule_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ScheduleStartDate",
             "type": "Attribute",
         },
     )
-    schedule_end_date: None | XmlDate = field(
+    schedule_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ScheduleEndDate",
             "type": "Attribute",
         },
     )
-    display_option: None | bool = field(
+    display_option: bool | None = field(
         default=None,
         metadata={
             "name": "DisplayOption",
             "type": "Attribute",
         },
     )
-    on_time_performance: None | int = field(
+    on_time_performance: int | None = field(
         default=None,
         metadata={
             "name": "OnTimePerformance",
             "type": "Attribute",
         },
     )
-    day_change: None | int = field(
+    day_change: int | None = field(
         default=None,
         metadata={
             "name": "DayChange",
             "type": "Attribute",
         },
     )
-    journey_time: None | int = field(
+    journey_time: int | None = field(
         default=None,
         metadata={
             "name": "JourneyTime",
             "type": "Attribute",
         },
     )
-    flight_time: None | int = field(
+    flight_time: int | None = field(
         default=None,
         metadata={
             "name": "FlightTime",
             "type": "Attribute",
         },
     )
-    start_terminal: None | str = field(
+    start_terminal: str | None = field(
         default=None,
         metadata={
             "name": "StartTerminal",
             "type": "Attribute",
         },
     )
-    end_terminal: None | str = field(
+    end_terminal: str | None = field(
         default=None,
         metadata={
             "name": "EndTerminal",
             "type": "Attribute",
         },
     )
-    first_intermediate_stop: None | str = field(
+    first_intermediate_stop: str | None = field(
         default=None,
         metadata={
             "name": "FirstIntermediateStop",
@@ -214,7 +214,7 @@ class FlightTimeDetail:
             "white_space": "collapse",
         },
     )
-    last_intermediate_stop: None | str = field(
+    last_intermediate_stop: str | None = field(
         default=None,
         metadata={
             "name": "LastIntermediateStop",
@@ -223,7 +223,7 @@ class FlightTimeDetail:
             "white_space": "collapse",
         },
     )
-    inside_availability: None | str = field(
+    inside_availability: str | None = field(
         default=None,
         metadata={
             "name": "InsideAvailability",
@@ -232,7 +232,7 @@ class FlightTimeDetail:
             "max_length": 1,
         },
     )
-    secure_sell: None | str = field(
+    secure_sell: str | None = field(
         default=None,
         metadata={
             "name": "SecureSell",
@@ -241,7 +241,7 @@ class FlightTimeDetail:
             "max_length": 2,
         },
     )
-    availability_source: None | str = field(
+    availability_source: str | None = field(
         default=None,
         metadata={
             "name": "AvailabilitySource",

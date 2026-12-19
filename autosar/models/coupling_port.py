@@ -156,7 +156,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | CouplingPort.ShortNameFragments = field(
+    short_name_fragments: CouplingPort.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -164,7 +164,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -172,7 +172,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -180,7 +180,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -188,7 +188,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -196,7 +196,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -204,7 +204,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CouplingPort.Annotations = field(
+    annotations: CouplingPort.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -213,7 +213,7 @@ class CouplingPort:
         },
     )
     connection_negotiation_behavior: (
-        None | EthernetConnectionNegotiationEnum
+        EthernetConnectionNegotiationEnum | None
     ) = field(
         default=None,
         metadata={
@@ -222,7 +222,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    coupling_port_details: None | CouplingPortDetails = field(
+    coupling_port_details: CouplingPortDetails | None = field(
         default=None,
         metadata={
             "name": "COUPLING-PORT-DETAILS",
@@ -230,7 +230,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    coupling_port_role: None | CouplingPortRoleEnum = field(
+    coupling_port_role: CouplingPortRoleEnum | None = field(
         default=None,
         metadata={
             "name": "COUPLING-PORT-ROLE",
@@ -238,7 +238,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    coupling_port_speed: None | PositiveInteger = field(
+    coupling_port_speed: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "COUPLING-PORT-SPEED",
@@ -246,7 +246,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    default_vlan_ref: None | CouplingPort.DefaultVlanRef = field(
+    default_vlan_ref: CouplingPort.DefaultVlanRef | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VLAN-REF",
@@ -254,7 +254,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mac_layer_type: None | EthernetMacLayerTypeEnum = field(
+    mac_layer_type: EthernetMacLayerTypeEnum | None = field(
         default=None,
         metadata={
             "name": "MAC-LAYER-TYPE",
@@ -262,7 +262,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mac_multicast_address_refs: None | CouplingPort.MacMulticastAddressRefs = (
+    mac_multicast_address_refs: CouplingPort.MacMulticastAddressRefs | None = (
         field(
             default=None,
             metadata={
@@ -272,7 +272,7 @@ class CouplingPort:
             },
         )
     )
-    physical_layer_type: None | EthernetPhysicalLayerTypeEnum = field(
+    physical_layer_type: EthernetPhysicalLayerTypeEnum | None = field(
         default=None,
         metadata={
             "name": "PHYSICAL-LAYER-TYPE",
@@ -280,7 +280,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    plca_props: None | PlcaProps = field(
+    plca_props: PlcaProps | None = field(
         default=None,
         metadata={
             "name": "PLCA-PROPS",
@@ -288,7 +288,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_mapping_refs: None | CouplingPort.PncMappingRefs = field(
+    pnc_mapping_refs: CouplingPort.PncMappingRefs | None = field(
         default=None,
         metadata={
             "name": "PNC-MAPPING-REFS",
@@ -296,7 +296,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    receive_activity: None | EthernetSwitchVlanIngressTagEnum = field(
+    receive_activity: EthernetSwitchVlanIngressTagEnum | None = field(
         default=None,
         metadata={
             "name": "RECEIVE-ACTIVITY",
@@ -304,7 +304,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vlan_memberships: None | CouplingPort.VlanMemberships = field(
+    vlan_memberships: CouplingPort.VlanMemberships | None = field(
         default=None,
         metadata={
             "name": "VLAN-MEMBERSHIPS",
@@ -312,7 +312,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vlan_modifier_ref: None | CouplingPort.VlanModifierRef = field(
+    vlan_modifier_ref: CouplingPort.VlanModifierRef | None = field(
         default=None,
         metadata={
             "name": "VLAN-MODIFIER-REF",
@@ -321,7 +321,7 @@ class CouplingPort:
         },
     )
     wakeup_sleep_on_dataline_config_ref: (
-        None | CouplingPort.WakeupSleepOnDatalineConfigRef
+        CouplingPort.WakeupSleepOnDatalineConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -330,7 +330,7 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -338,14 +338,14 @@ class CouplingPort:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -353,7 +353,7 @@ class CouplingPort:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

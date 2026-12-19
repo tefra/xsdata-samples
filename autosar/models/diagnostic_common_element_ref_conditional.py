@@ -35,7 +35,7 @@ class DiagnosticCommonElementRefConditional:
         name = "DIAGNOSTIC-COMMON-ELEMENT-REF-CONDITIONAL"
 
     diagnostic_common_element_ref: (
-        None | DiagnosticCommonElementRefConditional.DiagnosticCommonElementRef
+        DiagnosticCommonElementRefConditional.DiagnosticCommonElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class DiagnosticCommonElementRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -52,14 +52,14 @@ class DiagnosticCommonElementRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

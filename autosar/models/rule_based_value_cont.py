@@ -41,7 +41,7 @@ class RuleBasedValueCont:
     class Meta:
         name = "RULE-BASED-VALUE-CONT"
 
-    unit_ref: None | RuleBasedValueCont.UnitRef = field(
+    unit_ref: RuleBasedValueCont.UnitRef | None = field(
         default=None,
         metadata={
             "name": "UNIT-REF",
@@ -49,7 +49,7 @@ class RuleBasedValueCont:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_arraysize: None | ValueList = field(
+    sw_arraysize: ValueList | None = field(
         default=None,
         metadata={
             "name": "SW-ARRAYSIZE",
@@ -57,7 +57,7 @@ class RuleBasedValueCont:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rule_based_values: None | RuleBasedValueSpecification = field(
+    rule_based_values: RuleBasedValueSpecification | None = field(
         default=None,
         metadata={
             "name": "RULE-BASED-VALUES",
@@ -65,14 +65,14 @@ class RuleBasedValueCont:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

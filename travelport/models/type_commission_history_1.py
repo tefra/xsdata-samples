@@ -37,21 +37,21 @@ class TypeCommissionHistory1(TypeKeyElement1):
     class Meta:
         name = "typeCommissionHistory"
 
-    type_value: None | TypeCommissionCategory1 = field(
+    type_value: TypeCommissionCategory1 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    supplier_type: None | TypeSupplierType1 = field(
+    supplier_type: TypeSupplierType1 | None = field(
         default=None,
         metadata={
             "name": "SupplierType",
             "type": "Attribute",
         },
     )
-    supplier: None | str = field(
+    supplier: str | None = field(
         default=None,
         metadata={
             "name": "Supplier",
@@ -59,14 +59,14 @@ class TypeCommissionHistory1(TypeKeyElement1):
             "max_length": 6,
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    percentage: None | str = field(
+    percentage: str | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -74,7 +74,7 @@ class TypeCommissionHistory1(TypeKeyElement1):
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

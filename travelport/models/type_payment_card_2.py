@@ -39,7 +39,7 @@ class TypePaymentCard2:
     class Meta:
         name = "typePaymentCard"
 
-    phone_number: None | PhoneNumber2 = field(
+    phone_number: PhoneNumber2 | None = field(
         default=None,
         metadata={
             "name": "PhoneNumber",
@@ -47,7 +47,7 @@ class TypePaymentCard2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    billing_address: None | TypeStructuredAddress2 = field(
+    billing_address: TypeStructuredAddress2 | None = field(
         default=None,
         metadata={
             "name": "BillingAddress",
@@ -55,7 +55,7 @@ class TypePaymentCard2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -64,7 +64,7 @@ class TypePaymentCard2:
             "max_length": 2,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -73,14 +73,14 @@ class TypePaymentCard2:
             "max_length": 128,
         },
     )
-    exp_date: None | XmlPeriod = field(
+    exp_date: XmlPeriod | None = field(
         default=None,
         metadata={
             "name": "ExpDate",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -88,7 +88,7 @@ class TypePaymentCard2:
             "max_length": 128,
         },
     )
-    cvv: None | str = field(
+    cvv: str | None = field(
         default=None,
         metadata={
             "name": "CVV",
@@ -96,7 +96,7 @@ class TypePaymentCard2:
             "max_length": 4,
         },
     )
-    approval_code: None | str = field(
+    approval_code: str | None = field(
         default=None,
         metadata={
             "name": "ApprovalCode",

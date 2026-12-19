@@ -32,7 +32,7 @@ class PduMappingDefaultValue:
         name = "PDU-MAPPING-DEFAULT-VALUE"
 
     default_value_elements: (
-        None | PduMappingDefaultValue.DefaultValueElements
+        PduMappingDefaultValue.DefaultValueElements | None
     ) = field(
         default=None,
         metadata={
@@ -41,14 +41,14 @@ class PduMappingDefaultValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

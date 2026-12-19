@@ -24,7 +24,7 @@ class Mcotext1(TypeFreeFormText1):
         name = "MCOText"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

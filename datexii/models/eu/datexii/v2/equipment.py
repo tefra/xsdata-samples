@@ -30,7 +30,7 @@ class Equipment(ParkingEquipmentOrServiceFacility):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    electric_charging: None | ElectricCharging = field(
+    electric_charging: ElectricCharging | None = field(
         default=None,
         metadata={
             "name": "electricCharging",
@@ -38,7 +38,7 @@ class Equipment(ParkingEquipmentOrServiceFacility):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    equipment_extension: None | ExtensionType = field(
+    equipment_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "equipmentExtension",

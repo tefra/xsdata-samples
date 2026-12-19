@@ -66,7 +66,7 @@ class PriceRequestInformationType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    tpa_extensions: None | PriceRequestInformationType.TpaExtensions = field(
+    tpa_extensions: PriceRequestInformationType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -74,21 +74,21 @@ class PriceRequestInformationType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    fare_qualifier: None | str | bool = field(
+    fare_qualifier: str | bool | None = field(
         default=None,
         metadata={
             "name": "FareQualifier",
             "type": "Attribute",
         },
     )
-    negotiated_fares_only: None | bool = field(
+    negotiated_fares_only: bool | None = field(
         default=None,
         metadata={
             "name": "NegotiatedFaresOnly",
             "type": "Attribute",
         },
     )
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",
@@ -96,42 +96,42 @@ class PriceRequestInformationType:
             "pattern": r"[a-zA-Z]{3}",
         },
     )
-    pricing_source: None | RequestPricingSourceType = field(
+    pricing_source: RequestPricingSourceType | None = field(
         default=None,
         metadata={
             "name": "PricingSource",
             "type": "Attribute",
         },
     )
-    reprice: None | bool = field(
+    reprice: bool | None = field(
         default=None,
         metadata={
             "name": "Reprice",
             "type": "Attribute",
         },
     )
-    process_thru_fares_only: None | bool = field(
+    process_thru_fares_only: bool | None = field(
         default=None,
         metadata={
             "name": "ProcessThruFaresOnly",
             "type": "Attribute",
         },
     )
-    purchase_date: None | XmlDate = field(
+    purchase_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "PurchaseDate",
             "type": "Attribute",
         },
     )
-    purchase_time: None | str = field(
+    purchase_time: str | None = field(
         default=None,
         metadata={
             "name": "PurchaseTime",
             "type": "Attribute",
         },
     )
-    net_fares_used: None | bool = field(
+    net_fares_used: bool | None = field(
         default=None,
         metadata={
             "name": "NetFaresUsed",
@@ -180,7 +180,7 @@ class PriceRequestInformationType:
         """
 
         public_fare: (
-            None | PriceRequestInformationType.TpaExtensions.PublicFare
+            PriceRequestInformationType.TpaExtensions.PublicFare | None
         ) = field(
             default=None,
             metadata={
@@ -190,7 +190,7 @@ class PriceRequestInformationType:
             },
         )
         private_fare: (
-            None | PriceRequestInformationType.TpaExtensions.PrivateFare
+            PriceRequestInformationType.TpaExtensions.PrivateFare | None
         ) = field(
             default=None,
             metadata={
@@ -199,7 +199,7 @@ class PriceRequestInformationType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        iatafare: None | PriceRequestInformationType.TpaExtensions.Iatafare = (
+        iatafare: PriceRequestInformationType.TpaExtensions.Iatafare | None = (
             field(
                 default=None,
                 metadata={
@@ -209,7 +209,7 @@ class PriceRequestInformationType:
                 },
             )
         )
-        web_fare: None | PriceRequestInformationType.TpaExtensions.WebFare = (
+        web_fare: PriceRequestInformationType.TpaExtensions.WebFare | None = (
             field(
                 default=None,
                 metadata={
@@ -219,7 +219,7 @@ class PriceRequestInformationType:
                 },
             )
         )
-        priority: None | PriceRequestInformationType.TpaExtensions.Priority = (
+        priority: PriceRequestInformationType.TpaExtensions.Priority | None = (
             field(
                 default=None,
                 metadata={
@@ -230,7 +230,7 @@ class PriceRequestInformationType:
             )
         )
         indicators: (
-            None | PriceRequestInformationType.TpaExtensions.Indicators
+            PriceRequestInformationType.TpaExtensions.Indicators | None
         ) = field(
             default=None,
             metadata={
@@ -239,7 +239,7 @@ class PriceRequestInformationType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        promo_id: None | str = field(
+        promo_id: str | None = field(
             default=None,
             metadata={
                 "name": "PromoID",
@@ -248,7 +248,7 @@ class PriceRequestInformationType:
             },
         )
         customer_type: (
-            None | PriceRequestInformationType.TpaExtensions.CustomerType
+            PriceRequestInformationType.TpaExtensions.CustomerType | None
         ) = field(
             default=None,
             metadata={
@@ -258,8 +258,8 @@ class PriceRequestInformationType:
             },
         )
         multiple_traveler_groups: (
-            None
-            | PriceRequestInformationType.TpaExtensions.MultipleTravelerGroups
+            PriceRequestInformationType.TpaExtensions.MultipleTravelerGroups
+            | None
         ) = field(
             default=None,
             metadata={
@@ -269,8 +269,8 @@ class PriceRequestInformationType:
             },
         )
         branded_fare_indicators: (
-            None
-            | PriceRequestInformationType.TpaExtensions.BrandedFareIndicators
+            PriceRequestInformationType.TpaExtensions.BrandedFareIndicators
+            | None
         ) = field(
             default=None,
             metadata={
@@ -280,7 +280,7 @@ class PriceRequestInformationType:
             },
         )
         passenger_status: (
-            None | PriceRequestInformationType.TpaExtensions.PassengerStatus
+            PriceRequestInformationType.TpaExtensions.PassengerStatus | None
         ) = field(
             default=None,
             metadata={
@@ -289,7 +289,7 @@ class PriceRequestInformationType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        point_of_sale_override: None | PointOfSaleOverrideType = field(
+        point_of_sale_override: PointOfSaleOverrideType | None = field(
             default=None,
             metadata={
                 "name": "PointOfSaleOverride",
@@ -297,7 +297,7 @@ class PriceRequestInformationType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        point_of_ticketing_override: None | PointOfTicketingOverrideType = (
+        point_of_ticketing_override: PointOfTicketingOverrideType | None = (
             field(
                 default=None,
                 metadata={
@@ -307,7 +307,7 @@ class PriceRequestInformationType:
                 },
             )
         )
-        apply_resident_discount: None | ApplyResidentDiscountType = field(
+        apply_resident_discount: ApplyResidentDiscountType | None = field(
             default=None,
             metadata={
                 "name": "ApplyResidentDiscount",
@@ -316,8 +316,8 @@ class PriceRequestInformationType:
             },
         )
         eticketable_override: (
-            None
-            | PriceRequestInformationType.TpaExtensions.EticketableOverride
+            PriceRequestInformationType.TpaExtensions.EticketableOverride
+            | None
         ) = field(
             default=None,
             metadata={
@@ -326,7 +326,7 @@ class PriceRequestInformationType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        currency: None | PriceRequestInformationType.TpaExtensions.Currency = (
+        currency: PriceRequestInformationType.TpaExtensions.Currency | None = (
             field(
                 default=None,
                 metadata={
@@ -337,8 +337,8 @@ class PriceRequestInformationType:
             )
         )
         use_reduced_constructions: (
-            None
-            | PriceRequestInformationType.TpaExtensions.UseReducedConstructions
+            PriceRequestInformationType.TpaExtensions.UseReducedConstructions
+            | None
         ) = field(
             default=None,
             metadata={
@@ -347,7 +347,7 @@ class PriceRequestInformationType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        obfees: None | PriceRequestInformationType.TpaExtensions.Obfees = (
+        obfees: PriceRequestInformationType.TpaExtensions.Obfees | None = (
             field(
                 default=None,
                 metadata={
@@ -358,7 +358,7 @@ class PriceRequestInformationType:
             )
         )
         fare_breaks_at_legs: (
-            None | PriceRequestInformationType.TpaExtensions.FareBreaksAtLegs
+            PriceRequestInformationType.TpaExtensions.FareBreaksAtLegs | None
         ) = field(
             default=None,
             metadata={
@@ -368,7 +368,7 @@ class PriceRequestInformationType:
             },
         )
         fare_adjustment: (
-            None | PriceRequestInformationType.TpaExtensions.FareAdjustment
+            PriceRequestInformationType.TpaExtensions.FareAdjustment | None
         ) = field(
             default=None,
             metadata={
@@ -415,7 +415,7 @@ class PriceRequestInformationType:
                 ind: Web fare
             """
 
-            ind: None | bool = field(
+            ind: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Ind",
@@ -525,8 +525,8 @@ class PriceRequestInformationType:
             """
 
             retain_fare: (
-                None
-                | PriceRequestInformationType.TpaExtensions.Indicators.RetainFare
+                PriceRequestInformationType.TpaExtensions.Indicators.RetainFare
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -536,8 +536,8 @@ class PriceRequestInformationType:
                 },
             )
             min_max_stay: (
-                None
-                | PriceRequestInformationType.TpaExtensions.Indicators.MinMaxStay
+                PriceRequestInformationType.TpaExtensions.Indicators.MinMaxStay
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -547,8 +547,8 @@ class PriceRequestInformationType:
                 },
             )
             refund_penalty: (
-                None
-                | PriceRequestInformationType.TpaExtensions.Indicators.RefundPenalty
+                PriceRequestInformationType.TpaExtensions.Indicators.RefundPenalty
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -558,8 +558,8 @@ class PriceRequestInformationType:
                 },
             )
             res_ticketing: (
-                None
-                | PriceRequestInformationType.TpaExtensions.Indicators.ResTicketing
+                PriceRequestInformationType.TpaExtensions.Indicators.ResTicketing
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -569,8 +569,8 @@ class PriceRequestInformationType:
                 },
             )
             travel_policy: (
-                None
-                | PriceRequestInformationType.TpaExtensions.Indicators.TravelPolicy
+                PriceRequestInformationType.TpaExtensions.Indicators.TravelPolicy
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -643,7 +643,7 @@ class PriceRequestInformationType:
                     at beggining of response.
             """
 
-            itineraries_per_group: None | int = field(
+            itineraries_per_group: int | None = field(
                 default=None,
                 metadata={
                     "name": "ItinerariesPerGroup",
@@ -664,8 +664,8 @@ class PriceRequestInformationType:
             """
 
             return_cheapest_unbranded_fare: (
-                None
-                | PriceRequestInformationType.TpaExtensions.BrandedFareIndicators.ReturnCheapestUnbrandedFare
+                PriceRequestInformationType.TpaExtensions.BrandedFareIndicators.ReturnCheapestUnbrandedFare
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -674,14 +674,14 @@ class PriceRequestInformationType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            single_branded_fare: None | bool = field(
+            single_branded_fare: bool | None = field(
                 default=None,
                 metadata={
                     "name": "SingleBrandedFare",
                     "type": "Attribute",
                 },
             )
-            multiple_branded_fares: None | bool = field(
+            multiple_branded_fares: bool | None = field(
                 default=None,
                 metadata={
                     "name": "MultipleBrandedFares",
@@ -708,7 +708,7 @@ class PriceRequestInformationType:
 
         @dataclass(kw_only=True)
         class PassengerStatus:
-            state_code: None | str = field(
+            state_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "StateCode",
@@ -718,7 +718,7 @@ class PriceRequestInformationType:
                     "max_length": 8,
                 },
             )
-            country_code: None | str = field(
+            country_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "CountryCode",
@@ -727,7 +727,7 @@ class PriceRequestInformationType:
                     "pattern": r"[a-zA-Z]{2}",
                 },
             )
-            city_code: None | str = field(
+            city_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "CityCode",
@@ -750,7 +750,7 @@ class PriceRequestInformationType:
                 value: ETicketable override
             """
 
-            value: None | bool = field(
+            value: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Value",
@@ -766,7 +766,7 @@ class PriceRequestInformationType:
                 moverride: M override
             """
 
-            dual: None | str = field(
+            dual: str | None = field(
                 default=None,
                 metadata={
                     "name": "Dual",
@@ -774,7 +774,7 @@ class PriceRequestInformationType:
                     "pattern": r"[a-zA-Z]{3}",
                 },
             )
-            moverride: None | bool = field(
+            moverride: bool | None = field(
                 default=None,
                 metadata={
                     "name": "MOverride",
@@ -784,7 +784,7 @@ class PriceRequestInformationType:
 
         @dataclass(kw_only=True)
         class UseReducedConstructions:
-            ind: None | bool = field(
+            ind: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Ind",
@@ -800,14 +800,14 @@ class PriceRequestInformationType:
                 ttype: Indicator Returning T-Type OB Fees
             """
 
-            rtype: None | bool = field(
+            rtype: bool | None = field(
                 default=None,
                 metadata={
                     "name": "RType",
                     "type": "Attribute",
                 },
             )
-            ttype: None | bool = field(
+            ttype: bool | None = field(
                 default=None,
                 metadata={
                     "name": "TType",
@@ -817,7 +817,7 @@ class PriceRequestInformationType:
 
         @dataclass(kw_only=True)
         class FareBreaksAtLegs:
-            ind: None | bool = field(
+            ind: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Ind",
@@ -841,7 +841,7 @@ class PriceRequestInformationType:
                     "pattern": r"(\+|-)?([0-9]+(\.[0-9]*)?|\.[0-9]+)%?",
                 }
             )
-            currency: None | str = field(
+            currency: str | None = field(
                 default=None,
                 metadata={
                     "name": "Currency",
@@ -869,7 +869,7 @@ class PriceRequestInformationType:
             content:
         """
 
-        code: None | str = field(
+        code: str | None = field(
             default=None,
             metadata={
                 "name": "Code",
@@ -877,7 +877,7 @@ class PriceRequestInformationType:
                 "pattern": r"[A-Za-z]{3}[0-9]{2}",
             },
         )
-        code_context: None | str = field(
+        code_context: str | None = field(
             default=None,
             metadata={
                 "name": "CodeContext",
@@ -886,14 +886,14 @@ class PriceRequestInformationType:
                 "max_length": 32,
             },
         )
-        uri: None | str = field(
+        uri: str | None = field(
             default=None,
             metadata={
                 "name": "URI",
                 "type": "Attribute",
             },
         )
-        quantity: None | int = field(
+        quantity: int | None = field(
             default=None,
             metadata={
                 "name": "Quantity",
@@ -902,7 +902,7 @@ class PriceRequestInformationType:
                 "max_inclusive": 999,
             },
         )
-        secondary_code: None | str = field(
+        secondary_code: str | None = field(
             default=None,
             metadata={
                 "name": "SecondaryCode",
@@ -911,7 +911,7 @@ class PriceRequestInformationType:
                 "max_length": 16,
             },
         )
-        supplier_code: None | str = field(
+        supplier_code: str | None = field(
             default=None,
             metadata={
                 "name": "SupplierCode",

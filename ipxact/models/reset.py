@@ -31,20 +31,20 @@ class Reset:
             "type": "Element",
         }
     )
-    mask: None | UnsignedBitVectorExpression = field(
+    mask: UnsignedBitVectorExpression | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    reset_type_ref: None | str = field(
+    reset_type_ref: str | None = field(
         default=None,
         metadata={
             "name": "resetTypeRef",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

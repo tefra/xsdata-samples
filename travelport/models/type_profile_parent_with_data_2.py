@@ -55,7 +55,7 @@ class TypeProfileParentWithData2:
     class Meta:
         name = "typeProfileParentWithData"
 
-    base_info: None | BaseInfo2 = field(
+    base_info: BaseInfo2 | None = field(
         default=None,
         metadata={
             "name": "BaseInfo",
@@ -63,7 +63,7 @@ class TypeProfileParentWithData2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    profile_parent: None | ProfileParent2 = field(
+    profile_parent: ProfileParent2 | None = field(
         default=None,
         metadata={
             "name": "ProfileParent",
@@ -71,7 +71,7 @@ class TypeProfileParentWithData2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    profile_data: None | ProfileData2 = field(
+    profile_data: ProfileData2 | None = field(
         default=None,
         metadata={
             "name": "ProfileData",
@@ -103,7 +103,7 @@ class TypeProfileParentWithData2:
             "type": "Attribute",
         }
     )
-    hierarchy_level_id: None | str = field(
+    hierarchy_level_id: str | None = field(
         default=None,
         metadata={
             "name": "HierarchyLevelID",
@@ -117,14 +117,14 @@ class TypeProfileParentWithData2:
             "min_inclusive": 0,
         }
     )
-    template_id: None | int = field(
+    template_id: int | None = field(
         default=None,
         metadata={
             "name": "TemplateID",
             "type": "Attribute",
         },
     )
-    template_version: None | int = field(
+    template_version: int | None = field(
         default=None,
         metadata={
             "name": "TemplateVersion",

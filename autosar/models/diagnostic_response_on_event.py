@@ -123,7 +123,7 @@ class DiagnosticResponseOnEvent:
         }
     )
     short_name_fragments: (
-        None | DiagnosticResponseOnEvent.ShortNameFragments
+        DiagnosticResponseOnEvent.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -132,7 +132,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -140,7 +140,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -148,7 +148,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -156,7 +156,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -164,7 +164,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -172,7 +172,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticResponseOnEvent.Annotations = field(
+    annotations: DiagnosticResponseOnEvent.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -180,7 +180,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -189,7 +189,7 @@ class DiagnosticResponseOnEvent:
         },
     )
     access_permission_ref: (
-        None | DiagnosticResponseOnEvent.AccessPermissionRef
+        DiagnosticResponseOnEvent.AccessPermissionRef | None
     ) = field(
         default=None,
         metadata={
@@ -198,7 +198,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    events: None | DiagnosticResponseOnEvent.Events = field(
+    events: DiagnosticResponseOnEvent.Events | None = field(
         default=None,
         metadata={
             "name": "EVENTS",
@@ -206,7 +206,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_windows: None | DiagnosticResponseOnEvent.EventWindows = field(
+    event_windows: DiagnosticResponseOnEvent.EventWindows | None = field(
         default=None,
         metadata={
             "name": "EVENT-WINDOWS",
@@ -214,7 +214,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    response_on_event_action: None | DiagnosticResponseOnEventActionEnum = (
+    response_on_event_action: DiagnosticResponseOnEventActionEnum | None = (
         field(
             default=None,
             metadata={
@@ -225,7 +225,7 @@ class DiagnosticResponseOnEvent:
         )
     )
     response_on_event_class_ref: (
-        None | DiagnosticResponseOnEvent.ResponseOnEventClassRef
+        DiagnosticResponseOnEvent.ResponseOnEventClassRef | None
     ) = field(
         default=None,
         metadata={
@@ -234,7 +234,7 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    store_event_support: None | DiagnosticStoreEventSupportEnum = field(
+    store_event_support: DiagnosticStoreEventSupportEnum | None = field(
         default=None,
         metadata={
             "name": "STORE-EVENT-SUPPORT",
@@ -242,14 +242,14 @@ class DiagnosticResponseOnEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -257,7 +257,7 @@ class DiagnosticResponseOnEvent:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

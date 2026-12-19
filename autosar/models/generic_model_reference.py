@@ -37,7 +37,7 @@ class GenericModelReference:
     class Meta:
         name = "GENERIC-MODEL-REFERENCE"
 
-    ref: None | Ref = field(
+    ref: Ref | None = field(
         default=None,
         metadata={
             "name": "REF",
@@ -45,14 +45,14 @@ class GenericModelReference:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -60,14 +60,14 @@ class GenericModelReference:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "name": "BASE",
             "type": "Attribute",
         },
     )
-    dest: None | str = field(
+    dest: str | None = field(
         default=None,
         metadata={
             "name": "DEST",

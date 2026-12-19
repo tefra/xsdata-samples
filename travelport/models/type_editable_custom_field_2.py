@@ -43,7 +43,7 @@ class TypeEditableCustomField2(TypeCommonEditableField2):
             "type": "Attribute",
         },
     )
-    search_option_display_order: None | int = field(
+    search_option_display_order: int | None = field(
         default=None,
         metadata={
             "name": "SearchOptionDisplayOrder",

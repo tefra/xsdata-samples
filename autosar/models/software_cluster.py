@@ -170,7 +170,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SoftwareCluster.ShortNameFragments = field(
+    short_name_fragments: SoftwareCluster.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -178,7 +178,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -186,7 +186,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -194,7 +194,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -202,7 +202,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -210,7 +210,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -218,7 +218,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SoftwareCluster.Annotations = field(
+    annotations: SoftwareCluster.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -226,7 +226,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -235,7 +235,7 @@ class SoftwareCluster:
         },
     )
     claimed_function_group_refs: (
-        None | SoftwareCluster.ClaimedFunctionGroupRefs
+        SoftwareCluster.ClaimedFunctionGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -244,7 +244,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    conflicts_to: None | SoftwareClusterDependencyFormula = field(
+    conflicts_to: SoftwareClusterDependencyFormula | None = field(
         default=None,
         metadata={
             "name": "CONFLICTS-TO",
@@ -253,7 +253,7 @@ class SoftwareCluster:
         },
     )
     contained_ar_element_refs: (
-        None | SoftwareCluster.ContainedArElementRefs
+        SoftwareCluster.ContainedArElementRefs | None
     ) = field(
         default=None,
         metadata={
@@ -263,7 +263,7 @@ class SoftwareCluster:
         },
     )
     contained_fibex_element_refs: (
-        None | SoftwareCluster.ContainedFibexElementRefs
+        SoftwareCluster.ContainedFibexElementRefs | None
     ) = field(
         default=None,
         metadata={
@@ -273,7 +273,7 @@ class SoftwareCluster:
         },
     )
     contained_package_element_refs: (
-        None | SoftwareCluster.ContainedPackageElementRefs
+        SoftwareCluster.ContainedPackageElementRefs | None
     ) = field(
         default=None,
         metadata={
@@ -282,7 +282,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    contained_process_refs: None | SoftwareCluster.ContainedProcessRefs = (
+    contained_process_refs: SoftwareCluster.ContainedProcessRefs | None = (
         field(
             default=None,
             metadata={
@@ -292,7 +292,7 @@ class SoftwareCluster:
             },
         )
     )
-    depends_on: None | SoftwareClusterDependencyFormula = field(
+    depends_on: SoftwareClusterDependencyFormula | None = field(
         default=None,
         metadata={
             "name": "DEPENDS-ON",
@@ -300,7 +300,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    design_refs: None | SoftwareCluster.DesignRefs = field(
+    design_refs: SoftwareCluster.DesignRefs | None = field(
         default=None,
         metadata={
             "name": "DESIGN-REFS",
@@ -308,7 +308,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diagnostic_addresss: None | SoftwareCluster.DiagnosticAddresss = field(
+    diagnostic_addresss: SoftwareCluster.DiagnosticAddresss | None = field(
         default=None,
         metadata={
             "name": "DIAGNOSTIC-ADDRESSS",
@@ -316,7 +316,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diagnostic_extract_ref: None | SoftwareCluster.DiagnosticExtractRef = (
+    diagnostic_extract_ref: SoftwareCluster.DiagnosticExtractRef | None = (
         field(
             default=None,
             metadata={
@@ -326,7 +326,7 @@ class SoftwareCluster:
             },
         )
     )
-    license_refs: None | SoftwareCluster.LicenseRefs = field(
+    license_refs: SoftwareCluster.LicenseRefs | None = field(
         default=None,
         metadata={
             "name": "LICENSE-REFS",
@@ -335,7 +335,7 @@ class SoftwareCluster:
         },
     )
     module_instantiation_refs: (
-        None | SoftwareCluster.ModuleInstantiationRefs
+        SoftwareCluster.ModuleInstantiationRefs | None
     ) = field(
         default=None,
         metadata={
@@ -344,7 +344,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    release_notes_ref: None | SoftwareCluster.ReleaseNotesRef = field(
+    release_notes_ref: SoftwareCluster.ReleaseNotesRef | None = field(
         default=None,
         metadata={
             "name": "RELEASE-NOTES-REF",
@@ -352,7 +352,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_approval: None | String = field(
+    type_approval: String | None = field(
         default=None,
         metadata={
             "name": "TYPE-APPROVAL",
@@ -360,7 +360,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vendor_id: None | PositiveInteger = field(
+    vendor_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "VENDOR-ID",
@@ -368,7 +368,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vendor_signature_ref: None | SoftwareCluster.VendorSignatureRef = field(
+    vendor_signature_ref: SoftwareCluster.VendorSignatureRef | None = field(
         default=None,
         metadata={
             "name": "VENDOR-SIGNATURE-REF",
@@ -376,7 +376,7 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    version: None | StrongRevisionLabelString = field(
+    version: StrongRevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "VERSION",
@@ -384,14 +384,14 @@ class SoftwareCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -399,7 +399,7 @@ class SoftwareCluster:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

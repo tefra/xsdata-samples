@@ -27,7 +27,7 @@ class AirCreateReservationRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    universal_record: None | UniversalRecord = field(
+    universal_record: UniversalRecord | None = field(
         default=None,
         metadata={
             "name": "UniversalRecord",
@@ -43,7 +43,7 @@ class AirCreateReservationRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    air_segment_sell_failure_info: None | AirSegmentSellFailureInfo = field(
+    air_segment_sell_failure_info: AirSegmentSellFailureInfo | None = field(
         default=None,
         metadata={
             "name": "AirSegmentSellFailureInfo",

@@ -45,7 +45,7 @@ class PoorEnvironmentConditions(Conditions):
             "min_occurs": 1,
         },
     )
-    precipitation_detail: None | PrecipitationDetail = field(
+    precipitation_detail: PrecipitationDetail | None = field(
         default=None,
         metadata={
             "name": "precipitationDetail",
@@ -53,42 +53,42 @@ class PoorEnvironmentConditions(Conditions):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    visibility: None | Visibility = field(
+    visibility: Visibility | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    pollution: None | Pollution = field(
+    pollution: Pollution | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    temperature: None | Temperature = field(
+    temperature: Temperature | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    wind: None | Wind = field(
+    wind: Wind | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    humidity: None | Humidity = field(
+    humidity: Humidity | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    poor_environment_conditions_extension: None | ExtensionType = field(
+    poor_environment_conditions_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "poorEnvironmentConditionsExtension",

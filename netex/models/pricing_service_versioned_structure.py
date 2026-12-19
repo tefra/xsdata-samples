@@ -23,7 +23,7 @@ class PricingServiceVersionedStructure(DataManagedObjectStructure):
     class Meta:
         name = "PricingService_VersionedStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -32,8 +32,7 @@ class PricingServiceVersionedStructure(DataManagedObjectStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -43,6 +42,7 @@ class PricingServiceVersionedStructure(DataManagedObjectStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -101,7 +101,7 @@ class PricingServiceVersionedStructure(DataManagedObjectStructure):
             ),
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "Url",

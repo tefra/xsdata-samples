@@ -12,7 +12,7 @@ class PageSortListType:
     class Meta:
         name = "pageSortListType"
 
-    sort: list[None | PageSortType] = field(
+    sort: list[PageSortType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",

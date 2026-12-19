@@ -27,7 +27,7 @@ class SplitTicketingSearch:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    round_trip: None | int = field(
+    round_trip: int | None = field(
         default=None,
         metadata={
             "name": "RoundTrip",

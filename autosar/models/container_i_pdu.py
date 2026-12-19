@@ -136,7 +136,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ContainerIPdu.ShortNameFragments = field(
+    short_name_fragments: ContainerIPdu.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -144,7 +144,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -152,7 +152,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -160,7 +160,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -168,7 +168,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -176,7 +176,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -184,7 +184,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ContainerIPdu.Annotations = field(
+    annotations: ContainerIPdu.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -192,7 +192,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -200,7 +200,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    has_dynamic_length: None | Boolean = field(
+    has_dynamic_length: Boolean | None = field(
         default=None,
         metadata={
             "name": "HAS-DYNAMIC-LENGTH",
@@ -208,7 +208,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: None | Integer = field(
+    length: Integer | None = field(
         default=None,
         metadata={
             "name": "LENGTH",
@@ -216,7 +216,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    meta_data_length: None | PositiveInteger = field(
+    meta_data_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "META-DATA-LENGTH",
@@ -224,7 +224,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    contained_i_pdu_props: None | ContainedIPduProps = field(
+    contained_i_pdu_props: ContainedIPduProps | None = field(
         default=None,
         metadata={
             "name": "CONTAINED-I-PDU-PROPS",
@@ -233,7 +233,7 @@ class ContainerIPdu:
         },
     )
     contained_pdu_triggering_refs: (
-        None | ContainerIPdu.ContainedPduTriggeringRefs
+        ContainerIPdu.ContainedPduTriggeringRefs | None
     ) = field(
         default=None,
         metadata={
@@ -242,7 +242,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    container_timeout: None | TimeValue = field(
+    container_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "CONTAINER-TIMEOUT",
@@ -250,7 +250,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    container_trigger: None | ContainerIPduTriggerEnum = field(
+    container_trigger: ContainerIPduTriggerEnum | None = field(
         default=None,
         metadata={
             "name": "CONTAINER-TRIGGER",
@@ -258,7 +258,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    header_type: None | ContainerIPduHeaderTypeEnum = field(
+    header_type: ContainerIPduHeaderTypeEnum | None = field(
         default=None,
         metadata={
             "name": "HEADER-TYPE",
@@ -266,7 +266,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_rx_container_queue_size: None | PositiveInteger = field(
+    minimum_rx_container_queue_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-RX-CONTAINER-QUEUE-SIZE",
@@ -274,7 +274,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_tx_container_queue_size: None | PositiveInteger = field(
+    minimum_tx_container_queue_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-TX-CONTAINER-QUEUE-SIZE",
@@ -282,7 +282,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rx_accept_contained_i_pdu: None | RxAcceptContainedIPduEnum = field(
+    rx_accept_contained_i_pdu: RxAcceptContainedIPduEnum | None = field(
         default=None,
         metadata={
             "name": "RX-ACCEPT-CONTAINED-I-PDU",
@@ -290,7 +290,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    threshold_size: None | PositiveInteger = field(
+    threshold_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "THRESHOLD-SIZE",
@@ -298,7 +298,7 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unused_bit_pattern: None | PositiveInteger = field(
+    unused_bit_pattern: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UNUSED-BIT-PATTERN",
@@ -306,14 +306,14 @@ class ContainerIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -321,7 +321,7 @@ class ContainerIPdu:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

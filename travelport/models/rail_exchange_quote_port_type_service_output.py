@@ -23,7 +23,7 @@ class RailExchangeQuotePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        rail_exchange_quote_rsp: None | RailExchangeQuoteRsp = field(
+        rail_exchange_quote_rsp: RailExchangeQuoteRsp | None = field(
             default=None,
             metadata={
                 "name": "RailExchangeQuoteRsp",
@@ -31,7 +31,7 @@ class RailExchangeQuotePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/rail_v52_0",
             },
         )
-        fault: None | RailExchangeQuotePortTypeServiceOutput.Body.Fault = (
+        fault: RailExchangeQuotePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class RailExchangeQuotePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,7 +63,7 @@ class RailExchangeQuotePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | RailExchangeQuotePortTypeServiceOutput.Body.Fault.Detail
+                RailExchangeQuotePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -74,7 +74,7 @@ class RailExchangeQuotePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

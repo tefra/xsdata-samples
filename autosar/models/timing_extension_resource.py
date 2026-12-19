@@ -103,7 +103,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TimingExtensionResource.ShortNameFragments = (
+    short_name_fragments: TimingExtensionResource.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -113,7 +113,7 @@ class TimingExtensionResource:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -153,7 +153,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TimingExtensionResource.Annotations = field(
+    annotations: TimingExtensionResource.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_arguments: None | TimingExtensionResource.TimingArguments = field(
+    timing_arguments: TimingExtensionResource.TimingArguments | None = field(
         default=None,
         metadata={
             "name": "TIMING-ARGUMENTS",
@@ -169,7 +169,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_modes: None | TimingExtensionResource.TimingModes = field(
+    timing_modes: TimingExtensionResource.TimingModes | None = field(
         default=None,
         metadata={
             "name": "TIMING-MODES",
@@ -177,7 +177,7 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_variables: None | TimingExtensionResource.TimingVariables = field(
+    timing_variables: TimingExtensionResource.TimingVariables | None = field(
         default=None,
         metadata={
             "name": "TIMING-VARIABLES",
@@ -185,14 +185,14 @@ class TimingExtensionResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -200,7 +200,7 @@ class TimingExtensionResource:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

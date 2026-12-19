@@ -26,7 +26,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
     class Meta:
         name = "ScheduledStopPoint_VersionStructure"
 
-    stop_areas: None | StopAreaRefsRelStructure = field(
+    stop_areas: StopAreaRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "stopAreas",
@@ -34,7 +34,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tariff_zones: None | TariffZoneRefsRelStructure = field(
+    tariff_zones: TariffZoneRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "tariffZones",
@@ -42,7 +42,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -50,7 +50,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_suffix: None | MultilingualString = field(
+    name_suffix: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "NameSuffix",
@@ -58,7 +58,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -66,7 +66,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -74,7 +74,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_stop_code: None | PrivateCodeStructure = field(
+    short_stop_code: PrivateCodeStructure | None = field(
         default=None,
         metadata={
             "name": "ShortStopCode",
@@ -82,7 +82,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: None | PrivateCodeStructure = field(
+    public_code: PrivateCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -90,7 +90,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -98,7 +98,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    external_stop_point_ref: None | ExternalObjectRefStructure = field(
+    external_stop_point_ref: ExternalObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "ExternalStopPointRef",
@@ -106,7 +106,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "Url",
@@ -114,7 +114,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stop_type: None | StopTypeEnumeration = field(
+    stop_type: StopTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "StopType",
@@ -122,7 +122,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    compass_bearing: None | float = field(
+    compass_bearing: float | None = field(
         default=None,
         metadata={
             "name": "CompassBearing",
@@ -130,7 +130,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",
@@ -147,7 +147,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "tokens": True,
         },
     )
-    for_alighting: None | bool = field(
+    for_alighting: bool | None = field(
         default=None,
         metadata={
             "name": "ForAlighting",
@@ -155,7 +155,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    for_boarding: None | bool = field(
+    for_boarding: bool | None = field(
         default=None,
         metadata={
             "name": "ForBoarding",
@@ -163,7 +163,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    request_stop: None | bool = field(
+    request_stop: bool | None = field(
         default=None,
         metadata={
             "name": "RequestStop",
@@ -172,7 +172,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "empty_value": "false",
         },
     )
-    request_method_type: None | RequestMethodTypeEnumeration = field(
+    request_method_type: RequestMethodTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "RequestMethodType",
@@ -181,7 +181,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             "empty_value": "noneRequired",
         },
     )
-    country_ref: None | CountryRef = field(
+    country_ref: CountryRef | None = field(
         default=None,
         metadata={
             "name": "CountryRef",
@@ -190,7 +190,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
         },
     )
     topographic_place_ref_or_topographic_place_view: (
-        None | TopographicPlaceRef | TopographicPlaceView
+        TopographicPlaceRef | TopographicPlaceView | None
     ) = field(
         default=None,
         metadata={
@@ -209,7 +209,7 @@ class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
             ),
         },
     )
-    at_centre: None | bool = field(
+    at_centre: bool | None = field(
         default=None,
         metadata={
             "name": "AtCentre",

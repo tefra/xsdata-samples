@@ -154,7 +154,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswModuleEntry.ShortNameFragments = field(
+    short_name_fragments: BswModuleEntry.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -162,7 +162,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -170,7 +170,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -178,7 +178,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -186,7 +186,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -194,7 +194,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -202,7 +202,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BswModuleEntry.Annotations = field(
+    annotations: BswModuleEntry.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -210,7 +210,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -218,7 +218,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | BswModuleEntry.BlueprintPolicys = field(
+    blueprint_policys: BswModuleEntry.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -226,7 +226,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -234,7 +234,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    function_prototype_emitter: None | NmtokenString = field(
+    function_prototype_emitter: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "FUNCTION-PROTOTYPE-EMITTER",
@@ -242,7 +242,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_id: None | PositiveInteger = field(
+    service_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SERVICE-ID",
@@ -250,7 +250,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    role: None | Identifier = field(
+    role: Identifier | None = field(
         default=None,
         metadata={
             "name": "ROLE",
@@ -258,7 +258,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_reentrant: None | Boolean = field(
+    is_reentrant: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-REENTRANT",
@@ -266,7 +266,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_synchronous: None | Boolean = field(
+    is_synchronous: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-SYNCHRONOUS",
@@ -274,7 +274,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    call_type: None | BswCallType = field(
+    call_type: BswCallType | None = field(
         default=None,
         metadata={
             "name": "CALL-TYPE",
@@ -282,7 +282,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    execution_context: None | BswExecutionContext = field(
+    execution_context: BswExecutionContext | None = field(
         default=None,
         metadata={
             "name": "EXECUTION-CONTEXT",
@@ -290,7 +290,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_service_impl_policy: None | SwServiceImplPolicyEnum = field(
+    sw_service_impl_policy: SwServiceImplPolicyEnum | None = field(
         default=None,
         metadata={
             "name": "SW-SERVICE-IMPL-POLICY",
@@ -298,7 +298,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bsw_entry_kind: None | BswEntryKindEnum = field(
+    bsw_entry_kind: BswEntryKindEnum | None = field(
         default=None,
         metadata={
             "name": "BSW-ENTRY-KIND",
@@ -306,7 +306,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    return_type: None | SwServiceArg = field(
+    return_type: SwServiceArg | None = field(
         default=None,
         metadata={
             "name": "RETURN-TYPE",
@@ -314,7 +314,7 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    arguments: None | BswModuleEntry.Arguments = field(
+    arguments: BswModuleEntry.Arguments | None = field(
         default=None,
         metadata={
             "name": "ARGUMENTS",
@@ -322,14 +322,14 @@ class BswModuleEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -337,7 +337,7 @@ class BswModuleEntry:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

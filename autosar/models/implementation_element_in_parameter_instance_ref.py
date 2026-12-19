@@ -49,7 +49,7 @@ class ImplementationElementInParameterInstanceRef:
         name = "IMPLEMENTATION-ELEMENT-IN-PARAMETER-INSTANCE-REF"
 
     context_ref: (
-        None | ImplementationElementInParameterInstanceRef.ContextRef
+        ImplementationElementInParameterInstanceRef.ContextRef | None
     ) = field(
         default=None,
         metadata={
@@ -59,7 +59,7 @@ class ImplementationElementInParameterInstanceRef:
         },
     )
     target_ref: (
-        None | ImplementationElementInParameterInstanceRef.TargetRef
+        ImplementationElementInParameterInstanceRef.TargetRef | None
     ) = field(
         default=None,
         metadata={
@@ -68,14 +68,14 @@ class ImplementationElementInParameterInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

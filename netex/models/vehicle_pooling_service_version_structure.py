@@ -24,7 +24,7 @@ class VehiclePoolingServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    pooling_policy_url: None | str = field(
+    pooling_policy_url: str | None = field(
         default=None,
         metadata={
             "name": "PoolingPolicyUrl",

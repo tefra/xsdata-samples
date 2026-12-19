@@ -670,7 +670,7 @@ class GeneralVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "General_VersionFrameStructure"
 
-    members: None | GeneralFrameMembersRelStructure = field(
+    members: GeneralFrameMembersRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4496,7 +4496,7 @@ class CompositeVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "Composite_VersionFrameStructure"
 
-    frames: None | FramesRelStructure = field(
+    frames: FramesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4516,13 +4516,13 @@ class EntityEntityStructure(EntityStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    created: None | XmlDateTime = field(
+    created: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    changed: None | XmlDateTime = field(
+    changed: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",

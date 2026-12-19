@@ -46,7 +46,7 @@ class RoadSurfaceConditionInformation(WeatherData):
             }
         )
     )
-    road_surface_condition_information_extension: None | ExtensionType = field(
+    road_surface_condition_information_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "roadSurfaceConditionInformationExtension",

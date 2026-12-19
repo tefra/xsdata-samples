@@ -13,7 +13,7 @@ class VehiclePoolerProfileVersionStructure(UserProfileVersionStructure):
     class Meta:
         name = "VehiclePoolerProfile_VersionStructure"
 
-    host_user_profile_ref: None | UserProfileRefStructure = field(
+    host_user_profile_ref: UserProfileRefStructure | None = field(
         default=None,
         metadata={
             "name": "HostUserProfileRef",
@@ -21,7 +21,7 @@ class VehiclePoolerProfileVersionStructure(UserProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    smoking_allowed: None | bool = field(
+    smoking_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "SmokingAllowed",
@@ -30,7 +30,7 @@ class VehiclePoolerProfileVersionStructure(UserProfileVersionStructure):
             "empty_value": "false",
         },
     )
-    pets_allowed: None | bool = field(
+    pets_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "PetsAllowed",
@@ -39,7 +39,7 @@ class VehiclePoolerProfileVersionStructure(UserProfileVersionStructure):
             "empty_value": "false",
         },
     )
-    luggage_allowed: None | bool = field(
+    luggage_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "LuggageAllowed",
@@ -48,7 +48,7 @@ class VehiclePoolerProfileVersionStructure(UserProfileVersionStructure):
             "empty_value": "false",
         },
     )
-    detour_accepted: None | bool = field(
+    detour_accepted: bool | None = field(
         default=None,
         metadata={
             "name": "DetourAccepted",

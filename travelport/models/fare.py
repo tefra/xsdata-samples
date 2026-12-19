@@ -23,21 +23,21 @@ class Fare:
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    fare_specific: None | bool = field(
+    fare_specific: bool | None = field(
         default=None,
         metadata={
             "name": "FareSpecific",
             "type": "Attribute",
         },
     )
-    multiple_fare_indicator: None | bool = field(
+    multiple_fare_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "MultipleFareIndicator",
             "type": "Attribute",
         },
     )
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",

@@ -26,28 +26,28 @@ class GuestInformation:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    number_of_adults: None | NumberOfAdults = field(
+    number_of_adults: NumberOfAdults | None = field(
         default=None,
         metadata={
             "name": "NumberOfAdults",
             "type": "Element",
         },
     )
-    number_of_children: None | NumberOfChildren = field(
+    number_of_children: NumberOfChildren | None = field(
         default=None,
         metadata={
             "name": "NumberOfChildren",
             "type": "Element",
         },
     )
-    extra_child: None | GuestInformation.ExtraChild = field(
+    extra_child: GuestInformation.ExtraChild | None = field(
         default=None,
         metadata={
             "name": "ExtraChild",
             "type": "Element",
         },
     )
-    number_of_rooms: None | int = field(
+    number_of_rooms: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfRooms",
@@ -66,14 +66,14 @@ class GuestInformation:
             Additional information
         """
 
-        count: None | int = field(
+        count: int | None = field(
             default=None,
             metadata={
                 "name": "Count",
                 "type": "Attribute",
             },
         )
-        content: None | str = field(
+        content: str | None = field(
             default=None,
             metadata={
                 "name": "Content",

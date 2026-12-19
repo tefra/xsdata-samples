@@ -11,7 +11,7 @@ __NAMESPACE__ = "urn:gov:hhs:fha:nhinc:common:nhinccommon"
 
 @dataclass(kw_only=True)
 class AcknowledgementType:
-    message: None | str = field(
+    message: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -60,7 +60,7 @@ class CeType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         }
     )
-    code_system: None | str = field(
+    code_system: str | None = field(
         default=None,
         metadata={
             "name": "codeSystem",
@@ -68,7 +68,7 @@ class CeType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    code_system_name: None | str = field(
+    code_system_name: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemName",
@@ -150,7 +150,7 @@ class CreateEprrequestType:
 
 @dataclass(kw_only=True)
 class HomeCommunityType:
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -164,7 +164,7 @@ class HomeCommunityType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         }
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -216,7 +216,7 @@ class SamlAuthnStatementType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         }
     )
-    session_index: None | str = field(
+    session_index: str | None = field(
         default=None,
         metadata={
             "name": "sessionIndex",
@@ -231,7 +231,7 @@ class SamlAuthnStatementType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         }
     )
-    subject_locality_address: None | str = field(
+    subject_locality_address: str | None = field(
         default=None,
         metadata={
             "name": "subjectLocalityAddress",
@@ -239,7 +239,7 @@ class SamlAuthnStatementType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    subject_locality_dnsname: None | str = field(
+    subject_locality_dnsname: str | None = field(
         default=None,
         metadata={
             "name": "subjectLocalityDNSName",
@@ -251,7 +251,7 @@ class SamlAuthnStatementType:
 
 @dataclass(kw_only=True)
 class SamlAuthzDecisionStatementEvidenceConditionsType:
-    not_before: None | str = field(
+    not_before: str | None = field(
         default=None,
         metadata={
             "name": "notBefore",
@@ -259,7 +259,7 @@ class SamlAuthzDecisionStatementEvidenceConditionsType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    not_on_or_after: None | str = field(
+    not_on_or_after: str | None = field(
         default=None,
         metadata={
             "name": "notOnOrAfter",
@@ -289,14 +289,14 @@ class SamlConditionsType:
 
 @dataclass(kw_only=True)
 class SamlIssuerType:
-    issuer: None | str = field(
+    issuer: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    issuer_format: None | str = field(
+    issuer_format: str | None = field(
         default=None,
         metadata={
             "name": "issuerFormat",
@@ -308,7 +308,7 @@ class SamlIssuerType:
 
 @dataclass(kw_only=True)
 class SamlSignatureKeyInfoType:
-    rsa_key_value_modulus: None | bytes = field(
+    rsa_key_value_modulus: bytes | None = field(
         default=None,
         metadata={
             "name": "rsaKeyValueModulus",
@@ -317,7 +317,7 @@ class SamlSignatureKeyInfoType:
             "format": "base64",
         },
     )
-    rsa_key_value_exponent: None | bytes = field(
+    rsa_key_value_exponent: bytes | None = field(
         default=None,
         metadata={
             "name": "rsaKeyValueExponent",
@@ -486,7 +486,7 @@ class NhinTargetCommunityType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         }
     )
-    list_value: None | str = field(
+    list_value: str | None = field(
         default=None,
         metadata={
             "name": "list",
@@ -494,7 +494,7 @@ class NhinTargetCommunityType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    region: None | str = field(
+    region: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -505,14 +505,14 @@ class NhinTargetCommunityType:
 
 @dataclass(kw_only=True)
 class NhinTargetSystemType:
-    epr: None | EndpointReferenceType = field(
+    epr: EndpointReferenceType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    home_community: None | HomeCommunityType = field(
+    home_community: HomeCommunityType | None = field(
         default=None,
         metadata={
             "name": "homeCommunity",
@@ -520,14 +520,14 @@ class NhinTargetSystemType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    exchange_name: None | str = field(
+    exchange_name: str | None = field(
         default=None,
         metadata={
             "name": "exchangeName",
@@ -535,7 +535,7 @@ class NhinTargetSystemType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    use_spec_version: None | str = field(
+    use_spec_version: str | None = field(
         default=None,
         metadata={
             "name": "useSpecVersion",
@@ -666,14 +666,14 @@ class SamlAuthnStatement(SamlAuthnStatementType):
 
 @dataclass(kw_only=True)
 class SamlAuthzDecisionStatementEvidenceAssertionType:
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    issue_instant: None | str = field(
+    issue_instant: str | None = field(
         default=None,
         metadata={
             "name": "issueInstant",
@@ -681,21 +681,21 @@ class SamlAuthzDecisionStatementEvidenceAssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    version: None | str = field(
+    version: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    issuer: None | str = field(
+    issuer: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    issuer_format: None | str = field(
+    issuer_format: str | None = field(
         default=None,
         metadata={
             "name": "issuerFormat",
@@ -703,14 +703,14 @@ class SamlAuthzDecisionStatementEvidenceAssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    subject: None | str = field(
+    subject: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    conditions: None | SamlAuthzDecisionStatementEvidenceConditionsType = (
+    conditions: SamlAuthzDecisionStatementEvidenceConditionsType | None = (
         field(
             default=None,
             metadata={
@@ -765,7 +765,7 @@ class SamlSignatureKeyInfo(SamlSignatureKeyInfoType):
 
 @dataclass(kw_only=True)
 class SamlSignatureType:
-    key_info: None | SamlSignatureKeyInfoType = field(
+    key_info: SamlSignatureKeyInfoType | None = field(
         default=None,
         metadata={
             "name": "keyInfo",
@@ -773,7 +773,7 @@ class SamlSignatureType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    signature_value: None | bytes = field(
+    signature_value: bytes | None = field(
         default=None,
         metadata={
             "name": "signatureValue",
@@ -792,7 +792,7 @@ class SamlSubjectConfirmationType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         }
     )
-    subject_condition: None | SamlConditionsType = field(
+    subject_condition: SamlConditionsType | None = field(
         default=None,
         metadata={
             "name": "subjectCondition",
@@ -800,14 +800,14 @@ class SamlSubjectConfirmationType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    recipient: None | str = field(
+    recipient: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    in_response_to: None | str = field(
+    in_response_to: str | None = field(
         default=None,
         metadata={
             "name": "inResponseTo",
@@ -815,7 +815,7 @@ class SamlSubjectConfirmationType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    address: None | str = field(
+    address: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -877,7 +877,7 @@ class NhinTargetCommunitiesType:
             "min_occurs": 1,
         },
     )
-    use_spec_version: None | str = field(
+    use_spec_version: str | None = field(
         default=None,
         metadata={
             "name": "useSpecVersion",
@@ -885,7 +885,7 @@ class NhinTargetCommunitiesType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    exchange_name: None | str = field(
+    exchange_name: str | None = field(
         default=None,
         metadata={
             "name": "exchangeName",
@@ -935,7 +935,7 @@ class SamlAuthzDecisionStatementEvidenceAssertion(
 
 @dataclass(kw_only=True)
 class SamlAuthzDecisionStatementEvidenceType:
-    assertion: None | SamlAuthzDecisionStatementEvidenceAssertionType = field(
+    assertion: SamlAuthzDecisionStatementEvidenceAssertionType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1035,28 +1035,28 @@ class SamlAuthzDecisionStatementEvidence(
 
 @dataclass(kw_only=True)
 class SamlAuthzDecisionStatementType:
-    decision: None | str = field(
+    decision: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    resource: None | str = field(
+    resource: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    action: None | str = field(
+    action: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    evidence: None | SamlAuthzDecisionStatementEvidenceType = field(
+    evidence: SamlAuthzDecisionStatementEvidenceType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1073,14 +1073,14 @@ class User(UserType):
 
 @dataclass(kw_only=True)
 class AssertionType:
-    address: None | AddressType = field(
+    address: AddressType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    date_of_birth: None | str = field(
+    date_of_birth: str | None = field(
         default=None,
         metadata={
             "name": "dateOfBirth",
@@ -1088,7 +1088,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    explanation_non_claimant_signature: None | str = field(
+    explanation_non_claimant_signature: str | None = field(
         default=None,
         metadata={
             "name": "explanationNonClaimantSignature",
@@ -1096,7 +1096,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    have_second_witness_signature: None | bool = field(
+    have_second_witness_signature: bool | None = field(
         default=None,
         metadata={
             "name": "haveSecondWitnessSignature",
@@ -1104,7 +1104,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    have_signature: None | bool = field(
+    have_signature: bool | None = field(
         default=None,
         metadata={
             "name": "haveSignature",
@@ -1112,7 +1112,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    have_witness_signature: None | bool = field(
+    have_witness_signature: bool | None = field(
         default=None,
         metadata={
             "name": "haveWitnessSignature",
@@ -1127,7 +1127,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         }
     )
-    national_provider_id: None | str = field(
+    national_provider_id: str | None = field(
         default=None,
         metadata={
             "name": "nationalProviderId",
@@ -1135,7 +1135,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    person_name: None | PersonNameType = field(
+    person_name: PersonNameType | None = field(
         default=None,
         metadata={
             "name": "personName",
@@ -1143,7 +1143,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    phone_number: None | PhoneType = field(
+    phone_number: PhoneType | None = field(
         default=None,
         metadata={
             "name": "phoneNumber",
@@ -1151,7 +1151,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    second_witness_address: None | AddressType = field(
+    second_witness_address: AddressType | None = field(
         default=None,
         metadata={
             "name": "secondWitnessAddress",
@@ -1159,7 +1159,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    second_witness_name: None | PersonNameType = field(
+    second_witness_name: PersonNameType | None = field(
         default=None,
         metadata={
             "name": "secondWitnessName",
@@ -1167,7 +1167,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    second_witness_phone: None | PhoneType = field(
+    second_witness_phone: PhoneType | None = field(
         default=None,
         metadata={
             "name": "secondWitnessPhone",
@@ -1175,7 +1175,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    ssn: None | str = field(
+    ssn: str | None = field(
         default=None,
         metadata={
             "name": "SSN",
@@ -1191,7 +1191,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    witness_address: None | AddressType = field(
+    witness_address: AddressType | None = field(
         default=None,
         metadata={
             "name": "witnessAddress",
@@ -1199,7 +1199,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    witness_name: None | PersonNameType = field(
+    witness_name: PersonNameType | None = field(
         default=None,
         metadata={
             "name": "witnessName",
@@ -1207,7 +1207,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    witness_phone: None | PhoneType = field(
+    witness_phone: PhoneType | None = field(
         default=None,
         metadata={
             "name": "witnessPhone",
@@ -1235,7 +1235,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         }
     )
-    acp_attribute: None | str = field(
+    acp_attribute: str | None = field(
         default=None,
         metadata={
             "name": "acpAttribute",
@@ -1243,7 +1243,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    instance_acp_attribute: None | str = field(
+    instance_acp_attribute: str | None = field(
         default=None,
         metadata={
             "name": "instanceAcpAttribute",
@@ -1251,7 +1251,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    saml_conditions: None | SamlConditionsType = field(
+    saml_conditions: SamlConditionsType | None = field(
         default=None,
         metadata={
             "name": "samlConditions",
@@ -1259,7 +1259,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    saml_authn_statement: None | SamlAuthnStatementType = field(
+    saml_authn_statement: SamlAuthnStatementType | None = field(
         default=None,
         metadata={
             "name": "samlAuthnStatement",
@@ -1267,7 +1267,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    saml_authz_decision_statement: None | SamlAuthzDecisionStatementType = (
+    saml_authz_decision_statement: SamlAuthzDecisionStatementType | None = (
         field(
             default=None,
             metadata={
@@ -1277,7 +1277,7 @@ class AssertionType:
             },
         )
     )
-    saml_signature: None | SamlSignatureType = field(
+    saml_signature: SamlSignatureType | None = field(
         default=None,
         metadata={
             "name": "samlSignature",
@@ -1285,7 +1285,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    saml_issuer: None | SamlIssuerType = field(
+    saml_issuer: SamlIssuerType | None = field(
         default=None,
         metadata={
             "name": "samlIssuer",
@@ -1301,7 +1301,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    message_id: None | str = field(
+    message_id: str | None = field(
         default=None,
         metadata={
             "name": "messageId",
@@ -1317,7 +1317,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    implements_spec_version: None | str = field(
+    implements_spec_version: str | None = field(
         default=None,
         metadata={
             "name": "implementsSpecVersion",
@@ -1325,7 +1325,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    transaction_timeout: None | int = field(
+    transaction_timeout: int | None = field(
         default=None,
         metadata={
             "name": "transactionTimeout",
@@ -1334,7 +1334,7 @@ class AssertionType:
             "empty_value": "-1",
         },
     )
-    keep_alive: None | str = field(
+    keep_alive: str | None = field(
         default=None,
         metadata={
             "name": "keepAlive",
@@ -1350,7 +1350,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    signature_algorithm: None | str = field(
+    signature_algorithm: str | None = field(
         default=None,
         metadata={
             "name": "signatureAlgorithm",
@@ -1358,7 +1358,7 @@ class AssertionType:
             "namespace": "urn:gov:hhs:fha:nhinc:common:nhinccommon",
         },
     )
-    digest_algorithm: None | str = field(
+    digest_algorithm: str | None = field(
         default=None,
         metadata={
             "name": "digestAlgorithm",

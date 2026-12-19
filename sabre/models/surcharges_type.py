@@ -8,14 +8,14 @@ __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
 @dataclass(kw_only=True)
 class SurchargesType:
     value: str = field()
-    ind: None | str = field(
+    ind: str | None = field(
         default=None,
         metadata={
             "name": "Ind",
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",

@@ -24,14 +24,14 @@ class AirMerchandisingDetailsReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    merchandising_details: None | MerchandisingDetails = field(
+    merchandising_details: MerchandisingDetails | None = field(
         default=None,
         metadata={
             "name": "MerchandisingDetails",
             "type": "Element",
         },
     )
-    optional_service_modifiers: None | OptionalServiceModifiers = field(
+    optional_service_modifiers: OptionalServiceModifiers | None = field(
         default=None,
         metadata={
             "name": "OptionalServiceModifiers",
@@ -39,7 +39,7 @@ class AirMerchandisingDetailsReq(BaseReq1):
         },
     )
     merchandising_availability_details: (
-        None | MerchandisingAvailabilityDetails
+        MerchandisingAvailabilityDetails | None
     ) = field(
         default=None,
         metadata={

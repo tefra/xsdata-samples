@@ -34,7 +34,7 @@ class LoyaltyProgram1:
         name = "LoyaltyProgram"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -48,14 +48,14 @@ class LoyaltyProgram1:
             "length": 2,
         }
     )
-    alliance_level: None | str = field(
+    alliance_level: str | None = field(
         default=None,
         metadata={
             "name": "AllianceLevel",
             "type": "Attribute",
         },
     )
-    membership_program: None | str = field(
+    membership_program: str | None = field(
         default=None,
         metadata={
             "name": "MembershipProgram",
@@ -64,21 +64,21 @@ class LoyaltyProgram1:
             "max_length": 32,
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    level: None | object = field(
+    level: object | None = field(
         default=None,
         metadata={
             "name": "Level",

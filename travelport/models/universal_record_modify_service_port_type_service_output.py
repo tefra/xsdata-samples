@@ -29,7 +29,7 @@ class UniversalRecordModifyServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        universal_record_modify_rsp: None | UniversalRecordModifyRsp = field(
+        universal_record_modify_rsp: UniversalRecordModifyRsp | None = field(
             default=None,
             metadata={
                 "name": "UniversalRecordModifyRsp",
@@ -38,7 +38,7 @@ class UniversalRecordModifyServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | UniversalRecordModifyServicePortTypeServiceOutput.Body.Fault
+            UniversalRecordModifyServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -61,7 +61,7 @@ class UniversalRecordModifyServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -69,8 +69,8 @@ class UniversalRecordModifyServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | UniversalRecordModifyServicePortTypeServiceOutput.Body.Fault.Detail
+                UniversalRecordModifyServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -81,7 +81,7 @@ class UniversalRecordModifyServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",
@@ -89,7 +89,7 @@ class UniversalRecordModifyServicePortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v52_0",
                     },
                 )
-                availability_error_info: None | AvailabilityErrorInfo = field(
+                availability_error_info: AvailabilityErrorInfo | None = field(
                     default=None,
                     metadata={
                         "name": "AvailabilityErrorInfo",
@@ -98,7 +98,7 @@ class UniversalRecordModifyServicePortTypeServiceOutput:
                     },
                 )
                 universal_modify_error_info: (
-                    None | UniversalModifyErrorInfo
+                    UniversalModifyErrorInfo | None
                 ) = field(
                     default=None,
                     metadata={

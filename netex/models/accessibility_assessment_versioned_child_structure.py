@@ -25,21 +25,21 @@ class AccessibilityAssessmentVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    limitations: None | AccessibilityLimitationsRelStructure = field(
+    limitations: AccessibilityLimitationsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    suitabilities: None | SuitabilitiesRelStructure = field(
+    suitabilities: SuitabilitiesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    comment: None | MultilingualString = field(
+    comment: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Comment",

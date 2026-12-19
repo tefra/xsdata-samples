@@ -30,21 +30,21 @@ class TypeGuaranteeInformationHistory1:
     class Meta:
         name = "typeGuaranteeInformationHistory"
 
-    type_value: None | TypeGuaranteeInformationHistoryType1 = field(
+    type_value: TypeGuaranteeInformationHistoryType1 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    agency_type: None | TypeGuaranteeInformationHistoryAgencyType1 = field(
+    agency_type: TypeGuaranteeInformationHistoryAgencyType1 | None = field(
         default=None,
         metadata={
             "name": "AgencyType",
             "type": "Attribute",
         },
     )
-    iatanumber: None | str = field(
+    iatanumber: str | None = field(
         default=None,
         metadata={
             "name": "IATANumber",

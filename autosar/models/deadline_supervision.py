@@ -96,7 +96,7 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DeadlineSupervision.ShortNameFragments = (
+    short_name_fragments: DeadlineSupervision.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -106,7 +106,7 @@ class DeadlineSupervision:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -114,7 +114,7 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -122,7 +122,7 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -130,7 +130,7 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -138,7 +138,7 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -146,7 +146,7 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DeadlineSupervision.Annotations = field(
+    annotations: DeadlineSupervision.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -155,7 +155,7 @@ class DeadlineSupervision:
         },
     )
     checkpoint_transition_ref: (
-        None | DeadlineSupervision.CheckpointTransitionRef
+        DeadlineSupervision.CheckpointTransitionRef | None
     ) = field(
         default=None,
         metadata={
@@ -164,7 +164,7 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_deadline: None | TimeValue = field(
+    max_deadline: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MAX-DEADLINE",
@@ -172,7 +172,7 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_deadline: None | TimeValue = field(
+    min_deadline: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MIN-DEADLINE",
@@ -180,14 +180,14 @@ class DeadlineSupervision:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -195,7 +195,7 @@ class DeadlineSupervision:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

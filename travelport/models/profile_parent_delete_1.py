@@ -33,21 +33,21 @@ class ProfileParentDelete1:
         name = "ProfileParentDelete"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    provisioning_code: None | ProfileParentDelete1.ProvisioningCode = field(
+    provisioning_code: ProfileParentDelete1.ProvisioningCode | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
             "type": "Element",
         },
     )
-    unique_profile_id: None | ProfileParentDelete1.UniqueProfileId = field(
+    unique_profile_id: ProfileParentDelete1.UniqueProfileId | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
@@ -107,7 +107,7 @@ class ProfileParentDelete1:
                 "type": "Attribute",
             }
         )
-        agency_code: None | str = field(
+        agency_code: str | None = field(
             default=None,
             metadata={
                 "name": "AgencyCode",

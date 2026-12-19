@@ -26,7 +26,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
     class Meta:
         name = "TopographicPlace_VersionStructure"
 
-    iso_code: None | str = field(
+    iso_code: str | None = field(
         default=None,
         metadata={
             "name": "IsoCode",
@@ -41,7 +41,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    alternative_descriptors: None | TopographicPlaceDescriptorsRelStructure = (
+    alternative_descriptors: TopographicPlaceDescriptorsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -51,7 +51,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             },
         )
     )
-    topographic_place_type: None | TopographicPlaceTypeEnumeration = field(
+    topographic_place_type: TopographicPlaceTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "TopographicPlaceType",
@@ -59,7 +59,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    place_centre: None | bool = field(
+    place_centre: bool | None = field(
         default=None,
         metadata={
             "name": "PlaceCentre",
@@ -68,7 +68,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "empty_value": "false",
         },
     )
-    post_code: None | str = field(
+    post_code: str | None = field(
         default=None,
         metadata={
             "name": "PostCode",
@@ -76,7 +76,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    country_ref: None | CountryRef = field(
+    country_ref: CountryRef | None = field(
         default=None,
         metadata={
             "name": "CountryRef",
@@ -84,7 +84,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    other_countries: None | CountryRefsRelStructure = field(
+    other_countries: CountryRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "otherCountries",
@@ -92,7 +92,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parent_topographic_place_ref: None | TopographicPlaceRefStructure = field(
+    parent_topographic_place_ref: TopographicPlaceRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentTopographicPlaceRef",
@@ -100,7 +100,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    adjacent_places: None | TopographicPlaceRefsRelStructure = field(
+    adjacent_places: TopographicPlaceRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "adjacentPlaces",
@@ -108,7 +108,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    contained_in: None | TopographicPlaceRefsRelStructure = field(
+    contained_in: TopographicPlaceRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "containedIn",
@@ -116,7 +116,7 @@ class TopographicPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accesses: None | AccessesRelStructure = field(
+    accesses: AccessesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

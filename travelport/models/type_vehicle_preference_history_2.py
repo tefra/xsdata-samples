@@ -42,7 +42,7 @@ class TypeVehiclePreferenceHistory2(TypeBasePreferenceHistory2):
     class Meta:
         name = "typeVehiclePreferenceHistory"
 
-    corporate_id: None | str = field(
+    corporate_id: str | None = field(
         default=None,
         metadata={
             "name": "CorporateID",
@@ -50,21 +50,21 @@ class TypeVehiclePreferenceHistory2(TypeBasePreferenceHistory2):
             "max_length": 25,
         },
     )
-    pick_up_start_date: None | XmlDate = field(
+    pick_up_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "PickUpStartDate",
             "type": "Attribute",
         },
     )
-    pick_up_end_date: None | XmlDate = field(
+    pick_up_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "PickUpEndDate",
             "type": "Attribute",
         },
     )
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",
@@ -72,7 +72,7 @@ class TypeVehiclePreferenceHistory2(TypeBasePreferenceHistory2):
             "max_length": 25,
         },
     )
-    special_equip_misc_travel: None | str = field(
+    special_equip_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "SpecialEquipMiscTravel",
@@ -88,7 +88,7 @@ class TypeVehiclePreferenceHistory2(TypeBasePreferenceHistory2):
             "max_length": 4,
         },
     )
-    special_request_misc_travel: None | str = field(
+    special_request_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "SpecialRequestMiscTravel",
@@ -96,7 +96,7 @@ class TypeVehiclePreferenceHistory2(TypeBasePreferenceHistory2):
             "max_length": 6,
         },
     )
-    special_request_ref_category: None | str = field(
+    special_request_ref_category: str | None = field(
         default=None,
         metadata={
             "name": "SpecialRequestRefCategory",
@@ -104,7 +104,7 @@ class TypeVehiclePreferenceHistory2(TypeBasePreferenceHistory2):
             "max_length": 3,
         },
     )
-    vehicle_type_misc_travel: None | str = field(
+    vehicle_type_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "VehicleTypeMiscTravel",

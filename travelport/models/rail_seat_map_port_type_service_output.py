@@ -23,7 +23,7 @@ class RailSeatMapPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        rail_seat_map_rsp: None | RailSeatMapRsp = field(
+        rail_seat_map_rsp: RailSeatMapRsp | None = field(
             default=None,
             metadata={
                 "name": "RailSeatMapRsp",
@@ -31,7 +31,7 @@ class RailSeatMapPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/rail_v52_0",
             },
         )
-        fault: None | RailSeatMapPortTypeServiceOutput.Body.Fault = field(
+        fault: RailSeatMapPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class RailSeatMapPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class RailSeatMapPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | RailSeatMapPortTypeServiceOutput.Body.Fault.Detail
+                RailSeatMapPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class RailSeatMapPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

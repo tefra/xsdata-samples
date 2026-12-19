@@ -26,7 +26,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
     class Meta:
         name = "DisplayAssignment_VersionStructure"
 
-    logical_display_ref: None | LogicalDisplayRef = field(
+    logical_display_ref: LogicalDisplayRef | None = field(
         default=None,
         metadata={
             "name": "LogicalDisplayRef",
@@ -35,7 +35,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
         },
     )
     scheduled_stop_point_ref: (
-        None | FareScheduledStopPointRef | ScheduledStopPointRef
+        FareScheduledStopPointRef | ScheduledStopPointRef | None
     ) = field(
         default=None,
         metadata={
@@ -54,7 +54,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
             ),
         },
     )
-    vehicle_mode: None | VehicleMode = field(
+    vehicle_mode: VehicleMode | None = field(
         default=None,
         metadata={
             "name": "VehicleMode",
@@ -62,7 +62,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    line_ref: None | FlexibleLineRef | LineRef = field(
+    line_ref: FlexibleLineRef | LineRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -80,7 +80,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
             ),
         },
     )
-    direction_ref: None | DirectionRef = field(
+    direction_ref: DirectionRef | None = field(
         default=None,
         metadata={
             "name": "DirectionRef",
@@ -89,11 +89,11 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
         },
     )
     journey_pattern_ref: (
-        None
-        | ServiceJourneyPatternRef
+        ServiceJourneyPatternRef
         | ServicePatternRef
         | DeadRunJourneyPatternRef
         | JourneyPatternRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -122,7 +122,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
             ),
         },
     )
-    display_assignment_type: None | DisplayAssignmentTypeEnumeration = field(
+    display_assignment_type: DisplayAssignmentTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "DisplayAssignmentType",
@@ -131,7 +131,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
             "empty_value": "all",
         },
     )
-    number_of_journeys_to_show: None | int = field(
+    number_of_journeys_to_show: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfJourneysToShow",
@@ -139,7 +139,7 @@ class DisplayAssignmentVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    display_priority: None | int = field(
+    display_priority: int | None = field(
         default=None,
         metadata={
             "name": "DisplayPriority",

@@ -62,7 +62,7 @@ class EcucDestinationUriPolicy:
     class Meta:
         name = "ECUC-DESTINATION-URI-POLICY"
 
-    containers: None | EcucDestinationUriPolicy.Containers = field(
+    containers: EcucDestinationUriPolicy.Containers | None = field(
         default=None,
         metadata={
             "name": "CONTAINERS",
@@ -71,7 +71,7 @@ class EcucDestinationUriPolicy:
         },
     )
     destination_uri_nesting_contract: (
-        None | EcucDestinationUriNestingContractEnum
+        EcucDestinationUriNestingContractEnum | None
     ) = field(
         default=None,
         metadata={
@@ -80,7 +80,7 @@ class EcucDestinationUriPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    parameters: None | EcucDestinationUriPolicy.Parameters = field(
+    parameters: EcucDestinationUriPolicy.Parameters | None = field(
         default=None,
         metadata={
             "name": "PARAMETERS",
@@ -88,7 +88,7 @@ class EcucDestinationUriPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    references: None | EcucDestinationUriPolicy.References = field(
+    references: EcucDestinationUriPolicy.References | None = field(
         default=None,
         metadata={
             "name": "REFERENCES",
@@ -96,14 +96,14 @@ class EcucDestinationUriPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

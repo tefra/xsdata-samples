@@ -61,7 +61,7 @@ class ProfileCreateReq2(BaseReq5):
         name = "ProfileCreateReq"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_parent: None | ProfileCreateReq2.ProfileParent = field(
+    profile_parent: ProfileCreateReq2.ProfileParent | None = field(
         default=None,
         metadata={
             "name": "ProfileParent",
@@ -95,14 +95,14 @@ class ProfileCreateReq2(BaseReq5):
             "type": "Attribute",
         },
     )
-    template_id: None | int = field(
+    template_id: int | None = field(
         default=None,
         metadata={
             "name": "TemplateID",
             "type": "Attribute",
         },
     )
-    template_version: None | int = field(
+    template_version: int | None = field(
         default=None,
         metadata={
             "name": "TemplateVersion",
@@ -110,7 +110,7 @@ class ProfileCreateReq2(BaseReq5):
             "min_inclusive": 0,
         },
     )
-    hierarchy_level_id: None | str = field(
+    hierarchy_level_id: str | None = field(
         default=None,
         metadata={
             "name": "HierarchyLevelID",
@@ -148,7 +148,7 @@ class ProfileCreateReq2(BaseReq5):
             ProfileParentDelete or ProfileChildSearch.
         """
 
-        profile_id: None | int = field(
+        profile_id: int | None = field(
             default=None,
             metadata={
                 "name": "ProfileID",
@@ -156,7 +156,7 @@ class ProfileCreateReq2(BaseReq5):
             },
         )
         provisioning_code: (
-            None | ProfileCreateReq2.ProfileParent.ProvisioningCode
+            ProfileCreateReq2.ProfileParent.ProvisioningCode | None
         ) = field(
             default=None,
             metadata={
@@ -165,7 +165,7 @@ class ProfileCreateReq2(BaseReq5):
             },
         )
         unique_profile_id: (
-            None | ProfileCreateReq2.ProfileParent.UniqueProfileId
+            ProfileCreateReq2.ProfileParent.UniqueProfileId | None
         ) = field(
             default=None,
             metadata={
@@ -226,7 +226,7 @@ class ProfileCreateReq2(BaseReq5):
                     "type": "Attribute",
                 }
             )
-            agency_code: None | str = field(
+            agency_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "AgencyCode",

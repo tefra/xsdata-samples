@@ -98,14 +98,14 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "length": 3,
             }
         )
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "name": "Name",
                 "type": "Attribute",
             },
         )
-        city_code: None | str = field(
+        city_code: str | None = field(
             default=None,
             metadata={
                 "name": "CityCode",
@@ -114,7 +114,7 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "white_space": "collapse",
             },
         )
-        country_code: None | str = field(
+        country_code: str | None = field(
             default=None,
             metadata={
                 "name": "CountryCode",
@@ -132,14 +132,14 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "length": 2,
             }
         )
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "name": "Name",
                 "type": "Attribute",
             },
         )
-        type_value: None | str = field(
+        type_value: str | None = field(
             default=None,
             metadata={
                 "name": "Type",
@@ -163,14 +163,14 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "type": "Attribute",
             }
         )
-        state_code: None | str = field(
+        state_code: str | None = field(
             default=None,
             metadata={
                 "name": "StateCode",
                 "type": "Attribute",
             },
         )
-        country_code: None | str = field(
+        country_code: str | None = field(
             default=None,
             metadata={
                 "name": "CountryCode",
@@ -188,28 +188,28 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "length": 2,
             }
         )
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "name": "Name",
                 "type": "Attribute",
             },
         )
-        extended_code: None | str = field(
+        extended_code: str | None = field(
             default=None,
             metadata={
                 "name": "ExtendedCode",
                 "type": "Attribute",
             },
         )
-        currency_code: None | str = field(
+        currency_code: str | None = field(
             default=None,
             metadata={
                 "name": "CurrencyCode",
                 "type": "Attribute",
             },
         )
-        iata_code: None | str = field(
+        iata_code: str | None = field(
             default=None,
             metadata={
                 "name": "IataCode",
@@ -218,7 +218,7 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "white_space": "collapse",
             },
         )
-        continent: None | str = field(
+        continent: str | None = field(
             default=None,
             metadata={
                 "name": "Continent",
@@ -241,7 +241,7 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "type": "Attribute",
             }
         )
-        decimal: None | str = field(
+        decimal: str | None = field(
             default=None,
             metadata={
                 "name": "Decimal",
@@ -257,7 +257,7 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "type": "Attribute",
             }
         )
-        description: None | str = field(
+        description: str | None = field(
             default=None,
             metadata={
                 "name": "Description",
@@ -291,7 +291,7 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "max_length": 6,
             }
         )
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "name": "Name",
@@ -320,7 +320,7 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "type": "Attribute",
             }
         )
-        providers: None | str = field(
+        providers: str | None = field(
             default=None,
             metadata={
                 "name": "Providers",
@@ -339,14 +339,14 @@ class ReferenceDataSearchRsp(BaseRsp1):
                 "type": "Attribute",
             }
         )
-        pattern: None | str = field(
+        pattern: str | None = field(
             default=None,
             metadata={
                 "name": "Pattern",
                 "type": "Attribute",
             },
         )
-        help_text: None | str = field(
+        help_text: str | None = field(
             default=None,
             metadata={
                 "name": "HelpText",

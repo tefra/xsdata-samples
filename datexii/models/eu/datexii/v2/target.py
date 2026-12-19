@@ -32,7 +32,7 @@ class Target:
             "max_length": 1024,
         }
     )
-    target_extension: None | ExtensionType = field(
+    target_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "targetExtension",

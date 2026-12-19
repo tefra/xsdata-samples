@@ -13,7 +13,7 @@ class OperatingAirlineType(CompanyNameType):
     This is an extension of CompanyNameType to include a FlightNumber.
     """
 
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",

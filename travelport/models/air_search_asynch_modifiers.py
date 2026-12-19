@@ -15,7 +15,7 @@ class AirSearchAsynchModifiers:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
     initial_asynch_result: (
-        None | AirSearchAsynchModifiers.InitialAsynchResult
+        AirSearchAsynchModifiers.InitialAsynchResult | None
     ) = field(
         default=None,
         metadata={
@@ -33,7 +33,7 @@ class AirSearchAsynchModifiers:
             Max wait time in seconds.
         """
 
-        max_wait: None | int = field(
+        max_wait: int | None = field(
             default=None,
             metadata={
                 "name": "MaxWait",

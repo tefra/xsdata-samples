@@ -13,13 +13,13 @@ class ReferralType:
         name = "referralType"
 
     value: str = field()
-    referrer: None | str = field(
+    referrer: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | LinkTypeEnum = field(
+    type_value: LinkTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",

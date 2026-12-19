@@ -19,21 +19,21 @@ class BookingTravelerReq(BookingBaseReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    add_traveler: None | AddTraveler = field(
+    add_traveler: AddTraveler | None = field(
         default=None,
         metadata={
             "name": "AddTraveler",
             "type": "Element",
         },
     )
-    update_traveler: None | UpdateTraveler = field(
+    update_traveler: UpdateTraveler | None = field(
         default=None,
         metadata={
             "name": "UpdateTraveler",
             "type": "Element",
         },
     )
-    delete_traveler: None | DeleteTraveler = field(
+    delete_traveler: DeleteTraveler | None = field(
         default=None,
         metadata={
             "name": "DeleteTraveler",

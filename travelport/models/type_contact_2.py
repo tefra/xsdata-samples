@@ -47,7 +47,7 @@ class TypeContact2(TypeKeyTaggedElement2):
             "type": "Attribute",
         }
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
@@ -56,7 +56,7 @@ class TypeContact2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
@@ -65,7 +65,7 @@ class TypeContact2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    other_name: None | str = field(
+    other_name: str | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -74,7 +74,7 @@ class TypeContact2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    nickname: None | str = field(
+    nickname: str | None = field(
         default=None,
         metadata={
             "name": "Nickname",
@@ -83,7 +83,7 @@ class TypeContact2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

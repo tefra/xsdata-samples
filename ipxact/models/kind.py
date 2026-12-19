@@ -20,7 +20,7 @@ class Kind:
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
     value: KindType = field()
-    custom: None | str = field(
+    custom: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

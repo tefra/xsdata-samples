@@ -50,7 +50,7 @@ class EcucReferenceValue:
     class Meta:
         name = "ECUC-REFERENCE-VALUE"
 
-    index: None | PositiveInteger = field(
+    index: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "INDEX",
@@ -58,7 +58,7 @@ class EcucReferenceValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    definition_ref: None | EcucReferenceValue.DefinitionRef = field(
+    definition_ref: EcucReferenceValue.DefinitionRef | None = field(
         default=None,
         metadata={
             "name": "DEFINITION-REF",
@@ -66,7 +66,7 @@ class EcucReferenceValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EcucReferenceValue.Annotations = field(
+    annotations: EcucReferenceValue.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -74,7 +74,7 @@ class EcucReferenceValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -82,7 +82,7 @@ class EcucReferenceValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value_ref: None | EcucReferenceValue.ValueRef = field(
+    value_ref: EcucReferenceValue.ValueRef | None = field(
         default=None,
         metadata={
             "name": "VALUE-REF",
@@ -90,14 +90,14 @@ class EcucReferenceValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

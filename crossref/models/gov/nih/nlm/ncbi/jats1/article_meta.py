@@ -85,21 +85,21 @@ class ArticleMeta:
             "type": "Element",
         },
     )
-    article_version: None | ArticleVersion = field(
+    article_version: ArticleVersion | None = field(
         default=None,
         metadata={
             "name": "article-version",
             "type": "Element",
         },
     )
-    article_version_alternatives: None | ArticleVersionAlternatives = field(
+    article_version_alternatives: ArticleVersionAlternatives | None = field(
         default=None,
         metadata={
             "name": "article-version-alternatives",
             "type": "Element",
         },
     )
-    article_categories: None | ArticleCategories = field(
+    article_categories: ArticleCategories | None = field(
         default=None,
         metadata={
             "name": "article-categories",
@@ -132,7 +132,7 @@ class ArticleMeta:
             "type": "Element",
         },
     )
-    author_notes: None | AuthorNotes = field(
+    author_notes: AuthorNotes | None = field(
         default=None,
         metadata={
             "name": "author-notes",
@@ -146,7 +146,7 @@ class ArticleMeta:
             "type": "Element",
         },
     )
-    pub_date_not_available: None | PubDateNotAvailable = field(
+    pub_date_not_available: PubDateNotAvailable | None = field(
         default=None,
         metadata={
             "name": "pub-date-not-available",
@@ -166,7 +166,7 @@ class ArticleMeta:
             "type": "Element",
         },
     )
-    volume_series: None | VolumeSeries = field(
+    volume_series: VolumeSeries | None = field(
         default=None,
         metadata={
             "name": "volume-series",
@@ -207,7 +207,7 @@ class ArticleMeta:
             "type": "Element",
         },
     )
-    issue_part: None | IssuePart = field(
+    issue_part: IssuePart | None = field(
         default=None,
         metadata={
             "name": "issue-part",
@@ -227,32 +227,32 @@ class ArticleMeta:
             "type": "Element",
         },
     )
-    supplement: None | Supplement = field(
+    supplement: Supplement | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    fpage: None | Fpage = field(
+    fpage: Fpage | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lpage: None | Lpage = field(
+    lpage: Lpage | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    page_range: None | PageRange = field(
+    page_range: PageRange | None = field(
         default=None,
         metadata={
             "name": "page-range",
             "type": "Element",
         },
     )
-    elocation_id: None | ElocationId = field(
+    elocation_id: ElocationId | None = field(
         default=None,
         metadata={
             "name": "elocation-id",
@@ -291,20 +291,20 @@ class ArticleMeta:
             "type": "Element",
         },
     )
-    history: None | History = field(
+    history: History | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    pub_history: None | PubHistory = field(
+    pub_history: PubHistory | None = field(
         default=None,
         metadata={
             "name": "pub-history",
             "type": "Element",
         },
     )
-    permissions: None | Permissions = field(
+    permissions: Permissions | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -371,26 +371,26 @@ class ArticleMeta:
             "type": "Element",
         },
     )
-    counts: None | Counts = field(
+    counts: Counts | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    custom_meta_group: None | CustomMetaGroup = field(
+    custom_meta_group: CustomMetaGroup | None = field(
         default=None,
         metadata={
             "name": "custom-meta-group",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

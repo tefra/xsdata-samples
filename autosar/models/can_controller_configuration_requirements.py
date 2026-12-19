@@ -64,7 +64,7 @@ class CanControllerConfigurationRequirements:
     class Meta:
         name = "CAN-CONTROLLER-CONFIGURATION-REQUIREMENTS"
 
-    can_controller_fd_attributes: None | CanControllerFdConfiguration = field(
+    can_controller_fd_attributes: CanControllerFdConfiguration | None = field(
         default=None,
         metadata={
             "name": "CAN-CONTROLLER-FD-ATTRIBUTES",
@@ -73,7 +73,7 @@ class CanControllerConfigurationRequirements:
         },
     )
     can_controller_fd_requirements: (
-        None | CanControllerFdConfigurationRequirements
+        CanControllerFdConfigurationRequirements | None
     ) = field(
         default=None,
         metadata={
@@ -82,7 +82,7 @@ class CanControllerConfigurationRequirements:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_number_of_time_quanta_per_bit: None | Integer = field(
+    max_number_of_time_quanta_per_bit: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-NUMBER-OF-TIME-QUANTA-PER-BIT",
@@ -90,7 +90,7 @@ class CanControllerConfigurationRequirements:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_sample_point: None | Float = field(
+    max_sample_point: Float | None = field(
         default=None,
         metadata={
             "name": "MAX-SAMPLE-POINT",
@@ -98,7 +98,7 @@ class CanControllerConfigurationRequirements:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_sync_jump_width: None | Float = field(
+    max_sync_jump_width: Float | None = field(
         default=None,
         metadata={
             "name": "MAX-SYNC-JUMP-WIDTH",
@@ -106,7 +106,7 @@ class CanControllerConfigurationRequirements:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_number_of_time_quanta_per_bit: None | Integer = field(
+    min_number_of_time_quanta_per_bit: Integer | None = field(
         default=None,
         metadata={
             "name": "MIN-NUMBER-OF-TIME-QUANTA-PER-BIT",
@@ -114,7 +114,7 @@ class CanControllerConfigurationRequirements:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_sample_point: None | Float = field(
+    min_sample_point: Float | None = field(
         default=None,
         metadata={
             "name": "MIN-SAMPLE-POINT",
@@ -122,7 +122,7 @@ class CanControllerConfigurationRequirements:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_sync_jump_width: None | Float = field(
+    min_sync_jump_width: Float | None = field(
         default=None,
         metadata={
             "name": "MIN-SYNC-JUMP-WIDTH",
@@ -130,14 +130,14 @@ class CanControllerConfigurationRequirements:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

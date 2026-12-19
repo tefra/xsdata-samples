@@ -26,7 +26,7 @@ class PredefinedLocation(PredefinedLocationContainer):
     :ivar version:
     """
 
-    predefined_location_name: None | MultilingualString = field(
+    predefined_location_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "predefinedLocationName",
@@ -40,7 +40,7 @@ class PredefinedLocation(PredefinedLocationContainer):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    predefined_location_extension: None | ExtensionType = field(
+    predefined_location_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "predefinedLocationExtension",

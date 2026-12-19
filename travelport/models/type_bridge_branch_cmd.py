@@ -21,7 +21,7 @@ class TypeBridgeBranchCmd:
     class Meta:
         name = "typeBridgeBranchCmd"
 
-    branch_id: None | int = field(
+    branch_id: int | None = field(
         default=None,
         metadata={
             "name": "BranchID",
@@ -29,7 +29,7 @@ class TypeBridgeBranchCmd:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    branch_code: None | str = field(
+    branch_code: str | None = field(
         default=None,
         metadata={
             "name": "BranchCode",

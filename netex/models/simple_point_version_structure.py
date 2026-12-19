@@ -14,7 +14,7 @@ class SimplePointVersionStructure(EntityInVersionStructure):
     class Meta:
         name = "SimplePoint_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -22,7 +22,7 @@ class SimplePointVersionStructure(EntityInVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    location: None | LocationStructure2 = field(
+    location: LocationStructure2 | None = field(
         default=None,
         metadata={
             "name": "Location",

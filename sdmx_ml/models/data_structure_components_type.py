@@ -38,7 +38,7 @@ class DataStructureComponentsType(DataStructureComponentsBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    attribute_list: None | AttributeList = field(
+    attribute_list: AttributeList | None = field(
         default=None,
         metadata={
             "name": "AttributeList",
@@ -46,7 +46,7 @@ class DataStructureComponentsType(DataStructureComponentsBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    measure_list: None | MeasureList = field(
+    measure_list: MeasureList | None = field(
         default=None,
         metadata={
             "name": "MeasureList",

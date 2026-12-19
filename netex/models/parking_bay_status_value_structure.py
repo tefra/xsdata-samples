@@ -13,7 +13,7 @@ class ParkingBayStatusValueStructure(TypeOfValueVersionStructure):
     class Meta:
         name = "ParkingBayStatus_ValueStructure"
 
-    status: None | ParkingBayStatusEnumeration = field(
+    status: ParkingBayStatusEnumeration | None = field(
         default=None,
         metadata={
             "name": "Status",

@@ -23,7 +23,7 @@ class TerminalServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        terminal_rsp: None | TerminalRsp = field(
+        terminal_rsp: TerminalRsp | None = field(
             default=None,
             metadata={
                 "name": "TerminalRsp",
@@ -31,7 +31,7 @@ class TerminalServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/terminal_v33_0",
             },
         )
-        fault: None | TerminalServicePortTypeServiceOutput.Body.Fault = field(
+        fault: TerminalServicePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class TerminalServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class TerminalServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | TerminalServicePortTypeServiceOutput.Body.Fault.Detail
+                TerminalServicePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class TerminalServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo4 = field(
+                error_info: ErrorInfo4 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

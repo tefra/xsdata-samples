@@ -42,8 +42,8 @@ class J1939ControllerApplicationToJ1939NmNodeMapping:
         name = "J-1939-CONTROLLER-APPLICATION-TO-J-1939-NM-NODE-MAPPING"
 
     j_1939_controller_application_ref: (
-        None
-        | J1939ControllerApplicationToJ1939NmNodeMapping.J1939ControllerApplicationRef
+        J1939ControllerApplicationToJ1939NmNodeMapping.J1939ControllerApplicationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -53,7 +53,7 @@ class J1939ControllerApplicationToJ1939NmNodeMapping:
         },
     )
     j_1939_nm_node_ref: (
-        None | J1939ControllerApplicationToJ1939NmNodeMapping.J1939NmNodeRef
+        J1939ControllerApplicationToJ1939NmNodeMapping.J1939NmNodeRef | None
     ) = field(
         default=None,
         metadata={
@@ -62,14 +62,14 @@ class J1939ControllerApplicationToJ1939NmNodeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

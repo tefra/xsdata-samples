@@ -44,7 +44,7 @@ class IncludedDataTypeSet:
     class Meta:
         name = "INCLUDED-DATA-TYPE-SET"
 
-    data_type_refs: None | IncludedDataTypeSet.DataTypeRefs = field(
+    data_type_refs: IncludedDataTypeSet.DataTypeRefs | None = field(
         default=None,
         metadata={
             "name": "DATA-TYPE-REFS",
@@ -52,7 +52,7 @@ class IncludedDataTypeSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    literal_prefix: None | Identifier = field(
+    literal_prefix: Identifier | None = field(
         default=None,
         metadata={
             "name": "LITERAL-PREFIX",
@@ -60,14 +60,14 @@ class IncludedDataTypeSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

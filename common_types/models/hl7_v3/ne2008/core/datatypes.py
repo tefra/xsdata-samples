@@ -81,13 +81,13 @@ class GlistPq(AnyType):
             "namespace": "urn:hl7-org:v3",
         }
     )
-    period: None | int = field(
+    period: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    denominator: None | int = field(
+    denominator: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -132,13 +132,13 @@ class GlistTs(AnyType):
             "namespace": "urn:hl7-org:v3",
         }
     )
-    period: None | int = field(
+    period: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    denominator: None | int = field(
+    denominator: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -158,7 +158,7 @@ class HxitCe(Ce):
     class Meta:
         name = "HXIT_CE"
 
-    valid_time: None | IvlTs = field(
+    valid_time: IvlTs | None = field(
         default=None,
         metadata={
             "name": "validTime",
@@ -180,7 +180,7 @@ class HxitPq(Pq):
     class Meta:
         name = "HXIT_PQ"
 
-    valid_time: None | IvlTs = field(
+    valid_time: IvlTs | None = field(
         default=None,
         metadata={
             "name": "validTime",
@@ -301,14 +301,14 @@ class PivlTs(SxcmTs):
     class Meta:
         name = "PIVL_TS"
 
-    phase: None | IvlTs = field(
+    phase: IvlTs | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    period: None | Pq = field(
+    period: Pq | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -316,7 +316,7 @@ class PivlTs(SxcmTs):
         },
     )
     alignment: (
-        None | CalendarCycleOneLetter | str | CalendarCycleTwoLetterValue
+        CalendarCycleOneLetter | str | CalendarCycleTwoLetterValue | None
     ) = field(
         default=None,
         metadata={
@@ -354,7 +354,7 @@ class PpdPq(Pq):
     class Meta:
         name = "PPD_PQ"
 
-    standard_deviation: None | Pq = field(
+    standard_deviation: Pq | None = field(
         default=None,
         metadata={
             "name": "standardDeviation",
@@ -362,7 +362,7 @@ class PpdPq(Pq):
             "namespace": "urn:hl7-org:v3",
         },
     )
-    distribution_type: None | ProbabilityDistributionType = field(
+    distribution_type: ProbabilityDistributionType | None = field(
         default=None,
         metadata={
             "name": "distributionType",
@@ -391,7 +391,7 @@ class PpdTs(Ts):
     class Meta:
         name = "PPD_TS"
 
-    standard_deviation: None | Pq = field(
+    standard_deviation: Pq | None = field(
         default=None,
         metadata={
             "name": "standardDeviation",
@@ -399,7 +399,7 @@ class PpdTs(Ts):
             "namespace": "urn:hl7-org:v3",
         },
     )
-    distribution_type: None | ProbabilityDistributionType = field(
+    distribution_type: ProbabilityDistributionType | None = field(
         default=None,
         metadata={
             "name": "distributionType",
@@ -666,7 +666,7 @@ class UvpTs(Ts):
     class Meta:
         name = "UVP_TS"
 
-    probability: None | float = field(
+    probability: float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -695,28 +695,28 @@ class IvlInt(SxcmInt):
     class Meta:
         name = "IVL_INT"
 
-    low: None | IvxbInt = field(
+    low: IvxbInt | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    width: None | Int = field(
+    width: Int | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    high: None | IvxbInt = field(
+    high: IvxbInt | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    center: None | Int = field(
+    center: Int | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -744,28 +744,28 @@ class IvlMo(SxcmMo):
     class Meta:
         name = "IVL_MO"
 
-    low: None | IvxbMo = field(
+    low: IvxbMo | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    width: None | Mo = field(
+    width: Mo | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    high: None | IvxbMo = field(
+    high: IvxbMo | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    center: None | Mo = field(
+    center: Mo | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -793,28 +793,28 @@ class IvlPq(SxcmPq):
     class Meta:
         name = "IVL_PQ"
 
-    low: None | IvxbPq = field(
+    low: IvxbPq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    width: None | Pq = field(
+    width: Pq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    high: None | IvxbPq = field(
+    high: IvxbPq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    center: None | Pq = field(
+    center: Pq | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -842,28 +842,28 @@ class IvlReal(SxcmReal):
     class Meta:
         name = "IVL_REAL"
 
-    low: None | IvxbReal = field(
+    low: IvxbReal | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    width: None | Real = field(
+    width: Real | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    high: None | IvxbReal = field(
+    high: IvxbReal | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    center: None | Real = field(
+    center: Real | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -997,14 +997,14 @@ class EivlTs(SxcmTs):
     class Meta:
         name = "EIVL_TS"
 
-    event: None | EivlEvent = field(
+    event: EivlEvent | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    offset: None | IvlPq = field(
+    offset: IvlPq | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1032,28 +1032,28 @@ class IvlPpdPq(SxcmPpdPq):
     class Meta:
         name = "IVL_PPD_PQ"
 
-    low: None | IvxbPpdPq = field(
+    low: IvxbPpdPq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    width: None | PpdPq = field(
+    width: PpdPq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    high: None | IvxbPpdPq = field(
+    high: IvxbPpdPq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    center: None | PpdPq = field(
+    center: PpdPq | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1081,28 +1081,28 @@ class IvlPpdTs(SxcmPpdTs):
     class Meta:
         name = "IVL_PPD_TS"
 
-    low: None | IvxbPpdTs = field(
+    low: IvxbPpdTs | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    width: None | PpdPq = field(
+    width: PpdPq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    high: None | IvxbPpdTs = field(
+    high: IvxbPpdTs | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    center: None | PpdTs = field(
+    center: PpdTs | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1136,14 +1136,14 @@ class EivlPpdTs(SxcmPpdTs):
     class Meta:
         name = "EIVL_PPD_TS"
 
-    event: None | EivlEvent = field(
+    event: EivlEvent | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    offset: None | IvlPpdPq = field(
+    offset: IvlPpdPq | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1183,14 +1183,14 @@ class PivlPpdTs(SxcmPpdTs):
     class Meta:
         name = "PIVL_PPD_TS"
 
-    phase: None | IvlPpdTs = field(
+    phase: IvlPpdTs | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    period: None | PpdPq = field(
+    period: PpdPq | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1198,7 +1198,7 @@ class PivlPpdTs(SxcmPpdTs):
         },
     )
     alignment: (
-        None | CalendarCycleOneLetter | str | CalendarCycleTwoLetterValue
+        CalendarCycleOneLetter | str | CalendarCycleTwoLetterValue | None
     ) = field(
         default=None,
         metadata={

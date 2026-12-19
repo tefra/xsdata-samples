@@ -47,7 +47,7 @@ class DiagnosticEnvConditionFormula:
     class Meta:
         name = "DIAGNOSTIC-ENV-CONDITION-FORMULA"
 
-    nrc_value: None | PositiveInteger = field(
+    nrc_value: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NRC-VALUE",
@@ -55,7 +55,7 @@ class DiagnosticEnvConditionFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    op: None | DiagnosticLogicalOperatorEnum = field(
+    op: DiagnosticLogicalOperatorEnum | None = field(
         default=None,
         metadata={
             "name": "OP",
@@ -63,7 +63,7 @@ class DiagnosticEnvConditionFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    parts: None | DiagnosticEnvConditionFormula.Parts = field(
+    parts: DiagnosticEnvConditionFormula.Parts | None = field(
         default=None,
         metadata={
             "name": "PARTS",
@@ -71,14 +71,14 @@ class DiagnosticEnvConditionFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

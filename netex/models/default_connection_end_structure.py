@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DefaultConnectionEndStructure:
-    transport_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -20,7 +20,7 @@ class DefaultConnectionEndStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operator_view: None | OperatorView = field(
+    operator_view: OperatorView | None = field(
         default=None,
         metadata={
             "name": "OperatorView",

@@ -28,7 +28,7 @@ class Characteristic6:
         name = "Characteristic"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    seat_type: None | str = field(
+    seat_type: str | None = field(
         default=None,
         metadata={
             "name": "SeatType",
@@ -37,7 +37,7 @@ class Characteristic6:
             "max_length": 255,
         },
     )
-    seat_description: None | str = field(
+    seat_description: str | None = field(
         default=None,
         metadata={
             "name": "SeatDescription",
@@ -46,7 +46,7 @@ class Characteristic6:
             "max_length": 255,
         },
     )
-    seat_value: None | str = field(
+    seat_value: str | None = field(
         default=None,
         metadata={
             "name": "SeatValue",
@@ -55,7 +55,7 @@ class Characteristic6:
             "max_length": 255,
         },
     )
-    seat_value_description: None | str = field(
+    seat_value_description: str | None = field(
         default=None,
         metadata={
             "name": "SeatValueDescription",

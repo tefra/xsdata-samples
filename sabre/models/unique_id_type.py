@@ -37,7 +37,7 @@ class UniqueIdType:
     class Meta:
         name = "UniqueID_Type"
 
-    company_name: None | CompanyNameType = field(
+    company_name: CompanyNameType | None = field(
         default=None,
         metadata={
             "name": "CompanyName",
@@ -45,7 +45,7 @@ class UniqueIdType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "URL",
@@ -58,7 +58,7 @@ class UniqueIdType:
             "type": "Attribute",
         }
     )
-    instance: None | str = field(
+    instance: str | None = field(
         default=None,
         metadata={
             "name": "Instance",
@@ -75,7 +75,7 @@ class UniqueIdType:
             "max_length": 32,
         }
     )
-    id_context: None | str = field(
+    id_context: str | None = field(
         default=None,
         metadata={
             "name": "ID_Context",

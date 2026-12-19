@@ -36,53 +36,53 @@ class InlineGraphic:
             "type": "Element",
         },
     )
-    baseline_shift: None | str = field(
+    baseline_shift: str | None = field(
         default=None,
         metadata={
             "name": "baseline-shift",
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    hreflang: None | str = field(
+    hreflang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mime_subtype: None | str = field(
+    mime_subtype: str | None = field(
         default=None,
         metadata={
             "name": "mime-subtype",
             "type": "Attribute",
         },
     )
-    mimetype: None | str = field(
+    mimetype: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    actuate: None | ActuateType = field(
+    actuate: ActuateType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -95,7 +95,7 @@ class InlineGraphic:
             "namespace": "http://www.w3.org/1999/xlink",
         }
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -103,14 +103,14 @@ class InlineGraphic:
             "min_length": 1,
         },
     )
-    show: None | ShowType = field(
+    show: ShowType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -126,14 +126,14 @@ class InlineGraphic:
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

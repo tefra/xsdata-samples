@@ -39,7 +39,7 @@ class PaymentAddress1:
             "max_occurs": 3,
         },
     )
-    postal: None | str = field(
+    postal: str | None = field(
         default=None,
         metadata={
             "name": "Postal",
@@ -47,7 +47,7 @@ class PaymentAddress1:
             "max_length": 12,
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -55,7 +55,7 @@ class PaymentAddress1:
             "length": 2,
         },
     )
-    state: None | str = field(
+    state: str | None = field(
         default=None,
         metadata={
             "name": "State",
@@ -63,7 +63,7 @@ class PaymentAddress1:
             "max_length": 6,
         },
     )
-    other_state_province: None | str = field(
+    other_state_province: str | None = field(
         default=None,
         metadata={
             "name": "OtherStateProvince",
@@ -72,7 +72,7 @@ class PaymentAddress1:
             "max_length": 128,
         },
     )
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",

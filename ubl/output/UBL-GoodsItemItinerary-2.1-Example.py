@@ -155,7 +155,7 @@ obj = GoodsItemItinerary(
             package=[
                 Package(
                     quantity=Quantity(
-                        value=Decimal('10')
+                        value=Decimal(10)
                     ),
                     packaging_type_code=PackagingTypeCode(
                         value='PX'
@@ -195,7 +195,7 @@ obj = GoodsItemItinerary(
             package=[
                 Package(
                     quantity=Quantity(
-                        value=Decimal('10')
+                        value=Decimal(10)
                     ),
                     packaging_type_code=PackagingTypeCode(
                         value='PX'
@@ -222,7 +222,7 @@ obj = GoodsItemItinerary(
     transportation_segment=[
         TransportationSegment(
             sequence_numeric=SequenceNumeric(
-                value=Decimal('1')
+                value=Decimal(1)
             ),
             transport_execution_plan_reference_id=TransportExecutionPlanReferenceId(
                 value='TEP_2'
@@ -299,7 +299,7 @@ obj = GoodsItemItinerary(
                                             value='CON_1'
                                         ),
                                         quantity=Quantity(
-                                            value=Decimal('10')
+                                            value=Decimal(10)
                                         )
                                     ),
                                 ]
@@ -334,7 +334,7 @@ obj = GoodsItemItinerary(
                                             value='CON_2'
                                         ),
                                         quantity=Quantity(
-                                            value=Decimal('10')
+                                            value=Decimal(10)
                                         )
                                     ),
                                 ]
@@ -438,7 +438,7 @@ obj = GoodsItemItinerary(
         ),
         TransportationSegment(
             sequence_numeric=SequenceNumeric(
-                value=Decimal('2')
+                value=Decimal(2)
             ),
             transport_execution_plan_reference_id=TransportExecutionPlanReferenceId(
                 value='TEP_1'
@@ -515,7 +515,7 @@ obj = GoodsItemItinerary(
                                             value='CON_1'
                                         ),
                                         quantity=Quantity(
-                                            value=Decimal('10')
+                                            value=Decimal(10)
                                         )
                                     ),
                                 ]
@@ -550,7 +550,7 @@ obj = GoodsItemItinerary(
                                             value='CON_2'
                                         ),
                                         quantity=Quantity(
-                                            value=Decimal('10')
+                                            value=Decimal(10)
                                         )
                                     ),
                                 ]
@@ -646,7 +646,7 @@ obj = GoodsItemItinerary(
         ),
         TransportationSegment(
             sequence_numeric=SequenceNumeric(
-                value=Decimal('3')
+                value=Decimal(3)
             ),
             transport_execution_plan_reference_id=TransportExecutionPlanReferenceId(
                 value='TEP_3'
@@ -723,7 +723,7 @@ obj = GoodsItemItinerary(
                                             value='CON_1'
                                         ),
                                         quantity=Quantity(
-                                            value=Decimal('10')
+                                            value=Decimal(10)
                                         )
                                     ),
                                 ]
@@ -767,7 +767,7 @@ obj = GoodsItemItinerary(
                                             value='CON_2'
                                         ),
                                         quantity=Quantity(
-                                            value=Decimal('10')
+                                            value=Decimal(10)
                                         )
                                     ),
                                 ]

@@ -11,7 +11,7 @@ class LanguageType:
         name = "languageType"
 
     value: str = field()
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

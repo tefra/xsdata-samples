@@ -72,7 +72,7 @@ class AirItineraryPricingInfoType:
         purchase_by_date:
     """
 
-    itin_total_fare: None | ItinTotalFareType = field(
+    itin_total_fare: ItinTotalFareType | None = field(
         default=None,
         metadata={
             "name": "ItinTotalFare",
@@ -81,7 +81,7 @@ class AirItineraryPricingInfoType:
         },
     )
     ptc_fare_breakdowns: (
-        None | AirItineraryPricingInfoType.PtcFareBreakdowns
+        AirItineraryPricingInfoType.PtcFareBreakdowns | None
     ) = field(
         default=None,
         metadata={
@@ -90,7 +90,7 @@ class AirItineraryPricingInfoType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    fare_infos: None | AirItineraryPricingInfoType.FareInfos = field(
+    fare_infos: AirItineraryPricingInfoType.FareInfos | None = field(
         default=None,
         metadata={
             "name": "FareInfos",
@@ -98,7 +98,7 @@ class AirItineraryPricingInfoType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    tpa_extensions: None | AirItineraryPricingInfoType.TpaExtensions = field(
+    tpa_extensions: AirItineraryPricingInfoType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -106,7 +106,7 @@ class AirItineraryPricingInfoType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    pricing_source: None | str = field(
+    pricing_source: str | None = field(
         default=None,
         metadata={
             "name": "PricingSource",
@@ -114,7 +114,7 @@ class AirItineraryPricingInfoType:
             "pattern": r"[0-9A-Z_]{1,13}",
         },
     )
-    pricing_sub_source: None | str = field(
+    pricing_sub_source: str | None = field(
         default=None,
         metadata={
             "name": "PricingSubSource",
@@ -123,28 +123,28 @@ class AirItineraryPricingInfoType:
             "pattern": r"[A-Z_]{1,}",
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
             "type": "Attribute",
         },
     )
-    brand_id: None | str = field(
+    brand_id: str | None = field(
         default=None,
         metadata={
             "name": "BrandID",
             "type": "Attribute",
         },
     )
-    fare_returned: None | bool = field(
+    fare_returned: bool | None = field(
         default=None,
         metadata={
             "name": "FareReturned",
             "type": "Attribute",
         },
     )
-    fare_status: None | str = field(
+    fare_status: str | None = field(
         default=None,
         metadata={
             "name": "FareStatus",
@@ -158,28 +158,28 @@ class AirItineraryPricingInfoType:
             "type": "Attribute",
         },
     )
-    cache_partition: None | str = field(
+    cache_partition: str | None = field(
         default=None,
         metadata={
             "name": "CachePartition",
             "type": "Attribute",
         },
     )
-    cache_partition_priority: None | int = field(
+    cache_partition_priority: int | None = field(
         default=None,
         metadata={
             "name": "CachePartitionPriority",
             "type": "Attribute",
         },
     )
-    cache_version: None | str = field(
+    cache_version: str | None = field(
         default=None,
         metadata={
             "name": "CacheVersion",
             "type": "Attribute",
         },
     )
-    time_to_live: None | int = field(
+    time_to_live: int | None = field(
         default=None,
         metadata={
             "name": "TimeToLive",
@@ -193,14 +193,14 @@ class AirItineraryPricingInfoType:
             "type": "Attribute",
         },
     )
-    last_ticket_date: None | str | XmlTime = field(
+    last_ticket_date: str | XmlTime | None = field(
         default=None,
         metadata={
             "name": "LastTicketDate",
             "type": "Attribute",
         },
     )
-    private_fare_type: None | str = field(
+    private_fare_type: str | None = field(
         default=None,
         metadata={
             "name": "PrivateFareType",
@@ -209,7 +209,7 @@ class AirItineraryPricingInfoType:
         },
     )
     spanish_family_discount_indicator: (
-        None | AirItineraryPricingInfoTypeSpanishFamilyDiscountIndicator
+        AirItineraryPricingInfoTypeSpanishFamilyDiscountIndicator | None
     ) = field(
         default=None,
         metadata={
@@ -217,21 +217,21 @@ class AirItineraryPricingInfoType:
             "type": "Attribute",
         },
     )
-    flexible_fare_id: None | int = field(
+    flexible_fare_id: int | None = field(
         default=None,
         metadata={
             "name": "FlexibleFareID",
             "type": "Attribute",
         },
     )
-    previous_exchange_date: None | XmlDate = field(
+    previous_exchange_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "PreviousExchangeDate",
             "type": "Attribute",
         },
     )
-    reissue_exchange: None | AirItineraryPricingInfoTypeReissueExchange = (
+    reissue_exchange: AirItineraryPricingInfoTypeReissueExchange | None = (
         field(
             default=None,
             metadata={
@@ -240,14 +240,14 @@ class AirItineraryPricingInfoType:
             },
         )
     )
-    advanced_purchase_date: None | XmlDate = field(
+    advanced_purchase_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "AdvancedPurchaseDate",
             "type": "Attribute",
         },
     )
-    purchase_by_date: None | XmlDate = field(
+    purchase_by_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "PurchaseByDate",
@@ -306,7 +306,7 @@ class AirItineraryPricingInfoType:
                     fare.
             """
 
-            departure_date: None | str = field(
+            departure_date: str | None = field(
                 default=None,
                 metadata={
                     "name": "DepartureDate",
@@ -323,7 +323,7 @@ class AirItineraryPricingInfoType:
                     "max_length": 8,
                 }
             )
-            rule_info: None | RuleInfoType = field(
+            rule_info: RuleInfoType | None = field(
                 default=None,
                 metadata={
                     "name": "RuleInfo",
@@ -339,7 +339,7 @@ class AirItineraryPricingInfoType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            departure_airport: None | ResponseLocationType = field(
+            departure_airport: ResponseLocationType | None = field(
                 default=None,
                 metadata={
                     "name": "DepartureAirport",
@@ -347,7 +347,7 @@ class AirItineraryPricingInfoType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            arrival_airport: None | ResponseLocationType = field(
+            arrival_airport: ResponseLocationType | None = field(
                 default=None,
                 metadata={
                     "name": "ArrivalAirport",
@@ -356,8 +356,8 @@ class AirItineraryPricingInfoType:
                 },
             )
             tpa_extensions: (
-                None
-                | AirItineraryPricingInfoType.FareInfos.FareInfo.TpaExtensions
+                AirItineraryPricingInfoType.FareInfos.FareInfo.TpaExtensions
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -373,7 +373,7 @@ class AirItineraryPricingInfoType:
                     "type": "Attribute",
                 },
             )
-            negotiated_fare_code: None | str = field(
+            negotiated_fare_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "NegotiatedFareCode",
@@ -384,8 +384,8 @@ class AirItineraryPricingInfoType:
             @dataclass(kw_only=True)
             class TpaExtensions:
                 seats_remaining: (
-                    None
-                    | AirItineraryPricingInfoType.FareInfos.FareInfo.TpaExtensions.SeatsRemaining
+                    AirItineraryPricingInfoType.FareInfos.FareInfo.TpaExtensions.SeatsRemaining
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -395,8 +395,8 @@ class AirItineraryPricingInfoType:
                     },
                 )
                 cabin: (
-                    None
-                    | AirItineraryPricingInfoType.FareInfos.FareInfo.TpaExtensions.Cabin
+                    AirItineraryPricingInfoType.FareInfos.FareInfo.TpaExtensions.Cabin
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -416,8 +416,8 @@ class AirItineraryPricingInfoType:
                     },
                 )
                 meal: (
-                    None
-                    | AirItineraryPricingInfoType.FareInfos.FareInfo.TpaExtensions.Meal
+                    AirItineraryPricingInfoType.FareInfos.FareInfo.TpaExtensions.Meal
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -439,14 +439,14 @@ class AirItineraryPricingInfoType:
 
                 @dataclass(kw_only=True)
                 class SeatsRemaining:
-                    number: None | int = field(
+                    number: int | None = field(
                         default=None,
                         metadata={
                             "name": "Number",
                             "type": "Attribute",
                         },
                     )
-                    below_min: None | bool = field(
+                    below_min: bool | None = field(
                         default=None,
                         metadata={
                             "name": "BelowMin",
@@ -466,21 +466,21 @@ class AirItineraryPricingInfoType:
 
                 @dataclass(kw_only=True)
                 class FareNote:
-                    fare_type_name: None | str = field(
+                    fare_type_name: str | None = field(
                         default=None,
                         metadata={
                             "name": "FareTypeName",
                             "type": "Attribute",
                         },
                     )
-                    priority_level: None | int = field(
+                    priority_level: int | None = field(
                         default=None,
                         metadata={
                             "name": "PriorityLevel",
                             "type": "Attribute",
                         },
                     )
-                    content_id: None | str = field(
+                    content_id: str | None = field(
                         default=None,
                         metadata={
                             "name": "ContentID",
@@ -490,7 +490,7 @@ class AirItineraryPricingInfoType:
 
                 @dataclass(kw_only=True)
                 class Meal:
-                    code: None | str = field(
+                    code: str | None = field(
                         default=None,
                         metadata={
                             "name": "Code",
@@ -500,14 +500,14 @@ class AirItineraryPricingInfoType:
 
                 @dataclass(kw_only=True)
                 class Rule:
-                    type_value: None | str = field(
+                    type_value: str | None = field(
                         default=None,
                         metadata={
                             "name": "Type",
                             "type": "Attribute",
                         },
                     )
-                    id: None | int = field(
+                    id: int | None = field(
                         default=None,
                         metadata={
                             "name": "ID",
@@ -535,7 +535,7 @@ class AirItineraryPricingInfoType:
         """
 
         divide_in_party: (
-            None | AirItineraryPricingInfoType.TpaExtensions.DivideInParty
+            AirItineraryPricingInfoType.TpaExtensions.DivideInParty | None
         ) = field(
             default=None,
             metadata={
@@ -545,7 +545,7 @@ class AirItineraryPricingInfoType:
             },
         )
         promo_offer: (
-            None | AirItineraryPricingInfoType.TpaExtensions.PromoOffer
+            AirItineraryPricingInfoType.TpaExtensions.PromoOffer | None
         ) = field(
             default=None,
             metadata={
@@ -565,7 +565,7 @@ class AirItineraryPricingInfoType:
             )
         )
         promo_redemption: (
-            None | AirItineraryPricingInfoType.TpaExtensions.PromoRedemption
+            AirItineraryPricingInfoType.TpaExtensions.PromoRedemption | None
         ) = field(
             default=None,
             metadata={
@@ -583,8 +583,8 @@ class AirItineraryPricingInfoType:
             },
         )
         multiple_traveler_groups: (
-            None
-            | AirItineraryPricingInfoType.TpaExtensions.MultipleTravelerGroups
+            AirItineraryPricingInfoType.TpaExtensions.MultipleTravelerGroups
+            | None
         ) = field(
             default=None,
             metadata={
@@ -594,7 +594,7 @@ class AirItineraryPricingInfoType:
             },
         )
         ancillary_fee_groups: (
-            None | AirItineraryPricingInfoType.TpaExtensions.AncillaryFeeGroups
+            AirItineraryPricingInfoType.TpaExtensions.AncillaryFeeGroups | None
         ) = field(
             default=None,
             metadata={
@@ -603,7 +603,7 @@ class AirItineraryPricingInfoType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        legs: None | AirItineraryPricingInfoType.TpaExtensions.Legs = field(
+        legs: AirItineraryPricingInfoType.TpaExtensions.Legs | None = field(
             default=None,
             metadata={
                 "name": "Legs",
@@ -611,7 +611,7 @@ class AirItineraryPricingInfoType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        unflown_price: None | UnflownPriceType = field(
+        unflown_price: UnflownPriceType | None = field(
             default=None,
             metadata={
                 "name": "UnflownPrice",
@@ -630,7 +630,7 @@ class AirItineraryPricingInfoType:
 
         @dataclass(kw_only=True)
         class DivideInParty:
-            indicator: None | bool = field(
+            indicator: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Indicator",
@@ -650,21 +650,21 @@ class AirItineraryPricingInfoType:
                     website.
             """
 
-            promo_id: None | str = field(
+            promo_id: str | None = field(
                 default=None,
                 metadata={
                     "name": "PromoID",
                     "type": "Attribute",
                 },
             )
-            corp_id: None | str = field(
+            corp_id: str | None = field(
                 default=None,
                 metadata={
                     "name": "CorpID",
                     "type": "Attribute",
                 },
             )
-            content_id: None | str = field(
+            content_id: str | None = field(
                 default=None,
                 metadata={
                     "name": "ContentID",
@@ -685,21 +685,21 @@ class AirItineraryPricingInfoType:
                     "112"
             """
 
-            fare_type_name: None | str = field(
+            fare_type_name: str | None = field(
                 default=None,
                 metadata={
                     "name": "FareTypeName",
                     "type": "Attribute",
                 },
             )
-            priority_level: None | int = field(
+            priority_level: int | None = field(
                 default=None,
                 metadata={
                     "name": "PriorityLevel",
                     "type": "Attribute",
                 },
             )
-            content_id: None | str = field(
+            content_id: str | None = field(
                 default=None,
                 metadata={
                     "name": "ContentID",
@@ -709,21 +709,21 @@ class AirItineraryPricingInfoType:
 
         @dataclass(kw_only=True)
         class PromoRedemption:
-            promo_id: None | str = field(
+            promo_id: str | None = field(
                 default=None,
                 metadata={
                     "name": "PromoID",
                     "type": "Attribute",
                 },
             )
-            eligible: None | bool = field(
+            eligible: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Eligible",
                     "type": "Attribute",
                 },
             )
-            content_id: None | str = field(
+            content_id: str | None = field(
                 default=None,
                 metadata={
                     "name": "ContentID",
@@ -740,14 +740,14 @@ class AirItineraryPricingInfoType:
                 id: Rule ID
             """
 
-            type_value: None | str = field(
+            type_value: str | None = field(
                 default=None,
                 metadata={
                     "name": "Type",
                     "type": "Attribute",
                 },
             )
-            id: None | int = field(
+            id: int | None = field(
                 default=None,
                 metadata={
                     "name": "ID",
@@ -757,14 +757,14 @@ class AirItineraryPricingInfoType:
 
         @dataclass(kw_only=True)
         class MultipleTravelerGroups:
-            group_number: None | int = field(
+            group_number: int | None = field(
                 default=None,
                 metadata={
                     "name": "GroupNumber",
                     "type": "Attribute",
                 },
             )
-            primary_group: None | bool = field(
+            primary_group: bool | None = field(
                 default=None,
                 metadata={
                     "name": "PrimaryGroup",
@@ -790,7 +790,7 @@ class AirItineraryPricingInfoType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            message: None | object = field(
+            message: object | None = field(
                 default=None,
                 metadata={
                     "name": "Message",
@@ -828,7 +828,7 @@ class AirItineraryPricingInfoType:
                         "type": "Attribute",
                     }
                 )
-                message: None | object = field(
+                message: object | None = field(
                     default=None,
                     metadata={
                         "name": "Message",
@@ -879,56 +879,56 @@ class AirItineraryPricingInfoType:
                         "namespace": "http://www.opentravel.org/OTA/2003/05",
                     },
                 )
-                number: None | object = field(
+                number: object | None = field(
                     default=None,
                     metadata={
                         "name": "Number",
                         "type": "Attribute",
                     },
                 )
-                brand_id: None | str = field(
+                brand_id: str | None = field(
                     default=None,
                     metadata={
                         "name": "BrandID",
                         "type": "Attribute",
                     },
                 )
-                brand_description: None | str = field(
+                brand_description: str | None = field(
                     default=None,
                     metadata={
                         "name": "BrandDescription",
                         "type": "Attribute",
                     },
                 )
-                program_name: None | str = field(
+                program_name: str | None = field(
                     default=None,
                     metadata={
                         "name": "ProgramName",
                         "type": "Attribute",
                     },
                 )
-                program_id: None | str = field(
+                program_id: str | None = field(
                     default=None,
                     metadata={
                         "name": "ProgramID",
                         "type": "Attribute",
                     },
                 )
-                program_code: None | str = field(
+                program_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "ProgramCode",
                         "type": "Attribute",
                     },
                 )
-                program_system_code: None | str = field(
+                program_system_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "ProgramSystemCode",
                         "type": "Attribute",
                     },
                 )
-                fare_status: None | str = field(
+                fare_status: str | None = field(
                     default=None,
                     metadata={
                         "name": "FareStatus",
@@ -953,49 +953,49 @@ class AirItineraryPricingInfoType:
                             applicable", "N" - unknown status.
                     """
 
-                    number: None | int = field(
+                    number: int | None = field(
                         default=None,
                         metadata={
                             "name": "Number",
                             "type": "Attribute",
                         },
                     )
-                    program_id: None | str = field(
+                    program_id: str | None = field(
                         default=None,
                         metadata={
                             "name": "ProgramID",
                             "type": "Attribute",
                         },
                     )
-                    program_description: None | str = field(
+                    program_description: str | None = field(
                         default=None,
                         metadata={
                             "name": "ProgramDescription",
                             "type": "Attribute",
                         },
                     )
-                    program_system_code: None | str = field(
+                    program_system_code: str | None = field(
                         default=None,
                         metadata={
                             "name": "ProgramSystemCode",
                             "type": "Attribute",
                         },
                     )
-                    brand_id: None | str = field(
+                    brand_id: str | None = field(
                         default=None,
                         metadata={
                             "name": "BrandID",
                             "type": "Attribute",
                         },
                     )
-                    brand_name: None | str = field(
+                    brand_name: str | None = field(
                         default=None,
                         metadata={
                             "name": "BrandName",
                             "type": "Attribute",
                         },
                     )
-                    fare_status: None | str = field(
+                    fare_status: str | None = field(
                         default=None,
                         metadata={
                             "name": "FareStatus",

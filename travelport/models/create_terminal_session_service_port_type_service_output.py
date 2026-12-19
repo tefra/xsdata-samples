@@ -25,7 +25,7 @@ class CreateTerminalSessionServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        create_terminal_session_rsp: None | CreateTerminalSessionRsp = field(
+        create_terminal_session_rsp: CreateTerminalSessionRsp | None = field(
             default=None,
             metadata={
                 "name": "CreateTerminalSessionRsp",
@@ -34,7 +34,7 @@ class CreateTerminalSessionServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | CreateTerminalSessionServicePortTypeServiceOutput.Body.Fault
+            CreateTerminalSessionServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class CreateTerminalSessionServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class CreateTerminalSessionServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | CreateTerminalSessionServicePortTypeServiceOutput.Body.Fault.Detail
+                CreateTerminalSessionServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class CreateTerminalSessionServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo4 = field(
+                error_info: ErrorInfo4 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

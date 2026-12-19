@@ -184,42 +184,42 @@ class RemoteCheckIndicator:
 
 @dataclass(kw_only=True)
 class CurrencyAvailabilityCheckList:
-    funds_transfer_indicator: None | FundsTransferIndicator = field(
+    funds_transfer_indicator: FundsTransferIndicator | None = field(
         default=None,
         metadata={
             "name": "FundsTransferIndicator",
             "type": "Element",
         },
     )
-    remote_check_indicator: None | RemoteCheckIndicator = field(
+    remote_check_indicator: RemoteCheckIndicator | None = field(
         default=None,
         metadata={
             "name": "RemoteCheckIndicator",
             "type": "Element",
         },
     )
-    onsite_check_indicator: None | OnsiteCheckIndicator = field(
+    onsite_check_indicator: OnsiteCheckIndicator | None = field(
         default=None,
         metadata={
             "name": "OnsiteCheckIndicator",
             "type": "Element",
         },
     )
-    achindicator: None | Achindicator = field(
+    achindicator: Achindicator | None = field(
         default=None,
         metadata={
             "name": "ACHIndicator",
             "type": "Element",
         },
     )
-    remit_currency_indicator: None | RemitCurrencyIndicator = field(
+    remit_currency_indicator: RemitCurrencyIndicator | None = field(
         default=None,
         metadata={
             "name": "RemitCurrencyIndicator",
             "type": "Element",
         },
     )
-    other_payment_service_note: None | OtherPaymentServiceNote = field(
+    other_payment_service_note: OtherPaymentServiceNote | None = field(
         default=None,
         metadata={
             "name": "OtherPaymentServiceNote",
@@ -233,7 +233,7 @@ class Fxamounts:
     class Meta:
         name = "FXAmounts"
 
-    settlement_amount: None | SettlementAmount = field(
+    settlement_amount: SettlementAmount | None = field(
         default=None,
         metadata={
             "name": "SettlementAmount",
@@ -246,7 +246,7 @@ class Fxamounts:
             "type": "Element",
         }
     )
-    credit_amount: None | CreditAmount = field(
+    credit_amount: CreditAmount | None = field(
         default=None,
         metadata={
             "name": "CreditAmount",
@@ -260,28 +260,28 @@ class Fxdates:
     class Meta:
         name = "FXDates"
 
-    fxvalue_date: None | FxvalueDate = field(
+    fxvalue_date: FxvalueDate | None = field(
         default=None,
         metadata={
             "name": "FXValueDate",
             "type": "Element",
         },
     )
-    remittance_date: None | RemittanceDate = field(
+    remittance_date: RemittanceDate | None = field(
         default=None,
         metadata={
             "name": "RemittanceDate",
             "type": "Element",
         },
     )
-    quote_expiration_date: None | QuoteExpirationDate = field(
+    quote_expiration_date: QuoteExpirationDate | None = field(
         default=None,
         metadata={
             "name": "QuoteExpirationDate",
             "type": "Element",
         },
     )
-    list_of_date_coded: None | ListOfDateCoded = field(
+    list_of_date_coded: ListOfDateCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfDateCoded",
@@ -296,7 +296,7 @@ class FxidentificationData:
         name = "FXIdentificationData"
 
     originating_financial_institution: (
-        None | OriginatingFinancialInstitution
+        OriginatingFinancialInstitution | None
     ) = field(
         default=None,
         metadata={
@@ -304,14 +304,14 @@ class FxidentificationData:
             "type": "Element",
         },
     )
-    card_info: None | CardInfo = field(
+    card_info: CardInfo | None = field(
         default=None,
         metadata={
             "name": "CardInfo",
             "type": "Element",
         },
     )
-    payee_party: None | PayeeParty = field(
+    payee_party: PayeeParty | None = field(
         default=None,
         metadata={
             "name": "PayeeParty",
@@ -338,7 +338,7 @@ class FxrateRequestSummary:
     class Meta:
         name = "FXRateRequestSummary"
 
-    number_of_fxrate_request: None | NumberOfFxrateRequest = field(
+    number_of_fxrate_request: NumberOfFxrateRequest | None = field(
         default=None,
         metadata={
             "name": "NumberOfFXRateRequest",
@@ -435,7 +435,7 @@ class FxrateResponseHeader:
             "type": "Element",
         }
     )
-    sending_party: None | SendingParty = field(
+    sending_party: SendingParty | None = field(
         default=None,
         metadata={
             "name": "SendingParty",
@@ -448,7 +448,7 @@ class FxrateResponseHeader:
             "type": "Element",
         }
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",
@@ -472,14 +472,14 @@ class FxrateResponseSummary:
 
 @dataclass(kw_only=True)
 class Fee:
-    fee_type: None | FeeType = field(
+    fee_type: FeeType | None = field(
         default=None,
         metadata={
             "name": "FeeType",
             "type": "Element",
         },
     )
-    fee_value: None | FeeValue = field(
+    fee_value: FeeValue | None = field(
         default=None,
         metadata={
             "name": "FeeValue",
@@ -490,14 +490,14 @@ class Fee:
 
 @dataclass(kw_only=True)
 class IndicativeRateDetail:
-    currency_decimal_places: None | CurrencyDecimalPlaces = field(
+    currency_decimal_places: CurrencyDecimalPlaces | None = field(
         default=None,
         metadata={
             "name": "CurrencyDecimalPlaces",
             "type": "Element",
         },
     )
-    currency_availability_check_list: None | CurrencyAvailabilityCheckList = (
+    currency_availability_check_list: CurrencyAvailabilityCheckList | None = (
         field(
             default=None,
             metadata={
@@ -506,14 +506,14 @@ class IndicativeRateDetail:
             },
         )
     )
-    indicative_rate_retrieved_date: None | IndicativeRateRetrievedDate = field(
+    indicative_rate_retrieved_date: IndicativeRateRetrievedDate | None = field(
         default=None,
         metadata={
             "name": "IndicativeRateRetrievedDate",
             "type": "Element",
         },
     )
-    current_date_time: None | CurrentDateTime = field(
+    current_date_time: CurrentDateTime | None = field(
         default=None,
         metadata={
             "name": "CurrentDateTime",
@@ -548,21 +548,21 @@ class SpotRateDetail:
             "type": "Element",
         }
     )
-    fxidentification_data: None | FxidentificationData = field(
+    fxidentification_data: FxidentificationData | None = field(
         default=None,
         metadata={
             "name": "FXIdentificationData",
             "type": "Element",
         },
     )
-    target_currency: None | TargetCurrency = field(
+    target_currency: TargetCurrency | None = field(
         default=None,
         metadata={
             "name": "TargetCurrency",
             "type": "Element",
         },
     )
-    fxreference_number: None | FxreferenceNumber = field(
+    fxreference_number: FxreferenceNumber | None = field(
         default=None,
         metadata={
             "name": "FXReferenceNumber",
@@ -575,42 +575,42 @@ class SpotRateDetail:
             "type": "Element",
         }
     )
-    list_of_fee: None | ListOfFee = field(
+    list_of_fee: ListOfFee | None = field(
         default=None,
         metadata={
             "name": "ListOfFee",
             "type": "Element",
         },
     )
-    fxtransaction_type_coded: None | FxtransactionTypeCoded = field(
+    fxtransaction_type_coded: FxtransactionTypeCoded | None = field(
         default=None,
         metadata={
             "name": "FXTransactionTypeCoded",
             "type": "Element",
         },
     )
-    fxtransaction_type_coded_other: None | FxtransactionTypeCodedOther = field(
+    fxtransaction_type_coded_other: FxtransactionTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "FXTransactionTypeCodedOther",
             "type": "Element",
         },
     )
-    fxquote_type_coded: None | FxquoteTypeCoded = field(
+    fxquote_type_coded: FxquoteTypeCoded | None = field(
         default=None,
         metadata={
             "name": "FXQuoteTypeCoded",
             "type": "Element",
         },
     )
-    fxquote_type_coded_other: None | FxquoteTypeCodedOther = field(
+    fxquote_type_coded_other: FxquoteTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "FXQuoteTypeCodedOther",
             "type": "Element",
         },
     )
-    fxdates: None | Fxdates = field(
+    fxdates: Fxdates | None = field(
         default=None,
         metadata={
             "name": "FXDates",
@@ -624,7 +624,7 @@ class FxrateResponseDetail:
     class Meta:
         name = "FXRateResponseDetail"
 
-    sequence_number: None | SequenceNumber = field(
+    sequence_number: SequenceNumber | None = field(
         default=None,
         metadata={
             "name": "SequenceNumber",
@@ -637,14 +637,14 @@ class FxrateResponseDetail:
             "type": "Element",
         }
     )
-    computational_method_coded: None | ComputationalMethodCoded = field(
+    computational_method_coded: ComputationalMethodCoded | None = field(
         default=None,
         metadata={
             "name": "ComputationalMethodCoded",
             "type": "Element",
         },
     )
-    computational_method_coded_other: None | ComputationalMethodCodedOther = (
+    computational_method_coded_other: ComputationalMethodCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -659,63 +659,63 @@ class FxrateResponseDetail:
             "type": "Element",
         }
     )
-    inverse_fxrate: None | InverseFxrate = field(
+    inverse_fxrate: InverseFxrate | None = field(
         default=None,
         metadata={
             "name": "InverseFXRate",
             "type": "Element",
         },
     )
-    payer_party: None | PayerParty = field(
+    payer_party: PayerParty | None = field(
         default=None,
         metadata={
             "name": "PayerParty",
             "type": "Element",
         },
     )
-    indicative_rate_detail: None | IndicativeRateDetail = field(
+    indicative_rate_detail: IndicativeRateDetail | None = field(
         default=None,
         metadata={
             "name": "IndicativeRateDetail",
             "type": "Element",
         },
     )
-    spot_rate_detail: None | SpotRateDetail = field(
+    spot_rate_detail: SpotRateDetail | None = field(
         default=None,
         metadata={
             "name": "SpotRateDetail",
             "type": "Element",
         },
     )
-    list_of_payment_reference: None | ListOfPaymentReference = field(
+    list_of_payment_reference: ListOfPaymentReference | None = field(
         default=None,
         metadata={
             "name": "ListOfPaymentReference",
             "type": "Element",
         },
     )
-    list_of_other_payment_info: None | ListOfOtherPaymentInfo = field(
+    list_of_other_payment_info: ListOfOtherPaymentInfo | None = field(
         default=None,
         metadata={
             "name": "ListOfOtherPaymentInfo",
             "type": "Element",
         },
     )
-    list_of_payment_exception: None | ListOfPaymentException = field(
+    list_of_payment_exception: ListOfPaymentException | None = field(
         default=None,
         metadata={
             "name": "ListOfPaymentException",
             "type": "Element",
         },
     )
-    certificate_authority: None | CertificateAuthority = field(
+    certificate_authority: CertificateAuthority | None = field(
         default=None,
         metadata={
             "name": "CertificateAuthority",
             "type": "Element",
         },
     )
-    fxrate_response_note: None | FxrateResponseNote = field(
+    fxrate_response_note: FxrateResponseNote | None = field(
         default=None,
         metadata={
             "name": "FXRateResponseNote",
@@ -756,7 +756,7 @@ class FxrateResponse:
             "type": "Element",
         }
     )
-    fxrate_response_summary: None | FxrateResponseSummary = field(
+    fxrate_response_summary: FxrateResponseSummary | None = field(
         default=None,
         metadata={
             "name": "FXRateResponseSummary",

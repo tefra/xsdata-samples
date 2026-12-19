@@ -25,7 +25,7 @@ class TypeHotelReferencePoint:
             "max_length": 30,
         }
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -33,7 +33,7 @@ class TypeHotelReferencePoint:
             "length": 2,
         },
     )
-    state: None | str = field(
+    state: str | None = field(
         default=None,
         metadata={
             "name": "State",

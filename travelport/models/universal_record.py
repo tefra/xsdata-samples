@@ -118,7 +118,7 @@ class UniversalRecord:
             "max_occurs": 999,
         },
     )
-    group: None | Group1 = field(
+    group: Group1 | None = field(
         default=None,
         metadata={
             "name": "Group",
@@ -242,7 +242,7 @@ class UniversalRecord:
             "max_occurs": 999,
         },
     )
-    segment_continuity_info: None | SegmentContinuityInfo = field(
+    segment_continuity_info: SegmentContinuityInfo | None = field(
         default=None,
         metadata={
             "name": "SegmentContinuityInfo",
@@ -294,7 +294,7 @@ class UniversalRecord:
             "max_occurs": 999,
         },
     )
-    agency_info: None | AgencyInfo1 = field(
+    agency_info: AgencyInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyInfo",
@@ -302,7 +302,7 @@ class UniversalRecord:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    applied_profile: None | AppliedProfile1 = field(
+    applied_profile: AppliedProfile1 | None = field(
         default=None,
         metadata={
             "name": "AppliedProfile",
@@ -310,7 +310,7 @@ class UniversalRecord:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    agency_contact_info: None | AgencyContactInfo1 = field(
+    agency_contact_info: AgencyContactInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyContactInfo",
@@ -398,7 +398,7 @@ class UniversalRecord:
             "max_length": 8,
         }
     )
-    saved_trip_locator_code: None | str = field(
+    saved_trip_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "SavedTripLocatorCode",
@@ -407,21 +407,21 @@ class UniversalRecord:
             "max_length": 8,
         },
     )
-    lock_reason: None | str = field(
+    lock_reason: str | None = field(
         default=None,
         metadata={
             "name": "LockReason",
             "type": "Attribute",
         },
     )
-    create_date: None | XmlDateTime = field(
+    create_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "CreateDate",
             "type": "Attribute",
         },
     )
-    version: None | int = field(
+    version: int | None = field(
         default=None,
         metadata={
             "name": "Version",

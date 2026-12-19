@@ -117,7 +117,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | Collection.ShortNameFragments = field(
+    short_name_fragments: Collection.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -125,7 +125,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -133,7 +133,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -141,7 +141,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -149,7 +149,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -157,7 +157,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -165,7 +165,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | Collection.Annotations = field(
+    annotations: Collection.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -173,7 +173,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -181,7 +181,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    auto_collect: None | AutoCollectEnum = field(
+    auto_collect: AutoCollectEnum | None = field(
         default=None,
         metadata={
             "name": "AUTO-COLLECT",
@@ -189,7 +189,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    element_role: None | Identifier = field(
+    element_role: Identifier | None = field(
         default=None,
         metadata={
             "name": "ELEMENT-ROLE",
@@ -197,7 +197,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    element_refs: None | Collection.ElementRefs = field(
+    element_refs: Collection.ElementRefs | None = field(
         default=None,
         metadata={
             "name": "ELEMENT-REFS",
@@ -205,7 +205,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_element_refs: None | Collection.SourceElementRefs = field(
+    source_element_refs: Collection.SourceElementRefs | None = field(
         default=None,
         metadata={
             "name": "SOURCE-ELEMENT-REFS",
@@ -213,7 +213,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    collected_instance_irefs: None | Collection.CollectedInstanceIrefs = field(
+    collected_instance_irefs: Collection.CollectedInstanceIrefs | None = field(
         default=None,
         metadata={
             "name": "COLLECTED-INSTANCE-IREFS",
@@ -221,7 +221,7 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_instance_irefs: None | Collection.SourceInstanceIrefs = field(
+    source_instance_irefs: Collection.SourceInstanceIrefs | None = field(
         default=None,
         metadata={
             "name": "SOURCE-INSTANCE-IREFS",
@@ -229,14 +229,14 @@ class Collection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -244,7 +244,7 @@ class Collection:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

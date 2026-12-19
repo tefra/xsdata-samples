@@ -26,7 +26,7 @@ class RailSegmentInfo:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
     value: str = field()
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",

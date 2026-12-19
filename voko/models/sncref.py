@@ -8,7 +8,7 @@ class Sncref:
     class Meta:
         name = "sncref"
 
-    ref: None | str = field(
+    ref: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

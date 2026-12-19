@@ -34,8 +34,7 @@ class PointInLinkSequenceVersionedChildStructure(VersionedChildStructure):
         name = "PointInLinkSequence_VersionedChildStructure"
 
     choice: (
-        None
-        | TripRef
+        TripRef
         | TripPatternTripRef
         | SingleJourneyPathRef
         | SingleJourneyRef
@@ -54,6 +53,7 @@ class PointInLinkSequenceVersionedChildStructure(VersionedChildStructure):
         | NavigationPathRef
         | RouteRef
         | LinkSequenceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -157,14 +157,14 @@ class PointInLinkSequenceVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    projections: None | ProjectionsRelStructure = field(
+    projections: ProjectionsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -172,7 +172,7 @@ class PointInLinkSequenceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

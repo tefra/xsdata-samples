@@ -13,7 +13,7 @@ from xcbl.models.time_series_response import (
 @dataclass(kw_only=True)
 class TimeSeriesDetail:
     list_of_characteristic_combinations: (
-        None | ListOfCharacteristicCombinations
+        ListOfCharacteristicCombinations | None
     ) = field(
         default=None,
         metadata={
@@ -22,7 +22,7 @@ class TimeSeriesDetail:
         },
     )
     list_of_time_series_key_figure_data: (
-        None | ListOfTimeSeriesKeyFigureData
+        ListOfTimeSeriesKeyFigureData | None
     ) = field(
         default=None,
         metadata={

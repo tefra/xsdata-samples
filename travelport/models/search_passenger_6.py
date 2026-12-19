@@ -17,7 +17,7 @@ class SearchPassenger6(TypePassengerType6):
         name = "SearchPassenger"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

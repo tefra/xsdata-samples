@@ -84,21 +84,21 @@ class AbstractionDefinition:
             "type": "Element",
         }
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -110,7 +110,7 @@ class AbstractionDefinition:
             "type": "Element",
         }
     )
-    extends: None | LibraryRefType = field(
+    extends: LibraryRefType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -121,32 +121,32 @@ class AbstractionDefinition:
             "type": "Element",
         }
     )
-    choices: None | Choices = field(
+    choices: Choices | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    assertions: None | Assertions = field(
+    assertions: Assertions | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -189,61 +189,61 @@ class AbstractionDefinition:
                     "type": "Element",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
                     "type": "Element",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
                     "type": "Element",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            match: None | bool = field(
+            match: bool | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "empty_value": "false",
                 },
             )
-            wire: None | Wire = field(
+            wire: Wire | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
             transactional: (
-                None | AbstractionDefinition.Ports.Port.Transactional
+                AbstractionDefinition.Ports.Port.Transactional | None
             ) = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            packets: None | Packets = field(
+            packets: Packets | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
                     "type": "Element",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -266,7 +266,7 @@ class AbstractionDefinition:
                     present in a target bus interface.
                 """
 
-                qualifier: None | QualifierType = field(
+                qualifier: QualifierType | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -282,8 +282,8 @@ class AbstractionDefinition:
                     },
                 )
                 on_initiator: (
-                    None
-                    | AbstractionDefinition.Ports.Port.Transactional.OnInitiator
+                    AbstractionDefinition.Ports.Port.Transactional.OnInitiator
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -292,8 +292,8 @@ class AbstractionDefinition:
                     },
                 )
                 on_target: (
-                    None
-                    | AbstractionDefinition.Ports.Port.Transactional.OnTarget
+                    AbstractionDefinition.Ports.Port.Transactional.OnTarget
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -324,39 +324,39 @@ class AbstractionDefinition:
                             "type": "Element",
                         }
                     )
-                    presence: None | Presence = field(
+                    presence: Presence | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    initiative: None | OnSystemInitiative = field(
+                    initiative: OnSystemInitiative | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                             "empty_value": "requires",
                         },
                     )
-                    kind: None | Kind = field(
+                    kind: Kind | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    bus_width: None | UnsignedPositiveIntExpression = field(
+                    bus_width: UnsignedPositiveIntExpression | None = field(
                         default=None,
                         metadata={
                             "name": "busWidth",
                             "type": "Element",
                         },
                     )
-                    protocol: None | Protocol = field(
+                    protocol: Protocol | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    id: None | str = field(
+                    id: str | None = field(
                         default=None,
                         metadata={
                             "type": "Attribute",
@@ -378,33 +378,33 @@ class AbstractionDefinition:
                         must match
                     """
 
-                    presence: None | Presence = field(
+                    presence: Presence | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    initiative: None | OnInitiatorInitiative = field(
+                    initiative: OnInitiatorInitiative | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                             "empty_value": "requires",
                         },
                     )
-                    kind: None | Kind = field(
+                    kind: Kind | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    bus_width: None | UnsignedPositiveIntExpression = field(
+                    bus_width: UnsignedPositiveIntExpression | None = field(
                         default=None,
                         metadata={
                             "name": "busWidth",
                             "type": "Element",
                         },
                     )
-                    protocol: None | Protocol = field(
+                    protocol: Protocol | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -425,33 +425,33 @@ class AbstractionDefinition:
                         must match
                     """
 
-                    presence: None | Presence = field(
+                    presence: Presence | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    initiative: None | OnTargetInitiative = field(
+                    initiative: OnTargetInitiative | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                             "empty_value": "requires",
                         },
                     )
-                    kind: None | Kind = field(
+                    kind: Kind | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    bus_width: None | UnsignedPositiveIntExpression = field(
+                    bus_width: UnsignedPositiveIntExpression | None = field(
                         default=None,
                         metadata={
                             "name": "busWidth",
                             "type": "Element",
                         },
                     )
-                    protocol: None | Protocol = field(
+                    protocol: Protocol | None = field(
                         default=None,
                         metadata={
                             "type": "Element",

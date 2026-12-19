@@ -43,14 +43,14 @@ class SlOverviewParagraph:
     class Meta:
         name = "SL-OVERVIEW-PARAGRAPH"
 
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -58,7 +58,7 @@ class SlOverviewParagraph:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    l: None | LEnumSimple = field(
+    l: LEnumSimple | None = field(
         default=None,
         metadata={
             "name": "L",

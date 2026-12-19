@@ -87,14 +87,14 @@ class Vehicle:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    policy_codes_list: None | TypePolicyCodesList1 = field(
+    policy_codes_list: TypePolicyCodesList1 | None = field(
         default=None,
         metadata={
             "name": "PolicyCodesList",
             "type": "Element",
         },
     )
-    vehicle_rate: None | VehicleRate = field(
+    vehicle_rate: VehicleRate | None = field(
         default=None,
         metadata={
             "name": "VehicleRate",
@@ -133,28 +133,28 @@ class Vehicle:
             "type": "Attribute",
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
             "type": "Attribute",
         },
     )
-    door_count: None | TypeDoorCount = field(
+    door_count: TypeDoorCount | None = field(
         default=None,
         metadata={
             "name": "DoorCount",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
             "type": "Attribute",
         },
     )
-    counter_location_code: None | str = field(
+    counter_location_code: str | None = field(
         default=None,
         metadata={
             "name": "CounterLocationCode",
@@ -163,14 +163,14 @@ class Vehicle:
             "max_length": 4,
         },
     )
-    vendor_location_key: None | str = field(
+    vendor_location_key: str | None = field(
         default=None,
         metadata={
             "name": "VendorLocationKey",
             "type": "Attribute",
         },
     )
-    vendor_name: None | str = field(
+    vendor_name: str | None = field(
         default=None,
         metadata={
             "name": "VendorName",
@@ -179,21 +179,21 @@ class Vehicle:
             "max_length": 20,
         },
     )
-    alternate_vendor: None | str = field(
+    alternate_vendor: str | None = field(
         default=None,
         metadata={
             "name": "AlternateVendor",
             "type": "Attribute",
         },
     )
-    fuel_type: None | TypeFuel = field(
+    fuel_type: TypeFuel | None = field(
         default=None,
         metadata={
             "name": "FuelType",
             "type": "Attribute",
         },
     )
-    acriss_vehicle_code: None | str = field(
+    acriss_vehicle_code: str | None = field(
         default=None,
         metadata={
             "name": "AcrissVehicleCode",
@@ -201,28 +201,28 @@ class Vehicle:
             "max_length": 4,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    return_at_pickup: None | bool = field(
+    return_at_pickup: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnAtPickup",
             "type": "Attribute",
         },
     )
-    in_policy: None | bool = field(
+    in_policy: bool | None = field(
         default=None,
         metadata={
             "name": "InPolicy",
             "type": "Attribute",
         },
     )
-    policy_code: None | int = field(
+    policy_code: int | None = field(
         default=None,
         metadata={
             "name": "PolicyCode",
@@ -231,7 +231,7 @@ class Vehicle:
             "max_inclusive": 9999,
         },
     )
-    preferred_option: None | bool = field(
+    preferred_option: bool | None = field(
         default=None,
         metadata={
             "name": "PreferredOption",

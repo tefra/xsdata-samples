@@ -23,7 +23,7 @@ class TextInfo:
             "max_length": 250,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "name": "Title",

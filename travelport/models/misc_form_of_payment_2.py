@@ -37,7 +37,7 @@ class MiscFormOfPayment2:
         name = "MiscFormOfPayment"
         namespace = "http://www.travelport.com/schema/uprofileCommon_v30_0"
 
-    credit_card_type: None | str = field(
+    credit_card_type: str | None = field(
         default=None,
         metadata={
             "name": "CreditCardType",
@@ -45,7 +45,7 @@ class MiscFormOfPayment2:
             "length": 2,
         },
     )
-    credit_card_number: None | str = field(
+    credit_card_number: str | None = field(
         default=None,
         metadata={
             "name": "CreditCardNumber",
@@ -54,14 +54,14 @@ class MiscFormOfPayment2:
             "max_length": 128,
         },
     )
-    exp_date: None | XmlPeriod = field(
+    exp_date: XmlPeriod | None = field(
         default=None,
         metadata={
             "name": "ExpDate",
             "type": "Attribute",
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",
@@ -74,7 +74,7 @@ class MiscFormOfPayment2:
             "type": "Attribute",
         }
     )
-    acceptance_override: None | bool = field(
+    acceptance_override: bool | None = field(
         default=None,
         metadata={
             "name": "AcceptanceOverride",

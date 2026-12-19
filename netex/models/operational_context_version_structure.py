@@ -22,7 +22,7 @@ class OperationalContextVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "OperationalContext_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -30,7 +30,7 @@ class OperationalContextVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -38,7 +38,7 @@ class OperationalContextVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -47,11 +47,11 @@ class OperationalContextVersionStructure(DataManagedObjectStructure):
         },
     )
     organisation_part_ref: (
-        None
-        | ControlCentreRef
+        ControlCentreRef
         | OrganisationalUnitRef
         | DepartmentRef
         | OrganisationPartRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -80,7 +80,7 @@ class OperationalContextVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    vehicle_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    vehicle_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "VehicleMode",
@@ -88,7 +88,7 @@ class OperationalContextVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_submode: None | TransportSubmode = field(
+    transport_submode: TransportSubmode | None = field(
         default=None,
         metadata={
             "name": "TransportSubmode",

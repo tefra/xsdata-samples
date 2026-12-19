@@ -15,7 +15,7 @@ class PointProjectionVersionStructure(ProjectionVersionStructure):
     class Meta:
         name = "PointProjection_VersionStructure"
 
-    projected_point_ref: None | PointRefStructure = field(
+    projected_point_ref: PointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ProjectedPointRef",
@@ -23,7 +23,7 @@ class PointProjectionVersionStructure(ProjectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    project_to_point_ref: None | PointRefStructure = field(
+    project_to_point_ref: PointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ProjectToPointRef",
@@ -31,7 +31,7 @@ class PointProjectionVersionStructure(ProjectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    project_to_link_ref: None | LinkRefStructure = field(
+    project_to_link_ref: LinkRefStructure | None = field(
         default=None,
         metadata={
             "name": "ProjectToLinkRef",
@@ -39,7 +39,7 @@ class PointProjectionVersionStructure(ProjectionVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distance: None | Decimal = field(
+    distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "Distance",

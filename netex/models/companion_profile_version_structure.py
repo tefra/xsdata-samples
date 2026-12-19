@@ -20,7 +20,7 @@ class CompanionProfileVersionStructure(UsageParameterVersionStructure):
     class Meta:
         name = "CompanionProfile_VersionStructure"
 
-    parent_ref: None | UsageParameterRefStructure = field(
+    parent_ref: UsageParameterRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentRef",
@@ -29,7 +29,7 @@ class CompanionProfileVersionStructure(UsageParameterVersionStructure):
         },
     )
     user_profile_ref: (
-        None | VehiclePoolerProfileRef | CompanionProfileRef | UserProfileRef
+        VehiclePoolerProfileRef | CompanionProfileRef | UserProfileRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,7 +53,7 @@ class CompanionProfileVersionStructure(UsageParameterVersionStructure):
             ),
         },
     )
-    companion_relationship_type: None | CompanionRelationshipEnumeration = (
+    companion_relationship_type: CompanionRelationshipEnumeration | None = (
         field(
             default=None,
             metadata={
@@ -64,7 +64,7 @@ class CompanionProfileVersionStructure(UsageParameterVersionStructure):
             },
         )
     )
-    minimum_number_of_persons: None | int = field(
+    minimum_number_of_persons: int | None = field(
         default=None,
         metadata={
             "name": "MinimumNumberOfPersons",
@@ -72,7 +72,7 @@ class CompanionProfileVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_number_of_persons: None | int = field(
+    maximum_number_of_persons: int | None = field(
         default=None,
         metadata={
             "name": "MaximumNumberOfPersons",
@@ -80,7 +80,7 @@ class CompanionProfileVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    discount_basis: None | DiscountBasisEnumeration = field(
+    discount_basis: DiscountBasisEnumeration | None = field(
         default=None,
         metadata={
             "name": "DiscountBasis",

@@ -23,7 +23,7 @@ class UpsellAdminSearchPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        upsell_search_rsp: None | UpsellSearchRsp = field(
+        upsell_search_rsp: UpsellSearchRsp | None = field(
             default=None,
             metadata={
                 "name": "UpsellSearchRsp",
@@ -31,7 +31,7 @@ class UpsellAdminSearchPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | UpsellAdminSearchPortTypeServiceOutput.Body.Fault = (
+        fault: UpsellAdminSearchPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class UpsellAdminSearchPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,7 +63,7 @@ class UpsellAdminSearchPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | UpsellAdminSearchPortTypeServiceOutput.Body.Fault.Detail
+                UpsellAdminSearchPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -74,7 +74,7 @@ class UpsellAdminSearchPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -26,7 +26,7 @@ class ProfileCreateHierarchyLevelPortTypeServiceOutput:
     @dataclass(kw_only=True)
     class Body:
         profile_create_hierarchy_level_rsp: (
-            None | ProfileCreateHierarchyLevelRsp
+            ProfileCreateHierarchyLevelRsp | None
         ) = field(
             default=None,
             metadata={
@@ -36,7 +36,7 @@ class ProfileCreateHierarchyLevelPortTypeServiceOutput:
             },
         )
         fault: (
-            None | ProfileCreateHierarchyLevelPortTypeServiceOutput.Body.Fault
+            ProfileCreateHierarchyLevelPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class ProfileCreateHierarchyLevelPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class ProfileCreateHierarchyLevelPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileCreateHierarchyLevelPortTypeServiceOutput.Body.Fault.Detail
+                ProfileCreateHierarchyLevelPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class ProfileCreateHierarchyLevelPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -361,11 +361,11 @@ obj = DespatchAdvice(
                 value='NoStatus'
             ),
             delivered_quantity=DeliveredQuantity(
-                value=Decimal('90'),
+                value=Decimal(90),
                 unit_code='KGM'
             ),
             backorder_quantity=BackorderQuantity(
-                value=Decimal('10'),
+                value=Decimal(10),
                 unit_code='KGM'
             ),
             backorder_reason=[

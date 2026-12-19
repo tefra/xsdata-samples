@@ -29,7 +29,7 @@ class OpenlrPoiWithAccessPoint(OpenlrBasePointLocation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    openlr_poi_with_access_point_extension: None | ExtensionType = field(
+    openlr_poi_with_access_point_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "openlrPoiWithAccessPointExtension",

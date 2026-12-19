@@ -30,7 +30,7 @@ class AgencySellInfo3:
         name = "AgencySellInfo"
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
-    iata_code: None | str = field(
+    iata_code: str | None = field(
         default=None,
         metadata={
             "name": "IataCode",
@@ -38,7 +38,7 @@ class AgencySellInfo3:
             "max_length": 8,
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -46,7 +46,7 @@ class AgencySellInfo3:
             "length": 2,
         },
     )
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",
@@ -54,7 +54,7 @@ class AgencySellInfo3:
             "length": 3,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -63,7 +63,7 @@ class AgencySellInfo3:
             "max_length": 5,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -72,7 +72,7 @@ class AgencySellInfo3:
             "max_length": 10,
         },
     )
-    city_code: None | str = field(
+    city_code: str | None = field(
         default=None,
         metadata={
             "name": "CityCode",

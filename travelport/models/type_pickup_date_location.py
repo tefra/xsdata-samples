@@ -35,7 +35,7 @@ class TypePickupDateLocation:
             "type": "Attribute",
         }
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -44,14 +44,14 @@ class TypePickupDateLocation:
             "white_space": "collapse",
         },
     )
-    location_type: None | TypeVehicleLocation = field(
+    location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "LocationType",
             "type": "Attribute",
         },
     )
-    pickup_location_number: None | str = field(
+    pickup_location_number: str | None = field(
         default=None,
         metadata={
             "name": "PickupLocationNumber",

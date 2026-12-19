@@ -118,7 +118,7 @@ class SavedTrip:
             "max_occurs": 999,
         },
     )
-    agency_contact_info: None | AgencyContactInfo1 = field(
+    agency_contact_info: AgencyContactInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyContactInfo",
@@ -162,7 +162,7 @@ class SavedTrip:
             "max_occurs": 999,
         },
     )
-    agency_info: None | AgencyInfo1 = field(
+    agency_info: AgencyInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyInfo",
@@ -170,7 +170,7 @@ class SavedTrip:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    reservation_name: None | ReservationName1 = field(
+    reservation_name: ReservationName1 | None = field(
         default=None,
         metadata={
             "name": "ReservationName",
@@ -414,14 +414,14 @@ class SavedTrip:
             "max_occurs": 999,
         },
     )
-    policy_information: None | PolicyInformation2 = field(
+    policy_information: PolicyInformation2 | None = field(
         default=None,
         metadata={
             "name": "PolicyInformation",
             "type": "Element",
         },
     )
-    locator_code: None | str = field(
+    locator_code: str | None = field(
         default=None,
         metadata={
             "name": "LocatorCode",
@@ -430,7 +430,7 @@ class SavedTrip:
             "max_length": 8,
         },
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
@@ -447,21 +447,21 @@ class SavedTrip:
             "max_length": 50,
         }
     )
-    create_date: None | XmlDateTime = field(
+    create_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "CreateDate",
             "type": "Attribute",
         },
     )
-    modified_date: None | XmlDateTime = field(
+    modified_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "ModifiedDate",
             "type": "Attribute",
         },
     )
-    version: None | int = field(
+    version: int | None = field(
         default=None,
         metadata={
             "name": "Version",
@@ -474,14 +474,14 @@ class SavedTrip:
             "type": "Attribute",
         }
     )
-    created_by_agent: None | str = field(
+    created_by_agent: str | None = field(
         default=None,
         metadata={
             "name": "CreatedByAgent",
             "type": "Attribute",
         },
     )
-    modified_by_agent: None | str = field(
+    modified_by_agent: str | None = field(
         default=None,
         metadata={
             "name": "ModifiedByAgent",

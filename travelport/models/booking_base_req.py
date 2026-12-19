@@ -20,7 +20,7 @@ class BookingBaseReq(BaseReq1):
         use the current session they are working on.
     """
 
-    session_key: None | str = field(
+    session_key: str | None = field(
         default=None,
         metadata={
             "name": "SessionKey",

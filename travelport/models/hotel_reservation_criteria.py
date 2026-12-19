@@ -28,14 +28,14 @@ class HotelReservationCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    check_in_date: None | TypeDateSpec = field(
+    check_in_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "CheckInDate",
             "type": "Element",
         },
     )
-    hotel_chain_code: None | str = field(
+    hotel_chain_code: str | None = field(
         default=None,
         metadata={
             "name": "HotelChainCode",
@@ -43,7 +43,7 @@ class HotelReservationCriteria:
             "length": 2,
         },
     )
-    hotel_code: None | str = field(
+    hotel_code: str | None = field(
         default=None,
         metadata={
             "name": "HotelCode",
@@ -51,14 +51,14 @@ class HotelReservationCriteria:
             "max_length": 32,
         },
     )
-    hotel_confirmation: None | str = field(
+    hotel_confirmation: str | None = field(
         default=None,
         metadata={
             "name": "HotelConfirmation",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",

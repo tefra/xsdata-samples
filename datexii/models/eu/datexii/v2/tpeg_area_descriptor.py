@@ -29,7 +29,7 @@ class TpegAreaDescriptor(TpegDescriptor):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    tpeg_area_descriptor_extension: None | ExtensionType = field(
+    tpeg_area_descriptor_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegAreaDescriptorExtension",

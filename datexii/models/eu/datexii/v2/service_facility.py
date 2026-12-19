@@ -41,7 +41,7 @@ class ServiceFacility(ParkingEquipmentOrServiceFacility):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    number_of_subitems: None | int = field(
+    number_of_subitems: int | None = field(
         default=None,
         metadata={
             "name": "numberOfSubitems",
@@ -49,7 +49,7 @@ class ServiceFacility(ParkingEquipmentOrServiceFacility):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    distance_from_parking_site: None | int = field(
+    distance_from_parking_site: int | None = field(
         default=None,
         metadata={
             "name": "distanceFromParkingSite",
@@ -57,7 +57,7 @@ class ServiceFacility(ParkingEquipmentOrServiceFacility):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    service_facility_extension: None | ExtensionType = field(
+    service_facility_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "serviceFacilityExtension",

@@ -38,8 +38,7 @@ class PointInJourneyPatternVersionedChildStructure(
         name = "PointInJourneyPattern_VersionedChildStructure"
 
     choice_1: (
-        None
-        | VehicleMeetingPointRef
+        VehicleMeetingPointRef
         | WirePointRef
         | RoadPointRef
         | RailwayPointRef
@@ -55,6 +54,7 @@ class PointInJourneyPatternVersionedChildStructure(
         | TimingPointRef
         | RoutePointRef
         | PointRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -144,7 +144,7 @@ class PointInJourneyPatternVersionedChildStructure(
         },
     )
     destination_display_ref_or_destination_display_view: (
-        None | DestinationDisplayRef | DestinationDisplayView
+        DestinationDisplayRef | DestinationDisplayView | None
     ) = field(
         default=None,
         metadata={
@@ -163,14 +163,14 @@ class PointInJourneyPatternVersionedChildStructure(
             ),
         },
     )
-    vias: None | ViasRelStructure = field(
+    vias: ViasRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_point_properties: None | FlexiblePointProperties = field(
+    flexible_point_properties: FlexiblePointProperties | None = field(
         default=None,
         metadata={
             "name": "FlexiblePointProperties",
@@ -178,7 +178,7 @@ class PointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_destination_display: None | bool = field(
+    change_of_destination_display: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfDestinationDisplay",
@@ -186,7 +186,7 @@ class PointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_service_requirements: None | bool = field(
+    change_of_service_requirements: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfServiceRequirements",
@@ -194,7 +194,7 @@ class PointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",

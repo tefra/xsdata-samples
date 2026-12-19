@@ -398,7 +398,7 @@ obj = TransportExecutionPlanRequest(
                     value='ITEM_CONDITION_DEVIATIONS'
                 ),
                 post_event_notification_duration_measure=PostEventNotificationDurationMeasure(
-                    value=Decimal('10'),
+                    value=Decimal(10),
                     unit_code='MIN'
                 ),
                 notify_party=[
@@ -446,26 +446,26 @@ obj = TransportExecutionPlanRequest(
                 value='CON_1'
             ),
             gross_weight_measure=GrossWeightMeasure(
-                value=Decimal('50000'),
+                value=Decimal(50000),
                 unit_code='KGM'
             ),
             net_weight_measure=NetWeightMeasure(
-                value=Decimal('3000'),
+                value=Decimal(3000),
                 unit_code='KGM'
             ),
             gross_volume_measure=GrossVolumeMeasure(
-                value=Decimal('78'),
+                value=Decimal(78),
                 unit_code='MTQ'
             ),
             loading_length_measure=LoadingLengthMeasure(
-                value=Decimal('12'),
+                value=Decimal(12),
                 unit_code='MTR'
             ),
             hazardous_risk_indicator=HazardousRiskIndicator(
                 value=False
             ),
             total_transport_handling_unit_quantity=TotalTransportHandlingUnitQuantity(
-                value=Decimal('2')
+                value=Decimal(2)
             ),
             consolidated_shipment=[
                 ConsolidatedShipment(
@@ -643,10 +643,10 @@ obj = TransportExecutionPlanRequest(
                         value=False
                     ),
                     total_goods_item_quantity=TotalGoodsItemQuantity(
-                        value=Decimal('500')
+                        value=Decimal(500)
                     ),
                     total_package_quantity=TotalPackageQuantity(
-                        value=Decimal('10')
+                        value=Decimal(10)
                     ),
                     shipping_marks=[
                         ShippingMarks(
@@ -676,11 +676,11 @@ obj = TransportExecutionPlanRequest(
                                 ),
                             ],
                             gross_weight_measure=GrossWeightMeasure(
-                                value=Decimal('25000'),
+                                value=Decimal(25000),
                                 unit_code='KGM'
                             ),
                             gross_volume_measure=GrossVolumeMeasure(
-                                value=Decimal('39'),
+                                value=Decimal(39),
                                 unit_code='MTQ'
                             ),
                             power_indicator=PowerIndicator(
@@ -721,7 +721,7 @@ obj = TransportExecutionPlanRequest(
                                         value='CON_P_1'
                                     ),
                                     quantity=Quantity(
-                                        value=Decimal('10')
+                                        value=Decimal(10)
                                     ),
                                     packaging_type_code=PackagingTypeCode(
                                         value='PL'
@@ -757,10 +757,10 @@ obj = TransportExecutionPlanRequest(
                         value=False
                     ),
                     total_goods_item_quantity=TotalGoodsItemQuantity(
-                        value=Decimal('500')
+                        value=Decimal(500)
                     ),
                     total_package_quantity=TotalPackageQuantity(
-                        value=Decimal('10')
+                        value=Decimal(10)
                     ),
                     shipping_marks=[
                         ShippingMarks(
@@ -790,11 +790,11 @@ obj = TransportExecutionPlanRequest(
                                 ),
                             ],
                             gross_weight_measure=GrossWeightMeasure(
-                                value=Decimal('25000'),
+                                value=Decimal(25000),
                                 unit_code='KGM'
                             ),
                             gross_volume_measure=GrossVolumeMeasure(
-                                value=Decimal('39'),
+                                value=Decimal(39),
                                 unit_code='MTQ'
                             ),
                             power_indicator=PowerIndicator(
@@ -835,7 +835,7 @@ obj = TransportExecutionPlanRequest(
                                         value='CON_P_2'
                                     ),
                                     quantity=Quantity(
-                                        value=Decimal('10')
+                                        value=Decimal(10)
                                     ),
                                     packaging_type_code=PackagingTypeCode(
                                         value='PL'

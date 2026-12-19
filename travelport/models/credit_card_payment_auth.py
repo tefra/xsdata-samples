@@ -13,7 +13,7 @@ class CreditCardPaymentAuth:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    credit_card: None | CreditCard1 = field(
+    credit_card: CreditCard1 | None = field(
         default=None,
         metadata={
             "name": "CreditCard",
@@ -21,7 +21,7 @@ class CreditCardPaymentAuth:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    form_of_payment_ref: None | FormOfPaymentRef1 = field(
+    form_of_payment_ref: FormOfPaymentRef1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",
@@ -29,7 +29,7 @@ class CreditCardPaymentAuth:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    security_code: None | str = field(
+    security_code: str | None = field(
         default=None,
         metadata={
             "name": "SecurityCode",

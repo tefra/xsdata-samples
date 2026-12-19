@@ -18,7 +18,7 @@ class ParkingAreaVersionStructure(ParkingComponentVersionStructure):
     class Meta:
         name = "ParkingArea_VersionStructure"
 
-    total_capacity: None | int = field(
+    total_capacity: int | None = field(
         default=None,
         metadata={
             "name": "TotalCapacity",
@@ -26,7 +26,7 @@ class ParkingAreaVersionStructure(ParkingComponentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    number_of_bays_with_recharging: None | int = field(
+    number_of_bays_with_recharging: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfBaysWithRecharging",
@@ -35,7 +35,7 @@ class ParkingAreaVersionStructure(ParkingComponentVersionStructure):
         },
     )
     parking_properties_or_parking_properties: (
-        None | ParkingProperties | ParkingPropertiesRelStructure
+        ParkingProperties | ParkingPropertiesRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -54,14 +54,14 @@ class ParkingAreaVersionStructure(ParkingComponentVersionStructure):
             ),
         },
     )
-    bays: None | ParkingBaysRelStructure = field(
+    bays: ParkingBaysRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrances: None | EntranceRefsRelStructure = field(
+    entrances: EntranceRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
