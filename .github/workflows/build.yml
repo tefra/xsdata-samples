@@ -26,6 +26,7 @@ jobs:
           - { name: "Generali", id: "generali", skip_mypy: true }
           - { name: "IPXACT", id: "ipxact" }
           - { name: "NeTEx", id: "netex" }
+          - { name: "NF-e", id: "nfe" }
           - { name: "NPO API", id: "npo" }
           - { name: "ReqIF", id: "reqif" }
           - { name: "Sabre", id: "sabre" }
