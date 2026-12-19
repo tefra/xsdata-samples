@@ -15,7 +15,7 @@ class OperatorDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "Operator_DerivedViewStructure"
 
-    operator_ref: None | OperatorRef = field(
+    operator_ref: OperatorRef | None = field(
         default=None,
         metadata={
             "name": "OperatorRef",
@@ -23,7 +23,7 @@ class OperatorDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -31,7 +31,7 @@ class OperatorDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -39,7 +39,7 @@ class OperatorDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    legal_name: None | MultilingualString = field(
+    legal_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "LegalName",
@@ -47,7 +47,7 @@ class OperatorDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    trading_name: None | MultilingualString = field(
+    trading_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "TradingName",
@@ -55,7 +55,7 @@ class OperatorDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_names: None | AlternativeNamesRelStructure = field(
+    alternative_names: AlternativeNamesRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeNames",

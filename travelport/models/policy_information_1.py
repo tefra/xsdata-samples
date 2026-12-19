@@ -30,7 +30,7 @@ class PolicyInformation1:
         name = "PolicyInformation"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    reason_code: None | PolicyInformation1.ReasonCode = field(
+    reason_code: PolicyInformation1.ReasonCode | None = field(
         default=None,
         metadata={
             "name": "ReasonCode",
@@ -43,21 +43,21 @@ class PolicyInformation1:
             "type": "Attribute",
         }
     )
-    name: None | object = field(
+    name: object | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    out_of_policy: None | bool = field(
+    out_of_policy: bool | None = field(
         default=None,
         metadata={
             "name": "OutOfPolicy",
             "type": "Attribute",
         },
     )
-    segment_ref: None | str = field(
+    segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "SegmentRef",
@@ -77,21 +77,21 @@ class PolicyInformation1:
         remark
         """
 
-        out_of_policy: None | str = field(
+        out_of_policy: str | None = field(
             default=None,
             metadata={
                 "name": "OutOfPolicy",
                 "type": "Element",
             },
         )
-        purpose_of_trip: None | str = field(
+        purpose_of_trip: str | None = field(
             default=None,
             metadata={
                 "name": "PurposeOfTrip",
                 "type": "Element",
             },
         )
-        remark: None | Remark1 = field(
+        remark: Remark1 | None = field(
             default=None,
             metadata={
                 "name": "Remark",

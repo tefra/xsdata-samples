@@ -17,7 +17,7 @@ class ProjectionVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Projection_VersionStructure"
 
-    type_of_projection_ref: None | TypeOfProjectionRefStructure = field(
+    type_of_projection_ref: TypeOfProjectionRefStructure | None = field(
         default=None,
         metadata={
             "name": "TypeOfProjectionRef",
@@ -25,7 +25,7 @@ class ProjectionVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -34,7 +34,7 @@ class ProjectionVersionStructure(DataManagedObjectStructure):
         },
     )
     spatial_feature_ref: (
-        None | ComplexFeatureRef | SimpleFeatureRef | SpatialFeatureRef
+        ComplexFeatureRef | SimpleFeatureRef | SpatialFeatureRef | None
     ) = field(
         default=None,
         metadata={
@@ -58,7 +58,7 @@ class ProjectionVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

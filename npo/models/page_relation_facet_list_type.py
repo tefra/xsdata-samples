@@ -15,14 +15,14 @@ class PageRelationFacetListType(AbstractFacetType):
     class Meta:
         name = "pageRelationFacetListType"
 
-    filter: None | PagesSearchType = field(
+    filter: PagesSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sub_search: None | PageRelationSearchType = field(
+    sub_search: PageRelationSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",

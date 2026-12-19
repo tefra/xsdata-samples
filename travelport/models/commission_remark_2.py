@@ -42,7 +42,7 @@ class CommissionRemark2:
         namespace = "http://www.travelport.com/schema/common_v32_0"
 
     provider_reservation_level: (
-        None | CommissionRemark2.ProviderReservationLevel
+        CommissionRemark2.ProviderReservationLevel | None
     ) = field(
         default=None,
         metadata={
@@ -58,21 +58,21 @@ class CommissionRemark2:
             "max_occurs": 4,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -81,14 +81,14 @@ class CommissionRemark2:
             "max_length": 5,
         },
     )
-    el_stat: None | TypeElementStatus3 = field(
+    el_stat: TypeElementStatus3 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
@@ -109,14 +109,14 @@ class CommissionRemark2:
             Commission cap for the Airline.
         """
 
-        amount: None | str = field(
+        amount: str | None = field(
             default=None,
             metadata={
                 "name": "Amount",
                 "type": "Attribute",
             },
         )
-        percentage: None | str = field(
+        percentage: str | None = field(
             default=None,
             metadata={
                 "name": "Percentage",
@@ -124,7 +124,7 @@ class CommissionRemark2:
                 "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
             },
         )
-        commission_cap: None | str = field(
+        commission_cap: str | None = field(
             default=None,
             metadata={
                 "name": "CommissionCap",
@@ -154,14 +154,14 @@ class CommissionRemark2:
                 "max_length": 5,
             }
         )
-        amount: None | str = field(
+        amount: str | None = field(
             default=None,
             metadata={
                 "name": "Amount",
                 "type": "Attribute",
             },
         )
-        percentage: None | str = field(
+        percentage: str | None = field(
             default=None,
             metadata={
                 "name": "Percentage",
@@ -169,7 +169,7 @@ class CommissionRemark2:
                 "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
             },
         )
-        commission_cap: None | str = field(
+        commission_cap: str | None = field(
             default=None,
             metadata={
                 "name": "CommissionCap",

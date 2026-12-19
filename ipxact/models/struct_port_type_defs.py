@@ -56,7 +56,7 @@ class StructPortTypeDefs:
             },
         )
         type_parameters: (
-            None | StructPortTypeDefs.StructPortTypeDef.TypeParameters
+            StructPortTypeDefs.StructPortTypeDef.TypeParameters | None
         ) = field(
             default=None,
             metadata={
@@ -64,7 +64,7 @@ class StructPortTypeDefs:
                 "type": "Element",
             },
         )
-        role: None | str = field(
+        role: str | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -77,7 +77,7 @@ class StructPortTypeDefs:
                 "type": "Element",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -105,7 +105,7 @@ class StructPortTypeDefs:
         @dataclass(kw_only=True)
         class TypeDefinition:
             value: str = field()
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -127,7 +127,7 @@ class StructPortTypeDefs:
         @dataclass(kw_only=True)
         class ViewRef:
             value: str = field()
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

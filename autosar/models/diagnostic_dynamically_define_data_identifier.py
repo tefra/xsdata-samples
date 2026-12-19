@@ -113,7 +113,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
         }
     )
     short_name_fragments: (
-        None | DiagnosticDynamicallyDefineDataIdentifier.ShortNameFragments
+        DiagnosticDynamicallyDefineDataIdentifier.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -122,7 +122,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -130,7 +130,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -138,7 +138,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -146,7 +146,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -154,7 +154,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -163,7 +163,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
         },
     )
     annotations: (
-        None | DiagnosticDynamicallyDefineDataIdentifier.Annotations
+        DiagnosticDynamicallyDefineDataIdentifier.Annotations | None
     ) = field(
         default=None,
         metadata={
@@ -172,7 +172,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -181,7 +181,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
         },
     )
     access_permission_ref: (
-        None | DiagnosticDynamicallyDefineDataIdentifier.AccessPermissionRef
+        DiagnosticDynamicallyDefineDataIdentifier.AccessPermissionRef | None
     ) = field(
         default=None,
         metadata={
@@ -191,7 +191,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
         },
     )
     data_identifier_ref: (
-        None | DiagnosticDynamicallyDefineDataIdentifier.DataIdentifierRef
+        DiagnosticDynamicallyDefineDataIdentifier.DataIdentifierRef | None
     ) = field(
         default=None,
         metadata={
@@ -201,8 +201,8 @@ class DiagnosticDynamicallyDefineDataIdentifier:
         },
     )
     dynamically_define_data_identifier_class_ref: (
-        None
-        | DiagnosticDynamicallyDefineDataIdentifier.DynamicallyDefineDataIdentifierClassRef
+        DiagnosticDynamicallyDefineDataIdentifier.DynamicallyDefineDataIdentifierClassRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -211,7 +211,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_source_element: None | PositiveInteger = field(
+    max_source_element: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-SOURCE-ELEMENT",
@@ -219,14 +219,14 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -234,7 +234,7 @@ class DiagnosticDynamicallyDefineDataIdentifier:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

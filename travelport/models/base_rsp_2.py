@@ -40,28 +40,28 @@ class BaseRsp2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    trace_id: None | str = field(
+    trace_id: str | None = field(
         default=None,
         metadata={
             "name": "TraceId",
             "type": "Attribute",
         },
     )
-    transaction_id: None | str = field(
+    transaction_id: str | None = field(
         default=None,
         metadata={
             "name": "TransactionId",
             "type": "Attribute",
         },
     )
-    response_time: None | int = field(
+    response_time: int | None = field(
         default=None,
         metadata={
             "name": "ResponseTime",
             "type": "Attribute",
         },
     )
-    command_history: None | str = field(
+    command_history: str | None = field(
         default=None,
         metadata={
             "name": "CommandHistory",

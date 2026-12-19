@@ -56,8 +56,7 @@ class UsageParameterPriceVersionedChildStructure(
         name = "UsageParameterPrice_VersionedChildStructure"
 
     choice: (
-        None
-        | AdditionalDriverOptionRef
+        AdditionalDriverOptionRef
         | RentalOptionRef
         | RentalPenaltyPolicyRef
         | SalesOfferPackageEntitlementGivenRef
@@ -92,6 +91,7 @@ class UsageParameterPriceVersionedChildStructure(
         | ReservingRef
         | BookingPolicyRef
         | PurchaseWindowRef
+        | None
     ) = field(
         default=None,
         metadata={

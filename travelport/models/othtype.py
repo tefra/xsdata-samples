@@ -125,252 +125,252 @@ class Othtype:
     class Meta:
         name = "OTHType"
 
-    cat0: None | bool = field(
+    cat0: bool | None = field(
         default=None,
         metadata={
             "name": "Cat0",
             "type": "Attribute",
         },
     )
-    cat1: None | bool = field(
+    cat1: bool | None = field(
         default=None,
         metadata={
             "name": "Cat1",
             "type": "Attribute",
         },
     )
-    cat2: None | bool = field(
+    cat2: bool | None = field(
         default=None,
         metadata={
             "name": "Cat2",
             "type": "Attribute",
         },
     )
-    cat3: None | bool = field(
+    cat3: bool | None = field(
         default=None,
         metadata={
             "name": "Cat3",
             "type": "Attribute",
         },
     )
-    cat4: None | bool = field(
+    cat4: bool | None = field(
         default=None,
         metadata={
             "name": "Cat4",
             "type": "Attribute",
         },
     )
-    cat5: None | bool = field(
+    cat5: bool | None = field(
         default=None,
         metadata={
             "name": "Cat5",
             "type": "Attribute",
         },
     )
-    cat6: None | bool = field(
+    cat6: bool | None = field(
         default=None,
         metadata={
             "name": "Cat6",
             "type": "Attribute",
         },
     )
-    cat7: None | bool = field(
+    cat7: bool | None = field(
         default=None,
         metadata={
             "name": "Cat7",
             "type": "Attribute",
         },
     )
-    cat8: None | bool = field(
+    cat8: bool | None = field(
         default=None,
         metadata={
             "name": "Cat8",
             "type": "Attribute",
         },
     )
-    cat9: None | bool = field(
+    cat9: bool | None = field(
         default=None,
         metadata={
             "name": "Cat9",
             "type": "Attribute",
         },
     )
-    cat10: None | bool = field(
+    cat10: bool | None = field(
         default=None,
         metadata={
             "name": "Cat10",
             "type": "Attribute",
         },
     )
-    cat11: None | bool = field(
+    cat11: bool | None = field(
         default=None,
         metadata={
             "name": "Cat11",
             "type": "Attribute",
         },
     )
-    cat12: None | bool = field(
+    cat12: bool | None = field(
         default=None,
         metadata={
             "name": "Cat12",
             "type": "Attribute",
         },
     )
-    cat13: None | bool = field(
+    cat13: bool | None = field(
         default=None,
         metadata={
             "name": "Cat13",
             "type": "Attribute",
         },
     )
-    cat14: None | bool = field(
+    cat14: bool | None = field(
         default=None,
         metadata={
             "name": "Cat14",
             "type": "Attribute",
         },
     )
-    cat15: None | bool = field(
+    cat15: bool | None = field(
         default=None,
         metadata={
             "name": "Cat15",
             "type": "Attribute",
         },
     )
-    cat16: None | bool = field(
+    cat16: bool | None = field(
         default=None,
         metadata={
             "name": "Cat16",
             "type": "Attribute",
         },
     )
-    cat17: None | bool = field(
+    cat17: bool | None = field(
         default=None,
         metadata={
             "name": "Cat17",
             "type": "Attribute",
         },
     )
-    cat18: None | bool = field(
+    cat18: bool | None = field(
         default=None,
         metadata={
             "name": "Cat18",
             "type": "Attribute",
         },
     )
-    cat19: None | bool = field(
+    cat19: bool | None = field(
         default=None,
         metadata={
             "name": "Cat19",
             "type": "Attribute",
         },
     )
-    cat20: None | bool = field(
+    cat20: bool | None = field(
         default=None,
         metadata={
             "name": "Cat20",
             "type": "Attribute",
         },
     )
-    cat21: None | bool = field(
+    cat21: bool | None = field(
         default=None,
         metadata={
             "name": "Cat21",
             "type": "Attribute",
         },
     )
-    cat22: None | bool = field(
+    cat22: bool | None = field(
         default=None,
         metadata={
             "name": "Cat22",
             "type": "Attribute",
         },
     )
-    cat23: None | bool = field(
+    cat23: bool | None = field(
         default=None,
         metadata={
             "name": "Cat23",
             "type": "Attribute",
         },
     )
-    cat24: None | bool = field(
+    cat24: bool | None = field(
         default=None,
         metadata={
             "name": "Cat24",
             "type": "Attribute",
         },
     )
-    cat25: None | bool = field(
+    cat25: bool | None = field(
         default=None,
         metadata={
             "name": "Cat25",
             "type": "Attribute",
         },
     )
-    cat26: None | bool = field(
+    cat26: bool | None = field(
         default=None,
         metadata={
             "name": "Cat26",
             "type": "Attribute",
         },
     )
-    cat27: None | bool = field(
+    cat27: bool | None = field(
         default=None,
         metadata={
             "name": "Cat27",
             "type": "Attribute",
         },
     )
-    cat28: None | bool = field(
+    cat28: bool | None = field(
         default=None,
         metadata={
             "name": "Cat28",
             "type": "Attribute",
         },
     )
-    cat29: None | bool = field(
+    cat29: bool | None = field(
         default=None,
         metadata={
             "name": "Cat29",
             "type": "Attribute",
         },
     )
-    cat30: None | bool = field(
+    cat30: bool | None = field(
         default=None,
         metadata={
             "name": "Cat30",
             "type": "Attribute",
         },
     )
-    cat31: None | bool = field(
+    cat31: bool | None = field(
         default=None,
         metadata={
             "name": "Cat31",
             "type": "Attribute",
         },
     )
-    restrictive_dt: None | XmlDate = field(
+    restrictive_dt: XmlDate | None = field(
         default=None,
         metadata={
             "name": "RestrictiveDt",
             "type": "Attribute",
         },
     )
-    surcharge_amt: None | Decimal = field(
+    surcharge_amt: Decimal | None = field(
         default=None,
         metadata={
             "name": "SurchargeAmt",
             "type": "Attribute",
         },
     )
-    not_usacity: None | bool = field(
+    not_usacity: bool | None = field(
         default=None,
         metadata={
             "name": "NotUSACity",
             "type": "Attribute",
         },
     )
-    missing_rules: None | bool = field(
+    missing_rules: bool | None = field(
         default=None,
         metadata={
             "name": "MissingRules",

@@ -22,7 +22,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class LiabilityType(RiskElementType):
-    rating: None | CodeType = field(
+    rating: CodeType | None = field(
         default=None,
         metadata={
             "name": "Rating",
@@ -30,7 +30,7 @@ class LiabilityType(RiskElementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    share_capital: None | NumericType = field(
+    share_capital: NumericType | None = field(
         default=None,
         metadata={
             "name": "ShareCapital",
@@ -38,7 +38,7 @@ class LiabilityType(RiskElementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    liablity_type: None | CodeDescriptionType = field(
+    liablity_type: CodeDescriptionType | None = field(
         default=None,
         metadata={
             "name": "LiablityType",

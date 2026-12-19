@@ -32,14 +32,14 @@ class TypePolicyReferenceHistory2(TypeKeyElement2):
     class Meta:
         name = "typePolicyReferenceHistory"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -48,14 +48,14 @@ class TypePolicyReferenceHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    controlling_profile_id: None | int = field(
+    controlling_profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ControllingProfileID",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -64,7 +64,7 @@ class TypePolicyReferenceHistory2(TypeKeyElement2):
             "max_inclusive": 99,
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "Desc",

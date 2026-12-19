@@ -20,7 +20,7 @@ class ResidentialQualificationEligibilityVersionedChildStructure(
     class Meta:
         name = "ResidentialQualificationEligibility_VersionedChildStructure"
 
-    residential_qualification_ref: None | ResidentialQualificationRef = field(
+    residential_qualification_ref: ResidentialQualificationRef | None = field(
         default=None,
         metadata={
             "name": "ResidentialQualificationRef",
@@ -28,7 +28,7 @@ class ResidentialQualificationEligibilityVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    residency_type: None | ResidenceTypeEnumeration = field(
+    residency_type: ResidenceTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "ResidencyType",
@@ -36,7 +36,7 @@ class ResidentialQualificationEligibilityVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -44,7 +44,7 @@ class ResidentialQualificationEligibilityVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",

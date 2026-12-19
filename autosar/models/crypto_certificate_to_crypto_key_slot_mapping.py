@@ -35,7 +35,7 @@ class CryptoCertificateToCryptoKeySlotMapping:
         name = "CRYPTO-CERTIFICATE-TO-CRYPTO-KEY-SLOT-MAPPING"
 
     crypto_certificate_ref: (
-        None | CryptoCertificateToCryptoKeySlotMapping.CryptoCertificateRef
+        CryptoCertificateToCryptoKeySlotMapping.CryptoCertificateRef | None
     ) = field(
         default=None,
         metadata={
@@ -45,7 +45,7 @@ class CryptoCertificateToCryptoKeySlotMapping:
         },
     )
     crypto_key_slot_refs: (
-        None | CryptoCertificateToCryptoKeySlotMapping.CryptoKeySlotRefs
+        CryptoCertificateToCryptoKeySlotMapping.CryptoKeySlotRefs | None
     ) = field(
         default=None,
         metadata={
@@ -54,14 +54,14 @@ class CryptoCertificateToCryptoKeySlotMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

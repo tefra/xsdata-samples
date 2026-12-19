@@ -27,7 +27,7 @@ class FareFamily:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    flight_spec: None | FlightSpec = field(
+    flight_spec: FlightSpec | None = field(
         default=None,
         metadata={
             "name": "FlightSpec",
@@ -56,7 +56,7 @@ class FareFamily:
             "max_length": 20,
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

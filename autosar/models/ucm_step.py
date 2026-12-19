@@ -94,7 +94,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | UcmStep.ShortNameFragments = field(
+    short_name_fragments: UcmStep.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -102,7 +102,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -110,7 +110,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -118,7 +118,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -126,7 +126,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -134,7 +134,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -142,7 +142,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | UcmStep.Annotations = field(
+    annotations: UcmStep.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -150,7 +150,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    software_package_steps: None | UcmStep.SoftwarePackageSteps = field(
+    software_package_steps: UcmStep.SoftwarePackageSteps | None = field(
         default=None,
         metadata={
             "name": "SOFTWARE-PACKAGE-STEPS",
@@ -158,7 +158,7 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ucm_ref: None | UcmStep.UcmRef = field(
+    ucm_ref: UcmStep.UcmRef | None = field(
         default=None,
         metadata={
             "name": "UCM-REF",
@@ -166,14 +166,14 @@ class UcmStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -181,7 +181,7 @@ class UcmStep:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

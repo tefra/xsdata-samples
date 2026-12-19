@@ -23,7 +23,7 @@ class TCallableElement(TRootElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    io_specification: None | IoSpecification = field(
+    io_specification: IoSpecification | None = field(
         default=None,
         metadata={
             "name": "ioSpecification",
@@ -39,7 +39,7 @@ class TCallableElement(TRootElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

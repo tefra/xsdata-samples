@@ -52,7 +52,7 @@ class VariableInComponentInstanceRef:
         },
     )
     context_port_prototype_ref: (
-        None | VariableInComponentInstanceRef.ContextPortPrototypeRef
+        VariableInComponentInstanceRef.ContextPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class VariableInComponentInstanceRef:
         },
     )
     root_variable_data_prototype_ref: (
-        None | VariableInComponentInstanceRef.RootVariableDataPrototypeRef
+        VariableInComponentInstanceRef.RootVariableDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -82,7 +82,7 @@ class VariableInComponentInstanceRef:
         },
     )
     target_data_protoype_ref: (
-        None | VariableInComponentInstanceRef.TargetDataProtoypeRef
+        VariableInComponentInstanceRef.TargetDataProtoypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -91,14 +91,14 @@ class VariableInComponentInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -23,7 +23,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class GeoCodedAddressType(AddressType):
-    geocoded_addres_line1: None | str = field(
+    geocoded_addres_line1: str | None = field(
         default=None,
         metadata={
             "name": "GeocodedAddresLine1",
@@ -31,7 +31,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    geocoded_addres_line2: None | str = field(
+    geocoded_addres_line2: str | None = field(
         default=None,
         metadata={
             "name": "GeocodedAddresLine2",
@@ -39,7 +39,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    geocoded_state: None | str = field(
+    geocoded_state: str | None = field(
         default=None,
         metadata={
             "name": "GeocodedState",
@@ -47,7 +47,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    geocoded_town: None | str = field(
+    geocoded_town: str | None = field(
         default=None,
         metadata={
             "name": "GeocodedTown",
@@ -55,7 +55,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    geocoded_zip_code: None | str = field(
+    geocoded_zip_code: str | None = field(
         default=None,
         metadata={
             "name": "GeocodedZipCode",
@@ -63,7 +63,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    geocoded_country: None | CountryGbotype = field(
+    geocoded_country: CountryGbotype | None = field(
         default=None,
         metadata={
             "name": "GeocodedCountry",
@@ -71,7 +71,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    geocoded_accuracy: None | GeocodedAccuracyEnum = field(
+    geocoded_accuracy: GeocodedAccuracyEnum | None = field(
         default=None,
         metadata={
             "name": "GeocodedAccuracy",
@@ -79,7 +79,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    global_position_address: None | GeographicLocationType = field(
+    global_position_address: GeographicLocationType | None = field(
         default=None,
         metadata={
             "name": "GlobalPositionAddress",
@@ -87,7 +87,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    cresta_zone: None | CrestaZoneType = field(
+    cresta_zone: CrestaZoneType | None = field(
         default=None,
         metadata={
             "name": "CrestaZone",
@@ -95,7 +95,7 @@ class GeoCodedAddressType(AddressType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    accuracy_level: None | str = field(
+    accuracy_level: str | None = field(
         default=None,
         metadata={
             "name": "AccuracyLevel",

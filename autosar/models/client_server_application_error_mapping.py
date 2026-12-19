@@ -36,7 +36,7 @@ class ClientServerApplicationErrorMapping:
         name = "CLIENT-SERVER-APPLICATION-ERROR-MAPPING"
 
     first_application_error_ref: (
-        None | ClientServerApplicationErrorMapping.FirstApplicationErrorRef
+        ClientServerApplicationErrorMapping.FirstApplicationErrorRef | None
     ) = field(
         default=None,
         metadata={
@@ -46,7 +46,7 @@ class ClientServerApplicationErrorMapping:
         },
     )
     second_application_error_ref: (
-        None | ClientServerApplicationErrorMapping.SecondApplicationErrorRef
+        ClientServerApplicationErrorMapping.SecondApplicationErrorRef | None
     ) = field(
         default=None,
         metadata={
@@ -55,14 +55,14 @@ class ClientServerApplicationErrorMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

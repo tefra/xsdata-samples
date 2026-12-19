@@ -61,7 +61,7 @@ class ParkingUsageScenario:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    event_parking_type: None | PublicEventTypeEnum = field(
+    event_parking_type: PublicEventTypeEnum | None = field(
         default=None,
         metadata={
             "name": "eventParkingType",
@@ -69,7 +69,7 @@ class ParkingUsageScenario:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    event_parking_type2: None | PublicEventType2Enum = field(
+    event_parking_type2: PublicEventType2Enum | None = field(
         default=None,
         metadata={
             "name": "eventParkingType2",
@@ -77,7 +77,7 @@ class ParkingUsageScenario:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    scenario_availability: None | OverallPeriod = field(
+    scenario_availability: OverallPeriod | None = field(
         default=None,
         metadata={
             "name": "scenarioAvailability",
@@ -85,7 +85,7 @@ class ParkingUsageScenario:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    parking_usage_scenario_extension: None | ExtensionType = field(
+    parking_usage_scenario_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingUsageScenarioExtension",

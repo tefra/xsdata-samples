@@ -40,7 +40,7 @@ class InvalidationPolicy:
     class Meta:
         name = "INVALIDATION-POLICY"
 
-    data_element_ref: None | InvalidationPolicy.DataElementRef = field(
+    data_element_ref: InvalidationPolicy.DataElementRef | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-REF",
@@ -48,7 +48,7 @@ class InvalidationPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    handle_invalid: None | HandleInvalidEnum = field(
+    handle_invalid: HandleInvalidEnum | None = field(
         default=None,
         metadata={
             "name": "HANDLE-INVALID",
@@ -56,14 +56,14 @@ class InvalidationPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

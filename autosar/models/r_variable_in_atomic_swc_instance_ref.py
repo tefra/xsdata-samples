@@ -34,7 +34,7 @@ class RVariableInAtomicSwcInstanceRef:
         name = "R-VARIABLE-IN-ATOMIC-SWC-INSTANCE-REF"
 
     context_r_port_ref: (
-        None | RVariableInAtomicSwcInstanceRef.ContextRPortRef
+        RVariableInAtomicSwcInstanceRef.ContextRPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class RVariableInAtomicSwcInstanceRef:
         },
     )
     target_data_element_ref: (
-        None | RVariableInAtomicSwcInstanceRef.TargetDataElementRef
+        RVariableInAtomicSwcInstanceRef.TargetDataElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,14 +53,14 @@ class RVariableInAtomicSwcInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -12,7 +12,7 @@ class MatcherList:
     class Meta:
         name = "matcherList"
 
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

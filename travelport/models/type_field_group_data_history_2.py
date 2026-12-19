@@ -39,14 +39,14 @@ class TypeFieldGroupDataHistory2(TypeKeyElement2):
             "max_occurs": 999,
         },
     )
-    field_group_id: None | str = field(
+    field_group_id: str | None = field(
         default=None,
         metadata={
             "name": "FieldGroupID",
             "type": "Attribute",
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

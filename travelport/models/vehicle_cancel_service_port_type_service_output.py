@@ -23,7 +23,7 @@ class VehicleCancelServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        vehicle_cancel_rsp: None | VehicleCancelRsp = field(
+        vehicle_cancel_rsp: VehicleCancelRsp | None = field(
             default=None,
             metadata={
                 "name": "VehicleCancelRsp",
@@ -31,7 +31,7 @@ class VehicleCancelServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/universal_v52_0",
             },
         )
-        fault: None | VehicleCancelServicePortTypeServiceOutput.Body.Fault = (
+        fault: VehicleCancelServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class VehicleCancelServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class VehicleCancelServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | VehicleCancelServicePortTypeServiceOutput.Body.Fault.Detail
+                VehicleCancelServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class VehicleCancelServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

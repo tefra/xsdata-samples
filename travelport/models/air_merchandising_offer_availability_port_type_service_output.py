@@ -26,7 +26,7 @@ class AirMerchandisingOfferAvailabilityPortTypeServiceOutput:
     @dataclass(kw_only=True)
     class Body:
         air_merchandising_offer_availability_rsp: (
-            None | AirMerchandisingOfferAvailabilityRsp
+            AirMerchandisingOfferAvailabilityRsp | None
         ) = field(
             default=None,
             metadata={
@@ -36,8 +36,8 @@ class AirMerchandisingOfferAvailabilityPortTypeServiceOutput:
             },
         )
         fault: (
-            None
-            | AirMerchandisingOfferAvailabilityPortTypeServiceOutput.Body.Fault
+            AirMerchandisingOfferAvailabilityPortTypeServiceOutput.Body.Fault
+            | None
         ) = field(
             default=None,
             metadata={
@@ -60,7 +60,7 @@ class AirMerchandisingOfferAvailabilityPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -68,8 +68,8 @@ class AirMerchandisingOfferAvailabilityPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | AirMerchandisingOfferAvailabilityPortTypeServiceOutput.Body.Fault.Detail
+                AirMerchandisingOfferAvailabilityPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -80,7 +80,7 @@ class AirMerchandisingOfferAvailabilityPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

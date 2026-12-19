@@ -50,7 +50,7 @@ class Collection:
             "type": "Attribute",
         }
     )
-    multi_resolution: None | CollectionMultiResolution = field(
+    multi_resolution: CollectionMultiResolution | None = field(
         default=None,
         metadata={
             "name": "multi-resolution",

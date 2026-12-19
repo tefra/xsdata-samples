@@ -31,7 +31,7 @@ class BaseSimpleComponentType(BaseComponentType):
         characteristic.</description>
     """
 
-    name_text: None | TextType = field(
+    name_text: TextType | None = field(
         default=None,
         metadata={
             "name": "NameText",
@@ -39,7 +39,7 @@ class BaseSimpleComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    desc_text: None | TextType = field(
+    desc_text: TextType | None = field(
         default=None,
         metadata={
             "name": "DescText",
@@ -47,7 +47,7 @@ class BaseSimpleComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    full_name: None | TextType = field(
+    full_name: TextType | None = field(
         default=None,
         metadata={
             "name": "FullName",
@@ -55,7 +55,7 @@ class BaseSimpleComponentType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    type_code: None | CodeType = field(
+    type_code: CodeType | None = field(
         default=None,
         metadata={
             "name": "TypeCode",

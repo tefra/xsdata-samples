@@ -22,21 +22,21 @@ class RailCoachDetails:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    rail_coach_number: None | str = field(
+    rail_coach_number: str | None = field(
         default=None,
         metadata={
             "name": "RailCoachNumber",
             "type": "Attribute",
         },
     )
-    available_rail_seats: None | str = field(
+    available_rail_seats: str | None = field(
         default=None,
         metadata={
             "name": "AvailableRailSeats",
             "type": "Attribute",
         },
     )
-    rail_seat_map_availability: None | bool = field(
+    rail_seat_map_availability: bool | None = field(
         default=None,
         metadata={
             "name": "RailSeatMapAvailability",

@@ -52,7 +52,7 @@ class SubscriptionType:
             "pattern": r".+\.base\.Agency=.+:AGENCIES\(.+\).+|.+\.base\.DataConsumer=.+:DATA_CONSUMERS\(.+\).+|.+\.base\.DataProvider=.+:DATA_PROVIDERS\(.+\).+|.+\.base\.MetadataProvider=.+:METADATA_PROVIDERS\(.+\).+|.+\.base\.OrganisationUnit=.+",
         }
     )
-    registry_urn: None | str = field(
+    registry_urn: str | None = field(
         default=None,
         metadata={
             "name": "RegistryURN",
@@ -76,7 +76,7 @@ class SubscriptionType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/registry",
         },
     )
-    subscriber_assigned_id: None | str = field(
+    subscriber_assigned_id: str | None = field(
         default=None,
         metadata={
             "name": "SubscriberAssignedID",

@@ -41,7 +41,7 @@ class SwcBswSynchronizedModeGroupPrototype:
         name = "SWC-BSW-SYNCHRONIZED-MODE-GROUP-PROTOTYPE"
 
     bsw_mode_group_ref: (
-        None | SwcBswSynchronizedModeGroupPrototype.BswModeGroupRef
+        SwcBswSynchronizedModeGroupPrototype.BswModeGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -50,7 +50,7 @@ class SwcBswSynchronizedModeGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    swc_mode_group_iref: None | PModeGroupInAtomicSwcInstanceRef = field(
+    swc_mode_group_iref: PModeGroupInAtomicSwcInstanceRef | None = field(
         default=None,
         metadata={
             "name": "SWC-MODE-GROUP-IREF",
@@ -58,7 +58,7 @@ class SwcBswSynchronizedModeGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -66,14 +66,14 @@ class SwcBswSynchronizedModeGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

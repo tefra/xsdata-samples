@@ -15,7 +15,7 @@ class SituationRecordExtensionType:
         name = "_SituationRecordExtensionType"
 
     situation_record_extended_approved: (
-        None | SituationRecordExtendedApproved
+        SituationRecordExtendedApproved | None
     ) = field(
         default=None,
         metadata={

@@ -39,7 +39,7 @@ class AnnotationType:
         an annotation. It can be used to disambiguate annotations.
     """
 
-    annotation_title: None | str = field(
+    annotation_title: str | None = field(
         default=None,
         metadata={
             "name": "AnnotationTitle",
@@ -47,7 +47,7 @@ class AnnotationType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common",
         },
     )
-    annotation_type: None | str = field(
+    annotation_type: str | None = field(
         default=None,
         metadata={
             "name": "AnnotationType",
@@ -71,7 +71,7 @@ class AnnotationType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common",
         },
     )
-    annotation_value: None | str = field(
+    annotation_value: str | None = field(
         default=None,
         metadata={
             "name": "AnnotationValue",
@@ -79,7 +79,7 @@ class AnnotationType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

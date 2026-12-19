@@ -29,8 +29,7 @@ class TransportModeStructure:
         }
     )
     choice: (
-        None
-        | AirSubmode
+        AirSubmode
         | BusSubmode
         | CoachSubmode
         | FunicularSubmode
@@ -42,6 +41,7 @@ class TransportModeStructure:
         | SnowAndIceSubmode
         | TaxiSubmode
         | SelfDriveSubmode
+        | None
     ) = field(
         default=None,
         metadata={

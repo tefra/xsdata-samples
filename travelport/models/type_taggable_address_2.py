@@ -38,7 +38,7 @@ class TypeTaggableAddress2(TypeAddress2):
             "max_occurs": 999,
         },
     )
-    delivery_description: None | str = field(
+    delivery_description: str | None = field(
         default=None,
         metadata={
             "name": "DeliveryDescription",
@@ -47,14 +47,14 @@ class TypeTaggableAddress2(TypeAddress2):
             "max_length": 255,
         },
     )
-    purpose: None | TypeContactPurpose2 = field(
+    purpose: TypeContactPurpose2 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

@@ -21,14 +21,14 @@ class BrandModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    fare_family_display: None | BrandModifiers.FareFamilyDisplay = field(
+    fare_family_display: BrandModifiers.FareFamilyDisplay | None = field(
         default=None,
         metadata={
             "name": "FareFamilyDisplay",
             "type": "Element",
         },
     )
-    basic_details_only: None | BrandModifiers.BasicDetailsOnly = field(
+    basic_details_only: BrandModifiers.BasicDetailsOnly | None = field(
         default=None,
         metadata={
             "name": "BasicDetailsOnly",

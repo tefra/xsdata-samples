@@ -39,35 +39,35 @@ class TelephoneType:
             formatted.
     """
 
-    share_synch_ind: None | TelephoneTypeShareSynchInd = field(
+    share_synch_ind: TelephoneTypeShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: None | TelephoneTypeShareMarketInd = field(
+    share_market_ind: TelephoneTypeShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
             "type": "Attribute",
         },
     )
-    phone_location_type: None | str = field(
+    phone_location_type: str | None = field(
         default=None,
         metadata={
             "name": "PhoneLocationType",
             "type": "Attribute",
         },
     )
-    phone_tech_type: None | str = field(
+    phone_tech_type: str | None = field(
         default=None,
         metadata={
             "name": "PhoneTechType",
             "type": "Attribute",
         },
     )
-    country_access_code: None | str = field(
+    country_access_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryAccessCode",
@@ -75,7 +75,7 @@ class TelephoneType:
             "pattern": r"[0-9]{1,3}",
         },
     )
-    area_city_code: None | str = field(
+    area_city_code: str | None = field(
         default=None,
         metadata={
             "name": "AreaCityCode",
@@ -91,7 +91,7 @@ class TelephoneType:
             "max_length": 32,
         }
     )
-    extension: None | str = field(
+    extension: str | None = field(
         default=None,
         metadata={
             "name": "Extension",
@@ -99,7 +99,7 @@ class TelephoneType:
             "pattern": r"[0-9]{1,5}",
         },
     )
-    pin: None | str = field(
+    pin: str | None = field(
         default=None,
         metadata={
             "name": "PIN",

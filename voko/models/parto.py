@@ -11,19 +11,19 @@ class Parto:
     class Meta:
         name = "parto"
 
-    lng: None | str = field(
+    lng: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    sekcio: None | Sekcio = field(
+    sekcio: Sekcio | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    art: None | Art = field(
+    art: Art | None = field(
         default=None,
         metadata={
             "type": "Element",

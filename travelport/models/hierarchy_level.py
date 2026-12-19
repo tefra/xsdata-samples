@@ -74,7 +74,7 @@ class HierarchyLevel:
             "type": "Attribute",
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -83,14 +83,14 @@ class HierarchyLevel:
             "max_length": 255,
         },
     )
-    template_id: None | int = field(
+    template_id: int | None = field(
         default=None,
         metadata={
             "name": "TemplateID",
             "type": "Attribute",
         },
     )
-    template_version: None | int = field(
+    template_version: int | None = field(
         default=None,
         metadata={
             "name": "TemplateVersion",

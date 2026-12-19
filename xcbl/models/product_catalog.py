@@ -84,7 +84,7 @@ class BaseProductNumber:
 
 @dataclass(kw_only=True)
 class Buyer:
-    partner_ref: None | str = field(
+    partner_ref: str | None = field(
         default=None,
         metadata={
             "name": "PartnerRef",
@@ -273,7 +273,7 @@ class LongDescription:
             "required": True,
         },
     )
-    description_purpose: None | str = field(
+    description_purpose: str | None = field(
         default=None,
         metadata={
             "name": "DescriptionPurpose",
@@ -295,7 +295,7 @@ class ManuPartNumber:
 
 @dataclass(kw_only=True)
 class Manufacturer:
-    partner_ref: None | str = field(
+    partner_ref: str | None = field(
         default=None,
         metadata={
             "name": "PartnerRef",
@@ -523,7 +523,7 @@ class AttributeType:
             "required": True,
         },
     )
-    max_size: None | str = field(
+    max_size: str | None = field(
         default=None,
         metadata={
             "name": "MaxSize",
@@ -613,28 +613,28 @@ class DefaultCurrency:
 
 @dataclass(kw_only=True)
 class ExternalItemRef:
-    catalog_provider_idref: None | CatalogProviderIdref = field(
+    catalog_provider_idref: CatalogProviderIdref | None = field(
         default=None,
         metadata={
             "name": "CatalogProviderIDRef",
             "type": "Element",
         },
     )
-    catalog_idref: None | CatalogIdref = field(
+    catalog_idref: CatalogIdref | None = field(
         default=None,
         metadata={
             "name": "CatalogIDRef",
             "type": "Element",
         },
     )
-    product_idref: None | ProductIdref = field(
+    product_idref: ProductIdref | None = field(
         default=None,
         metadata={
             "name": "ProductIDRef",
             "type": "Element",
         },
     )
-    item_guid: None | ItemGuid = field(
+    item_guid: ItemGuid | None = field(
         default=None,
         metadata={
             "name": "ItemGUID",
@@ -663,7 +663,7 @@ class PartnerRelationship:
             "type": "Element",
         }
     )
-    partner_relationship_coded_other: None | PartnerRelationshipCodedOther = (
+    partner_relationship_coded_other: PartnerRelationshipCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -682,14 +682,14 @@ class ProductAttachment:
             "type": "Element",
         }
     )
-    attachment_purpose: None | AttachmentPurpose = field(
+    attachment_purpose: AttachmentPurpose | None = field(
         default=None,
         metadata={
             "name": "AttachmentPurpose",
             "type": "Element",
         },
     )
-    attachment_mimetype: None | AttachmentMimetype = field(
+    attachment_mimetype: AttachmentMimetype | None = field(
         default=None,
         metadata={
             "name": "AttachmentMIMEType",
@@ -780,7 +780,7 @@ class Uom:
             "type": "Element",
         }
     )
-    uomcoded_other: None | UomcodedOther = field(
+    uomcoded_other: UomcodedOther | None = field(
         default=None,
         metadata={
             "name": "UOMCodedOther",
@@ -801,21 +801,21 @@ class AttributeUnit:
 
 @dataclass(kw_only=True)
 class CatalogProvider:
-    provider_id: None | str = field(
+    provider_id: str | None = field(
         default=None,
         metadata={
             "name": "ProviderID",
             "type": "Attribute",
         },
     )
-    party: None | Party = field(
+    party: Party | None = field(
         default=None,
         metadata={
             "name": "Party",
             "type": "Element",
         },
     )
-    catalog_system: None | CatalogSystem = field(
+    catalog_system: CatalogSystem | None = field(
         default=None,
         metadata={
             "name": "CatalogSystem",
@@ -865,7 +865,7 @@ class LeadTimeUom:
 
 @dataclass(kw_only=True)
 class Partner:
-    partner_id: None | str = field(
+    partner_id: str | None = field(
         default=None,
         metadata={
             "name": "PartnerID",
@@ -880,14 +880,14 @@ class Partner:
             "required": True,
         },
     )
-    action: None | Action = field(
+    action: Action | None = field(
         default=None,
         metadata={
             "name": "Action",
             "type": "Element",
         },
     )
-    party: None | Party = field(
+    party: Party | None = field(
         default=None,
         metadata={
             "name": "Party",
@@ -905,7 +905,7 @@ class Partner:
 
 @dataclass(kw_only=True)
 class PriceCatalog:
-    action: None | Action = field(
+    action: Action | None = field(
         default=None,
         metadata={
             "name": "Action",
@@ -918,14 +918,14 @@ class PriceCatalog:
             "type": "Element",
         }
     )
-    valid_from: None | ValidFrom = field(
+    valid_from: ValidFrom | None = field(
         default=None,
         metadata={
             "name": "ValidFrom",
             "type": "Element",
         },
     )
-    valid_until: None | ValidUntil = field(
+    valid_until: ValidUntil | None = field(
         default=None,
         metadata={
             "name": "ValidUntil",
@@ -942,63 +942,63 @@ class ProductPrice:
             "type": "Element",
         }
     )
-    price_type: None | PriceType = field(
+    price_type: PriceType | None = field(
         default=None,
         metadata={
             "name": "PriceType",
             "type": "Element",
         },
     )
-    currency: None | Currency = field(
+    currency: Currency | None = field(
         default=None,
         metadata={
             "name": "Currency",
             "type": "Element",
         },
     )
-    uom: None | Uom = field(
+    uom: Uom | None = field(
         default=None,
         metadata={
             "name": "UOM",
             "type": "Element",
         },
     )
-    minimum_quantity: None | MinimumQuantity = field(
+    minimum_quantity: MinimumQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumQuantity",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "ShortDescription",
             "type": "Element",
         },
     )
-    valid_from: None | ValidFrom = field(
+    valid_from: ValidFrom | None = field(
         default=None,
         metadata={
             "name": "ValidFrom",
             "type": "Element",
         },
     )
-    valid_until: None | ValidUntil = field(
+    valid_until: ValidUntil | None = field(
         default=None,
         metadata={
             "name": "ValidUntil",
             "type": "Element",
         },
     )
-    buyer: None | Buyer = field(
+    buyer: Buyer | None = field(
         default=None,
         metadata={
             "name": "Buyer",
             "type": "Element",
         },
     )
-    price_basis_quant: None | PriceBasisQuant = field(
+    price_basis_quant: PriceBasisQuant | None = field(
         default=None,
         metadata={
             "name": "PriceBasisQuant",
@@ -1009,28 +1009,28 @@ class ProductPrice:
 
 @dataclass(kw_only=True)
 class SupplierAccount:
-    action: None | Action = field(
+    action: Action | None = field(
         default=None,
         metadata={
             "name": "Action",
             "type": "Element",
         },
     )
-    supplier_account_id: None | SupplierAccountId = field(
+    supplier_account_id: SupplierAccountId | None = field(
         default=None,
         metadata={
             "name": "SupplierAccountID",
             "type": "Element",
         },
     )
-    buyer_identifier: None | BuyerIdentifier = field(
+    buyer_identifier: BuyerIdentifier | None = field(
         default=None,
         metadata={
             "name": "BuyerIdentifier",
             "type": "Element",
         },
     )
-    is_public_account: None | IsPublicAccount = field(
+    is_public_account: IsPublicAccount | None = field(
         default=None,
         metadata={
             "name": "IsPublicAccount",
@@ -1067,14 +1067,14 @@ class CategoryAttribute:
             "type": "Element",
         }
     )
-    default_uom: None | DefaultUom = field(
+    default_uom: DefaultUom | None = field(
         default=None,
         metadata={
             "name": "DefaultUOM",
             "type": "Element",
         },
     )
-    is_required: None | IsRequired = field(
+    is_required: IsRequired | None = field(
         default=None,
         metadata={
             "name": "IsRequired",
@@ -1103,7 +1103,7 @@ class ObjectAttribute:
             "type": "Element",
         }
     )
-    attribute_unit: None | AttributeUnit = field(
+    attribute_unit: AttributeUnit | None = field(
         default=None,
         metadata={
             "name": "AttributeUnit",
@@ -1162,42 +1162,42 @@ class ProductVendorData:
             "type": "Attribute",
         }
     )
-    vendor_idref: None | VendorIdref = field(
+    vendor_idref: VendorIdref | None = field(
         default=None,
         metadata={
             "name": "VendorIDRef",
             "type": "Element",
         },
     )
-    vendor_part_number: None | VendorPartNumber = field(
+    vendor_part_number: VendorPartNumber | None = field(
         default=None,
         metadata={
             "name": "VendorPartNumber",
             "type": "Element",
         },
     )
-    lead_time: None | LeadTime = field(
+    lead_time: LeadTime | None = field(
         default=None,
         metadata={
             "name": "LeadTime",
             "type": "Element",
         },
     )
-    lead_time_uom: None | LeadTimeUom = field(
+    lead_time_uom: LeadTimeUom | None = field(
         default=None,
         metadata={
             "name": "LeadTimeUOM",
             "type": "Element",
         },
     )
-    catalog_contract: None | CatalogContract = field(
+    catalog_contract: CatalogContract | None = field(
         default=None,
         metadata={
             "name": "CatalogContract",
             "type": "Element",
         },
     )
-    min_order: None | MinOrder = field(
+    min_order: MinOrder | None = field(
         default=None,
         metadata={
             "name": "MinOrder",
@@ -1233,7 +1233,7 @@ class CatalogHeader:
             "type": "Element",
         }
     )
-    catalog_date: None | CatalogDate = field(
+    catalog_date: CatalogDate | None = field(
         default=None,
         metadata={
             "name": "CatalogDate",
@@ -1246,98 +1246,98 @@ class CatalogHeader:
             "type": "Element",
         }
     )
-    catalog_pretty_name: None | CatalogPrettyName = field(
+    catalog_pretty_name: CatalogPrettyName | None = field(
         default=None,
         metadata={
             "name": "CatalogPrettyName",
             "type": "Element",
         },
     )
-    catalog_logo_url: None | CatalogLogoUrl = field(
+    catalog_logo_url: CatalogLogoUrl | None = field(
         default=None,
         metadata={
             "name": "CatalogLogoURL",
             "type": "Element",
         },
     )
-    list_of_partners: None | ListOfPartners = field(
+    list_of_partners: ListOfPartners | None = field(
         default=None,
         metadata={
             "name": "ListOfPartners",
             "type": "Element",
         },
     )
-    catalog_audience: None | CatalogAudience = field(
+    catalog_audience: CatalogAudience | None = field(
         default=None,
         metadata={
             "name": "CatalogAudience",
             "type": "Element",
         },
     )
-    pricing_information: None | PricingInformation = field(
+    pricing_information: PricingInformation | None = field(
         default=None,
         metadata={
             "name": "PricingInformation",
             "type": "Element",
         },
     )
-    supplier_account_information: None | SupplierAccountInformation = field(
+    supplier_account_information: SupplierAccountInformation | None = field(
         default=None,
         metadata={
             "name": "SupplierAccountInformation",
             "type": "Element",
         },
     )
-    valid_from: None | ValidFrom = field(
+    valid_from: ValidFrom | None = field(
         default=None,
         metadata={
             "name": "ValidFrom",
             "type": "Element",
         },
     )
-    valid_until: None | ValidUntil = field(
+    valid_until: ValidUntil | None = field(
         default=None,
         metadata={
             "name": "ValidUntil",
             "type": "Element",
         },
     )
-    catalog_version: None | CatalogVersion = field(
+    catalog_version: CatalogVersion | None = field(
         default=None,
         metadata={
             "name": "CatalogVersion",
             "type": "Element",
         },
     )
-    default_language: None | DefaultLanguage = field(
+    default_language: DefaultLanguage | None = field(
         default=None,
         metadata={
             "name": "DefaultLanguage",
             "type": "Element",
         },
     )
-    default_currency: None | DefaultCurrency = field(
+    default_currency: DefaultCurrency | None = field(
         default=None,
         metadata={
             "name": "DefaultCurrency",
             "type": "Element",
         },
     )
-    is_replacement: None | IsReplacement = field(
+    is_replacement: IsReplacement | None = field(
         default=None,
         metadata={
             "name": "IsReplacement",
             "type": "Element",
         },
     )
-    is_price_update: None | IsPriceUpdate = field(
+    is_price_update: IsPriceUpdate | None = field(
         default=None,
         metadata={
             "name": "IsPriceUpdate",
             "type": "Element",
         },
     )
-    is_multi_vendor: None | IsMultiVendor = field(
+    is_multi_vendor: IsMultiVendor | None = field(
         default=None,
         metadata={
             "name": "IsMultiVendor",
@@ -1385,7 +1385,7 @@ class Product:
             "tokens": True,
         },
     )
-    action: None | Action = field(
+    action: Action | None = field(
         default=None,
         metadata={
             "name": "Action",
@@ -1398,21 +1398,21 @@ class Product:
             "type": "Element",
         }
     )
-    base_product_number: None | BaseProductNumber = field(
+    base_product_number: BaseProductNumber | None = field(
         default=None,
         metadata={
             "name": "BaseProductNumber",
             "type": "Element",
         },
     )
-    schema_category_ref_list: None | SchemaCategoryRefList = field(
+    schema_category_ref_list: SchemaCategoryRefList | None = field(
         default=None,
         metadata={
             "name": "SchemaCategoryRefList",
             "type": "Element",
         },
     )
-    product_idextension: None | ProductIdextension = field(
+    product_idextension: ProductIdextension | None = field(
         default=None,
         metadata={
             "name": "ProductIDExtension",
@@ -1426,7 +1426,7 @@ class Product:
             "type": "Element",
         },
     )
-    product_idstandard: None | ProductIdstandard = field(
+    product_idstandard: ProductIdstandard | None = field(
         default=None,
         metadata={
             "name": "ProductIDStandard",
@@ -1440,21 +1440,21 @@ class Product:
             "type": "Element",
         },
     )
-    uom: None | Uom = field(
+    uom: Uom | None = field(
         default=None,
         metadata={
             "name": "UOM",
             "type": "Element",
         },
     )
-    comparable_uom: None | ComparableUom = field(
+    comparable_uom: ComparableUom | None = field(
         default=None,
         metadata={
             "name": "ComparableUOM",
             "type": "Element",
         },
     )
-    comparable_uomconversion_factor: None | ComparableUomconversionFactor = (
+    comparable_uomconversion_factor: ComparableUomconversionFactor | None = (
         field(
             default=None,
             metadata={
@@ -1463,63 +1463,63 @@ class Product:
             },
         )
     )
-    manufacturer: None | Manufacturer = field(
+    manufacturer: Manufacturer | None = field(
         default=None,
         metadata={
             "name": "Manufacturer",
             "type": "Element",
         },
     )
-    manu_part_number: None | ManuPartNumber = field(
+    manu_part_number: ManuPartNumber | None = field(
         default=None,
         metadata={
             "name": "ManuPartNumber",
             "type": "Element",
         },
     )
-    lead_time: None | LeadTime = field(
+    lead_time: LeadTime | None = field(
         default=None,
         metadata={
             "name": "LeadTime",
             "type": "Element",
         },
     )
-    lead_time_uom: None | LeadTimeUom = field(
+    lead_time_uom: LeadTimeUom | None = field(
         default=None,
         metadata={
             "name": "LeadTimeUOM",
             "type": "Element",
         },
     )
-    valid_from: None | ValidFrom = field(
+    valid_from: ValidFrom | None = field(
         default=None,
         metadata={
             "name": "ValidFrom",
             "type": "Element",
         },
     )
-    valid_until: None | ValidUntil = field(
+    valid_until: ValidUntil | None = field(
         default=None,
         metadata={
             "name": "ValidUntil",
             "type": "Element",
         },
     )
-    country_of_origin: None | CountryOfOrigin = field(
+    country_of_origin: CountryOfOrigin | None = field(
         default=None,
         metadata={
             "name": "CountryOfOrigin",
             "type": "Element",
         },
     )
-    min_order: None | MinOrder = field(
+    min_order: MinOrder | None = field(
         default=None,
         metadata={
             "name": "MinOrder",
             "type": "Element",
         },
     )
-    lot_size: None | LotSize = field(
+    lot_size: LotSize | None = field(
         default=None,
         metadata={
             "name": "LotSize",
@@ -1593,7 +1593,7 @@ class Product:
 
 @dataclass(kw_only=True)
 class SchemaCategory:
-    category_id_attribute: None | str = field(
+    category_id_attribute: str | None = field(
         default=None,
         metadata={
             "name": "CategoryID",
@@ -1614,7 +1614,7 @@ class SchemaCategory:
             "type": "Element",
         }
     )
-    parent_category_ref_list: None | ParentCategoryRefList = field(
+    parent_category_ref_list: ParentCategoryRefList | None = field(
         default=None,
         metadata={
             "name": "ParentCategoryRefList",
@@ -1685,21 +1685,21 @@ class CatalogSchema:
             "type": "Element",
         }
     )
-    schema_version: None | SchemaVersion = field(
+    schema_version: SchemaVersion | None = field(
         default=None,
         metadata={
             "name": "SchemaVersion",
             "type": "Element",
         },
     )
-    schema_standard: None | SchemaStandard = field(
+    schema_standard: SchemaStandard | None = field(
         default=None,
         metadata={
             "name": "SchemaStandard",
             "type": "Element",
         },
     )
-    validate_attributes: None | ValidateAttributes = field(
+    validate_attributes: ValidateAttributes | None = field(
         default=None,
         metadata={
             "name": "ValidateAttributes",
@@ -1720,21 +1720,21 @@ class CatalogSchema:
             "type": "Element",
         },
     )
-    schema_source: None | SchemaSource = field(
+    schema_source: SchemaSource | None = field(
         default=None,
         metadata={
             "name": "SchemaSource",
             "type": "Element",
         },
     )
-    schema_urn: None | SchemaUrn = field(
+    schema_urn: SchemaUrn | None = field(
         default=None,
         metadata={
             "name": "SchemaURN",
             "type": "Element",
         },
     )
-    extension_to_schemas_urn: None | ExtensionToSchemasUrn = field(
+    extension_to_schemas_urn: ExtensionToSchemasUrn | None = field(
         default=None,
         metadata={
             "name": "ExtensionToSchemasURN",
@@ -1758,14 +1758,14 @@ class ProductCatalog:
             "type": "Element",
         }
     )
-    catalog_schema: None | CatalogSchema = field(
+    catalog_schema: CatalogSchema | None = field(
         default=None,
         metadata={
             "name": "CatalogSchema",
             "type": "Element",
         },
     )
-    catalog_data: None | CatalogData = field(
+    catalog_data: CatalogData | None = field(
         default=None,
         metadata={
             "name": "CatalogData",

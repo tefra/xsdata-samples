@@ -11,13 +11,13 @@ class Share:
         name = "share"
         namespace = "http://www.w3.org/1998/Math/MathML"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    xref: None | object = field(
+    xref: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -31,19 +31,19 @@ class Share:
             "tokens": True,
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    other: None | object = field(
+    other: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -56,7 +56,7 @@ class Share:
             "namespace": "##other",
         },
     )
-    src: None | str = field(
+    src: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

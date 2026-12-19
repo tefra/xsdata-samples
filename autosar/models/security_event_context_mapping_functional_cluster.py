@@ -115,7 +115,7 @@ class SecurityEventContextMappingFunctionalCluster:
         }
     )
     short_name_fragments: (
-        None | SecurityEventContextMappingFunctionalCluster.ShortNameFragments
+        SecurityEventContextMappingFunctionalCluster.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -124,7 +124,7 @@ class SecurityEventContextMappingFunctionalCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -132,7 +132,7 @@ class SecurityEventContextMappingFunctionalCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -140,7 +140,7 @@ class SecurityEventContextMappingFunctionalCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -148,7 +148,7 @@ class SecurityEventContextMappingFunctionalCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -156,7 +156,7 @@ class SecurityEventContextMappingFunctionalCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -165,7 +165,7 @@ class SecurityEventContextMappingFunctionalCluster:
         },
     )
     annotations: (
-        None | SecurityEventContextMappingFunctionalCluster.Annotations
+        SecurityEventContextMappingFunctionalCluster.Annotations | None
     ) = field(
         default=None,
         metadata={
@@ -174,7 +174,7 @@ class SecurityEventContextMappingFunctionalCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -183,7 +183,7 @@ class SecurityEventContextMappingFunctionalCluster:
         },
     )
     filter_chains: (
-        None | SecurityEventContextMappingFunctionalCluster.FilterChains
+        SecurityEventContextMappingFunctionalCluster.FilterChains | None
     ) = field(
         default=None,
         metadata={
@@ -193,7 +193,7 @@ class SecurityEventContextMappingFunctionalCluster:
         },
     )
     idsm_instances: (
-        None | SecurityEventContextMappingFunctionalCluster.IdsmInstances
+        SecurityEventContextMappingFunctionalCluster.IdsmInstances | None
     ) = field(
         default=None,
         metadata={
@@ -203,8 +203,8 @@ class SecurityEventContextMappingFunctionalCluster:
         },
     )
     mapped_security_events: (
-        None
-        | SecurityEventContextMappingFunctionalCluster.MappedSecurityEvents
+        SecurityEventContextMappingFunctionalCluster.MappedSecurityEvents
+        | None
     ) = field(
         default=None,
         metadata={
@@ -213,7 +213,7 @@ class SecurityEventContextMappingFunctionalCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    affected_functional_cluster: None | String = field(
+    affected_functional_cluster: String | None = field(
         default=None,
         metadata={
             "name": "AFFECTED-FUNCTIONAL-CLUSTER",
@@ -221,14 +221,14 @@ class SecurityEventContextMappingFunctionalCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -236,7 +236,7 @@ class SecurityEventContextMappingFunctionalCluster:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

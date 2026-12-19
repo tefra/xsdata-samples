@@ -23,7 +23,7 @@ class TopographicPlaceDescriptorVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -32,7 +32,7 @@ class TopographicPlaceDescriptorVersionedChildStructure(
         },
     )
     qualify: (
-        None | TopographicPlaceDescriptorVersionedChildStructure.Qualify
+        TopographicPlaceDescriptorVersionedChildStructure.Qualify | None
     ) = field(
         default=None,
         metadata={
@@ -51,7 +51,7 @@ class TopographicPlaceDescriptorVersionedChildStructure(
                 "namespace": "http://www.netex.org.uk/netex",
             }
         )
-        topographic_place_ref: None | TopographicPlaceRef = field(
+        topographic_place_ref: TopographicPlaceRef | None = field(
             default=None,
             metadata={
                 "name": "TopographicPlaceRef",

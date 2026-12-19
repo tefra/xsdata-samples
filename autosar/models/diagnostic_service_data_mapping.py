@@ -118,7 +118,7 @@ class DiagnosticServiceDataMapping:
         }
     )
     short_name_fragments: (
-        None | DiagnosticServiceDataMapping.ShortNameFragments
+        DiagnosticServiceDataMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -127,7 +127,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -167,7 +167,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticServiceDataMapping.Annotations = field(
+    annotations: DiagnosticServiceDataMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -175,7 +175,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -184,7 +184,7 @@ class DiagnosticServiceDataMapping:
         },
     )
     diagnostic_data_element_ref: (
-        None | DiagnosticServiceDataMapping.DiagnosticDataElementRef
+        DiagnosticServiceDataMapping.DiagnosticDataElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -194,7 +194,7 @@ class DiagnosticServiceDataMapping:
         },
     )
     mapped_ap_data_element_iref: (
-        None | DataPrototypeInExecutableInstanceRef
+        DataPrototypeInExecutableInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -203,7 +203,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mapped_data_element_iref: None | DataPrototypeInSystemInstanceRef = field(
+    mapped_data_element_iref: DataPrototypeInSystemInstanceRef | None = field(
         default=None,
         metadata={
             "name": "MAPPED-DATA-ELEMENT-IREF",
@@ -211,7 +211,7 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: None | DiagnosticServiceDataMapping.ProcessRef = field(
+    process_ref: DiagnosticServiceDataMapping.ProcessRef | None = field(
         default=None,
         metadata={
             "name": "PROCESS-REF",
@@ -219,14 +219,14 @@ class DiagnosticServiceDataMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -234,7 +234,7 @@ class DiagnosticServiceDataMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

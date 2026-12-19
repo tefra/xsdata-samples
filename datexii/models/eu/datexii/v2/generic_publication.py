@@ -27,7 +27,7 @@ class GenericPublication(PayloadPublication):
             "max_length": 1024,
         }
     )
-    generic_publication_extension: None | GenericPublicationExtensionType = (
+    generic_publication_extension: GenericPublicationExtensionType | None = (
         field(
             default=None,
             metadata={

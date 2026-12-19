@@ -34,7 +34,7 @@ class VmsTextLine:
             "max_length": 1024,
         }
     )
-    vms_text_line_language: None | str = field(
+    vms_text_line_language: str | None = field(
         default=None,
         metadata={
             "name": "vmsTextLineLanguage",
@@ -42,7 +42,7 @@ class VmsTextLine:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vms_text_line_colour: None | ColourEnum = field(
+    vms_text_line_colour: ColourEnum | None = field(
         default=None,
         metadata={
             "name": "vmsTextLineColour",
@@ -50,7 +50,7 @@ class VmsTextLine:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vms_text_line_flashing: None | bool = field(
+    vms_text_line_flashing: bool | None = field(
         default=None,
         metadata={
             "name": "vmsTextLineFlashing",
@@ -58,7 +58,7 @@ class VmsTextLine:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vms_text_line_html: None | str = field(
+    vms_text_line_html: str | None = field(
         default=None,
         metadata={
             "name": "vmsTextLineHtml",
@@ -67,7 +67,7 @@ class VmsTextLine:
             "max_length": 1024,
         },
     )
-    vms_text_line_extension: None | ExtensionType = field(
+    vms_text_line_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vmsTextLineExtension",

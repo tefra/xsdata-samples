@@ -100,14 +100,14 @@ class AirExchangeReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    air_exchange_modifiers: None | AirExchangeModifiers = field(
+    air_exchange_modifiers: AirExchangeModifiers | None = field(
         default=None,
         metadata={
             "name": "AirExchangeModifiers",
             "type": "Element",
         },
     )
-    air_exchange_bundle_total: None | AirExchangeBundleTotal = field(
+    air_exchange_bundle_total: AirExchangeBundleTotal | None = field(
         default=None,
         metadata={
             "name": "AirExchangeBundleTotal",
@@ -131,14 +131,14 @@ class AirExchangeReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
             "type": "Element",
         },
     )
-    form_of_payment: None | FormOfPayment1 = field(
+    form_of_payment: FormOfPayment1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -146,7 +146,7 @@ class AirExchangeReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    form_of_payment_ref: None | FormOfPaymentRef1 = field(
+    form_of_payment_ref: FormOfPaymentRef1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",
@@ -163,7 +163,7 @@ class AirExchangeReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    add_svc: None | AddSvc = field(
+    add_svc: AddSvc | None = field(
         default=None,
         metadata={
             "name": "AddSvc",

@@ -34,20 +34,20 @@ class Amount:
     class Meta:
         name = "amount"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -59,14 +59,14 @@ class Amount:
             "type": "Element",
         },
     )
-    dollar_sign: None | object = field(
+    dollar_sign: object | None = field(
         default=None,
         metadata={
             "name": "$",
             "type": "Element",
         },
     )
-    currency_id: None | int = field(
+    currency_id: int | None = field(
         default=None,
         metadata={
             "name": "@currency-id",
@@ -80,20 +80,20 @@ class Code:
     class Meta:
         name = "code"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -105,21 +105,21 @@ class Code:
             "type": "Element",
         },
     )
-    dollar_sign: None | object = field(
+    dollar_sign: object | None = field(
         default=None,
         metadata={
             "name": "$",
             "type": "Element",
         },
     )
-    list_agency_name: None | str = field(
+    list_agency_name: str | None = field(
         default=None,
         metadata={
             "name": "@list-agency-name",
             "type": "Element",
         },
     )
-    list_name: None | object = field(
+    list_name: object | None = field(
         default=None,
         metadata={
             "name": "@list-name",
@@ -133,20 +133,20 @@ class DataRef:
     class Meta:
         name = "data-ref"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -159,20 +159,20 @@ class ErrorCode:
     class Meta:
         name = "error-code"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    dialect: None | object = field(
+    dialect: object | None = field(
         default=None,
         metadata={
             "name": "@dialect",
@@ -186,20 +186,20 @@ class FaultCause:
     class Meta:
         name = "fault-cause"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -212,14 +212,14 @@ class Metadata:
     class Meta:
         name = "metadata"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -232,20 +232,20 @@ class Quantity:
     class Meta:
         name = "quantity"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -257,14 +257,14 @@ class Quantity:
             "type": "Element",
         },
     )
-    dollar_sign: None | object = field(
+    dollar_sign: object | None = field(
         default=None,
         metadata={
             "name": "$",
             "type": "Element",
         },
     )
-    unit_code: None | object = field(
+    unit_code: object | None = field(
         default=None,
         metadata={
             "name": "@unit-code",
@@ -278,14 +278,14 @@ class ReferenceParameters:
     class Meta:
         name = "reference-parameters"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -298,20 +298,20 @@ class TypeCode:
     class Meta:
         name = "type-code"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -323,21 +323,21 @@ class TypeCode:
             "type": "Element",
         },
     )
-    dollar_sign: None | object = field(
+    dollar_sign: object | None = field(
         default=None,
         metadata={
             "name": "$",
             "type": "Element",
         },
     )
-    list_agency_name: None | str = field(
+    list_agency_name: str | None = field(
         default=None,
         metadata={
             "name": "@list-agency-name",
             "type": "Element",
         },
     )
-    list_name: None | object = field(
+    list_name: object | None = field(
         default=None,
         metadata={
             "name": "@list-name",
@@ -351,26 +351,26 @@ class Failure:
     class Meta:
         name = "failure"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    data_ref: None | DataRef = field(
+    data_ref: DataRef | None = field(
         default=None,
         metadata={
             "name": "data-ref",
@@ -384,7 +384,7 @@ class Originator:
     class Meta:
         name = "originator"
 
-    address: None | object = field(
+    address: object | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -403,14 +403,14 @@ class Originator:
             "type": "Element",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -423,87 +423,87 @@ class Value:
     class Meta:
         name = "value"
 
-    text: None | object = field(
+    text: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    code: None | Code = field(
+    code: Code | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    numeric: None | object = field(
+    numeric: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    percent: None | int = field(
+    percent: int | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    indicator: None | object = field(
+    indicator: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    duration: None | XmlDuration = field(
+    duration: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    time: None | object = field(
+    time: object | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    date: None | XmlDate = field(
+    date: XmlDate | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    date_time: None | XmlDateTime = field(
+    date_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "date-time",
             "type": "Element",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -516,20 +516,20 @@ class Failures:
     class Meta:
         name = "failures"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    failure: None | Failure = field(
+    failure: Failure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -542,20 +542,20 @@ class Values:
     class Meta:
         name = "values"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    value: None | Value = field(
+    value: Value | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -568,21 +568,21 @@ class Characteristic:
     class Meta:
         name = "characteristic"
 
-    name_text: None | object = field(
+    name_text: object | None = field(
         default=None,
         metadata={
             "name": "name-text",
             "type": "Element",
         },
     )
-    desc_text: None | object = field(
+    desc_text: object | None = field(
         default=None,
         metadata={
             "name": "desc-text",
             "type": "Element",
         },
     )
-    type_code: None | TypeCode = field(
+    type_code: TypeCode | None = field(
         default=None,
         metadata={
             "name": "type-code",
@@ -595,20 +595,20 @@ class Characteristic:
             "type": "Element",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -621,20 +621,20 @@ class Characteristics:
     class Meta:
         name = "characteristics"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Element",
         },
     )
-    properties: None | Properties = field(
+    properties: Properties | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    characteristic: None | Characteristic = field(
+    characteristic: Characteristic | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -647,340 +647,340 @@ class Properties:
     class Meta:
         name = "properties"
 
-    ids: None | Ids = field(
+    ids: Ids | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    name_text: None | NameText = field(
+    name_text: NameText | None = field(
         default=None,
         metadata={
             "name": "name-text",
             "type": "Element",
         },
     )
-    desc_text: None | DescText = field(
+    desc_text: DescText | None = field(
         default=None,
         metadata={
             "name": "desc-text",
             "type": "Element",
         },
     )
-    type_code: None | TypeCode = field(
+    type_code: TypeCode | None = field(
         default=None,
         metadata={
             "name": "type-code",
             "type": "Element",
         },
     )
-    categories: None | Categories = field(
+    categories: Categories | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    status_code: None | StatusCode = field(
+    status_code: StatusCode | None = field(
         default=None,
         metadata={
             "name": "status-code",
             "type": "Element",
         },
     )
-    version_id: None | VersionId = field(
+    version_id: VersionId | None = field(
         default=None,
         metadata={
             "name": "version-id",
             "type": "Element",
         },
     )
-    created_date_time: None | CreatedDateTime = field(
+    created_date_time: CreatedDateTime | None = field(
         default=None,
         metadata={
             "name": "created-date-time",
             "type": "Element",
         },
     )
-    created_by_id: None | CreatedById = field(
+    created_by_id: CreatedById | None = field(
         default=None,
         metadata={
             "name": "created-by-id",
             "type": "Element",
         },
     )
-    last_modified_date_time: None | LastModifiedDateTime = field(
+    last_modified_date_time: LastModifiedDateTime | None = field(
         default=None,
         metadata={
             "name": "last-modified-date-time",
             "type": "Element",
         },
     )
-    last_modified_by_id: None | LastModifiedById = field(
+    last_modified_by_id: LastModifiedById | None = field(
         default=None,
         metadata={
             "name": "last-modified-by-id",
             "type": "Element",
         },
     )
-    validity_period: None | ValidityPeriod = field(
+    validity_period: ValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "validity-period",
             "type": "Element",
         },
     )
-    text: None | Text = field(
+    text: Text | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    code: None | Code = field(
+    code: Code | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    numeric: None | Numeric = field(
+    numeric: Numeric | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    percent: None | Percent = field(
+    percent: Percent | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    indicator: None | Indicator = field(
+    indicator: Indicator | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    from_date_time: None | FromDateTime = field(
+    from_date_time: FromDateTime | None = field(
         default=None,
         metadata={
             "name": "from-date-time",
             "type": "Element",
         },
     )
-    to_date_time: None | ToDateTime = field(
+    to_date_time: ToDateTime | None = field(
         default=None,
         metadata={
             "name": "to-date-time",
             "type": "Element",
         },
     )
-    duration: None | Duration = field(
+    duration: Duration | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    time: None | Time = field(
+    time: Time | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    date: None | Date = field(
+    date: Date | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    date_time: None | DateTime = field(
+    date_time: DateTime | None = field(
         default=None,
         metadata={
             "name": "date-time",
             "type": "Element",
         },
     )
-    originator: None | Originator = field(
+    originator: Originator | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    error_code: None | ErrorCode = field(
+    error_code: ErrorCode | None = field(
         default=None,
         metadata={
             "name": "error-code",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    fault_cause: None | FaultCause = field(
+    fault_cause: FaultCause | None = field(
         default=None,
         metadata={
             "name": "fault-cause",
             "type": "Element",
         },
     )
-    characteristics: None | Characteristics = field(
+    characteristics: Characteristics | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    failures: None | Failures = field(
+    failures: Failures | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    values: None | Values = field(
+    values: Values | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    dollar_sign: None | Type = field(
+    dollar_sign: Type | None = field(
         default=None,
         metadata={
             "name": "$",
             "type": "Element",
         },
     )
-    list_agency_name: None | ListAgencyName = field(
+    list_agency_name: ListAgencyName | None = field(
         default=None,
         metadata={
             "name": "@list-agency-name",
             "type": "Element",
         },
     )
-    list_name: None | ListName = field(
+    list_name: ListName | None = field(
         default=None,
         metadata={
             "name": "@list-name",
             "type": "Element",
         },
     )
-    address: None | Address = field(
+    address: Address | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    reference_parameters: None | ReferenceParameters = field(
+    reference_parameters: ReferenceParameters | None = field(
         default=None,
         metadata={
             "name": "reference-parameters",
             "type": "Element",
         },
     )
-    metadata: None | Metadata = field(
+    metadata: Metadata | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    scheme_name: None | SchemeName = field(
+    scheme_name: SchemeName | None = field(
         default=None,
         metadata={
             "name": "@scheme-name",
             "type": "Element",
         },
     )
-    scheme_agency_name: None | SchemeAgencyName = field(
+    scheme_agency_name: SchemeAgencyName | None = field(
         default=None,
         metadata={
             "name": "@scheme-agency-name",
             "type": "Element",
         },
     )
-    unit_code: None | UnitCode = field(
+    unit_code: UnitCode | None = field(
         default=None,
         metadata={
             "name": "@unit-code",
             "type": "Element",
         },
     )
-    currency_id: None | CurrencyId = field(
+    currency_id: CurrencyId | None = field(
         default=None,
         metadata={
             "name": "@currency-id",
             "type": "Element",
         },
     )
-    value_expression: None | ValueExpression = field(
+    value_expression: ValueExpression | None = field(
         default=None,
         metadata={
             "name": "value-expression",
             "type": "Element",
         },
     )
-    query_expression: None | QueryExpression = field(
+    query_expression: QueryExpression | None = field(
         default=None,
         metadata={
             "name": "query-expression",
             "type": "Element",
         },
     )
-    identification: None | Identification = field(
+    identification: Identification | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    criteria: None | Criteria = field(
+    criteria: Criteria | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    data_ref: None | DataRef = field(
+    data_ref: DataRef | None = field(
         default=None,
         metadata={
             "name": "data-ref",
             "type": "Element",
         },
     )
-    failure: None | Failure = field(
+    failure: Failure | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    value: None | Value = field(
+    value: Value | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    characteristic: None | Characteristic = field(
+    characteristic: Characteristic | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    category_code: None | CategoryCode = field(
+    category_code: CategoryCode | None = field(
         default=None,
         metadata={
             "name": "category-code",
             "type": "Element",
         },
     )
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1070,7 +1070,7 @@ class Criteria:
             "type": "Element",
         }
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "type": "Element",

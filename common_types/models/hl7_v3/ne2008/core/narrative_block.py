@@ -53,14 +53,14 @@ class StrucDocFootnoteRef:
     class Meta:
         name = "StrucDoc.FootnoteRef"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -246,14 +246,14 @@ class StrucDocCaption:
     class Meta:
         name = "StrucDoc.Caption"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -309,14 +309,14 @@ class StrucDocCol:
     class Meta:
         name = "StrucDoc.Col"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -336,31 +336,31 @@ class StrucDocCol:
             "type": "Attribute",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: None | StrucDocColAlign = field(
+    align: StrucDocColAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | StrucDocColValign = field(
+    valign: StrucDocColValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -373,14 +373,14 @@ class StrucDocTitleContent:
     class Meta:
         name = "StrucDoc.TitleContent"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -448,14 +448,14 @@ class StrucDocColgroup:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -475,31 +475,31 @@ class StrucDocColgroup:
             "type": "Attribute",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    align: None | StrucDocColgroupAlign = field(
+    align: StrucDocColgroupAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | StrucDocColgroupValign = field(
+    valign: StrucDocColgroupValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -512,7 +512,7 @@ class StrucDocRenderMultiMedia:
     class Meta:
         name = "StrucDoc.RenderMultiMedia"
 
-    caption: None | StrucDocCaption = field(
+    caption: StrucDocCaption | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -527,14 +527,14 @@ class StrucDocRenderMultiMedia:
             "tokens": True,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -555,14 +555,14 @@ class StrucDocTitleFootnote:
     class Meta:
         name = "StrucDoc.TitleFootnote"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -613,14 +613,14 @@ class StrucDocContent:
     class Meta:
         name = "StrucDoc.Content"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -634,7 +634,7 @@ class StrucDocContent:
             "tokens": True,
         },
     )
-    revised: None | StrucDocContentRevised = field(
+    revised: StrucDocContentRevised | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -697,14 +697,14 @@ class StrucDocTitle:
     class Meta:
         name = "StrucDoc.Title"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -773,14 +773,14 @@ class StrucDocFootnote:
     class Meta:
         name = "StrucDoc.Footnote"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -856,44 +856,44 @@ class StrucDocLinkHtml:
     class Meta:
         name = "StrucDoc.LinkHtml"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    rel: None | str = field(
+    rel: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    rev: None | str = field(
+    rev: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -934,14 +934,14 @@ class StrucDocParagraph:
     class Meta:
         name = "StrucDoc.Paragraph"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1017,14 +1017,14 @@ class StrucDocTh:
     class Meta:
         name = "StrucDoc.Th"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1038,13 +1038,13 @@ class StrucDocTh:
             "tokens": True,
         },
     )
-    abbr: None | str = field(
+    abbr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    axis: None | str = field(
+    axis: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1057,7 +1057,7 @@ class StrucDocTh:
             "tokens": True,
         },
     )
-    scope: None | StrucDocThScope = field(
+    scope: StrucDocThScope | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1075,25 +1075,25 @@ class StrucDocTh:
             "type": "Attribute",
         },
     )
-    align: None | StrucDocThAlign = field(
+    align: StrucDocThAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | StrucDocThValign = field(
+    valign: StrucDocThValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1156,14 +1156,14 @@ class StrucDocItem:
     class Meta:
         name = "StrucDoc.Item"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1254,7 +1254,7 @@ class StrucDocList:
     class Meta:
         name = "StrucDoc.List"
 
-    caption: None | StrucDocCaption = field(
+    caption: StrucDocCaption | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1269,14 +1269,14 @@ class StrucDocList:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1304,14 +1304,14 @@ class StrucDocTd:
     class Meta:
         name = "StrucDoc.Td"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1325,13 +1325,13 @@ class StrucDocTd:
             "tokens": True,
         },
     )
-    abbr: None | str = field(
+    abbr: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    axis: None | str = field(
+    axis: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1344,7 +1344,7 @@ class StrucDocTd:
             "tokens": True,
         },
     )
-    scope: None | StrucDocTdScope = field(
+    scope: StrucDocTdScope | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1362,25 +1362,25 @@ class StrucDocTd:
             "type": "Attribute",
         },
     )
-    align: None | StrucDocTdAlign = field(
+    align: StrucDocTdAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | StrucDocTdValign = field(
+    valign: StrucDocTdValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1467,14 +1467,14 @@ class StrucDocTr:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1488,25 +1488,25 @@ class StrucDocTr:
             "tokens": True,
         },
     )
-    align: None | StrucDocTrAlign = field(
+    align: StrucDocTrAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | StrucDocTrValign = field(
+    valign: StrucDocTrValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1527,14 +1527,14 @@ class StrucDocTbody:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1548,25 +1548,25 @@ class StrucDocTbody:
             "tokens": True,
         },
     )
-    align: None | StrucDocTbodyAlign = field(
+    align: StrucDocTbodyAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | StrucDocTbodyValign = field(
+    valign: StrucDocTbodyValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1587,14 +1587,14 @@ class StrucDocTfoot:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1608,25 +1608,25 @@ class StrucDocTfoot:
             "tokens": True,
         },
     )
-    align: None | StrucDocTfootAlign = field(
+    align: StrucDocTfootAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | StrucDocTfootValign = field(
+    valign: StrucDocTfootValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1647,14 +1647,14 @@ class StrucDocThead:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1668,25 +1668,25 @@ class StrucDocThead:
             "tokens": True,
         },
     )
-    align: None | StrucDocTheadAlign = field(
+    align: StrucDocTheadAlign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    char: None | str = field(
+    char: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    charoff: None | str = field(
+    charoff: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    valign: None | StrucDocTheadValign = field(
+    valign: StrucDocTheadValign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1699,7 +1699,7 @@ class StrucDocTable:
     class Meta:
         name = "StrucDoc.Table"
 
-    caption: None | StrucDocCaption = field(
+    caption: StrucDocCaption | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1720,14 +1720,14 @@ class StrucDocTable:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    thead: None | StrucDocThead = field(
+    thead: StrucDocThead | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    tfoot: None | StrucDocTfoot = field(
+    tfoot: StrucDocTfoot | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1742,14 +1742,14 @@ class StrucDocTable:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1763,43 +1763,43 @@ class StrucDocTable:
             "tokens": True,
         },
     )
-    summary: None | str = field(
+    summary: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    border: None | str = field(
+    border: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    frame: None | StrucDocTableFrame = field(
+    frame: StrucDocTableFrame | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    rules: None | StrucDocTableRules = field(
+    rules: StrucDocTableRules | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    cellspacing: None | str = field(
+    cellspacing: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    cellpadding: None | str = field(
+    cellpadding: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1812,14 +1812,14 @@ class StrucDocText:
     class Meta:
         name = "StrucDoc.Text"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

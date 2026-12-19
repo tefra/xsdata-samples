@@ -43,7 +43,7 @@ class ProfileChildSearchRsp2(BaseRsp5):
             "type": "Attribute",
         }
     )
-    number_of_children: None | int = field(
+    number_of_children: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfChildren",

@@ -51,7 +51,7 @@ class AliasNameAssignment:
     class Meta:
         name = "ALIAS-NAME-ASSIGNMENT"
 
-    short_label: None | String = field(
+    short_label: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -59,7 +59,7 @@ class AliasNameAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    label: None | MultilanguageLongName = field(
+    label: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LABEL",
@@ -67,7 +67,7 @@ class AliasNameAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    identifiable_ref: None | AliasNameAssignment.IdentifiableRef = field(
+    identifiable_ref: AliasNameAssignment.IdentifiableRef | None = field(
         default=None,
         metadata={
             "name": "IDENTIFIABLE-REF",
@@ -75,7 +75,7 @@ class AliasNameAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    flat_instance_ref: None | AliasNameAssignment.FlatInstanceRef = field(
+    flat_instance_ref: AliasNameAssignment.FlatInstanceRef | None = field(
         default=None,
         metadata={
             "name": "FLAT-INSTANCE-REF",
@@ -83,7 +83,7 @@ class AliasNameAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -91,14 +91,14 @@ class AliasNameAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

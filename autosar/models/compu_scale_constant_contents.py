@@ -32,7 +32,7 @@ class CompuScaleConstantContents:
     class Meta:
         name = "COMPU-SCALE-CONSTANT-CONTENTS"
 
-    compu_const: None | CompuConst = field(
+    compu_const: CompuConst | None = field(
         default=None,
         metadata={
             "name": "COMPU-CONST",
@@ -40,14 +40,14 @@ class CompuScaleConstantContents:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

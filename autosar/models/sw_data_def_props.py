@@ -105,7 +105,7 @@ class SwDataDefProps:
         name = "SW-DATA-DEF-PROPS"
 
     sw_data_def_props_variants: (
-        None | SwDataDefProps.SwDataDefPropsVariants
+        SwDataDefProps.SwDataDefPropsVariants | None
     ) = field(
         default=None,
         metadata={
@@ -114,14 +114,14 @@ class SwDataDefProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -179,7 +179,7 @@ class SwPointerTargetProps:
     class Meta:
         name = "SW-POINTER-TARGET-PROPS"
 
-    target_category: None | Identifier = field(
+    target_category: Identifier | None = field(
         default=None,
         metadata={
             "name": "TARGET-CATEGORY",
@@ -187,7 +187,7 @@ class SwPointerTargetProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_def_props: None | SwDataDefProps = field(
+    sw_data_def_props: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEF-PROPS",
@@ -196,7 +196,7 @@ class SwPointerTargetProps:
         },
     )
     function_pointer_signature_ref: (
-        None | SwPointerTargetProps.FunctionPointerSignatureRef
+        SwPointerTargetProps.FunctionPointerSignatureRef | None
     ) = field(
         default=None,
         metadata={
@@ -205,14 +205,14 @@ class SwPointerTargetProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -372,7 +372,7 @@ class SwDataDefPropsConditional:
     class Meta:
         name = "SW-DATA-DEF-PROPS-CONDITIONAL"
 
-    display_presentation: None | DisplayPresentationEnum = field(
+    display_presentation: DisplayPresentationEnum | None = field(
         default=None,
         metadata={
             "name": "DISPLAY-PRESENTATION",
@@ -380,7 +380,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    step_size: None | Float = field(
+    step_size: Float | None = field(
         default=None,
         metadata={
             "name": "STEP-SIZE",
@@ -389,7 +389,7 @@ class SwDataDefPropsConditional:
         },
     )
     sw_value_block_size_mults: (
-        None | SwDataDefPropsConditional.SwValueBlockSizeMults
+        SwDataDefPropsConditional.SwValueBlockSizeMults | None
     ) = field(
         default=None,
         metadata={
@@ -398,7 +398,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SwDataDefPropsConditional.Annotations = field(
+    annotations: SwDataDefPropsConditional.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -406,7 +406,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_addr_method_ref: None | SwDataDefPropsConditional.SwAddrMethodRef = (
+    sw_addr_method_ref: SwDataDefPropsConditional.SwAddrMethodRef | None = (
         field(
             default=None,
             metadata={
@@ -416,7 +416,7 @@ class SwDataDefPropsConditional:
             },
         )
     )
-    sw_alignment: None | AlignmentType = field(
+    sw_alignment: AlignmentType | None = field(
         default=None,
         metadata={
             "name": "SW-ALIGNMENT",
@@ -424,7 +424,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_type_ref: None | SwDataDefPropsConditional.BaseTypeRef = field(
+    base_type_ref: SwDataDefPropsConditional.BaseTypeRef | None = field(
         default=None,
         metadata={
             "name": "BASE-TYPE-REF",
@@ -432,7 +432,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_bit_representation: None | SwBitRepresentation = field(
+    sw_bit_representation: SwBitRepresentation | None = field(
         default=None,
         metadata={
             "name": "SW-BIT-REPRESENTATION",
@@ -440,7 +440,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_calibration_access: None | SwCalibrationAccessEnum = field(
+    sw_calibration_access: SwCalibrationAccessEnum | None = field(
         default=None,
         metadata={
             "name": "SW-CALIBRATION-ACCESS",
@@ -448,7 +448,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_value_block_size: None | NumericalValueVariationPoint = field(
+    sw_value_block_size: NumericalValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "SW-VALUE-BLOCK-SIZE",
@@ -456,7 +456,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_calprm_axis_set: None | SwCalprmAxisSet = field(
+    sw_calprm_axis_set: SwCalprmAxisSet | None = field(
         default=None,
         metadata={
             "name": "SW-CALPRM-AXIS-SET",
@@ -464,7 +464,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_text_props: None | SwTextProps = field(
+    sw_text_props: SwTextProps | None = field(
         default=None,
         metadata={
             "name": "SW-TEXT-PROPS",
@@ -473,7 +473,7 @@ class SwDataDefPropsConditional:
         },
     )
     sw_comparison_variables: (
-        None | SwDataDefPropsConditional.SwComparisonVariables
+        SwDataDefPropsConditional.SwComparisonVariables | None
     ) = field(
         default=None,
         metadata={
@@ -482,7 +482,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    compu_method_ref: None | SwDataDefPropsConditional.CompuMethodRef = field(
+    compu_method_ref: SwDataDefPropsConditional.CompuMethodRef | None = field(
         default=None,
         metadata={
             "name": "COMPU-METHOD-REF",
@@ -490,7 +490,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_constr_ref: None | SwDataDefPropsConditional.DataConstrRef = field(
+    data_constr_ref: SwDataDefPropsConditional.DataConstrRef | None = field(
         default=None,
         metadata={
             "name": "DATA-CONSTR-REF",
@@ -498,7 +498,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_dependency: None | SwDataDependency = field(
+    sw_data_dependency: SwDataDependency | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEPENDENCY",
@@ -506,7 +506,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    display_format: None | DisplayFormatString = field(
+    display_format: DisplayFormatString | None = field(
         default=None,
         metadata={
             "name": "DISPLAY-FORMAT",
@@ -515,7 +515,7 @@ class SwDataDefPropsConditional:
         },
     )
     implementation_data_type_ref: (
-        None | SwDataDefPropsConditional.ImplementationDataTypeRef
+        SwDataDefPropsConditional.ImplementationDataTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -524,7 +524,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_host_variable: None | SwVariableRefProxy = field(
+    sw_host_variable: SwVariableRefProxy | None = field(
         default=None,
         metadata={
             "name": "SW-HOST-VARIABLE",
@@ -532,7 +532,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_impl_policy: None | SwImplPolicyEnum = field(
+    sw_impl_policy: SwImplPolicyEnum | None = field(
         default=None,
         metadata={
             "name": "SW-IMPL-POLICY",
@@ -540,7 +540,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    additional_native_type_qualifier: None | NativeDeclarationString = field(
+    additional_native_type_qualifier: NativeDeclarationString | None = field(
         default=None,
         metadata={
             "name": "ADDITIONAL-NATIVE-TYPE-QUALIFIER",
@@ -548,7 +548,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_intended_resolution: None | NumericalValue = field(
+    sw_intended_resolution: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "SW-INTENDED-RESOLUTION",
@@ -556,7 +556,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_interpolation_method: None | Identifier = field(
+    sw_interpolation_method: Identifier | None = field(
         default=None,
         metadata={
             "name": "SW-INTERPOLATION-METHOD",
@@ -564,7 +564,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    invalid_value: None | SwDataDefPropsConditional.InvalidValue = field(
+    invalid_value: SwDataDefPropsConditional.InvalidValue | None = field(
         default=None,
         metadata={
             "name": "INVALID-VALUE",
@@ -572,7 +572,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mc_function: None | Identifier = field(
+    mc_function: Identifier | None = field(
         default=None,
         metadata={
             "name": "MC-FUNCTION",
@@ -580,7 +580,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_is_virtual: None | Boolean = field(
+    sw_is_virtual: Boolean | None = field(
         default=None,
         metadata={
             "name": "SW-IS-VIRTUAL",
@@ -588,7 +588,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_pointer_target_props: None | SwPointerTargetProps = field(
+    sw_pointer_target_props: SwPointerTargetProps | None = field(
         default=None,
         metadata={
             "name": "SW-POINTER-TARGET-PROPS",
@@ -597,7 +597,7 @@ class SwDataDefPropsConditional:
         },
     )
     sw_record_layout_ref: (
-        None | SwDataDefPropsConditional.SwRecordLayoutRef
+        SwDataDefPropsConditional.SwRecordLayoutRef | None
     ) = field(
         default=None,
         metadata={
@@ -606,7 +606,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_refresh_timing: None | MultidimensionalTime = field(
+    sw_refresh_timing: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "SW-REFRESH-TIMING",
@@ -614,7 +614,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unit_ref: None | SwDataDefPropsConditional.UnitRef = field(
+    unit_ref: SwDataDefPropsConditional.UnitRef | None = field(
         default=None,
         metadata={
             "name": "UNIT-REF",
@@ -623,7 +623,7 @@ class SwDataDefPropsConditional:
         },
     )
     value_axis_data_type_ref: (
-        None | SwDataDefPropsConditional.ValueAxisDataTypeRef
+        SwDataDefPropsConditional.ValueAxisDataTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -632,7 +632,7 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -640,14 +640,14 @@ class SwDataDefPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -772,7 +772,7 @@ class SwDataDefPropsConditional:
     @dataclass(kw_only=True)
     class InvalidValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -782,7 +782,7 @@ class SwDataDefPropsConditional:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -792,7 +792,7 @@ class SwDataDefPropsConditional:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -801,7 +801,7 @@ class SwDataDefPropsConditional:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -810,7 +810,7 @@ class SwDataDefPropsConditional:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -819,7 +819,7 @@ class SwDataDefPropsConditional:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -828,7 +828,7 @@ class SwDataDefPropsConditional:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -838,7 +838,7 @@ class SwDataDefPropsConditional:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -847,7 +847,7 @@ class SwDataDefPropsConditional:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -857,7 +857,7 @@ class SwDataDefPropsConditional:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -865,7 +865,7 @@ class SwDataDefPropsConditional:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -875,7 +875,7 @@ class SwDataDefPropsConditional:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",

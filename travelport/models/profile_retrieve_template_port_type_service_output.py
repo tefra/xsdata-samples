@@ -25,7 +25,7 @@ class ProfileRetrieveTemplatePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        profile_retrieve_template_rsp: None | ProfileRetrieveTemplateRsp = (
+        profile_retrieve_template_rsp: ProfileRetrieveTemplateRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class ProfileRetrieveTemplatePortTypeServiceOutput:
             )
         )
         fault: (
-            None | ProfileRetrieveTemplatePortTypeServiceOutput.Body.Fault
+            ProfileRetrieveTemplatePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class ProfileRetrieveTemplatePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class ProfileRetrieveTemplatePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileRetrieveTemplatePortTypeServiceOutput.Body.Fault.Detail
+                ProfileRetrieveTemplatePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class ProfileRetrieveTemplatePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

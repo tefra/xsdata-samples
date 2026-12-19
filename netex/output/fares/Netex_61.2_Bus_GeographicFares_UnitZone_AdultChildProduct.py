@@ -1726,12 +1726,12 @@ obj = PublicationDelivery(
                                         DiscountingRule(
                                             id='myfares:0%',
                                             version='any',
-                                            discount_as_percentage=Decimal('0')
+                                            discount_as_percentage=Decimal(0)
                                         ),
                                         DiscountingRule(
                                             id='myfares:50%',
                                             version='any',
-                                            discount_as_percentage=Decimal('50')
+                                            discount_as_percentage=Decimal(50)
                                         ),
                                     ]
                                 )
@@ -1750,7 +1750,7 @@ obj = PublicationDelivery(
                                                     id='myfares:Unit_zone@gi_1',
                                                     version='1.0',
                                                     amount=Decimal('1.00'),
-                                                    units=Decimal('1'),
+                                                    units=Decimal(1),
                                                     geographical_interval_ref=GeographicalIntervalRef(
                                                         value='',
                                                         version='1.0',
@@ -1761,7 +1761,7 @@ obj = PublicationDelivery(
                                                     id='myfares:Unit_zone@gi_2',
                                                     version='1.0',
                                                     amount=Decimal('1.50'),
-                                                    units=Decimal('2'),
+                                                    units=Decimal(2),
                                                     geographical_interval_ref=GeographicalIntervalRef(
                                                         value='',
                                                         version='1.0',
@@ -1772,7 +1772,7 @@ obj = PublicationDelivery(
                                                     id='myfares:Unit_zone@gi_3',
                                                     version='1.0',
                                                     amount=Decimal('3.00'),
-                                                    units=Decimal('3'),
+                                                    units=Decimal(3),
                                                     geographical_interval_ref=GeographicalIntervalRef(
                                                         value='',
                                                         version='1.0',
@@ -1783,7 +1783,7 @@ obj = PublicationDelivery(
                                                     id='myfares:Unit_zone@gi_4',
                                                     version='1.0',
                                                     amount=Decimal('4.00'),
-                                                    units=Decimal('4'),
+                                                    units=Decimal(4),
                                                     geographical_interval_ref=GeographicalIntervalRef(
                                                         value='',
                                                         version='1.0',

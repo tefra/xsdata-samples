@@ -51,7 +51,7 @@ class NmCoordinator:
     class Meta:
         name = "NM-COORDINATOR"
 
-    index: None | Integer = field(
+    index: Integer | None = field(
         default=None,
         metadata={
             "name": "INDEX",
@@ -59,7 +59,7 @@ class NmCoordinator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_active_coordinator: None | Boolean = field(
+    nm_active_coordinator: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-ACTIVE-COORDINATOR",
@@ -67,7 +67,7 @@ class NmCoordinator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_coord_sync_support: None | Boolean = field(
+    nm_coord_sync_support: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-COORD-SYNC-SUPPORT",
@@ -75,7 +75,7 @@ class NmCoordinator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_global_coordinator_time: None | TimeValue = field(
+    nm_global_coordinator_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-GLOBAL-COORDINATOR-TIME",
@@ -83,7 +83,7 @@ class NmCoordinator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_node_refs: None | NmCoordinator.NmNodeRefs = field(
+    nm_node_refs: NmCoordinator.NmNodeRefs | None = field(
         default=None,
         metadata={
             "name": "NM-NODE-REFS",
@@ -91,7 +91,7 @@ class NmCoordinator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_shutdown_delay_timer: None | TimeValue = field(
+    nm_shutdown_delay_timer: TimeValue | None = field(
         default=None,
         metadata={
             "name": "NM-SHUTDOWN-DELAY-TIMER",
@@ -99,14 +99,14 @@ class NmCoordinator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

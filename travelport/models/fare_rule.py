@@ -40,21 +40,21 @@ class FareRule:
             "max_occurs": 999,
         },
     )
-    rule_advanced_purchase: None | RuleAdvancedPurchase = field(
+    rule_advanced_purchase: RuleAdvancedPurchase | None = field(
         default=None,
         metadata={
             "name": "RuleAdvancedPurchase",
             "type": "Element",
         },
     )
-    rule_length_of_stay: None | RuleLengthOfStay = field(
+    rule_length_of_stay: RuleLengthOfStay | None = field(
         default=None,
         metadata={
             "name": "RuleLengthOfStay",
             "type": "Element",
         },
     )
-    rule_charges: None | RuleCharges = field(
+    rule_charges: RuleCharges | None = field(
         default=None,
         metadata={
             "name": "RuleCharges",
@@ -69,42 +69,42 @@ class FareRule:
             "max_occurs": 999,
         },
     )
-    structured_fare_rules: None | StructuredFareRulesType = field(
+    structured_fare_rules: StructuredFareRulesType | None = field(
         default=None,
         metadata={
             "name": "StructuredFareRules",
             "type": "Element",
         },
     )
-    fare_info_ref: None | str = field(
+    fare_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "FareInfoRef",
             "type": "Attribute",
         },
     )
-    rule_number: None | str = field(
+    rule_number: str | None = field(
         default=None,
         metadata={
             "name": "RuleNumber",
             "type": "Attribute",
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",
             "type": "Attribute",
         },
     )
-    tariff_number: None | str = field(
+    tariff_number: str | None = field(
         default=None,
         metadata={
             "name": "TariffNumber",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -113,7 +113,7 @@ class FareRule:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",

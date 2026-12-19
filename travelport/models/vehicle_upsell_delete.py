@@ -15,14 +15,14 @@ class VehicleUpsellDelete:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    qualify_ref: None | str = field(
+    qualify_ref: str | None = field(
         default=None,
         metadata={
             "name": "QualifyRef",
             "type": "Attribute",
         },
     )
-    offer_ref: None | str = field(
+    offer_ref: str | None = field(
         default=None,
         metadata={
             "name": "OfferRef",

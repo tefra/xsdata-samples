@@ -34,7 +34,7 @@ class MessageType:
             "namespace": "##targetNamespace",
         },
     )
-    footer: None | Footer = field(
+    footer: Footer | None = field(
         default=None,
         metadata={
             "name": "Footer",

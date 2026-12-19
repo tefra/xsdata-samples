@@ -31,7 +31,7 @@ class SicClassificationType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    short_description: None | TextType = field(
+    short_description: TextType | None = field(
         default=None,
         metadata={
             "name": "ShortDescription",
@@ -39,7 +39,7 @@ class SicClassificationType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    description: None | TextType = field(
+    description: TextType | None = field(
         default=None,
         metadata={
             "name": "Description",

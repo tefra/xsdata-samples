@@ -38,7 +38,7 @@ class TransmissionModeCondition:
     class Meta:
         name = "TRANSMISSION-MODE-CONDITION"
 
-    data_filter: None | DataFilter = field(
+    data_filter: DataFilter | None = field(
         default=None,
         metadata={
             "name": "DATA-FILTER",
@@ -47,7 +47,7 @@ class TransmissionModeCondition:
         },
     )
     i_signal_in_i_pdu_ref: (
-        None | TransmissionModeCondition.ISignalInIPduRef
+        TransmissionModeCondition.ISignalInIPduRef | None
     ) = field(
         default=None,
         metadata={
@@ -56,14 +56,14 @@ class TransmissionModeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

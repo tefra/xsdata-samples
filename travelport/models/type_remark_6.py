@@ -22,14 +22,14 @@ class TypeRemark6:
         name = "typeRemark"
 
     value: str = field()
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",

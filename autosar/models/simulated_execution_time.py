@@ -119,7 +119,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SimulatedExecutionTime.ShortNameFragments = (
+    short_name_fragments: SimulatedExecutionTime.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -129,7 +129,7 @@ class SimulatedExecutionTime:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -137,7 +137,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -145,7 +145,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -153,7 +153,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -161,7 +161,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -169,7 +169,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SimulatedExecutionTime.Annotations = field(
+    annotations: SimulatedExecutionTime.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -177,7 +177,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    exclusive_area_ref: None | SimulatedExecutionTime.ExclusiveAreaRef = field(
+    exclusive_area_ref: SimulatedExecutionTime.ExclusiveAreaRef | None = field(
         default=None,
         metadata={
             "name": "EXCLUSIVE-AREA-REF",
@@ -186,7 +186,7 @@ class SimulatedExecutionTime:
         },
     )
     executable_entity_ref: (
-        None | SimulatedExecutionTime.ExecutableEntityRef
+        SimulatedExecutionTime.ExecutableEntityRef | None
     ) = field(
         default=None,
         metadata={
@@ -195,7 +195,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hardware_configuration: None | HardwareConfiguration = field(
+    hardware_configuration: HardwareConfiguration | None = field(
         default=None,
         metadata={
             "name": "HARDWARE-CONFIGURATION",
@@ -203,7 +203,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_element_ref: None | SimulatedExecutionTime.HwElementRef = field(
+    hw_element_ref: SimulatedExecutionTime.HwElementRef | None = field(
         default=None,
         metadata={
             "name": "HW-ELEMENT-REF",
@@ -212,7 +212,7 @@ class SimulatedExecutionTime:
         },
     )
     included_library_refs: (
-        None | SimulatedExecutionTime.IncludedLibraryRefs
+        SimulatedExecutionTime.IncludedLibraryRefs | None
     ) = field(
         default=None,
         metadata={
@@ -222,7 +222,7 @@ class SimulatedExecutionTime:
         },
     )
     memory_section_locations: (
-        None | SimulatedExecutionTime.MemorySectionLocations
+        SimulatedExecutionTime.MemorySectionLocations | None
     ) = field(
         default=None,
         metadata={
@@ -231,7 +231,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    software_context: None | SoftwareContext = field(
+    software_context: SoftwareContext | None = field(
         default=None,
         metadata={
             "name": "SOFTWARE-CONTEXT",
@@ -239,7 +239,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -247,7 +247,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_execution_time: None | MultidimensionalTime = field(
+    maximum_execution_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-EXECUTION-TIME",
@@ -255,7 +255,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_execution_time: None | MultidimensionalTime = field(
+    minimum_execution_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-EXECUTION-TIME",
@@ -263,7 +263,7 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nominal_execution_time: None | MultidimensionalTime = field(
+    nominal_execution_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "NOMINAL-EXECUTION-TIME",
@@ -271,14 +271,14 @@ class SimulatedExecutionTime:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -286,7 +286,7 @@ class SimulatedExecutionTime:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

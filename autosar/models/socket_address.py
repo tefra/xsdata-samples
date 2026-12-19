@@ -156,7 +156,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SocketAddress.ShortNameFragments = field(
+    short_name_fragments: SocketAddress.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -164,7 +164,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -172,7 +172,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -180,7 +180,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -188,7 +188,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -196,7 +196,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -204,7 +204,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SocketAddress.Annotations = field(
+    annotations: SocketAddress.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -213,7 +213,7 @@ class SocketAddress:
         },
     )
     allowed_i_pv_6_ext_headers_ref: (
-        None | SocketAddress.AllowedIPv6ExtHeadersRef
+        SocketAddress.AllowedIPv6ExtHeadersRef | None
     ) = field(
         default=None,
         metadata={
@@ -222,7 +222,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    allowed_tcp_options_ref: None | SocketAddress.AllowedTcpOptionsRef = field(
+    allowed_tcp_options_ref: SocketAddress.AllowedTcpOptionsRef | None = field(
         default=None,
         metadata={
             "name": "ALLOWED-TCP-OPTIONS-REF",
@@ -230,7 +230,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    application_endpoint: None | ApplicationEndpoint = field(
+    application_endpoint: ApplicationEndpoint | None = field(
         default=None,
         metadata={
             "name": "APPLICATION-ENDPOINT",
@@ -238,7 +238,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    connector_ref: None | SocketAddress.ConnectorRef = field(
+    connector_ref: SocketAddress.ConnectorRef | None = field(
         default=None,
         metadata={
             "name": "CONNECTOR-REF",
@@ -246,7 +246,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    differentiated_service_field: None | PositiveInteger = field(
+    differentiated_service_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DIFFERENTIATED-SERVICE-FIELD",
@@ -254,7 +254,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    flow_label: None | PositiveInteger = field(
+    flow_label: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FLOW-LABEL",
@@ -262,7 +262,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ip_address: None | String = field(
+    ip_address: String | None = field(
         default=None,
         metadata={
             "name": "IP-ADDRESS",
@@ -270,7 +270,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multicast_connector_refs: None | SocketAddress.MulticastConnectorRefs = (
+    multicast_connector_refs: SocketAddress.MulticastConnectorRefs | None = (
         field(
             default=None,
             metadata={
@@ -280,7 +280,7 @@ class SocketAddress:
             },
         )
     )
-    path_mtu_discovery_enabled: None | Boolean = field(
+    path_mtu_discovery_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "PATH-MTU-DISCOVERY-ENABLED",
@@ -288,7 +288,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_max_buffer_size: None | PositiveInteger = field(
+    pdu_collection_max_buffer_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-MAX-BUFFER-SIZE",
@@ -296,7 +296,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_timeout: None | TimeValue = field(
+    pdu_collection_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-TIMEOUT",
@@ -304,7 +304,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_address: None | Integer = field(
+    port_address: Integer | None = field(
         default=None,
         metadata={
             "name": "PORT-ADDRESS",
@@ -312,7 +312,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    static_socket_connections: None | SocketAddress.StaticSocketConnections = (
+    static_socket_connections: SocketAddress.StaticSocketConnections | None = (
         field(
             default=None,
             metadata={
@@ -322,7 +322,7 @@ class SocketAddress:
             },
         )
     )
-    udp_checksum_handling: None | UdpChecksumCalculationEnum = field(
+    udp_checksum_handling: UdpChecksumCalculationEnum | None = field(
         default=None,
         metadata={
             "name": "UDP-CHECKSUM-HANDLING",
@@ -330,7 +330,7 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -338,14 +338,14 @@ class SocketAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -353,7 +353,7 @@ class SocketAddress:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

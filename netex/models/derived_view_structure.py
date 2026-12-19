@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DerivedViewStructure:
-    branding_ref: None | BrandingRef = field(
+    branding_ref: BrandingRef | None = field(
         default=None,
         metadata={
             "name": "BrandingRef",
@@ -17,7 +17,7 @@ class DerivedViewStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

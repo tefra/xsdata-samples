@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessEndStructure:
-    transport_mode: None | AllModesEnumeration = field(
+    transport_mode: AllModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -20,7 +20,7 @@ class AccessEndStructure:
             "empty_value": "all",
         },
     )
-    place_ref: None | PlaceRefStructure = field(
+    place_ref: PlaceRefStructure | None = field(
         default=None,
         metadata={
             "name": "PlaceRef",
@@ -28,7 +28,7 @@ class AccessEndStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    point_ref: None | PointRefStructure = field(
+    point_ref: PointRefStructure | None = field(
         default=None,
         metadata={
             "name": "PointRef",

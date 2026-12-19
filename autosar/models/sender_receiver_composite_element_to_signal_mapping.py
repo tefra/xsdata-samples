@@ -69,7 +69,7 @@ class SenderReceiverCompositeElementToSignalMapping:
     class Meta:
         name = "SENDER-RECEIVER-COMPOSITE-ELEMENT-TO-SIGNAL-MAPPING"
 
-    communication_direction: None | CommunicationDirectionType = field(
+    communication_direction: CommunicationDirectionType | None = field(
         default=None,
         metadata={
             "name": "COMMUNICATION-DIRECTION",
@@ -78,7 +78,7 @@ class SenderReceiverCompositeElementToSignalMapping:
         },
     )
     event_group_refs: (
-        None | SenderReceiverCompositeElementToSignalMapping.EventGroupRefs
+        SenderReceiverCompositeElementToSignalMapping.EventGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -88,7 +88,7 @@ class SenderReceiverCompositeElementToSignalMapping:
         },
     )
     event_handler_refs: (
-        None | SenderReceiverCompositeElementToSignalMapping.EventHandlerRefs
+        SenderReceiverCompositeElementToSignalMapping.EventHandlerRefs | None
     ) = field(
         default=None,
         metadata={
@@ -97,7 +97,7 @@ class SenderReceiverCompositeElementToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -106,8 +106,8 @@ class SenderReceiverCompositeElementToSignalMapping:
         },
     )
     service_instance_refs: (
-        None
-        | SenderReceiverCompositeElementToSignalMapping.ServiceInstanceRefs
+        SenderReceiverCompositeElementToSignalMapping.ServiceInstanceRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -116,7 +116,7 @@ class SenderReceiverCompositeElementToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -124,7 +124,7 @@ class SenderReceiverCompositeElementToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_element_iref: None | VariableDataPrototypeInSystemInstanceRef = field(
+    data_element_iref: VariableDataPrototypeInSystemInstanceRef | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-IREF",
@@ -133,7 +133,7 @@ class SenderReceiverCompositeElementToSignalMapping:
         },
     )
     system_signal_ref: (
-        None | SenderReceiverCompositeElementToSignalMapping.SystemSignalRef
+        SenderReceiverCompositeElementToSignalMapping.SystemSignalRef | None
     ) = field(
         default=None,
         metadata={
@@ -143,7 +143,7 @@ class SenderReceiverCompositeElementToSignalMapping:
         },
     )
     type_mapping: (
-        None | SenderReceiverCompositeElementToSignalMapping.TypeMapping
+        SenderReceiverCompositeElementToSignalMapping.TypeMapping | None
     ) = field(
         default=None,
         metadata={
@@ -152,14 +152,14 @@ class SenderReceiverCompositeElementToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -245,7 +245,7 @@ class SenderReceiverCompositeElementToSignalMapping:
 
     @dataclass(kw_only=True)
     class TypeMapping:
-        sender_rec_array_type_mapping: None | SenderRecArrayTypeMapping = (
+        sender_rec_array_type_mapping: SenderRecArrayTypeMapping | None = (
             field(
                 default=None,
                 metadata={
@@ -255,7 +255,7 @@ class SenderReceiverCompositeElementToSignalMapping:
                 },
             )
         )
-        sender_rec_record_type_mapping: None | SenderRecRecordTypeMapping = (
+        sender_rec_record_type_mapping: SenderRecRecordTypeMapping | None = (
             field(
                 default=None,
                 metadata={

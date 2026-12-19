@@ -35,7 +35,7 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:Tender-2"
 
 @dataclass(frozen=True, kw_only=True)
 class TenderType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -43,7 +43,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -51,7 +51,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -59,7 +59,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -67,7 +67,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -82,7 +82,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -90,7 +90,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -98,7 +98,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tender_type_code: None | TenderTypeCode = field(
+    tender_type_code: TenderTypeCode | None = field(
         default=None,
         metadata={
             "name": "TenderTypeCode",
@@ -120,7 +120,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -144,7 +144,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validity_period: None | ValidityPeriod = field(
+    validity_period: ValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "ValidityPeriod",
@@ -176,7 +176,7 @@ class TenderType:
         }
     )
     tenderer_qualification_document_reference: (
-        None | TendererQualificationDocumentReference
+        TendererQualificationDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -193,7 +193,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contracting_party: None | ContractingParty = field(
+    contracting_party: ContractingParty | None = field(
         default=None,
         metadata={
             "name": "ContractingParty",
@@ -201,7 +201,7 @@ class TenderType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    originator_customer_party: None | OriginatorCustomerParty = field(
+    originator_customer_party: OriginatorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "OriginatorCustomerParty",

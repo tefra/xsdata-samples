@@ -43,7 +43,7 @@ class ClientServerOperationMapping:
     class Meta:
         name = "CLIENT-SERVER-OPERATION-MAPPING"
 
-    argument_mappings: None | ClientServerOperationMapping.ArgumentMappings = (
+    argument_mappings: ClientServerOperationMapping.ArgumentMappings | None = (
         field(
             default=None,
             metadata={
@@ -54,7 +54,7 @@ class ClientServerOperationMapping:
         )
     )
     first_operation_ref: (
-        None | ClientServerOperationMapping.FirstOperationRef
+        ClientServerOperationMapping.FirstOperationRef | None
     ) = field(
         default=None,
         metadata={
@@ -64,7 +64,7 @@ class ClientServerOperationMapping:
         },
     )
     first_to_second_data_transformation_ref: (
-        None | ClientServerOperationMapping.FirstToSecondDataTransformationRef
+        ClientServerOperationMapping.FirstToSecondDataTransformationRef | None
     ) = field(
         default=None,
         metadata={
@@ -74,7 +74,7 @@ class ClientServerOperationMapping:
         },
     )
     second_operation_ref: (
-        None | ClientServerOperationMapping.SecondOperationRef
+        ClientServerOperationMapping.SecondOperationRef | None
     ) = field(
         default=None,
         metadata={
@@ -83,14 +83,14 @@ class ClientServerOperationMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

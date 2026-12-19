@@ -62,21 +62,21 @@ class TypeKeyword1:
             "max_length": 12,
         }
     )
-    number: None | object = field(
+    number: object | None = field(
         default=None,
         metadata={
             "name": "Number",
             "type": "Attribute",
         },
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "name": "Description",
             "type": "Attribute",
         },
     )
-    language_code: None | str = field(
+    language_code: str | None = field(
         default=None,
         metadata={
             "name": "LanguageCode",

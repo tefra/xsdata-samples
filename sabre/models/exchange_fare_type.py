@@ -28,7 +28,7 @@ class ExchangeFareType:
             "fraction_digits": 3,
         }
     )
-    non_refundable_amount: None | Decimal = field(
+    non_refundable_amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "NonRefundableAmount",
@@ -50,7 +50,7 @@ class ExchangeFareType:
             "pattern": r"[a-zA-Z]{3}",
         }
     )
-    validating_carrier: None | str = field(
+    validating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "ValidatingCarrier",
@@ -58,7 +58,7 @@ class ExchangeFareType:
             "pattern": r"[0-9A-Z]{2,3}",
         },
     )
-    roe: None | float = field(
+    roe: float | None = field(
         default=None,
         metadata={
             "name": "ROE",

@@ -36,70 +36,70 @@ class TypeVehicleRates:
     class Meta:
         name = "typeVehicleRates"
 
-    estimated_total_amount: None | str = field(
+    estimated_total_amount: str | None = field(
         default=None,
         metadata={
             "name": "EstimatedTotalAmount",
             "type": "Attribute",
         },
     )
-    base_rate: None | str = field(
+    base_rate: str | None = field(
         default=None,
         metadata={
             "name": "BaseRate",
             "type": "Attribute",
         },
     )
-    rate_for_period: None | str = field(
+    rate_for_period: str | None = field(
         default=None,
         metadata={
             "name": "RateForPeriod",
             "type": "Attribute",
         },
     )
-    drop_off_charge: None | str = field(
+    drop_off_charge: str | None = field(
         default=None,
         metadata={
             "name": "DropOffCharge",
             "type": "Attribute",
         },
     )
-    young_driver_charge: None | str = field(
+    young_driver_charge: str | None = field(
         default=None,
         metadata={
             "name": "YoungDriverCharge",
             "type": "Attribute",
         },
     )
-    senior_driver_charge: None | str = field(
+    senior_driver_charge: str | None = field(
         default=None,
         metadata={
             "name": "SeniorDriverCharge",
             "type": "Attribute",
         },
     )
-    fuel_surcharge: None | str = field(
+    fuel_surcharge: str | None = field(
         default=None,
         metadata={
             "name": "FuelSurcharge",
             "type": "Attribute",
         },
     )
-    extra_mileage_charge: None | str = field(
+    extra_mileage_charge: str | None = field(
         default=None,
         metadata={
             "name": "ExtraMileageCharge",
             "type": "Attribute",
         },
     )
-    pay_now: None | str = field(
+    pay_now: str | None = field(
         default=None,
         metadata={
             "name": "PayNow",
             "type": "Attribute",
         },
     )
-    pay_later: None | str = field(
+    pay_later: str | None = field(
         default=None,
         metadata={
             "name": "PayLater",

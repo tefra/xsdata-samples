@@ -103,7 +103,7 @@ class TimeBaseProviderToPersistencyMapping:
         }
     )
     short_name_fragments: (
-        None | TimeBaseProviderToPersistencyMapping.ShortNameFragments
+        TimeBaseProviderToPersistencyMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -112,7 +112,7 @@ class TimeBaseProviderToPersistencyMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class TimeBaseProviderToPersistencyMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class TimeBaseProviderToPersistencyMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class TimeBaseProviderToPersistencyMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class TimeBaseProviderToPersistencyMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class TimeBaseProviderToPersistencyMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TimeBaseProviderToPersistencyMapping.Annotations = (
+    annotations: TimeBaseProviderToPersistencyMapping.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -162,7 +162,7 @@ class TimeBaseProviderToPersistencyMapping:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -171,8 +171,8 @@ class TimeBaseProviderToPersistencyMapping:
         },
     )
     persistency_deployment_element_ref: (
-        None
-        | TimeBaseProviderToPersistencyMapping.PersistencyDeploymentElementRef
+        TimeBaseProviderToPersistencyMapping.PersistencyDeploymentElementRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -182,7 +182,7 @@ class TimeBaseProviderToPersistencyMapping:
         },
     )
     time_base_provider_ref: (
-        None | TimeBaseProviderToPersistencyMapping.TimeBaseProviderRef
+        TimeBaseProviderToPersistencyMapping.TimeBaseProviderRef | None
     ) = field(
         default=None,
         metadata={
@@ -191,14 +191,14 @@ class TimeBaseProviderToPersistencyMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -206,7 +206,7 @@ class TimeBaseProviderToPersistencyMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

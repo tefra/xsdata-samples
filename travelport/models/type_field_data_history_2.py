@@ -31,14 +31,14 @@ class TypeFieldDataHistory2(TypeKeyElement2):
     class Meta:
         name = "typeFieldDataHistory"
 
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -47,14 +47,14 @@ class TypeFieldDataHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    field_id: None | str = field(
+    field_id: str | None = field(
         default=None,
         metadata={
             "name": "FieldID",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -63,7 +63,7 @@ class TypeFieldDataHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

@@ -57,7 +57,7 @@ class AutosarParameterRef:
     class Meta:
         name = "AUTOSAR-PARAMETER-REF"
 
-    autosar_parameter_iref: None | ParameterInAtomicSwcTypeInstanceRef = field(
+    autosar_parameter_iref: ParameterInAtomicSwcTypeInstanceRef | None = field(
         default=None,
         metadata={
             "name": "AUTOSAR-PARAMETER-IREF",
@@ -65,7 +65,7 @@ class AutosarParameterRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_parameter_ref: None | AutosarParameterRef.LocalParameterRef = field(
+    local_parameter_ref: AutosarParameterRef.LocalParameterRef | None = field(
         default=None,
         metadata={
             "name": "LOCAL-PARAMETER-REF",
@@ -73,14 +73,14 @@ class AutosarParameterRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

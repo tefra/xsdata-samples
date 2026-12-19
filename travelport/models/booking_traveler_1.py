@@ -161,7 +161,7 @@ class BookingTraveler1:
             "max_occurs": 999,
         },
     )
-    emergency_info: None | str = field(
+    emergency_info: str | None = field(
         default=None,
         metadata={
             "name": "EmergencyInfo",
@@ -208,21 +208,21 @@ class BookingTraveler1:
             "max_occurs": 999,
         },
     )
-    travel_info: None | TravelInfo1 = field(
+    travel_info: TravelInfo1 | None = field(
         default=None,
         metadata={
             "name": "TravelInfo",
             "type": "Element",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    traveler_type: None | str = field(
+    traveler_type: str | None = field(
         default=None,
         metadata={
             "name": "TravelerType",
@@ -231,7 +231,7 @@ class BookingTraveler1:
             "max_length": 5,
         },
     )
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",
@@ -245,14 +245,14 @@ class BookingTraveler1:
             "type": "Attribute",
         },
     )
-    dob: None | XmlDate = field(
+    dob: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DOB",
             "type": "Attribute",
         },
     )
-    gender: None | str = field(
+    gender: str | None = field(
         default=None,
         metadata={
             "name": "Gender",
@@ -261,7 +261,7 @@ class BookingTraveler1:
             "max_length": 2,
         },
     )
-    nationality: None | str = field(
+    nationality: str | None = field(
         default=None,
         metadata={
             "name": "Nationality",
@@ -269,21 +269,21 @@ class BookingTraveler1:
             "length": 2,
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    name_number: None | str = field(
+    name_number: str | None = field(
         default=None,
         metadata={
             "name": "NameNumber",

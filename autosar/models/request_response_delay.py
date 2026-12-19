@@ -31,7 +31,7 @@ class RequestResponseDelay:
     class Meta:
         name = "REQUEST-RESPONSE-DELAY"
 
-    max_value: None | TimeValue = field(
+    max_value: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MAX-VALUE",
@@ -39,7 +39,7 @@ class RequestResponseDelay:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_value: None | TimeValue = field(
+    min_value: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MIN-VALUE",
@@ -47,14 +47,14 @@ class RequestResponseDelay:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -23,7 +23,7 @@ class EmdissuancePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        emdissuance_rsp: None | EmdissuanceRsp = field(
+        emdissuance_rsp: EmdissuanceRsp | None = field(
             default=None,
             metadata={
                 "name": "EMDIssuanceRsp",
@@ -31,7 +31,7 @@ class EmdissuancePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | EmdissuancePortTypeServiceOutput.Body.Fault = field(
+        fault: EmdissuancePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class EmdissuancePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class EmdissuancePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | EmdissuancePortTypeServiceOutput.Body.Fault.Detail
+                EmdissuancePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class EmdissuancePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -58,7 +58,7 @@ class ConditionalChangeNad:
     class Meta:
         name = "CONDITIONAL-CHANGE-NAD"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -66,7 +66,7 @@ class ConditionalChangeNad:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    delay: None | TimeValue = field(
+    delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DELAY",
@@ -74,7 +74,7 @@ class ConditionalChangeNad:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    position_in_table: None | Integer = field(
+    position_in_table: Integer | None = field(
         default=None,
         metadata={
             "name": "POSITION-IN-TABLE",
@@ -83,7 +83,7 @@ class ConditionalChangeNad:
         },
     )
     assigned_controller_ref: (
-        None | ConditionalChangeNad.AssignedControllerRef
+        ConditionalChangeNad.AssignedControllerRef | None
     ) = field(
         default=None,
         metadata={
@@ -93,7 +93,7 @@ class ConditionalChangeNad:
         },
     )
     assigned_lin_slave_config_ref: (
-        None | ConditionalChangeNad.AssignedLinSlaveConfigRef
+        ConditionalChangeNad.AssignedLinSlaveConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -102,7 +102,7 @@ class ConditionalChangeNad:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    byte: None | Integer = field(
+    byte: Integer | None = field(
         default=None,
         metadata={
             "name": "BYTE",
@@ -110,7 +110,7 @@ class ConditionalChangeNad:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    id: None | PositiveInteger = field(
+    id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -118,7 +118,7 @@ class ConditionalChangeNad:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    invert: None | Integer = field(
+    invert: Integer | None = field(
         default=None,
         metadata={
             "name": "INVERT",
@@ -126,7 +126,7 @@ class ConditionalChangeNad:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mask: None | Integer = field(
+    mask: Integer | None = field(
         default=None,
         metadata={
             "name": "MASK",
@@ -134,7 +134,7 @@ class ConditionalChangeNad:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    new_nad: None | Integer = field(
+    new_nad: Integer | None = field(
         default=None,
         metadata={
             "name": "NEW-NAD",
@@ -142,14 +142,14 @@ class ConditionalChangeNad:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

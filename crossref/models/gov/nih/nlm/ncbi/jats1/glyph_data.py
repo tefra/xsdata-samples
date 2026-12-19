@@ -17,44 +17,44 @@ class GlyphData:
         name = "glyph-data"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    fontchar: None | str = field(
+    fontchar: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    fontname: None | str = field(
+    fontname: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    format: None | str = field(
+    format: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    resolution: None | str = field(
+    resolution: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    x_size: None | str = field(
+    x_size: str | None = field(
         default=None,
         metadata={
             "name": "x-size",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -69,7 +69,7 @@ class GlyphData:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    y_size: None | str = field(
+    y_size: str | None = field(
         default=None,
         metadata={
             "name": "y-size",

@@ -52,14 +52,14 @@ class LinkerCommandFile:
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

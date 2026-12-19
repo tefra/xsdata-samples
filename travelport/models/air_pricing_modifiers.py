@@ -117,7 +117,7 @@ class AirPricingModifiers:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
     prohibited_rule_categories: (
-        None | AirPricingModifiers.ProhibitedRuleCategories
+        AirPricingModifiers.ProhibitedRuleCategories | None
     ) = field(
         default=None,
         metadata={
@@ -125,35 +125,35 @@ class AirPricingModifiers:
             "type": "Element",
         },
     )
-    account_codes: None | AirPricingModifiers.AccountCodes = field(
+    account_codes: AirPricingModifiers.AccountCodes | None = field(
         default=None,
         metadata={
             "name": "AccountCodes",
             "type": "Element",
         },
     )
-    permitted_cabins: None | PermittedCabins = field(
+    permitted_cabins: PermittedCabins | None = field(
         default=None,
         metadata={
             "name": "PermittedCabins",
             "type": "Element",
         },
     )
-    contract_codes: None | AirPricingModifiers.ContractCodes = field(
+    contract_codes: AirPricingModifiers.ContractCodes | None = field(
         default=None,
         metadata={
             "name": "ContractCodes",
             "type": "Element",
         },
     )
-    exempt_taxes: None | ExemptTaxes = field(
+    exempt_taxes: ExemptTaxes | None = field(
         default=None,
         metadata={
             "name": "ExemptTaxes",
             "type": "Element",
         },
     )
-    penalty_fare_information: None | PenaltyFareInformation = field(
+    penalty_fare_information: PenaltyFareInformation | None = field(
         default=None,
         metadata={
             "name": "PenaltyFareInformation",
@@ -169,7 +169,7 @@ class AirPricingModifiers:
             "max_occurs": 9,
         },
     )
-    promo_codes: None | AirPricingModifiers.PromoCodes = field(
+    promo_codes: AirPricingModifiers.PromoCodes | None = field(
         default=None,
         metadata={
             "name": "PromoCodes",
@@ -184,7 +184,7 @@ class AirPricingModifiers:
             "max_occurs": 999,
         },
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",
@@ -192,7 +192,7 @@ class AirPricingModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    brand_modifiers: None | BrandModifiers = field(
+    brand_modifiers: BrandModifiers | None = field(
         default=None,
         metadata={
             "name": "BrandModifiers",
@@ -229,7 +229,7 @@ class AirPricingModifiers:
             "type": "Attribute",
         },
     )
-    currency_type: None | str = field(
+    currency_type: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyType",
@@ -258,14 +258,14 @@ class AirPricingModifiers:
             "type": "Attribute",
         },
     )
-    fares_indicator: None | TypeFaresIndicator = field(
+    fares_indicator: TypeFaresIndicator | None = field(
         default=None,
         metadata={
             "name": "FaresIndicator",
             "type": "Attribute",
         },
     )
-    filed_currency: None | str = field(
+    filed_currency: str | None = field(
         default=None,
         metadata={
             "name": "FiledCurrency",
@@ -273,7 +273,7 @@ class AirPricingModifiers:
             "length": 3,
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",
@@ -281,7 +281,7 @@ class AirPricingModifiers:
             "length": 2,
         },
     )
-    override_carrier: None | str = field(
+    override_carrier: str | None = field(
         default=None,
         metadata={
             "name": "OverrideCarrier",
@@ -289,21 +289,21 @@ class AirPricingModifiers:
             "length": 2,
         },
     )
-    eticketability: None | TypeEticketability = field(
+    eticketability: TypeEticketability | None = field(
         default=None,
         metadata={
             "name": "ETicketability",
             "type": "Attribute",
         },
     )
-    account_code_fares_only: None | bool = field(
+    account_code_fares_only: bool | None = field(
         default=None,
         metadata={
             "name": "AccountCodeFaresOnly",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -324,7 +324,7 @@ class AirPricingModifiers:
             "type": "Attribute",
         },
     )
-    inventory_request_type: None | TypeInventoryRequest = field(
+    inventory_request_type: TypeInventoryRequest | None = field(
         default=None,
         metadata={
             "name": "InventoryRequestType",
@@ -338,7 +338,7 @@ class AirPricingModifiers:
             "type": "Attribute",
         },
     )
-    prohibit_unbundled_fare_types: None | bool = field(
+    prohibit_unbundled_fare_types: bool | None = field(
         default=None,
         metadata={
             "name": "ProhibitUnbundledFareTypes",
@@ -352,7 +352,7 @@ class AirPricingModifiers:
             "type": "Attribute",
         },
     )
-    channel_id: None | str = field(
+    channel_id: str | None = field(
         default=None,
         metadata={
             "name": "ChannelId",
@@ -382,7 +382,7 @@ class AirPricingModifiers:
             "type": "Attribute",
         },
     )
-    sell_city: None | str = field(
+    sell_city: str | None = field(
         default=None,
         metadata={
             "name": "SellCity",
@@ -390,7 +390,7 @@ class AirPricingModifiers:
             "length": 3,
         },
     )
-    ticketing_city: None | str = field(
+    ticketing_city: str | None = field(
         default=None,
         metadata={
             "name": "TicketingCity",

@@ -15,49 +15,49 @@ class SupportedVersions:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    ur_version: None | str = field(
+    ur_version: str | None = field(
         default=None,
         metadata={
             "name": "urVersion",
             "type": "Attribute",
         },
     )
-    air_version: None | str = field(
+    air_version: str | None = field(
         default=None,
         metadata={
             "name": "airVersion",
             "type": "Attribute",
         },
     )
-    hotel_version: None | str = field(
+    hotel_version: str | None = field(
         default=None,
         metadata={
             "name": "hotelVersion",
             "type": "Attribute",
         },
     )
-    vehicle_version: None | str = field(
+    vehicle_version: str | None = field(
         default=None,
         metadata={
             "name": "vehicleVersion",
             "type": "Attribute",
         },
     )
-    passive_version: None | str = field(
+    passive_version: str | None = field(
         default=None,
         metadata={
             "name": "passiveVersion",
             "type": "Attribute",
         },
     )
-    rail_version: None | str = field(
+    rail_version: str | None = field(
         default=None,
         metadata={
             "name": "railVersion",
             "type": "Attribute",
         },
     )
-    cruise_version: None | str = field(
+    cruise_version: str | None = field(
         default=None,
         metadata={
             "name": "cruiseVersion",

@@ -28,7 +28,7 @@ class BookingTravelerRef4:
             "max_occurs": 999,
         },
     )
-    drivers_license_ref: None | DriversLicenseRef4 = field(
+    drivers_license_ref: DriversLicenseRef4 | None = field(
         default=None,
         metadata={
             "name": "DriversLicenseRef",
@@ -51,7 +51,7 @@ class BookingTravelerRef4:
             "max_occurs": 3,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

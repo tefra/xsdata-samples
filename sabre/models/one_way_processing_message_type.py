@@ -18,14 +18,14 @@ class OneWayProcessingMessageType(ProcessingMessageType):
         arrival_airport: Location identifying code.
     """
 
-    departure_date: None | XmlDate = field(
+    departure_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",
             "type": "Attribute",
         },
     )
-    departure_airport: None | str = field(
+    departure_airport: str | None = field(
         default=None,
         metadata={
             "name": "DepartureAirport",
@@ -34,7 +34,7 @@ class OneWayProcessingMessageType(ProcessingMessageType):
             "max_length": 8,
         },
     )
-    arrival_airport: None | str = field(
+    arrival_airport: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalAirport",

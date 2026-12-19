@@ -22,21 +22,21 @@ class PriceRange:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    default_currency: None | bool = field(
+    default_currency: bool | None = field(
         default=None,
         metadata={
             "name": "DefaultCurrency",
             "type": "Attribute",
         },
     )
-    start_price: None | str = field(
+    start_price: str | None = field(
         default=None,
         metadata={
             "name": "StartPrice",
             "type": "Attribute",
         },
     )
-    end_price: None | str = field(
+    end_price: str | None = field(
         default=None,
         metadata={
             "name": "EndPrice",

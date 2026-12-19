@@ -53,7 +53,7 @@ class AirRefundQuoteReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    air_refund_modifiers: None | AirRefundModifiers = field(
+    air_refund_modifiers: AirRefundModifiers | None = field(
         default=None,
         metadata={
             "name": "AirRefundModifiers",
@@ -113,7 +113,7 @@ class AirRefundQuoteReq(BaseReq1):
                 "max_length": 15,
             }
         )
-        supplier_code: None | str = field(
+        supplier_code: str | None = field(
             default=None,
             metadata={
                 "name": "SupplierCode",

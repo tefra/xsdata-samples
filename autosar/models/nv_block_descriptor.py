@@ -161,7 +161,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | NvBlockDescriptor.ShortNameFragments = field(
+    short_name_fragments: NvBlockDescriptor.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -169,7 +169,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -177,7 +177,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -185,7 +185,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -193,7 +193,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -201,7 +201,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -209,7 +209,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | NvBlockDescriptor.Annotations = field(
+    annotations: NvBlockDescriptor.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -217,7 +217,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    client_server_ports: None | NvBlockDescriptor.ClientServerPorts = field(
+    client_server_ports: NvBlockDescriptor.ClientServerPorts | None = field(
         default=None,
         metadata={
             "name": "CLIENT-SERVER-PORTS",
@@ -226,7 +226,7 @@ class NvBlockDescriptor:
         },
     )
     constant_value_mapping_refs: (
-        None | NvBlockDescriptor.ConstantValueMappingRefs
+        NvBlockDescriptor.ConstantValueMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -235,7 +235,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_type_mapping_refs: None | NvBlockDescriptor.DataTypeMappingRefs = (
+    data_type_mapping_refs: NvBlockDescriptor.DataTypeMappingRefs | None = (
         field(
             default=None,
             metadata={
@@ -246,7 +246,7 @@ class NvBlockDescriptor:
         )
     )
     instantiation_data_def_propss: (
-        None | NvBlockDescriptor.InstantiationDataDefPropss
+        NvBlockDescriptor.InstantiationDataDefPropss | None
     ) = field(
         default=None,
         metadata={
@@ -256,7 +256,7 @@ class NvBlockDescriptor:
         },
     )
     mode_switch_event_triggered_activitys: (
-        None | NvBlockDescriptor.ModeSwitchEventTriggeredActivitys
+        NvBlockDescriptor.ModeSwitchEventTriggeredActivitys | None
     ) = field(
         default=None,
         metadata={
@@ -265,7 +265,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nv_block_data_mappings: None | NvBlockDescriptor.NvBlockDataMappings = (
+    nv_block_data_mappings: NvBlockDescriptor.NvBlockDataMappings | None = (
         field(
             default=None,
             metadata={
@@ -275,7 +275,7 @@ class NvBlockDescriptor:
             },
         )
     )
-    nv_block_needs: None | NvBlockNeeds = field(
+    nv_block_needs: NvBlockNeeds | None = field(
         default=None,
         metadata={
             "name": "NV-BLOCK-NEEDS",
@@ -283,7 +283,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ram_block: None | VariableDataPrototype = field(
+    ram_block: VariableDataPrototype | None = field(
         default=None,
         metadata={
             "name": "RAM-BLOCK",
@@ -291,7 +291,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rom_block: None | ParameterDataPrototype = field(
+    rom_block: ParameterDataPrototype | None = field(
         default=None,
         metadata={
             "name": "ROM-BLOCK",
@@ -299,7 +299,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    support_dirty_flag: None | Boolean = field(
+    support_dirty_flag: Boolean | None = field(
         default=None,
         metadata={
             "name": "SUPPORT-DIRTY-FLAG",
@@ -307,7 +307,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_event_ref: None | NvBlockDescriptor.TimingEventRef = field(
+    timing_event_ref: NvBlockDescriptor.TimingEventRef | None = field(
         default=None,
         metadata={
             "name": "TIMING-EVENT-REF",
@@ -315,7 +315,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    writing_strategy_role: None | RoleBasedDataAssignment = field(
+    writing_strategy_role: RoleBasedDataAssignment | None = field(
         default=None,
         metadata={
             "name": "WRITING-STRATEGY-ROLE",
@@ -323,7 +323,7 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -331,14 +331,14 @@ class NvBlockDescriptor:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -346,7 +346,7 @@ class NvBlockDescriptor:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

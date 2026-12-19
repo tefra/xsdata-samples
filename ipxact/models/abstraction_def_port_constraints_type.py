@@ -27,7 +27,7 @@ class AbstractionDefPortConstraintsType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    drive_constraint: None | DriveConstraint = field(
+    drive_constraint: DriveConstraint | None = field(
         default=None,
         metadata={
             "name": "driveConstraint",
@@ -35,7 +35,7 @@ class AbstractionDefPortConstraintsType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    load_constraint: None | LoadConstraint = field(
+    load_constraint: LoadConstraint | None = field(
         default=None,
         metadata={
             "name": "loadConstraint",

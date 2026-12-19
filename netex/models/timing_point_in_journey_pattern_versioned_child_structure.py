@@ -34,14 +34,14 @@ class TimingPointInJourneyPatternVersionedChildStructure(
         name = "TimingPointInJourneyPattern_VersionedChildStructure"
 
     choice_1: (
-        None
-        | BorderPointRef
+        BorderPointRef
         | FareScheduledStopPointRef
         | ScheduledStopPointRef
         | GaragePointRef
         | ParkingPointRef
         | ReliefPointRef
         | TimingPointRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -85,7 +85,7 @@ class TimingPointInJourneyPatternVersionedChildStructure(
             ),
         },
     )
-    onward_timing_link_ref: None | TimingLinkRefStructure = field(
+    onward_timing_link_ref: TimingLinkRefStructure | None = field(
         default=None,
         metadata={
             "name": "OnwardTimingLinkRef",
@@ -93,7 +93,7 @@ class TimingPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_wait_point: None | bool = field(
+    is_wait_point: bool | None = field(
         default=None,
         metadata={
             "name": "IsWaitPoint",
@@ -103,7 +103,7 @@ class TimingPointInJourneyPatternVersionedChildStructure(
         },
     )
     wait_time_or_wait_times: (
-        None | XmlDuration | JourneyPatternWaitTimesRelStructure
+        XmlDuration | JourneyPatternWaitTimesRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -122,14 +122,14 @@ class TimingPointInJourneyPatternVersionedChildStructure(
             ),
         },
     )
-    headways: None | JourneyPatternHeadwaysRelStructure = field(
+    headways: JourneyPatternHeadwaysRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",

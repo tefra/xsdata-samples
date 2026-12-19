@@ -21,7 +21,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PropertyOfDayStructure:
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -29,7 +29,7 @@ class PropertyOfDayStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -57,10 +57,10 @@ class PropertyOfDayStructure:
         },
     )
     month_of_year_or_day_of_month_or_day_of_year: (
-        None
-        | PropertyOfDayStructure.MonthOfYear
+        PropertyOfDayStructure.MonthOfYear
         | PropertyOfDayStructure.DayOfMonth
         | PropertyOfDayStructure.DayOfYear
+        | None
     ) = field(
         default=None,
         metadata={
@@ -84,7 +84,7 @@ class PropertyOfDayStructure:
             ),
         },
     )
-    country_ref: None | CountryRefStructure = field(
+    country_ref: CountryRefStructure | None = field(
         default=None,
         metadata={
             "name": "CountryRef",
@@ -122,7 +122,7 @@ class PropertyOfDayStructure:
             "tokens": True,
         },
     )
-    day_event: None | DayEventEnumeration = field(
+    day_event: DayEventEnumeration | None = field(
         default=None,
         metadata={
             "name": "DayEvent",
@@ -130,7 +130,7 @@ class PropertyOfDayStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    crowding: None | CrowdingEnumeration = field(
+    crowding: CrowdingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Crowding",

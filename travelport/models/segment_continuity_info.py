@@ -35,7 +35,7 @@ class SegmentContinuityInfo:
             "max_occurs": 999,
         },
     )
-    arrival_unknown_segment_count: None | int = field(
+    arrival_unknown_segment_count: int | None = field(
         default=None,
         metadata={
             "name": "ArrivalUnknownSegmentCount",

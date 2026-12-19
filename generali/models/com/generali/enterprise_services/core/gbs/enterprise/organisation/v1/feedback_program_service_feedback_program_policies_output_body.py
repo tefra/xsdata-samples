@@ -18,7 +18,7 @@ class FeedbackProgramServiceFeedbackProgramPoliciesOutputBody:
         global_type = False
 
     feedback_program_policies_response: (
-        None | FeedbackProgramPoliciesResponse
+        FeedbackProgramPoliciesResponse | None
     ) = field(
         default=None,
         metadata={
@@ -28,7 +28,7 @@ class FeedbackProgramServiceFeedbackProgramPoliciesOutputBody:
         },
     )
     fault: (
-        None | FeedbackProgramServiceFeedbackProgramPoliciesOutputBodyFault
+        FeedbackProgramServiceFeedbackProgramPoliciesOutputBodyFault | None
     ) = field(
         default=None,
         metadata={

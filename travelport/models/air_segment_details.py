@@ -65,7 +65,7 @@ class AirSegmentDetails:
             "max_occurs": 99,
         },
     )
-    booking_code_list: None | str = field(
+    booking_code_list: str | None = field(
         default=None,
         metadata={
             "name": "BookingCodeList",
@@ -121,7 +121,7 @@ class AirSegmentDetails:
             "type": "Attribute",
         }
     )
-    equipment: None | str = field(
+    equipment: str | None = field(
         default=None,
         metadata={
             "name": "Equipment",
@@ -129,7 +129,7 @@ class AirSegmentDetails:
             "length": 3,
         },
     )
-    class_of_service: None | str = field(
+    class_of_service: str | None = field(
         default=None,
         metadata={
             "name": "ClassOfService",
@@ -138,14 +138,14 @@ class AirSegmentDetails:
             "max_length": 2,
         },
     )
-    cabin_class: None | str = field(
+    cabin_class: str | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
             "type": "Attribute",
         },
     )
-    operating_carrier: None | str = field(
+    operating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "OperatingCarrier",

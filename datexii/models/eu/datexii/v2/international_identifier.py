@@ -33,7 +33,7 @@ class InternationalIdentifier:
             "max_length": 1024,
         }
     )
-    international_identifier_extension: None | ExtensionType = field(
+    international_identifier_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "internationalIdentifierExtension",

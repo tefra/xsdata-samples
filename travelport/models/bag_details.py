@@ -51,35 +51,35 @@ class BagDetails:
             "type": "Attribute",
         }
     )
-    base_price: None | str = field(
+    base_price: str | None = field(
         default=None,
         metadata={
             "name": "BasePrice",
             "type": "Attribute",
         },
     )
-    approximate_base_price: None | str = field(
+    approximate_base_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBasePrice",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    total_price: None | str = field(
+    total_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalPrice",
             "type": "Attribute",
         },
     )
-    approximate_total_price: None | str = field(
+    approximate_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotalPrice",

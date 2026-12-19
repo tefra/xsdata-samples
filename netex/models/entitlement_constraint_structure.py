@@ -23,7 +23,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntitlementConstraintStructure:
-    period_constraint: None | SamePeriodEnumeration = field(
+    period_constraint: SamePeriodEnumeration | None = field(
         default=None,
         metadata={
             "name": "PeriodConstraint",
@@ -31,7 +31,7 @@ class EntitlementConstraintStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    origin_constraint: None | SameStopEnumeration = field(
+    origin_constraint: SameStopEnumeration | None = field(
         default=None,
         metadata={
             "name": "OriginConstraint",
@@ -39,7 +39,7 @@ class EntitlementConstraintStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destination_constraint: None | SameStopEnumeration = field(
+    destination_constraint: SameStopEnumeration | None = field(
         default=None,
         metadata={
             "name": "DestinationConstraint",
@@ -47,7 +47,7 @@ class EntitlementConstraintStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tariff_zone_constraint: None | SameZoneEnumeration = field(
+    tariff_zone_constraint: SameZoneEnumeration | None = field(
         default=None,
         metadata={
             "name": "TariffZoneConstraint",
@@ -55,7 +55,7 @@ class EntitlementConstraintStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    route_constraint: None | SameRouteEnumeration = field(
+    route_constraint: SameRouteEnumeration | None = field(
         default=None,
         metadata={
             "name": "RouteConstraint",
@@ -63,7 +63,7 @@ class EntitlementConstraintStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_constraint: None | SameRouteEnumeration = field(
+    direction_constraint: SameRouteEnumeration | None = field(
         default=None,
         metadata={
             "name": "DirectionConstraint",
@@ -71,7 +71,7 @@ class EntitlementConstraintStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operator_constraint: None | SameOperatorEnumeration = field(
+    operator_constraint: SameOperatorEnumeration | None = field(
         default=None,
         metadata={
             "name": "OperatorConstraint",
@@ -81,7 +81,7 @@ class EntitlementConstraintStructure:
         },
     )
     type_of_product_category_constraint: (
-        None | SameTypeOfProductCategoryEnumeration
+        SameTypeOfProductCategoryEnumeration | None
     ) = field(
         default=None,
         metadata={
@@ -91,7 +91,7 @@ class EntitlementConstraintStructure:
             "empty_value": "sameOrEquivalent",
         },
     )
-    class_of_use_constraint: None | SameClassOfUseEnumeration = field(
+    class_of_use_constraint: SameClassOfUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "ClassOfUseConstraint",
@@ -101,7 +101,7 @@ class EntitlementConstraintStructure:
         },
     )
     type_of_travel_document_constraint: (
-        None | SameTypeOfTravelDocumentEnumeration
+        SameTypeOfTravelDocumentEnumeration | None
     ) = field(
         default=None,
         metadata={
@@ -110,7 +110,7 @@ class EntitlementConstraintStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_constraint: None | SameJourneyEnumeration = field(
+    journey_constraint: SameJourneyEnumeration | None = field(
         default=None,
         metadata={
             "name": "JourneyConstraint",
@@ -119,7 +119,7 @@ class EntitlementConstraintStructure:
             "empty_value": "same",
         },
     )
-    user_constraint: None | SameUserEnumeration = field(
+    user_constraint: SameUserEnumeration | None = field(
         default=None,
         metadata={
             "name": "UserConstraint",
@@ -128,7 +128,7 @@ class EntitlementConstraintStructure:
             "empty_value": "samePerson",
         },
     )
-    specific_to_profiles: None | UserProfileRefsRelStructure = field(
+    specific_to_profiles: UserProfileRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "specificToProfiles",

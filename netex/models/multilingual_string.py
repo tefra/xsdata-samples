@@ -8,13 +8,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class MultilingualString:
     value: str = field()
-    lang: None | str = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    text_id_type: None | str = field(
+    text_id_type: str | None = field(
         default=None,
         metadata={
             "name": "textIdType",

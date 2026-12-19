@@ -13,7 +13,7 @@ class PageSearchableTermFacetType(PageFacetType):
     class Meta:
         name = "pageSearchableTermFacetType"
 
-    sub_search: None | TermSearchType = field(
+    sub_search: TermSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",

@@ -8,7 +8,7 @@ class Rad:
     class Meta:
         name = "rad"
 
-    var: None | str = field(
+    var: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

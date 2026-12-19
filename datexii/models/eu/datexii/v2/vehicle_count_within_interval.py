@@ -46,7 +46,7 @@ class VehicleCountWithinInterval:
     :ivar vehicle_count_within_interval_extension:
     """
 
-    measurement_or_calcualtion_time: None | XmlDateTime = field(
+    measurement_or_calcualtion_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "measurementOrCalcualtionTime",
@@ -61,7 +61,7 @@ class VehicleCountWithinInterval:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    number_of_incoming_vehicles: None | VehicleCountValue = field(
+    number_of_incoming_vehicles: VehicleCountValue | None = field(
         default=None,
         metadata={
             "name": "numberOfIncomingVehicles",
@@ -69,7 +69,7 @@ class VehicleCountWithinInterval:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    number_of_outgoing_vehicles: None | VehicleCountValue = field(
+    number_of_outgoing_vehicles: VehicleCountValue | None = field(
         default=None,
         metadata={
             "name": "numberOfOutgoingVehicles",
@@ -77,7 +77,7 @@ class VehicleCountWithinInterval:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    change_of_occupied_spaces: None | OccupancyChangeValue = field(
+    change_of_occupied_spaces: OccupancyChangeValue | None = field(
         default=None,
         metadata={
             "name": "changeOfOccupiedSpaces",
@@ -85,7 +85,7 @@ class VehicleCountWithinInterval:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    counted_vehicles: None | VehicleCharacteristics = field(
+    counted_vehicles: VehicleCharacteristics | None = field(
         default=None,
         metadata={
             "name": "countedVehicles",
@@ -93,7 +93,7 @@ class VehicleCountWithinInterval:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vehicle_count_within_interval_extension: None | ExtensionType = field(
+    vehicle_count_within_interval_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vehicleCountWithinIntervalExtension",

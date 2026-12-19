@@ -50,14 +50,14 @@ class PortTransactionalType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    kind: None | Kind = field(
+    kind: Kind | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    bus_width: None | BusWidth = field(
+    bus_width: BusWidth | None = field(
         default=None,
         metadata={
             "name": "busWidth",
@@ -65,21 +65,21 @@ class PortTransactionalType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    qualifier: None | QualifierType = field(
+    qualifier: QualifierType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    protocol: None | Protocol = field(
+    protocol: Protocol | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    trans_type_defs: None | TransTypeDefs = field(
+    trans_type_defs: TransTypeDefs | None = field(
         default=None,
         metadata={
             "name": "transTypeDefs",
@@ -87,14 +87,14 @@ class PortTransactionalType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    connection: None | PortTransactionalType.Connection = field(
+    connection: PortTransactionalType.Connection | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    power_constraints: None | PortTransactionalType.PowerConstraints = field(
+    power_constraints: PortTransactionalType.PowerConstraints | None = field(
         default=None,
         metadata={
             "name": "powerConstraints",
@@ -122,7 +122,7 @@ class PortTransactionalType:
             present, the minimum number of allowed connections is 1.
         """
 
-        max_connections: None | UnsignedIntExpression = field(
+        max_connections: UnsignedIntExpression | None = field(
             default=None,
             metadata={
                 "name": "maxConnections",
@@ -131,7 +131,7 @@ class PortTransactionalType:
                 "empty_value": "0",
             },
         )
-        min_connections: None | UnsignedIntExpression = field(
+        min_connections: UnsignedIntExpression | None = field(
             default=None,
             metadata={
                 "name": "minConnections",

@@ -102,7 +102,7 @@ class RunnableEntityGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | RunnableEntityGroup.ShortNameFragments = (
+    short_name_fragments: RunnableEntityGroup.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -112,7 +112,7 @@ class RunnableEntityGroup:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class RunnableEntityGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class RunnableEntityGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class RunnableEntityGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class RunnableEntityGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class RunnableEntityGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RunnableEntityGroup.Annotations = field(
+    annotations: RunnableEntityGroup.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class RunnableEntityGroup:
         },
     )
     runnable_entity_group_irefs: (
-        None | RunnableEntityGroup.RunnableEntityGroupIrefs
+        RunnableEntityGroup.RunnableEntityGroupIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -170,7 +170,7 @@ class RunnableEntityGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    runnable_entity_irefs: None | RunnableEntityGroup.RunnableEntityIrefs = (
+    runnable_entity_irefs: RunnableEntityGroup.RunnableEntityIrefs | None = (
         field(
             default=None,
             metadata={
@@ -180,7 +180,7 @@ class RunnableEntityGroup:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -188,14 +188,14 @@ class RunnableEntityGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -203,7 +203,7 @@ class RunnableEntityGroup:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

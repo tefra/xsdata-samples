@@ -54,7 +54,7 @@ class ArVariableInImplementationDataInstanceRef:
         name = "AR-VARIABLE-IN-IMPLEMENTATION-DATA-INSTANCE-REF"
 
     port_prototype_ref: (
-        None | ArVariableInImplementationDataInstanceRef.PortPrototypeRef
+        ArVariableInImplementationDataInstanceRef.PortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -64,8 +64,8 @@ class ArVariableInImplementationDataInstanceRef:
         },
     )
     root_variable_data_prototype_ref: (
-        None
-        | ArVariableInImplementationDataInstanceRef.RootVariableDataPrototypeRef
+        ArVariableInImplementationDataInstanceRef.RootVariableDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -75,8 +75,8 @@ class ArVariableInImplementationDataInstanceRef:
         },
     )
     context_data_prototype_refs: (
-        None
-        | ArVariableInImplementationDataInstanceRef.ContextDataPrototypeRefs
+        ArVariableInImplementationDataInstanceRef.ContextDataPrototypeRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -86,7 +86,7 @@ class ArVariableInImplementationDataInstanceRef:
         },
     )
     target_data_prototype_ref: (
-        None | ArVariableInImplementationDataInstanceRef.TargetDataPrototypeRef
+        ArVariableInImplementationDataInstanceRef.TargetDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -95,14 +95,14 @@ class ArVariableInImplementationDataInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

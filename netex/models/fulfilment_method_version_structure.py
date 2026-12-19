@@ -19,7 +19,7 @@ class FulfilmentMethodVersionStructure(PriceableObjectVersionStructure):
     class Meta:
         name = "FulfilmentMethod_VersionStructure"
 
-    fulfilment_method_type: None | FulfilmentMethodTypeEnumeration = field(
+    fulfilment_method_type: FulfilmentMethodTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "FulfilmentMethodType",
@@ -27,7 +27,7 @@ class FulfilmentMethodVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    requires_card: None | bool = field(
+    requires_card: bool | None = field(
         default=None,
         metadata={
             "name": "RequiresCard",
@@ -35,7 +35,7 @@ class FulfilmentMethodVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    requires_booking_reference: None | bool = field(
+    requires_booking_reference: bool | None = field(
         default=None,
         metadata={
             "name": "RequiresBookingReference",
@@ -43,7 +43,7 @@ class FulfilmentMethodVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    types_of_travel_document: None | TypeOfTravelDocumentRefsRelStructure = (
+    types_of_travel_document: TypeOfTravelDocumentRefsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -53,7 +53,7 @@ class FulfilmentMethodVersionStructure(PriceableObjectVersionStructure):
             },
         )
     )
-    prices: None | FulfilmentMethodPricesRelStructure = field(
+    prices: FulfilmentMethodPricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

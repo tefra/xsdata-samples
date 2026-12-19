@@ -45,7 +45,7 @@ class ISignalMapping:
     class Meta:
         name = "I-SIGNAL-MAPPING"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -53,7 +53,7 @@ class ISignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_signal_ref: None | ISignalMapping.SourceSignalRef = field(
+    source_signal_ref: ISignalMapping.SourceSignalRef | None = field(
         default=None,
         metadata={
             "name": "SOURCE-SIGNAL-REF",
@@ -61,7 +61,7 @@ class ISignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_signal_ref: None | ISignalMapping.TargetSignalRef = field(
+    target_signal_ref: ISignalMapping.TargetSignalRef | None = field(
         default=None,
         metadata={
             "name": "TARGET-SIGNAL-REF",
@@ -69,7 +69,7 @@ class ISignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -77,14 +77,14 @@ class ISignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -28,7 +28,7 @@ class Publisher:
             "type": "Element",
         }
     )
-    publisher_place: None | PublisherPlace = field(
+    publisher_place: PublisherPlace | None = field(
         default=None,
         metadata={
             "type": "Element",

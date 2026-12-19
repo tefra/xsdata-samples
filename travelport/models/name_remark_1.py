@@ -53,28 +53,28 @@ class NameRemark1:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

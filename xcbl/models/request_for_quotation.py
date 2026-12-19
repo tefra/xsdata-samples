@@ -364,42 +364,42 @@ class CardInfo:
             "type": "Element",
         }
     )
-    card_auth_code: None | CardAuthCode = field(
+    card_auth_code: CardAuthCode | None = field(
         default=None,
         metadata={
             "name": "CardAuthCode",
             "type": "Element",
         },
     )
-    card_ref_num: None | CardRefNum = field(
+    card_ref_num: CardRefNum | None = field(
         default=None,
         metadata={
             "name": "CardRefNum",
             "type": "Element",
         },
     )
-    card_expiration_date: None | CardExpirationDate = field(
+    card_expiration_date: CardExpirationDate | None = field(
         default=None,
         metadata={
             "name": "CardExpirationDate",
             "type": "Element",
         },
     )
-    card_type: None | CardType = field(
+    card_type: CardType | None = field(
         default=None,
         metadata={
             "name": "CardType",
             "type": "Element",
         },
     )
-    card_type_other: None | CardTypeOther = field(
+    card_type_other: CardTypeOther | None = field(
         default=None,
         metadata={
             "name": "CardTypeOther",
             "type": "Element",
         },
     )
-    card_holder_name: None | CardHolderName = field(
+    card_holder_name: CardHolderName | None = field(
         default=None,
         metadata={
             "name": "CardHolderName",
@@ -615,7 +615,7 @@ class RequestQuotePurpose:
             "type": "Element",
         }
     )
-    request_quote_purpose_coded_other: None | RequestQuotePurposeCodedOther = (
+    request_quote_purpose_coded_other: RequestQuotePurposeCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -628,7 +628,7 @@ class RequestQuotePurpose:
 
 @dataclass(kw_only=True)
 class RequestQuoteSummary:
-    total_number_of_line_items: None | TotalNumberOfLineItems = field(
+    total_number_of_line_items: TotalNumberOfLineItems | None = field(
         default=None,
         metadata={
             "name": "TotalNumberOfLineItems",
@@ -695,21 +695,21 @@ class AccountDetail:
             "type": "Element",
         }
     )
-    secondary_account_id: None | SecondaryAccountId = field(
+    secondary_account_id: SecondaryAccountId | None = field(
         default=None,
         metadata={
             "name": "SecondaryAccountID",
             "type": "Element",
         },
     )
-    iban: None | Iban = field(
+    iban: Iban | None = field(
         default=None,
         metadata={
             "name": "IBAN",
             "type": "Element",
         },
     )
-    account_control_key: None | AccountControlKey = field(
+    account_control_key: AccountControlKey | None = field(
         default=None,
         metadata={
             "name": "AccountControlKey",
@@ -722,7 +722,7 @@ class AccountDetail:
             "type": "Element",
         }
     )
-    account_type_coded_other: None | AccountTypeCodedOther = field(
+    account_type_coded_other: AccountTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "AccountTypeCodedOther",
@@ -735,21 +735,21 @@ class AccountDetail:
             "type": "Element",
         }
     )
-    account_name2: None | AccountName2 = field(
+    account_name2: AccountName2 | None = field(
         default=None,
         metadata={
             "name": "AccountName2",
             "type": "Element",
         },
     )
-    currency: None | Currency = field(
+    currency: Currency | None = field(
         default=None,
         metadata={
             "name": "Currency",
             "type": "Element",
         },
     )
-    account_references: None | AccountReferences = field(
+    account_references: AccountReferences | None = field(
         default=None,
         metadata={
             "name": "AccountReferences",
@@ -760,42 +760,42 @@ class AccountDetail:
 
 @dataclass(kw_only=True)
 class Discounts:
-    discount_percent: None | DiscountPercent = field(
+    discount_percent: DiscountPercent | None = field(
         default=None,
         metadata={
             "name": "DiscountPercent",
             "type": "Element",
         },
     )
-    discount_amount: None | DiscountAmount = field(
+    discount_amount: DiscountAmount | None = field(
         default=None,
         metadata={
             "name": "DiscountAmount",
             "type": "Element",
         },
     )
-    discount_days_due: None | DiscountDaysDue = field(
+    discount_days_due: DiscountDaysDue | None = field(
         default=None,
         metadata={
             "name": "DiscountDaysDue",
             "type": "Element",
         },
     )
-    discount_due_date: None | DiscountDueDate = field(
+    discount_due_date: DiscountDueDate | None = field(
         default=None,
         metadata={
             "name": "DiscountDueDate",
             "type": "Element",
         },
     )
-    discount_day_of_month: None | DiscountDayOfMonth = field(
+    discount_day_of_month: DiscountDayOfMonth | None = field(
         default=None,
         metadata={
             "name": "DiscountDayOfMonth",
             "type": "Element",
         },
     )
-    discount_date_time_ref_coded: None | DiscountDateTimeRefCoded = field(
+    discount_date_time_ref_coded: DiscountDateTimeRefCoded | None = field(
         default=None,
         metadata={
             "name": "DiscountDateTimeRefCoded",
@@ -803,7 +803,7 @@ class Discounts:
         },
     )
     discount_date_time_ref_coded_other: (
-        None | DiscountDateTimeRefCodedOther
+        DiscountDateTimeRefCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -811,28 +811,28 @@ class Discounts:
             "type": "Element",
         },
     )
-    net_days_due: None | NetDaysDue = field(
+    net_days_due: NetDaysDue | None = field(
         default=None,
         metadata={
             "name": "NetDaysDue",
             "type": "Element",
         },
     )
-    net_due_date: None | NetDueDate = field(
+    net_due_date: NetDueDate | None = field(
         default=None,
         metadata={
             "name": "NetDueDate",
             "type": "Element",
         },
     )
-    net_date_time_ref_coded: None | NetDateTimeRefCoded = field(
+    net_date_time_ref_coded: NetDateTimeRefCoded | None = field(
         default=None,
         metadata={
             "name": "NetDateTimeRefCoded",
             "type": "Element",
         },
     )
-    net_date_time_ref_coded_other: None | NetDateTimeRefCodedOther = field(
+    net_date_time_ref_coded_other: NetDateTimeRefCodedOther | None = field(
         default=None,
         metadata={
             "name": "NetDateTimeRefCodedOther",
@@ -855,70 +855,70 @@ class FinancialInstitution:
             "type": "Element",
         }
     )
-    fibranch_id: None | FibranchId = field(
+    fibranch_id: FibranchId | None = field(
         default=None,
         metadata={
             "name": "FIBranchID",
             "type": "Element",
         },
     )
-    fibranch_name: None | FibranchName = field(
+    fibranch_name: FibranchName | None = field(
         default=None,
         metadata={
             "name": "FIBranchName",
             "type": "Element",
         },
     )
-    fibranch_street: None | FibranchStreet = field(
+    fibranch_street: FibranchStreet | None = field(
         default=None,
         metadata={
             "name": "FIBranchStreet",
             "type": "Element",
         },
     )
-    fibranch_house_number: None | FibranchHouseNumber = field(
+    fibranch_house_number: FibranchHouseNumber | None = field(
         default=None,
         metadata={
             "name": "FIBranchHouseNumber",
             "type": "Element",
         },
     )
-    fibranch_street_supplement1: None | FibranchStreetSupplement1 = field(
+    fibranch_street_supplement1: FibranchStreetSupplement1 | None = field(
         default=None,
         metadata={
             "name": "FIBranchStreetSupplement1",
             "type": "Element",
         },
     )
-    fibranch_street_supplement2: None | FibranchStreetSupplement2 = field(
+    fibranch_street_supplement2: FibranchStreetSupplement2 | None = field(
         default=None,
         metadata={
             "name": "FIBranchStreetSupplement2",
             "type": "Element",
         },
     )
-    fibranch_postal_code: None | FibranchPostalCode = field(
+    fibranch_postal_code: FibranchPostalCode | None = field(
         default=None,
         metadata={
             "name": "FIBranchPostalCode",
             "type": "Element",
         },
     )
-    fibranch_city: None | FibranchCity = field(
+    fibranch_city: FibranchCity | None = field(
         default=None,
         metadata={
             "name": "FIBranchCity",
             "type": "Element",
         },
     )
-    fibranch_region: None | FibranchRegion = field(
+    fibranch_region: FibranchRegion | None = field(
         default=None,
         metadata={
             "name": "FIBranchRegion",
             "type": "Element",
         },
     )
-    fibranch_country: None | FibranchCountry = field(
+    fibranch_country: FibranchCountry | None = field(
         default=None,
         metadata={
             "name": "FIBranchCountry",
@@ -935,42 +935,42 @@ class RequestQuoteDate:
             "type": "Element",
         }
     )
-    decision_date: None | DecisionDate = field(
+    decision_date: DecisionDate | None = field(
         default=None,
         metadata={
             "name": "DecisionDate",
             "type": "Element",
         },
     )
-    delivery_date: None | DeliveryDate = field(
+    delivery_date: DeliveryDate | None = field(
         default=None,
         metadata={
             "name": "DeliveryDate",
             "type": "Element",
         },
     )
-    delivery_date_earliest: None | DeliveryDateEarliest = field(
+    delivery_date_earliest: DeliveryDateEarliest | None = field(
         default=None,
         metadata={
             "name": "DeliveryDateEarliest",
             "type": "Element",
         },
     )
-    delivery_date_latest: None | DeliveryDateLatest = field(
+    delivery_date_latest: DeliveryDateLatest | None = field(
         default=None,
         metadata={
             "name": "DeliveryDateLatest",
             "type": "Element",
         },
     )
-    advise_before: None | AdviseBefore = field(
+    advise_before: AdviseBefore | None = field(
         default=None,
         metadata={
             "name": "AdviseBefore",
             "type": "Element",
         },
     )
-    cancel_if_not_delivered: None | CancelIfNotDelivered = field(
+    cancel_if_not_delivered: CancelIfNotDelivered | None = field(
         default=None,
         metadata={
             "name": "CancelIfNotDelivered",
@@ -987,14 +987,14 @@ class RequestQuoteDetails:
             "type": "Element",
         }
     )
-    request_quote_pricing_detail: None | RequestQuotePricingDetail = field(
+    request_quote_pricing_detail: RequestQuotePricingDetail | None = field(
         default=None,
         metadata={
             "name": "RequestQuotePricingDetail",
             "type": "Element",
         },
     )
-    request_quote_delivery_detail: None | RequestQuoteDeliveryDetail = field(
+    request_quote_delivery_detail: RequestQuoteDeliveryDetail | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteDeliveryDetail",
@@ -1002,7 +1002,7 @@ class RequestQuoteDetails:
         },
     )
     request_quote_item_list_of_attachment: (
-        None | RequestQuoteItemListOfAttachment
+        RequestQuoteItemListOfAttachment | None
     ) = field(
         default=None,
         metadata={
@@ -1014,42 +1014,42 @@ class RequestQuoteDetails:
 
 @dataclass(kw_only=True)
 class RequestQuoteReference:
-    contract_reference: None | ContractReference = field(
+    contract_reference: ContractReference | None = field(
         default=None,
         metadata={
             "name": "ContractReference",
             "type": "Element",
         },
     )
-    account_number: None | AccountNumber = field(
+    account_number: AccountNumber | None = field(
         default=None,
         metadata={
             "name": "AccountNumber",
             "type": "Element",
         },
     )
-    price_list_number: None | PriceListNumber = field(
+    price_list_number: PriceListNumber | None = field(
         default=None,
         metadata={
             "name": "PriceListNumber",
             "type": "Element",
         },
     )
-    price_list_version_number: None | PriceListVersionNumber = field(
+    price_list_version_number: PriceListVersionNumber | None = field(
         default=None,
         metadata={
             "name": "PriceListVersionNumber",
             "type": "Element",
         },
     )
-    buyers_catalog_number: None | BuyersCatalogNumber = field(
+    buyers_catalog_number: BuyersCatalogNumber | None = field(
         default=None,
         metadata={
             "name": "BuyersCatalogNumber",
             "type": "Element",
         },
     )
-    other_request_quote_references: None | OtherRequestQuoteReferences = field(
+    other_request_quote_references: OtherRequestQuoteReferences | None = field(
         default=None,
         metadata={
             "name": "OtherRequestQuoteReferences",
@@ -1063,7 +1063,7 @@ class Fiaccount:
     class Meta:
         name = "FIAccount"
 
-    account_detail: None | AccountDetail = field(
+    account_detail: AccountDetail | None = field(
         default=None,
         metadata={
             "name": "AccountDetail",
@@ -1121,21 +1121,21 @@ class PaymentTerm:
             "type": "Element",
         }
     )
-    payment_term_coded_other: None | PaymentTermCodedOther = field(
+    payment_term_coded_other: PaymentTermCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentTermCodedOther",
             "type": "Element",
         },
     )
-    payment_term_value: None | PaymentTermValue = field(
+    payment_term_value: PaymentTermValue | None = field(
         default=None,
         metadata={
             "name": "PaymentTermValue",
             "type": "Element",
         },
     )
-    payment_term_details: None | PaymentTermDetails = field(
+    payment_term_details: PaymentTermDetails | None = field(
         default=None,
         metadata={
             "name": "PaymentTermDetails",
@@ -1165,49 +1165,49 @@ class PaymentMethod:
             "type": "Element",
         }
     )
-    payment_mean_coded_other: None | PaymentMeanCodedOther = field(
+    payment_mean_coded_other: PaymentMeanCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentMeanCodedOther",
             "type": "Element",
         },
     )
-    payment_mean_reference: None | PaymentMeanReference = field(
+    payment_mean_reference: PaymentMeanReference | None = field(
         default=None,
         metadata={
             "name": "PaymentMeanReference",
             "type": "Element",
         },
     )
-    payment_system_coded: None | PaymentSystemCoded = field(
+    payment_system_coded: PaymentSystemCoded | None = field(
         default=None,
         metadata={
             "name": "PaymentSystemCoded",
             "type": "Element",
         },
     )
-    payment_system_coded_other: None | PaymentSystemCodedOther = field(
+    payment_system_coded_other: PaymentSystemCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentSystemCodedOther",
             "type": "Element",
         },
     )
-    originating_fiaccount: None | OriginatingFiaccount = field(
+    originating_fiaccount: OriginatingFiaccount | None = field(
         default=None,
         metadata={
             "name": "OriginatingFIAccount",
             "type": "Element",
         },
     )
-    receiving_fiaccount: None | ReceivingFiaccount = field(
+    receiving_fiaccount: ReceivingFiaccount | None = field(
         default=None,
         metadata={
             "name": "ReceivingFIAccount",
             "type": "Element",
         },
     )
-    card_info: None | CardInfo = field(
+    card_info: CardInfo | None = field(
         default=None,
         metadata={
             "name": "CardInfo",
@@ -1233,7 +1233,7 @@ class PaymentTerms:
             "type": "Element",
         },
     )
-    payment_terms_note: None | PaymentTermsNote = field(
+    payment_terms_note: PaymentTermsNote | None = field(
         default=None,
         metadata={
             "name": "PaymentTermsNote",
@@ -1286,21 +1286,21 @@ class RequestQuoteHeader:
             "type": "Element",
         }
     )
-    request_quote_reference: None | RequestQuoteReference = field(
+    request_quote_reference: RequestQuoteReference | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteReference",
             "type": "Element",
         },
     )
-    request_quote_purpose: None | RequestQuotePurpose = field(
+    request_quote_purpose: RequestQuotePurpose | None = field(
         default=None,
         metadata={
             "name": "RequestQuotePurpose",
             "type": "Element",
         },
     )
-    request_quote_date: None | RequestQuoteDate = field(
+    request_quote_date: RequestQuoteDate | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteDate",
@@ -1313,21 +1313,21 @@ class RequestQuoteHeader:
             "type": "Element",
         }
     )
-    resulting_order_type: None | ResultingOrderType = field(
+    resulting_order_type: ResultingOrderType | None = field(
         default=None,
         metadata={
             "name": "ResultingOrderType",
             "type": "Element",
         },
     )
-    request_quote_currency: None | RequestQuoteCurrency = field(
+    request_quote_currency: RequestQuoteCurrency | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteCurrency",
             "type": "Element",
         },
     )
-    request_quote_allowance_or_charge: None | RequestQuoteAllowanceOrCharge = (
+    request_quote_allowance_or_charge: RequestQuoteAllowanceOrCharge | None = (
         field(
             default=None,
             metadata={
@@ -1336,14 +1336,14 @@ class RequestQuoteHeader:
             },
         )
     )
-    request_quote_terms_of_payment: None | RequestQuoteTermsOfPayment = field(
+    request_quote_terms_of_payment: RequestQuoteTermsOfPayment | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteTermsOfPayment",
             "type": "Element",
         },
     )
-    request_quote_terms_of_delivery: None | RequestQuoteTermsOfDelivery = (
+    request_quote_terms_of_delivery: RequestQuoteTermsOfDelivery | None = (
         field(
             default=None,
             metadata={
@@ -1352,35 +1352,35 @@ class RequestQuoteHeader:
             },
         )
     )
-    request_quote_tax: None | RequestQuoteTax = field(
+    request_quote_tax: RequestQuoteTax | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteTax",
             "type": "Element",
         },
     )
-    request_quote_transport: None | RequestQuoteTransport = field(
+    request_quote_transport: RequestQuoteTransport | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteTransport",
             "type": "Element",
         },
     )
-    request_quote_language: None | RequestQuoteLanguage = field(
+    request_quote_language: RequestQuoteLanguage | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteLanguage",
             "type": "Element",
         },
     )
-    request_quote_general_notes: None | RequestQuoteGeneralNotes = field(
+    request_quote_general_notes: RequestQuoteGeneralNotes | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteGeneralNotes",
             "type": "Element",
         },
     )
-    request_quote_list_of_attachment: None | RequestQuoteListOfAttachment = (
+    request_quote_list_of_attachment: RequestQuoteListOfAttachment | None = (
         field(
             default=None,
             metadata={
@@ -1399,7 +1399,7 @@ class RequestForQuotation:
             "type": "Element",
         }
     )
-    list_of_request_quote_details: None | ListOfRequestQuoteDetails = field(
+    list_of_request_quote_details: ListOfRequestQuoteDetails | None = field(
         default=None,
         metadata={
             "name": "ListOfRequestQuoteDetails",
@@ -1407,7 +1407,7 @@ class RequestForQuotation:
         },
     )
     list_of_request_quote_package_detail: (
-        None | ListOfRequestQuotePackageDetail
+        ListOfRequestQuotePackageDetail | None
     ) = field(
         default=None,
         metadata={
@@ -1415,7 +1415,7 @@ class RequestForQuotation:
             "type": "Element",
         },
     )
-    request_quote_summary: None | RequestQuoteSummary = field(
+    request_quote_summary: RequestQuoteSummary | None = field(
         default=None,
         metadata={
             "name": "RequestQuoteSummary",

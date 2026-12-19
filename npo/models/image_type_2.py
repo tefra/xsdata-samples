@@ -13,35 +13,35 @@ class ImageType2:
     class Meta:
         name = "imageType"
 
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    credits: None | str = field(
+    credits: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    source_name: None | str = field(
+    source_name: str | None = field(
         default=None,
         metadata={
             "name": "sourceName",
@@ -49,21 +49,21 @@ class ImageType2:
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    license: None | LicenseEnum = field(
+    license: LicenseEnum | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    type_value: None | ImageTypeEnum = field(
+    type_value: ImageTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

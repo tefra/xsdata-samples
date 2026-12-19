@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfOperatorsStructure(GroupOfEntitiesVersionStructure):
-    use_to_exclude: None | bool = field(
+    use_to_exclude: bool | None = field(
         default=None,
         metadata={
             "name": "UseToExclude",
@@ -23,7 +23,7 @@ class GroupOfOperatorsStructure(GroupOfEntitiesVersionStructure):
             "empty_value": "false",
         },
     )
-    members: None | TransportOrganisationRefsRelStructure = field(
+    members: TransportOrganisationRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

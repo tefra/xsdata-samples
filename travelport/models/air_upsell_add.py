@@ -19,7 +19,7 @@ class AirUpsellAdd:
             "type": "Element",
         }
     )
-    air_upsell_offer: None | AirUpsellOffer = field(
+    air_upsell_offer: AirUpsellOffer | None = field(
         default=None,
         metadata={
             "name": "AirUpsellOffer",

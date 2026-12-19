@@ -24,7 +24,7 @@ class EndpointRef(TypeEndpointRef):
     class Meta:
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    purpose_type_code: None | str = field(
+    purpose_type_code: str | None = field(
         default=None,
         metadata={
             "name": "PurposeTypeCode",

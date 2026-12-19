@@ -96,7 +96,7 @@ class AdminData:
     class Meta:
         name = "ADMIN-DATA"
 
-    language: None | LEnum = field(
+    language: LEnum | None = field(
         default=None,
         metadata={
             "name": "LANGUAGE",
@@ -104,7 +104,7 @@ class AdminData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    used_languages: None | MultiLanguagePlainText = field(
+    used_languages: MultiLanguagePlainText | None = field(
         default=None,
         metadata={
             "name": "USED-LANGUAGES",
@@ -112,7 +112,7 @@ class AdminData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    doc_revisions: None | AdminData.DocRevisions = field(
+    doc_revisions: AdminData.DocRevisions | None = field(
         default=None,
         metadata={
             "name": "DOC-REVISIONS",
@@ -120,7 +120,7 @@ class AdminData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdgs: None | AdminData.Sdgs = field(
+    sdgs: AdminData.Sdgs | None = field(
         default=None,
         metadata={
             "name": "SDGS",
@@ -128,14 +128,14 @@ class AdminData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -193,7 +193,7 @@ class Annotation:
     class Meta:
         name = "ANNOTATION"
 
-    label: None | MultilanguageLongName = field(
+    label: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LABEL",
@@ -201,7 +201,7 @@ class Annotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_origin: None | String = field(
+    annotation_origin: String | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-ORIGIN",
@@ -209,7 +209,7 @@ class Annotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_text: None | DocumentationBlock = field(
+    annotation_text: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-TEXT",
@@ -217,14 +217,14 @@ class Annotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -256,14 +256,14 @@ class BlueprintFormula:
     class Meta:
         name = "BLUEPRINT-FORMULA"
 
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -370,7 +370,7 @@ class BlueprintGenerator:
     class Meta:
         name = "BLUEPRINT-GENERATOR"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -378,7 +378,7 @@ class BlueprintGenerator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    expression: None | VerbatimString = field(
+    expression: VerbatimString | None = field(
         default=None,
         metadata={
             "name": "EXPRESSION",
@@ -386,14 +386,14 @@ class BlueprintGenerator:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -458,7 +458,7 @@ class DefItem:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DefItem.ShortNameFragments = field(
+    short_name_fragments: DefItem.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -466,7 +466,7 @@ class DefItem:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -474,7 +474,7 @@ class DefItem:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    def_value: None | DocumentationBlock = field(
+    def_value: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "DEF",
@@ -482,7 +482,7 @@ class DefItem:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -490,14 +490,14 @@ class DefItem:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -513,7 +513,7 @@ class DefItem:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -521,21 +521,21 @@ class DefItem:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    help_entry: None | str = field(
+    help_entry: str | None = field(
         default=None,
         metadata={
             "name": "HELP-ENTRY",
@@ -578,7 +578,7 @@ class ReferrableRefConditional:
     class Meta:
         name = "REFERRABLE-REF-CONDITIONAL"
 
-    referrable_ref: None | ReferrableRefConditional.ReferrableRef = field(
+    referrable_ref: ReferrableRefConditional.ReferrableRef | None = field(
         default=None,
         metadata={
             "name": "REFERRABLE-REF",
@@ -586,7 +586,7 @@ class ReferrableRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -594,14 +594,14 @@ class ReferrableRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -669,7 +669,7 @@ class DefList:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -677,14 +677,14 @@ class DefList:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -700,7 +700,7 @@ class DefList:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -708,14 +708,14 @@ class DefList:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
@@ -775,7 +775,7 @@ class Sdg:
     class Meta:
         name = "SDG"
 
-    sdg_caption: None | SdgCaption = field(
+    sdg_caption: SdgCaption | None = field(
         default=None,
         metadata={
             "name": "SDG-CAPTION",
@@ -783,7 +783,7 @@ class Sdg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdg_caption_ref: None | Sdg.SdgCaptionRef = field(
+    sdg_caption_ref: Sdg.SdgCaptionRef | None = field(
         default=None,
         metadata={
             "name": "SDG-CAPTION-REF",
@@ -831,7 +831,7 @@ class Sdg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -839,14 +839,14 @@ class Sdg:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -854,7 +854,7 @@ class Sdg:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    gid: None | str = field(
+    gid: str | None = field(
         default=None,
         metadata={
             "name": "GID",
@@ -1031,14 +1031,14 @@ class DocumentationBlock:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -1072,7 +1072,7 @@ class MsrQueryP2:
     class Meta:
         name = "MSR-QUERY-P-2"
 
-    msr_query_props: None | MsrQueryProps = field(
+    msr_query_props: MsrQueryProps | None = field(
         default=None,
         metadata={
             "name": "MSR-QUERY-PROPS",
@@ -1080,7 +1080,7 @@ class MsrQueryP2:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    msr_query_result_p_2: None | DocumentationBlock = field(
+    msr_query_result_p_2: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "MSR-QUERY-RESULT-P-2",
@@ -1088,14 +1088,14 @@ class MsrQueryP2:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -1162,7 +1162,7 @@ class VariationPoint:
     class Meta:
         name = "VARIATION-POINT"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -1170,7 +1170,7 @@ class VariationPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1178,7 +1178,7 @@ class VariationPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_condition: None | DocumentationBlock = field(
+    blueprint_condition: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-CONDITION",
@@ -1186,7 +1186,7 @@ class VariationPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    formal_blueprint_condition: None | BlueprintFormula = field(
+    formal_blueprint_condition: BlueprintFormula | None = field(
         default=None,
         metadata={
             "name": "FORMAL-BLUEPRINT-CONDITION",
@@ -1194,7 +1194,7 @@ class VariationPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    formal_blueprint_generator: None | BlueprintGenerator = field(
+    formal_blueprint_generator: BlueprintGenerator | None = field(
         default=None,
         metadata={
             "name": "FORMAL-BLUEPRINT-GENERATOR",
@@ -1202,7 +1202,7 @@ class VariationPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_syscond: None | ConditionByFormula = field(
+    sw_syscond: ConditionByFormula | None = field(
         default=None,
         metadata={
             "name": "SW-SYSCOND",
@@ -1211,7 +1211,7 @@ class VariationPoint:
         },
     )
     post_build_variant_conditions: (
-        None | VariationPoint.PostBuildVariantConditions
+        VariationPoint.PostBuildVariantConditions | None
     ) = field(
         default=None,
         metadata={
@@ -1220,7 +1220,7 @@ class VariationPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdg: None | Sdg = field(
+    sdg: Sdg | None = field(
         default=None,
         metadata={
             "name": "SDG",
@@ -1228,14 +1228,14 @@ class VariationPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -1305,7 +1305,7 @@ class MultiLanguageParagraph:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -1313,14 +1313,14 @@ class MultiLanguageParagraph:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -1336,7 +1336,7 @@ class MultiLanguageParagraph:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -1344,21 +1344,21 @@ class MultiLanguageParagraph:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    help_entry: None | str = field(
+    help_entry: str | None = field(
         default=None,
         metadata={
             "name": "HELP-ENTRY",
@@ -1425,7 +1425,7 @@ class MultiLanguageVerbatim:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -1433,14 +1433,14 @@ class MultiLanguageVerbatim:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -1456,7 +1456,7 @@ class MultiLanguageVerbatim:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -1464,42 +1464,42 @@ class MultiLanguageVerbatim:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    allow_break: None | str = field(
+    allow_break: str | None = field(
         default=None,
         metadata={
             "name": "ALLOW-BREAK",
             "type": "Attribute",
         },
     )
-    float_value: None | FloatEnumSimple = field(
+    float_value: FloatEnumSimple | None = field(
         default=None,
         metadata={
             "name": "FLOAT",
             "type": "Attribute",
         },
     )
-    help_entry: None | str = field(
+    help_entry: str | None = field(
         default=None,
         metadata={
             "name": "HELP-ENTRY",
             "type": "Attribute",
         },
     )
-    pgwide: None | PgwideEnumSimple = field(
+    pgwide: PgwideEnumSimple | None = field(
         default=None,
         metadata={
             "name": "PGWIDE",
@@ -1627,7 +1627,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | StructuredReq.ShortNameFragments = field(
+    short_name_fragments: StructuredReq.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -1635,7 +1635,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1643,7 +1643,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1651,7 +1651,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -1659,7 +1659,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -1667,7 +1667,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -1675,7 +1675,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | StructuredReq.Annotations = field(
+    annotations: StructuredReq.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -1683,7 +1683,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | StructuredReq.TraceRefs = field(
+    trace_refs: StructuredReq.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -1691,7 +1691,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    date: None | Date = field(
+    date: Date | None = field(
         default=None,
         metadata={
             "name": "DATE",
@@ -1699,7 +1699,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    issued_by: None | String = field(
+    issued_by: String | None = field(
         default=None,
         metadata={
             "name": "ISSUED-BY",
@@ -1707,7 +1707,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_value: None | String = field(
+    type_value: String | None = field(
         default=None,
         metadata={
             "name": "TYPE",
@@ -1715,7 +1715,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    importance: None | String = field(
+    importance: String | None = field(
         default=None,
         metadata={
             "name": "IMPORTANCE",
@@ -1723,7 +1723,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    description: None | DocumentationBlock = field(
+    description: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "DESCRIPTION",
@@ -1731,7 +1731,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rationale: None | DocumentationBlock = field(
+    rationale: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "RATIONALE",
@@ -1739,7 +1739,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    applies_to_dependencies: None | StructuredReq.AppliesToDependencies = (
+    applies_to_dependencies: StructuredReq.AppliesToDependencies | None = (
         field(
             default=None,
             metadata={
@@ -1749,7 +1749,7 @@ class StructuredReq:
             },
         )
     )
-    dependencies: None | DocumentationBlock = field(
+    dependencies: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "DEPENDENCIES",
@@ -1757,7 +1757,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    use_case: None | DocumentationBlock = field(
+    use_case: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "USE-CASE",
@@ -1765,7 +1765,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    conflicts: None | DocumentationBlock = field(
+    conflicts: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "CONFLICTS",
@@ -1773,7 +1773,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    supporting_material: None | DocumentationBlock = field(
+    supporting_material: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "SUPPORTING-MATERIAL",
@@ -1781,7 +1781,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remark: None | DocumentationBlock = field(
+    remark: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "REMARK",
@@ -1789,7 +1789,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tested_item_refs: None | StructuredReq.TestedItemRefs = field(
+    tested_item_refs: StructuredReq.TestedItemRefs | None = field(
         default=None,
         metadata={
             "name": "TESTED-ITEM-REFS",
@@ -1797,7 +1797,7 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -1805,14 +1805,14 @@ class StructuredReq:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -1820,7 +1820,7 @@ class StructuredReq:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -1835,7 +1835,7 @@ class StructuredReq:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -1843,14 +1843,14 @@ class StructuredReq:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
@@ -1994,7 +1994,7 @@ class MlFigure:
     class Meta:
         name = "ML-FIGURE"
 
-    figure_caption: None | Caption = field(
+    figure_caption: Caption | None = field(
         default=None,
         metadata={
             "name": "FIGURE-CAPTION",
@@ -2010,7 +2010,7 @@ class MlFigure:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    verbatim: None | MultiLanguageVerbatim = field(
+    verbatim: MultiLanguageVerbatim | None = field(
         default=None,
         metadata={
             "name": "VERBATIM",
@@ -2018,7 +2018,7 @@ class MlFigure:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -2026,14 +2026,14 @@ class MlFigure:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -2049,7 +2049,7 @@ class MlFigure:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -2057,35 +2057,35 @@ class MlFigure:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    frame: None | FrameEnumSimple = field(
+    frame: FrameEnumSimple | None = field(
         default=None,
         metadata={
             "name": "FRAME",
             "type": "Attribute",
         },
     )
-    help_entry: None | str = field(
+    help_entry: str | None = field(
         default=None,
         metadata={
             "name": "HELP-ENTRY",
             "type": "Attribute",
         },
     )
-    pgwide: None | PgwideEnumSimple = field(
+    pgwide: PgwideEnumSimple | None = field(
         default=None,
         metadata={
             "name": "PGWIDE",
@@ -2143,7 +2143,7 @@ class MlFormula:
     class Meta:
         name = "ML-FORMULA"
 
-    formula_caption: None | Caption = field(
+    formula_caption: Caption | None = field(
         default=None,
         metadata={
             "name": "FORMULA-CAPTION",
@@ -2159,7 +2159,7 @@ class MlFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    verbatim: None | MultiLanguageVerbatim = field(
+    verbatim: MultiLanguageVerbatim | None = field(
         default=None,
         metadata={
             "name": "VERBATIM",
@@ -2167,7 +2167,7 @@ class MlFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tex_math: None | MultiLanguagePlainText = field(
+    tex_math: MultiLanguagePlainText | None = field(
         default=None,
         metadata={
             "name": "TEX-MATH",
@@ -2175,7 +2175,7 @@ class MlFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    generic_math: None | MultiLanguagePlainText = field(
+    generic_math: MultiLanguagePlainText | None = field(
         default=None,
         metadata={
             "name": "GENERIC-MATH",
@@ -2183,7 +2183,7 @@ class MlFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -2191,14 +2191,14 @@ class MlFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -2214,7 +2214,7 @@ class MlFormula:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -2222,14 +2222,14 @@ class MlFormula:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
@@ -2399,7 +2399,7 @@ class Item:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -2407,14 +2407,14 @@ class Item:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -2430,7 +2430,7 @@ class Item:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -2438,14 +2438,14 @@ class Item:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
@@ -2505,7 +2505,7 @@ class List:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -2513,14 +2513,14 @@ class List:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -2536,7 +2536,7 @@ class List:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -2544,21 +2544,21 @@ class List:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    type_value: None | ListEnumSimple = field(
+    type_value: ListEnumSimple | None = field(
         default=None,
         metadata={
             "name": "TYPE",
@@ -2645,7 +2645,7 @@ class LabeledItem:
     class Meta:
         name = "LABELED-ITEM"
 
-    item_label: None | MultiLanguageOverviewParagraph = field(
+    item_label: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "ITEM-LABEL",
@@ -2741,7 +2741,7 @@ class LabeledItem:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -2749,14 +2749,14 @@ class LabeledItem:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -2772,7 +2772,7 @@ class LabeledItem:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -2780,21 +2780,21 @@ class LabeledItem:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    help_entry: None | str = field(
+    help_entry: str | None = field(
         default=None,
         metadata={
             "name": "HELP-ENTRY",
@@ -2848,7 +2848,7 @@ class LabeledList:
     class Meta:
         name = "LABELED-LIST"
 
-    indent_sample: None | IndentSample = field(
+    indent_sample: IndentSample | None = field(
         default=None,
         metadata={
             "name": "INDENT-SAMPLE",
@@ -2864,7 +2864,7 @@ class LabeledList:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -2872,14 +2872,14 @@ class LabeledList:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -2895,7 +2895,7 @@ class LabeledList:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -2903,14 +2903,14 @@ class LabeledList:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
@@ -3001,7 +3001,7 @@ class Note:
     class Meta:
         name = "NOTE"
 
-    label: None | MultilanguageLongName = field(
+    label: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LABEL",
@@ -3097,7 +3097,7 @@ class Note:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -3105,14 +3105,14 @@ class Note:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -3128,7 +3128,7 @@ class Note:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -3136,21 +3136,21 @@ class Note:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    note_type: None | NoteTypeEnumSimple = field(
+    note_type: NoteTypeEnumSimple | None = field(
         default=None,
         metadata={
             "name": "NOTE-TYPE",
@@ -3290,7 +3290,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TraceableText.ShortNameFragments = field(
+    short_name_fragments: TraceableText.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -3298,7 +3298,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -3306,7 +3306,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -3314,7 +3314,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -3322,7 +3322,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -3330,7 +3330,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -3338,7 +3338,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TraceableText.Annotations = field(
+    annotations: TraceableText.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -3346,7 +3346,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | TraceableText.TraceRefs = field(
+    trace_refs: TraceableText.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -3442,7 +3442,7 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -3450,14 +3450,14 @@ class TraceableText:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -3465,7 +3465,7 @@ class TraceableText:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -3480,7 +3480,7 @@ class TraceableText:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -3488,14 +3488,14 @@ class TraceableText:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",

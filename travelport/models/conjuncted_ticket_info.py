@@ -32,7 +32,7 @@ class ConjunctedTicketInfo:
             "type": "Attribute",
         }
     )
-    iatanumber: None | str = field(
+    iatanumber: str | None = field(
         default=None,
         metadata={
             "name": "IATANumber",
@@ -40,14 +40,14 @@ class ConjunctedTicketInfo:
             "max_length": 8,
         },
     )
-    ticket_issue_date: None | XmlDateTime = field(
+    ticket_issue_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "TicketIssueDate",
             "type": "Attribute",
         },
     )
-    ticketing_agent_sign_on: None | str = field(
+    ticketing_agent_sign_on: str | None = field(
         default=None,
         metadata={
             "name": "TicketingAgentSignOn",
@@ -55,7 +55,7 @@ class ConjunctedTicketInfo:
             "max_length": 9,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",

@@ -32,7 +32,7 @@ class TypeTextElement:
             "type": "Attribute",
         }
     )
-    language_code: None | str = field(
+    language_code: str | None = field(
         default=None,
         metadata={
             "name": "LanguageCode",

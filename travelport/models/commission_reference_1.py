@@ -32,7 +32,7 @@ class CommissionReference1(TypeKeyElement1):
         name = "CommissionReference"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    agent_name: None | str = field(
+    agent_name: str | None = field(
         default=None,
         metadata={
             "name": "AgentName",
@@ -41,7 +41,7 @@ class CommissionReference1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    agent_number: None | str = field(
+    agent_number: str | None = field(
         default=None,
         metadata={
             "name": "AgentNumber",
@@ -50,7 +50,7 @@ class CommissionReference1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -59,7 +59,7 @@ class CommissionReference1(TypeKeyElement1):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

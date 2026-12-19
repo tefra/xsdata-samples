@@ -19,7 +19,7 @@ class VehicleTypeZoneRestrictionVersionStructure(VersionedChildStructure):
     class Meta:
         name = "VehicleTypeZoneRestriction_VersionStructure"
 
-    zone_use: None | TransportZoneUseEnumeration = field(
+    zone_use: TransportZoneUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "ZoneUse",
@@ -27,7 +27,7 @@ class VehicleTypeZoneRestrictionVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_speed: None | Decimal = field(
+    maximum_speed: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumSpeed",
@@ -36,12 +36,12 @@ class VehicleTypeZoneRestrictionVersionStructure(VersionedChildStructure):
         },
     )
     transport_type_ref_or_vehicle_type_ref: (
-        None
-        | SimpleVehicleTypeRef
+        SimpleVehicleTypeRef
         | CompoundTrainRef
         | TrainRef
         | VehicleTypeRef
         | TransportTypeRef
+        | None
     ) = field(
         default=None,
         metadata={

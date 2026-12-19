@@ -24,7 +24,7 @@ class FareScheduledStopPointVersionStructure(
         name = "FareScheduledStopPoint_VersionStructure"
 
     site_facility_set_ref_or_site_facility_set: (
-        None | SiteFacilitySetRef | SiteFacilitySet
+        SiteFacilitySetRef | SiteFacilitySet | None
     ) = field(
         default=None,
         metadata={
@@ -43,7 +43,7 @@ class FareScheduledStopPointVersionStructure(
             ),
         },
     )
-    name_on_routing: None | MultilingualString = field(
+    name_on_routing: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "NameOnRouting",
@@ -51,7 +51,7 @@ class FareScheduledStopPointVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accounting_stop_point_ref: None | FareScheduledStopPointRefStructure = (
+    accounting_stop_point_ref: FareScheduledStopPointRefStructure | None = (
         field(
             default=None,
             metadata={
@@ -61,7 +61,7 @@ class FareScheduledStopPointVersionStructure(
             },
         )
     )
-    border_point_ref: None | BorderPointRef = field(
+    border_point_ref: BorderPointRef | None = field(
         default=None,
         metadata={
             "name": "BorderPointRef",

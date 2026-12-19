@@ -27,14 +27,14 @@ class TravelerInformation4:
         name = "TravelerInformation"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    emergency_contact: None | TravelerInformation4.EmergencyContact = field(
+    emergency_contact: TravelerInformation4.EmergencyContact | None = field(
         default=None,
         metadata={
             "name": "EmergencyContact",
             "type": "Element",
         },
     )
-    home_airport: None | str = field(
+    home_airport: str | None = field(
         default=None,
         metadata={
             "name": "HomeAirport",
@@ -42,7 +42,7 @@ class TravelerInformation4:
             "length": 3,
         },
     )
-    visa_expiration_date: None | XmlDate = field(
+    visa_expiration_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "VisaExpirationDate",
@@ -68,21 +68,21 @@ class TravelerInformation4:
             Relationship between Traveler and Emergency Contact Person
         """
 
-        phone_number: None | PhoneNumber5 = field(
+        phone_number: PhoneNumber5 | None = field(
             default=None,
             metadata={
                 "name": "PhoneNumber",
                 "type": "Element",
             },
         )
-        name: None | object = field(
+        name: object | None = field(
             default=None,
             metadata={
                 "name": "Name",
                 "type": "Attribute",
             },
         )
-        relationship: None | object = field(
+        relationship: object | None = field(
             default=None,
             metadata={
                 "name": "Relationship",

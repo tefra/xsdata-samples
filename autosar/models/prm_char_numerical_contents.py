@@ -37,7 +37,7 @@ class PrmCharNumericalContents:
     class Meta:
         name = "PRM-CHAR-NUMERICAL-CONTENTS"
 
-    abs: None | NumericalValue = field(
+    abs: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "ABS",
@@ -45,7 +45,7 @@ class PrmCharNumericalContents:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tol: None | NumericalValue = field(
+    tol: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "TOL",
@@ -53,7 +53,7 @@ class PrmCharNumericalContents:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min: None | NumericalValue = field(
+    min: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "MIN",
@@ -61,7 +61,7 @@ class PrmCharNumericalContents:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    typ: None | NumericalValue = field(
+    typ: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "TYP",
@@ -69,7 +69,7 @@ class PrmCharNumericalContents:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max: None | NumericalValue = field(
+    max: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "MAX",
@@ -77,7 +77,7 @@ class PrmCharNumericalContents:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    prm_unit: None | SingleLanguageUnitNames = field(
+    prm_unit: SingleLanguageUnitNames | None = field(
         default=None,
         metadata={
             "name": "PRM-UNIT",
@@ -85,14 +85,14 @@ class PrmCharNumericalContents:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

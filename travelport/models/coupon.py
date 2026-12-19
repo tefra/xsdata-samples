@@ -92,21 +92,21 @@ class Coupon:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    coupon_number: None | int = field(
+    coupon_number: int | None = field(
         default=None,
         metadata={
             "name": "CouponNumber",
             "type": "Attribute",
         },
     )
-    operating_carrier: None | str = field(
+    operating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "OperatingCarrier",
@@ -114,7 +114,7 @@ class Coupon:
             "length": 2,
         },
     )
-    operating_flight_number: None | str = field(
+    operating_flight_number: str | None = field(
         default=None,
         metadata={
             "name": "OperatingFlightNumber",
@@ -122,7 +122,7 @@ class Coupon:
             "max_length": 5,
         },
     )
-    marketing_carrier: None | str = field(
+    marketing_carrier: str | None = field(
         default=None,
         metadata={
             "name": "MarketingCarrier",
@@ -130,7 +130,7 @@ class Coupon:
             "length": 2,
         },
     )
-    marketing_flight_number: None | str = field(
+    marketing_flight_number: str | None = field(
         default=None,
         metadata={
             "name": "MarketingFlightNumber",
@@ -154,14 +154,14 @@ class Coupon:
             "white_space": "collapse",
         }
     )
-    departure_time: None | str = field(
+    departure_time: str | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
             "type": "Attribute",
         },
     )
-    arrival_time: None | str = field(
+    arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
@@ -187,14 +187,14 @@ class Coupon:
             "type": "Attribute",
         }
     )
-    not_valid_before: None | XmlDate = field(
+    not_valid_before: XmlDate | None = field(
         default=None,
         metadata={
             "name": "NotValidBefore",
             "type": "Attribute",
         },
     )
-    not_valid_after: None | XmlDate = field(
+    not_valid_after: XmlDate | None = field(
         default=None,
         metadata={
             "name": "NotValidAfter",
@@ -208,28 +208,28 @@ class Coupon:
             "max_length": 1,
         }
     )
-    segment_group: None | int = field(
+    segment_group: int | None = field(
         default=None,
         metadata={
             "name": "SegmentGroup",
             "type": "Attribute",
         },
     )
-    marriage_group: None | int = field(
+    marriage_group: int | None = field(
         default=None,
         metadata={
             "name": "MarriageGroup",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

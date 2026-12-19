@@ -85,7 +85,7 @@ class PassiveCreateReservationReq(BaseCreateReservationReq1):
             "max_occurs": 999,
         },
     )
-    action_status: None | ActionStatus1 = field(
+    action_status: ActionStatus1 | None = field(
         default=None,
         metadata={
             "name": "ActionStatus",

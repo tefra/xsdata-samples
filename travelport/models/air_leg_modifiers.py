@@ -77,35 +77,35 @@ class AirLegModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    permitted_cabins: None | PermittedCabins = field(
+    permitted_cabins: PermittedCabins | None = field(
         default=None,
         metadata={
             "name": "PermittedCabins",
             "type": "Element",
         },
     )
-    preferred_cabins: None | PreferredCabins = field(
+    preferred_cabins: PreferredCabins | None = field(
         default=None,
         metadata={
             "name": "PreferredCabins",
             "type": "Element",
         },
     )
-    permitted_carriers: None | PermittedCarriers = field(
+    permitted_carriers: PermittedCarriers | None = field(
         default=None,
         metadata={
             "name": "PermittedCarriers",
             "type": "Element",
         },
     )
-    prohibited_carriers: None | ProhibitedCarriers = field(
+    prohibited_carriers: ProhibitedCarriers | None = field(
         default=None,
         metadata={
             "name": "ProhibitedCarriers",
             "type": "Element",
         },
     )
-    preferred_carriers: None | PreferredCarriers = field(
+    preferred_carriers: PreferredCarriers | None = field(
         default=None,
         metadata={
             "name": "PreferredCarriers",
@@ -113,7 +113,7 @@ class AirLegModifiers:
         },
     )
     permitted_connection_points: (
-        None | AirLegModifiers.PermittedConnectionPoints
+        AirLegModifiers.PermittedConnectionPoints | None
     ) = field(
         default=None,
         metadata={
@@ -122,7 +122,7 @@ class AirLegModifiers:
         },
     )
     prohibited_connection_points: (
-        None | AirLegModifiers.ProhibitedConnectionPoints
+        AirLegModifiers.ProhibitedConnectionPoints | None
     ) = field(
         default=None,
         metadata={
@@ -131,7 +131,7 @@ class AirLegModifiers:
         },
     )
     preferred_connection_points: (
-        None | AirLegModifiers.PreferredConnectionPoints
+        AirLegModifiers.PreferredConnectionPoints | None
     ) = field(
         default=None,
         metadata={
@@ -139,7 +139,7 @@ class AirLegModifiers:
             "type": "Element",
         },
     )
-    permitted_booking_codes: None | AirLegModifiers.PermittedBookingCodes = (
+    permitted_booking_codes: AirLegModifiers.PermittedBookingCodes | None = (
         field(
             default=None,
             metadata={
@@ -148,21 +148,21 @@ class AirLegModifiers:
             },
         )
     )
-    preferred_booking_codes: None | PreferredBookingCodes = field(
+    preferred_booking_codes: PreferredBookingCodes | None = field(
         default=None,
         metadata={
             "name": "PreferredBookingCodes",
             "type": "Element",
         },
     )
-    preferred_alliances: None | AirLegModifiers.PreferredAlliances = field(
+    preferred_alliances: AirLegModifiers.PreferredAlliances | None = field(
         default=None,
         metadata={
             "name": "PreferredAlliances",
             "type": "Element",
         },
     )
-    prohibited_booking_codes: None | AirLegModifiers.ProhibitedBookingCodes = (
+    prohibited_booking_codes: AirLegModifiers.ProhibitedBookingCodes | None = (
         field(
             default=None,
             metadata={
@@ -171,21 +171,21 @@ class AirLegModifiers:
             },
         )
     )
-    disfavored_alliances: None | AirLegModifiers.DisfavoredAlliances = field(
+    disfavored_alliances: AirLegModifiers.DisfavoredAlliances | None = field(
         default=None,
         metadata={
             "name": "DisfavoredAlliances",
             "type": "Element",
         },
     )
-    flight_type: None | FlightType = field(
+    flight_type: FlightType | None = field(
         default=None,
         metadata={
             "name": "FlightType",
             "type": "Element",
         },
     )
-    anchor_flight_data: None | TypeAnchorFlightData = field(
+    anchor_flight_data: TypeAnchorFlightData | None = field(
         default=None,
         metadata={
             "name": "AnchorFlightData",
@@ -199,14 +199,14 @@ class AirLegModifiers:
             "type": "Attribute",
         },
     )
-    max_connection_time: None | int = field(
+    max_connection_time: int | None = field(
         default=None,
         metadata={
             "name": "MaxConnectionTime",
             "type": "Attribute",
         },
     )
-    return_first_available_only: None | bool = field(
+    return_first_available_only: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnFirstAvailableOnly",
@@ -220,7 +220,7 @@ class AirLegModifiers:
             "type": "Attribute",
         },
     )
-    prohibit_multi_airport_connection: None | bool = field(
+    prohibit_multi_airport_connection: bool | None = field(
         default=None,
         metadata={
             "name": "ProhibitMultiAirportConnection",
@@ -234,14 +234,14 @@ class AirLegModifiers:
             "type": "Attribute",
         },
     )
-    order_by: None | AirLegModifiersOrderBy = field(
+    order_by: AirLegModifiersOrderBy | None = field(
         default=None,
         metadata={
             "name": "OrderBy",
             "type": "Attribute",
         },
     )
-    max_journey_time: None | int = field(
+    max_journey_time: int | None = field(
         default=None,
         metadata={
             "name": "MaxJourneyTime",

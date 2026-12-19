@@ -15,7 +15,7 @@ class AgentVoucherHistory1:
         name = "AgentVoucherHistory"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",

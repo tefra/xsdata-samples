@@ -39,7 +39,7 @@ class PersonName:
         name = "person_name"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    given_name: None | GivenName = field(
+    given_name: GivenName | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -50,26 +50,26 @@ class PersonName:
             "type": "Element",
         }
     )
-    suffix: None | Suffix = field(
+    suffix: Suffix | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    affiliations: None | Affiliations = field(
+    affiliations: Affiliations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    orcid: None | Orcid = field(
+    orcid: Orcid | None = field(
         default=None,
         metadata={
             "name": "ORCID",
             "type": "Element",
         },
     )
-    alt_name: None | AltName = field(
+    alt_name: AltName | None = field(
         default=None,
         metadata={
             "name": "alt-name",
@@ -86,14 +86,14 @@ class PersonName:
             "type": "Attribute",
         }
     )
-    name_style: None | PersonNameNameStyle = field(
+    name_style: PersonNameNameStyle | None = field(
         default=None,
         metadata={
             "name": "name-style",
             "type": "Attribute",
         },
     )
-    language: None | PersonNameLanguage = field(
+    language: PersonNameLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

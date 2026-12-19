@@ -53,7 +53,7 @@ class TimeSyncServerConfiguration:
         }
     )
     short_name_fragments: (
-        None | TimeSyncServerConfiguration.ShortNameFragments
+        TimeSyncServerConfiguration.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class TimeSyncServerConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    priority: None | PositiveInteger = field(
+    priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PRIORITY",
@@ -70,7 +70,7 @@ class TimeSyncServerConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sync_interval: None | TimeValue = field(
+    sync_interval: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SYNC-INTERVAL",
@@ -78,7 +78,7 @@ class TimeSyncServerConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_sync_server_identifier: None | String = field(
+    time_sync_server_identifier: String | None = field(
         default=None,
         metadata={
             "name": "TIME-SYNC-SERVER-IDENTIFIER",
@@ -86,7 +86,7 @@ class TimeSyncServerConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_sync_technology: None | TimeSyncTechnologyEnum = field(
+    time_sync_technology: TimeSyncTechnologyEnum | None = field(
         default=None,
         metadata={
             "name": "TIME-SYNC-TECHNOLOGY",
@@ -94,14 +94,14 @@ class TimeSyncServerConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

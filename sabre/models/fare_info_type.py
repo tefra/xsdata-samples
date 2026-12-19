@@ -27,7 +27,7 @@ class FareInfoType:
         negotiated_fare_code: Code used to identify the private fare.
     """
 
-    departure_date: None | str = field(
+    departure_date: str | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",
@@ -80,7 +80,7 @@ class FareInfoType:
             "type": "Attribute",
         },
     )
-    negotiated_fare_code: None | str = field(
+    negotiated_fare_code: str | None = field(
         default=None,
         metadata={
             "name": "NegotiatedFareCode",

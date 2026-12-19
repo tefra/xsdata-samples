@@ -23,7 +23,7 @@ class BrandedFareSearchPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        branded_fare_search_rsp: None | BrandedFareSearchRsp = field(
+        branded_fare_search_rsp: BrandedFareSearchRsp | None = field(
             default=None,
             metadata={
                 "name": "BrandedFareSearchRsp",
@@ -31,7 +31,7 @@ class BrandedFareSearchPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | BrandedFareSearchPortTypeServiceOutput.Body.Fault = (
+        fault: BrandedFareSearchPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class BrandedFareSearchPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,7 +63,7 @@ class BrandedFareSearchPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | BrandedFareSearchPortTypeServiceOutput.Body.Fault.Detail
+                BrandedFareSearchPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -74,7 +74,7 @@ class BrandedFareSearchPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

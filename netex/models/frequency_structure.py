@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FrequencyStructure:
-    scheduled_headway_interval: None | XmlDuration = field(
+    scheduled_headway_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ScheduledHeadwayInterval",
@@ -20,7 +20,7 @@ class FrequencyStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_headway_interval: None | XmlDuration = field(
+    minimum_headway_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumHeadwayInterval",
@@ -28,7 +28,7 @@ class FrequencyStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_headway_interval: None | XmlDuration = field(
+    maximum_headway_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumHeadwayInterval",
@@ -36,7 +36,7 @@ class FrequencyStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    headway_display: None | HeadwayUseEnumeration = field(
+    headway_display: HeadwayUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "HeadwayDisplay",
@@ -45,7 +45,7 @@ class FrequencyStructure:
             "empty_value": "DisplayInsteadOfPassingTimes",
         },
     )
-    frequency_regulated: None | bool = field(
+    frequency_regulated: bool | None = field(
         default=None,
         metadata={
             "name": "FrequencyRegulated",
@@ -53,7 +53,7 @@ class FrequencyStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",

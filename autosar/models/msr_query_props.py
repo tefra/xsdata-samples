@@ -37,7 +37,7 @@ class MsrQueryProps:
     class Meta:
         name = "MSR-QUERY-PROPS"
 
-    msr_query_name: None | String = field(
+    msr_query_name: String | None = field(
         default=None,
         metadata={
             "name": "MSR-QUERY-NAME",
@@ -53,7 +53,7 @@ class MsrQueryProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    comment: None | String = field(
+    comment: String | None = field(
         default=None,
         metadata={
             "name": "COMMENT",
@@ -61,14 +61,14 @@ class MsrQueryProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

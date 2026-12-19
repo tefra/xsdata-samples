@@ -45,7 +45,7 @@ class AirTaxType:
             "max_length": 16,
         }
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -53,7 +53,7 @@ class AirTaxType:
             "fraction_digits": 3,
         },
     )
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",
@@ -61,14 +61,14 @@ class AirTaxType:
             "pattern": r"[a-zA-Z]{3}",
         },
     )
-    decimal_places: None | int = field(
+    decimal_places: int | None = field(
         default=None,
         metadata={
             "name": "DecimalPlaces",
             "type": "Attribute",
         },
     )
-    carrier_code: None | str = field(
+    carrier_code: str | None = field(
         default=None,
         metadata={
             "name": "CarrierCode",
@@ -77,21 +77,21 @@ class AirTaxType:
             "max_length": 8,
         },
     )
-    min_amount: None | float = field(
+    min_amount: float | None = field(
         default=None,
         metadata={
             "name": "MinAmount",
             "type": "Attribute",
         },
     )
-    max_amount: None | float = field(
+    max_amount: float | None = field(
         default=None,
         metadata={
             "name": "MaxAmount",
             "type": "Attribute",
         },
     )
-    min_max_currency: None | str = field(
+    min_max_currency: str | None = field(
         default=None,
         metadata={
             "name": "MinMaxCurrency",
@@ -99,21 +99,21 @@ class AirTaxType:
             "pattern": r"[a-zA-Z]{3}",
         },
     )
-    rate_used: None | float = field(
+    rate_used: float | None = field(
         default=None,
         metadata={
             "name": "RateUsed",
             "type": "Attribute",
         },
     )
-    station_code: None | str = field(
+    station_code: str | None = field(
         default=None,
         metadata={
             "name": "StationCode",
             "type": "Attribute",
         },
     )
-    reissue_tax_type: None | str = field(
+    reissue_tax_type: str | None = field(
         default=None,
         metadata={
             "name": "ReissueTaxType",
@@ -142,14 +142,14 @@ class AirTaxType:
             "type": "Attribute",
         },
     )
-    reissue_max_amount: None | float = field(
+    reissue_max_amount: float | None = field(
         default=None,
         metadata={
             "name": "ReissueMaxAmount",
             "type": "Attribute",
         },
     )
-    reissue_currency: None | str = field(
+    reissue_currency: str | None = field(
         default=None,
         metadata={
             "name": "ReissueCurrency",
@@ -157,14 +157,14 @@ class AirTaxType:
             "pattern": r"[a-zA-Z]{3}",
         },
     )
-    published_amount: None | float = field(
+    published_amount: float | None = field(
         default=None,
         metadata={
             "name": "PublishedAmount",
             "type": "Attribute",
         },
     )
-    published_currency: None | str = field(
+    published_currency: str | None = field(
         default=None,
         metadata={
             "name": "PublishedCurrency",

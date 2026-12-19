@@ -350,7 +350,7 @@ obj = RequestForQuotation(
                     value='DELL1052665'
                 ),
                 quantity=Quantity(
-                    value=Decimal('35'),
+                    value=Decimal(35),
                     unit_code='NIU'
                 ),
                 item=Item(
@@ -379,7 +379,7 @@ obj = RequestForQuotation(
                     value='DELL2363463'
                 ),
                 quantity=Quantity(
-                    value=Decimal('35'),
+                    value=Decimal(35),
                     unit_code='NIU'
                 ),
                 item=Item(
@@ -408,7 +408,7 @@ obj = RequestForQuotation(
                     value='DELL2367452'
                 ),
                 quantity=Quantity(
-                    value=Decimal('35'),
+                    value=Decimal(35),
                     unit_code='NIU'
                 ),
                 item=Item(
@@ -437,7 +437,7 @@ obj = RequestForQuotation(
                     value='DELL8436783'
                 ),
                 quantity=Quantity(
-                    value=Decimal('35'),
+                    value=Decimal(35),
                     unit_code='NIU'
                 ),
                 item=Item(

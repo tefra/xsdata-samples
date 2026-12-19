@@ -29,7 +29,7 @@ class RespondingGatewayPrpaIn201305Uv02RequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",
@@ -51,7 +51,7 @@ class RespondingGatewayPrpaIn201305Uv02SecuredRequestType:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    nhin_target_communities: None | NhinTargetCommunitiesType = field(
+    nhin_target_communities: NhinTargetCommunitiesType | None = field(
         default=None,
         metadata={
             "name": "NhinTargetCommunities",

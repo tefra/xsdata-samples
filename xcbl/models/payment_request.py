@@ -180,70 +180,70 @@ class Company:
             "type": "Element",
         }
     )
-    list_of_identifier: None | ListOfIdentifier = field(
+    list_of_identifier: ListOfIdentifier | None = field(
         default=None,
         metadata={
             "name": "ListOfIdentifier",
             "type": "Element",
         },
     )
-    mdfbusiness: None | Mdfbusiness = field(
+    mdfbusiness: Mdfbusiness | None = field(
         default=None,
         metadata={
             "name": "MDFBusiness",
             "type": "Element",
         },
     )
-    name_address: None | NameAddress = field(
+    name_address: NameAddress | None = field(
         default=None,
         metadata={
             "name": "NameAddress",
             "type": "Element",
         },
     )
-    order_contact: None | OrderContact = field(
+    order_contact: OrderContact | None = field(
         default=None,
         metadata={
             "name": "OrderContact",
             "type": "Element",
         },
     )
-    receiving_contact: None | ReceivingContact = field(
+    receiving_contact: ReceivingContact | None = field(
         default=None,
         metadata={
             "name": "ReceivingContact",
             "type": "Element",
         },
     )
-    shipping_contact: None | ShippingContact = field(
+    shipping_contact: ShippingContact | None = field(
         default=None,
         metadata={
             "name": "ShippingContact",
             "type": "Element",
         },
     )
-    other_contacts: None | OtherContacts = field(
+    other_contacts: OtherContacts | None = field(
         default=None,
         metadata={
             "name": "OtherContacts",
             "type": "Element",
         },
     )
-    correspondence_language: None | CorrespondenceLanguage = field(
+    correspondence_language: CorrespondenceLanguage | None = field(
         default=None,
         metadata={
             "name": "CorrespondenceLanguage",
             "type": "Element",
         },
     )
-    industry_sector_coded: None | IndustrySectorCoded = field(
+    industry_sector_coded: IndustrySectorCoded | None = field(
         default=None,
         metadata={
             "name": "IndustrySectorCoded",
             "type": "Element",
         },
     )
-    industry_sector_coded_other: None | IndustrySectorCodedOther = field(
+    industry_sector_coded_other: IndustrySectorCodedOther | None = field(
         default=None,
         metadata={
             "name": "IndustrySectorCodedOther",
@@ -357,7 +357,7 @@ class PaymentRequestAttachment:
 
 @dataclass(kw_only=True)
 class PaymentRequestParty:
-    payer_party: None | PayerParty = field(
+    payer_party: PayerParty | None = field(
         default=None,
         metadata={
             "name": "PayerParty",
@@ -370,28 +370,28 @@ class PaymentRequestParty:
             "type": "Element",
         }
     )
-    buyer_party: None | BuyerParty = field(
+    buyer_party: BuyerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerParty",
             "type": "Element",
         },
     )
-    supplier_party: None | SupplierParty = field(
+    supplier_party: SupplierParty | None = field(
         default=None,
         metadata={
             "name": "SupplierParty",
             "type": "Element",
         },
     )
-    bill_to_party: None | BillToParty = field(
+    bill_to_party: BillToParty | None = field(
         default=None,
         metadata={
             "name": "BillToParty",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
@@ -441,28 +441,28 @@ class FinancialChargesAllocation:
             "type": "Element",
         }
     )
-    charge_regulation_coded_other: None | ChargeRegulationCodedOther = field(
+    charge_regulation_coded_other: ChargeRegulationCodedOther | None = field(
         default=None,
         metadata={
             "name": "ChargeRegulationCodedOther",
             "type": "Element",
         },
     )
-    fee_amount: None | FeeAmount = field(
+    fee_amount: FeeAmount | None = field(
         default=None,
         metadata={
             "name": "FeeAmount",
             "type": "Element",
         },
     )
-    charge_account: None | ChargeAccount = field(
+    charge_account: ChargeAccount | None = field(
         default=None,
         metadata={
             "name": "ChargeAccount",
             "type": "Element",
         },
     )
-    charge_financial_institution: None | ChargeFinancialInstitution = field(
+    charge_financial_institution: ChargeFinancialInstitution | None = field(
         default=None,
         metadata={
             "name": "ChargeFinancialInstitution",
@@ -525,14 +525,14 @@ class PaymentRequestHeader:
             "type": "Element",
         }
     )
-    general_notes: None | GeneralNotes = field(
+    general_notes: GeneralNotes | None = field(
         default=None,
         metadata={
             "name": "GeneralNotes",
             "type": "Element",
         },
     )
-    payment_request_attachment: None | PaymentRequestAttachment = field(
+    payment_request_attachment: PaymentRequestAttachment | None = field(
         default=None,
         metadata={
             "name": "PaymentRequestAttachment",
@@ -550,7 +550,7 @@ class LegalReportingInformation:
         }
     )
     legal_reporting_supplemental_code: (
-        None | LegalReportingSupplementalCode
+        LegalReportingSupplementalCode | None
     ) = field(
         default=None,
         metadata={
@@ -558,7 +558,7 @@ class LegalReportingInformation:
             "type": "Element",
         },
     )
-    legal_reporting_party: None | LegalReportingParty = field(
+    legal_reporting_party: LegalReportingParty | None = field(
         default=None,
         metadata={
             "name": "LegalReportingParty",
@@ -571,7 +571,7 @@ class LegalReportingInformation:
             "type": "Element",
         }
     )
-    legal_reporting_payment_amount: None | LegalReportingPaymentAmount = field(
+    legal_reporting_payment_amount: LegalReportingPaymentAmount | None = field(
         default=None,
         metadata={
             "name": "LegalReportingPaymentAmount",
@@ -579,7 +579,7 @@ class LegalReportingInformation:
         },
     )
     legal_reporting_supplying_country: (
-        None | LegalReportingSupplyingCountry
+        LegalReportingSupplyingCountry | None
     ) = field(
         default=None,
         metadata={
@@ -587,28 +587,28 @@ class LegalReportingInformation:
             "type": "Element",
         },
     )
-    legal_reporting_payee_country: None | LegalReportingPayeeCountry = field(
+    legal_reporting_payee_country: LegalReportingPayeeCountry | None = field(
         default=None,
         metadata={
             "name": "LegalReportingPayeeCountry",
             "type": "Element",
         },
     )
-    legal_reporting_import_date: None | LegalReportingImportDate = field(
+    legal_reporting_import_date: LegalReportingImportDate | None = field(
         default=None,
         metadata={
             "name": "LegalReportingImportDate",
             "type": "Element",
         },
     )
-    legal_reporting_payment_date: None | LegalReportingPaymentDate = field(
+    legal_reporting_payment_date: LegalReportingPaymentDate | None = field(
         default=None,
         metadata={
             "name": "LegalReportingPaymentDate",
             "type": "Element",
         },
     )
-    legal_reporting_description: None | LegalReportingDescription = field(
+    legal_reporting_description: LegalReportingDescription | None = field(
         default=None,
         metadata={
             "name": "LegalReportingDescription",
@@ -625,21 +625,21 @@ class PaymentRequestDetail:
             "type": "Element",
         }
     )
-    payment_sequence_no: None | PaymentSequenceNo = field(
+    payment_sequence_no: PaymentSequenceNo | None = field(
         default=None,
         metadata={
             "name": "PaymentSequenceNo",
             "type": "Element",
         },
     )
-    payment_dates: None | PaymentDates = field(
+    payment_dates: PaymentDates | None = field(
         default=None,
         metadata={
             "name": "PaymentDates",
             "type": "Element",
         },
     )
-    financial_institution_detail: None | FinancialInstitutionDetail = field(
+    financial_institution_detail: FinancialInstitutionDetail | None = field(
         default=None,
         metadata={
             "name": "FinancialInstitutionDetail",
@@ -647,7 +647,7 @@ class PaymentRequestDetail:
         },
     )
     originating_financial_institution: (
-        None | OriginatingFinancialInstitution
+        OriginatingFinancialInstitution | None
     ) = field(
         default=None,
         metadata={
@@ -663,14 +663,14 @@ class PaymentRequestDetail:
             "max_occurs": 2,
         },
     )
-    originating_fispecific_id: None | OriginatingFispecificId = field(
+    originating_fispecific_id: OriginatingFispecificId | None = field(
         default=None,
         metadata={
             "name": "OriginatingFISpecificID",
             "type": "Element",
         },
     )
-    receiving_financial_institution: None | ReceivingFinancialInstitution = (
+    receiving_financial_institution: ReceivingFinancialInstitution | None = (
         field(
             default=None,
             metadata={
@@ -679,7 +679,7 @@ class PaymentRequestDetail:
             },
         )
     )
-    card_info: None | CardInfo = field(
+    card_info: CardInfo | None = field(
         default=None,
         metadata={
             "name": "CardInfo",
@@ -704,42 +704,42 @@ class PaymentRequestDetail:
             "type": "Element",
         }
     )
-    legal_reporting_information: None | LegalReportingInformation = field(
+    legal_reporting_information: LegalReportingInformation | None = field(
         default=None,
         metadata={
             "name": "LegalReportingInformation",
             "type": "Element",
         },
     )
-    payment_reason_coded: None | PaymentReasonCoded = field(
+    payment_reason_coded: PaymentReasonCoded | None = field(
         default=None,
         metadata={
             "name": "PaymentReasonCoded",
             "type": "Element",
         },
     )
-    payment_reason_coded_other: None | PaymentReasonCodedOther = field(
+    payment_reason_coded_other: PaymentReasonCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentReasonCodedOther",
             "type": "Element",
         },
     )
-    payment_urgency_coded: None | PaymentUrgencyCoded = field(
+    payment_urgency_coded: PaymentUrgencyCoded | None = field(
         default=None,
         metadata={
             "name": "PaymentUrgencyCoded",
             "type": "Element",
         },
     )
-    payment_urgency_coded_other: None | PaymentUrgencyCodedOther = field(
+    payment_urgency_coded_other: PaymentUrgencyCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentUrgencyCodedOther",
             "type": "Element",
         },
     )
-    international_payment_indicator: None | InternationalPaymentIndicator = (
+    international_payment_indicator: InternationalPaymentIndicator | None = (
         field(
             default=None,
             metadata={
@@ -748,7 +748,7 @@ class PaymentRequestDetail:
             },
         )
     )
-    intra_company_payment_indicator: None | IntraCompanyPaymentIndicator = (
+    intra_company_payment_indicator: IntraCompanyPaymentIndicator | None = (
         field(
             default=None,
             metadata={
@@ -763,91 +763,91 @@ class PaymentRequestDetail:
             "type": "Element",
         }
     )
-    payment_mean_coded_other: None | PaymentMeanCodedOther = field(
+    payment_mean_coded_other: PaymentMeanCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentMeanCodedOther",
             "type": "Element",
         },
     )
-    payment_mean_reference: None | PaymentMeanReference = field(
+    payment_mean_reference: PaymentMeanReference | None = field(
         default=None,
         metadata={
             "name": "PaymentMeanReference",
             "type": "Element",
         },
     )
-    payment_system_coded: None | PaymentSystemCoded = field(
+    payment_system_coded: PaymentSystemCoded | None = field(
         default=None,
         metadata={
             "name": "PaymentSystemCoded",
             "type": "Element",
         },
     )
-    payment_system_coded_other: None | PaymentSystemCodedOther = field(
+    payment_system_coded_other: PaymentSystemCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentSystemCodedOther",
             "type": "Element",
         },
     )
-    payment_reference: None | PaymentReference = field(
+    payment_reference: PaymentReference | None = field(
         default=None,
         metadata={
             "name": "PaymentReference",
             "type": "Element",
         },
     )
-    accept_fxmarket_rate: None | AcceptFxmarketRate = field(
+    accept_fxmarket_rate: AcceptFxmarketRate | None = field(
         default=None,
         metadata={
             "name": "AcceptFXMarketRate",
             "type": "Element",
         },
     )
-    list_of_rate_of_exchange_detail: None | ListOfRateOfExchangeDetail = field(
+    list_of_rate_of_exchange_detail: ListOfRateOfExchangeDetail | None = field(
         default=None,
         metadata={
             "name": "ListOfRateOfExchangeDetail",
             "type": "Element",
         },
     )
-    payment_detail_attachment: None | PaymentDetailAttachment = field(
+    payment_detail_attachment: PaymentDetailAttachment | None = field(
         default=None,
         metadata={
             "name": "PaymentDetailAttachment",
             "type": "Element",
         },
     )
-    payment_instruction_notes: None | PaymentInstructionNotes = field(
+    payment_instruction_notes: PaymentInstructionNotes | None = field(
         default=None,
         metadata={
             "name": "PaymentInstructionNotes",
             "type": "Element",
         },
     )
-    is_credit: None | IsCredit = field(
+    is_credit: IsCredit | None = field(
         default=None,
         metadata={
             "name": "IsCredit",
             "type": "Element",
         },
     )
-    repetitive_code: None | RepetitiveCode = field(
+    repetitive_code: RepetitiveCode | None = field(
         default=None,
         metadata={
             "name": "RepetitiveCode",
             "type": "Element",
         },
     )
-    financial_charges_allocation: None | FinancialChargesAllocation = field(
+    financial_charges_allocation: FinancialChargesAllocation | None = field(
         default=None,
         metadata={
             "name": "FinancialChargesAllocation",
             "type": "Element",
         },
     )
-    list_of_payment_document_detail: None | ListOfPaymentDocumentDetail = (
+    list_of_payment_document_detail: ListOfPaymentDocumentDetail | None = (
         field(
             default=None,
             metadata={

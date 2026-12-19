@@ -32,8 +32,8 @@ class FunctionGroupStateInFunctionGroupSetInstanceRef:
         name = "FUNCTION-GROUP-STATE-IN-FUNCTION-GROUP-SET-INSTANCE-REF"
 
     context_mode_declaration_group_prototype_ref: (
-        None
-        | FunctionGroupStateInFunctionGroupSetInstanceRef.ContextModeDeclarationGroupPrototypeRef
+        FunctionGroupStateInFunctionGroupSetInstanceRef.ContextModeDeclarationGroupPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -43,8 +43,8 @@ class FunctionGroupStateInFunctionGroupSetInstanceRef:
         },
     )
     target_mode_declaration_ref: (
-        None
-        | FunctionGroupStateInFunctionGroupSetInstanceRef.TargetModeDeclarationRef
+        FunctionGroupStateInFunctionGroupSetInstanceRef.TargetModeDeclarationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -53,14 +53,14 @@ class FunctionGroupStateInFunctionGroupSetInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -25,7 +25,7 @@ class CodeshareInfo:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
     value: str = field()
-    operating_carrier: None | str = field(
+    operating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "OperatingCarrier",
@@ -33,7 +33,7 @@ class CodeshareInfo:
             "length": 2,
         },
     )
-    operating_flight_number: None | str = field(
+    operating_flight_number: str | None = field(
         default=None,
         metadata={
             "name": "OperatingFlightNumber",

@@ -13,7 +13,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "FareElementInSequence_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -21,7 +21,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -29,7 +29,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_first_in_sequence: None | bool = field(
+    is_first_in_sequence: bool | None = field(
         default=None,
         metadata={
             "name": "IsFirstInSequence",
@@ -38,7 +38,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
             "empty_value": "false",
         },
     )
-    is_last_in_sequence: None | bool = field(
+    is_last_in_sequence: bool | None = field(
         default=None,
         metadata={
             "name": "IsLastInSequence",
@@ -47,7 +47,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
             "empty_value": "false",
         },
     )
-    access_number_is_limited: None | bool = field(
+    access_number_is_limited: bool | None = field(
         default=None,
         metadata={
             "name": "AccessNumberIsLimited",
@@ -55,7 +55,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_access: None | int = field(
+    minimum_access: int | None = field(
         default=None,
         metadata={
             "name": "MinimumAccess",
@@ -63,7 +63,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_access: None | int = field(
+    maximum_access: int | None = field(
         default=None,
         metadata={
             "name": "MaximumAccess",
@@ -72,7 +72,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
             "empty_value": "1",
         },
     )
-    access_number: None | int = field(
+    access_number: int | None = field(
         default=None,
         metadata={
             "name": "AccessNumber",
@@ -80,7 +80,7 @@ class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -123,7 +123,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | CryptoServiceKey.ShortNameFragments = field(
+    short_name_fragments: CryptoServiceKey.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -131,7 +131,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -139,7 +139,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -147,7 +147,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -155,7 +155,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -163,7 +163,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -171,7 +171,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CryptoServiceKey.Annotations = field(
+    annotations: CryptoServiceKey.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -179,7 +179,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -187,7 +187,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    algorithm_family: None | String = field(
+    algorithm_family: String | None = field(
         default=None,
         metadata={
             "name": "ALGORITHM-FAMILY",
@@ -195,7 +195,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    development_value: None | CryptoServiceKey.DevelopmentValue = field(
+    development_value: CryptoServiceKey.DevelopmentValue | None = field(
         default=None,
         metadata={
             "name": "DEVELOPMENT-VALUE",
@@ -203,7 +203,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    key_generation: None | CryptoServiceKeyGenerationEnum = field(
+    key_generation: CryptoServiceKeyGenerationEnum | None = field(
         default=None,
         metadata={
             "name": "KEY-GENERATION",
@@ -211,7 +211,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    key_storage_type: None | String = field(
+    key_storage_type: String | None = field(
         default=None,
         metadata={
             "name": "KEY-STORAGE-TYPE",
@@ -219,7 +219,7 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: None | PositiveInteger = field(
+    length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",
@@ -227,14 +227,14 @@ class CryptoServiceKey:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -242,7 +242,7 @@ class CryptoServiceKey:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -275,7 +275,7 @@ class CryptoServiceKey:
     @dataclass(kw_only=True)
     class DevelopmentValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -285,7 +285,7 @@ class CryptoServiceKey:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -295,7 +295,7 @@ class CryptoServiceKey:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -304,7 +304,7 @@ class CryptoServiceKey:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -313,7 +313,7 @@ class CryptoServiceKey:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -322,7 +322,7 @@ class CryptoServiceKey:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -331,7 +331,7 @@ class CryptoServiceKey:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -341,7 +341,7 @@ class CryptoServiceKey:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -350,7 +350,7 @@ class CryptoServiceKey:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -360,7 +360,7 @@ class CryptoServiceKey:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -368,7 +368,7 @@ class CryptoServiceKey:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -378,7 +378,7 @@ class CryptoServiceKey:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",

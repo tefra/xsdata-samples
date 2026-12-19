@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class PointType(AbstractGeometricPrimitiveType):
-    pos: None | Pos = field(
+    pos: Pos | None = field(
         default=None,
         metadata={
             "type": "Element",

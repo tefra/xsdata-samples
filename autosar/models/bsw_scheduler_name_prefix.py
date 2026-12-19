@@ -47,7 +47,7 @@ class BswSchedulerNamePrefix:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswSchedulerNamePrefix.ShortNameFragments = (
+    short_name_fragments: BswSchedulerNamePrefix.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class BswSchedulerNamePrefix:
             },
         )
     )
-    symbol: None | CIdentifier = field(
+    symbol: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "SYMBOL",
@@ -65,7 +65,7 @@ class BswSchedulerNamePrefix:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -73,14 +73,14 @@ class BswSchedulerNamePrefix:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

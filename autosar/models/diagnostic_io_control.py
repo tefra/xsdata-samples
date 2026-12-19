@@ -120,7 +120,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DiagnosticIoControl.ShortNameFragments = (
+    short_name_fragments: DiagnosticIoControl.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -130,7 +130,7 @@ class DiagnosticIoControl:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -138,7 +138,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -146,7 +146,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -154,7 +154,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -162,7 +162,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -170,7 +170,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticIoControl.Annotations = field(
+    annotations: DiagnosticIoControl.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -178,7 +178,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -186,7 +186,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    access_permission_ref: None | DiagnosticIoControl.AccessPermissionRef = (
+    access_permission_ref: DiagnosticIoControl.AccessPermissionRef | None = (
         field(
             default=None,
             metadata={
@@ -197,7 +197,7 @@ class DiagnosticIoControl:
         )
     )
     control_enable_mask_bits: (
-        None | DiagnosticIoControl.ControlEnableMaskBits
+        DiagnosticIoControl.ControlEnableMaskBits | None
     ) = field(
         default=None,
         metadata={
@@ -206,7 +206,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_identifier_ref: None | DiagnosticIoControl.DataIdentifierRef = field(
+    data_identifier_ref: DiagnosticIoControl.DataIdentifierRef | None = field(
         default=None,
         metadata={
             "name": "DATA-IDENTIFIER-REF",
@@ -214,7 +214,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freeze_current_state: None | Boolean = field(
+    freeze_current_state: Boolean | None = field(
         default=None,
         metadata={
             "name": "FREEZE-CURRENT-STATE",
@@ -222,7 +222,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    io_control_class_ref: None | DiagnosticIoControl.IoControlClassRef = field(
+    io_control_class_ref: DiagnosticIoControl.IoControlClassRef | None = field(
         default=None,
         metadata={
             "name": "IO-CONTROL-CLASS-REF",
@@ -230,7 +230,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reset_to_default: None | Boolean = field(
+    reset_to_default: Boolean | None = field(
         default=None,
         metadata={
             "name": "RESET-TO-DEFAULT",
@@ -238,7 +238,7 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_term_adjustment: None | Boolean = field(
+    short_term_adjustment: Boolean | None = field(
         default=None,
         metadata={
             "name": "SHORT-TERM-ADJUSTMENT",
@@ -246,14 +246,14 @@ class DiagnosticIoControl:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -261,7 +261,7 @@ class DiagnosticIoControl:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

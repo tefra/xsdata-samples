@@ -48,7 +48,7 @@ class FlexrayFifoConfiguration:
     class Meta:
         name = "FLEXRAY-FIFO-CONFIGURATION"
 
-    admit_without_message_id: None | Boolean = field(
+    admit_without_message_id: Boolean | None = field(
         default=None,
         metadata={
             "name": "ADMIT-WITHOUT-MESSAGE-ID",
@@ -56,7 +56,7 @@ class FlexrayFifoConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_cycle: None | Integer = field(
+    base_cycle: Integer | None = field(
         default=None,
         metadata={
             "name": "BASE-CYCLE",
@@ -64,7 +64,7 @@ class FlexrayFifoConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    channel_ref: None | FlexrayFifoConfiguration.ChannelRef = field(
+    channel_ref: FlexrayFifoConfiguration.ChannelRef | None = field(
         default=None,
         metadata={
             "name": "CHANNEL-REF",
@@ -72,7 +72,7 @@ class FlexrayFifoConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cycle_repetition: None | Integer = field(
+    cycle_repetition: Integer | None = field(
         default=None,
         metadata={
             "name": "CYCLE-REPETITION",
@@ -80,7 +80,7 @@ class FlexrayFifoConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fifo_depth: None | Integer = field(
+    fifo_depth: Integer | None = field(
         default=None,
         metadata={
             "name": "FIFO-DEPTH",
@@ -88,7 +88,7 @@ class FlexrayFifoConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fifo_ranges: None | FlexrayFifoConfiguration.FifoRanges = field(
+    fifo_ranges: FlexrayFifoConfiguration.FifoRanges | None = field(
         default=None,
         metadata={
             "name": "FIFO-RANGES",
@@ -96,7 +96,7 @@ class FlexrayFifoConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    msg_id_mask: None | Integer = field(
+    msg_id_mask: Integer | None = field(
         default=None,
         metadata={
             "name": "MSG-ID-MASK",
@@ -104,7 +104,7 @@ class FlexrayFifoConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    msg_id_match: None | Integer = field(
+    msg_id_match: Integer | None = field(
         default=None,
         metadata={
             "name": "MSG-ID-MATCH",
@@ -112,14 +112,14 @@ class FlexrayFifoConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

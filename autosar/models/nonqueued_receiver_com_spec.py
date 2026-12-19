@@ -175,7 +175,7 @@ class NonqueuedReceiverComSpec:
         name = "NONQUEUED-RECEIVER-COM-SPEC"
 
     composite_network_representations: (
-        None | NonqueuedReceiverComSpec.CompositeNetworkRepresentations
+        NonqueuedReceiverComSpec.CompositeNetworkRepresentations | None
     ) = field(
         default=None,
         metadata={
@@ -184,7 +184,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_element_ref: None | NonqueuedReceiverComSpec.DataElementRef = field(
+    data_element_ref: NonqueuedReceiverComSpec.DataElementRef | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-REF",
@@ -192,7 +192,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_update_period: None | TimeValue = field(
+    data_update_period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DATA-UPDATE-PERIOD",
@@ -201,7 +201,7 @@ class NonqueuedReceiverComSpec:
         },
     )
     external_replacement_ref: (
-        None | NonqueuedReceiverComSpec.ExternalReplacementRef
+        NonqueuedReceiverComSpec.ExternalReplacementRef | None
     ) = field(
         default=None,
         metadata={
@@ -210,7 +210,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    handle_out_of_range: None | HandleOutOfRangeEnum = field(
+    handle_out_of_range: HandleOutOfRangeEnum | None = field(
         default=None,
         metadata={
             "name": "HANDLE-OUT-OF-RANGE",
@@ -218,7 +218,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    handle_out_of_range_status: None | HandleOutOfRangeStatusEnum = field(
+    handle_out_of_range_status: HandleOutOfRangeStatusEnum | None = field(
         default=None,
         metadata={
             "name": "HANDLE-OUT-OF-RANGE-STATUS",
@@ -226,7 +226,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_delta_counter_init: None | PositiveIntegerValueVariationPoint = field(
+    max_delta_counter_init: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "MAX-DELTA-COUNTER-INIT",
@@ -234,7 +234,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_no_new_or_repeated_data: None | PositiveInteger = field(
+    max_no_new_or_repeated_data: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-NO-NEW-OR-REPEATED-DATA",
@@ -242,7 +242,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_representation: None | SwDataDefProps = field(
+    network_representation: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "NETWORK-REPRESENTATION",
@@ -250,7 +250,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    receiver_intent: None | ReceiverIntentEnum = field(
+    receiver_intent: ReceiverIntentEnum | None = field(
         default=None,
         metadata={
             "name": "RECEIVER-INTENT",
@@ -258,7 +258,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reception_props: None | ReceptionComSpecProps = field(
+    reception_props: ReceptionComSpecProps | None = field(
         default=None,
         metadata={
             "name": "RECEPTION-PROPS",
@@ -266,7 +266,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    replace_with: None | VariableAccess = field(
+    replace_with: VariableAccess | None = field(
         default=None,
         metadata={
             "name": "REPLACE-WITH",
@@ -274,7 +274,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sync_counter_init: None | PositiveInteger = field(
+    sync_counter_init: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SYNC-COUNTER-INIT",
@@ -283,7 +283,7 @@ class NonqueuedReceiverComSpec:
         },
     )
     transformation_com_spec_propss: (
-        None | NonqueuedReceiverComSpec.TransformationComSpecPropss
+        NonqueuedReceiverComSpec.TransformationComSpecPropss | None
     ) = field(
         default=None,
         metadata={
@@ -292,7 +292,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uses_end_to_end_protection: None | BooleanValueVariationPoint = field(
+    uses_end_to_end_protection: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "USES-END-TO-END-PROTECTION",
@@ -300,7 +300,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alive_timeout: None | TimeValue = field(
+    alive_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "ALIVE-TIMEOUT",
@@ -308,7 +308,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    enable_update: None | Boolean = field(
+    enable_update: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENABLE-UPDATE",
@@ -316,7 +316,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    filter: None | DataFilter = field(
+    filter: DataFilter | None = field(
         default=None,
         metadata={
             "name": "FILTER",
@@ -324,7 +324,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    handle_data_status: None | Boolean = field(
+    handle_data_status: Boolean | None = field(
         default=None,
         metadata={
             "name": "HANDLE-DATA-STATUS",
@@ -332,7 +332,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    handle_never_received: None | Boolean = field(
+    handle_never_received: Boolean | None = field(
         default=None,
         metadata={
             "name": "HANDLE-NEVER-RECEIVED",
@@ -340,7 +340,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    handle_timeout_type: None | HandleTimeoutEnum = field(
+    handle_timeout_type: HandleTimeoutEnum | None = field(
         default=None,
         metadata={
             "name": "HANDLE-TIMEOUT-TYPE",
@@ -348,7 +348,7 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    init_value: None | NonqueuedReceiverComSpec.InitValue = field(
+    init_value: NonqueuedReceiverComSpec.InitValue | None = field(
         default=None,
         metadata={
             "name": "INIT-VALUE",
@@ -357,7 +357,7 @@ class NonqueuedReceiverComSpec:
         },
     )
     timeout_substitution_value: (
-        None | NonqueuedReceiverComSpec.TimeoutSubstitutionValue
+        NonqueuedReceiverComSpec.TimeoutSubstitutionValue | None
     ) = field(
         default=None,
         metadata={
@@ -366,14 +366,14 @@ class NonqueuedReceiverComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -439,7 +439,7 @@ class NonqueuedReceiverComSpec:
     @dataclass(kw_only=True)
     class InitValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -449,7 +449,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -459,7 +459,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -468,7 +468,7 @@ class NonqueuedReceiverComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -477,7 +477,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -486,7 +486,7 @@ class NonqueuedReceiverComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -495,7 +495,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -505,7 +505,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -514,7 +514,7 @@ class NonqueuedReceiverComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -524,7 +524,7 @@ class NonqueuedReceiverComSpec:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -532,7 +532,7 @@ class NonqueuedReceiverComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -542,7 +542,7 @@ class NonqueuedReceiverComSpec:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",
@@ -554,7 +554,7 @@ class NonqueuedReceiverComSpec:
     @dataclass(kw_only=True)
     class TimeoutSubstitutionValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -564,7 +564,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -574,7 +574,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -583,7 +583,7 @@ class NonqueuedReceiverComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -592,7 +592,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -601,7 +601,7 @@ class NonqueuedReceiverComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -610,7 +610,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -620,7 +620,7 @@ class NonqueuedReceiverComSpec:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -629,7 +629,7 @@ class NonqueuedReceiverComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -639,7 +639,7 @@ class NonqueuedReceiverComSpec:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -647,7 +647,7 @@ class NonqueuedReceiverComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -657,7 +657,7 @@ class NonqueuedReceiverComSpec:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",

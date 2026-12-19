@@ -33,7 +33,7 @@ class UrlLink:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    url_link_description: None | MultilingualString = field(
+    url_link_description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "urlLinkDescription",
@@ -41,7 +41,7 @@ class UrlLink:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    url_link_type: None | UrlLinkTypeEnum = field(
+    url_link_type: UrlLinkTypeEnum | None = field(
         default=None,
         metadata={
             "name": "urlLinkType",
@@ -49,7 +49,7 @@ class UrlLink:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    url_link_extension: None | ExtensionType = field(
+    url_link_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "urlLinkExtension",

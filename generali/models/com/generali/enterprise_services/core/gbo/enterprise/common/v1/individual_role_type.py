@@ -17,7 +17,7 @@ class IndividualRoleType:
     :ivar individual: A contact person for the organisation.
     """
 
-    individual: None | ContactPersonType = field(
+    individual: ContactPersonType | None = field(
         default=None,
         metadata={
             "name": "Individual",

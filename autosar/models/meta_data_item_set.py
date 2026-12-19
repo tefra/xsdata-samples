@@ -36,7 +36,7 @@ class MetaDataItemSet:
     class Meta:
         name = "META-DATA-ITEM-SET"
 
-    data_element_refs: None | MetaDataItemSet.DataElementRefs = field(
+    data_element_refs: MetaDataItemSet.DataElementRefs | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-REFS",
@@ -44,7 +44,7 @@ class MetaDataItemSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    meta_data_items: None | MetaDataItemSet.MetaDataItems = field(
+    meta_data_items: MetaDataItemSet.MetaDataItems | None = field(
         default=None,
         metadata={
             "name": "META-DATA-ITEMS",
@@ -52,14 +52,14 @@ class MetaDataItemSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

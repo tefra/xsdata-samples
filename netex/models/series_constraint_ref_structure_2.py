@@ -12,7 +12,7 @@ class SeriesConstraintRefStructure2(PriceableObjectRefStructure):
     class Meta:
         name = "SeriesConstraintRefStructure_"
 
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

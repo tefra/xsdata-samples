@@ -122,7 +122,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SwcToEcuMapping.ShortNameFragments = field(
+    short_name_fragments: SwcToEcuMapping.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -130,7 +130,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -138,7 +138,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -146,7 +146,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -154,7 +154,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -162,7 +162,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -170,7 +170,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SwcToEcuMapping.Annotations = field(
+    annotations: SwcToEcuMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -178,7 +178,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    component_irefs: None | SwcToEcuMapping.ComponentIrefs = field(
+    component_irefs: SwcToEcuMapping.ComponentIrefs | None = field(
         default=None,
         metadata={
             "name": "COMPONENT-IREFS",
@@ -187,7 +187,7 @@ class SwcToEcuMapping:
         },
     )
     controlled_hw_element_ref: (
-        None | SwcToEcuMapping.ControlledHwElementRef
+        SwcToEcuMapping.ControlledHwElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -196,7 +196,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ecu_instance_ref: None | SwcToEcuMapping.EcuInstanceRef = field(
+    ecu_instance_ref: SwcToEcuMapping.EcuInstanceRef | None = field(
         default=None,
         metadata={
             "name": "ECU-INSTANCE-REF",
@@ -204,7 +204,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    partition_ref: None | SwcToEcuMapping.PartitionRef = field(
+    partition_ref: SwcToEcuMapping.PartitionRef | None = field(
         default=None,
         metadata={
             "name": "PARTITION-REF",
@@ -212,7 +212,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    processing_unit_ref: None | SwcToEcuMapping.ProcessingUnitRef = field(
+    processing_unit_ref: SwcToEcuMapping.ProcessingUnitRef | None = field(
         default=None,
         metadata={
             "name": "PROCESSING-UNIT-REF",
@@ -220,7 +220,7 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -228,14 +228,14 @@ class SwcToEcuMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -243,7 +243,7 @@ class SwcToEcuMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

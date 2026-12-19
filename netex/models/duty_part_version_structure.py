@@ -16,7 +16,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
     class Meta:
         name = "DutyPart_VersionStructure"
 
-    driver_access_duration: None | XmlDuration = field(
+    driver_access_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "DriverAccessDuration",
@@ -24,7 +24,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    driver_return_duration: None | XmlDuration = field(
+    driver_return_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "DriverReturnDuration",
@@ -32,7 +32,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    duty_ref: None | DutyRef = field(
+    duty_ref: DutyRef | None = field(
         default=None,
         metadata={
             "name": "DutyRef",
@@ -40,7 +40,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_time: None | XmlTime = field(
+    start_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "StartTime",
@@ -48,7 +48,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_offset: None | int = field(
+    day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DayOffset",
@@ -57,7 +57,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
             "empty_value": "0",
         },
     )
-    end_time: None | XmlTime = field(
+    end_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EndTime",
@@ -65,7 +65,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_day_offset: None | int = field(
+    end_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "EndDayOffset",
@@ -74,7 +74,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
             "empty_value": "0",
         },
     )
-    start_point_ref: None | TimingPointRefStructure = field(
+    start_point_ref: TimingPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "StartPointRef",
@@ -82,7 +82,7 @@ class DutyPartVersionStructure(AccountableElementStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_point_ref: None | TimingPointRefStructure = field(
+    end_point_ref: TimingPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "EndPointRef",

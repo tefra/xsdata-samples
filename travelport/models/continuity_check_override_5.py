@@ -25,7 +25,7 @@ class ContinuityCheckOverride5:
             "white_space": "collapse",
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

@@ -37,7 +37,7 @@ class BswEntryRelationship:
     class Meta:
         name = "BSW-ENTRY-RELATIONSHIP"
 
-    from_ref: None | BswEntryRelationship.FromRef = field(
+    from_ref: BswEntryRelationship.FromRef | None = field(
         default=None,
         metadata={
             "name": "FROM-REF",
@@ -45,7 +45,7 @@ class BswEntryRelationship:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    to_ref: None | BswEntryRelationship.ToRef = field(
+    to_ref: BswEntryRelationship.ToRef | None = field(
         default=None,
         metadata={
             "name": "TO-REF",
@@ -53,7 +53,7 @@ class BswEntryRelationship:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bsw_entry_relationship_type: None | BswEntryRelationshipEnum = field(
+    bsw_entry_relationship_type: BswEntryRelationshipEnum | None = field(
         default=None,
         metadata={
             "name": "BSW-ENTRY-RELATIONSHIP-TYPE",
@@ -61,14 +61,14 @@ class BswEntryRelationship:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

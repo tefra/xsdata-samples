@@ -47,7 +47,7 @@ class ProfileSearchRsp1(BaseRsp2):
             "type": "Element",
         },
     )
-    search_token: None | str = field(
+    search_token: str | None = field(
         default=None,
         metadata={
             "name": "SearchToken",

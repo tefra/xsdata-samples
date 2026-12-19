@@ -13,7 +13,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class CyberExclusionType:
-    excluded: None | bool = field(
+    excluded: bool | None = field(
         default=None,
         metadata={
             "name": "Excluded",
@@ -21,7 +21,7 @@ class CyberExclusionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -29,7 +29,7 @@ class CyberExclusionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    cover_type: None | str = field(
+    cover_type: str | None = field(
         default=None,
         metadata={
             "name": "CoverType",
@@ -37,7 +37,7 @@ class CyberExclusionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    limit: None | LimitType = field(
+    limit: LimitType | None = field(
         default=None,
         metadata={
             "name": "Limit",

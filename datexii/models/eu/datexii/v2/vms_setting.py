@@ -14,7 +14,7 @@ class VmsSetting:
     currently displayed.
     """
 
-    vms_setting_extension: None | ExtensionType = field(
+    vms_setting_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vmsSettingExtension",

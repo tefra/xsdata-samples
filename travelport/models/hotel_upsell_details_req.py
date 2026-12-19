@@ -31,7 +31,7 @@ class HotelUpsellDetailsReq(BaseReq1):
             "type": "Element",
         }
     )
-    hotel_rate_detail: None | HotelRateDetail = field(
+    hotel_rate_detail: HotelRateDetail | None = field(
         default=None,
         metadata={
             "name": "HotelRateDetail",

@@ -41,7 +41,7 @@ class SignalIPduReplication:
     class Meta:
         name = "SIGNAL-I-PDU-REPLICATION"
 
-    pdu_replication_voting: None | Integer = field(
+    pdu_replication_voting: Integer | None = field(
         default=None,
         metadata={
             "name": "PDU-REPLICATION-VOTING",
@@ -49,7 +49,7 @@ class SignalIPduReplication:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    replica_pdus_refs: None | SignalIPduReplication.ReplicaPdusRefs = field(
+    replica_pdus_refs: SignalIPduReplication.ReplicaPdusRefs | None = field(
         default=None,
         metadata={
             "name": "REPLICA-PDUS-REFS",
@@ -57,7 +57,7 @@ class SignalIPduReplication:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -65,14 +65,14 @@ class SignalIPduReplication:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -70,7 +70,7 @@ class MfmiMt700711Uv01ActDefinition:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -100,14 +100,14 @@ class MfmiMt700711Uv01ActDefinition:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -144,7 +144,7 @@ class MfmiMt700711Uv01Author1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -160,14 +160,14 @@ class MfmiMt700711Uv01Author1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_entity: None | CoctMt090003Uv01AssignedEntity = field(
+    assigned_entity: CoctMt090003Uv01AssignedEntity | None = field(
         metadata={
             "name": "assignedEntity",
             "type": "Element",
@@ -175,7 +175,7 @@ class MfmiMt700711Uv01Author1:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -206,7 +206,7 @@ class MfmiMt700711Uv01Author2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -222,7 +222,7 @@ class MfmiMt700711Uv01Author2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    note_text: None | EdExplicit = field(
+    note_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "noteText",
@@ -230,14 +230,14 @@ class MfmiMt700711Uv01Author2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -245,7 +245,7 @@ class MfmiMt700711Uv01Author2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_entity: None | CoctMt090003Uv01AssignedEntity = field(
+    assigned_entity: CoctMt090003Uv01AssignedEntity | None = field(
         metadata={
             "name": "assignedEntity",
             "type": "Element",
@@ -253,7 +253,7 @@ class MfmiMt700711Uv01Author2:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -291,7 +291,7 @@ class MfmiMt700711Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -307,7 +307,7 @@ class MfmiMt700711Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    note_text: None | EdExplicit = field(
+    note_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "noteText",
@@ -315,14 +315,14 @@ class MfmiMt700711Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -330,7 +330,7 @@ class MfmiMt700711Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_code: None | Ce = field(
+    signature_code: Ce | None = field(
         default=None,
         metadata={
             "name": "signatureCode",
@@ -338,7 +338,7 @@ class MfmiMt700711Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_text: None | EdExplicit = field(
+    signature_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "signatureText",
@@ -346,7 +346,7 @@ class MfmiMt700711Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_device: None | CoctMt090300Uv01AssignedDevice = field(
+    assigned_device: CoctMt090300Uv01AssignedDevice | None = field(
         default=None,
         metadata={
             "name": "assignedDevice",
@@ -355,7 +355,7 @@ class MfmiMt700711Uv01AuthorOrPerformer:
             "nillable": True,
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         default=None,
         metadata={
             "name": "assignedPerson",
@@ -364,7 +364,7 @@ class MfmiMt700711Uv01AuthorOrPerformer:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -399,7 +399,7 @@ class MfmiMt700711Uv01Custodian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -415,7 +415,7 @@ class MfmiMt700711Uv01Custodian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_entity: None | CoctMt090003Uv01AssignedEntity = field(
+    assigned_entity: CoctMt090003Uv01AssignedEntity | None = field(
         metadata={
             "name": "assignedEntity",
             "type": "Element",
@@ -423,7 +423,7 @@ class MfmiMt700711Uv01Custodian:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -461,7 +461,7 @@ class MfmiMt700711Uv01DataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -477,7 +477,7 @@ class MfmiMt700711Uv01DataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    note_text: None | EdExplicit = field(
+    note_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "noteText",
@@ -485,14 +485,14 @@ class MfmiMt700711Uv01DataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -500,7 +500,7 @@ class MfmiMt700711Uv01DataEnterer:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -538,7 +538,7 @@ class MfmiMt700711Uv01InformationRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -554,14 +554,14 @@ class MfmiMt700711Uv01InformationRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -569,7 +569,7 @@ class MfmiMt700711Uv01InformationRecipient:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -604,7 +604,7 @@ class MfmiMt700711Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -620,7 +620,7 @@ class MfmiMt700711Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    note_text: None | EdExplicit = field(
+    note_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "noteText",
@@ -628,14 +628,14 @@ class MfmiMt700711Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -643,7 +643,7 @@ class MfmiMt700711Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_code: None | Ce = field(
+    signature_code: Ce | None = field(
         default=None,
         metadata={
             "name": "signatureCode",
@@ -651,7 +651,7 @@ class MfmiMt700711Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_text: None | EdExplicit = field(
+    signature_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "signatureText",
@@ -659,7 +659,7 @@ class MfmiMt700711Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -667,7 +667,7 @@ class MfmiMt700711Uv01Overseer:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -702,7 +702,7 @@ class MfmiMt700711Uv01PriorRegisteredAct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -726,7 +726,7 @@ class MfmiMt700711Uv01PriorRegisteredAct:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -760,7 +760,7 @@ class MfmiMt700711Uv01PriorRegisteredRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -784,7 +784,7 @@ class MfmiMt700711Uv01PriorRegisteredRole:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -820,7 +820,7 @@ class MfmiMt700711Uv01QueryAck:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -836,7 +836,7 @@ class MfmiMt700711Uv01QueryAck:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    query_id: None | Ii = field(
+    query_id: Ii | None = field(
         default=None,
         metadata={
             "name": "queryId",
@@ -844,7 +844,7 @@ class MfmiMt700711Uv01QueryAck:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -859,7 +859,7 @@ class MfmiMt700711Uv01QueryAck:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    result_total_quantity: None | Int = field(
+    result_total_quantity: Int | None = field(
         default=None,
         metadata={
             "name": "resultTotalQuantity",
@@ -867,7 +867,7 @@ class MfmiMt700711Uv01QueryAck:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    result_current_quantity: None | Int = field(
+    result_current_quantity: Int | None = field(
         default=None,
         metadata={
             "name": "resultCurrentQuantity",
@@ -875,7 +875,7 @@ class MfmiMt700711Uv01QueryAck:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    result_remaining_quantity: None | Int = field(
+    result_remaining_quantity: Int | None = field(
         default=None,
         metadata={
             "name": "resultRemainingQuantity",
@@ -883,7 +883,7 @@ class MfmiMt700711Uv01QueryAck:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -905,7 +905,7 @@ class MfmiMt700711Uv01Reason:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -921,7 +921,7 @@ class MfmiMt700711Uv01Reason:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    detected_issue_event: None | McaiMt900001Uv01DetectedIssueEvent = field(
+    detected_issue_event: McaiMt900001Uv01DetectedIssueEvent | None = field(
         metadata={
             "name": "detectedIssueEvent",
             "type": "Element",
@@ -929,7 +929,7 @@ class MfmiMt700711Uv01Reason:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -942,7 +942,7 @@ class MfmiMt700711Uv01Reason:
             "type": "Attribute",
         }
     )
-    context_conduction_ind: None | str = field(
+    context_conduction_ind: str | None = field(
         default=None,
         metadata={
             "name": "contextConductionInd",
@@ -965,7 +965,7 @@ class MfmiMt700711Uv01Definition:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -981,7 +981,7 @@ class MfmiMt700711Uv01Definition:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    act_definition: None | MfmiMt700711Uv01ActDefinition = field(
+    act_definition: MfmiMt700711Uv01ActDefinition | None = field(
         metadata={
             "name": "actDefinition",
             "type": "Element",
@@ -989,7 +989,7 @@ class MfmiMt700711Uv01Definition:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1041,7 +1041,7 @@ class MfmiMt700711Uv01RegistrationRequest:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1064,7 +1064,7 @@ class MfmiMt700711Uv01RegistrationRequest:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    author: list[None | MfmiMt700711Uv01Author1] = field(
+    author: list[MfmiMt700711Uv01Author1 | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -1072,7 +1072,7 @@ class MfmiMt700711Uv01RegistrationRequest:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1112,7 +1112,7 @@ class MfmiMt700711Uv01Subject3:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1128,7 +1128,7 @@ class MfmiMt700711Uv01Subject3:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    prior_registered_role: None | MfmiMt700711Uv01PriorRegisteredRole = field(
+    prior_registered_role: MfmiMt700711Uv01PriorRegisteredRole | None = field(
         metadata={
             "name": "priorRegisteredRole",
             "type": "Element",
@@ -1136,7 +1136,7 @@ class MfmiMt700711Uv01Subject3:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1164,7 +1164,7 @@ class MfmiMt700711Uv01Subject4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1180,7 +1180,7 @@ class MfmiMt700711Uv01Subject4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    prior_registered_act: None | MfmiMt700711Uv01PriorRegisteredAct = field(
+    prior_registered_act: MfmiMt700711Uv01PriorRegisteredAct | None = field(
         metadata={
             "name": "priorRegisteredAct",
             "type": "Element",
@@ -1188,7 +1188,7 @@ class MfmiMt700711Uv01Subject4:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1248,7 +1248,7 @@ class MfmiMt700711Uv01InFulfillmentOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1264,7 +1264,7 @@ class MfmiMt700711Uv01InFulfillmentOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    registration_request: None | MfmiMt700711Uv01RegistrationRequest = field(
+    registration_request: MfmiMt700711Uv01RegistrationRequest | None = field(
         metadata={
             "name": "registrationRequest",
             "type": "Element",
@@ -1272,7 +1272,7 @@ class MfmiMt700711Uv01InFulfillmentOf:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1300,7 +1300,7 @@ class MfmiMt700711Uv01PriorRegistration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1323,7 +1323,7 @@ class MfmiMt700711Uv01PriorRegistration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -1331,7 +1331,7 @@ class MfmiMt700711Uv01PriorRegistration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject1: None | MfmiMt700711Uv01Subject3 = field(
+    subject1: MfmiMt700711Uv01Subject3 | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1339,7 +1339,7 @@ class MfmiMt700711Uv01PriorRegistration:
             "nillable": True,
         },
     )
-    subject2: None | MfmiMt700711Uv01Subject4 = field(
+    subject2: MfmiMt700711Uv01Subject4 | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1347,7 +1347,7 @@ class MfmiMt700711Uv01PriorRegistration:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1387,7 +1387,7 @@ class MfmiMt700711Uv01ReplacementOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1403,7 +1403,7 @@ class MfmiMt700711Uv01ReplacementOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    prior_registration: None | MfmiMt700711Uv01PriorRegistration = field(
+    prior_registration: MfmiMt700711Uv01PriorRegistration | None = field(
         metadata={
             "name": "priorRegistration",
             "type": "Element",
@@ -1411,7 +1411,7 @@ class MfmiMt700711Uv01ReplacementOf:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

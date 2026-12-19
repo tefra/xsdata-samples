@@ -23,7 +23,7 @@ class FlightDetailsPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        flight_details_rsp: None | FlightDetailsRsp = field(
+        flight_details_rsp: FlightDetailsRsp | None = field(
             default=None,
             metadata={
                 "name": "FlightDetailsRsp",
@@ -31,7 +31,7 @@ class FlightDetailsPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | FlightDetailsPortTypeServiceOutput.Body.Fault = field(
+        fault: FlightDetailsPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class FlightDetailsPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class FlightDetailsPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | FlightDetailsPortTypeServiceOutput.Body.Fault.Detail
+                FlightDetailsPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class FlightDetailsPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

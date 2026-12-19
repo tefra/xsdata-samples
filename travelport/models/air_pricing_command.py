@@ -35,7 +35,7 @@ class AirPricingCommand:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    air_pricing_modifiers: None | AirPricingModifiers = field(
+    air_pricing_modifiers: AirPricingModifiers | None = field(
         default=None,
         metadata={
             "name": "AirPricingModifiers",
@@ -50,7 +50,7 @@ class AirPricingCommand:
             "max_occurs": 999,
         },
     )
-    command_key: None | str = field(
+    command_key: str | None = field(
         default=None,
         metadata={
             "name": "CommandKey",
@@ -58,7 +58,7 @@ class AirPricingCommand:
             "max_length": 10,
         },
     )
-    cabin_class: None | str = field(
+    cabin_class: str | None = field(
         default=None,
         metadata={
             "name": "CabinClass",

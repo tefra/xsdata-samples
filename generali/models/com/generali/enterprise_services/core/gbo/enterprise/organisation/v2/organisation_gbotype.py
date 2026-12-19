@@ -54,7 +54,7 @@ class OrganisationGbotype:
     class Meta:
         name = "OrganisationGBOType"
 
-    gunsnumber: None | str = field(
+    gunsnumber: str | None = field(
         default=None,
         metadata={
             "name": "GUNSNumber",
@@ -64,7 +64,7 @@ class OrganisationGbotype:
             "pattern": r"G([0-9]{9})",
         },
     )
-    full_name: None | str = field(
+    full_name: str | None = field(
         default=None,
         metadata={
             "name": "FullName",
@@ -72,7 +72,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    dunsnumber: None | str = field(
+    dunsnumber: str | None = field(
         default=None,
         metadata={
             "name": "DUNSNumber",
@@ -89,7 +89,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         }
     )
-    global_ultimate_guns: None | str = field(
+    global_ultimate_guns: str | None = field(
         default=None,
         metadata={
             "name": "GlobalUltimateGUNS",
@@ -99,7 +99,7 @@ class OrganisationGbotype:
             "pattern": r"G([0-9]{9})",
         },
     )
-    global_ultimate_name: None | str = field(
+    global_ultimate_name: str | None = field(
         default=None,
         metadata={
             "name": "GlobalUltimateName",
@@ -107,7 +107,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    national_ids: None | NationalIdsType = field(
+    national_ids: NationalIdsType | None = field(
         default=None,
         metadata={
             "name": "NationalIds",
@@ -115,7 +115,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    sic: None | str = field(
+    sic: str | None = field(
         default=None,
         metadata={
             "name": "SIC",
@@ -123,7 +123,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    is_out_of_business: None | bool = field(
+    is_out_of_business: bool | None = field(
         default=None,
         metadata={
             "name": "IsOutOfBusiness",
@@ -131,7 +131,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    company_levels: None | OrganisationGbotypeCompanyLevels = field(
+    company_levels: OrganisationGbotypeCompanyLevels | None = field(
         default=None,
         metadata={
             "name": "CompanyLevels",
@@ -146,7 +146,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         }
     )
-    creation_date: None | XmlDateTime = field(
+    creation_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "CreationDate",
@@ -154,7 +154,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    date_last_update: None | XmlDateTime = field(
+    date_last_update: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "DateLastUpdate",
@@ -162,7 +162,7 @@ class OrganisationGbotype:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    extended_record: None | ExtendedRecordType = field(
+    extended_record: ExtendedRecordType | None = field(
         default=None,
         metadata={
             "name": "ExtendedRecord",

@@ -38,7 +38,7 @@ class AirPricingPayment:
             "max_occurs": 999,
         },
     )
-    form_of_payment_ref: None | FormOfPaymentRef1 = field(
+    form_of_payment_ref: FormOfPaymentRef1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",

@@ -103,7 +103,7 @@ class EthernetRawDataStreamGrant:
         }
     )
     short_name_fragments: (
-        None | EthernetRawDataStreamGrant.ShortNameFragments
+        EthernetRawDataStreamGrant.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -112,7 +112,7 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EthernetRawDataStreamGrant.Annotations = field(
+    annotations: EthernetRawDataStreamGrant.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -160,7 +160,7 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -168,7 +168,7 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    design_ref: None | EthernetRawDataStreamGrant.DesignRef = field(
+    design_ref: EthernetRawDataStreamGrant.DesignRef | None = field(
         default=None,
         metadata={
             "name": "DESIGN-REF",
@@ -177,7 +177,7 @@ class EthernetRawDataStreamGrant:
         },
     )
     ethernet_raw_data_stream_mapping_ref: (
-        None | EthernetRawDataStreamGrant.EthernetRawDataStreamMappingRef
+        EthernetRawDataStreamGrant.EthernetRawDataStreamMappingRef | None
     ) = field(
         default=None,
         metadata={
@@ -186,14 +186,14 @@ class EthernetRawDataStreamGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -201,7 +201,7 @@ class EthernetRawDataStreamGrant:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

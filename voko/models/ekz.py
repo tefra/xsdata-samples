@@ -56,7 +56,7 @@ class Ekz:
     class Meta:
         name = "ekz"
 
-    mrk: None | str = field(
+    mrk: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -159,19 +159,19 @@ class Ref:
     class Meta:
         name = "ref"
 
-    tip: None | RefTip = field(
+    tip: RefTip | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    val: None | str = field(
+    val: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lst: None | str = field(
+    lst: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -239,13 +239,13 @@ class Trd:
     class Meta:
         name = "trd"
 
-    lng: None | str = field(
+    lng: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    fnt: None | str = field(
+    fnt: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -288,7 +288,7 @@ class Klr:
     class Meta:
         name = "klr"
 
-    tip: None | KlrTip = field(
+    tip: KlrTip | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -412,7 +412,7 @@ class Mll:
     class Meta:
         name = "mll"
 
-    tip: None | MllTip = field(
+    tip: MllTip | None = field(
         default=None,
         metadata={
             "type": "Attribute",

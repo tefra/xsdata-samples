@@ -36,8 +36,8 @@ class DataPrototypeInClientServerInterfaceInstanceRef:
         name = "DATA-PROTOTYPE-IN-CLIENT-SERVER-INTERFACE-INSTANCE-REF"
 
     root_data_prototype_in_cs_ref: (
-        None
-        | DataPrototypeInClientServerInterfaceInstanceRef.RootDataPrototypeInCsRef
+        DataPrototypeInClientServerInterfaceInstanceRef.RootDataPrototypeInCsRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -57,8 +57,8 @@ class DataPrototypeInClientServerInterfaceInstanceRef:
         },
     )
     target_data_prototype_in_cs_ref: (
-        None
-        | DataPrototypeInClientServerInterfaceInstanceRef.TargetDataPrototypeInCsRef
+        DataPrototypeInClientServerInterfaceInstanceRef.TargetDataPrototypeInCsRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -67,14 +67,14 @@ class DataPrototypeInClientServerInterfaceInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -210,7 +210,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswImplementation.ShortNameFragments = field(
+    short_name_fragments: BswImplementation.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -218,7 +218,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -226,7 +226,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -234,7 +234,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -242,7 +242,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -250,7 +250,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -258,7 +258,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BswImplementation.Annotations = field(
+    annotations: BswImplementation.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -266,7 +266,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -274,7 +274,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    build_action_manifests: None | BswImplementation.BuildActionManifests = (
+    build_action_manifests: BswImplementation.BuildActionManifests | None = (
         field(
             default=None,
             metadata={
@@ -284,7 +284,7 @@ class BswImplementation:
             },
         )
     )
-    code_descriptors: None | BswImplementation.CodeDescriptors = field(
+    code_descriptors: BswImplementation.CodeDescriptors | None = field(
         default=None,
         metadata={
             "name": "CODE-DESCRIPTORS",
@@ -292,7 +292,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    compilers: None | BswImplementation.Compilers = field(
+    compilers: BswImplementation.Compilers | None = field(
         default=None,
         metadata={
             "name": "COMPILERS",
@@ -300,7 +300,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    generated_artifacts: None | BswImplementation.GeneratedArtifacts = field(
+    generated_artifacts: BswImplementation.GeneratedArtifacts | None = field(
         default=None,
         metadata={
             "name": "GENERATED-ARTIFACTS",
@@ -308,7 +308,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_element_refs: None | BswImplementation.HwElementRefs = field(
+    hw_element_refs: BswImplementation.HwElementRefs | None = field(
         default=None,
         metadata={
             "name": "HW-ELEMENT-REFS",
@@ -316,7 +316,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    linkers: None | BswImplementation.Linkers = field(
+    linkers: BswImplementation.Linkers | None = field(
         default=None,
         metadata={
             "name": "LINKERS",
@@ -324,7 +324,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mc_support: None | McSupportData = field(
+    mc_support: McSupportData | None = field(
         default=None,
         metadata={
             "name": "MC-SUPPORT",
@@ -332,7 +332,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    programming_language: None | ProgramminglanguageEnum = field(
+    programming_language: ProgramminglanguageEnum | None = field(
         default=None,
         metadata={
             "name": "PROGRAMMING-LANGUAGE",
@@ -340,7 +340,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_artifacts: None | BswImplementation.RequiredArtifacts = field(
+    required_artifacts: BswImplementation.RequiredArtifacts | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-ARTIFACTS",
@@ -349,7 +349,7 @@ class BswImplementation:
         },
     )
     required_generator_tools: (
-        None | BswImplementation.RequiredGeneratorTools
+        BswImplementation.RequiredGeneratorTools | None
     ) = field(
         default=None,
         metadata={
@@ -358,7 +358,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_consumption: None | ResourceConsumption = field(
+    resource_consumption: ResourceConsumption | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-CONSUMPTION",
@@ -366,7 +366,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_version: None | RevisionLabelString = field(
+    sw_version: RevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "SW-VERSION",
@@ -374,7 +374,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    swc_bsw_mapping_ref: None | BswImplementation.SwcBswMappingRef = field(
+    swc_bsw_mapping_ref: BswImplementation.SwcBswMappingRef | None = field(
         default=None,
         metadata={
             "name": "SWC-BSW-MAPPING-REF",
@@ -382,7 +382,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    used_code_generator: None | String = field(
+    used_code_generator: String | None = field(
         default=None,
         metadata={
             "name": "USED-CODE-GENERATOR",
@@ -390,7 +390,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vendor_id: None | PositiveInteger = field(
+    vendor_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "VENDOR-ID",
@@ -398,7 +398,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ar_release_version: None | RevisionLabelString = field(
+    ar_release_version: RevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "AR-RELEASE-VERSION",
@@ -406,7 +406,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    behavior_ref: None | BswImplementation.BehaviorRef = field(
+    behavior_ref: BswImplementation.BehaviorRef | None = field(
         default=None,
         metadata={
             "name": "BEHAVIOR-REF",
@@ -414,7 +414,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    debug_infos: None | BswImplementation.DebugInfos = field(
+    debug_infos: BswImplementation.DebugInfos | None = field(
         default=None,
         metadata={
             "name": "DEBUG-INFOS",
@@ -423,7 +423,7 @@ class BswImplementation:
         },
     )
     preconfigured_configuration_refs: (
-        None | BswImplementation.PreconfiguredConfigurationRefs
+        BswImplementation.PreconfiguredConfigurationRefs | None
     ) = field(
         default=None,
         metadata={
@@ -433,7 +433,7 @@ class BswImplementation:
         },
     )
     recommended_configuration_refs: (
-        None | BswImplementation.RecommendedConfigurationRefs
+        BswImplementation.RecommendedConfigurationRefs | None
     ) = field(
         default=None,
         metadata={
@@ -442,7 +442,7 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vendor_api_infix: None | Identifier = field(
+    vendor_api_infix: Identifier | None = field(
         default=None,
         metadata={
             "name": "VENDOR-API-INFIX",
@@ -451,7 +451,7 @@ class BswImplementation:
         },
     )
     vendor_specific_module_def_refs: (
-        None | BswImplementation.VendorSpecificModuleDefRefs
+        BswImplementation.VendorSpecificModuleDefRefs | None
     ) = field(
         default=None,
         metadata={
@@ -460,14 +460,14 @@ class BswImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -475,7 +475,7 @@ class BswImplementation:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

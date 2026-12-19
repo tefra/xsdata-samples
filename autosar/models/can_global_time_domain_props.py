@@ -34,7 +34,7 @@ class CanGlobalTimeDomainProps:
     class Meta:
         name = "CAN-GLOBAL-TIME-DOMAIN-PROPS"
 
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -42,7 +42,7 @@ class CanGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fup_data_id_lists: None | CanGlobalTimeDomainProps.FupDataIdLists = field(
+    fup_data_id_lists: CanGlobalTimeDomainProps.FupDataIdLists | None = field(
         default=None,
         metadata={
             "name": "FUP-DATA-ID-LISTS",
@@ -50,7 +50,7 @@ class CanGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ofns_data_id_lists: None | CanGlobalTimeDomainProps.OfnsDataIdLists = (
+    ofns_data_id_lists: CanGlobalTimeDomainProps.OfnsDataIdLists | None = (
         field(
             default=None,
             metadata={
@@ -60,7 +60,7 @@ class CanGlobalTimeDomainProps:
             },
         )
     )
-    ofs_data_id_lists: None | CanGlobalTimeDomainProps.OfsDataIdLists = field(
+    ofs_data_id_lists: CanGlobalTimeDomainProps.OfsDataIdLists | None = field(
         default=None,
         metadata={
             "name": "OFS-DATA-ID-LISTS",
@@ -68,7 +68,7 @@ class CanGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sync_data_id_lists: None | CanGlobalTimeDomainProps.SyncDataIdLists = (
+    sync_data_id_lists: CanGlobalTimeDomainProps.SyncDataIdLists | None = (
         field(
             default=None,
             metadata={
@@ -78,14 +78,14 @@ class CanGlobalTimeDomainProps:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

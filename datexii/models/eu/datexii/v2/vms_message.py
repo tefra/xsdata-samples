@@ -73,7 +73,7 @@ class VmsMessage:
     :ivar vms_message_extension:
     """
 
-    associated_management_or_diversion_plan: None | str = field(
+    associated_management_or_diversion_plan: str | None = field(
         default=None,
         metadata={
             "name": "associatedManagementOrDiversionPlan",
@@ -82,7 +82,7 @@ class VmsMessage:
             "max_length": 1024,
         },
     )
-    message_set_by: None | MultilingualString = field(
+    message_set_by: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "messageSetBy",
@@ -90,7 +90,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    set_by_system: None | bool = field(
+    set_by_system: bool | None = field(
         default=None,
         metadata={
             "name": "setBySystem",
@@ -98,7 +98,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    reason_for_setting: None | MultilingualString = field(
+    reason_for_setting: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "reasonForSetting",
@@ -106,7 +106,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    coded_reason_for_setting: None | CodedReasonForSettingMessageEnum = field(
+    coded_reason_for_setting: CodedReasonForSettingMessageEnum | None = field(
         default=None,
         metadata={
             "name": "codedReasonForSetting",
@@ -122,7 +122,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    primary_setting: None | bool = field(
+    primary_setting: bool | None = field(
         default=None,
         metadata={
             "name": "primarySetting",
@@ -130,7 +130,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    mare_nostrum_compliant: None | bool = field(
+    mare_nostrum_compliant: bool | None = field(
         default=None,
         metadata={
             "name": "mareNostrumCompliant",
@@ -145,7 +145,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    requested_by: None | MultilingualString = field(
+    requested_by: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "requestedBy",
@@ -153,7 +153,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    situation_to_which_message_is_related: None | VersionedReference = field(
+    situation_to_which_message_is_related: VersionedReference | None = field(
         default=None,
         metadata={
             "name": "situationToWhichMessageIsRelated",
@@ -161,7 +161,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    situation_record_to_which_message_is_related: None | VersionedReference = (
+    situation_record_to_which_message_is_related: VersionedReference | None = (
         field(
             default=None,
             metadata={
@@ -171,7 +171,7 @@ class VmsMessage:
             },
         )
     )
-    distance_from_situation_record: None | float = field(
+    distance_from_situation_record: float | None = field(
         default=None,
         metadata={
             "name": "distanceFromSituationRecord",
@@ -179,7 +179,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    text_pictogram_sequencing_interval: None | float = field(
+    text_pictogram_sequencing_interval: float | None = field(
         default=None,
         metadata={
             "name": "textPictogramSequencingInterval",
@@ -205,7 +205,7 @@ class VmsMessage:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vms_message_extension: None | ExtensionType = field(
+    vms_message_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vmsMessageExtension",

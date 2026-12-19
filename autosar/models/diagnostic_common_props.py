@@ -33,7 +33,7 @@ class DiagnosticCommonProps:
         name = "DIAGNOSTIC-COMMON-PROPS"
 
     diagnostic_common_props_variants: (
-        None | DiagnosticCommonProps.DiagnosticCommonPropsVariants
+        DiagnosticCommonProps.DiagnosticCommonPropsVariants | None
     ) = field(
         default=None,
         metadata={
@@ -42,14 +42,14 @@ class DiagnosticCommonProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

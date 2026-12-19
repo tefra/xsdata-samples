@@ -27,28 +27,28 @@ class TypeRestrictionLengthOfStay:
     class Meta:
         name = "typeRestrictionLengthOfStay"
 
-    length: None | int = field(
+    length: int | None = field(
         default=None,
         metadata={
             "name": "Length",
             "type": "Attribute",
         },
     )
-    stay_unit: None | TypeStayUnit = field(
+    stay_unit: TypeStayUnit | None = field(
         default=None,
         metadata={
             "name": "StayUnit",
             "type": "Attribute",
         },
     )
-    stay_date: None | XmlDate = field(
+    stay_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StayDate",
             "type": "Attribute",
         },
     )
-    more_rules_present: None | bool = field(
+    more_rules_present: bool | None = field(
         default=None,
         metadata={
             "name": "MoreRulesPresent",

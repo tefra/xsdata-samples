@@ -18,7 +18,7 @@ class PingReq(BaseReq3):
     class Meta:
         namespace = "http://www.travelport.com/schema/system_v32_0"
 
-    payload: None | Payload = field(
+    payload: Payload | None = field(
         default=None,
         metadata={
             "name": "Payload",

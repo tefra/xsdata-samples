@@ -28,7 +28,7 @@ class ParkingTable:
     :ivar version:
     """
 
-    parking_table_name: None | MultilingualString = field(
+    parking_table_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "parkingTableName",
@@ -52,7 +52,7 @@ class ParkingTable:
             "min_occurs": 1,
         },
     )
-    parking_table_extension: None | ExtensionType = field(
+    parking_table_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingTableExtension",

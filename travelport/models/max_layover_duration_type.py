@@ -24,7 +24,7 @@ class MaxLayoverDurationType:
         connections.
     """
 
-    domestic: None | int = field(
+    domestic: int | None = field(
         default=None,
         metadata={
             "name": "Domestic",
@@ -33,7 +33,7 @@ class MaxLayoverDurationType:
             "max_inclusive": 9999,
         },
     )
-    gateway: None | int = field(
+    gateway: int | None = field(
         default=None,
         metadata={
             "name": "Gateway",
@@ -42,7 +42,7 @@ class MaxLayoverDurationType:
             "max_inclusive": 9999,
         },
     )
-    international: None | int = field(
+    international: int | None = field(
         default=None,
         metadata={
             "name": "International",

@@ -23,14 +23,14 @@ class ImageType1:
             "namespace": "urn:vpro:shared:2009",
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    image_uri: None | str = field(
+    image_uri: str | None = field(
         default=None,
         metadata={
             "name": "imageUri",
@@ -38,42 +38,42 @@ class ImageType1:
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    offset: None | XmlDuration = field(
+    offset: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    height: None | int = field(
+    height: int | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    width: None | int = field(
+    width: int | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    credits: None | str = field(
+    credits: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    source_name: None | str = field(
+    source_name: str | None = field(
         default=None,
         metadata={
             "name": "sourceName",
@@ -81,21 +81,21 @@ class ImageType1:
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    license: None | LicenseEnum = field(
+    license: LicenseEnum | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    date: None | str = field(
+    date: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:shared:2009",
         },
     )
-    type_value: None | ImageTypeEnum = field(
+    type_value: ImageTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",
@@ -113,48 +113,48 @@ class ImageType1:
             "type": "Attribute",
         },
     )
-    urn: None | str = field(
+    urn: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publish_start: None | XmlDateTime = field(
+    publish_start: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStart",
             "type": "Attribute",
         },
     )
-    publish_stop: None | XmlDateTime = field(
+    publish_stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStop",
             "type": "Attribute",
         },
     )
-    publish_date: None | XmlDateTime = field(
+    publish_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishDate",
             "type": "Attribute",
         },
     )
-    creation_date: None | XmlDateTime = field(
+    creation_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "creationDate",
             "type": "Attribute",
         },
     )
-    last_modified: None | XmlDateTime = field(
+    last_modified: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "lastModified",
             "type": "Attribute",
         },
     )
-    workflow: None | WorkflowEnumType = field(
+    workflow: WorkflowEnumType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

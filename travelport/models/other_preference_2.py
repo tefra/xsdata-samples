@@ -62,14 +62,14 @@ class OtherPreference2(TypeKeyTaggedElement2):
         name = "OtherPreference"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    purpose: None | TypePreferencePurpose2 = field(
+    purpose: TypePreferencePurpose2 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -92,14 +92,14 @@ class OtherPreference2(TypeKeyTaggedElement2):
             "type": "Attribute",
         },
     )
-    other_supplier_type: None | TypeOtherPreference2 = field(
+    other_supplier_type: TypeOtherPreference2 | None = field(
         default=None,
         metadata={
             "name": "OtherSupplierType",
             "type": "Attribute",
         },
     )
-    supplier_name: None | str = field(
+    supplier_name: str | None = field(
         default=None,
         metadata={
             "name": "SupplierName",
@@ -108,42 +108,42 @@ class OtherPreference2(TypeKeyTaggedElement2):
             "max_length": 128,
         },
     )
-    booking_start_date: None | XmlDate = field(
+    booking_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BookingStartDate",
             "type": "Attribute",
         },
     )
-    booking_end_date: None | XmlDate = field(
+    booking_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BookingEndDate",
             "type": "Attribute",
         },
     )
-    usage_start_date: None | XmlDate = field(
+    usage_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "UsageStartDate",
             "type": "Attribute",
         },
     )
-    usage_end_date: None | XmlDate = field(
+    usage_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "UsageEndDate",
             "type": "Attribute",
         },
     )
-    geo_political_area_type: None | TypeGeoPoliticalAreaType2 = field(
+    geo_political_area_type: TypeGeoPoliticalAreaType2 | None = field(
         default=None,
         metadata={
             "name": "GeoPoliticalAreaType",
             "type": "Attribute",
         },
     )
-    geo_political_area_code: None | str = field(
+    geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "GeoPoliticalAreaCode",
@@ -151,7 +151,7 @@ class OtherPreference2(TypeKeyTaggedElement2):
             "max_length": 6,
         },
     )
-    preference_payment_method: None | str = field(
+    preference_payment_method: str | None = field(
         default=None,
         metadata={
             "name": "PreferencePaymentMethod",
@@ -159,21 +159,21 @@ class OtherPreference2(TypeKeyTaggedElement2):
             "max_length": 6,
         },
     )
-    payment_details_ref: None | str = field(
+    payment_details_ref: str | None = field(
         default=None,
         metadata={
             "name": "PaymentDetailsRef",
             "type": "Attribute",
         },
     )
-    max_cost_amount: None | str = field(
+    max_cost_amount: str | None = field(
         default=None,
         metadata={
             "name": "MaxCostAmount",
             "type": "Attribute",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -181,7 +181,7 @@ class OtherPreference2(TypeKeyTaggedElement2):
             "length": 3,
         },
     )
-    general_preference: None | str = field(
+    general_preference: str | None = field(
         default=None,
         metadata={
             "name": "GeneralPreference",

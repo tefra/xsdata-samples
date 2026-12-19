@@ -34,7 +34,7 @@ class CoctMt710007UvLocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -50,7 +50,7 @@ class CoctMt710007UvLocatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -78,7 +78,7 @@ class CoctMt710007UvPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -101,7 +101,7 @@ class CoctMt710007UvPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -115,21 +115,21 @@ class CoctMt710007UvPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    addr: None | AdExplicit = field(
+    addr: AdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    directions_text: None | Ed = field(
+    directions_text: Ed | None = field(
         default=None,
         metadata={
             "name": "directionsText",
@@ -137,7 +137,7 @@ class CoctMt710007UvPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    position_text: None | Ed = field(
+    position_text: Ed | None = field(
         default=None,
         metadata={
             "name": "positionText",
@@ -145,7 +145,7 @@ class CoctMt710007UvPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    located_entity: None | CoctMt710007UvLocatedEntity = field(
+    located_entity: CoctMt710007UvLocatedEntity | None = field(
         default=None,
         metadata={
             "name": "locatedEntity",
@@ -154,7 +154,7 @@ class CoctMt710007UvPlace:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

@@ -848,7 +848,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ArPackage.ShortNameFragments = field(
+    short_name_fragments: ArPackage.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -856,7 +856,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -864,7 +864,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -872,7 +872,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -880,7 +880,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -888,7 +888,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -896,7 +896,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ArPackage.Annotations = field(
+    annotations: ArPackage.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -904,7 +904,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | ArPackage.BlueprintPolicys = field(
+    blueprint_policys: ArPackage.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -912,7 +912,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -920,7 +920,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reference_bases: None | ArPackage.ReferenceBases = field(
+    reference_bases: ArPackage.ReferenceBases | None = field(
         default=None,
         metadata={
             "name": "REFERENCE-BASES",
@@ -928,7 +928,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    elements: None | ArPackage.Elements = field(
+    elements: ArPackage.Elements | None = field(
         default=None,
         metadata={
             "name": "ELEMENTS",
@@ -936,7 +936,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ar_packages: None | ArPackage.ArPackages = field(
+    ar_packages: ArPackage.ArPackages | None = field(
         default=None,
         metadata={
             "name": "AR-PACKAGES",
@@ -944,7 +944,7 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -952,14 +952,14 @@ class ArPackage:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -967,7 +967,7 @@ class ArPackage:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

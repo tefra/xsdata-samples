@@ -30,7 +30,7 @@ class RestEnumeratorDef:
     class Meta:
         name = "REST-ENUMERATOR-DEF"
 
-    value: None | String = field(
+    value: String | None = field(
         default=None,
         metadata={
             "name": "VALUE",
@@ -38,14 +38,14 @@ class RestEnumeratorDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -96,7 +96,7 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | CouplingPortScheduler.ShortNameFragments = (
+    short_name_fragments: CouplingPortScheduler.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -106,7 +106,7 @@ class CouplingPortScheduler:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -114,7 +114,7 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -122,7 +122,7 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -130,7 +130,7 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -138,7 +138,7 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -146,7 +146,7 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CouplingPortScheduler.Annotations = field(
+    annotations: CouplingPortScheduler.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -154,7 +154,7 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_scheduler: None | EthernetCouplingPortSchedulerEnum = field(
+    port_scheduler: EthernetCouplingPortSchedulerEnum | None = field(
         default=None,
         metadata={
             "name": "PORT-SCHEDULER",
@@ -162,7 +162,7 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    predecessor_refs: None | CouplingPortScheduler.PredecessorRefs = field(
+    predecessor_refs: CouplingPortScheduler.PredecessorRefs | None = field(
         default=None,
         metadata={
             "name": "PREDECESSOR-REFS",
@@ -170,14 +170,14 @@ class CouplingPortScheduler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -185,7 +185,7 @@ class CouplingPortScheduler:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

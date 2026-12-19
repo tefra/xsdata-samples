@@ -32,7 +32,7 @@ class CoctMt040203Uv01NotificationParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -56,7 +56,7 @@ class CoctMt040203Uv01NotificationParty:
             "min_occurs": 1,
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -77,7 +77,7 @@ class CoctMt040203Uv01NotificationParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    contact_organization: None | CoctMt150003Uv03Organization = field(
+    contact_organization: CoctMt150003Uv03Organization | None = field(
         default=None,
         metadata={
             "name": "contactOrganization",
@@ -86,7 +86,7 @@ class CoctMt040203Uv01NotificationParty:
             "nillable": True,
         },
     )
-    contact_person: None | CoctMt030203Uv02Person = field(
+    contact_person: CoctMt030203Uv02Person | None = field(
         default=None,
         metadata={
             "name": "contactPerson",
@@ -95,7 +95,7 @@ class CoctMt040203Uv01NotificationParty:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

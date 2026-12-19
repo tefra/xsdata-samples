@@ -33,19 +33,19 @@ class Publication:
             "max_occurs": 10,
         },
     )
-    issn: None | Issn = field(
+    issn: Issn | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    isbn: None | Isbn = field(
+    isbn: Isbn | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi: None | Doi = field(
+    doi: Doi | None = field(
         default=None,
         metadata={
             "type": "Element",

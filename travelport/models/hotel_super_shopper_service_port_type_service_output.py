@@ -23,7 +23,7 @@ class HotelSuperShopperServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        hotel_super_shopper_rsp: None | HotelSuperShopperRsp = field(
+        hotel_super_shopper_rsp: HotelSuperShopperRsp | None = field(
             default=None,
             metadata={
                 "name": "HotelSuperShopperRsp",
@@ -32,7 +32,7 @@ class HotelSuperShopperServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | HotelSuperShopperServicePortTypeServiceOutput.Body.Fault
+            HotelSuperShopperServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class HotelSuperShopperServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class HotelSuperShopperServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | HotelSuperShopperServicePortTypeServiceOutput.Body.Fault.Detail
+                HotelSuperShopperServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class HotelSuperShopperServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

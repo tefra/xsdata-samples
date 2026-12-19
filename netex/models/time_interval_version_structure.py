@@ -18,7 +18,7 @@ class TimeIntervalVersionStructure(FareIntervalVersionStructure):
     class Meta:
         name = "TimeInterval_VersionStructure"
 
-    start_time: None | XmlTime = field(
+    start_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "StartTime",
@@ -26,7 +26,7 @@ class TimeIntervalVersionStructure(FareIntervalVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_time: None | XmlTime = field(
+    end_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EndTime",
@@ -34,7 +34,7 @@ class TimeIntervalVersionStructure(FareIntervalVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_offset: None | int = field(
+    day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DayOffset",
@@ -43,7 +43,7 @@ class TimeIntervalVersionStructure(FareIntervalVersionStructure):
             "empty_value": "0",
         },
     )
-    duration: None | XmlDuration = field(
+    duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "Duration",
@@ -51,7 +51,7 @@ class TimeIntervalVersionStructure(FareIntervalVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_duration: None | XmlDuration = field(
+    minimum_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumDuration",
@@ -59,14 +59,14 @@ class TimeIntervalVersionStructure(FareIntervalVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | TimeIntervalPricesRelStructure = field(
+    prices: TimeIntervalPricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_structure_factors: None | TimeStructureFactorsRelStructure = field(
+    time_structure_factors: TimeStructureFactorsRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeStructureFactors",

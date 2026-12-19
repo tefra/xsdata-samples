@@ -58,42 +58,42 @@ class ProfileRetrieveReq2(BaseReq5):
         name = "ProfileRetrieveReq"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    provisioning_code: None | ProfileRetrieveReq2.ProvisioningCode = field(
+    provisioning_code: ProfileRetrieveReq2.ProvisioningCode | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
             "type": "Element",
         },
     )
-    unique_profile_id: None | ProfileRetrieveReq2.UniqueProfileId = field(
+    unique_profile_id: ProfileRetrieveReq2.UniqueProfileId | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
             "type": "Element",
         },
     )
-    profile_data_filter: None | ProfileDataFilter2 = field(
+    profile_data_filter: ProfileDataFilter2 | None = field(
         default=None,
         metadata={
             "name": "ProfileDataFilter",
             "type": "Element",
         },
     )
-    return_parent: None | bool = field(
+    return_parent: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnParent",
             "type": "Attribute",
         },
     )
-    return_parent_summary: None | bool = field(
+    return_parent_summary: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnParentSummary",
@@ -114,7 +114,7 @@ class ProfileRetrieveReq2(BaseReq5):
             "type": "Attribute",
         },
     )
-    parent_id: None | int = field(
+    parent_id: int | None = field(
         default=None,
         metadata={
             "name": "ParentID",
@@ -174,7 +174,7 @@ class ProfileRetrieveReq2(BaseReq5):
                 "type": "Attribute",
             }
         )
-        agency_code: None | str = field(
+        agency_code: str | None = field(
             default=None,
             metadata={
                 "name": "AgencyCode",

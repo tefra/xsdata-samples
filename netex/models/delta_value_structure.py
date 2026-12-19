@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeltaValueStructure:
-    delta_ref: None | str = field(
+    delta_ref: str | None = field(
         default=None,
         metadata={
             "name": "DeltaRef",
@@ -17,7 +17,7 @@ class DeltaValueStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    modification: None | ModificationEnumeration = field(
+    modification: ModificationEnumeration | None = field(
         default=None,
         metadata={
             "name": "Modification",
@@ -26,7 +26,7 @@ class DeltaValueStructure:
             "empty_value": "revise",
         },
     )
-    value_name: None | str = field(
+    value_name: str | None = field(
         default=None,
         metadata={
             "name": "ValueName",
@@ -34,7 +34,7 @@ class DeltaValueStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    old_value: None | object = field(
+    old_value: object | None = field(
         default=None,
         metadata={
             "name": "OldValue",
@@ -42,7 +42,7 @@ class DeltaValueStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    new_value: None | object = field(
+    new_value: object | None = field(
         default=None,
         metadata={
             "name": "NewValue",
@@ -50,7 +50,7 @@ class DeltaValueStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

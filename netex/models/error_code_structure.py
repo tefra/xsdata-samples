@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ErrorCodeStructure:
-    error_text: None | str = field(
+    error_text: str | None = field(
         default=None,
         metadata={
             "name": "ErrorText",
@@ -15,7 +15,7 @@ class ErrorCodeStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    number: None | int = field(
+    number: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

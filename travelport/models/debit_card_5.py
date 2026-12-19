@@ -28,7 +28,7 @@ class DebitCard5(TypePaymentCard6):
         name = "DebitCard"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    issue_number: None | str = field(
+    issue_number: str | None = field(
         default=None,
         metadata={
             "name": "IssueNumber",
@@ -36,14 +36,14 @@ class DebitCard5(TypePaymentCard6):
             "max_length": 8,
         },
     )
-    profile_id: None | str = field(
+    profile_id: str | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

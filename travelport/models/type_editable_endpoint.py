@@ -24,7 +24,7 @@ class TypeEditableEndpoint(TypeEndpointRef):
     class Meta:
         name = "typeEditableEndpoint"
 
-    fixed_field_ref: None | TypeFieldRef2 = field(
+    fixed_field_ref: TypeFieldRef2 | None = field(
         default=None,
         metadata={
             "name": "FixedFieldRef",
@@ -32,7 +32,7 @@ class TypeEditableEndpoint(TypeEndpointRef):
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    custom_field_ref: None | TypeFieldRef2 = field(
+    custom_field_ref: TypeFieldRef2 | None = field(
         default=None,
         metadata={
             "name": "CustomFieldRef",

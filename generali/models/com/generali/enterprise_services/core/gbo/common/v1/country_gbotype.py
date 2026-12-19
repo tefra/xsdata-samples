@@ -25,7 +25,7 @@ class CountryGbotype:
             "pattern": r"[A-Z][A-Z]",
         }
     )
-    isocode3: None | str = field(
+    isocode3: str | None = field(
         default=None,
         metadata={
             "name": "ISOCode3",
@@ -34,14 +34,14 @@ class CountryGbotype:
             "pattern": r"[A-Z][A-Z][A-Z]",
         },
     )
-    name: None | TextType = field(
+    name: TextType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    subdivisions: None | SubdivisionsType = field(
+    subdivisions: SubdivisionsType | None = field(
         default=None,
         metadata={
             "type": "Element",

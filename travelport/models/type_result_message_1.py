@@ -30,7 +30,7 @@ class TypeResultMessage1:
             "type": "Attribute",
         }
     )
-    type_value: None | TypeResultMessageType1 = field(
+    type_value: TypeResultMessageType1 | None = field(
         default=None,
         metadata={
             "name": "Type",

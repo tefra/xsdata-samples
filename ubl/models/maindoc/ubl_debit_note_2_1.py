@@ -61,7 +61,7 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:DebitNote-2"
 
 @dataclass(frozen=True, kw_only=True)
 class DebitNoteType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -69,7 +69,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -77,7 +77,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -85,7 +85,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -93,7 +93,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -108,7 +108,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -116,7 +116,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -131,7 +131,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -147,7 +147,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_point_date: None | TaxPointDate = field(
+    tax_point_date: TaxPointDate | None = field(
         default=None,
         metadata={
             "name": "TaxPointDate",
@@ -155,7 +155,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_currency_code: None | DocumentCurrencyCode = field(
+    document_currency_code: DocumentCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "DocumentCurrencyCode",
@@ -163,7 +163,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_currency_code: None | TaxCurrencyCode = field(
+    tax_currency_code: TaxCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "TaxCurrencyCode",
@@ -171,7 +171,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pricing_currency_code: None | PricingCurrencyCode = field(
+    pricing_currency_code: PricingCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "PricingCurrencyCode",
@@ -179,7 +179,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_currency_code: None | PaymentCurrencyCode = field(
+    payment_currency_code: PaymentCurrencyCode | None = field(
         default=None,
         metadata={
             "name": "PaymentCurrencyCode",
@@ -188,7 +188,7 @@ class DebitNoteType:
         },
     )
     payment_alternative_currency_code: (
-        None | PaymentAlternativeCurrencyCode
+        PaymentAlternativeCurrencyCode | None
     ) = field(
         default=None,
         metadata={
@@ -197,7 +197,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost_code: None | AccountingCostCode = field(
+    accounting_cost_code: AccountingCostCode | None = field(
         default=None,
         metadata={
             "name": "AccountingCostCode",
@@ -205,7 +205,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost: None | AccountingCost = field(
+    accounting_cost: AccountingCost | None = field(
         default=None,
         metadata={
             "name": "AccountingCost",
@@ -213,7 +213,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_count_numeric: None | LineCountNumeric = field(
+    line_count_numeric: LineCountNumeric | None = field(
         default=None,
         metadata={
             "name": "LineCountNumeric",
@@ -237,7 +237,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    order_reference: None | OrderReference = field(
+    order_reference: OrderReference | None = field(
         default=None,
         metadata={
             "name": "OrderReference",
@@ -319,7 +319,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    payee_party: None | PayeeParty = field(
+    payee_party: PayeeParty | None = field(
         default=None,
         metadata={
             "name": "PayeeParty",
@@ -327,7 +327,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    buyer_customer_party: None | BuyerCustomerParty = field(
+    buyer_customer_party: BuyerCustomerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerCustomerParty",
@@ -335,7 +335,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -343,7 +343,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tax_representative_party: None | TaxRepresentativeParty = field(
+    tax_representative_party: TaxRepresentativeParty | None = field(
         default=None,
         metadata={
             "name": "TaxRepresentativeParty",
@@ -399,7 +399,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tax_exchange_rate: None | TaxExchangeRate = field(
+    tax_exchange_rate: TaxExchangeRate | None = field(
         default=None,
         metadata={
             "name": "TaxExchangeRate",
@@ -407,7 +407,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pricing_exchange_rate: None | PricingExchangeRate = field(
+    pricing_exchange_rate: PricingExchangeRate | None = field(
         default=None,
         metadata={
             "name": "PricingExchangeRate",
@@ -415,7 +415,7 @@ class DebitNoteType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payment_exchange_rate: None | PaymentExchangeRate = field(
+    payment_exchange_rate: PaymentExchangeRate | None = field(
         default=None,
         metadata={
             "name": "PaymentExchangeRate",
@@ -424,7 +424,7 @@ class DebitNoteType:
         },
     )
     payment_alternative_exchange_rate: (
-        None | PaymentAlternativeExchangeRate
+        PaymentAlternativeExchangeRate | None
     ) = field(
         default=None,
         metadata={

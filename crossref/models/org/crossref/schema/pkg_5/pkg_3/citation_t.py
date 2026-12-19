@@ -51,56 +51,56 @@ class CitationT:
     class Meta:
         name = "citation_t"
 
-    issn: None | Issn = field(
+    issn: Issn | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    journal_title: None | JournalTitle = field(
+    journal_title: JournalTitle | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    author: None | Author = field(
+    author: Author | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    volume: None | Volume = field(
+    volume: Volume | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    issue: None | Issue = field(
+    issue: Issue | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    first_page: None | FirstPage = field(
+    first_page: FirstPage | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    elocation_id: None | ElocationId = field(
+    elocation_id: ElocationId | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    c_year: None | CYear = field(
+    c_year: CYear | None = field(
         default=None,
         metadata={
             "name": "cYear",
@@ -108,70 +108,70 @@ class CitationT:
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    doi: None | Doi = field(
+    doi: Doi | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    isbn: None | Isbn = field(
+    isbn: Isbn | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    series_title: None | SeriesTitle = field(
+    series_title: SeriesTitle | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    volume_title: None | VolumeTitle = field(
+    volume_title: VolumeTitle | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    edition_number: None | EditionNumber = field(
+    edition_number: EditionNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    component_number: None | ComponentNumber = field(
+    component_number: ComponentNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    article_title: None | ArticleTitle = field(
+    article_title: ArticleTitle | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    std_designator: None | StdDesignator = field(
+    std_designator: StdDesignator | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    standards_body: None | StandardsBody = field(
+    standards_body: StandardsBody | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    unstructured_citation: None | UnstructuredCitation = field(
+    unstructured_citation: UnstructuredCitation | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -23,7 +23,7 @@ class HotelDetailsServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        hotel_details_rsp: None | HotelDetailsRsp = field(
+        hotel_details_rsp: HotelDetailsRsp | None = field(
             default=None,
             metadata={
                 "name": "HotelDetailsRsp",
@@ -31,7 +31,7 @@ class HotelDetailsServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/hotel_v52_0",
             },
         )
-        fault: None | HotelDetailsServicePortTypeServiceOutput.Body.Fault = (
+        fault: HotelDetailsServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class HotelDetailsServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class HotelDetailsServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | HotelDetailsServicePortTypeServiceOutput.Body.Fault.Detail
+                HotelDetailsServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class HotelDetailsServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

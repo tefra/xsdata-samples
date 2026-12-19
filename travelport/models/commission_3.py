@@ -24,21 +24,21 @@ class Commission3:
         name = "Commission"
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    miscellaneous_amount: None | str = field(
+    miscellaneous_amount: str | None = field(
         default=None,
         metadata={
             "name": "MiscellaneousAmount",
             "type": "Attribute",
         },
     )
-    miscellaneous_description: None | str = field(
+    miscellaneous_description: str | None = field(
         default=None,
         metadata={
             "name": "MiscellaneousDescription",

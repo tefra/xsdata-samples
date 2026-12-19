@@ -47,7 +47,7 @@ class Payment5:
         name = "Payment"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -66,7 +66,7 @@ class Payment5:
             "type": "Attribute",
         }
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
@@ -79,7 +79,7 @@ class Payment5:
             "type": "Attribute",
         }
     )
-    amount_type: None | str = field(
+    amount_type: str | None = field(
         default=None,
         metadata={
             "name": "AmountType",
@@ -88,28 +88,28 @@ class Payment5:
             "max_length": 32,
         },
     )
-    approximate_amount: None | str = field(
+    approximate_amount: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateAmount",
             "type": "Attribute",
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus6 = field(
+    el_stat: TypeElementStatus6 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

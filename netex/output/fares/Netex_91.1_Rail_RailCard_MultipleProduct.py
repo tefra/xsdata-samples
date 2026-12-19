@@ -935,17 +935,17 @@ obj = PublicationDelivery(
                                         DiscountingRule(
                                             id='myfares:normal_discount',
                                             version='1.0',
-                                            discount_as_percentage=Decimal('5')
+                                            discount_as_percentage=Decimal(5)
                                         ),
                                         DiscountingRule(
                                             id='myfares:student_discount',
                                             version='1.0',
-                                            discount_as_percentage=Decimal('20')
+                                            discount_as_percentage=Decimal(20)
                                         ),
                                         DiscountingRule(
                                             id='myfares:senior_discount',
                                             version='1.0',
-                                            discount_as_percentage=Decimal('20')
+                                            discount_as_percentage=Decimal(20)
                                         ),
                                     ]
                                 )
@@ -1093,7 +1093,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='adult Railcard 1 year'
                                                                 ),
-                                                                amount=Decimal('80'),
+                                                                amount=Decimal(80),
                                                                 time_interval_ref=TimeIntervalRef(
                                                                     value='',
                                                                     version='1.0',
@@ -1106,7 +1106,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='adult Railcard 2 years'
                                                                 ),
-                                                                amount=Decimal('140'),
+                                                                amount=Decimal(140),
                                                                 time_interval_ref=TimeIntervalRef(
                                                                     value='',
                                                                     version='1.0',
@@ -1148,7 +1148,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='child Railcard 1 year'
                                                                 ),
-                                                                amount=Decimal('40'),
+                                                                amount=Decimal(40),
                                                                 time_interval_ref=TimeIntervalRef(
                                                                     value='',
                                                                     version='1.0',
@@ -1161,7 +1161,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='child Railcard 2 years'
                                                                 ),
-                                                                amount=Decimal('70'),
+                                                                amount=Decimal(70),
                                                                 time_interval_ref=TimeIntervalRef(
                                                                     value='',
                                                                     version='1.0',
@@ -1203,7 +1203,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='student Railcard 1 year'
                                                                 ),
-                                                                amount=Decimal('50'),
+                                                                amount=Decimal(50),
                                                                 time_interval_ref=TimeIntervalRef(
                                                                     value='',
                                                                     version='1.0',
@@ -1258,7 +1258,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Senior Railcard 1 year'
                                                                 ),
-                                                                amount=Decimal('60'),
+                                                                amount=Decimal(60),
                                                                 time_interval_ref=TimeIntervalRef(
                                                                     value='',
                                                                     version='1.0',
@@ -1271,7 +1271,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Senior Railcard 2 years'
                                                                 ),
-                                                                amount=Decimal('120'),
+                                                                amount=Decimal(120),
                                                                 time_interval_ref=TimeIntervalRef(
                                                                     value='',
                                                                     version='1.0',

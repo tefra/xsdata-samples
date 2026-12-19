@@ -22,47 +22,47 @@ class StringDate:
         name = "string-date"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    calendar: None | str = field(
+    calendar: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    iso_8601_date: None | str = field(
+    iso_8601_date: str | None = field(
         default=None,
         metadata={
             "name": "iso-8601-date",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

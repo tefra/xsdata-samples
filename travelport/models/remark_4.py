@@ -16,7 +16,7 @@ class Remark4:
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
     value: str = field()
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

@@ -25,14 +25,14 @@ class TypeApplicableSegment:
             "type": "Attribute",
         }
     )
-    air_itinerary_details_ref: None | str = field(
+    air_itinerary_details_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirItineraryDetailsRef",
             "type": "Attribute",
         },
     )
-    booking_counts: None | str = field(
+    booking_counts: str | None = field(
         default=None,
         metadata={
             "name": "BookingCounts",

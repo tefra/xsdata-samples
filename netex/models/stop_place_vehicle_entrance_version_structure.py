@@ -36,7 +36,7 @@ class StopPlaceVehicleEntranceVersionStructure(
     class Meta:
         name = "StopPlaceVehicleEntrance_VersionStructure"
 
-    transport_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -45,8 +45,7 @@ class StopPlaceVehicleEntranceVersionStructure(
         },
     )
     choice: (
-        None
-        | AirSubmode
+        AirSubmode
         | BusSubmode
         | CoachSubmode
         | FunicularSubmode
@@ -56,6 +55,7 @@ class StopPlaceVehicleEntranceVersionStructure(
         | RailSubmode
         | WaterSubmode
         | SnowAndIceSubmode
+        | None
     ) = field(
         default=None,
         metadata={
@@ -115,13 +115,13 @@ class StopPlaceVehicleEntranceVersionStructure(
         },
     )
     mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref: (
-        None
-        | PersonalModeOfOperationRef
+        PersonalModeOfOperationRef
         | VehiclePoolingRef
         | VehicleSharingRef
         | VehicleRentalRef
         | FlexibleModeOfOperationRef
         | ScheduledModeOfOperationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -169,7 +169,7 @@ class StopPlaceVehicleEntranceVersionStructure(
             "tokens": True,
         },
     )
-    tariff_zones: None | TariffZoneRefsRelStructure = field(
+    tariff_zones: TariffZoneRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "tariffZones",

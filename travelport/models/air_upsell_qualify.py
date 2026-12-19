@@ -44,28 +44,28 @@ class AirUpsellQualify:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    departure_time: None | TypeTimeSpec1 = field(
+    departure_time: TypeTimeSpec1 | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
             "type": "Element",
         },
     )
-    flight_spec: None | FlightSpec = field(
+    flight_spec: FlightSpec | None = field(
         default=None,
         metadata={
             "name": "FlightSpec",
             "type": "Element",
         },
     )
-    operating_flight_spec: None | OperatingFlightSpec = field(
+    operating_flight_spec: OperatingFlightSpec | None = field(
         default=None,
         metadata={
             "name": "OperatingFlightSpec",
             "type": "Element",
         },
     )
-    account_code: None | AccountCode1 = field(
+    account_code: AccountCode1 | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
@@ -94,7 +94,7 @@ class AirUpsellQualify:
             "pattern": r"[^:Z].*",
         }
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -103,7 +103,7 @@ class AirUpsellQualify:
             "max_length": 5,
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -112,7 +112,7 @@ class AirUpsellQualify:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -121,7 +121,7 @@ class AirUpsellQualify:
             "white_space": "collapse",
         },
     )
-    class_of_service: None | str = field(
+    class_of_service: str | None = field(
         default=None,
         metadata={
             "name": "ClassOfService",
@@ -130,7 +130,7 @@ class AirUpsellQualify:
             "max_length": 2,
         },
     )
-    operating_carrier: None | str = field(
+    operating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "OperatingCarrier",
@@ -138,21 +138,21 @@ class AirUpsellQualify:
             "length": 2,
         },
     )
-    offer_ref: None | str = field(
+    offer_ref: str | None = field(
         default=None,
         metadata={
             "name": "OfferRef",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    fare_basis: None | str = field(
+    fare_basis: str | None = field(
         default=None,
         metadata={
             "name": "FareBasis",
@@ -160,14 +160,14 @@ class AirUpsellQualify:
             "max_length": 20,
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

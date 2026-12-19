@@ -17,7 +17,7 @@ class FacilityRequirementVersionStructure(VehicleRequirementVersionStructure):
     class Meta:
         name = "FacilityRequirement_VersionStructure"
 
-    facility_sets: None | ServiceFacilitySetsRelStructure = field(
+    facility_sets: ServiceFacilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "name": "facilitySets",

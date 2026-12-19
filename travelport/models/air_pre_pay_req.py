@@ -25,14 +25,14 @@ class AirPrePayReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    list_search: None | AirPrePayReq.ListSearch = field(
+    list_search: AirPrePayReq.ListSearch | None = field(
         default=None,
         metadata={
             "name": "ListSearch",
             "type": "Element",
         },
     )
-    pre_pay_retrieve: None | AirPrePayReq.PrePayRetrieve = field(
+    pre_pay_retrieve: AirPrePayReq.PrePayRetrieve | None = field(
         default=None,
         metadata={
             "name": "PrePayRetrieve",
@@ -56,7 +56,7 @@ class AirPrePayReq(BaseReq1):
             Max Number of Flight Passes being requested for.
         """
 
-        person_name_search: None | PersonNameSearch = field(
+        person_name_search: PersonNameSearch | None = field(
             default=None,
             metadata={
                 "name": "PersonNameSearch",
@@ -107,7 +107,7 @@ class AirPrePayReq(BaseReq1):
                 "max_length": 36,
             }
         )
-        type_value: None | str = field(
+        type_value: str | None = field(
             default=None,
             metadata={
                 "name": "Type",

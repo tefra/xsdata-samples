@@ -40,7 +40,7 @@ class ReferenceDataRetrieveReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    reference_data_search_modifiers: None | ReferenceDataSearchModifiers = (
+    reference_data_search_modifiers: ReferenceDataSearchModifiers | None = (
         field(
             default=None,
             metadata={
@@ -49,7 +49,7 @@ class ReferenceDataRetrieveReq(BaseReq1):
             },
         )
     )
-    request_reference_data_item: None | RequestReferenceDataItem = field(
+    request_reference_data_item: RequestReferenceDataItem | None = field(
         default=None,
         metadata={
             "name": "RequestReferenceDataItem",

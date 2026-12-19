@@ -99,91 +99,91 @@ class FormOfPayment3:
         name = "FormOfPayment"
         namespace = "http://www.travelport.com/schema/common_v32_0"
 
-    credit_card: None | CreditCard3 = field(
+    credit_card: CreditCard3 | None = field(
         default=None,
         metadata={
             "name": "CreditCard",
             "type": "Element",
         },
     )
-    debit_card: None | DebitCard2 = field(
+    debit_card: DebitCard2 | None = field(
         default=None,
         metadata={
             "name": "DebitCard",
             "type": "Element",
         },
     )
-    enett_van: None | EnettVan2 = field(
+    enett_van: EnettVan2 | None = field(
         default=None,
         metadata={
             "name": "EnettVan",
             "type": "Element",
         },
     )
-    certificate: None | Certificate3 = field(
+    certificate: Certificate3 | None = field(
         default=None,
         metadata={
             "name": "Certificate",
             "type": "Element",
         },
     )
-    ticket_number: None | TicketNumber3 = field(
+    ticket_number: TicketNumber3 | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
             "type": "Element",
         },
     )
-    check: None | Check3 = field(
+    check: Check3 | None = field(
         default=None,
         metadata={
             "name": "Check",
             "type": "Element",
         },
     )
-    requisition: None | Requisition3 = field(
+    requisition: Requisition3 | None = field(
         default=None,
         metadata={
             "name": "Requisition",
             "type": "Element",
         },
     )
-    misc_form_of_payment: None | MiscFormOfPayment3 = field(
+    misc_form_of_payment: MiscFormOfPayment3 | None = field(
         default=None,
         metadata={
             "name": "MiscFormOfPayment",
             "type": "Element",
         },
     )
-    agency_payment: None | AgencyPayment3 = field(
+    agency_payment: AgencyPayment3 | None = field(
         default=None,
         metadata={
             "name": "AgencyPayment",
             "type": "Element",
         },
     )
-    united_nations: None | UnitedNations3 = field(
+    united_nations: UnitedNations3 | None = field(
         default=None,
         metadata={
             "name": "UnitedNations",
             "type": "Element",
         },
     )
-    direct_payment: None | DirectPayment3 = field(
+    direct_payment: DirectPayment3 | None = field(
         default=None,
         metadata={
             "name": "DirectPayment",
             "type": "Element",
         },
     )
-    agent_voucher: None | AgentVoucher3 = field(
+    agent_voucher: AgentVoucher3 | None = field(
         default=None,
         metadata={
             "name": "AgentVoucher",
             "type": "Element",
         },
     )
-    payment_advice: None | PaymentAdvice3 = field(
+    payment_advice: PaymentAdvice3 | None = field(
         default=None,
         metadata={
             "name": "PaymentAdvice",
@@ -208,7 +208,7 @@ class FormOfPayment3:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -222,28 +222,28 @@ class FormOfPayment3:
             "max_length": 25,
         }
     )
-    fulfillment_type: None | str = field(
+    fulfillment_type: str | None = field(
         default=None,
         metadata={
             "name": "FulfillmentType",
             "type": "Attribute",
         },
     )
-    fulfillment_location: None | str = field(
+    fulfillment_location: str | None = field(
         default=None,
         metadata={
             "name": "FulfillmentLocation",
             "type": "Attribute",
         },
     )
-    fulfillment_idtype: None | TypeFulfillmentIdtype2 = field(
+    fulfillment_idtype: TypeFulfillmentIdtype2 | None = field(
         default=None,
         metadata={
             "name": "FulfillmentIDType",
             "type": "Attribute",
         },
     )
-    fulfillment_idnumber: None | str = field(
+    fulfillment_idnumber: str | None = field(
         default=None,
         metadata={
             "name": "FulfillmentIDNumber",
@@ -257,21 +257,21 @@ class FormOfPayment3:
             "type": "Attribute",
         },
     )
-    agent_text: None | str = field(
+    agent_text: str | None = field(
         default=None,
         metadata={
             "name": "AgentText",
             "type": "Attribute",
         },
     )
-    reuse_fop: None | str = field(
+    reuse_fop: str | None = field(
         default=None,
         metadata={
             "name": "ReuseFOP",
             "type": "Attribute",
         },
     )
-    external_reference: None | str = field(
+    external_reference: str | None = field(
         default=None,
         metadata={
             "name": "ExternalReference",
@@ -286,28 +286,28 @@ class FormOfPayment3:
             "type": "Attribute",
         },
     )
-    profile_id: None | str = field(
+    profile_id: str | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Attribute",
         },
     )
-    profile_key: None | str = field(
+    profile_key: str | None = field(
         default=None,
         metadata={
             "name": "ProfileKey",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus3 = field(
+    el_stat: TypeElementStatus3 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

@@ -15,7 +15,7 @@ class SecurityListingVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "SecurityListing_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -23,7 +23,7 @@ class SecurityListingVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    security_list_ref: None | WhitelistRef | BlacklistRef = field(
+    security_list_ref: WhitelistRef | BlacklistRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -41,7 +41,7 @@ class SecurityListingVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

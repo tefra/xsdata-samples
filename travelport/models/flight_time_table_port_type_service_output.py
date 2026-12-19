@@ -23,7 +23,7 @@ class FlightTimeTablePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        flight_time_table_rsp: None | FlightTimeTableRsp = field(
+        flight_time_table_rsp: FlightTimeTableRsp | None = field(
             default=None,
             metadata={
                 "name": "FlightTimeTableRsp",
@@ -31,7 +31,7 @@ class FlightTimeTablePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | FlightTimeTablePortTypeServiceOutput.Body.Fault = field(
+        fault: FlightTimeTablePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class FlightTimeTablePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class FlightTimeTablePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | FlightTimeTablePortTypeServiceOutput.Body.Fault.Detail
+                FlightTimeTablePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class FlightTimeTablePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

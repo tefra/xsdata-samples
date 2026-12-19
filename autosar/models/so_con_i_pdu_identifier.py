@@ -65,7 +65,7 @@ class SoConIPduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SoConIPduIdentifier.ShortNameFragments = (
+    short_name_fragments: SoConIPduIdentifier.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -75,7 +75,7 @@ class SoConIPduIdentifier:
             },
         )
     )
-    header_id: None | PositiveInteger = field(
+    header_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "HEADER-ID",
@@ -83,7 +83,7 @@ class SoConIPduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_pdu_timeout: None | TimeValue = field(
+    pdu_collection_pdu_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-PDU-TIMEOUT",
@@ -91,7 +91,7 @@ class SoConIPduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_semantics: None | PduCollectionSemanticsEnum = field(
+    pdu_collection_semantics: PduCollectionSemanticsEnum | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-SEMANTICS",
@@ -99,7 +99,7 @@ class SoConIPduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_trigger: None | PduCollectionTriggerEnum = field(
+    pdu_collection_trigger: PduCollectionTriggerEnum | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-TRIGGER",
@@ -107,7 +107,7 @@ class SoConIPduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_triggering_ref: None | SoConIPduIdentifier.PduTriggeringRef = field(
+    pdu_triggering_ref: SoConIPduIdentifier.PduTriggeringRef | None = field(
         default=None,
         metadata={
             "name": "PDU-TRIGGERING-REF",
@@ -115,14 +115,14 @@ class SoConIPduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

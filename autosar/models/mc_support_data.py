@@ -60,7 +60,7 @@ class McSupportData:
     class Meta:
         name = "MC-SUPPORT-DATA"
 
-    emulation_supports: None | McSupportData.EmulationSupports = field(
+    emulation_supports: McSupportData.EmulationSupports | None = field(
         default=None,
         metadata={
             "name": "EMULATION-SUPPORTS",
@@ -68,7 +68,7 @@ class McSupportData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mc_parameter_instances: None | McSupportData.McParameterInstances = field(
+    mc_parameter_instances: McSupportData.McParameterInstances | None = field(
         default=None,
         metadata={
             "name": "MC-PARAMETER-INSTANCES",
@@ -76,7 +76,7 @@ class McSupportData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mc_variable_instances: None | McSupportData.McVariableInstances = field(
+    mc_variable_instances: McSupportData.McVariableInstances | None = field(
         default=None,
         metadata={
             "name": "MC-VARIABLE-INSTANCES",
@@ -85,7 +85,7 @@ class McSupportData:
         },
     )
     measurable_system_constant_values_refs: (
-        None | McSupportData.MeasurableSystemConstantValuesRefs
+        McSupportData.MeasurableSystemConstantValuesRefs | None
     ) = field(
         default=None,
         metadata={
@@ -94,7 +94,7 @@ class McSupportData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_support_data: None | RptSupportData = field(
+    rpt_support_data: RptSupportData | None = field(
         default=None,
         metadata={
             "name": "RPT-SUPPORT-DATA",
@@ -102,14 +102,14 @@ class McSupportData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

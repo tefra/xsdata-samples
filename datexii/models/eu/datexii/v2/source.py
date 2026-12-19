@@ -31,7 +31,7 @@ class Source:
     :ivar source_extension:
     """
 
-    source_country: None | CountryEnum = field(
+    source_country: CountryEnum | None = field(
         default=None,
         metadata={
             "name": "sourceCountry",
@@ -39,7 +39,7 @@ class Source:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    source_identification: None | str = field(
+    source_identification: str | None = field(
         default=None,
         metadata={
             "name": "sourceIdentification",
@@ -48,7 +48,7 @@ class Source:
             "max_length": 1024,
         },
     )
-    source_name: None | MultilingualString = field(
+    source_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "sourceName",
@@ -56,7 +56,7 @@ class Source:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    source_type: None | SourceTypeEnum = field(
+    source_type: SourceTypeEnum | None = field(
         default=None,
         metadata={
             "name": "sourceType",
@@ -64,14 +64,14 @@ class Source:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    reliable: None | bool = field(
+    reliable: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    source_extension: None | ExtensionType = field(
+    source_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "sourceExtension",

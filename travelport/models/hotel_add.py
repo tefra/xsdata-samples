@@ -58,7 +58,7 @@ class HotelAdd:
             "max_occurs": 999,
         },
     )
-    guarantee: None | Guarantee1 = field(
+    guarantee: Guarantee1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -66,7 +66,7 @@ class HotelAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    guest_information: None | GuestInformation = field(
+    guest_information: GuestInformation | None = field(
         default=None,
         metadata={
             "name": "GuestInformation",
@@ -83,7 +83,7 @@ class HotelAdd:
             "max_occurs": 999,
         },
     )
-    booking_source: None | BookingSource1 = field(
+    booking_source: BookingSource1 | None = field(
         default=None,
         metadata={
             "name": "BookingSource",
@@ -91,7 +91,7 @@ class HotelAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    hotel_special_request: None | HotelSpecialRequest = field(
+    hotel_special_request: HotelSpecialRequest | None = field(
         default=None,
         metadata={
             "name": "HotelSpecialRequest",
@@ -99,7 +99,7 @@ class HotelAdd:
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    corporate_discount_id: None | CorporateDiscountId1 = field(
+    corporate_discount_id: CorporateDiscountId1 | None = field(
         default=None,
         metadata={
             "name": "CorporateDiscountID",
@@ -107,7 +107,7 @@ class HotelAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    reservation_name: None | ReservationName1 = field(
+    reservation_name: ReservationName1 | None = field(
         default=None,
         metadata={
             "name": "ReservationName",
@@ -115,7 +115,7 @@ class HotelAdd:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    third_party_information: None | ThirdPartyInformation1 = field(
+    third_party_information: ThirdPartyInformation1 | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyInformation",
@@ -141,7 +141,7 @@ class HotelAdd:
             "max_occurs": 999,
         },
     )
-    booking_confirmation: None | BookingConfirmation = field(
+    booking_confirmation: BookingConfirmation | None = field(
         default=None,
         metadata={
             "name": "BookingConfirmation",
@@ -157,7 +157,7 @@ class HotelAdd:
             "max_length": 8,
         }
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

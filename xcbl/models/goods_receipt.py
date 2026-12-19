@@ -166,35 +166,35 @@ class DestinationRef:
 
 @dataclass(kw_only=True)
 class GoodsCondition:
-    element_identifier_coded: None | ElementIdentifierCoded = field(
+    element_identifier_coded: ElementIdentifierCoded | None = field(
         default=None,
         metadata={
             "name": "ElementIdentifierCoded",
             "type": "Element",
         },
     )
-    element_identifier_coded_other: None | ElementIdentifierCodedOther = field(
+    element_identifier_coded_other: ElementIdentifierCodedOther | None = field(
         default=None,
         metadata={
             "name": "ElementIdentifierCodedOther",
             "type": "Element",
         },
     )
-    identifying_reference: None | IdentifyingReference = field(
+    identifying_reference: IdentifyingReference | None = field(
         default=None,
         metadata={
             "name": "IdentifyingReference",
             "type": "Element",
         },
     )
-    delivery_stage_qualifier_coded: None | DeliveryStageQualifierCoded = field(
+    delivery_stage_qualifier_coded: DeliveryStageQualifierCoded | None = field(
         default=None,
         metadata={
             "name": "DeliveryStageQualifierCoded",
             "type": "Element",
         },
     )
-    delivery_stage_qualifier_other: None | DeliveryStageQualifierOther = field(
+    delivery_stage_qualifier_other: DeliveryStageQualifierOther | None = field(
         default=None,
         metadata={
             "name": "DeliveryStageQualifierOther",
@@ -207,7 +207,7 @@ class GoodsCondition:
             "type": "Element",
         }
     )
-    goods_condition_coded_other: None | GoodsConditionCodedOther = field(
+    goods_condition_coded_other: GoodsConditionCodedOther | None = field(
         default=None,
         metadata={
             "name": "GoodsConditionCodedOther",
@@ -228,21 +228,21 @@ class GoodsReceiptLanguage:
 
 @dataclass(kw_only=True)
 class GoodsReceiptOrderReference:
-    schedule_order_reference: None | ScheduleOrderReference = field(
+    schedule_order_reference: ScheduleOrderReference | None = field(
         default=None,
         metadata={
             "name": "ScheduleOrderReference",
             "type": "Element",
         },
     )
-    release_number: None | ReleaseNumber = field(
+    release_number: ReleaseNumber | None = field(
         default=None,
         metadata={
             "name": "ReleaseNumber",
             "type": "Element",
         },
     )
-    change_order_sequence_number: None | ChangeOrderSequenceNumber = field(
+    change_order_sequence_number: ChangeOrderSequenceNumber | None = field(
         default=None,
         metadata={
             "name": "ChangeOrderSequenceNumber",
@@ -349,7 +349,7 @@ class GoodsReceiptItemOrderReference:
             "type": "Element",
         }
     )
-    purchase_order_line_item_number: None | PurchaseOrderLineItemNumber = (
+    purchase_order_line_item_number: PurchaseOrderLineItemNumber | None = (
         field(
             default=None,
             metadata={
@@ -374,14 +374,14 @@ class LineItemGoodsCondition:
             "type": "Element",
         }
     )
-    discrepancy_coded: None | DiscrepancyCoded = field(
+    discrepancy_coded: DiscrepancyCoded | None = field(
         default=None,
         metadata={
             "name": "DiscrepancyCoded",
             "type": "Element",
         },
     )
-    discrepancy_coded_other: None | DiscrepancyCodedOther = field(
+    discrepancy_coded_other: DiscrepancyCodedOther | None = field(
         default=None,
         metadata={
             "name": "DiscrepancyCodedOther",
@@ -428,56 +428,56 @@ class ListOfGoodsReceiptOrderReference:
 
 @dataclass(kw_only=True)
 class GoodsReceiptDeliveryDetail:
-    item_packaging_reference: None | ItemPackagingReference = field(
+    item_packaging_reference: ItemPackagingReference | None = field(
         default=None,
         metadata={
             "name": "ItemPackagingReference",
             "type": "Element",
         },
     )
-    list_of_destination_ref: None | ListOfDestinationRef = field(
+    list_of_destination_ref: ListOfDestinationRef | None = field(
         default=None,
         metadata={
             "name": "ListOfDestinationRef",
             "type": "Element",
         },
     )
-    requested_delivery_date: None | RequestedDeliveryDate = field(
+    requested_delivery_date: RequestedDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "RequestedDeliveryDate",
             "type": "Element",
         },
     )
-    ship_by_date: None | ShipByDate = field(
+    ship_by_date: ShipByDate | None = field(
         default=None,
         metadata={
             "name": "ShipByDate",
             "type": "Element",
         },
     )
-    other_item_dates: None | OtherItemDates = field(
+    other_item_dates: OtherItemDates | None = field(
         default=None,
         metadata={
             "name": "OtherItemDates",
             "type": "Element",
         },
     )
-    item_ship_to_party: None | ItemShipToParty = field(
+    item_ship_to_party: ItemShipToParty | None = field(
         default=None,
         metadata={
             "name": "ItemShipToParty",
             "type": "Element",
         },
     )
-    item_ship_from_party: None | ItemShipFromParty = field(
+    item_ship_from_party: ItemShipFromParty | None = field(
         default=None,
         metadata={
             "name": "ItemShipFromParty",
             "type": "Element",
         },
     )
-    terms_of_delivery: None | TermsOfDelivery = field(
+    terms_of_delivery: TermsOfDelivery | None = field(
         default=None,
         metadata={
             "name": "TermsOfDelivery",
@@ -488,7 +488,7 @@ class GoodsReceiptDeliveryDetail:
 
 @dataclass(kw_only=True)
 class GoodsReceiptReferences:
-    asnreference: None | Asnreference = field(
+    asnreference: Asnreference | None = field(
         default=None,
         metadata={
             "name": "ASNReference",
@@ -496,7 +496,7 @@ class GoodsReceiptReferences:
         },
     )
     list_of_goods_receipt_order_reference: (
-        None | ListOfGoodsReceiptOrderReference
+        ListOfGoodsReceiptOrderReference | None
     ) = field(
         default=None,
         metadata={
@@ -504,7 +504,7 @@ class GoodsReceiptReferences:
             "type": "Element",
         },
     )
-    list_of_reference_coded: None | ListOfReferenceCoded = field(
+    list_of_reference_coded: ListOfReferenceCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfReferenceCoded",
@@ -565,28 +565,28 @@ class GoodsReceiptHeader:
             "type": "Element",
         }
     )
-    goods_receipt_type_coded_other: None | GoodsReceiptTypeCodedOther = field(
+    goods_receipt_type_coded_other: GoodsReceiptTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "GoodsReceiptTypeCodedOther",
             "type": "Element",
         },
     )
-    list_of_goods_condition: None | ListOfGoodsCondition = field(
+    list_of_goods_condition: ListOfGoodsCondition | None = field(
         default=None,
         metadata={
             "name": "ListOfGoodsCondition",
             "type": "Element",
         },
     )
-    goods_receipt_references: None | GoodsReceiptReferences = field(
+    goods_receipt_references: GoodsReceiptReferences | None = field(
         default=None,
         metadata={
             "name": "GoodsReceiptReferences",
             "type": "Element",
         },
     )
-    delivery_complete: None | DeliveryComplete = field(
+    delivery_complete: DeliveryComplete | None = field(
         default=None,
         metadata={
             "name": "DeliveryComplete",
@@ -612,35 +612,35 @@ class GoodsReceiptHeader:
             "type": "Element",
         },
     )
-    list_of_transport_routing: None | ListOfTransportRouting = field(
+    list_of_transport_routing: ListOfTransportRouting | None = field(
         default=None,
         metadata={
             "name": "ListOfTransportRouting",
             "type": "Element",
         },
     )
-    goods_receipt_header_note: None | GoodsReceiptHeaderNote = field(
+    goods_receipt_header_note: GoodsReceiptHeaderNote | None = field(
         default=None,
         metadata={
             "name": "GoodsReceiptHeaderNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -651,14 +651,14 @@ class GoodsReceiptHeader:
 
 @dataclass(kw_only=True)
 class GoodsReceiptLineItemReferences:
-    asnreference: None | Asnreference = field(
+    asnreference: Asnreference | None = field(
         default=None,
         metadata={
             "name": "ASNReference",
             "type": "Element",
         },
     )
-    asnline_item_number: None | AsnlineItemNumber = field(
+    asnline_item_number: AsnlineItemNumber | None = field(
         default=None,
         metadata={
             "name": "ASNLineItemNumber",
@@ -666,7 +666,7 @@ class GoodsReceiptLineItemReferences:
         },
     )
     list_of_goods_receipt_item_order_reference: (
-        None | ListOfGoodsReceiptItemOrderReference
+        ListOfGoodsReceiptItemOrderReference | None
     ) = field(
         default=None,
         metadata={
@@ -674,7 +674,7 @@ class GoodsReceiptLineItemReferences:
             "type": "Element",
         },
     )
-    list_of_reference_coded: None | ListOfReferenceCoded = field(
+    list_of_reference_coded: ListOfReferenceCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfReferenceCoded",
@@ -721,14 +721,14 @@ class GoodsReceiptItemDetail:
             "type": "Element",
         }
     )
-    quantity_difference: None | QuantityDifference = field(
+    quantity_difference: QuantityDifference | None = field(
         default=None,
         metadata={
             "name": "QuantityDifference",
             "type": "Element",
         },
     )
-    list_of_line_item_goods_condition: None | ListOfLineItemGoodsCondition = (
+    list_of_line_item_goods_condition: ListOfLineItemGoodsCondition | None = (
         field(
             default=None,
             metadata={
@@ -737,7 +737,7 @@ class GoodsReceiptItemDetail:
             },
         )
     )
-    unacceptable_packaging: None | UnacceptablePackaging = field(
+    unacceptable_packaging: UnacceptablePackaging | None = field(
         default=None,
         metadata={
             "name": "UnacceptablePackaging",
@@ -745,7 +745,7 @@ class GoodsReceiptItemDetail:
         },
     )
     goods_receipt_line_item_references: (
-        None | GoodsReceiptLineItemReferences
+        GoodsReceiptLineItemReferences | None
     ) = field(
         default=None,
         metadata={
@@ -753,35 +753,35 @@ class GoodsReceiptItemDetail:
             "type": "Element",
         },
     )
-    goods_receipt_delivery_detail: None | GoodsReceiptDeliveryDetail = field(
+    goods_receipt_delivery_detail: GoodsReceiptDeliveryDetail | None = field(
         default=None,
         metadata={
             "name": "GoodsReceiptDeliveryDetail",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
             "type": "Element",
         },
     )
-    goods_receipt_detail_note: None | GoodsReceiptDetailNote = field(
+    goods_receipt_detail_note: GoodsReceiptDetailNote | None = field(
         default=None,
         metadata={
             "name": "GoodsReceiptDetailNote",
@@ -811,7 +811,7 @@ class GoodsReceiptDetail:
         }
     )
     list_of_goods_receipt_package_detail: (
-        None | ListOfGoodsReceiptPackageDetail
+        ListOfGoodsReceiptPackageDetail | None
     ) = field(
         default=None,
         metadata={
@@ -829,7 +829,7 @@ class GoodsReceipt:
             "type": "Element",
         }
     )
-    goods_receipt_detail: None | GoodsReceiptDetail = field(
+    goods_receipt_detail: GoodsReceiptDetail | None = field(
         default=None,
         metadata={
             "name": "GoodsReceiptDetail",

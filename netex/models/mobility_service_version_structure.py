@@ -30,7 +30,7 @@ class MobilityServiceVersionStructure(EquipmentVersionStructure):
     class Meta:
         name = "MobilityService_VersionStructure"
 
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -38,7 +38,7 @@ class MobilityServiceVersionStructure(EquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -46,7 +46,7 @@ class MobilityServiceVersionStructure(EquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_mobility_service_ref: None | TypeOfMobilityServiceRef = field(
+    type_of_mobility_service_ref: TypeOfMobilityServiceRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfMobilityServiceRef",
@@ -55,8 +55,7 @@ class MobilityServiceVersionStructure(EquipmentVersionStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -66,6 +65,7 @@ class MobilityServiceVersionStructure(EquipmentVersionStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -124,7 +124,7 @@ class MobilityServiceVersionStructure(EquipmentVersionStructure):
             ),
         },
     )
-    topographic_place_ref: None | TopographicPlaceRef = field(
+    topographic_place_ref: TopographicPlaceRef | None = field(
         default=None,
         metadata={
             "name": "TopographicPlaceRef",
@@ -133,7 +133,7 @@ class MobilityServiceVersionStructure(EquipmentVersionStructure):
         },
     )
     service_booking_arrangements: (
-        None | ServiceBookingArrangementsStructure
+        ServiceBookingArrangementsStructure | None
     ) = field(
         default=None,
         metadata={

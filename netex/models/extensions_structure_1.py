@@ -10,7 +10,7 @@ class ExtensionsStructure1:
     class Meta:
         name = "ExtensionsStructure"
 
-    any_element: None | object = field(
+    any_element: object | None = field(
         default=None,
         metadata={
             "type": "Wildcard",

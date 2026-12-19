@@ -829,7 +829,7 @@ obj = PublicationDelivery(
                                         DiscountingRule(
                                             id='myfares:group_discount',
                                             version='any',
-                                            discount_as_percentage=Decimal('75')
+                                            discount_as_percentage=Decimal(75)
                                         ),
                                     ]
                                 )

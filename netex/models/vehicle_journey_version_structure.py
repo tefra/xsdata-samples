@@ -53,7 +53,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
     class Meta:
         name = "VehicleJourney_VersionStructure"
 
-    departure_time: None | XmlTime = field(
+    departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
@@ -61,7 +61,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_day_offset: None | int = field(
+    departure_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DepartureDayOffset",
@@ -69,7 +69,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    frequency: None | FrequencyStructure = field(
+    frequency: FrequencyStructure | None = field(
         default=None,
         metadata={
             "name": "Frequency",
@@ -77,7 +77,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_duration: None | XmlDuration = field(
+    journey_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "JourneyDuration",
@@ -85,7 +85,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_types: None | DayTypeRefsRelStructure = field(
+    day_types: DayTypeRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "dayTypes",
@@ -93,7 +93,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    route_ref: None | RouteRef = field(
+    route_ref: RouteRef | None = field(
         default=None,
         metadata={
             "name": "RouteRef",
@@ -102,11 +102,11 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
         },
     )
     journey_pattern_ref: (
-        None
-        | ServiceJourneyPatternRef
+        ServiceJourneyPatternRef
         | ServicePatternRef
         | DeadRunJourneyPatternRef
         | JourneyPatternRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -135,7 +135,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             ),
         },
     )
-    time_demand_type_ref: None | TimeDemandTypeRefStructure = field(
+    time_demand_type_ref: TimeDemandTypeRefStructure | None = field(
         default=None,
         metadata={
             "name": "TimeDemandTypeRef",
@@ -143,7 +143,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    timing_algorithm_type_ref: None | TimingAlgorithmTypeRef = field(
+    timing_algorithm_type_ref: TimingAlgorithmTypeRef | None = field(
         default=None,
         metadata={
             "name": "TimingAlgorithmTypeRef",
@@ -152,10 +152,10 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
         },
     )
     journey_frequency_group_ref: (
-        None
-        | RhythmicalJourneyGroupRef
+        RhythmicalJourneyGroupRef
         | HeadwayJourneyGroupRef
         | JourneyFrequencyGroupRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -179,7 +179,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             ),
         },
     )
-    vehicle_type_ref: None | CompoundTrainRef | TrainRef | VehicleTypeRef = (
+    vehicle_type_ref: CompoundTrainRef | TrainRef | VehicleTypeRef | None = (
         field(
             default=None,
             metadata={
@@ -204,7 +204,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             },
         )
     )
-    operational_context_ref: None | OperationalContextRef = field(
+    operational_context_ref: OperationalContextRef | None = field(
         default=None,
         metadata={
             "name": "OperationalContextRef",
@@ -212,7 +212,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    block_ref: None | TrainBlockRef | BlockRef = field(
+    block_ref: TrainBlockRef | BlockRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -230,7 +230,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             ),
         },
     )
-    course_of_journeys_ref: None | CourseOfJourneysRef = field(
+    course_of_journeys_ref: CourseOfJourneysRef | None = field(
         default=None,
         metadata={
             "name": "CourseOfJourneysRef",
@@ -238,7 +238,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: None | str = field(
+    public_code: str | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -246,7 +246,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_demand_types: None | TimeDemandTypeRefsRelStructure = field(
+    time_demand_types: TimeDemandTypeRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeDemandTypes",
@@ -254,7 +254,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parts: None | JourneyPartsRelStructure = field(
+    parts: JourneyPartsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -262,7 +262,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
         },
     )
     train_component_label_assignments: (
-        None | TrainComponentLabelAssignmentsRelStructure
+        TrainComponentLabelAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -272,7 +272,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
         },
     )
     vehicle_journey_stop_assignments: (
-        None | VehicleJourneyStopAssignmentsRelStructure
+        VehicleJourneyStopAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -281,7 +281,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wait_times: None | VehicleJourneyWaitTimesRelStructure = field(
+    wait_times: VehicleJourneyWaitTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "waitTimes",
@@ -289,7 +289,7 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    run_times: None | VehicleJourneyRunTimesRelStructure = field(
+    run_times: VehicleJourneyRunTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "runTimes",
@@ -297,14 +297,14 @@ class VehicleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    layovers: None | VehicleJourneyLayoversRelStructure = field(
+    layovers: VehicleJourneyLayoversRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    passing_times: None | TimetabledPassingTimesRelStructure = field(
+    passing_times: TimetabledPassingTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "passingTimes",

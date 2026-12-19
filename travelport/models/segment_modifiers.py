@@ -32,21 +32,21 @@ class SegmentModifiers:
             "type": "Element",
         }
     )
-    ticket_validity: None | TicketValidity = field(
+    ticket_validity: TicketValidity | None = field(
         default=None,
         metadata={
             "name": "TicketValidity",
             "type": "Element",
         },
     )
-    baggage_allowance: None | BaggageAllowance = field(
+    baggage_allowance: BaggageAllowance | None = field(
         default=None,
         metadata={
             "name": "BaggageAllowance",
             "type": "Element",
         },
     )
-    ticket_designator: None | str = field(
+    ticket_designator: str | None = field(
         default=None,
         metadata={
             "name": "TicketDesignator",

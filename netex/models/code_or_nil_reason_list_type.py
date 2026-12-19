@@ -17,7 +17,7 @@ class CodeOrNilReasonListType:
             "tokens": True,
         },
     )
-    code_space: None | str = field(
+    code_space: str | None = field(
         default=None,
         metadata={
             "name": "codeSpace",

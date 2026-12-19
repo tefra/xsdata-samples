@@ -22,7 +22,7 @@ class Rule:
             "type": "Element",
         }
     )
-    conditions: None | Conditions = field(
+    conditions: Conditions | None = field(
         default=None,
         metadata={
             "type": "Element",

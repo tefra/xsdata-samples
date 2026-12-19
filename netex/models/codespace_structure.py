@@ -16,7 +16,7 @@ class CodespaceStructure(EntityStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    xmlns_url: None | str = field(
+    xmlns_url: str | None = field(
         default=None,
         metadata={
             "name": "XmlnsUrl",
@@ -24,7 +24,7 @@ class CodespaceStructure(EntityStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -32,7 +32,7 @@ class CodespaceStructure(EntityStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    data_source_ref: None | str = field(
+    data_source_ref: str | None = field(
         default=None,
         metadata={
             "name": "dataSourceRef",

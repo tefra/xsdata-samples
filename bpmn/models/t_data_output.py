@@ -14,7 +14,7 @@ class TDataOutput(TBaseElement):
     class Meta:
         name = "tDataOutput"
 
-    data_state: None | DataState = field(
+    data_state: DataState | None = field(
         default=None,
         metadata={
             "name": "dataState",
@@ -22,13 +22,13 @@ class TDataOutput(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    item_subject_ref: None | QName = field(
+    item_subject_ref: QName | None = field(
         default=None,
         metadata={
             "name": "itemSubjectRef",

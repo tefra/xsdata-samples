@@ -62,7 +62,7 @@ class AutosarVariableRef:
         name = "AUTOSAR-VARIABLE-REF"
 
     autosar_variable_in_impl_datatype: (
-        None | ArVariableInImplementationDataInstanceRef
+        ArVariableInImplementationDataInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -71,7 +71,7 @@ class AutosarVariableRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    autosar_variable_iref: None | VariableInAtomicSwcTypeInstanceRef = field(
+    autosar_variable_iref: VariableInAtomicSwcTypeInstanceRef | None = field(
         default=None,
         metadata={
             "name": "AUTOSAR-VARIABLE-IREF",
@@ -79,7 +79,7 @@ class AutosarVariableRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_variable_ref: None | AutosarVariableRef.LocalVariableRef = field(
+    local_variable_ref: AutosarVariableRef.LocalVariableRef | None = field(
         default=None,
         metadata={
             "name": "LOCAL-VARIABLE-REF",
@@ -87,14 +87,14 @@ class AutosarVariableRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

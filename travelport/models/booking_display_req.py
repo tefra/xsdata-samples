@@ -23,7 +23,7 @@ class BookingDisplayReq(BookingBaseReq):
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
     provider_reservation_info: (
-        None | BookingDisplayReq.ProviderReservationInfo
+        BookingDisplayReq.ProviderReservationInfo | None
     ) = field(
         default=None,
         metadata={
@@ -58,7 +58,7 @@ class BookingDisplayReq(BookingBaseReq):
                 "max_length": 15,
             }
         )
-        supplier_code: None | str = field(
+        supplier_code: str | None = field(
             default=None,
             metadata={
                 "name": "SupplierCode",

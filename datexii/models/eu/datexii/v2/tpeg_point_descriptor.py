@@ -14,7 +14,7 @@ class TpegPointDescriptor(TpegDescriptor):
     A descriptor for describing a point location.
     """
 
-    tpeg_point_descriptor_extension: None | ExtensionType = field(
+    tpeg_point_descriptor_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegPointDescriptorExtension",

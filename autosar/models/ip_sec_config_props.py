@@ -122,7 +122,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | IpSecConfigProps.ShortNameFragments = field(
+    short_name_fragments: IpSecConfigProps.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -130,7 +130,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -138,7 +138,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -146,7 +146,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -154,7 +154,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -162,7 +162,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -170,7 +170,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | IpSecConfigProps.Annotations = field(
+    annotations: IpSecConfigProps.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -178,7 +178,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -186,7 +186,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ah_cipher_suite_names: None | IpSecConfigProps.AhCipherSuiteNames = field(
+    ah_cipher_suite_names: IpSecConfigProps.AhCipherSuiteNames | None = field(
         default=None,
         metadata={
             "name": "AH-CIPHER-SUITE-NAMES",
@@ -194,7 +194,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dpd_action: None | IPsecDpdActionEnum = field(
+    dpd_action: IPsecDpdActionEnum | None = field(
         default=None,
         metadata={
             "name": "DPD-ACTION",
@@ -202,7 +202,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dpd_delay: None | TimeValue = field(
+    dpd_delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DPD-DELAY",
@@ -210,7 +210,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    esp_cipher_suite_names: None | IpSecConfigProps.EspCipherSuiteNames = (
+    esp_cipher_suite_names: IpSecConfigProps.EspCipherSuiteNames | None = (
         field(
             default=None,
             metadata={
@@ -220,7 +220,7 @@ class IpSecConfigProps:
             },
         )
     )
-    ike_cipher_suite_name: None | String = field(
+    ike_cipher_suite_name: String | None = field(
         default=None,
         metadata={
             "name": "IKE-CIPHER-SUITE-NAME",
@@ -228,7 +228,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ike_over_time: None | TimeValue = field(
+    ike_over_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "IKE-OVER-TIME",
@@ -236,7 +236,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ike_rand_time: None | PositiveInteger = field(
+    ike_rand_time: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "IKE-RAND-TIME",
@@ -244,7 +244,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ike_reauth_time: None | TimeValue = field(
+    ike_reauth_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "IKE-REAUTH-TIME",
@@ -252,7 +252,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ike_rekey_time: None | TimeValue = field(
+    ike_rekey_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "IKE-REKEY-TIME",
@@ -260,7 +260,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sa_over_time: None | PositiveInteger = field(
+    sa_over_time: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SA-OVER-TIME",
@@ -268,7 +268,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sa_rand_time: None | TimeValue = field(
+    sa_rand_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SA-RAND-TIME",
@@ -276,7 +276,7 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sa_rekey_time: None | TimeValue = field(
+    sa_rekey_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SA-REKEY-TIME",
@@ -284,14 +284,14 @@ class IpSecConfigProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -299,7 +299,7 @@ class IpSecConfigProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

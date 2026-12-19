@@ -35,7 +35,7 @@ class CoctMt440001UvValuedItem:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -58,14 +58,14 @@ class CoctMt440001UvValuedItem:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -73,7 +73,7 @@ class CoctMt440001UvValuedItem:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    unit_quantity: None | RtoPqPq = field(
+    unit_quantity: RtoPqPq | None = field(
         default=None,
         metadata={
             "name": "unitQuantity",
@@ -88,7 +88,7 @@ class CoctMt440001UvValuedItem:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    net_amt: None | Mo = field(
+    net_amt: Mo | None = field(
         default=None,
         metadata={
             "name": "netAmt",
@@ -96,7 +96,7 @@ class CoctMt440001UvValuedItem:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

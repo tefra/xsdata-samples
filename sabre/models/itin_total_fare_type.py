@@ -18,7 +18,7 @@ class ItinTotalFareType(FareType):
         service_fee:
     """
 
-    extras: None | ItinTotalFareType.Extras = field(
+    extras: ItinTotalFareType.Extras | None = field(
         default=None,
         metadata={
             "name": "Extras",
@@ -26,7 +26,7 @@ class ItinTotalFareType(FareType):
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    total_with_extras: None | ItinTotalFareType.TotalWithExtras = field(
+    total_with_extras: ItinTotalFareType.TotalWithExtras | None = field(
         default=None,
         metadata={
             "name": "TotalWithExtras",
@@ -34,7 +34,7 @@ class ItinTotalFareType(FareType):
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    total_mileage: None | ItinTotalFareType.TotalMileage = field(
+    total_mileage: ItinTotalFareType.TotalMileage | None = field(
         default=None,
         metadata={
             "name": "TotalMileage",
@@ -42,7 +42,7 @@ class ItinTotalFareType(FareType):
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    service_fee: None | ItinTotalFareType.ServiceFee = field(
+    service_fee: ItinTotalFareType.ServiceFee | None = field(
         default=None,
         metadata={
             "name": "ServiceFee",

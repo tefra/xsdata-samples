@@ -103,7 +103,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | RptProfile.ShortNameFragments = field(
+    short_name_fragments: RptProfile.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -111,7 +111,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -119,7 +119,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -127,7 +127,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -135,7 +135,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -143,7 +143,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -151,7 +151,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RptProfile.Annotations = field(
+    annotations: RptProfile.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -159,7 +159,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_service_point_id: None | PositiveInteger = field(
+    max_service_point_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-SERVICE-POINT-ID",
@@ -167,7 +167,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_service_point_id: None | PositiveInteger = field(
+    min_service_point_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN-SERVICE-POINT-ID",
@@ -175,7 +175,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_point_symbol_post: None | CIdentifier = field(
+    service_point_symbol_post: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "SERVICE-POINT-SYMBOL-POST",
@@ -183,7 +183,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_point_symbol_pre: None | CIdentifier = field(
+    service_point_symbol_pre: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "SERVICE-POINT-SYMBOL-PRE",
@@ -191,7 +191,7 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    stim_enabler: None | RptEnablerImplTypeEnum = field(
+    stim_enabler: RptEnablerImplTypeEnum | None = field(
         default=None,
         metadata={
             "name": "STIM-ENABLER",
@@ -199,14 +199,14 @@ class RptProfile:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -214,7 +214,7 @@ class RptProfile:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

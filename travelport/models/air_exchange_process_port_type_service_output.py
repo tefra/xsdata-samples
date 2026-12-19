@@ -23,7 +23,7 @@ class AirExchangeProcessPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_exchange_rsp: None | AirExchangeRsp = field(
+        air_exchange_rsp: AirExchangeRsp | None = field(
             default=None,
             metadata={
                 "name": "AirExchangeRsp",
@@ -31,7 +31,7 @@ class AirExchangeProcessPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirExchangeProcessPortTypeServiceOutput.Body.Fault = (
+        fault: AirExchangeProcessPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class AirExchangeProcessPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class AirExchangeProcessPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | AirExchangeProcessPortTypeServiceOutput.Body.Fault.Detail
+                AirExchangeProcessPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class AirExchangeProcessPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

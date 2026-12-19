@@ -19,7 +19,7 @@ class PurchaseWindowVersionStructure(UsageParameterVersionStructure):
     class Meta:
         name = "PurchaseWindow_VersionStructure"
 
-    purchase_action: None | PurchaseActionEnumeration = field(
+    purchase_action: PurchaseActionEnumeration | None = field(
         default=None,
         metadata={
             "name": "PurchaseAction",
@@ -27,7 +27,7 @@ class PurchaseWindowVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    purchase_when: None | PurchaseWhenEnumeration = field(
+    purchase_when: PurchaseWhenEnumeration | None = field(
         default=None,
         metadata={
             "name": "PurchaseWhen",
@@ -36,7 +36,7 @@ class PurchaseWindowVersionStructure(UsageParameterVersionStructure):
             "empty_value": "advanceAndDayOfTravel",
         },
     )
-    latest_time: None | XmlTime = field(
+    latest_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "LatestTime",
@@ -44,7 +44,7 @@ class PurchaseWindowVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_period_before_departure: None | XmlDuration = field(
+    minimum_period_before_departure: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumPeriodBeforeDeparture",
@@ -52,7 +52,7 @@ class PurchaseWindowVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_period_interval_ref: None | TimeIntervalRefStructure = field(
+    minimum_period_interval_ref: TimeIntervalRefStructure | None = field(
         default=None,
         metadata={
             "name": "MinimumPeriodIntervalRef",
@@ -60,7 +60,7 @@ class PurchaseWindowVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_period_before_departure: None | XmlDuration = field(
+    maximum_period_before_departure: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumPeriodBeforeDeparture",
@@ -68,7 +68,7 @@ class PurchaseWindowVersionStructure(UsageParameterVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_period_interval_ref: None | TimeIntervalRefStructure = field(
+    maximum_period_interval_ref: TimeIntervalRefStructure | None = field(
         default=None,
         metadata={
             "name": "MaximumPeriodIntervalRef",

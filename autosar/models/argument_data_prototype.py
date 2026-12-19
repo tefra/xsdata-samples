@@ -111,7 +111,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ArgumentDataPrototype.ShortNameFragments = (
+    short_name_fragments: ArgumentDataPrototype.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -121,7 +121,7 @@ class ArgumentDataPrototype:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -129,7 +129,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -137,7 +137,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -145,7 +145,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -153,7 +153,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -161,7 +161,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ArgumentDataPrototype.Annotations = field(
+    annotations: ArgumentDataPrototype.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -169,7 +169,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_def_props: None | SwDataDefProps = field(
+    sw_data_def_props: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEF-PROPS",
@@ -177,7 +177,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_tref: None | ArgumentDataPrototype.TypeTref = field(
+    type_tref: ArgumentDataPrototype.TypeTref | None = field(
         default=None,
         metadata={
             "name": "TYPE-TREF",
@@ -185,7 +185,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    direction: None | ArgumentDirectionEnum = field(
+    direction: ArgumentDirectionEnum | None = field(
         default=None,
         metadata={
             "name": "DIRECTION",
@@ -193,7 +193,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    server_argument_impl_policy: None | ServerArgumentImplPolicyEnum = field(
+    server_argument_impl_policy: ServerArgumentImplPolicyEnum | None = field(
         default=None,
         metadata={
             "name": "SERVER-ARGUMENT-IMPL-POLICY",
@@ -201,7 +201,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_blueprints: None | ArgumentDataPrototype.TypeBlueprints = field(
+    type_blueprints: ArgumentDataPrototype.TypeBlueprints | None = field(
         default=None,
         metadata={
             "name": "TYPE-BLUEPRINTS",
@@ -209,7 +209,7 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -217,14 +217,14 @@ class ArgumentDataPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -232,7 +232,7 @@ class ArgumentDataPrototype:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

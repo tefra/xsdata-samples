@@ -14,14 +14,14 @@ class TitleSortOrderType(MediaSortType):
     class Meta:
         name = "titleSortOrderType"
 
-    type_value: None | TextualTypeEnum = field(
+    type_value: TextualTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    owner: None | OwnerTypeEnum = field(
+    owner: OwnerTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",

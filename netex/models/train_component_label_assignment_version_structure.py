@@ -18,7 +18,7 @@ class TrainComponentLabelAssignmentVersionStructure(
     class Meta:
         name = "TrainComponentLabelAssignment_VersionStructure"
 
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -26,7 +26,7 @@ class TrainComponentLabelAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_journey_ref: None | DeadRunRef | VehicleJourneyRef = field(
+    vehicle_journey_ref: DeadRunRef | VehicleJourneyRef | None = field(
         default=None,
         metadata={
             "type": "Elements",

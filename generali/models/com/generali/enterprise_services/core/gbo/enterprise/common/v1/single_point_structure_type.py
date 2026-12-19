@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class SinglePointStructureType(StructureType):
-    geographic_location: None | GeographyType = field(
+    geographic_location: GeographyType | None = field(
         default=None,
         metadata={
             "name": "GeographicLocation",

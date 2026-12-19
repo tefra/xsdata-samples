@@ -15,26 +15,26 @@ class GeoLocationSearchType:
         name = "geoLocationSearchType"
 
     value: str = field()
-    owner: None | OwnerTypeEnum = field(
+    owner: OwnerTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    role: None | GeoRoleType = field(
+    role: GeoRoleType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    gtaa_uri: None | str = field(
+    gtaa_uri: str | None = field(
         default=None,
         metadata={
             "name": "gtaaUri",
             "type": "Attribute",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

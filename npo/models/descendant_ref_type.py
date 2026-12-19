@@ -12,7 +12,7 @@ class DescendantRefType:
     class Meta:
         name = "descendantRefType"
 
-    mid_ref: None | str = field(
+    mid_ref: str | None = field(
         default=None,
         metadata={
             "name": "midRef",
@@ -22,7 +22,7 @@ class DescendantRefType:
             "pattern": r"[ \.a-zA-Z0-9_-]+",
         },
     )
-    urn_ref: None | str = field(
+    urn_ref: str | None = field(
         default=None,
         metadata={
             "name": "urnRef",

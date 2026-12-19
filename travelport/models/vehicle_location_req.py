@@ -51,7 +51,7 @@ class VehicleLocationReq(BaseReq1):
             "type": "Element",
         }
     )
-    reference_point: None | ReferencePoint1 = field(
+    reference_point: ReferencePoint1 | None = field(
         default=None,
         metadata={
             "name": "ReferencePoint",
@@ -59,14 +59,14 @@ class VehicleLocationReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    search_distance: None | TypeVehicleSearchDistance = field(
+    search_distance: TypeVehicleSearchDistance | None = field(
         default=None,
         metadata={
             "name": "SearchDistance",
             "type": "Element",
         },
     )
-    policy_reference: None | str = field(
+    policy_reference: str | None = field(
         default=None,
         metadata={
             "name": "PolicyReference",

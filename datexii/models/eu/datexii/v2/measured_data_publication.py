@@ -49,7 +49,7 @@ class MeasuredDataPublication(PayloadPublication):
             "min_occurs": 1,
         },
     )
-    measured_data_publication_extension: None | ExtensionType = field(
+    measured_data_publication_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "measuredDataPublicationExtension",

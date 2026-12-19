@@ -42,7 +42,7 @@ class SwcServiceDependencyInCompositionInstanceRef:
     class Meta:
         name = "SWC-SERVICE-DEPENDENCY-IN-COMPOSITION-INSTANCE-REF"
 
-    base_ref: None | SwcServiceDependencyInCompositionInstanceRef.BaseRef = (
+    base_ref: SwcServiceDependencyInCompositionInstanceRef.BaseRef | None = (
         field(
             default=None,
             metadata={
@@ -53,7 +53,7 @@ class SwcServiceDependencyInCompositionInstanceRef:
         )
     )
     root_context_ref: (
-        None | SwcServiceDependencyInCompositionInstanceRef.RootContextRef
+        SwcServiceDependencyInCompositionInstanceRef.RootContextRef | None
     ) = field(
         default=None,
         metadata={
@@ -73,8 +73,8 @@ class SwcServiceDependencyInCompositionInstanceRef:
         },
     )
     target_swc_service_dependency_ref: (
-        None
-        | SwcServiceDependencyInCompositionInstanceRef.TargetSwcServiceDependencyRef
+        SwcServiceDependencyInCompositionInstanceRef.TargetSwcServiceDependencyRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -83,14 +83,14 @@ class SwcServiceDependencyInCompositionInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

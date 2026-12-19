@@ -53,7 +53,7 @@ class ProfileCreateReq1(BaseReq2):
         name = "ProfileCreateReq"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_parent: None | ProfileCreateReq1.ProfileParent = field(
+    profile_parent: ProfileCreateReq1.ProfileParent | None = field(
         default=None,
         metadata={
             "name": "ProfileParent",
@@ -116,7 +116,7 @@ class ProfileCreateReq1(BaseReq2):
             ProfileParentAdd, ProfileParentDelete or ProfileChildSearch.
         """
 
-        profile_id: None | int = field(
+        profile_id: int | None = field(
             default=None,
             metadata={
                 "name": "ProfileID",
@@ -124,7 +124,7 @@ class ProfileCreateReq1(BaseReq2):
             },
         )
         provisioning_code: (
-            None | ProfileCreateReq1.ProfileParent.ProvisioningCode
+            ProfileCreateReq1.ProfileParent.ProvisioningCode | None
         ) = field(
             default=None,
             metadata={
@@ -133,7 +133,7 @@ class ProfileCreateReq1(BaseReq2):
             },
         )
         unique_profile_id: (
-            None | ProfileCreateReq1.ProfileParent.UniqueProfileId
+            ProfileCreateReq1.ProfileParent.UniqueProfileId | None
         ) = field(
             default=None,
             metadata={
@@ -194,7 +194,7 @@ class ProfileCreateReq1(BaseReq2):
                     "type": "Attribute",
                 }
             )
-            agency_code: None | str = field(
+            agency_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "AgencyCode",

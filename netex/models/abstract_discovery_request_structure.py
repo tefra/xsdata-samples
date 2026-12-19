@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractDiscoveryRequestStructure(AuthenticatedRequestStructure):
-    address: None | str = field(
+    address: str | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -26,7 +26,7 @@ class AbstractDiscoveryRequestStructure(AuthenticatedRequestStructure):
             "namespace": "http://www.siri.org.uk/siri",
         }
     )
-    message_identifier: None | MessageQualifierStructure = field(
+    message_identifier: MessageQualifierStructure | None = field(
         default=None,
         metadata={
             "name": "MessageIdentifier",

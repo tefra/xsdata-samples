@@ -14,7 +14,7 @@ class MediaSortType:
         name = "mediaSortType"
 
     value: MediaSortTypeEnum = field()
-    order: None | OrderTypeEnum = field(
+    order: OrderTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",

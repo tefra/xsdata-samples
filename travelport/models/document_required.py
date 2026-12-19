@@ -14,28 +14,28 @@ class DocumentRequired:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    doc_type: None | str = field(
+    doc_type: str | None = field(
         default=None,
         metadata={
             "name": "DocType",
             "type": "Attribute",
         },
     )
-    include_exclude_use_ind: None | bool = field(
+    include_exclude_use_ind: bool | None = field(
         default=None,
         metadata={
             "name": "IncludeExcludeUseInd",
             "type": "Attribute",
         },
     )
-    doc_id: None | str = field(
+    doc_id: str | None = field(
         default=None,
         metadata={
             "name": "DocId",
             "type": "Attribute",
         },
     )
-    allowed_ids: None | str = field(
+    allowed_ids: str | None = field(
         default=None,
         metadata={
             "name": "AllowedIds",

@@ -23,7 +23,7 @@ class HotelCreateReservationRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    universal_record: None | UniversalRecord = field(
+    universal_record: UniversalRecord | None = field(
         default=None,
         metadata={
             "name": "UniversalRecord",
@@ -31,7 +31,7 @@ class HotelCreateReservationRsp(BaseRsp1):
         },
     )
     hotel_rate_changed_info: (
-        None | HotelCreateReservationRsp.HotelRateChangedInfo
+        HotelCreateReservationRsp.HotelRateChangedInfo | None
     ) = field(
         default=None,
         metadata={
@@ -59,7 +59,7 @@ class HotelCreateReservationRsp(BaseRsp1):
                 "namespace": "http://www.travelport.com/schema/hotel_v52_0",
             }
         )
-        hotel_rate_detail: None | HotelRateDetail = field(
+        hotel_rate_detail: HotelRateDetail | None = field(
             default=None,
             metadata={
                 "name": "HotelRateDetail",
@@ -67,7 +67,7 @@ class HotelCreateReservationRsp(BaseRsp1):
                 "namespace": "http://www.travelport.com/schema/hotel_v52_0",
             },
         )
-        reason: None | str = field(
+        reason: str | None = field(
             default=None,
             metadata={
                 "name": "Reason",

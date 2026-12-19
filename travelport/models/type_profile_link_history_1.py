@@ -39,21 +39,21 @@ class TypeProfileLinkHistory1:
     class Meta:
         name = "typeProfileLinkHistory"
 
-    traveler_id: None | int = field(
+    traveler_id: int | None = field(
         default=None,
         metadata={
             "name": "TravelerID",
             "type": "Attribute",
         },
     )
-    relationship: None | TypeProfileLinkRelationship1 = field(
+    relationship: TypeProfileLinkRelationship1 | None = field(
         default=None,
         metadata={
             "name": "Relationship",
             "type": "Attribute",
         },
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
@@ -62,7 +62,7 @@ class TypeProfileLinkHistory1:
             "max_length": 128,
         },
     )
-    other_name: None | str = field(
+    other_name: str | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -71,7 +71,7 @@ class TypeProfileLinkHistory1:
             "max_length": 128,
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
@@ -80,7 +80,7 @@ class TypeProfileLinkHistory1:
             "max_length": 128,
         },
     )
-    nickname: None | str = field(
+    nickname: str | None = field(
         default=None,
         metadata={
             "name": "Nickname",
@@ -89,7 +89,7 @@ class TypeProfileLinkHistory1:
             "max_length": 128,
         },
     )
-    electronic_address: None | str = field(
+    electronic_address: str | None = field(
         default=None,
         metadata={
             "name": "ElectronicAddress",

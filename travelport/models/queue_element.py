@@ -48,35 +48,35 @@ class QueueElement:
             "max_length": 15,
         }
     )
-    departure_date: None | str = field(
+    departure_date: str | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",
             "type": "Attribute",
         },
     )
-    queue_date: None | str = field(
+    queue_date: str | None = field(
         default=None,
         metadata={
             "name": "QueueDate",
             "type": "Attribute",
         },
     )
-    queue_time: None | XmlTime = field(
+    queue_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "QueueTime",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
@@ -85,7 +85,7 @@ class QueueElement:
             "max_length": 8,
         },
     )
-    created_by_agent_code: None | str = field(
+    created_by_agent_code: str | None = field(
         default=None,
         metadata={
             "name": "CreatedByAgentCode",
@@ -93,7 +93,7 @@ class QueueElement:
             "pattern": r"[a-zA-Z0-9\-_\.@ ]{1,128}",
         },
     )
-    modified_by_agent_code: None | str = field(
+    modified_by_agent_code: str | None = field(
         default=None,
         metadata={
             "name": "ModifiedByAgentCode",

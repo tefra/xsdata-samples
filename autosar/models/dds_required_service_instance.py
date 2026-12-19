@@ -131,7 +131,7 @@ class DdsRequiredServiceInstance:
         }
     )
     short_name_fragments: (
-        None | DdsRequiredServiceInstance.ShortNameFragments
+        DdsRequiredServiceInstance.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -140,7 +140,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -148,7 +148,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -156,7 +156,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -164,7 +164,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -172,7 +172,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -180,7 +180,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DdsRequiredServiceInstance.Annotations = field(
+    annotations: DdsRequiredServiceInstance.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -188,7 +188,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -197,7 +197,7 @@ class DdsRequiredServiceInstance:
         },
     )
     e_2_e_event_protection_propss: (
-        None | DdsRequiredServiceInstance.E2EEventProtectionPropss
+        DdsRequiredServiceInstance.E2EEventProtectionPropss | None
     ) = field(
         default=None,
         metadata={
@@ -207,7 +207,7 @@ class DdsRequiredServiceInstance:
         },
     )
     e_2_e_method_protection_propss: (
-        None | DdsRequiredServiceInstance.E2EMethodProtectionPropss
+        DdsRequiredServiceInstance.E2EMethodProtectionPropss | None
     ) = field(
         default=None,
         metadata={
@@ -216,7 +216,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secure_com_configs: None | DdsRequiredServiceInstance.SecureComConfigs = (
+    secure_com_configs: DdsRequiredServiceInstance.SecureComConfigs | None = (
         field(
             default=None,
             metadata={
@@ -227,7 +227,7 @@ class DdsRequiredServiceInstance:
         )
     )
     service_interface_deployment_ref: (
-        None | DdsRequiredServiceInstance.ServiceInterfaceDeploymentRef
+        DdsRequiredServiceInstance.ServiceInterfaceDeploymentRef | None
     ) = field(
         default=None,
         metadata={
@@ -236,7 +236,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    qos_profile: None | String = field(
+    qos_profile: String | None = field(
         default=None,
         metadata={
             "name": "QOS-PROFILE",
@@ -244,7 +244,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    domain_id: None | Integer = field(
+    domain_id: Integer | None = field(
         default=None,
         metadata={
             "name": "DOMAIN-ID",
@@ -253,7 +253,7 @@ class DdsRequiredServiceInstance:
         },
     )
     blacklisted_versions: (
-        None | DdsRequiredServiceInstance.BlacklistedVersions
+        DdsRequiredServiceInstance.BlacklistedVersions | None
     ) = field(
         default=None,
         metadata={
@@ -262,7 +262,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_qos_propss: None | DdsRequiredServiceInstance.EventQosPropss = field(
+    event_qos_propss: DdsRequiredServiceInstance.EventQosPropss | None = field(
         default=None,
         metadata={
             "name": "EVENT-QOS-PROPSS",
@@ -271,7 +271,7 @@ class DdsRequiredServiceInstance:
         },
     )
     field_notifier_qos_propss: (
-        None | DdsRequiredServiceInstance.FieldNotifierQosPropss
+        DdsRequiredServiceInstance.FieldNotifierQosPropss | None
     ) = field(
         default=None,
         metadata={
@@ -280,7 +280,7 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_service_instance_id: None | AnyServiceInstanceId = field(
+    required_service_instance_id: AnyServiceInstanceId | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-SERVICE-INSTANCE-ID",
@@ -288,14 +288,14 @@ class DdsRequiredServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -303,7 +303,7 @@ class DdsRequiredServiceInstance:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

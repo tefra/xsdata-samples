@@ -34,7 +34,7 @@ class EthTpConnection:
     class Meta:
         name = "ETH-TP-CONNECTION"
 
-    ident: None | TpConnectionIdent = field(
+    ident: TpConnectionIdent | None = field(
         default=None,
         metadata={
             "name": "IDENT",
@@ -42,7 +42,7 @@ class EthTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_sdu_refs: None | EthTpConnection.TpSduRefs = field(
+    tp_sdu_refs: EthTpConnection.TpSduRefs | None = field(
         default=None,
         metadata={
             "name": "TP-SDU-REFS",
@@ -50,14 +50,14 @@ class EthTpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

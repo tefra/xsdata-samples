@@ -36,7 +36,7 @@ class CoctMt090002Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -59,7 +59,7 @@ class CoctMt090002Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufacturer_model_name: None | Sc = field(
+    manufacturer_model_name: Sc | None = field(
         default=None,
         metadata={
             "name": "manufacturerModelName",
@@ -67,7 +67,7 @@ class CoctMt090002Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    software_name: None | Sc = field(
+    software_name: Sc | None = field(
         default=None,
         metadata={
             "name": "softwareName",
@@ -75,7 +75,7 @@ class CoctMt090002Uv01Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -112,7 +112,7 @@ class CoctMt090002Uv01Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -136,7 +136,7 @@ class CoctMt090002Uv01Organization:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -173,7 +173,7 @@ class CoctMt090002Uv01Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -197,7 +197,7 @@ class CoctMt090002Uv01Person:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -237,7 +237,7 @@ class CoctMt090002Uv01AssignedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -261,7 +261,7 @@ class CoctMt090002Uv01AssignedEntity:
             "min_occurs": 1,
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -275,7 +275,7 @@ class CoctMt090002Uv01AssignedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090002Uv01Person = field(
+    assigned_person: CoctMt090002Uv01Person | None = field(
         default=None,
         metadata={
             "name": "assignedPerson",
@@ -284,7 +284,7 @@ class CoctMt090002Uv01AssignedEntity:
             "nillable": True,
         },
     )
-    assigned_device: None | CoctMt090002Uv01Device = field(
+    assigned_device: CoctMt090002Uv01Device | None = field(
         default=None,
         metadata={
             "name": "assignedDevice",
@@ -293,7 +293,7 @@ class CoctMt090002Uv01AssignedEntity:
             "nillable": True,
         },
     )
-    assigned_organization: None | CoctMt090002Uv01Organization = field(
+    assigned_organization: CoctMt090002Uv01Organization | None = field(
         default=None,
         metadata={
             "name": "assignedOrganization",
@@ -302,7 +302,7 @@ class CoctMt090002Uv01AssignedEntity:
             "nillable": True,
         },
     )
-    represented_organization: None | CoctMt150002Uv01Organization = field(
+    represented_organization: CoctMt150002Uv01Organization | None = field(
         metadata={
             "name": "representedOrganization",
             "type": "Element",
@@ -310,7 +310,7 @@ class CoctMt090002Uv01AssignedEntity:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

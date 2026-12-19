@@ -76,21 +76,21 @@ class FxrateRequestHeader:
             "type": "Element",
         }
     )
-    payment_mean_coded: None | PaymentMeanCoded = field(
+    payment_mean_coded: PaymentMeanCoded | None = field(
         default=None,
         metadata={
             "name": "PaymentMeanCoded",
             "type": "Element",
         },
     )
-    payment_mean_coded_other: None | PaymentMeanCodedOther = field(
+    payment_mean_coded_other: PaymentMeanCodedOther | None = field(
         default=None,
         metadata={
             "name": "PaymentMeanCodedOther",
             "type": "Element",
         },
     )
-    payer_party: None | PayerParty = field(
+    payer_party: PayerParty | None = field(
         default=None,
         metadata={
             "name": "PayerParty",
@@ -103,7 +103,7 @@ class FxrateRequestHeader:
             "type": "Element",
         }
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",
@@ -130,14 +130,14 @@ class FxrateRequestDetail:
     class Meta:
         name = "FXRateRequestDetail"
 
-    sequence_number: None | SequenceNumber = field(
+    sequence_number: SequenceNumber | None = field(
         default=None,
         metadata={
             "name": "SequenceNumber",
             "type": "Element",
         },
     )
-    rate_quote_id: None | RateQuoteId = field(
+    rate_quote_id: RateQuoteId | None = field(
         default=None,
         metadata={
             "name": "RateQuoteID",
@@ -162,14 +162,14 @@ class FxrateRequestDetail:
             "type": "Element",
         }
     )
-    debit_amount: None | DebitAmount = field(
+    debit_amount: DebitAmount | None = field(
         default=None,
         metadata={
             "name": "DebitAmount",
             "type": "Element",
         },
     )
-    credit_amount: None | CreditAmount = field(
+    credit_amount: CreditAmount | None = field(
         default=None,
         metadata={
             "name": "CreditAmount",
@@ -177,7 +177,7 @@ class FxrateRequestDetail:
         },
     )
     originating_financial_institution: (
-        None | OriginatingFinancialInstitution
+        OriginatingFinancialInstitution | None
     ) = field(
         default=None,
         metadata={
@@ -185,21 +185,21 @@ class FxrateRequestDetail:
             "type": "Element",
         },
     )
-    card_info: None | CardInfo = field(
+    card_info: CardInfo | None = field(
         default=None,
         metadata={
             "name": "CardInfo",
             "type": "Element",
         },
     )
-    computational_method_coded: None | ComputationalMethodCoded = field(
+    computational_method_coded: ComputationalMethodCoded | None = field(
         default=None,
         metadata={
             "name": "ComputationalMethodCoded",
             "type": "Element",
         },
     )
-    computational_method_coded_other: None | ComputationalMethodCodedOther = (
+    computational_method_coded_other: ComputationalMethodCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -208,42 +208,42 @@ class FxrateRequestDetail:
             },
         )
     )
-    fxquote_type_coded: None | FxquoteTypeCoded = field(
+    fxquote_type_coded: FxquoteTypeCoded | None = field(
         default=None,
         metadata={
             "name": "FXQuoteTypeCoded",
             "type": "Element",
         },
     )
-    fxquote_type_coded_other: None | FxquoteTypeCodedOther = field(
+    fxquote_type_coded_other: FxquoteTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "FXQuoteTypeCodedOther",
             "type": "Element",
         },
     )
-    list_of_reference: None | ListOfReference = field(
+    list_of_reference: ListOfReference | None = field(
         default=None,
         metadata={
             "name": "ListOfReference",
             "type": "Element",
         },
     )
-    payee_party: None | PayeeParty = field(
+    payee_party: PayeeParty | None = field(
         default=None,
         metadata={
             "name": "PayeeParty",
             "type": "Element",
         },
     )
-    payer_party: None | PayerParty = field(
+    payer_party: PayerParty | None = field(
         default=None,
         metadata={
             "name": "PayerParty",
             "type": "Element",
         },
     )
-    fxrate_request_note: None | FxrateRequestNote = field(
+    fxrate_request_note: FxrateRequestNote | None = field(
         default=None,
         metadata={
             "name": "FXRateRequestNote",
@@ -278,14 +278,14 @@ class FxrateRequest:
             "type": "Element",
         }
     )
-    list_of_fxrate_request_detail: None | ListOfFxrateRequestDetail = field(
+    list_of_fxrate_request_detail: ListOfFxrateRequestDetail | None = field(
         default=None,
         metadata={
             "name": "ListOfFXRateRequestDetail",
             "type": "Element",
         },
     )
-    fxrate_request_summary: None | FxrateRequestSummary = field(
+    fxrate_request_summary: FxrateRequestSummary | None = field(
         default=None,
         metadata={
             "name": "FXRateRequestSummary",

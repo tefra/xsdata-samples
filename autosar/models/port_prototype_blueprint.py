@@ -139,7 +139,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PortPrototypeBlueprint.ShortNameFragments = (
+    short_name_fragments: PortPrototypeBlueprint.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -149,7 +149,7 @@ class PortPrototypeBlueprint:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -157,7 +157,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -165,7 +165,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -173,7 +173,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -181,7 +181,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -189,7 +189,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PortPrototypeBlueprint.Annotations = field(
+    annotations: PortPrototypeBlueprint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -197,7 +197,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -205,7 +205,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | PortPrototypeBlueprint.BlueprintPolicys = field(
+    blueprint_policys: PortPrototypeBlueprint.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -213,7 +213,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -221,7 +221,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    init_values: None | PortPrototypeBlueprint.InitValues = field(
+    init_values: PortPrototypeBlueprint.InitValues | None = field(
         default=None,
         metadata={
             "name": "INIT-VALUES",
@@ -229,7 +229,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    interface_ref: None | PortPrototypeBlueprint.InterfaceRef = field(
+    interface_ref: PortPrototypeBlueprint.InterfaceRef | None = field(
         default=None,
         metadata={
             "name": "INTERFACE-REF",
@@ -237,7 +237,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    provided_com_specs: None | PortPrototypeBlueprint.ProvidedComSpecs = field(
+    provided_com_specs: PortPrototypeBlueprint.ProvidedComSpecs | None = field(
         default=None,
         metadata={
             "name": "PROVIDED-COM-SPECS",
@@ -245,7 +245,7 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_com_specs: None | PortPrototypeBlueprint.RequiredComSpecs = field(
+    required_com_specs: PortPrototypeBlueprint.RequiredComSpecs | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-COM-SPECS",
@@ -253,14 +253,14 @@ class PortPrototypeBlueprint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -268,7 +268,7 @@ class PortPrototypeBlueprint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

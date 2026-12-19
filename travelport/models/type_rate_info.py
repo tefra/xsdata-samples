@@ -31,42 +31,42 @@ class TypeRateInfo:
     class Meta:
         name = "typeRateInfo"
 
-    rate_for_period: None | str = field(
+    rate_for_period: str | None = field(
         default=None,
         metadata={
             "name": "RateForPeriod",
             "type": "Attribute",
         },
     )
-    number_of_periods: None | int = field(
+    number_of_periods: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfPeriods",
             "type": "Attribute",
         },
     )
-    unlimited_mileage: None | bool = field(
+    unlimited_mileage: bool | None = field(
         default=None,
         metadata={
             "name": "UnlimitedMileage",
             "type": "Attribute",
         },
     )
-    mileage_allowance: None | int = field(
+    mileage_allowance: int | None = field(
         default=None,
         metadata={
             "name": "MileageAllowance",
             "type": "Attribute",
         },
     )
-    units: None | TypeDistance = field(
+    units: TypeDistance | None = field(
         default=None,
         metadata={
             "name": "Units",
             "type": "Attribute",
         },
     )
-    extra_mileage_charge: None | str = field(
+    extra_mileage_charge: str | None = field(
         default=None,
         metadata={
             "name": "ExtraMileageCharge",

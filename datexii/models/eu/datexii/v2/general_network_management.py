@@ -37,7 +37,7 @@ class GeneralNetworkManagement(NetworkManagement):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    traffic_manually_directed_by: None | PersonCategoryEnum = field(
+    traffic_manually_directed_by: PersonCategoryEnum | None = field(
         default=None,
         metadata={
             "name": "trafficManuallyDirectedBy",
@@ -45,7 +45,7 @@ class GeneralNetworkManagement(NetworkManagement):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    general_network_management_extension: None | ExtensionType = field(
+    general_network_management_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "generalNetworkManagementExtension",

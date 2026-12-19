@@ -45,7 +45,7 @@ class CouplingPortTrafficClassAssignment:
         }
     )
     short_name_fragments: (
-        None | CouplingPortTrafficClassAssignment.ShortNameFragments
+        CouplingPortTrafficClassAssignment.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -54,7 +54,7 @@ class CouplingPortTrafficClassAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    prioritys: None | CouplingPortTrafficClassAssignment.Prioritys = field(
+    prioritys: CouplingPortTrafficClassAssignment.Prioritys | None = field(
         default=None,
         metadata={
             "name": "PRIORITYS",
@@ -62,7 +62,7 @@ class CouplingPortTrafficClassAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    traffic_class: None | PositiveInteger = field(
+    traffic_class: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TRAFFIC-CLASS",
@@ -70,14 +70,14 @@ class CouplingPortTrafficClassAssignment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

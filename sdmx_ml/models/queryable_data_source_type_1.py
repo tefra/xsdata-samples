@@ -35,7 +35,7 @@ class QueryableDataSourceType1:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common",
         }
     )
-    wsdlurl: None | str = field(
+    wsdlurl: str | None = field(
         default=None,
         metadata={
             "name": "WSDLURL",
@@ -43,7 +43,7 @@ class QueryableDataSourceType1:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/common",
         },
     )
-    wadlurl: None | str = field(
+    wadlurl: str | None = field(
         default=None,
         metadata={
             "name": "WADLURL",

@@ -34,8 +34,7 @@ class OpenTransportModeValueStructure(TypeOfValueVersionStructure):
         }
     )
     choice: (
-        None
-        | AirSubmode
+        AirSubmode
         | BusSubmode
         | CoachSubmode
         | FunicularSubmode
@@ -47,6 +46,7 @@ class OpenTransportModeValueStructure(TypeOfValueVersionStructure):
         | SnowAndIceSubmode
         | TaxiSubmode
         | SelfDriveSubmode
+        | None
     ) = field(
         default=None,
         metadata={
@@ -115,7 +115,7 @@ class OpenTransportModeValueStructure(TypeOfValueVersionStructure):
             ),
         },
     )
-    submode_ref: None | SubmodeRef = field(
+    submode_ref: SubmodeRef | None = field(
         default=None,
         metadata={
             "name": "SubmodeRef",

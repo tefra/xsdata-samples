@@ -26,7 +26,7 @@ class PointsOnLinkRelStructure(StrictContainmentAggregationStructure):
             "min_occurs": 1,
         },
     )
-    line_string: None | LineStringType = field(
+    line_string: LineStringType | None = field(
         default=None,
         metadata={
             "name": "LineString",

@@ -41,7 +41,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
         name = "StopPointInJourneyPattern_VersionedChildStructure"
 
     scheduled_stop_point_ref: (
-        None | FareScheduledStopPointRef | ScheduledStopPointRef
+        FareScheduledStopPointRef | ScheduledStopPointRef | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             ),
         },
     )
-    onward_timing_link_ref: None | TimingLinkRefStructure = field(
+    onward_timing_link_ref: TimingLinkRefStructure | None = field(
         default=None,
         metadata={
             "name": "OnwardTimingLinkRef",
@@ -68,7 +68,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_wait_point: None | bool = field(
+    is_wait_point: bool | None = field(
         default=None,
         metadata={
             "name": "IsWaitPoint",
@@ -78,7 +78,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
         },
     )
     wait_time_or_wait_times: (
-        None | XmlDuration | JourneyPatternWaitTimesRelStructure
+        XmlDuration | JourneyPatternWaitTimesRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -97,14 +97,14 @@ class StopPointInJourneyPatternVersionedChildStructure(
             ),
         },
     )
-    headways: None | JourneyPatternHeadwaysRelStructure = field(
+    headways: JourneyPatternHeadwaysRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    onward_service_link_ref: None | ServiceLinkRefStructure = field(
+    onward_service_link_ref: ServiceLinkRefStructure | None = field(
         default=None,
         metadata={
             "name": "OnwardServiceLinkRef",
@@ -112,7 +112,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    for_alighting: None | bool = field(
+    for_alighting: bool | None = field(
         default=None,
         metadata={
             "name": "ForAlighting",
@@ -121,7 +121,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "empty_value": "true",
         },
     )
-    for_boarding: None | bool = field(
+    for_boarding: bool | None = field(
         default=None,
         metadata={
             "name": "ForBoarding",
@@ -131,7 +131,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
         },
     )
     alighting_side_in_direction_of_travel: (
-        None | SideInDirectionOfTravelEnumeration
+        SideInDirectionOfTravelEnumeration | None
     ) = field(
         default=None,
         metadata={
@@ -141,7 +141,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
         },
     )
     boarding_side_in_direction_of_travel: (
-        None | SideInDirectionOfTravelEnumeration
+        SideInDirectionOfTravelEnumeration | None
     ) = field(
         default=None,
         metadata={
@@ -151,7 +151,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
         },
     )
     destination_display_ref_or_destination_display_view: (
-        None | DestinationDisplayRef | DestinationDisplayView
+        DestinationDisplayRef | DestinationDisplayView | None
     ) = field(
         default=None,
         metadata={
@@ -170,14 +170,14 @@ class StopPointInJourneyPatternVersionedChildStructure(
             ),
         },
     )
-    vias: None | ViasRelStructure = field(
+    vias: ViasRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_point_properties: None | FlexiblePointProperties = field(
+    flexible_point_properties: FlexiblePointProperties | None = field(
         default=None,
         metadata={
             "name": "FlexiblePointProperties",
@@ -185,7 +185,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_destination_display: None | bool = field(
+    change_of_destination_display: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfDestinationDisplay",
@@ -193,7 +193,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_service_requirements: None | bool = field(
+    change_of_service_requirements: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfServiceRequirements",
@@ -201,7 +201,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -209,7 +209,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    request_stop: None | bool = field(
+    request_stop: bool | None = field(
         default=None,
         metadata={
             "name": "RequestStop",
@@ -218,7 +218,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "empty_value": "false",
         },
     )
-    request_method: None | RequestMethodTypeEnumeration = field(
+    request_method: RequestMethodTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "RequestMethod",
@@ -227,7 +227,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "empty_value": "noneRequired",
         },
     )
-    stop_use: None | StopUseEnumeration = field(
+    stop_use: StopUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "StopUse",
@@ -235,7 +235,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_arrangements: None | BookingArrangementsStructure = field(
+    booking_arrangements: BookingArrangementsStructure | None = field(
         default=None,
         metadata={
             "name": "BookingArrangements",
@@ -243,7 +243,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    print: None | bool = field(
+    print: bool | None = field(
         default=None,
         metadata={
             "name": "Print",
@@ -252,7 +252,7 @@ class StopPointInJourneyPatternVersionedChildStructure(
             "empty_value": "true",
         },
     )
-    dynamic: None | DynamicAdvertisementEnumeration = field(
+    dynamic: DynamicAdvertisementEnumeration | None = field(
         default=None,
         metadata={
             "name": "Dynamic",

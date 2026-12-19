@@ -95,7 +95,7 @@ class FixedFieldGroup:
             "max_length": 128,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -104,7 +104,7 @@ class FixedFieldGroup:
             "max_length": 255,
         },
     )
-    component: None | str = field(
+    component: str | None = field(
         default=None,
         metadata={
             "name": "Component",
@@ -112,7 +112,7 @@ class FixedFieldGroup:
             "max_length": 50,
         },
     )
-    correlation_element: None | str = field(
+    correlation_element: str | None = field(
         default=None,
         metadata={
             "name": "CorrelationElement",
@@ -120,7 +120,7 @@ class FixedFieldGroup:
             "max_length": 50,
         },
     )
-    correlation_value: None | str = field(
+    correlation_value: str | None = field(
         default=None,
         metadata={
             "name": "CorrelationValue",
@@ -129,7 +129,7 @@ class FixedFieldGroup:
             "max_length": 128,
         },
     )
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",
@@ -150,35 +150,35 @@ class FixedFieldGroup:
             "type": "Attribute",
         },
     )
-    min_occurs: None | int = field(
+    min_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MinOccurs",
             "type": "Attribute",
         },
     )
-    max_occurs: None | int = field(
+    max_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccurs",
             "type": "Attribute",
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
             "type": "Attribute",
         },
     )
-    min_occurs_override: None | int = field(
+    min_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MinOccursOverride",
             "type": "Attribute",
         },
     )
-    max_occurs_override: None | int = field(
+    max_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccursOverride",
@@ -192,7 +192,7 @@ class FixedFieldGroup:
             "type": "Attribute",
         },
     )
-    read_only: None | bool = field(
+    read_only: bool | None = field(
         default=None,
         metadata={
             "name": "ReadOnly",

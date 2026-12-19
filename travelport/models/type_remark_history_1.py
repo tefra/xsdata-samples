@@ -45,7 +45,7 @@ class TypeRemarkHistory1(TypeKeyElement1):
     class Meta:
         name = "typeRemarkHistory"
 
-    remark_text: None | str = field(
+    remark_text: str | None = field(
         default=None,
         metadata={
             "name": "RemarkText",
@@ -55,21 +55,21 @@ class TypeRemarkHistory1(TypeKeyElement1):
             "max_length": 255,
         },
     )
-    type_value: None | TypeRemarkType1 = field(
+    type_value: TypeRemarkType1 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    accounting_remark_type: None | str = field(
+    accounting_remark_type: str | None = field(
         default=None,
         metadata={
             "name": "AccountingRemarkType",
             "type": "Attribute",
         },
     )
-    provider: None | str = field(
+    provider: str | None = field(
         default=None,
         metadata={
             "name": "Provider",
@@ -78,14 +78,14 @@ class TypeRemarkHistory1(TypeKeyElement1):
             "max_length": 5,
         },
     )
-    general_remark_type: None | TypeGeneralRemarkType1 = field(
+    general_remark_type: TypeGeneralRemarkType1 | None = field(
         default=None,
         metadata={
             "name": "GeneralRemarkType",
             "type": "Attribute",
         },
     )
-    category_type: None | str = field(
+    category_type: str | None = field(
         default=None,
         metadata={
             "name": "CategoryType",
@@ -93,14 +93,14 @@ class TypeRemarkHistory1(TypeKeyElement1):
             "max_length": 3,
         },
     )
-    supplier_type: None | TypeSupplierType1 = field(
+    supplier_type: TypeSupplierType1 | None = field(
         default=None,
         metadata={
             "name": "SupplierType",
             "type": "Attribute",
         },
     )
-    supplier: None | str = field(
+    supplier: str | None = field(
         default=None,
         metadata={
             "name": "Supplier",
@@ -108,7 +108,7 @@ class TypeRemarkHistory1(TypeKeyElement1):
             "max_length": 6,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

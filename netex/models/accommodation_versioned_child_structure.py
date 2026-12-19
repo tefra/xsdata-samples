@@ -23,7 +23,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "Accommodation_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -31,7 +31,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    service_facility_set_ref: None | ServiceFacilitySetRef = field(
+    service_facility_set_ref: ServiceFacilitySetRef | None = field(
         default=None,
         metadata={
             "name": "ServiceFacilitySetRef",
@@ -39,7 +39,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_class: None | FareClass = field(
+    fare_class: FareClass | None = field(
         default=None,
         metadata={
             "name": "FareClass",
@@ -47,7 +47,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    class_of_use_ref: None | ClassOfUseRef = field(
+    class_of_use_ref: ClassOfUseRef | None = field(
         default=None,
         metadata={
             "name": "ClassOfUseRef",
@@ -55,7 +55,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accommodation_facility: None | AccommodationFacility = field(
+    accommodation_facility: AccommodationFacility | None = field(
         default=None,
         metadata={
             "name": "AccommodationFacility",
@@ -63,7 +63,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    couchette_facility: None | CouchetteFacility = field(
+    couchette_facility: CouchetteFacility | None = field(
         default=None,
         metadata={
             "name": "CouchetteFacility",
@@ -71,7 +71,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_number_of_berths: None | int = field(
+    maximum_number_of_berths: int | None = field(
         default=None,
         metadata={
             "name": "MaximumNumberOfBerths",
@@ -79,7 +79,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    berth_facility: None | BerthFacility = field(
+    berth_facility: BerthFacility | None = field(
         default=None,
         metadata={
             "name": "BerthFacility",
@@ -87,7 +87,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    shower_facility: None | SanitaryFacilityEnumeration = field(
+    shower_facility: SanitaryFacilityEnumeration | None = field(
         default=None,
         metadata={
             "name": "ShowerFacility",
@@ -96,7 +96,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "empty_value": "none",
         },
     )
-    toilet_facility: None | SanitaryFacilityEnumeration = field(
+    toilet_facility: SanitaryFacilityEnumeration | None = field(
         default=None,
         metadata={
             "name": "ToiletFacility",
@@ -105,7 +105,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "empty_value": "none",
         },
     )
-    gender_limitation: None | GenderLimitation = field(
+    gender_limitation: GenderLimitation | None = field(
         default=None,
         metadata={
             "name": "GenderLimitation",
@@ -113,7 +113,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    nuisance_facility_list: None | NuisanceFacilityList = field(
+    nuisance_facility_list: NuisanceFacilityList | None = field(
         default=None,
         metadata={
             "name": "NuisanceFacilityList",
@@ -121,7 +121,7 @@ class AccommodationVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    passenger_comms_facility_list: None | PassengerCommsFacilityList = field(
+    passenger_comms_facility_list: PassengerCommsFacilityList | None = field(
         default=None,
         metadata={
             "name": "PassengerCommsFacilityList",

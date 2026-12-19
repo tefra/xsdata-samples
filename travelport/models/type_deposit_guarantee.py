@@ -58,56 +58,56 @@ class TypeDepositGuarantee:
             "type": "Attribute",
         }
     )
-    type_value: None | TypeDepositGuaranteeType = field(
+    type_value: TypeDepositGuaranteeType | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    percent: None | Decimal = field(
+    percent: Decimal | None = field(
         default=None,
         metadata={
             "name": "Percent",
             "type": "Attribute",
         },
     )
-    due_date: None | XmlDate = field(
+    due_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DueDate",
             "type": "Attribute",
         },
     )
-    number_of_days: None | int = field(
+    number_of_days: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfDays",
             "type": "Attribute",
         },
     )
-    option_type: None | TypeDepositGuaranteeOptionType = field(
+    option_type: TypeDepositGuaranteeOptionType | None = field(
         default=None,
         metadata={
             "name": "OptionType",
             "type": "Attribute",
         },
     )
-    required: None | bool = field(
+    required: bool | None = field(
         default=None,
         metadata={
             "name": "Required",
             "type": "Attribute",
         },
     )
-    requirement_passed: None | bool = field(
+    requirement_passed: bool | None = field(
         default=None,
         metadata={
             "name": "RequirementPassed",

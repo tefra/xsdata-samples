@@ -74,14 +74,14 @@ class Contract2(TypeKeyTaggedElement2):
             "type": "Attribute",
         }
     )
-    expiration_date: None | XmlDate = field(
+    expiration_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpirationDate",
             "type": "Attribute",
         },
     )
-    discount_percentage: None | str = field(
+    discount_percentage: str | None = field(
         default=None,
         metadata={
             "name": "DiscountPercentage",
@@ -89,7 +89,7 @@ class Contract2(TypeKeyTaggedElement2):
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    discount_value: None | str = field(
+    discount_value: str | None = field(
         default=None,
         metadata={
             "name": "DiscountValue",
@@ -104,7 +104,7 @@ class Contract2(TypeKeyTaggedElement2):
             "max_length": 50,
         }
     )
-    promotional_designator_name: None | str = field(
+    promotional_designator_name: str | None = field(
         default=None,
         metadata={
             "name": "PromotionalDesignatorName",
@@ -113,7 +113,7 @@ class Contract2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -122,7 +122,7 @@ class Contract2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

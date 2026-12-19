@@ -14,7 +14,7 @@ class RoundingStepVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "RoundingStep_VersionedChildStructure"
 
-    rounding_step_ref: None | RoundingStepRef = field(
+    rounding_step_ref: RoundingStepRef | None = field(
         default=None,
         metadata={
             "name": "RoundingStepRef",

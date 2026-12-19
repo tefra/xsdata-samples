@@ -156,7 +156,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | NvBlockSwComponentType.ShortNameFragments = (
+    short_name_fragments: NvBlockSwComponentType.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -166,7 +166,7 @@ class NvBlockSwComponentType:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -174,7 +174,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -182,7 +182,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -190,7 +190,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -198,7 +198,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -206,7 +206,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | NvBlockSwComponentType.Annotations = field(
+    annotations: NvBlockSwComponentType.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -214,7 +214,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -222,7 +222,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | NvBlockSwComponentType.BlueprintPolicys = field(
+    blueprint_policys: NvBlockSwComponentType.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -230,7 +230,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -239,7 +239,7 @@ class NvBlockSwComponentType:
         },
     )
     sw_component_documentations: (
-        None | NvBlockSwComponentType.SwComponentDocumentations
+        NvBlockSwComponentType.SwComponentDocumentations | None
     ) = field(
         default=None,
         metadata={
@@ -248,7 +248,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    consistency_needss: None | NvBlockSwComponentType.ConsistencyNeedss = (
+    consistency_needss: NvBlockSwComponentType.ConsistencyNeedss | None = (
         field(
             default=None,
             metadata={
@@ -258,7 +258,7 @@ class NvBlockSwComponentType:
             },
         )
     )
-    ports: None | NvBlockSwComponentType.Ports = field(
+    ports: NvBlockSwComponentType.Ports | None = field(
         default=None,
         metadata={
             "name": "PORTS",
@@ -266,7 +266,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_groups: None | NvBlockSwComponentType.PortGroups = field(
+    port_groups: NvBlockSwComponentType.PortGroups | None = field(
         default=None,
         metadata={
             "name": "PORT-GROUPS",
@@ -274,7 +274,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unit_group_refs: None | NvBlockSwComponentType.UnitGroupRefs = field(
+    unit_group_refs: NvBlockSwComponentType.UnitGroupRefs | None = field(
         default=None,
         metadata={
             "name": "UNIT-GROUP-REFS",
@@ -282,7 +282,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    internal_behaviors: None | NvBlockSwComponentType.InternalBehaviors = (
+    internal_behaviors: NvBlockSwComponentType.InternalBehaviors | None = (
         field(
             default=None,
             metadata={
@@ -292,7 +292,7 @@ class NvBlockSwComponentType:
             },
         )
     )
-    symbol_props: None | SymbolProps = field(
+    symbol_props: SymbolProps | None = field(
         default=None,
         metadata={
             "name": "SYMBOL-PROPS",
@@ -301,7 +301,7 @@ class NvBlockSwComponentType:
         },
     )
     bulk_nv_data_descriptors: (
-        None | NvBlockSwComponentType.BulkNvDataDescriptors
+        NvBlockSwComponentType.BulkNvDataDescriptors | None
     ) = field(
         default=None,
         metadata={
@@ -310,7 +310,7 @@ class NvBlockSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nv_block_descriptors: None | NvBlockSwComponentType.NvBlockDescriptors = (
+    nv_block_descriptors: NvBlockSwComponentType.NvBlockDescriptors | None = (
         field(
             default=None,
             metadata={
@@ -320,14 +320,14 @@ class NvBlockSwComponentType:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -335,7 +335,7 @@ class NvBlockSwComponentType:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

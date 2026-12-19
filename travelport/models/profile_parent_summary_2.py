@@ -42,7 +42,7 @@ class ProfileParentSummary2:
         name = "ProfileParentSummary"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_parent_summary: None | ProfileParentSummary2 = field(
+    profile_parent_summary: ProfileParentSummary2 | None = field(
         default=None,
         metadata={
             "name": "ProfileParentSummary",
@@ -61,7 +61,7 @@ class ProfileParentSummary2:
             "type": "Attribute",
         }
     )
-    provisioning_code: None | str = field(
+    provisioning_code: str | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
@@ -85,7 +85,7 @@ class ProfileParentSummary2:
             "min_inclusive": 0,
         }
     )
-    hierarchy_level_id: None | str = field(
+    hierarchy_level_id: str | None = field(
         default=None,
         metadata={
             "name": "HierarchyLevelID",
@@ -98,7 +98,7 @@ class ProfileParentSummary2:
             "type": "Attribute",
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

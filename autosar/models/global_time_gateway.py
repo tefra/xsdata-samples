@@ -98,7 +98,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | GlobalTimeGateway.ShortNameFragments = field(
+    short_name_fragments: GlobalTimeGateway.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -106,7 +106,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -114,7 +114,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -122,7 +122,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -130,7 +130,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -138,7 +138,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -146,7 +146,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | GlobalTimeGateway.Annotations = field(
+    annotations: GlobalTimeGateway.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -154,7 +154,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    host_ref: None | GlobalTimeGateway.HostRef = field(
+    host_ref: GlobalTimeGateway.HostRef | None = field(
         default=None,
         metadata={
             "name": "HOST-REF",
@@ -162,7 +162,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    master_ref: None | GlobalTimeGateway.MasterRef = field(
+    master_ref: GlobalTimeGateway.MasterRef | None = field(
         default=None,
         metadata={
             "name": "MASTER-REF",
@@ -170,7 +170,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    slave_ref: None | GlobalTimeGateway.SlaveRef = field(
+    slave_ref: GlobalTimeGateway.SlaveRef | None = field(
         default=None,
         metadata={
             "name": "SLAVE-REF",
@@ -178,7 +178,7 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -186,14 +186,14 @@ class GlobalTimeGateway:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -201,7 +201,7 @@ class GlobalTimeGateway:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

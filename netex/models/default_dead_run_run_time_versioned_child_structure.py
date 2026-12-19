@@ -26,7 +26,7 @@ class DefaultDeadRunRunTimeVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    dead_run_ref: None | DeadRunRef = field(
+    dead_run_ref: DeadRunRef | None = field(
         default=None,
         metadata={
             "name": "DeadRunRef",

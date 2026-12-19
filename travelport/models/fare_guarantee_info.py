@@ -25,7 +25,7 @@ class FareGuaranteeInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    guarantee_date: None | XmlDate = field(
+    guarantee_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "GuaranteeDate",

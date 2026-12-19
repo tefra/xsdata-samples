@@ -51,77 +51,77 @@ class RateInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    policy_codes_list: None | TypePolicyCodesList1 = field(
+    policy_codes_list: TypePolicyCodesList1 | None = field(
         default=None,
         metadata={
             "name": "PolicyCodesList",
             "type": "Element",
         },
     )
-    minimum_amount: None | str = field(
+    minimum_amount: str | None = field(
         default=None,
         metadata={
             "name": "MinimumAmount",
             "type": "Attribute",
         },
     )
-    approximate_minimum_amount: None | str = field(
+    approximate_minimum_amount: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateMinimumAmount",
             "type": "Attribute",
         },
     )
-    min_amount_rate_changed: None | bool = field(
+    min_amount_rate_changed: bool | None = field(
         default=None,
         metadata={
             "name": "MinAmountRateChanged",
             "type": "Attribute",
         },
     )
-    maximum_amount: None | str = field(
+    maximum_amount: str | None = field(
         default=None,
         metadata={
             "name": "MaximumAmount",
             "type": "Attribute",
         },
     )
-    approximate_maximum_amount: None | str = field(
+    approximate_maximum_amount: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateMaximumAmount",
             "type": "Attribute",
         },
     )
-    max_amount_rate_changed: None | bool = field(
+    max_amount_rate_changed: bool | None = field(
         default=None,
         metadata={
             "name": "MaxAmountRateChanged",
             "type": "Attribute",
         },
     )
-    minimum_stay_amount: None | str = field(
+    minimum_stay_amount: str | None = field(
         default=None,
         metadata={
             "name": "MinimumStayAmount",
             "type": "Attribute",
         },
     )
-    approximate_minimum_stay_amount: None | str = field(
+    approximate_minimum_stay_amount: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateMinimumStayAmount",
             "type": "Attribute",
         },
     )
-    commission: None | str = field(
+    commission: str | None = field(
         default=None,
         metadata={
             "name": "Commission",
             "type": "Attribute",
         },
     )
-    rate_supplier: None | str = field(
+    rate_supplier: str | None = field(
         default=None,
         metadata={
             "name": "RateSupplier",
@@ -129,21 +129,21 @@ class RateInfo:
             "max_length": 64,
         },
     )
-    rate_supplier_logo: None | str = field(
+    rate_supplier_logo: str | None = field(
         default=None,
         metadata={
             "name": "RateSupplierLogo",
             "type": "Attribute",
         },
     )
-    min_in_policy: None | bool = field(
+    min_in_policy: bool | None = field(
         default=None,
         metadata={
             "name": "MinInPolicy",
             "type": "Attribute",
         },
     )
-    max_in_policy: None | bool = field(
+    max_in_policy: bool | None = field(
         default=None,
         metadata={
             "name": "MaxInPolicy",

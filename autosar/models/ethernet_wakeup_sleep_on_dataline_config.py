@@ -144,7 +144,7 @@ class EthernetWakeupSleepOnDatalineConfig:
         }
     )
     short_name_fragments: (
-        None | EthernetWakeupSleepOnDatalineConfig.ShortNameFragments
+        EthernetWakeupSleepOnDatalineConfig.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -153,7 +153,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -161,7 +161,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -169,7 +169,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -177,7 +177,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -185,7 +185,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -193,7 +193,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EthernetWakeupSleepOnDatalineConfig.Annotations = (
+    annotations: EthernetWakeupSleepOnDatalineConfig.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -203,7 +203,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             },
         )
     )
-    sleep_mode_execution_delay: None | TimeValue = field(
+    sleep_mode_execution_delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SLEEP-MODE-EXECUTION-DELAY",
@@ -211,7 +211,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sleep_repetition_delay_of_sleep_request: None | TimeValue = field(
+    sleep_repetition_delay_of_sleep_request: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SLEEP-REPETITION-DELAY-OF-SLEEP-REQUEST",
@@ -219,7 +219,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sleep_repetitions_of_sleep_request: None | PositiveInteger = field(
+    sleep_repetitions_of_sleep_request: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SLEEP-REPETITIONS-OF-SLEEP-REQUEST",
@@ -227,7 +227,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_forward_local_enabled: None | Boolean = field(
+    wakeup_forward_local_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-FORWARD-LOCAL-ENABLED",
@@ -235,7 +235,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_forward_remote_enabled: None | Boolean = field(
+    wakeup_forward_remote_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-FORWARD-REMOTE-ENABLED",
@@ -243,7 +243,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_local_detection_time: None | TimeValue = field(
+    wakeup_local_detection_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-LOCAL-DETECTION-TIME",
@@ -251,7 +251,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_local_duration_time: None | TimeValue = field(
+    wakeup_local_duration_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-LOCAL-DURATION-TIME",
@@ -259,7 +259,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_local_enabled: None | Boolean = field(
+    wakeup_local_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-LOCAL-ENABLED",
@@ -267,7 +267,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_remote_enabled: None | Boolean = field(
+    wakeup_remote_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-REMOTE-ENABLED",
@@ -275,7 +275,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_repetition_delay_of_wakeup_request: None | TimeValue = field(
+    wakeup_repetition_delay_of_wakeup_request: TimeValue | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-REPETITION-DELAY-OF-WAKEUP-REQUEST",
@@ -283,7 +283,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wakeup_repetitions_of_wakeup_request: None | PositiveInteger = field(
+    wakeup_repetitions_of_wakeup_request: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "WAKEUP-REPETITIONS-OF-WAKEUP-REQUEST",
@@ -291,14 +291,14 @@ class EthernetWakeupSleepOnDatalineConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -306,7 +306,7 @@ class EthernetWakeupSleepOnDatalineConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

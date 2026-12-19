@@ -66,14 +66,14 @@ class AccountingReference1(TypeKeyElement1):
             "max_length": 255,
         }
     )
-    account_id: None | int = field(
+    account_id: int | None = field(
         default=None,
         metadata={
             "name": "AccountID",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -82,7 +82,7 @@ class AccountingReference1(TypeKeyElement1):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

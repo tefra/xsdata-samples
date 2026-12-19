@@ -176,7 +176,7 @@ class TRetInutNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    signature: None | Signature = field(
+    signature: Signature | None = field(
         default=None,
         metadata={
             "name": "Signature",
@@ -263,7 +263,7 @@ class TRetInutNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             }
         )
-        ano: None | str = field(
+        ano: str | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -272,7 +272,7 @@ class TRetInutNFe:
                 "pattern": r"[0-9]{2}",
             },
         )
-        cnpj: None | str = field(
+        cnpj: str | None = field(
             default=None,
             metadata={
                 "name": "CNPJ",
@@ -283,14 +283,14 @@ class TRetInutNFe:
                 "pattern": r"[0-9A-Z]{12}[0-9]{2}",
             },
         )
-        mod: None | TMod = field(
+        mod: TMod | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        serie: None | str = field(
+        serie: str | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -299,7 +299,7 @@ class TRetInutNFe:
                 "pattern": r"0|[1-9]{1}[0-9]{0,2}",
             },
         )
-        n_nfini: None | str = field(
+        n_nfini: str | None = field(
             default=None,
             metadata={
                 "name": "nNFIni",
@@ -309,7 +309,7 @@ class TRetInutNFe:
                 "pattern": r"[1-9]{1}[0-9]{0,8}",
             },
         )
-        n_nffin: None | str = field(
+        n_nffin: str | None = field(
             default=None,
             metadata={
                 "name": "nNFFin",
@@ -328,7 +328,7 @@ class TRetInutNFe:
                 "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
             }
         )
-        n_prot: None | str = field(
+        n_prot: str | None = field(
             default=None,
             metadata={
                 "name": "nProt",
@@ -339,7 +339,7 @@ class TRetInutNFe:
                 "pattern": r"[0-9]{15}|[0-9]{17}",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "name": "Id",

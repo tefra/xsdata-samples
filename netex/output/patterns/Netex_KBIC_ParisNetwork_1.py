@@ -1156,8 +1156,8 @@ obj = PublicationDelivery(
                                             value='Stop 1'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1184,8 +1184,8 @@ obj = PublicationDelivery(
                                             value='Stop 2'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1197,7 +1197,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='spq:RL_Rt001o_02to03'
                                                     ),
-                                                    distance=Decimal('50')
+                                                    distance=Decimal(50)
                                                 ),
                                             ]
                                         ),
@@ -1213,8 +1213,8 @@ obj = PublicationDelivery(
                                             value='Stop 3'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1226,7 +1226,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='spq:RL_Rt001o_04to05'
                                                     ),
-                                                    distance=Decimal('30')
+                                                    distance=Decimal(30)
                                                 ),
                                             ]
                                         ),
@@ -1242,8 +1242,8 @@ obj = PublicationDelivery(
                                             value='Stop 4'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1255,7 +1255,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='spq:RL_Rt001o_05to06'
                                                     ),
-                                                    distance=Decimal('25')
+                                                    distance=Decimal(25)
                                                 ),
                                             ]
                                         ),
@@ -1271,8 +1271,8 @@ obj = PublicationDelivery(
                                             value='Stop 5'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1284,7 +1284,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='spq:RL_Rt001o_07to08'
                                                     ),
-                                                    distance=Decimal('20')
+                                                    distance=Decimal(20)
                                                 ),
                                             ]
                                         ),
@@ -1300,8 +1300,8 @@ obj = PublicationDelivery(
                                             value='Stop 6'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1313,7 +1313,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='spq:RL_Rt001o_08to09'
                                                     ),
-                                                    distance=Decimal('20')
+                                                    distance=Decimal(20)
                                                 ),
                                             ]
                                         ),
@@ -1329,8 +1329,8 @@ obj = PublicationDelivery(
                                             value='Stop 7'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1342,7 +1342,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='spq:RL_Rt001o_09to10'
                                                     ),
-                                                    distance=Decimal('5')
+                                                    distance=Decimal(5)
                                                 ),
                                             ]
                                         ),
@@ -1358,8 +1358,8 @@ obj = PublicationDelivery(
                                             value='Stop 8'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1371,7 +1371,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='spq:RL_Rt001o_09to10'
                                                     ),
-                                                    distance=Decimal('50')
+                                                    distance=Decimal(50)
                                                 ),
                                             ]
                                         ),
@@ -1387,8 +1387,8 @@ obj = PublicationDelivery(
                                             value='Stop 9'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1415,8 +1415,8 @@ obj = PublicationDelivery(
                                             value='Stop 10'
                                         ),
                                         location=LocationStructure2(
-                                            longitude=Decimal('-180'),
-                                            latitude=Decimal('53')
+                                            longitude=Decimal(-180),
+                                            latitude=Decimal(53)
                                         ),
                                         projections=ProjectionsRelStructure(
                                             projection_ref_or_projection=[
@@ -1461,7 +1461,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_02to03'
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('40')
+                                                        distance_from_start=Decimal(40)
                                                     )
                                                 ),
                                             ]
@@ -1499,7 +1499,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_02to03'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('40')
+                                                        distance_from_start=Decimal(40)
                                                     )
                                                 ),
                                                 LinkProjection(
@@ -1528,7 +1528,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_04to05'
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('35')
+                                                        distance_from_start=Decimal(35)
                                                     )
                                                 ),
                                             ]
@@ -1566,7 +1566,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_04to05'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('40')
+                                                        distance_from_start=Decimal(40)
                                                     )
                                                 ),
                                                 LinkProjection(
@@ -1582,7 +1582,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_05to06'
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('35')
+                                                        distance_from_start=Decimal(35)
                                                     )
                                                 ),
                                             ]
@@ -1620,7 +1620,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_05to06'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('35')
+                                                        distance_from_start=Decimal(35)
                                                     )
                                                 ),
                                                 LinkProjection(
@@ -1649,7 +1649,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_07to08'
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('45')
+                                                        distance_from_start=Decimal(45)
                                                     )
                                                 ),
                                             ]
@@ -1687,7 +1687,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_07to08'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('45')
+                                                        distance_from_start=Decimal(45)
                                                     )
                                                 ),
                                                 LinkProjection(
@@ -1703,7 +1703,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_08to09'
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('20')
+                                                        distance_from_start=Decimal(20)
                                                     )
                                                 ),
                                             ]
@@ -1741,7 +1741,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_08to09'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('20')
+                                                        distance_from_start=Decimal(20)
                                                     )
                                                 ),
                                                 LinkProjection(
@@ -1757,7 +1757,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_09to10'
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('10')
+                                                        distance_from_start=Decimal(10)
                                                     )
                                                 ),
                                             ]
@@ -1795,10 +1795,10 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_09to10'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('10')
+                                                        distance_from_start=Decimal(10)
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('50')
+                                                        distance_from_start=Decimal(50)
                                                     )
                                                 ),
                                             ]
@@ -1836,7 +1836,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_09to10'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('50')
+                                                        distance_from_start=Decimal(50)
                                                     )
                                                 ),
                                             ]
@@ -2350,7 +2350,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='spq:RL_Rt001o_05to06'
                                                     ),
-                                                    distance=Decimal('25')
+                                                    distance=Decimal(25)
                                                 ),
                                             ]
                                         )
@@ -2459,7 +2459,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_04to05'
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('55')
+                                                        distance_from_start=Decimal(55)
                                                     )
                                                 ),
                                             ]
@@ -2496,7 +2496,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_04to05'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('55')
+                                                        distance_from_start=Decimal(55)
                                                     )
                                                 ),
                                                 LinkProjection(
@@ -2551,7 +2551,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_08to09'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('5')
+                                                        distance_from_start=Decimal(5)
                                                     )
                                                 ),
                                             ]
@@ -2588,10 +2588,10 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_08to09'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('5')
+                                                        distance_from_start=Decimal(5)
                                                     ),
                                                     end_point_on_link_ref_or_end_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('40')
+                                                        distance_from_start=Decimal(40)
                                                     )
                                                 ),
                                             ]
@@ -2628,7 +2628,7 @@ obj = PublicationDelivery(
                                                         ref='spq:RL_Rt001o_08to09'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('40')
+                                                        distance_from_start=Decimal(40)
                                                     )
                                                 ),
                                                 LinkProjection(

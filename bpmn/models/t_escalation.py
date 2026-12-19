@@ -13,20 +13,20 @@ class TEscalation(TRootElement):
     class Meta:
         name = "tEscalation"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    escalation_code: None | str = field(
+    escalation_code: str | None = field(
         default=None,
         metadata={
             "name": "escalationCode",
             "type": "Attribute",
         },
     )
-    structure_ref: None | QName = field(
+    structure_ref: QName | None = field(
         default=None,
         metadata={
             "name": "structureRef",

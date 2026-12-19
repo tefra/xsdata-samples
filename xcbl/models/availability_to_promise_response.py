@@ -81,7 +81,7 @@ class AtpcheckType:
             "type": "Element",
         }
     )
-    atpcheck_type_coded_other: None | AtpcheckTypeCodedOther = field(
+    atpcheck_type_coded_other: AtpcheckTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "ATPCheckTypeCodedOther",
@@ -102,7 +102,7 @@ class Atpresponse:
         }
     )
     availability_to_promise_response_coded_other: (
-        None | AvailabilityToPromiseResponseCodedOther
+        AvailabilityToPromiseResponseCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -123,7 +123,7 @@ class AvailabilityDeliveryOption:
         )
     )
     availability_delivery_option_coded_other: (
-        None | AvailabilityDeliveryOptionCodedOther
+        AvailabilityDeliveryOptionCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -198,7 +198,7 @@ class AvailabilityToPromisePurpose:
         }
     )
     availability_to_promise_purpose_coded_other: (
-        None | AvailabilityToPromisePurposeCodedOther
+        AvailabilityToPromisePurposeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -240,7 +240,7 @@ class AvailabilityToPromiseResponseItemListOfAttachment:
 
 @dataclass(kw_only=True)
 class AvailabilityToPromiseResponseSummary:
-    total_number_of_line_items: None | TotalNumberOfLineItems = field(
+    total_number_of_line_items: TotalNumberOfLineItems | None = field(
         default=None,
         metadata={
             "name": "TotalNumberOfLineItems",
@@ -315,7 +315,7 @@ class AvailabilityToPromiseResponseHeader:
             "type": "Element",
         }
     )
-    list_of_reference_coded: None | ListOfReferenceCoded = field(
+    list_of_reference_coded: ListOfReferenceCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfReferenceCoded",
@@ -328,7 +328,7 @@ class AvailabilityToPromiseResponseHeader:
             "type": "Element",
         }
     )
-    atpcheck_type: None | AtpcheckType = field(
+    atpcheck_type: AtpcheckType | None = field(
         default=None,
         metadata={
             "name": "ATPCheckType",
@@ -341,14 +341,14 @@ class AvailabilityToPromiseResponseHeader:
             "type": "Element",
         }
     )
-    responding_party: None | RespondingParty = field(
+    responding_party: RespondingParty | None = field(
         default=None,
         metadata={
             "name": "RespondingParty",
             "type": "Element",
         },
     )
-    availability_ship_to_party: None | AvailabilityShipToParty = field(
+    availability_ship_to_party: AvailabilityShipToParty | None = field(
         default=None,
         metadata={
             "name": "AvailabilityShipToParty",
@@ -356,7 +356,7 @@ class AvailabilityToPromiseResponseHeader:
         },
     )
     availability_response_header_transport: (
-        None | AvailabilityResponseHeaderTransport
+        AvailabilityResponseHeaderTransport | None
     ) = field(
         default=None,
         metadata={
@@ -364,7 +364,7 @@ class AvailabilityToPromiseResponseHeader:
             "type": "Element",
         },
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",
@@ -372,7 +372,7 @@ class AvailabilityToPromiseResponseHeader:
         },
     )
     availability_response_list_of_attachment: (
-        None | AvailabilityResponseListOfAttachment
+        AvailabilityResponseListOfAttachment | None
     ) = field(
         default=None,
         metadata={
@@ -385,7 +385,7 @@ class AvailabilityToPromiseResponseHeader:
 @dataclass(kw_only=True)
 class AvailabilityToPromiseResponseItemDetail:
     availability_to_promise_item_response: (
-        None | AvailabilityToPromiseItemResponse
+        AvailabilityToPromiseItemResponse | None
     ) = field(
         default=None,
         metadata={
@@ -400,7 +400,7 @@ class AvailabilityToPromiseResponseItemDetail:
         }
     )
     availability_to_promise_response_delivery_detail: (
-        None | AvailabilityToPromiseResponseDeliveryDetail
+        AvailabilityToPromiseResponseDeliveryDetail | None
     ) = field(
         default=None,
         metadata={
@@ -409,7 +409,7 @@ class AvailabilityToPromiseResponseItemDetail:
         },
     )
     availability_to_promise_response_transport_detail: (
-        None | AvailabilityToPromiseResponseTransportDetail
+        AvailabilityToPromiseResponseTransportDetail | None
     ) = field(
         default=None,
         metadata={
@@ -418,7 +418,7 @@ class AvailabilityToPromiseResponseItemDetail:
         },
     )
     availability_to_promise_response_item_list_of_attachment: (
-        None | AvailabilityToPromiseResponseItemListOfAttachment
+        AvailabilityToPromiseResponseItemListOfAttachment | None
     ) = field(
         default=None,
         metadata={
@@ -426,7 +426,7 @@ class AvailabilityToPromiseResponseItemDetail:
             "type": "Element",
         },
     )
-    general_note: None | GeneralNote = field(
+    general_note: GeneralNote | None = field(
         default=None,
         metadata={
             "name": "GeneralNote",
@@ -452,7 +452,7 @@ class ListOfAvailabilityToPromiseResponseItemDetail:
 @dataclass(kw_only=True)
 class AvailabilityToPromiseResponseDetail:
     list_of_availability_to_promise_response_item_detail: (
-        None | ListOfAvailabilityToPromiseResponseItemDetail
+        ListOfAvailabilityToPromiseResponseItemDetail | None
     ) = field(
         default=None,
         metadata={
@@ -471,7 +471,7 @@ class AvailabilityToPromiseResponse:
         }
     )
     availability_to_promise_response_detail: (
-        None | AvailabilityToPromiseResponseDetail
+        AvailabilityToPromiseResponseDetail | None
     ) = field(
         default=None,
         metadata={
@@ -480,7 +480,7 @@ class AvailabilityToPromiseResponse:
         },
     )
     availability_to_promise_response_summary: (
-        None | AvailabilityToPromiseResponseSummary
+        AvailabilityToPromiseResponseSummary | None
     ) = field(
         default=None,
         metadata={

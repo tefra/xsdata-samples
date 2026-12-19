@@ -34,7 +34,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "JourneyMeeting_DerivedViewStructure"
 
-    journey_meeting_ref: None | JourneyMeetingRef = field(
+    journey_meeting_ref: JourneyMeetingRef | None = field(
         default=None,
         metadata={
             "name": "JourneyMeetingRef",
@@ -42,7 +42,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -50,7 +50,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    earliest_time: None | XmlTime = field(
+    earliest_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "EarliestTime",
@@ -58,7 +58,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    earliest_time_day_offset: None | int = field(
+    earliest_time_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "EarliestTimeDayOffset",
@@ -66,7 +66,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    latest_time: None | XmlTime = field(
+    latest_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "LatestTime",
@@ -74,7 +74,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    latest_time_day_offset: None | int = field(
+    latest_time_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "LatestTimeDayOffset",
@@ -82,7 +82,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    reason: None | ReasonForMeetingEnumeration = field(
+    reason: ReasonForMeetingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Reason",
@@ -90,7 +90,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_wait_time: None | XmlDuration = field(
+    maximum_wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumWaitTime",
@@ -98,7 +98,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    connection_ref: None | ConnectionRefStructure = field(
+    connection_ref: ConnectionRefStructure | None = field(
         default=None,
         metadata={
             "name": "ConnectionRef",
@@ -125,8 +125,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
         },
     )
     choice: (
-        None
-        | SingleJourneyRef
+        SingleJourneyRef
         | DatedVehicleJourneyRef
         | DatedSpecialServiceRef
         | SpecialServiceRef
@@ -135,6 +134,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
         | DeadRunRef
         | VehicleJourneyRef
         | ConnectingJourneyView
+        | None
     ) = field(
         default=None,
         metadata={
@@ -189,7 +189,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
         },
     )
     flexible_line_ref_or_line_ref_or_connecting_line_view: (
-        None | FlexibleLineRef | LineRef | LineDerivedViewStructure
+        FlexibleLineRef | LineRef | LineDerivedViewStructure | None
     ) = field(
         default=None,
         metadata={
@@ -213,7 +213,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    stay_seated: None | bool = field(
+    stay_seated: bool | None = field(
         default=None,
         metadata={
             "name": "StaySeated",
@@ -222,7 +222,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "empty_value": "false",
         },
     )
-    cross_border: None | bool = field(
+    cross_border: bool | None = field(
         default=None,
         metadata={
             "name": "CrossBorder",
@@ -231,7 +231,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "empty_value": "false",
         },
     )
-    planned: None | bool = field(
+    planned: bool | None = field(
         default=None,
         metadata={
             "name": "Planned",
@@ -240,7 +240,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "empty_value": "true",
         },
     )
-    guaranteed: None | bool = field(
+    guaranteed: bool | None = field(
         default=None,
         metadata={
             "name": "Guaranteed",
@@ -249,7 +249,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "empty_value": "false",
         },
     )
-    advertised: None | bool = field(
+    advertised: bool | None = field(
         default=None,
         metadata={
             "name": "Advertised",
@@ -258,7 +258,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "empty_value": "true",
         },
     )
-    controlled: None | bool = field(
+    controlled: bool | None = field(
         default=None,
         metadata={
             "name": "Controlled",
@@ -267,7 +267,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "empty_value": "true",
         },
     )
-    connection_certainty: None | ConnectionCertaintyEnumeration = field(
+    connection_certainty: ConnectionCertaintyEnumeration | None = field(
         default=None,
         metadata={
             "name": "ConnectionCertainty",
@@ -275,7 +275,7 @@ class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transfer_duration: None | TransferDurationStructure = field(
+    transfer_duration: TransferDurationStructure | None = field(
         default=None,
         metadata={
             "name": "TransferDuration",

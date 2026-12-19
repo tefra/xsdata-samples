@@ -40,7 +40,7 @@ class DynamicPart:
     class Meta:
         name = "DYNAMIC-PART"
 
-    segment_positions: None | DynamicPart.SegmentPositions = field(
+    segment_positions: DynamicPart.SegmentPositions | None = field(
         default=None,
         metadata={
             "name": "SEGMENT-POSITIONS",
@@ -48,7 +48,7 @@ class DynamicPart:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dynamic_part_alternatives: None | DynamicPart.DynamicPartAlternatives = (
+    dynamic_part_alternatives: DynamicPart.DynamicPartAlternatives | None = (
         field(
             default=None,
             metadata={
@@ -58,7 +58,7 @@ class DynamicPart:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -66,14 +66,14 @@ class DynamicPart:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

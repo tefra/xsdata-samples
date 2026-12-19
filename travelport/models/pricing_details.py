@@ -80,7 +80,7 @@ class PricingDetails:
             "max_occurs": 999,
         },
     )
-    waiver_text: None | str = field(
+    waiver_text: str | None = field(
         default=None,
         metadata={
             "name": "WaiverText",
@@ -115,14 +115,14 @@ class PricingDetails:
             "type": "Attribute",
         },
     )
-    itinerary_type: None | TypeItineraryCode = field(
+    itinerary_type: TypeItineraryCode | None = field(
         default=None,
         metadata={
             "name": "ItineraryType",
             "type": "Attribute",
         },
     )
-    validating_vendor_code: None | str = field(
+    validating_vendor_code: str | None = field(
         default=None,
         metadata={
             "name": "ValidatingVendorCode",
@@ -130,63 +130,63 @@ class PricingDetails:
             "length": 2,
         },
     )
-    for_ticketing_on_date: None | XmlDate = field(
+    for_ticketing_on_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ForTicketingOnDate",
             "type": "Attribute",
         },
     )
-    last_date_to_ticket: None | XmlDate = field(
+    last_date_to_ticket: XmlDate | None = field(
         default=None,
         metadata={
             "name": "LastDateToTicket",
             "type": "Attribute",
         },
     )
-    form_of_refund: None | TypeFormOfRefund = field(
+    form_of_refund: TypeFormOfRefund | None = field(
         default=None,
         metadata={
             "name": "FormOfRefund",
             "type": "Attribute",
         },
     )
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
             "type": "Attribute",
         },
     )
-    bankers_selling_rate: None | Decimal = field(
+    bankers_selling_rate: Decimal | None = field(
         default=None,
         metadata={
             "name": "BankersSellingRate",
             "type": "Attribute",
         },
     )
-    pricing_type: None | TypePricingType = field(
+    pricing_type: TypePricingType | None = field(
         default=None,
         metadata={
             "name": "PricingType",
             "type": "Attribute",
         },
     )
-    conversion_rate: None | Decimal = field(
+    conversion_rate: Decimal | None = field(
         default=None,
         metadata={
             "name": "ConversionRate",
             "type": "Attribute",
         },
     )
-    rate_of_exchange: None | Decimal = field(
+    rate_of_exchange: Decimal | None = field(
         default=None,
         metadata={
             "name": "RateOfExchange",
             "type": "Attribute",
         },
     )
-    original_ticket_currency: None | str = field(
+    original_ticket_currency: str | None = field(
         default=None,
         metadata={
             "name": "OriginalTicketCurrency",

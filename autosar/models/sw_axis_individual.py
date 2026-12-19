@@ -86,7 +86,7 @@ class SwAxisIndividual:
     class Meta:
         name = "SW-AXIS-INDIVIDUAL"
 
-    max_gradient: None | Float = field(
+    max_gradient: Float | None = field(
         default=None,
         metadata={
             "name": "MAX-GRADIENT",
@@ -94,7 +94,7 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    monotony: None | MonotonyEnum = field(
+    monotony: MonotonyEnum | None = field(
         default=None,
         metadata={
             "name": "MONOTONY",
@@ -102,7 +102,7 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    input_variable_type_ref: None | SwAxisIndividual.InputVariableTypeRef = (
+    input_variable_type_ref: SwAxisIndividual.InputVariableTypeRef | None = (
         field(
             default=None,
             metadata={
@@ -112,7 +112,7 @@ class SwAxisIndividual:
             },
         )
     )
-    sw_variable_refs: None | SwAxisIndividual.SwVariableRefs = field(
+    sw_variable_refs: SwAxisIndividual.SwVariableRefs | None = field(
         default=None,
         metadata={
             "name": "SW-VARIABLE-REFS",
@@ -120,7 +120,7 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    compu_method_ref: None | SwAxisIndividual.CompuMethodRef = field(
+    compu_method_ref: SwAxisIndividual.CompuMethodRef | None = field(
         default=None,
         metadata={
             "name": "COMPU-METHOD-REF",
@@ -128,7 +128,7 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unit_ref: None | SwAxisIndividual.UnitRef = field(
+    unit_ref: SwAxisIndividual.UnitRef | None = field(
         default=None,
         metadata={
             "name": "UNIT-REF",
@@ -136,7 +136,7 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_max_axis_points: None | IntegerValueVariationPoint = field(
+    sw_max_axis_points: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "SW-MAX-AXIS-POINTS",
@@ -144,7 +144,7 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_min_axis_points: None | IntegerValueVariationPoint = field(
+    sw_min_axis_points: IntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "SW-MIN-AXIS-POINTS",
@@ -152,7 +152,7 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_constr_ref: None | SwAxisIndividual.DataConstrRef = field(
+    data_constr_ref: SwAxisIndividual.DataConstrRef | None = field(
         default=None,
         metadata={
             "name": "DATA-CONSTR-REF",
@@ -160,7 +160,7 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_axis_generic: None | SwAxisGeneric = field(
+    sw_axis_generic: SwAxisGeneric | None = field(
         default=None,
         metadata={
             "name": "SW-AXIS-GENERIC",
@@ -168,14 +168,14 @@ class SwAxisIndividual:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

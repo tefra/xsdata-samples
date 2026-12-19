@@ -44,7 +44,7 @@ class RptSupportData:
     class Meta:
         name = "RPT-SUPPORT-DATA"
 
-    execution_contexts: None | RptSupportData.ExecutionContexts = field(
+    execution_contexts: RptSupportData.ExecutionContexts | None = field(
         default=None,
         metadata={
             "name": "EXECUTION-CONTEXTS",
@@ -52,7 +52,7 @@ class RptSupportData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_components: None | RptSupportData.RptComponents = field(
+    rpt_components: RptSupportData.RptComponents | None = field(
         default=None,
         metadata={
             "name": "RPT-COMPONENTS",
@@ -60,7 +60,7 @@ class RptSupportData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_service_points: None | RptSupportData.RptServicePoints = field(
+    rpt_service_points: RptSupportData.RptServicePoints | None = field(
         default=None,
         metadata={
             "name": "RPT-SERVICE-POINTS",
@@ -68,14 +68,14 @@ class RptSupportData:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

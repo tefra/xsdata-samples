@@ -36,14 +36,14 @@ class TypeTaggableElectronicAddress2(TypeElectronicAddress2):
             "max_occurs": 999,
         },
     )
-    purpose: None | TypeContactPurpose2 = field(
+    purpose: TypeContactPurpose2 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

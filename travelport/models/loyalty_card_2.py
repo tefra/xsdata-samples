@@ -58,7 +58,7 @@ class LoyaltyCard2:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -72,14 +72,14 @@ class LoyaltyCard2:
             "length": 2,
         }
     )
-    alliance_level: None | str = field(
+    alliance_level: str | None = field(
         default=None,
         metadata={
             "name": "AllianceLevel",
             "type": "Attribute",
         },
     )
-    membership_program: None | str = field(
+    membership_program: str | None = field(
         default=None,
         metadata={
             "name": "MembershipProgram",
@@ -88,14 +88,14 @@ class LoyaltyCard2:
             "max_length": 32,
         },
     )
-    el_stat: None | TypeElementStatus3 = field(
+    el_stat: TypeElementStatus3 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
@@ -110,35 +110,35 @@ class LoyaltyCard2:
             "max_length": 36,
         }
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    membership_status: None | str = field(
+    membership_status: str | None = field(
         default=None,
         metadata={
             "name": "MembershipStatus",
             "type": "Attribute",
         },
     )
-    free_text: None | str = field(
+    free_text: str | None = field(
         default=None,
         metadata={
             "name": "FreeText",
             "type": "Attribute",
         },
     )
-    supplier_type: None | TypeProduct2 = field(
+    supplier_type: TypeProduct2 | None = field(
         default=None,
         metadata={
             "name": "SupplierType",
             "type": "Attribute",
         },
     )
-    level: None | str = field(
+    level: str | None = field(
         default=None,
         metadata={
             "name": "Level",
@@ -146,7 +146,7 @@ class LoyaltyCard2:
             "pattern": r"[a-zA-Z0-9]{1,1}",
         },
     )
-    priority_code: None | str = field(
+    priority_code: str | None = field(
         default=None,
         metadata={
             "name": "PriorityCode",
@@ -154,7 +154,7 @@ class LoyaltyCard2:
             "pattern": r"[a-zA-Z0-9]{1,1}",
         },
     )
-    vendor_location_ref: None | str = field(
+    vendor_location_ref: str | None = field(
         default=None,
         metadata={
             "name": "VendorLocationRef",

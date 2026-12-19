@@ -77,7 +77,7 @@ class AirRetrieveDocumentRsp(BaseRsp1):
             "max_occurs": 99,
         },
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",

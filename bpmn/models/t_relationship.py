@@ -36,7 +36,7 @@ class TRelationship(TBaseElement):
             "type": "Attribute",
         }
     )
-    direction: None | TRelationshipDirection = field(
+    direction: TRelationshipDirection | None = field(
         default=None,
         metadata={
             "type": "Attribute",

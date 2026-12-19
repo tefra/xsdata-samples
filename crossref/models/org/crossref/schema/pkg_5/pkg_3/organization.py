@@ -50,14 +50,14 @@ class Organization:
             "type": "Attribute",
         }
     )
-    name_style: None | OrganizationNameStyle = field(
+    name_style: OrganizationNameStyle | None = field(
         default=None,
         metadata={
             "name": "name-style",
             "type": "Attribute",
         },
     )
-    language: None | OrganizationLanguage = field(
+    language: OrganizationLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

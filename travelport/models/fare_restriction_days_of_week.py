@@ -17,63 +17,63 @@ class FareRestrictionDaysOfWeek:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    direction: None | TypeFareDirectionality = field(
+    direction: TypeFareDirectionality | None = field(
         default=None,
         metadata={
             "name": "Direction",
             "type": "Attribute",
         },
     )
-    trip_type: None | TypeFareTripType = field(
+    trip_type: TypeFareTripType | None = field(
         default=None,
         metadata={
             "name": "TripType",
             "type": "Attribute",
         },
     )
-    monday: None | bool = field(
+    monday: bool | None = field(
         default=None,
         metadata={
             "name": "Monday",
             "type": "Attribute",
         },
     )
-    tuesday: None | bool = field(
+    tuesday: bool | None = field(
         default=None,
         metadata={
             "name": "Tuesday",
             "type": "Attribute",
         },
     )
-    wednesday: None | bool = field(
+    wednesday: bool | None = field(
         default=None,
         metadata={
             "name": "Wednesday",
             "type": "Attribute",
         },
     )
-    thursday: None | bool = field(
+    thursday: bool | None = field(
         default=None,
         metadata={
             "name": "Thursday",
             "type": "Attribute",
         },
     )
-    friday: None | bool = field(
+    friday: bool | None = field(
         default=None,
         metadata={
             "name": "Friday",
             "type": "Attribute",
         },
     )
-    saturday: None | bool = field(
+    saturday: bool | None = field(
         default=None,
         metadata={
             "name": "Saturday",
             "type": "Attribute",
         },
     )
-    sunday: None | bool = field(
+    sunday: bool | None = field(
         default=None,
         metadata={
             "name": "Sunday",

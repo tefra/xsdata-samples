@@ -17,14 +17,14 @@ class PricedEquip:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    equipment: None | Equipment = field(
+    equipment: Equipment | None = field(
         default=None,
         metadata={
             "name": "Equipment",
             "type": "Element",
         },
     )
-    charge: None | Charge = field(
+    charge: Charge | None = field(
         default=None,
         metadata={
             "name": "Charge",

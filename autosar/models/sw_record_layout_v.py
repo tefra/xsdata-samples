@@ -94,7 +94,7 @@ class SwRecordLayoutV:
     class Meta:
         name = "SW-RECORD-LAYOUT-V"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -102,7 +102,7 @@ class SwRecordLayoutV:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | AsamRecordLayoutSemantics = field(
+    category: AsamRecordLayoutSemantics | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -110,7 +110,7 @@ class SwRecordLayoutV:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -118,7 +118,7 @@ class SwRecordLayoutV:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_type_ref: None | SwRecordLayoutV.BaseTypeRef = field(
+    base_type_ref: SwRecordLayoutV.BaseTypeRef | None = field(
         default=None,
         metadata={
             "name": "BASE-TYPE-REF",
@@ -126,7 +126,7 @@ class SwRecordLayoutV:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_v_axis: None | AxisIndexType = field(
+    sw_record_layout_v_axis: AxisIndexType | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-V-AXIS",
@@ -134,7 +134,7 @@ class SwRecordLayoutV:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_v_prop: None | NmtokenString = field(
+    sw_record_layout_v_prop: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-V-PROP",
@@ -142,7 +142,7 @@ class SwRecordLayoutV:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_v_index: None | NmtokensString = field(
+    sw_record_layout_v_index: NmtokensString | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-V-INDEX",
@@ -151,7 +151,7 @@ class SwRecordLayoutV:
         },
     )
     sw_generic_axis_param_type_ref: (
-        None | SwRecordLayoutV.SwGenericAxisParamTypeRef
+        SwRecordLayoutV.SwGenericAxisParamTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -160,7 +160,7 @@ class SwRecordLayoutV:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_v_fix_value: None | Integer = field(
+    sw_record_layout_v_fix_value: Integer | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-V-FIX-VALUE",
@@ -168,14 +168,14 @@ class SwRecordLayoutV:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -46,21 +46,21 @@ class PhoneNumberHistory1:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    type_value: None | PhoneNumberHistoryType1 = field(
+    type_value: PhoneNumberHistoryType1 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -68,7 +68,7 @@ class PhoneNumberHistory1:
             "max_length": 10,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
@@ -76,7 +76,7 @@ class PhoneNumberHistory1:
             "max_length": 5,
         },
     )
-    area_code: None | str = field(
+    area_code: str | None = field(
         default=None,
         metadata={
             "name": "AreaCode",
@@ -84,7 +84,7 @@ class PhoneNumberHistory1:
             "max_length": 10,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -93,7 +93,7 @@ class PhoneNumberHistory1:
             "max_length": 83,
         },
     )
-    extension: None | str = field(
+    extension: str | None = field(
         default=None,
         metadata={
             "name": "Extension",
@@ -101,7 +101,7 @@ class PhoneNumberHistory1:
             "max_length": 10,
         },
     )
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "name": "Text",

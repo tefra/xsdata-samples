@@ -32,14 +32,14 @@ class Tax2:
         name = "Tax"
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Element",
         },
     )
-    percentage: None | float = field(
+    percentage: float | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -52,28 +52,28 @@ class Tax2:
             "type": "Attribute",
         }
     )
-    effective_date: None | XmlDate = field(
+    effective_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
             "type": "Attribute",
         },
     )
-    expiration_date: None | XmlDate = field(
+    expiration_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpirationDate",
             "type": "Attribute",
         },
     )
-    term: None | str = field(
+    term: str | None = field(
         default=None,
         metadata={
             "name": "Term",
             "type": "Attribute",
         },
     )
-    collection_freq: None | str = field(
+    collection_freq: str | None = field(
         default=None,
         metadata={
             "name": "CollectionFreq",

@@ -49,7 +49,7 @@ class ModeSwitchSenderComSpec:
     class Meta:
         name = "MODE-SWITCH-SENDER-COM-SPEC"
 
-    enhanced_mode_api: None | Boolean = field(
+    enhanced_mode_api: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENHANCED-MODE-API",
@@ -57,7 +57,7 @@ class ModeSwitchSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_group_ref: None | ModeSwitchSenderComSpec.ModeGroupRef = field(
+    mode_group_ref: ModeSwitchSenderComSpec.ModeGroupRef | None = field(
         default=None,
         metadata={
             "name": "MODE-GROUP-REF",
@@ -65,7 +65,7 @@ class ModeSwitchSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_switched_ack: None | ModeSwitchedAckRequest = field(
+    mode_switched_ack: ModeSwitchedAckRequest | None = field(
         default=None,
         metadata={
             "name": "MODE-SWITCHED-ACK",
@@ -73,7 +73,7 @@ class ModeSwitchSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    queue_length: None | PositiveInteger = field(
+    queue_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "QUEUE-LENGTH",
@@ -81,14 +81,14 @@ class ModeSwitchSenderComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

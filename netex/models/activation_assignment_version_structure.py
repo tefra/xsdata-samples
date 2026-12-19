@@ -15,7 +15,7 @@ class ActivationAssignmentVersionStructure(AssignmentVersionStructure1):
     class Meta:
         name = "ActivationAssignment_VersionStructure"
 
-    equipment_ref: None | ActivatedEquipmentRefStructure = field(
+    equipment_ref: ActivatedEquipmentRefStructure | None = field(
         default=None,
         metadata={
             "name": "EquipmentRef",
@@ -23,7 +23,7 @@ class ActivationAssignmentVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    link_ref: None | ActivationLinkRefStructure = field(
+    link_ref: ActivationLinkRefStructure | None = field(
         default=None,
         metadata={
             "name": "LinkRef",
@@ -31,7 +31,7 @@ class ActivationAssignmentVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    point_ref: None | ActivationPointRefStructure = field(
+    point_ref: ActivationPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "PointRef",

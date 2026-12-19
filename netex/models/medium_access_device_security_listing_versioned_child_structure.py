@@ -20,7 +20,7 @@ class MediumAccessDeviceSecurityListingVersionedChildStructure(
         name = "MediumAccessDeviceSecurityListing_VersionedChildStructure"
 
     medium_access_device_ref: (
-        None | MobileDeviceRef | EmvCardRef | SmartcardRef
+        MobileDeviceRef | EmvCardRef | SmartcardRef | None
     ) = field(
         default=None,
         metadata={

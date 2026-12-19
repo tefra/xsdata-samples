@@ -22,7 +22,7 @@ class DataObjectRequestStructure(AbstractFunctionalServiceRequestStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    policy: None | NetworkFrameRequestPolicyStructure = field(
+    policy: NetworkFrameRequestPolicyStructure | None = field(
         default=None,
         metadata={
             "name": "Policy",
@@ -30,7 +30,7 @@ class DataObjectRequestStructure(AbstractFunctionalServiceRequestStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    extensions: None | Extensions1 = field(
+    extensions: Extensions1 | None = field(
         default=None,
         metadata={
             "name": "Extensions",

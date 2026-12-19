@@ -15,7 +15,7 @@ class PreassignedFareProductVersionStructure(FareProductVersionStructure):
     class Meta:
         name = "PreassignedFareProduct_VersionStructure"
 
-    product_type: None | PreassignedFareProductEnumeration = field(
+    product_type: PreassignedFareProductEnumeration | None = field(
         default=None,
         metadata={
             "name": "ProductType",

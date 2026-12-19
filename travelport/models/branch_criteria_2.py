@@ -35,14 +35,14 @@ class BranchCriteria2(TypeProfileSearchCriteria2):
         name = "BranchCriteria"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    iata_number: None | str = field(
+    iata_number: str | None = field(
         default=None,
         metadata={
             "name": "IataNumber",
@@ -56,14 +56,14 @@ class BranchCriteria2(TypeProfileSearchCriteria2):
             "type": "Attribute",
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
             "type": "Attribute",
         },
     )
-    branch_code: None | str = field(
+    branch_code: str | None = field(
         default=None,
         metadata={
             "name": "BranchCode",

@@ -52,7 +52,7 @@ class VehicleMeetingPlaceVersionStructure(AddressablePlaceVersionStructure):
     class Meta:
         name = "VehicleMeetingPlace_VersionStructure"
 
-    topographic_place_ref: None | TopographicPlaceRef = field(
+    topographic_place_ref: TopographicPlaceRef | None = field(
         default=None,
         metadata={
             "name": "TopographicPlaceRef",
@@ -61,8 +61,7 @@ class VehicleMeetingPlaceVersionStructure(AddressablePlaceVersionStructure):
         },
     )
     choice: (
-        None
-        | VehicleStoppingPositionRef
+        VehicleStoppingPositionRef
         | VehicleStoppingPlaceRef
         | BoardingPositionRef
         | AccessSpaceRef
@@ -95,6 +94,7 @@ class VehicleMeetingPlaceVersionStructure(AddressablePlaceVersionStructure):
         | ServiceSiteRef
         | SiteRef
         | SiteElementRef
+        | None
     ) = field(
         default=None,
         metadata={

@@ -873,7 +873,7 @@ class AirTransportType:
 
 @dataclass(frozen=True, kw_only=True)
 class AuctionTermsType:
-    auction_constraint_indicator: None | AuctionConstraintIndicator = field(
+    auction_constraint_indicator: AuctionConstraintIndicator | None = field(
         default=None,
         metadata={
             "name": "AuctionConstraintIndicator",
@@ -923,7 +923,7 @@ class AuctionTermsType:
             },
         )
     )
-    auction_uri: None | AuctionUri = field(
+    auction_uri: AuctionUri | None = field(
         default=None,
         metadata={
             "name": "AuctionURI",
@@ -935,7 +935,7 @@ class AuctionTermsType:
 
 @dataclass(frozen=True, kw_only=True)
 class AwardingCriterionResponseType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -943,7 +943,7 @@ class AwardingCriterionResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    awarding_criterion_id: None | AwardingCriterionId = field(
+    awarding_criterion_id: AwardingCriterionId | None = field(
         default=None,
         metadata={
             "name": "AwardingCriterionID",
@@ -969,7 +969,7 @@ class AwardingCriterionResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -977,7 +977,7 @@ class AwardingCriterionResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -999,7 +999,7 @@ class AwardingCriterionResponseType:
 
 @dataclass(frozen=True, kw_only=True)
 class AwardingCriterionType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -1007,7 +1007,7 @@ class AwardingCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    awarding_criterion_type_code: None | AwardingCriterionTypeCode = field(
+    awarding_criterion_type_code: AwardingCriterionTypeCode | None = field(
         default=None,
         metadata={
             "name": "AwardingCriterionTypeCode",
@@ -1023,7 +1023,7 @@ class AwardingCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    weight_numeric: None | WeightNumeric = field(
+    weight_numeric: WeightNumeric | None = field(
         default=None,
         metadata={
             "name": "WeightNumeric",
@@ -1047,7 +1047,7 @@ class AwardingCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    calculation_expression_code: None | CalculationExpressionCode = field(
+    calculation_expression_code: CalculationExpressionCode | None = field(
         default=None,
         metadata={
             "name": "CalculationExpressionCode",
@@ -1055,7 +1055,7 @@ class AwardingCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_quantity: None | MinimumQuantity = field(
+    minimum_quantity: MinimumQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumQuantity",
@@ -1063,7 +1063,7 @@ class AwardingCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_quantity: None | MaximumQuantity = field(
+    maximum_quantity: MaximumQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumQuantity",
@@ -1071,7 +1071,7 @@ class AwardingCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_amount: None | MinimumAmount = field(
+    minimum_amount: MinimumAmount | None = field(
         default=None,
         metadata={
             "name": "MinimumAmount",
@@ -1079,7 +1079,7 @@ class AwardingCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_amount: None | MaximumAmount = field(
+    maximum_amount: MaximumAmount | None = field(
         default=None,
         metadata={
             "name": "MaximumAmount",
@@ -1123,7 +1123,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    card_type_code: None | CardTypeCode = field(
+    card_type_code: CardTypeCode | None = field(
         default=None,
         metadata={
             "name": "CardTypeCode",
@@ -1131,7 +1131,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validity_start_date: None | ValidityStartDate = field(
+    validity_start_date: ValidityStartDate | None = field(
         default=None,
         metadata={
             "name": "ValidityStartDate",
@@ -1139,7 +1139,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    expiry_date: None | ExpiryDate = field(
+    expiry_date: ExpiryDate | None = field(
         default=None,
         metadata={
             "name": "ExpiryDate",
@@ -1147,7 +1147,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issuer_id: None | IssuerId = field(
+    issuer_id: IssuerId | None = field(
         default=None,
         metadata={
             "name": "IssuerID",
@@ -1155,7 +1155,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_number_id: None | IssueNumberId = field(
+    issue_number_id: IssueNumberId | None = field(
         default=None,
         metadata={
             "name": "IssueNumberID",
@@ -1163,7 +1163,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    cv2_id: None | Cv2Id = field(
+    cv2_id: Cv2Id | None = field(
         default=None,
         metadata={
             "name": "CV2ID",
@@ -1171,7 +1171,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    card_chip_code: None | CardChipCode = field(
+    card_chip_code: CardChipCode | None = field(
         default=None,
         metadata={
             "name": "CardChipCode",
@@ -1179,7 +1179,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    chip_application_id: None | ChipApplicationId = field(
+    chip_application_id: ChipApplicationId | None = field(
         default=None,
         metadata={
             "name": "ChipApplicationID",
@@ -1187,7 +1187,7 @@ class CardAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    holder_name: None | HolderName = field(
+    holder_name: HolderName | None = field(
         default=None,
         metadata={
             "name": "HolderName",
@@ -1206,7 +1206,7 @@ class CatalogueReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -1214,7 +1214,7 @@ class CatalogueReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -1222,7 +1222,7 @@ class CatalogueReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -1230,7 +1230,7 @@ class CatalogueReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    revision_date: None | RevisionDate = field(
+    revision_date: RevisionDate | None = field(
         default=None,
         metadata={
             "name": "RevisionDate",
@@ -1238,7 +1238,7 @@ class CatalogueReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    revision_time: None | RevisionTime = field(
+    revision_time: RevisionTime | None = field(
         default=None,
         metadata={
             "name": "RevisionTime",
@@ -1262,7 +1262,7 @@ class CatalogueReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    version_id: None | VersionId = field(
+    version_id: VersionId | None = field(
         default=None,
         metadata={
             "name": "VersionID",
@@ -1270,7 +1270,7 @@ class CatalogueReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    previous_version_id: None | PreviousVersionId = field(
+    previous_version_id: PreviousVersionId | None = field(
         default=None,
         metadata={
             "name": "PreviousVersionID",
@@ -1282,7 +1282,7 @@ class CatalogueReferenceType:
 
 @dataclass(frozen=True, kw_only=True)
 class ClassificationCategoryType:
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -1290,7 +1290,7 @@ class ClassificationCategoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    code_value: None | CodeValue = field(
+    code_value: CodeValue | None = field(
         default=None,
         metadata={
             "name": "CodeValue",
@@ -1320,7 +1320,7 @@ class ClassificationCategoryType:
 
 @dataclass(frozen=True, kw_only=True)
 class ClauseType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -1340,7 +1340,7 @@ class ClauseType:
 
 @dataclass(frozen=True, kw_only=True)
 class CommodityClassificationType:
-    nature_code: None | NatureCode = field(
+    nature_code: NatureCode | None = field(
         default=None,
         metadata={
             "name": "NatureCode",
@@ -1348,7 +1348,7 @@ class CommodityClassificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    cargo_type_code: None | CargoTypeCode = field(
+    cargo_type_code: CargoTypeCode | None = field(
         default=None,
         metadata={
             "name": "CargoTypeCode",
@@ -1356,7 +1356,7 @@ class CommodityClassificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    commodity_code: None | CommodityCode = field(
+    commodity_code: CommodityCode | None = field(
         default=None,
         metadata={
             "name": "CommodityCode",
@@ -1364,7 +1364,7 @@ class CommodityClassificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    item_classification_code: None | ItemClassificationCode = field(
+    item_classification_code: ItemClassificationCode | None = field(
         default=None,
         metadata={
             "name": "ItemClassificationCode",
@@ -1376,7 +1376,7 @@ class CommodityClassificationType:
 
 @dataclass(frozen=True, kw_only=True)
 class CommunicationType:
-    channel_code: None | ChannelCode = field(
+    channel_code: ChannelCode | None = field(
         default=None,
         metadata={
             "name": "ChannelCode",
@@ -1384,7 +1384,7 @@ class CommunicationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    channel: None | Channel = field(
+    channel: Channel | None = field(
         default=None,
         metadata={
             "name": "Channel",
@@ -1392,7 +1392,7 @@ class CommunicationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    value: None | Value = field(
+    value: Value | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -1411,7 +1411,7 @@ class ConditionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    measure: None | Measure = field(
+    measure: Measure | None = field(
         default=None,
         metadata={
             "name": "Measure",
@@ -1427,7 +1427,7 @@ class ConditionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_measure: None | MinimumMeasure = field(
+    minimum_measure: MinimumMeasure | None = field(
         default=None,
         metadata={
             "name": "MinimumMeasure",
@@ -1435,7 +1435,7 @@ class ConditionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_measure: None | MaximumMeasure = field(
+    maximum_measure: MaximumMeasure | None = field(
         default=None,
         metadata={
             "name": "MaximumMeasure",
@@ -1447,7 +1447,7 @@ class ConditionType:
 
 @dataclass(frozen=True, kw_only=True)
 class ConsumptionAverageType:
-    average_amount: None | AverageAmount = field(
+    average_amount: AverageAmount | None = field(
         default=None,
         metadata={
             "name": "AverageAmount",
@@ -1467,7 +1467,7 @@ class ConsumptionAverageType:
 
 @dataclass(frozen=True, kw_only=True)
 class ConsumptionCorrectionType:
-    correction_type: None | CorrectionType = field(
+    correction_type: CorrectionType | None = field(
         default=None,
         metadata={
             "name": "CorrectionType",
@@ -1475,7 +1475,7 @@ class ConsumptionCorrectionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    correction_type_code: None | CorrectionTypeCode = field(
+    correction_type_code: CorrectionTypeCode | None = field(
         default=None,
         metadata={
             "name": "CorrectionTypeCode",
@@ -1483,7 +1483,7 @@ class ConsumptionCorrectionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    meter_number: None | MeterNumber = field(
+    meter_number: MeterNumber | None = field(
         default=None,
         metadata={
             "name": "MeterNumber",
@@ -1491,7 +1491,7 @@ class ConsumptionCorrectionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gas_pressure_quantity: None | GasPressureQuantity = field(
+    gas_pressure_quantity: GasPressureQuantity | None = field(
         default=None,
         metadata={
             "name": "GasPressureQuantity",
@@ -1500,7 +1500,7 @@ class ConsumptionCorrectionType:
         },
     )
     actual_temperature_reduction_quantity: (
-        None | ActualTemperatureReductionQuantity
+        ActualTemperatureReductionQuantity | None
     ) = field(
         default=None,
         metadata={
@@ -1510,7 +1510,7 @@ class ConsumptionCorrectionType:
         },
     )
     normal_temperature_reduction_quantity: (
-        None | NormalTemperatureReductionQuantity
+        NormalTemperatureReductionQuantity | None
     ) = field(
         default=None,
         metadata={
@@ -1520,7 +1520,7 @@ class ConsumptionCorrectionType:
         },
     )
     difference_temperature_reduction_quantity: (
-        None | DifferenceTemperatureReductionQuantity
+        DifferenceTemperatureReductionQuantity | None
     ) = field(
         default=None,
         metadata={
@@ -1537,7 +1537,7 @@ class ConsumptionCorrectionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    correction_unit_amount: None | CorrectionUnitAmount = field(
+    correction_unit_amount: CorrectionUnitAmount | None = field(
         default=None,
         metadata={
             "name": "CorrectionUnitAmount",
@@ -1545,7 +1545,7 @@ class ConsumptionCorrectionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumption_energy_quantity: None | ConsumptionEnergyQuantity = field(
+    consumption_energy_quantity: ConsumptionEnergyQuantity | None = field(
         default=None,
         metadata={
             "name": "ConsumptionEnergyQuantity",
@@ -1553,7 +1553,7 @@ class ConsumptionCorrectionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumption_water_quantity: None | ConsumptionWaterQuantity = field(
+    consumption_water_quantity: ConsumptionWaterQuantity | None = field(
         default=None,
         metadata={
             "name": "ConsumptionWaterQuantity",
@@ -1561,7 +1561,7 @@ class ConsumptionCorrectionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    correction_amount: None | CorrectionAmount = field(
+    correction_amount: CorrectionAmount | None = field(
         default=None,
         metadata={
             "name": "CorrectionAmount",
@@ -1581,7 +1581,7 @@ class ContractExecutionRequirementType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    execution_requirement_code: None | ExecutionRequirementCode = field(
+    execution_requirement_code: ExecutionRequirementCode | None = field(
         default=None,
         metadata={
             "name": "ExecutionRequirementCode",
@@ -1601,7 +1601,7 @@ class ContractExecutionRequirementType:
 
 @dataclass(frozen=True, kw_only=True)
 class ContractingActivityType:
-    activity_type_code: None | ActivityTypeCode = field(
+    activity_type_code: ActivityTypeCode | None = field(
         default=None,
         metadata={
             "name": "ActivityTypeCode",
@@ -1609,7 +1609,7 @@ class ContractingActivityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    activity_type: None | ActivityType = field(
+    activity_type: ActivityType | None = field(
         default=None,
         metadata={
             "name": "ActivityType",
@@ -1621,7 +1621,7 @@ class ContractingActivityType:
 
 @dataclass(frozen=True, kw_only=True)
 class ContractingPartyTypeType:
-    party_type_code: None | PartyTypeCode = field(
+    party_type_code: PartyTypeCode | None = field(
         default=None,
         metadata={
             "name": "PartyTypeCode",
@@ -1629,7 +1629,7 @@ class ContractingPartyTypeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    party_type: None | UblCommonBasicComponents21PartyType = field(
+    party_type: UblCommonBasicComponents21PartyType | None = field(
         default=None,
         metadata={
             "name": "PartyType",
@@ -1641,7 +1641,7 @@ class ContractingPartyTypeType:
 
 @dataclass(frozen=True, kw_only=True)
 class CountryType:
-    identification_code: None | IdentificationCode = field(
+    identification_code: IdentificationCode | None = field(
         default=None,
         metadata={
             "name": "IdentificationCode",
@@ -1649,7 +1649,7 @@ class CountryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -1679,7 +1679,7 @@ class DeliveryUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    consumer_unit_quantity: None | ConsumerUnitQuantity = field(
+    consumer_unit_quantity: ConsumerUnitQuantity | None = field(
         default=None,
         metadata={
             "name": "ConsumerUnitQuantity",
@@ -1687,7 +1687,7 @@ class DeliveryUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazardous_risk_indicator: None | HazardousRiskIndicator = field(
+    hazardous_risk_indicator: HazardousRiskIndicator | None = field(
         default=None,
         metadata={
             "name": "HazardousRiskIndicator",
@@ -1706,7 +1706,7 @@ class DimensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    measure: None | Measure = field(
+    measure: Measure | None = field(
         default=None,
         metadata={
             "name": "Measure",
@@ -1722,7 +1722,7 @@ class DimensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_measure: None | MinimumMeasure = field(
+    minimum_measure: MinimumMeasure | None = field(
         default=None,
         metadata={
             "name": "MinimumMeasure",
@@ -1730,7 +1730,7 @@ class DimensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_measure: None | MaximumMeasure = field(
+    maximum_measure: MaximumMeasure | None = field(
         default=None,
         metadata={
             "name": "MaximumMeasure",
@@ -1742,7 +1742,7 @@ class DimensionType:
 
 @dataclass(frozen=True, kw_only=True)
 class EconomicOperatorRoleType:
-    role_code: None | RoleCode = field(
+    role_code: RoleCode | None = field(
         default=None,
         metadata={
             "name": "RoleCode",
@@ -1769,7 +1769,7 @@ class EventCommentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -1777,7 +1777,7 @@ class EventCommentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -1790,7 +1790,7 @@ class EventCommentType:
 @dataclass(frozen=True, kw_only=True)
 class EventTacticEnumerationType:
     consumer_incentive_tactic_type_code: (
-        None | ConsumerIncentiveTacticTypeCode
+        ConsumerIncentiveTacticTypeCode | None
     ) = field(
         default=None,
         metadata={
@@ -1799,7 +1799,7 @@ class EventTacticEnumerationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    display_tactic_type_code: None | DisplayTacticTypeCode = field(
+    display_tactic_type_code: DisplayTacticTypeCode | None = field(
         default=None,
         metadata={
             "name": "DisplayTacticTypeCode",
@@ -1807,7 +1807,7 @@ class EventTacticEnumerationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    feature_tactic_type_code: None | FeatureTacticTypeCode = field(
+    feature_tactic_type_code: FeatureTacticTypeCode | None = field(
         default=None,
         metadata={
             "name": "FeatureTacticTypeCode",
@@ -1816,7 +1816,7 @@ class EventTacticEnumerationType:
         },
     )
     trade_item_packing_labeling_type_code: (
-        None | TradeItemPackingLabelingTypeCode
+        TradeItemPackingLabelingTypeCode | None
     ) = field(
         default=None,
         metadata={
@@ -1840,7 +1840,7 @@ class EvidenceSuppliedType:
 
 @dataclass(frozen=True, kw_only=True)
 class ExternalReferenceType:
-    uri: None | Uri = field(
+    uri: Uri | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -1848,7 +1848,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_hash: None | DocumentHash = field(
+    document_hash: DocumentHash | None = field(
         default=None,
         metadata={
             "name": "DocumentHash",
@@ -1856,7 +1856,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hash_algorithm_method: None | HashAlgorithmMethod = field(
+    hash_algorithm_method: HashAlgorithmMethod | None = field(
         default=None,
         metadata={
             "name": "HashAlgorithmMethod",
@@ -1864,7 +1864,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    expiry_date: None | ExpiryDate = field(
+    expiry_date: ExpiryDate | None = field(
         default=None,
         metadata={
             "name": "ExpiryDate",
@@ -1872,7 +1872,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    expiry_time: None | ExpiryTime = field(
+    expiry_time: ExpiryTime | None = field(
         default=None,
         metadata={
             "name": "ExpiryTime",
@@ -1880,7 +1880,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    mime_code: None | MimeCode = field(
+    mime_code: MimeCode | None = field(
         default=None,
         metadata={
             "name": "MimeCode",
@@ -1888,7 +1888,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    format_code: None | FormatCode = field(
+    format_code: FormatCode | None = field(
         default=None,
         metadata={
             "name": "FormatCode",
@@ -1896,7 +1896,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    encoding_code: None | EncodingCode = field(
+    encoding_code: EncodingCode | None = field(
         default=None,
         metadata={
             "name": "EncodingCode",
@@ -1904,7 +1904,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    character_set_code: None | CharacterSetCode = field(
+    character_set_code: CharacterSetCode | None = field(
         default=None,
         metadata={
             "name": "CharacterSetCode",
@@ -1912,7 +1912,7 @@ class ExternalReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    file_name: None | FileName = field(
+    file_name: FileName | None = field(
         default=None,
         metadata={
             "name": "FileName",
@@ -1946,7 +1946,7 @@ class ForecastExceptionCriterionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    comparison_data_source_code: None | ComparisonDataSourceCode = field(
+    comparison_data_source_code: ComparisonDataSourceCode | None = field(
         default=None,
         metadata={
             "name": "ComparisonDataSourceCode",
@@ -1961,7 +1961,7 @@ class ForecastExceptionCriterionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    time_delta_days_quantity: None | TimeDeltaDaysQuantity = field(
+    time_delta_days_quantity: TimeDeltaDaysQuantity | None = field(
         default=None,
         metadata={
             "name": "TimeDeltaDaysQuantity",
@@ -1994,7 +1994,7 @@ class ForecastExceptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -2009,7 +2009,7 @@ class ForecastExceptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    comparison_data_code: None | ComparisonDataCode = field(
+    comparison_data_code: ComparisonDataCode | None = field(
         default=None,
         metadata={
             "name": "ComparisonDataCode",
@@ -2017,7 +2017,7 @@ class ForecastExceptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    comparison_forecast_issue_time: None | ComparisonForecastIssueTime = field(
+    comparison_forecast_issue_time: ComparisonForecastIssueTime | None = field(
         default=None,
         metadata={
             "name": "ComparisonForecastIssueTime",
@@ -2025,7 +2025,7 @@ class ForecastExceptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    comparison_forecast_issue_date: None | ComparisonForecastIssueDate = field(
+    comparison_forecast_issue_date: ComparisonForecastIssueDate | None = field(
         default=None,
         metadata={
             "name": "ComparisonForecastIssueDate",
@@ -2037,7 +2037,7 @@ class ForecastExceptionType:
 
 @dataclass(frozen=True, kw_only=True)
 class ItemComparisonType:
-    price_amount: None | PriceAmount = field(
+    price_amount: PriceAmount | None = field(
         default=None,
         metadata={
             "name": "PriceAmount",
@@ -2045,7 +2045,7 @@ class ItemComparisonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -2064,7 +2064,7 @@ class ItemPropertyGroupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -2072,7 +2072,7 @@ class ItemPropertyGroupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    importance_code: None | ImportanceCode = field(
+    importance_code: ImportanceCode | None = field(
         default=None,
         metadata={
             "name": "ImportanceCode",
@@ -2084,7 +2084,7 @@ class ItemPropertyGroupType:
 
 @dataclass(frozen=True, kw_only=True)
 class ItemPropertyRangeType:
-    minimum_value: None | MinimumValue = field(
+    minimum_value: MinimumValue | None = field(
         default=None,
         metadata={
             "name": "MinimumValue",
@@ -2092,7 +2092,7 @@ class ItemPropertyRangeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_value: None | MaximumValue = field(
+    maximum_value: MaximumValue | None = field(
         default=None,
         metadata={
             "name": "MaximumValue",
@@ -2104,7 +2104,7 @@ class ItemPropertyRangeType:
 
 @dataclass(frozen=True, kw_only=True)
 class LanguageType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -2112,7 +2112,7 @@ class LanguageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -2120,7 +2120,7 @@ class LanguageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    locale_code: None | LocaleCode = field(
+    locale_code: LocaleCode | None = field(
         default=None,
         metadata={
             "name": "LocaleCode",
@@ -2132,7 +2132,7 @@ class LanguageType:
 
 @dataclass(frozen=True, kw_only=True)
 class LocationCoordinateType:
-    coordinate_system_code: None | CoordinateSystemCode = field(
+    coordinate_system_code: CoordinateSystemCode | None = field(
         default=None,
         metadata={
             "name": "CoordinateSystemCode",
@@ -2140,7 +2140,7 @@ class LocationCoordinateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latitude_degrees_measure: None | LatitudeDegreesMeasure = field(
+    latitude_degrees_measure: LatitudeDegreesMeasure | None = field(
         default=None,
         metadata={
             "name": "LatitudeDegreesMeasure",
@@ -2148,7 +2148,7 @@ class LocationCoordinateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latitude_minutes_measure: None | LatitudeMinutesMeasure = field(
+    latitude_minutes_measure: LatitudeMinutesMeasure | None = field(
         default=None,
         metadata={
             "name": "LatitudeMinutesMeasure",
@@ -2156,7 +2156,7 @@ class LocationCoordinateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latitude_direction_code: None | LatitudeDirectionCode = field(
+    latitude_direction_code: LatitudeDirectionCode | None = field(
         default=None,
         metadata={
             "name": "LatitudeDirectionCode",
@@ -2164,7 +2164,7 @@ class LocationCoordinateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    longitude_degrees_measure: None | LongitudeDegreesMeasure = field(
+    longitude_degrees_measure: LongitudeDegreesMeasure | None = field(
         default=None,
         metadata={
             "name": "LongitudeDegreesMeasure",
@@ -2172,7 +2172,7 @@ class LocationCoordinateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    longitude_minutes_measure: None | LongitudeMinutesMeasure = field(
+    longitude_minutes_measure: LongitudeMinutesMeasure | None = field(
         default=None,
         metadata={
             "name": "LongitudeMinutesMeasure",
@@ -2180,7 +2180,7 @@ class LocationCoordinateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    longitude_direction_code: None | LongitudeDirectionCode = field(
+    longitude_direction_code: LongitudeDirectionCode | None = field(
         default=None,
         metadata={
             "name": "LongitudeDirectionCode",
@@ -2188,7 +2188,7 @@ class LocationCoordinateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    altitude_measure: None | AltitudeMeasure = field(
+    altitude_measure: AltitudeMeasure | None = field(
         default=None,
         metadata={
             "name": "AltitudeMeasure",
@@ -2200,7 +2200,7 @@ class LocationCoordinateType:
 
 @dataclass(frozen=True, kw_only=True)
 class MeterPropertyType:
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -2208,7 +2208,7 @@ class MeterPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name_code: None | NameCode = field(
+    name_code: NameCode | None = field(
         default=None,
         metadata={
             "name": "NameCode",
@@ -2216,7 +2216,7 @@ class MeterPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    value: None | Value = field(
+    value: Value | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -2224,7 +2224,7 @@ class MeterPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    value_quantity: None | ValueQuantity = field(
+    value_quantity: ValueQuantity | None = field(
         default=None,
         metadata={
             "name": "ValueQuantity",
@@ -2244,7 +2244,7 @@ class MeterPropertyType:
 
 @dataclass(frozen=True, kw_only=True)
 class MeterReadingType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -2252,7 +2252,7 @@ class MeterReadingType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    meter_reading_type: None | UblCommonBasicComponents21MeterReadingType = (
+    meter_reading_type: UblCommonBasicComponents21MeterReadingType | None = (
         field(
             default=None,
             metadata={
@@ -2262,7 +2262,7 @@ class MeterReadingType:
             },
         )
     )
-    meter_reading_type_code: None | MeterReadingTypeCode = field(
+    meter_reading_type_code: MeterReadingTypeCode | None = field(
         default=None,
         metadata={
             "name": "MeterReadingTypeCode",
@@ -2298,7 +2298,7 @@ class MeterReadingType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    previous_meter_reading_method: None | PreviousMeterReadingMethod = field(
+    previous_meter_reading_method: PreviousMeterReadingMethod | None = field(
         default=None,
         metadata={
             "name": "PreviousMeterReadingMethod",
@@ -2307,7 +2307,7 @@ class MeterReadingType:
         },
     )
     previous_meter_reading_method_code: (
-        None | PreviousMeterReadingMethodCode
+        PreviousMeterReadingMethodCode | None
     ) = field(
         default=None,
         metadata={
@@ -2316,7 +2316,7 @@ class MeterReadingType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latest_meter_reading_method: None | LatestMeterReadingMethod = field(
+    latest_meter_reading_method: LatestMeterReadingMethod | None = field(
         default=None,
         metadata={
             "name": "LatestMeterReadingMethod",
@@ -2324,7 +2324,7 @@ class MeterReadingType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latest_meter_reading_method_code: None | LatestMeterReadingMethodCode = (
+    latest_meter_reading_method_code: LatestMeterReadingMethodCode | None = (
         field(
             default=None,
             metadata={
@@ -2353,7 +2353,7 @@ class MeterReadingType:
 
 @dataclass(frozen=True, kw_only=True)
 class MonetaryTotalType:
-    line_extension_amount: None | LineExtensionAmount = field(
+    line_extension_amount: LineExtensionAmount | None = field(
         default=None,
         metadata={
             "name": "LineExtensionAmount",
@@ -2361,7 +2361,7 @@ class MonetaryTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_exclusive_amount: None | TaxExclusiveAmount = field(
+    tax_exclusive_amount: TaxExclusiveAmount | None = field(
         default=None,
         metadata={
             "name": "TaxExclusiveAmount",
@@ -2369,7 +2369,7 @@ class MonetaryTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_inclusive_amount: None | TaxInclusiveAmount = field(
+    tax_inclusive_amount: TaxInclusiveAmount | None = field(
         default=None,
         metadata={
             "name": "TaxInclusiveAmount",
@@ -2377,7 +2377,7 @@ class MonetaryTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    allowance_total_amount: None | AllowanceTotalAmount = field(
+    allowance_total_amount: AllowanceTotalAmount | None = field(
         default=None,
         metadata={
             "name": "AllowanceTotalAmount",
@@ -2385,7 +2385,7 @@ class MonetaryTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    charge_total_amount: None | ChargeTotalAmount = field(
+    charge_total_amount: ChargeTotalAmount | None = field(
         default=None,
         metadata={
             "name": "ChargeTotalAmount",
@@ -2393,7 +2393,7 @@ class MonetaryTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    prepaid_amount: None | PrepaidAmount = field(
+    prepaid_amount: PrepaidAmount | None = field(
         default=None,
         metadata={
             "name": "PrepaidAmount",
@@ -2401,7 +2401,7 @@ class MonetaryTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payable_rounding_amount: None | PayableRoundingAmount = field(
+    payable_rounding_amount: PayableRoundingAmount | None = field(
         default=None,
         metadata={
             "name": "PayableRoundingAmount",
@@ -2416,7 +2416,7 @@ class MonetaryTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    payable_alternative_amount: None | PayableAlternativeAmount = field(
+    payable_alternative_amount: PayableAlternativeAmount | None = field(
         default=None,
         metadata={
             "name": "PayableAlternativeAmount",
@@ -2450,7 +2450,7 @@ class PartyNameType:
 
 @dataclass(frozen=True, kw_only=True)
 class PaymentType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -2458,7 +2458,7 @@ class PaymentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    paid_amount: None | PaidAmount = field(
+    paid_amount: PaidAmount | None = field(
         default=None,
         metadata={
             "name": "PaidAmount",
@@ -2466,7 +2466,7 @@ class PaymentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    received_date: None | ReceivedDate = field(
+    received_date: ReceivedDate | None = field(
         default=None,
         metadata={
             "name": "ReceivedDate",
@@ -2474,7 +2474,7 @@ class PaymentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    paid_date: None | PaidDate = field(
+    paid_date: PaidDate | None = field(
         default=None,
         metadata={
             "name": "PaidDate",
@@ -2482,7 +2482,7 @@ class PaymentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    paid_time: None | PaidTime = field(
+    paid_time: PaidTime | None = field(
         default=None,
         metadata={
             "name": "PaidTime",
@@ -2490,7 +2490,7 @@ class PaymentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    instruction_id: None | InstructionId = field(
+    instruction_id: InstructionId | None = field(
         default=None,
         metadata={
             "name": "InstructionID",
@@ -2502,7 +2502,7 @@ class PaymentType:
 
 @dataclass(frozen=True, kw_only=True)
 class PeriodType:
-    start_date: None | StartDate = field(
+    start_date: StartDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -2510,7 +2510,7 @@ class PeriodType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    start_time: None | StartTime = field(
+    start_time: StartTime | None = field(
         default=None,
         metadata={
             "name": "StartTime",
@@ -2518,7 +2518,7 @@ class PeriodType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    end_date: None | EndDate = field(
+    end_date: EndDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -2526,7 +2526,7 @@ class PeriodType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    end_time: None | EndTime = field(
+    end_time: EndTime | None = field(
         default=None,
         metadata={
             "name": "EndTime",
@@ -2534,7 +2534,7 @@ class PeriodType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    duration_measure: None | DurationMeasure = field(
+    duration_measure: DurationMeasure | None = field(
         default=None,
         metadata={
             "name": "DurationMeasure",
@@ -2569,7 +2569,7 @@ class PhysicalAttributeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    position_code: None | PositionCode = field(
+    position_code: PositionCode | None = field(
         default=None,
         metadata={
             "name": "PositionCode",
@@ -2577,7 +2577,7 @@ class PhysicalAttributeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    description_code: None | DescriptionCode = field(
+    description_code: DescriptionCode | None = field(
         default=None,
         metadata={
             "name": "DescriptionCode",
@@ -2598,7 +2598,7 @@ class PhysicalAttributeType:
 @dataclass(frozen=True, kw_only=True)
 class ProcessJustificationType:
     previous_cancellation_reason_code: (
-        None | PreviousCancellationReasonCode
+        PreviousCancellationReasonCode | None
     ) = field(
         default=None,
         metadata={
@@ -2607,7 +2607,7 @@ class ProcessJustificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    process_reason_code: None | ProcessReasonCode = field(
+    process_reason_code: ProcessReasonCode | None = field(
         default=None,
         metadata={
             "name": "ProcessReasonCode",
@@ -2642,7 +2642,7 @@ class RailTransportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    rail_car_id: None | RailCarId = field(
+    rail_car_id: RailCarId | None = field(
         default=None,
         metadata={
             "name": "RailCarID",
@@ -2661,7 +2661,7 @@ class RegulationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    legal_reference: None | LegalReference = field(
+    legal_reference: LegalReference | None = field(
         default=None,
         metadata={
             "name": "LegalReference",
@@ -2669,7 +2669,7 @@ class RegulationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    ontology_uri: None | OntologyUri = field(
+    ontology_uri: OntologyUri | None = field(
         default=None,
         metadata={
             "name": "OntologyURI",
@@ -2681,7 +2681,7 @@ class RegulationType:
 
 @dataclass(frozen=True, kw_only=True)
 class RelatedItemType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -2689,7 +2689,7 @@ class RelatedItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -2720,7 +2720,7 @@ class RoadTransportType:
 
 @dataclass(frozen=True, kw_only=True)
 class SecondaryHazardType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -2728,7 +2728,7 @@ class SecondaryHazardType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    placard_notation: None | PlacardNotation = field(
+    placard_notation: PlacardNotation | None = field(
         default=None,
         metadata={
             "name": "PlacardNotation",
@@ -2736,7 +2736,7 @@ class SecondaryHazardType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    placard_endorsement: None | PlacardEndorsement = field(
+    placard_endorsement: PlacardEndorsement | None = field(
         default=None,
         metadata={
             "name": "PlacardEndorsement",
@@ -2744,7 +2744,7 @@ class SecondaryHazardType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    emergency_procedures_code: None | EmergencyProceduresCode = field(
+    emergency_procedures_code: EmergencyProceduresCode | None = field(
         default=None,
         metadata={
             "name": "EmergencyProceduresCode",
@@ -2775,7 +2775,7 @@ class ServiceFrequencyType:
 
 @dataclass(frozen=True, kw_only=True)
 class SubcontractTermsType:
-    rate: None | Rate = field(
+    rate: Rate | None = field(
         default=None,
         metadata={
             "name": "Rate",
@@ -2783,7 +2783,7 @@ class SubcontractTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    unknown_price_indicator: None | UnknownPriceIndicator = field(
+    unknown_price_indicator: UnknownPriceIndicator | None = field(
         default=None,
         metadata={
             "name": "UnknownPriceIndicator",
@@ -2799,7 +2799,7 @@ class SubcontractTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -2807,7 +2807,7 @@ class SubcontractTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    subcontracting_conditions_code: None | SubcontractingConditionsCode = (
+    subcontracting_conditions_code: SubcontractingConditionsCode | None = (
         field(
             default=None,
             metadata={
@@ -2817,7 +2817,7 @@ class SubcontractTermsType:
             },
         )
     )
-    maximum_percent: None | MaximumPercent = field(
+    maximum_percent: MaximumPercent | None = field(
         default=None,
         metadata={
             "name": "MaximumPercent",
@@ -2825,7 +2825,7 @@ class SubcontractTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_percent: None | MinimumPercent = field(
+    minimum_percent: MinimumPercent | None = field(
         default=None,
         metadata={
             "name": "MinimumPercent",
@@ -2870,7 +2870,7 @@ class TransportEquipmentSealType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    seal_issuer_type_code: None | SealIssuerTypeCode = field(
+    seal_issuer_type_code: SealIssuerTypeCode | None = field(
         default=None,
         metadata={
             "name": "SealIssuerTypeCode",
@@ -2878,7 +2878,7 @@ class TransportEquipmentSealType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    condition: None | UblCommonBasicComponents21Condition = field(
+    condition: UblCommonBasicComponents21Condition | None = field(
         default=None,
         metadata={
             "name": "Condition",
@@ -2886,7 +2886,7 @@ class TransportEquipmentSealType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    seal_status_code: None | SealStatusCode = field(
+    seal_status_code: SealStatusCode | None = field(
         default=None,
         metadata={
             "name": "SealStatusCode",
@@ -2894,7 +2894,7 @@ class TransportEquipmentSealType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    sealing_party_type: None | SealingPartyType = field(
+    sealing_party_type: SealingPartyType | None = field(
         default=None,
         metadata={
             "name": "SealingPartyType",
@@ -2906,7 +2906,7 @@ class TransportEquipmentSealType:
 
 @dataclass(frozen=True, kw_only=True)
 class UnstructuredPriceType:
-    price_amount: None | PriceAmount = field(
+    price_amount: PriceAmount | None = field(
         default=None,
         metadata={
             "name": "PriceAmount",
@@ -2914,7 +2914,7 @@ class UnstructuredPriceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    time_amount: None | TimeAmount = field(
+    time_amount: TimeAmount | None = field(
         default=None,
         metadata={
             "name": "TimeAmount",
@@ -2926,7 +2926,7 @@ class UnstructuredPriceType:
 
 @dataclass(frozen=True, kw_only=True)
 class WebSiteAccessType:
-    uri: None | Uri = field(
+    uri: Uri | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -3870,7 +3870,7 @@ class WebSiteAccess(WebSiteAccessType):
 
 @dataclass(frozen=True, kw_only=True)
 class AddressType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -3878,7 +3878,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    address_type_code: None | AddressTypeCode = field(
+    address_type_code: AddressTypeCode | None = field(
         default=None,
         metadata={
             "name": "AddressTypeCode",
@@ -3886,7 +3886,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    address_format_code: None | AddressFormatCode = field(
+    address_format_code: AddressFormatCode | None = field(
         default=None,
         metadata={
             "name": "AddressFormatCode",
@@ -3894,7 +3894,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    postbox: None | Postbox = field(
+    postbox: Postbox | None = field(
         default=None,
         metadata={
             "name": "Postbox",
@@ -3902,7 +3902,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    floor: None | Floor = field(
+    floor: Floor | None = field(
         default=None,
         metadata={
             "name": "Floor",
@@ -3910,7 +3910,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    room: None | Room = field(
+    room: Room | None = field(
         default=None,
         metadata={
             "name": "Room",
@@ -3918,7 +3918,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    street_name: None | StreetName = field(
+    street_name: StreetName | None = field(
         default=None,
         metadata={
             "name": "StreetName",
@@ -3926,7 +3926,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    additional_street_name: None | AdditionalStreetName = field(
+    additional_street_name: AdditionalStreetName | None = field(
         default=None,
         metadata={
             "name": "AdditionalStreetName",
@@ -3934,7 +3934,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    block_name: None | BlockName = field(
+    block_name: BlockName | None = field(
         default=None,
         metadata={
             "name": "BlockName",
@@ -3942,7 +3942,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    building_name: None | BuildingName = field(
+    building_name: BuildingName | None = field(
         default=None,
         metadata={
             "name": "BuildingName",
@@ -3950,7 +3950,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    building_number: None | BuildingNumber = field(
+    building_number: BuildingNumber | None = field(
         default=None,
         metadata={
             "name": "BuildingNumber",
@@ -3958,7 +3958,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    inhouse_mail: None | InhouseMail = field(
+    inhouse_mail: InhouseMail | None = field(
         default=None,
         metadata={
             "name": "InhouseMail",
@@ -3966,7 +3966,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    department: None | Department = field(
+    department: Department | None = field(
         default=None,
         metadata={
             "name": "Department",
@@ -3974,7 +3974,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    mark_attention: None | MarkAttention = field(
+    mark_attention: MarkAttention | None = field(
         default=None,
         metadata={
             "name": "MarkAttention",
@@ -3982,7 +3982,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    mark_care: None | MarkCare = field(
+    mark_care: MarkCare | None = field(
         default=None,
         metadata={
             "name": "MarkCare",
@@ -3990,7 +3990,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    plot_identification: None | PlotIdentification = field(
+    plot_identification: PlotIdentification | None = field(
         default=None,
         metadata={
             "name": "PlotIdentification",
@@ -3998,7 +3998,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    city_subdivision_name: None | CitySubdivisionName = field(
+    city_subdivision_name: CitySubdivisionName | None = field(
         default=None,
         metadata={
             "name": "CitySubdivisionName",
@@ -4006,7 +4006,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    city_name: None | CityName = field(
+    city_name: CityName | None = field(
         default=None,
         metadata={
             "name": "CityName",
@@ -4014,7 +4014,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    postal_zone: None | PostalZone = field(
+    postal_zone: PostalZone | None = field(
         default=None,
         metadata={
             "name": "PostalZone",
@@ -4022,7 +4022,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    country_subentity: None | CountrySubentity = field(
+    country_subentity: CountrySubentity | None = field(
         default=None,
         metadata={
             "name": "CountrySubentity",
@@ -4030,7 +4030,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    country_subentity_code: None | CountrySubentityCode = field(
+    country_subentity_code: CountrySubentityCode | None = field(
         default=None,
         metadata={
             "name": "CountrySubentityCode",
@@ -4038,7 +4038,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    region: None | Region = field(
+    region: Region | None = field(
         default=None,
         metadata={
             "name": "Region",
@@ -4046,7 +4046,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    district: None | District = field(
+    district: District | None = field(
         default=None,
         metadata={
             "name": "District",
@@ -4054,7 +4054,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    timezone_offset: None | TimezoneOffset = field(
+    timezone_offset: TimezoneOffset | None = field(
         default=None,
         metadata={
             "name": "TimezoneOffset",
@@ -4070,7 +4070,7 @@ class AddressType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    country: None | Country = field(
+    country: Country | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -4090,7 +4090,7 @@ class AddressType:
 
 @dataclass(frozen=True, kw_only=True)
 class AttachmentType:
-    embedded_document_binary_object: None | EmbeddedDocumentBinaryObject = (
+    embedded_document_binary_object: EmbeddedDocumentBinaryObject | None = (
         field(
             default=None,
             metadata={
@@ -4100,7 +4100,7 @@ class AttachmentType:
             },
         )
     )
-    external_reference: None | ExternalReference = field(
+    external_reference: ExternalReference | None = field(
         default=None,
         metadata={
             "name": "ExternalReference",
@@ -4112,7 +4112,7 @@ class AttachmentType:
 
 @dataclass(frozen=True, kw_only=True)
 class CapabilityType:
-    capability_type_code: None | CapabilityTypeCode = field(
+    capability_type_code: CapabilityTypeCode | None = field(
         default=None,
         metadata={
             "name": "CapabilityTypeCode",
@@ -4128,7 +4128,7 @@ class CapabilityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    value_amount: None | ValueAmount = field(
+    value_amount: ValueAmount | None = field(
         default=None,
         metadata={
             "name": "ValueAmount",
@@ -4136,7 +4136,7 @@ class CapabilityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    value_quantity: None | ValueQuantity = field(
+    value_quantity: ValueQuantity | None = field(
         default=None,
         metadata={
             "name": "ValueQuantity",
@@ -4152,7 +4152,7 @@ class CapabilityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    validity_period: None | ValidityPeriod = field(
+    validity_period: ValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "ValidityPeriod",
@@ -4171,7 +4171,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -4179,7 +4179,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    last_revision_date: None | LastRevisionDate = field(
+    last_revision_date: LastRevisionDate | None = field(
         default=None,
         metadata={
             "name": "LastRevisionDate",
@@ -4187,7 +4187,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    last_revision_time: None | LastRevisionTime = field(
+    last_revision_time: LastRevisionTime | None = field(
         default=None,
         metadata={
             "name": "LastRevisionTime",
@@ -4203,7 +4203,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -4219,7 +4219,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    agency_id: None | AgencyId = field(
+    agency_id: AgencyId | None = field(
         default=None,
         metadata={
             "name": "AgencyID",
@@ -4227,7 +4227,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    agency_name: None | AgencyName = field(
+    agency_name: AgencyName | None = field(
         default=None,
         metadata={
             "name": "AgencyName",
@@ -4235,7 +4235,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    version_id: None | VersionId = field(
+    version_id: VersionId | None = field(
         default=None,
         metadata={
             "name": "VersionID",
@@ -4243,7 +4243,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uri: None | Uri = field(
+    uri: Uri | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -4251,7 +4251,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    scheme_uri: None | SchemeUri = field(
+    scheme_uri: SchemeUri | None = field(
         default=None,
         metadata={
             "name": "SchemeURI",
@@ -4259,7 +4259,7 @@ class ClassificationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    language_id: None | LanguageId = field(
+    language_id: LanguageId | None = field(
         default=None,
         metadata={
             "name": "LanguageID",
@@ -4280,7 +4280,7 @@ class ClassificationSchemeType:
 
 @dataclass(frozen=True, kw_only=True)
 class ConsumptionHistoryType:
-    meter_number: None | MeterNumber = field(
+    meter_number: MeterNumber | None = field(
         default=None,
         metadata={
             "name": "MeterNumber",
@@ -4295,7 +4295,7 @@ class ConsumptionHistoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -4303,7 +4303,7 @@ class ConsumptionHistoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumption_level_code: None | ConsumptionLevelCode = field(
+    consumption_level_code: ConsumptionLevelCode | None = field(
         default=None,
         metadata={
             "name": "ConsumptionLevelCode",
@@ -4311,7 +4311,7 @@ class ConsumptionHistoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumption_level: None | ConsumptionLevel = field(
+    consumption_level: ConsumptionLevel | None = field(
         default=None,
         metadata={
             "name": "ConsumptionLevel",
@@ -4345,7 +4345,7 @@ class ConsumptionReportReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    consumption_type: None | UblCommonBasicComponents21ConsumptionType = field(
+    consumption_type: UblCommonBasicComponents21ConsumptionType | None = field(
         default=None,
         metadata={
             "name": "ConsumptionType",
@@ -4353,7 +4353,7 @@ class ConsumptionReportReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumption_type_code: None | ConsumptionTypeCode = field(
+    consumption_type_code: ConsumptionTypeCode | None = field(
         default=None,
         metadata={
             "name": "ConsumptionTypeCode",
@@ -4379,7 +4379,7 @@ class ConsumptionReportReferenceType:
 
 @dataclass(frozen=True, kw_only=True)
 class ContactType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -4387,7 +4387,7 @@ class ContactType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -4395,7 +4395,7 @@ class ContactType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    telephone: None | Telephone = field(
+    telephone: Telephone | None = field(
         default=None,
         metadata={
             "name": "Telephone",
@@ -4403,7 +4403,7 @@ class ContactType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    telefax: None | Telefax = field(
+    telefax: Telefax | None = field(
         default=None,
         metadata={
             "name": "Telefax",
@@ -4411,7 +4411,7 @@ class ContactType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    electronic_mail: None | ElectronicMail = field(
+    electronic_mail: ElectronicMail | None = field(
         default=None,
         metadata={
             "name": "ElectronicMail",
@@ -4447,7 +4447,7 @@ class DeclarationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    declaration_type_code: None | DeclarationTypeCode = field(
+    declaration_type_code: DeclarationTypeCode | None = field(
         default=None,
         metadata={
             "name": "DeclarationTypeCode",
@@ -4475,7 +4475,7 @@ class DeclarationType:
 
 @dataclass(frozen=True, kw_only=True)
 class EventTacticType:
-    comment: None | Comment = field(
+    comment: Comment | None = field(
         default=None,
         metadata={
             "name": "Comment",
@@ -4483,7 +4483,7 @@ class EventTacticType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -4498,7 +4498,7 @@ class EventTacticType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    period: None | Period = field(
+    period: Period | None = field(
         default=None,
         metadata={
             "name": "Period",
@@ -4525,7 +4525,7 @@ class FinancialGuaranteeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    liability_amount: None | LiabilityAmount = field(
+    liability_amount: LiabilityAmount | None = field(
         default=None,
         metadata={
             "name": "LiabilityAmount",
@@ -4533,7 +4533,7 @@ class FinancialGuaranteeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    amount_rate: None | AmountRate = field(
+    amount_rate: AmountRate | None = field(
         default=None,
         metadata={
             "name": "AmountRate",
@@ -4541,7 +4541,7 @@ class FinancialGuaranteeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    constitution_period: None | ConstitutionPeriod = field(
+    constitution_period: ConstitutionPeriod | None = field(
         default=None,
         metadata={
             "name": "ConstitutionPeriod",
@@ -4553,7 +4553,7 @@ class FinancialGuaranteeType:
 
 @dataclass(frozen=True, kw_only=True)
 class HazardousGoodsTransitType:
-    transport_emergency_card_code: None | TransportEmergencyCardCode = field(
+    transport_emergency_card_code: TransportEmergencyCardCode | None = field(
         default=None,
         metadata={
             "name": "TransportEmergencyCardCode",
@@ -4561,7 +4561,7 @@ class HazardousGoodsTransitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    packing_criteria_code: None | PackingCriteriaCode = field(
+    packing_criteria_code: PackingCriteriaCode | None = field(
         default=None,
         metadata={
             "name": "PackingCriteriaCode",
@@ -4569,7 +4569,7 @@ class HazardousGoodsTransitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazardous_regulation_code: None | HazardousRegulationCode = field(
+    hazardous_regulation_code: HazardousRegulationCode | None = field(
         default=None,
         metadata={
             "name": "HazardousRegulationCode",
@@ -4577,7 +4577,7 @@ class HazardousGoodsTransitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    inhalation_toxicity_zone_code: None | InhalationToxicityZoneCode = field(
+    inhalation_toxicity_zone_code: InhalationToxicityZoneCode | None = field(
         default=None,
         metadata={
             "name": "InhalationToxicityZoneCode",
@@ -4585,7 +4585,7 @@ class HazardousGoodsTransitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transport_authorization_code: None | TransportAuthorizationCode = field(
+    transport_authorization_code: TransportAuthorizationCode | None = field(
         default=None,
         metadata={
             "name": "TransportAuthorizationCode",
@@ -4593,7 +4593,7 @@ class HazardousGoodsTransitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_temperature: None | MaximumTemperature = field(
+    maximum_temperature: MaximumTemperature | None = field(
         default=None,
         metadata={
             "name": "MaximumTemperature",
@@ -4601,7 +4601,7 @@ class HazardousGoodsTransitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    minimum_temperature: None | MinimumTemperature = field(
+    minimum_temperature: MinimumTemperature | None = field(
         default=None,
         metadata={
             "name": "MinimumTemperature",
@@ -4613,7 +4613,7 @@ class HazardousGoodsTransitType:
 
 @dataclass(frozen=True, kw_only=True)
 class ItemPropertyType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -4628,7 +4628,7 @@ class ItemPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    name_code: None | NameCode = field(
+    name_code: NameCode | None = field(
         default=None,
         metadata={
             "name": "NameCode",
@@ -4636,7 +4636,7 @@ class ItemPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    test_method: None | TestMethod = field(
+    test_method: TestMethod | None = field(
         default=None,
         metadata={
             "name": "TestMethod",
@@ -4644,7 +4644,7 @@ class ItemPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    value: None | Value = field(
+    value: Value | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -4652,7 +4652,7 @@ class ItemPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    value_quantity: None | ValueQuantity = field(
+    value_quantity: ValueQuantity | None = field(
         default=None,
         metadata={
             "name": "ValueQuantity",
@@ -4668,7 +4668,7 @@ class ItemPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    importance_code: None | ImportanceCode = field(
+    importance_code: ImportanceCode | None = field(
         default=None,
         metadata={
             "name": "ImportanceCode",
@@ -4684,7 +4684,7 @@ class ItemPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    usability_period: None | UsabilityPeriod = field(
+    usability_period: UsabilityPeriod | None = field(
         default=None,
         metadata={
             "name": "UsabilityPeriod",
@@ -4700,7 +4700,7 @@ class ItemPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    range_dimension: None | RangeDimension = field(
+    range_dimension: RangeDimension | None = field(
         default=None,
         metadata={
             "name": "RangeDimension",
@@ -4708,7 +4708,7 @@ class ItemPropertyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    item_property_range: None | ItemPropertyRange = field(
+    item_property_range: ItemPropertyRange | None = field(
         default=None,
         metadata={
             "name": "ItemPropertyRange",
@@ -4720,7 +4720,7 @@ class ItemPropertyType:
 
 @dataclass(frozen=True, kw_only=True)
 class MeterType:
-    meter_number: None | MeterNumber = field(
+    meter_number: MeterNumber | None = field(
         default=None,
         metadata={
             "name": "MeterNumber",
@@ -4728,7 +4728,7 @@ class MeterType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    meter_name: None | MeterName = field(
+    meter_name: MeterName | None = field(
         default=None,
         metadata={
             "name": "MeterName",
@@ -4736,7 +4736,7 @@ class MeterType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    meter_constant: None | MeterConstant = field(
+    meter_constant: MeterConstant | None = field(
         default=None,
         metadata={
             "name": "MeterConstant",
@@ -4744,7 +4744,7 @@ class MeterType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    meter_constant_code: None | MeterConstantCode = field(
+    meter_constant_code: MeterConstantCode | None = field(
         default=None,
         metadata={
             "name": "MeterConstantCode",
@@ -4752,7 +4752,7 @@ class MeterType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_delivered_quantity: None | TotalDeliveredQuantity = field(
+    total_delivered_quantity: TotalDeliveredQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalDeliveredQuantity",
@@ -4780,7 +4780,7 @@ class MeterType:
 
 @dataclass(frozen=True, kw_only=True)
 class PriceListType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -4788,7 +4788,7 @@ class PriceListType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    status_code: None | StatusCode = field(
+    status_code: StatusCode | None = field(
         default=None,
         metadata={
             "name": "StatusCode",
@@ -4804,7 +4804,7 @@ class PriceListType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    previous_price_list: None | PreviousPriceList = field(
+    previous_price_list: PreviousPriceList | None = field(
         default=None,
         metadata={
             "name": "PreviousPriceList",
@@ -4816,7 +4816,7 @@ class PriceListType:
 
 @dataclass(frozen=True, kw_only=True)
 class RenewalType:
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -4824,7 +4824,7 @@ class RenewalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    period: None | Period = field(
+    period: Period | None = field(
         default=None,
         metadata={
             "name": "Period",
@@ -4857,7 +4857,7 @@ class RetailPlannedImpactType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    period: None | Period = field(
+    period: Period | None = field(
         default=None,
         metadata={
             "name": "Period",
@@ -4869,7 +4869,7 @@ class RetailPlannedImpactType:
 
 @dataclass(frozen=True, kw_only=True)
 class StatusType:
-    condition_code: None | ConditionCode = field(
+    condition_code: ConditionCode | None = field(
         default=None,
         metadata={
             "name": "ConditionCode",
@@ -4877,7 +4877,7 @@ class StatusType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reference_date: None | ReferenceDate = field(
+    reference_date: ReferenceDate | None = field(
         default=None,
         metadata={
             "name": "ReferenceDate",
@@ -4885,7 +4885,7 @@ class StatusType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reference_time: None | ReferenceTime = field(
+    reference_time: ReferenceTime | None = field(
         default=None,
         metadata={
             "name": "ReferenceTime",
@@ -4901,7 +4901,7 @@ class StatusType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    status_reason_code: None | StatusReasonCode = field(
+    status_reason_code: StatusReasonCode | None = field(
         default=None,
         metadata={
             "name": "StatusReasonCode",
@@ -4917,7 +4917,7 @@ class StatusType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    sequence_id: None | SequenceId = field(
+    sequence_id: SequenceId | None = field(
         default=None,
         metadata={
             "name": "SequenceID",
@@ -4933,7 +4933,7 @@ class StatusType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    indication_indicator: None | IndicationIndicator = field(
+    indication_indicator: IndicationIndicator | None = field(
         default=None,
         metadata={
             "name": "IndicationIndicator",
@@ -4941,7 +4941,7 @@ class StatusType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    percent: None | Percent = field(
+    percent: Percent | None = field(
         default=None,
         metadata={
             "name": "Percent",
@@ -4949,7 +4949,7 @@ class StatusType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reliability_percent: None | ReliabilityPercent = field(
+    reliability_percent: ReliabilityPercent | None = field(
         default=None,
         metadata={
             "name": "ReliabilityPercent",
@@ -4969,7 +4969,7 @@ class StatusType:
 
 @dataclass(frozen=True, kw_only=True)
 class StowageType:
-    location_id: None | LocationId = field(
+    location_id: LocationId | None = field(
         default=None,
         metadata={
             "name": "LocationID",
@@ -5291,7 +5291,7 @@ class UtilityMeter(MeterType):
 
 @dataclass(frozen=True, kw_only=True)
 class BudgetAccountType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -5299,7 +5299,7 @@ class BudgetAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    budget_year_numeric: None | BudgetYearNumeric = field(
+    budget_year_numeric: BudgetYearNumeric | None = field(
         default=None,
         metadata={
             "name": "BudgetYearNumeric",
@@ -5307,7 +5307,7 @@ class BudgetAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    required_classification_scheme: None | RequiredClassificationScheme = (
+    required_classification_scheme: RequiredClassificationScheme | None = (
         field(
             default=None,
             metadata={
@@ -5336,7 +5336,7 @@ class ConsumptionPointType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    subscriber_id: None | SubscriberId = field(
+    subscriber_id: SubscriberId | None = field(
         default=None,
         metadata={
             "name": "SubscriberID",
@@ -5344,7 +5344,7 @@ class ConsumptionPointType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    subscriber_type: None | SubscriberType = field(
+    subscriber_type: SubscriberType | None = field(
         default=None,
         metadata={
             "name": "SubscriberType",
@@ -5352,7 +5352,7 @@ class ConsumptionPointType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    subscriber_type_code: None | SubscriberTypeCode = field(
+    subscriber_type_code: SubscriberTypeCode | None = field(
         default=None,
         metadata={
             "name": "SubscriberTypeCode",
@@ -5360,7 +5360,7 @@ class ConsumptionPointType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_delivered_quantity: None | TotalDeliveredQuantity = field(
+    total_delivered_quantity: TotalDeliveredQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalDeliveredQuantity",
@@ -5368,7 +5368,7 @@ class ConsumptionPointType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    address: None | Address = field(
+    address: Address | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -5376,7 +5376,7 @@ class ConsumptionPointType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    web_site_access: None | WebSiteAccess = field(
+    web_site_access: WebSiteAccess | None = field(
         default=None,
         metadata={
             "name": "WebSiteAccess",
@@ -5404,7 +5404,7 @@ class ContractExtensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_number_numeric: None | MinimumNumberNumeric = field(
+    minimum_number_numeric: MinimumNumberNumeric | None = field(
         default=None,
         metadata={
             "name": "MinimumNumberNumeric",
@@ -5412,7 +5412,7 @@ class ContractExtensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_number_numeric: None | MaximumNumberNumeric = field(
+    maximum_number_numeric: MaximumNumberNumeric | None = field(
         default=None,
         metadata={
             "name": "MaximumNumberNumeric",
@@ -5420,7 +5420,7 @@ class ContractExtensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    option_validity_period: None | OptionValidityPeriod = field(
+    option_validity_period: OptionValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "OptionValidityPeriod",
@@ -5440,7 +5440,7 @@ class ContractExtensionType:
 
 @dataclass(frozen=True, kw_only=True)
 class CorporateRegistrationSchemeType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -5448,7 +5448,7 @@ class CorporateRegistrationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -5456,7 +5456,7 @@ class CorporateRegistrationSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    corporate_registration_type_code: None | CorporateRegistrationTypeCode = (
+    corporate_registration_type_code: CorporateRegistrationTypeCode | None = (
         field(
             default=None,
             metadata={
@@ -5485,7 +5485,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -5493,7 +5493,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -5501,7 +5501,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -5509,7 +5509,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -5517,7 +5517,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_type_code: None | DocumentTypeCode = field(
+    document_type_code: DocumentTypeCode | None = field(
         default=None,
         metadata={
             "name": "DocumentTypeCode",
@@ -5525,7 +5525,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_type: None | DocumentType = field(
+    document_type: DocumentType | None = field(
         default=None,
         metadata={
             "name": "DocumentType",
@@ -5541,7 +5541,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    language_id: None | LanguageId = field(
+    language_id: LanguageId | None = field(
         default=None,
         metadata={
             "name": "LanguageID",
@@ -5549,7 +5549,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    locale_code: None | LocaleCode = field(
+    locale_code: LocaleCode | None = field(
         default=None,
         metadata={
             "name": "LocaleCode",
@@ -5557,7 +5557,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    version_id: None | VersionId = field(
+    version_id: VersionId | None = field(
         default=None,
         metadata={
             "name": "VersionID",
@@ -5565,7 +5565,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_status_code: None | DocumentStatusCode = field(
+    document_status_code: DocumentStatusCode | None = field(
         default=None,
         metadata={
             "name": "DocumentStatusCode",
@@ -5581,7 +5581,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    attachment: None | Attachment = field(
+    attachment: Attachment | None = field(
         default=None,
         metadata={
             "name": "Attachment",
@@ -5589,7 +5589,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    validity_period: None | ValidityPeriod = field(
+    validity_period: ValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "ValidityPeriod",
@@ -5597,7 +5597,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    issuer_party: None | IssuerParty = field(
+    issuer_party: IssuerParty | None = field(
         default=None,
         metadata={
             "name": "IssuerParty",
@@ -5605,7 +5605,7 @@ class DocumentReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    result_of_verification: None | ResultOfVerification = field(
+    result_of_verification: ResultOfVerification | None = field(
         default=None,
         metadata={
             "name": "ResultOfVerification",
@@ -5617,7 +5617,7 @@ class DocumentReferenceType:
 
 @dataclass(frozen=True, kw_only=True)
 class FinancialInstitutionType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -5625,7 +5625,7 @@ class FinancialInstitutionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -5633,7 +5633,7 @@ class FinancialInstitutionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    address: None | Address = field(
+    address: Address | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -5645,7 +5645,7 @@ class FinancialInstitutionType:
 
 @dataclass(frozen=True, kw_only=True)
 class LocationType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -5669,7 +5669,7 @@ class LocationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    country_subentity: None | CountrySubentity = field(
+    country_subentity: CountrySubentity | None = field(
         default=None,
         metadata={
             "name": "CountrySubentity",
@@ -5677,7 +5677,7 @@ class LocationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    country_subentity_code: None | CountrySubentityCode = field(
+    country_subentity_code: CountrySubentityCode | None = field(
         default=None,
         metadata={
             "name": "CountrySubentityCode",
@@ -5685,7 +5685,7 @@ class LocationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    location_type_code: None | LocationTypeCode = field(
+    location_type_code: LocationTypeCode | None = field(
         default=None,
         metadata={
             "name": "LocationTypeCode",
@@ -5693,7 +5693,7 @@ class LocationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    information_uri: None | InformationUri = field(
+    information_uri: InformationUri | None = field(
         default=None,
         metadata={
             "name": "InformationURI",
@@ -5701,7 +5701,7 @@ class LocationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -5717,7 +5717,7 @@ class LocationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    address: None | Address = field(
+    address: Address | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -5745,7 +5745,7 @@ class LocationType:
 
 @dataclass(frozen=True, kw_only=True)
 class LotIdentificationType:
-    lot_number_id: None | LotNumberId = field(
+    lot_number_id: LotNumberId | None = field(
         default=None,
         metadata={
             "name": "LotNumberID",
@@ -5753,7 +5753,7 @@ class LotIdentificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    expiry_date: None | ExpiryDate = field(
+    expiry_date: ExpiryDate | None = field(
         default=None,
         metadata={
             "name": "ExpiryDate",
@@ -5773,7 +5773,7 @@ class LotIdentificationType:
 
 @dataclass(frozen=True, kw_only=True)
 class ResponseType:
-    reference_id: None | ReferenceId = field(
+    reference_id: ReferenceId | None = field(
         default=None,
         metadata={
             "name": "ReferenceID",
@@ -5781,7 +5781,7 @@ class ResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    response_code: None | ResponseCode = field(
+    response_code: ResponseCode | None = field(
         default=None,
         metadata={
             "name": "ResponseCode",
@@ -5797,7 +5797,7 @@ class ResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    effective_date: None | EffectiveDate = field(
+    effective_date: EffectiveDate | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
@@ -5805,7 +5805,7 @@ class ResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    effective_time: None | EffectiveTime = field(
+    effective_time: EffectiveTime | None = field(
         default=None,
         metadata={
             "name": "EffectiveTime",
@@ -5825,7 +5825,7 @@ class ResponseType:
 
 @dataclass(frozen=True, kw_only=True)
 class TaxSchemeType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -5833,7 +5833,7 @@ class TaxSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -5841,7 +5841,7 @@ class TaxSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_type_code: None | TaxTypeCode = field(
+    tax_type_code: TaxTypeCode | None = field(
         default=None,
         metadata={
             "name": "TaxTypeCode",
@@ -5849,7 +5849,7 @@ class TaxSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    currency_code: None | CurrencyCode = field(
+    currency_code: CurrencyCode | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",
@@ -5877,7 +5877,7 @@ class TradingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reference: None | Reference = field(
+    reference: Reference | None = field(
         default=None,
         metadata={
             "name": "Reference",
@@ -5885,7 +5885,7 @@ class TradingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    applicable_address: None | ApplicableAddress = field(
+    applicable_address: ApplicableAddress | None = field(
         default=None,
         metadata={
             "name": "ApplicableAddress",
@@ -6469,7 +6469,7 @@ class WorkOrderDocumentReference(DocumentReferenceType):
 
 @dataclass(frozen=True, kw_only=True)
 class BranchType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -6477,7 +6477,7 @@ class BranchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -6485,7 +6485,7 @@ class BranchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    financial_institution: None | FinancialInstitution = field(
+    financial_institution: FinancialInstitution | None = field(
         default=None,
         metadata={
             "name": "FinancialInstitution",
@@ -6493,7 +6493,7 @@ class BranchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    address: None | Address = field(
+    address: Address | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -6505,7 +6505,7 @@ class BranchType:
 
 @dataclass(frozen=True, kw_only=True)
 class BudgetAccountLineType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -6513,7 +6513,7 @@ class BudgetAccountLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_amount: None | TotalAmount = field(
+    total_amount: TotalAmount | None = field(
         default=None,
         metadata={
             "name": "TotalAmount",
@@ -6540,7 +6540,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    consumption_type: None | UblCommonBasicComponents21ConsumptionType = field(
+    consumption_type: UblCommonBasicComponents21ConsumptionType | None = field(
         default=None,
         metadata={
             "name": "ConsumptionType",
@@ -6548,7 +6548,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumption_type_code: None | ConsumptionTypeCode = field(
+    consumption_type_code: ConsumptionTypeCode | None = field(
         default=None,
         metadata={
             "name": "ConsumptionTypeCode",
@@ -6564,7 +6564,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_consumed_quantity: None | TotalConsumedQuantity = field(
+    total_consumed_quantity: TotalConsumedQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalConsumedQuantity",
@@ -6572,7 +6572,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    basic_consumed_quantity: None | BasicConsumedQuantity = field(
+    basic_consumed_quantity: BasicConsumedQuantity | None = field(
         default=None,
         metadata={
             "name": "BasicConsumedQuantity",
@@ -6580,7 +6580,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    resident_occupants_numeric: None | ResidentOccupantsNumeric = field(
+    resident_occupants_numeric: ResidentOccupantsNumeric | None = field(
         default=None,
         metadata={
             "name": "ResidentOccupantsNumeric",
@@ -6588,7 +6588,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumers_energy_level_code: None | ConsumersEnergyLevelCode = field(
+    consumers_energy_level_code: ConsumersEnergyLevelCode | None = field(
         default=None,
         metadata={
             "name": "ConsumersEnergyLevelCode",
@@ -6596,7 +6596,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumers_energy_level: None | ConsumersEnergyLevel = field(
+    consumers_energy_level: ConsumersEnergyLevel | None = field(
         default=None,
         metadata={
             "name": "ConsumersEnergyLevel",
@@ -6604,7 +6604,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    residence_type: None | ResidenceType = field(
+    residence_type: ResidenceType | None = field(
         default=None,
         metadata={
             "name": "ResidenceType",
@@ -6612,7 +6612,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    residence_type_code: None | ResidenceTypeCode = field(
+    residence_type_code: ResidenceTypeCode | None = field(
         default=None,
         metadata={
             "name": "ResidenceTypeCode",
@@ -6620,7 +6620,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    heating_type: None | HeatingType = field(
+    heating_type: HeatingType | None = field(
         default=None,
         metadata={
             "name": "HeatingType",
@@ -6628,7 +6628,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    heating_type_code: None | HeatingTypeCode = field(
+    heating_type_code: HeatingTypeCode | None = field(
         default=None,
         metadata={
             "name": "HeatingTypeCode",
@@ -6636,7 +6636,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    period: None | Period = field(
+    period: Period | None = field(
         default=None,
         metadata={
             "name": "Period",
@@ -6644,7 +6644,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    guidance_document_reference: None | GuidanceDocumentReference = field(
+    guidance_document_reference: GuidanceDocumentReference | None = field(
         default=None,
         metadata={
             "name": "GuidanceDocumentReference",
@@ -6652,7 +6652,7 @@ class ConsumptionReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    document_reference: None | DocumentReference = field(
+    document_reference: DocumentReference | None = field(
         default=None,
         metadata={
             "name": "DocumentReference",
@@ -6682,7 +6682,7 @@ class ConsumptionReportType:
 
 @dataclass(frozen=True, kw_only=True)
 class ContractType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -6690,7 +6690,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -6698,7 +6698,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -6706,7 +6706,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    nomination_date: None | NominationDate = field(
+    nomination_date: NominationDate | None = field(
         default=None,
         metadata={
             "name": "NominationDate",
@@ -6714,7 +6714,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    nomination_time: None | NominationTime = field(
+    nomination_time: NominationTime | None = field(
         default=None,
         metadata={
             "name": "NominationTime",
@@ -6722,7 +6722,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contract_type_code: None | ContractTypeCode = field(
+    contract_type_code: ContractTypeCode | None = field(
         default=None,
         metadata={
             "name": "ContractTypeCode",
@@ -6730,7 +6730,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contract_type: None | UblCommonBasicComponents21ContractType = field(
+    contract_type: UblCommonBasicComponents21ContractType | None = field(
         default=None,
         metadata={
             "name": "ContractType",
@@ -6746,7 +6746,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    version_id: None | VersionId = field(
+    version_id: VersionId | None = field(
         default=None,
         metadata={
             "name": "VersionID",
@@ -6762,7 +6762,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validity_period: None | ValidityPeriod = field(
+    validity_period: ValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "ValidityPeriod",
@@ -6778,7 +6778,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    nomination_period: None | NominationPeriod = field(
+    nomination_period: NominationPeriod | None = field(
         default=None,
         metadata={
             "name": "NominationPeriod",
@@ -6786,7 +6786,7 @@ class ContractType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contractual_delivery: None | ContractualDelivery = field(
+    contractual_delivery: ContractualDelivery | None = field(
         default=None,
         metadata={
             "name": "ContractualDelivery",
@@ -6798,7 +6798,7 @@ class ContractType:
 
 @dataclass(frozen=True, kw_only=True)
 class EmissionCalculationMethodType:
-    calculation_method_code: None | CalculationMethodCode = field(
+    calculation_method_code: CalculationMethodCode | None = field(
         default=None,
         metadata={
             "name": "CalculationMethodCode",
@@ -6806,7 +6806,7 @@ class EmissionCalculationMethodType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    fullness_indication_code: None | FullnessIndicationCode = field(
+    fullness_indication_code: FullnessIndicationCode | None = field(
         default=None,
         metadata={
             "name": "FullnessIndicationCode",
@@ -6814,7 +6814,7 @@ class EmissionCalculationMethodType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    measurement_from_location: None | MeasurementFromLocation = field(
+    measurement_from_location: MeasurementFromLocation | None = field(
         default=None,
         metadata={
             "name": "MeasurementFromLocation",
@@ -6822,7 +6822,7 @@ class EmissionCalculationMethodType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    measurement_to_location: None | MeasurementToLocation = field(
+    measurement_to_location: MeasurementToLocation | None = field(
         default=None,
         metadata={
             "name": "MeasurementToLocation",
@@ -6834,7 +6834,7 @@ class EmissionCalculationMethodType:
 
 @dataclass(frozen=True, kw_only=True)
 class EnergyTaxReportType:
-    tax_energy_amount: None | TaxEnergyAmount = field(
+    tax_energy_amount: TaxEnergyAmount | None = field(
         default=None,
         metadata={
             "name": "TaxEnergyAmount",
@@ -6842,7 +6842,7 @@ class EnergyTaxReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_energy_on_account_amount: None | TaxEnergyOnAccountAmount = field(
+    tax_energy_on_account_amount: TaxEnergyOnAccountAmount | None = field(
         default=None,
         metadata={
             "name": "TaxEnergyOnAccountAmount",
@@ -6850,7 +6850,7 @@ class EnergyTaxReportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_energy_balance_amount: None | TaxEnergyBalanceAmount = field(
+    tax_energy_balance_amount: TaxEnergyBalanceAmount | None = field(
         default=None,
         metadata={
             "name": "TaxEnergyBalanceAmount",
@@ -6869,7 +6869,7 @@ class EnergyTaxReportType:
 
 @dataclass(frozen=True, kw_only=True)
 class EventType:
-    identification_id: None | IdentificationId = field(
+    identification_id: IdentificationId | None = field(
         default=None,
         metadata={
             "name": "IdentificationID",
@@ -6877,7 +6877,7 @@ class EventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    occurrence_date: None | OccurrenceDate = field(
+    occurrence_date: OccurrenceDate | None = field(
         default=None,
         metadata={
             "name": "OccurrenceDate",
@@ -6885,7 +6885,7 @@ class EventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    occurrence_time: None | OccurrenceTime = field(
+    occurrence_time: OccurrenceTime | None = field(
         default=None,
         metadata={
             "name": "OccurrenceTime",
@@ -6893,7 +6893,7 @@ class EventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    type_code: None | TypeCode = field(
+    type_code: TypeCode | None = field(
         default=None,
         metadata={
             "name": "TypeCode",
@@ -6909,7 +6909,7 @@ class EventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    completion_indicator: None | CompletionIndicator = field(
+    completion_indicator: CompletionIndicator | None = field(
         default=None,
         metadata={
             "name": "CompletionIndicator",
@@ -6933,7 +6933,7 @@ class EventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    occurence_location: None | OccurenceLocation = field(
+    occurence_location: OccurenceLocation | None = field(
         default=None,
         metadata={
             "name": "OccurenceLocation",
@@ -6945,7 +6945,7 @@ class EventType:
 
 @dataclass(frozen=True, kw_only=True)
 class ItemInstanceType:
-    product_trace_id: None | ProductTraceId = field(
+    product_trace_id: ProductTraceId | None = field(
         default=None,
         metadata={
             "name": "ProductTraceID",
@@ -6953,7 +6953,7 @@ class ItemInstanceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    manufacture_date: None | ManufactureDate = field(
+    manufacture_date: ManufactureDate | None = field(
         default=None,
         metadata={
             "name": "ManufactureDate",
@@ -6961,7 +6961,7 @@ class ItemInstanceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    manufacture_time: None | ManufactureTime = field(
+    manufacture_time: ManufactureTime | None = field(
         default=None,
         metadata={
             "name": "ManufactureTime",
@@ -6969,7 +6969,7 @@ class ItemInstanceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    best_before_date: None | BestBeforeDate = field(
+    best_before_date: BestBeforeDate | None = field(
         default=None,
         metadata={
             "name": "BestBeforeDate",
@@ -6977,7 +6977,7 @@ class ItemInstanceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    registration_id: None | RegistrationId = field(
+    registration_id: RegistrationId | None = field(
         default=None,
         metadata={
             "name": "RegistrationID",
@@ -6985,7 +6985,7 @@ class ItemInstanceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    serial_id: None | SerialId = field(
+    serial_id: SerialId | None = field(
         default=None,
         metadata={
             "name": "SerialID",
@@ -7001,7 +7001,7 @@ class ItemInstanceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    lot_identification: None | LotIdentification = field(
+    lot_identification: LotIdentification | None = field(
         default=None,
         metadata={
             "name": "LotIdentification",
@@ -7020,7 +7020,7 @@ class LineReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -7028,7 +7028,7 @@ class LineReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_status_code: None | LineStatusCode = field(
+    line_status_code: LineStatusCode | None = field(
         default=None,
         metadata={
             "name": "LineStatusCode",
@@ -7036,7 +7036,7 @@ class LineReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_reference: None | DocumentReference = field(
+    document_reference: DocumentReference | None = field(
         default=None,
         metadata={
             "name": "DocumentReference",
@@ -7048,7 +7048,7 @@ class LineReferenceType:
 
 @dataclass(frozen=True, kw_only=True)
 class MaritimeTransportType:
-    vessel_id: None | VesselId = field(
+    vessel_id: VesselId | None = field(
         default=None,
         metadata={
             "name": "VesselID",
@@ -7056,7 +7056,7 @@ class MaritimeTransportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    vessel_name: None | VesselName = field(
+    vessel_name: VesselName | None = field(
         default=None,
         metadata={
             "name": "VesselName",
@@ -7064,7 +7064,7 @@ class MaritimeTransportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    radio_call_sign_id: None | RadioCallSignId = field(
+    radio_call_sign_id: RadioCallSignId | None = field(
         default=None,
         metadata={
             "name": "RadioCallSignID",
@@ -7080,7 +7080,7 @@ class MaritimeTransportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_tonnage_measure: None | GrossTonnageMeasure = field(
+    gross_tonnage_measure: GrossTonnageMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossTonnageMeasure",
@@ -7088,7 +7088,7 @@ class MaritimeTransportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_tonnage_measure: None | NetTonnageMeasure = field(
+    net_tonnage_measure: NetTonnageMeasure | None = field(
         default=None,
         metadata={
             "name": "NetTonnageMeasure",
@@ -7097,7 +7097,7 @@ class MaritimeTransportType:
         },
     )
     registry_certificate_document_reference: (
-        None | RegistryCertificateDocumentReference
+        RegistryCertificateDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -7106,7 +7106,7 @@ class MaritimeTransportType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    registry_port_location: None | RegistryPortLocation = field(
+    registry_port_location: RegistryPortLocation | None = field(
         default=None,
         metadata={
             "name": "RegistryPortLocation",
@@ -7125,7 +7125,7 @@ class OrderReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    sales_order_id: None | SalesOrderId = field(
+    sales_order_id: SalesOrderId | None = field(
         default=None,
         metadata={
             "name": "SalesOrderID",
@@ -7133,7 +7133,7 @@ class OrderReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -7141,7 +7141,7 @@ class OrderReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -7149,7 +7149,7 @@ class OrderReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -7157,7 +7157,7 @@ class OrderReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -7165,7 +7165,7 @@ class OrderReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customer_reference: None | CustomerReference = field(
+    customer_reference: CustomerReference | None = field(
         default=None,
         metadata={
             "name": "CustomerReference",
@@ -7173,7 +7173,7 @@ class OrderReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    order_type_code: None | OrderTypeCode = field(
+    order_type_code: OrderTypeCode | None = field(
         default=None,
         metadata={
             "name": "OrderTypeCode",
@@ -7181,7 +7181,7 @@ class OrderReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_reference: None | DocumentReference = field(
+    document_reference: DocumentReference | None = field(
         default=None,
         metadata={
             "name": "DocumentReference",
@@ -7193,7 +7193,7 @@ class OrderReferenceType:
 
 @dataclass(frozen=True, kw_only=True)
 class PartyTaxSchemeType:
-    registration_name: None | RegistrationName = field(
+    registration_name: RegistrationName | None = field(
         default=None,
         metadata={
             "name": "RegistrationName",
@@ -7201,7 +7201,7 @@ class PartyTaxSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    company_id: None | CompanyId = field(
+    company_id: CompanyId | None = field(
         default=None,
         metadata={
             "name": "CompanyID",
@@ -7209,7 +7209,7 @@ class PartyTaxSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_level_code: None | TaxLevelCode = field(
+    tax_level_code: TaxLevelCode | None = field(
         default=None,
         metadata={
             "name": "TaxLevelCode",
@@ -7217,7 +7217,7 @@ class PartyTaxSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    exemption_reason_code: None | ExemptionReasonCode = field(
+    exemption_reason_code: ExemptionReasonCode | None = field(
         default=None,
         metadata={
             "name": "ExemptionReasonCode",
@@ -7233,7 +7233,7 @@ class PartyTaxSchemeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    registration_address: None | RegistrationAddress = field(
+    registration_address: RegistrationAddress | None = field(
         default=None,
         metadata={
             "name": "RegistrationAddress",
@@ -7252,7 +7252,7 @@ class PartyTaxSchemeType:
 
 @dataclass(frozen=True, kw_only=True)
 class TaxCategoryType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -7260,7 +7260,7 @@ class TaxCategoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -7268,7 +7268,7 @@ class TaxCategoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    percent: None | Percent = field(
+    percent: Percent | None = field(
         default=None,
         metadata={
             "name": "Percent",
@@ -7276,7 +7276,7 @@ class TaxCategoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    base_unit_measure: None | BaseUnitMeasure = field(
+    base_unit_measure: BaseUnitMeasure | None = field(
         default=None,
         metadata={
             "name": "BaseUnitMeasure",
@@ -7284,7 +7284,7 @@ class TaxCategoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    per_unit_amount: None | PerUnitAmount = field(
+    per_unit_amount: PerUnitAmount | None = field(
         default=None,
         metadata={
             "name": "PerUnitAmount",
@@ -7292,7 +7292,7 @@ class TaxCategoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_exemption_reason_code: None | TaxExemptionReasonCode = field(
+    tax_exemption_reason_code: TaxExemptionReasonCode | None = field(
         default=None,
         metadata={
             "name": "TaxExemptionReasonCode",
@@ -7308,7 +7308,7 @@ class TaxCategoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tier_range: None | TierRange = field(
+    tier_range: TierRange | None = field(
         default=None,
         metadata={
             "name": "TierRange",
@@ -7316,7 +7316,7 @@ class TaxCategoryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tier_rate_percent: None | TierRatePercent = field(
+    tier_rate_percent: TierRatePercent | None = field(
         default=None,
         metadata={
             "name": "TierRatePercent",
@@ -7350,7 +7350,7 @@ class TenderRequirementType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    template_document_reference: None | TemplateDocumentReference = field(
+    template_document_reference: TemplateDocumentReference | None = field(
         default=None,
         metadata={
             "name": "TemplateDocumentReference",
@@ -7362,7 +7362,7 @@ class TenderRequirementType:
 
 @dataclass(frozen=True, kw_only=True)
 class TransactionConditionsType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -7370,7 +7370,7 @@ class TransactionConditionsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    action_code: None | ActionCode = field(
+    action_code: ActionCode | None = field(
         default=None,
         metadata={
             "name": "ActionCode",
@@ -7398,7 +7398,7 @@ class TransactionConditionsType:
 
 @dataclass(frozen=True, kw_only=True)
 class WorkPhaseReferenceType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -7406,7 +7406,7 @@ class WorkPhaseReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    work_phase_code: None | WorkPhaseCode = field(
+    work_phase_code: WorkPhaseCode | None = field(
         default=None,
         metadata={
             "name": "WorkPhaseCode",
@@ -7422,7 +7422,7 @@ class WorkPhaseReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    progress_percent: None | ProgressPercent = field(
+    progress_percent: ProgressPercent | None = field(
         default=None,
         metadata={
             "name": "ProgressPercent",
@@ -7430,7 +7430,7 @@ class WorkPhaseReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    start_date: None | StartDate = field(
+    start_date: StartDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -7438,7 +7438,7 @@ class WorkPhaseReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    end_date: None | EndDate = field(
+    end_date: EndDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -7658,7 +7658,7 @@ class WorkPhaseReference(WorkPhaseReferenceType):
 
 @dataclass(frozen=True, kw_only=True)
 class DependentPriceReferenceType:
-    percent: None | Percent = field(
+    percent: Percent | None = field(
         default=None,
         metadata={
             "name": "Percent",
@@ -7666,7 +7666,7 @@ class DependentPriceReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    location_address: None | LocationAddress = field(
+    location_address: LocationAddress | None = field(
         default=None,
         metadata={
             "name": "LocationAddress",
@@ -7674,7 +7674,7 @@ class DependentPriceReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    dependent_line_reference: None | DependentLineReference = field(
+    dependent_line_reference: DependentLineReference | None = field(
         default=None,
         metadata={
             "name": "DependentLineReference",
@@ -7693,7 +7693,7 @@ class DutyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    duty: None | UblCommonBasicComponents21Duty = field(
+    duty: UblCommonBasicComponents21Duty | None = field(
         default=None,
         metadata={
             "name": "Duty",
@@ -7701,7 +7701,7 @@ class DutyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    duty_code: None | DutyCode = field(
+    duty_code: DutyCode | None = field(
         default=None,
         metadata={
             "name": "DutyCode",
@@ -7709,7 +7709,7 @@ class DutyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_category: None | TaxCategory = field(
+    tax_category: TaxCategory | None = field(
         default=None,
         metadata={
             "name": "TaxCategory",
@@ -7800,7 +7800,7 @@ class ExchangeRateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    source_currency_base_rate: None | SourceCurrencyBaseRate = field(
+    source_currency_base_rate: SourceCurrencyBaseRate | None = field(
         default=None,
         metadata={
             "name": "SourceCurrencyBaseRate",
@@ -7815,7 +7815,7 @@ class ExchangeRateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    target_currency_base_rate: None | TargetCurrencyBaseRate = field(
+    target_currency_base_rate: TargetCurrencyBaseRate | None = field(
         default=None,
         metadata={
             "name": "TargetCurrencyBaseRate",
@@ -7823,7 +7823,7 @@ class ExchangeRateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    exchange_market_id: None | ExchangeMarketId = field(
+    exchange_market_id: ExchangeMarketId | None = field(
         default=None,
         metadata={
             "name": "ExchangeMarketID",
@@ -7831,7 +7831,7 @@ class ExchangeRateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    calculation_rate: None | CalculationRate = field(
+    calculation_rate: CalculationRate | None = field(
         default=None,
         metadata={
             "name": "CalculationRate",
@@ -7839,7 +7839,7 @@ class ExchangeRateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    mathematic_operator_code: None | MathematicOperatorCode = field(
+    mathematic_operator_code: MathematicOperatorCode | None = field(
         default=None,
         metadata={
             "name": "MathematicOperatorCode",
@@ -7847,7 +7847,7 @@ class ExchangeRateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    date: None | Date = field(
+    date: Date | None = field(
         default=None,
         metadata={
             "name": "Date",
@@ -7855,7 +7855,7 @@ class ExchangeRateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    foreign_exchange_contract: None | ForeignExchangeContract = field(
+    foreign_exchange_contract: ForeignExchangeContract | None = field(
         default=None,
         metadata={
             "name": "ForeignExchangeContract",
@@ -7867,7 +7867,7 @@ class ExchangeRateType:
 
 @dataclass(frozen=True, kw_only=True)
 class FinancialAccountType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -7875,7 +7875,7 @@ class FinancialAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -7883,7 +7883,7 @@ class FinancialAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    alias_name: None | AliasName = field(
+    alias_name: AliasName | None = field(
         default=None,
         metadata={
             "name": "AliasName",
@@ -7891,7 +7891,7 @@ class FinancialAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    account_type_code: None | AccountTypeCode = field(
+    account_type_code: AccountTypeCode | None = field(
         default=None,
         metadata={
             "name": "AccountTypeCode",
@@ -7899,7 +7899,7 @@ class FinancialAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    account_format_code: None | AccountFormatCode = field(
+    account_format_code: AccountFormatCode | None = field(
         default=None,
         metadata={
             "name": "AccountFormatCode",
@@ -7907,7 +7907,7 @@ class FinancialAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    currency_code: None | CurrencyCode = field(
+    currency_code: CurrencyCode | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",
@@ -7923,7 +7923,7 @@ class FinancialAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    financial_institution_branch: None | FinancialInstitutionBranch = field(
+    financial_institution_branch: FinancialInstitutionBranch | None = field(
         default=None,
         metadata={
             "name": "FinancialInstitutionBranch",
@@ -7931,7 +7931,7 @@ class FinancialAccountType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    country: None | Country = field(
+    country: Country | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -7943,7 +7943,7 @@ class FinancialAccountType:
 
 @dataclass(frozen=True, kw_only=True)
 class FrameworkAgreementType:
-    expected_operator_quantity: None | ExpectedOperatorQuantity = field(
+    expected_operator_quantity: ExpectedOperatorQuantity | None = field(
         default=None,
         metadata={
             "name": "ExpectedOperatorQuantity",
@@ -7951,7 +7951,7 @@ class FrameworkAgreementType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_operator_quantity: None | MaximumOperatorQuantity = field(
+    maximum_operator_quantity: MaximumOperatorQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumOperatorQuantity",
@@ -7975,7 +7975,7 @@ class FrameworkAgreementType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    duration_period: None | DurationPeriod = field(
+    duration_period: DurationPeriod | None = field(
         default=None,
         metadata={
             "name": "DurationPeriod",
@@ -8024,7 +8024,7 @@ class OrderLineReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    sales_order_line_id: None | SalesOrderLineId = field(
+    sales_order_line_id: SalesOrderLineId | None = field(
         default=None,
         metadata={
             "name": "SalesOrderLineID",
@@ -8032,7 +8032,7 @@ class OrderLineReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -8040,7 +8040,7 @@ class OrderLineReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_status_code: None | LineStatusCode = field(
+    line_status_code: LineStatusCode | None = field(
         default=None,
         metadata={
             "name": "LineStatusCode",
@@ -8048,7 +8048,7 @@ class OrderLineReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    order_reference: None | OrderReference = field(
+    order_reference: OrderReference | None = field(
         default=None,
         metadata={
             "name": "OrderReference",
@@ -8067,7 +8067,7 @@ class ProjectReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -8075,7 +8075,7 @@ class ProjectReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -8096,7 +8096,7 @@ class ProjectReferenceType:
 @dataclass(frozen=True, kw_only=True)
 class RequestedTenderTotalType:
     estimated_overall_contract_amount: (
-        None | EstimatedOverallContractAmount
+        EstimatedOverallContractAmount | None
     ) = field(
         default=None,
         metadata={
@@ -8105,7 +8105,7 @@ class RequestedTenderTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_amount: None | TotalAmount = field(
+    total_amount: TotalAmount | None = field(
         default=None,
         metadata={
             "name": "TotalAmount",
@@ -8113,7 +8113,7 @@ class RequestedTenderTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_included_indicator: None | TaxIncludedIndicator = field(
+    tax_included_indicator: TaxIncludedIndicator | None = field(
         default=None,
         metadata={
             "name": "TaxIncludedIndicator",
@@ -8121,7 +8121,7 @@ class RequestedTenderTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_amount: None | MinimumAmount = field(
+    minimum_amount: MinimumAmount | None = field(
         default=None,
         metadata={
             "name": "MinimumAmount",
@@ -8129,7 +8129,7 @@ class RequestedTenderTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_amount: None | MaximumAmount = field(
+    maximum_amount: MaximumAmount | None = field(
         default=None,
         metadata={
             "name": "MaximumAmount",
@@ -8146,7 +8146,7 @@ class RequestedTenderTotalType:
         },
     )
     average_subsequent_contract_amount: (
-        None | AverageSubsequentContractAmount
+        AverageSubsequentContractAmount | None
     ) = field(
         default=None,
         metadata={
@@ -8167,7 +8167,7 @@ class RequestedTenderTotalType:
 
 @dataclass(frozen=True, kw_only=True)
 class TaxSubtotalType:
-    taxable_amount: None | TaxableAmount = field(
+    taxable_amount: TaxableAmount | None = field(
         default=None,
         metadata={
             "name": "TaxableAmount",
@@ -8182,7 +8182,7 @@ class TaxSubtotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    calculation_sequence_numeric: None | CalculationSequenceNumeric = field(
+    calculation_sequence_numeric: CalculationSequenceNumeric | None = field(
         default=None,
         metadata={
             "name": "CalculationSequenceNumeric",
@@ -8190,7 +8190,7 @@ class TaxSubtotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transaction_currency_tax_amount: None | TransactionCurrencyTaxAmount = (
+    transaction_currency_tax_amount: TransactionCurrencyTaxAmount | None = (
         field(
             default=None,
             metadata={
@@ -8200,7 +8200,7 @@ class TaxSubtotalType:
             },
         )
     )
-    percent: None | Percent = field(
+    percent: Percent | None = field(
         default=None,
         metadata={
             "name": "Percent",
@@ -8208,7 +8208,7 @@ class TaxSubtotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    base_unit_measure: None | BaseUnitMeasure = field(
+    base_unit_measure: BaseUnitMeasure | None = field(
         default=None,
         metadata={
             "name": "BaseUnitMeasure",
@@ -8216,7 +8216,7 @@ class TaxSubtotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    per_unit_amount: None | PerUnitAmount = field(
+    per_unit_amount: PerUnitAmount | None = field(
         default=None,
         metadata={
             "name": "PerUnitAmount",
@@ -8224,7 +8224,7 @@ class TaxSubtotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tier_range: None | TierRange = field(
+    tier_range: TierRange | None = field(
         default=None,
         metadata={
             "name": "TierRange",
@@ -8232,7 +8232,7 @@ class TaxSubtotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tier_rate_percent: None | TierRatePercent = field(
+    tier_rate_percent: TierRatePercent | None = field(
         default=None,
         metadata={
             "name": "TierRatePercent",
@@ -8258,7 +8258,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    subscriber_id: None | SubscriberId = field(
+    subscriber_id: SubscriberId | None = field(
         default=None,
         metadata={
             "name": "SubscriberID",
@@ -8266,7 +8266,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    subscriber_type: None | SubscriberType = field(
+    subscriber_type: SubscriberType | None = field(
         default=None,
         metadata={
             "name": "SubscriberType",
@@ -8274,7 +8274,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    subscriber_type_code: None | SubscriberTypeCode = field(
+    subscriber_type_code: SubscriberTypeCode | None = field(
         default=None,
         metadata={
             "name": "SubscriberTypeCode",
@@ -8290,7 +8290,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pack_quantity: None | PackQuantity = field(
+    pack_quantity: PackQuantity | None = field(
         default=None,
         metadata={
             "name": "PackQuantity",
@@ -8298,7 +8298,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pack_size_numeric: None | PackSizeNumeric = field(
+    pack_size_numeric: PackSizeNumeric | None = field(
         default=None,
         metadata={
             "name": "PackSizeNumeric",
@@ -8306,7 +8306,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumption_type: None | UblCommonBasicComponents21ConsumptionType = field(
+    consumption_type: UblCommonBasicComponents21ConsumptionType | None = field(
         default=None,
         metadata={
             "name": "ConsumptionType",
@@ -8314,7 +8314,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consumption_type_code: None | ConsumptionTypeCode = field(
+    consumption_type_code: ConsumptionTypeCode | None = field(
         default=None,
         metadata={
             "name": "ConsumptionTypeCode",
@@ -8322,7 +8322,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    current_charge_type: None | CurrentChargeType = field(
+    current_charge_type: CurrentChargeType | None = field(
         default=None,
         metadata={
             "name": "CurrentChargeType",
@@ -8330,7 +8330,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    current_charge_type_code: None | CurrentChargeTypeCode = field(
+    current_charge_type_code: CurrentChargeTypeCode | None = field(
         default=None,
         metadata={
             "name": "CurrentChargeTypeCode",
@@ -8338,7 +8338,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    one_time_charge_type: None | OneTimeChargeType = field(
+    one_time_charge_type: OneTimeChargeType | None = field(
         default=None,
         metadata={
             "name": "OneTimeChargeType",
@@ -8346,7 +8346,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    one_time_charge_type_code: None | OneTimeChargeTypeCode = field(
+    one_time_charge_type_code: OneTimeChargeTypeCode | None = field(
         default=None,
         metadata={
             "name": "OneTimeChargeTypeCode",
@@ -8354,7 +8354,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_category: None | TaxCategory = field(
+    tax_category: TaxCategory | None = field(
         default=None,
         metadata={
             "name": "TaxCategory",
@@ -8362,7 +8362,7 @@ class UtilityItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contract: None | Contract = field(
+    contract: Contract | None = field(
         default=None,
         metadata={
             "name": "Contract",
@@ -8506,7 +8506,7 @@ class UtilityItem(UtilityItemType):
 
 @dataclass(frozen=True, kw_only=True)
 class PaymentTermsType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -8522,7 +8522,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    prepaid_payment_reference_id: None | PrepaidPaymentReferenceId = field(
+    prepaid_payment_reference_id: PrepaidPaymentReferenceId | None = field(
         default=None,
         metadata={
             "name": "PrepaidPaymentReferenceID",
@@ -8538,7 +8538,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reference_event_code: None | ReferenceEventCode = field(
+    reference_event_code: ReferenceEventCode | None = field(
         default=None,
         metadata={
             "name": "ReferenceEventCode",
@@ -8546,7 +8546,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    settlement_discount_percent: None | SettlementDiscountPercent = field(
+    settlement_discount_percent: SettlementDiscountPercent | None = field(
         default=None,
         metadata={
             "name": "SettlementDiscountPercent",
@@ -8554,7 +8554,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    penalty_surcharge_percent: None | PenaltySurchargePercent = field(
+    penalty_surcharge_percent: PenaltySurchargePercent | None = field(
         default=None,
         metadata={
             "name": "PenaltySurchargePercent",
@@ -8562,7 +8562,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_percent: None | PaymentPercent = field(
+    payment_percent: PaymentPercent | None = field(
         default=None,
         metadata={
             "name": "PaymentPercent",
@@ -8570,7 +8570,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -8578,7 +8578,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    settlement_discount_amount: None | SettlementDiscountAmount = field(
+    settlement_discount_amount: SettlementDiscountAmount | None = field(
         default=None,
         metadata={
             "name": "SettlementDiscountAmount",
@@ -8586,7 +8586,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    penalty_amount: None | PenaltyAmount = field(
+    penalty_amount: PenaltyAmount | None = field(
         default=None,
         metadata={
             "name": "PenaltyAmount",
@@ -8594,7 +8594,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_terms_details_uri: None | PaymentTermsDetailsUri = field(
+    payment_terms_details_uri: PaymentTermsDetailsUri | None = field(
         default=None,
         metadata={
             "name": "PaymentTermsDetailsURI",
@@ -8602,7 +8602,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_due_date: None | PaymentDueDate = field(
+    payment_due_date: PaymentDueDate | None = field(
         default=None,
         metadata={
             "name": "PaymentDueDate",
@@ -8610,7 +8610,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    installment_due_date: None | InstallmentDueDate = field(
+    installment_due_date: InstallmentDueDate | None = field(
         default=None,
         metadata={
             "name": "InstallmentDueDate",
@@ -8618,7 +8618,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    invoicing_party_reference: None | InvoicingPartyReference = field(
+    invoicing_party_reference: InvoicingPartyReference | None = field(
         default=None,
         metadata={
             "name": "InvoicingPartyReference",
@@ -8626,7 +8626,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    settlement_period: None | SettlementPeriod = field(
+    settlement_period: SettlementPeriod | None = field(
         default=None,
         metadata={
             "name": "SettlementPeriod",
@@ -8634,7 +8634,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    penalty_period: None | PenaltyPeriod = field(
+    penalty_period: PenaltyPeriod | None = field(
         default=None,
         metadata={
             "name": "PenaltyPeriod",
@@ -8642,7 +8642,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    exchange_rate: None | ExchangeRate = field(
+    exchange_rate: ExchangeRate | None = field(
         default=None,
         metadata={
             "name": "ExchangeRate",
@@ -8650,7 +8650,7 @@ class PaymentTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    validity_period: None | ValidityPeriod = field(
+    validity_period: ValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "ValidityPeriod",
@@ -8662,7 +8662,7 @@ class PaymentTermsType:
 
 @dataclass(frozen=True, kw_only=True)
 class PersonType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -8670,7 +8670,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    first_name: None | FirstName = field(
+    first_name: FirstName | None = field(
         default=None,
         metadata={
             "name": "FirstName",
@@ -8678,7 +8678,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    family_name: None | FamilyName = field(
+    family_name: FamilyName | None = field(
         default=None,
         metadata={
             "name": "FamilyName",
@@ -8686,7 +8686,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "name": "Title",
@@ -8694,7 +8694,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    middle_name: None | MiddleName = field(
+    middle_name: MiddleName | None = field(
         default=None,
         metadata={
             "name": "MiddleName",
@@ -8702,7 +8702,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    other_name: None | OtherName = field(
+    other_name: OtherName | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -8710,7 +8710,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name_suffix: None | NameSuffix = field(
+    name_suffix: NameSuffix | None = field(
         default=None,
         metadata={
             "name": "NameSuffix",
@@ -8718,7 +8718,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    job_title: None | JobTitle = field(
+    job_title: JobTitle | None = field(
         default=None,
         metadata={
             "name": "JobTitle",
@@ -8726,7 +8726,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    nationality_id: None | NationalityId = field(
+    nationality_id: NationalityId | None = field(
         default=None,
         metadata={
             "name": "NationalityID",
@@ -8734,7 +8734,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gender_code: None | GenderCode = field(
+    gender_code: GenderCode | None = field(
         default=None,
         metadata={
             "name": "GenderCode",
@@ -8742,7 +8742,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    birth_date: None | BirthDate = field(
+    birth_date: BirthDate | None = field(
         default=None,
         metadata={
             "name": "BirthDate",
@@ -8750,7 +8750,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    birthplace_name: None | BirthplaceName = field(
+    birthplace_name: BirthplaceName | None = field(
         default=None,
         metadata={
             "name": "BirthplaceName",
@@ -8758,7 +8758,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    organization_department: None | OrganizationDepartment = field(
+    organization_department: OrganizationDepartment | None = field(
         default=None,
         metadata={
             "name": "OrganizationDepartment",
@@ -8766,7 +8766,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contact: None | Contact = field(
+    contact: Contact | None = field(
         default=None,
         metadata={
             "name": "Contact",
@@ -8774,7 +8774,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    financial_account: None | FinancialAccount = field(
+    financial_account: FinancialAccount | None = field(
         default=None,
         metadata={
             "name": "FinancialAccount",
@@ -8790,7 +8790,7 @@ class PersonType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    residence_address: None | ResidenceAddress = field(
+    residence_address: ResidenceAddress | None = field(
         default=None,
         metadata={
             "name": "ResidenceAddress",
@@ -8809,7 +8809,7 @@ class TaxTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    rounding_amount: None | RoundingAmount = field(
+    rounding_amount: RoundingAmount | None = field(
         default=None,
         metadata={
             "name": "RoundingAmount",
@@ -8817,7 +8817,7 @@ class TaxTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_evidence_indicator: None | TaxEvidenceIndicator = field(
+    tax_evidence_indicator: TaxEvidenceIndicator | None = field(
         default=None,
         metadata={
             "name": "TaxEvidenceIndicator",
@@ -8825,7 +8825,7 @@ class TaxTotalType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_included_indicator: None | TaxIncludedIndicator = field(
+    tax_included_indicator: TaxIncludedIndicator | None = field(
         default=None,
         metadata={
             "name": "TaxIncludedIndicator",
@@ -8959,7 +8959,7 @@ class WithholdingTaxTotal(TaxTotalType):
 
 @dataclass(frozen=True, kw_only=True)
 class AwardingTermsType:
-    weighting_algorithm_code: None | WeightingAlgorithmCode = field(
+    weighting_algorithm_code: WeightingAlgorithmCode | None = field(
         default=None,
         metadata={
             "name": "WeightingAlgorithmCode",
@@ -8993,7 +8993,7 @@ class AwardingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    prize_indicator: None | PrizeIndicator = field(
+    prize_indicator: PrizeIndicator | None = field(
         default=None,
         metadata={
             "name": "PrizeIndicator",
@@ -9017,7 +9017,7 @@ class AwardingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    followup_contract_indicator: None | FollowupContractIndicator = field(
+    followup_contract_indicator: FollowupContractIndicator | None = field(
         default=None,
         metadata={
             "name": "FollowupContractIndicator",
@@ -9025,7 +9025,7 @@ class AwardingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    binding_on_buyer_indicator: None | BindingOnBuyerIndicator = field(
+    binding_on_buyer_indicator: BindingOnBuyerIndicator | None = field(
         default=None,
         metadata={
             "name": "BindingOnBuyerIndicator",
@@ -9081,7 +9081,7 @@ class OnAccountPaymentType:
 
 @dataclass(frozen=True, kw_only=True)
 class PartyType:
-    mark_care_indicator: None | MarkCareIndicator = field(
+    mark_care_indicator: MarkCareIndicator | None = field(
         default=None,
         metadata={
             "name": "MarkCareIndicator",
@@ -9089,7 +9089,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    mark_attention_indicator: None | MarkAttentionIndicator = field(
+    mark_attention_indicator: MarkAttentionIndicator | None = field(
         default=None,
         metadata={
             "name": "MarkAttentionIndicator",
@@ -9097,7 +9097,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    website_uri: None | WebsiteUri = field(
+    website_uri: WebsiteUri | None = field(
         default=None,
         metadata={
             "name": "WebsiteURI",
@@ -9105,7 +9105,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    logo_reference_id: None | LogoReferenceId = field(
+    logo_reference_id: LogoReferenceId | None = field(
         default=None,
         metadata={
             "name": "LogoReferenceID",
@@ -9113,7 +9113,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    endpoint_id: None | EndpointId = field(
+    endpoint_id: EndpointId | None = field(
         default=None,
         metadata={
             "name": "EndpointID",
@@ -9121,7 +9121,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    industry_classification_code: None | IndustryClassificationCode = field(
+    industry_classification_code: IndustryClassificationCode | None = field(
         default=None,
         metadata={
             "name": "IndustryClassificationCode",
@@ -9145,7 +9145,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    language: None | Language = field(
+    language: Language | None = field(
         default=None,
         metadata={
             "name": "Language",
@@ -9153,7 +9153,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    postal_address: None | PostalAddress = field(
+    postal_address: PostalAddress | None = field(
         default=None,
         metadata={
             "name": "PostalAddress",
@@ -9161,7 +9161,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    physical_location: None | PhysicalLocation = field(
+    physical_location: PhysicalLocation | None = field(
         default=None,
         metadata={
             "name": "PhysicalLocation",
@@ -9185,7 +9185,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contact: None | Contact = field(
+    contact: Contact | None = field(
         default=None,
         metadata={
             "name": "Contact",
@@ -9201,7 +9201,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    agent_party: None | AgentParty = field(
+    agent_party: AgentParty | None = field(
         default=None,
         metadata={
             "name": "AgentParty",
@@ -9225,7 +9225,7 @@ class PartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    financial_account: None | FinancialAccount = field(
+    financial_account: FinancialAccount | None = field(
         default=None,
         metadata={
             "name": "FinancialAccount",
@@ -9714,7 +9714,7 @@ class AppealTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    presentation_period: None | PresentationPeriod = field(
+    presentation_period: PresentationPeriod | None = field(
         default=None,
         metadata={
             "name": "PresentationPeriod",
@@ -9722,7 +9722,7 @@ class AppealTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    appeal_information_party: None | AppealInformationParty = field(
+    appeal_information_party: AppealInformationParty | None = field(
         default=None,
         metadata={
             "name": "AppealInformationParty",
@@ -9730,7 +9730,7 @@ class AppealTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    appeal_receiver_party: None | AppealReceiverParty = field(
+    appeal_receiver_party: AppealReceiverParty | None = field(
         default=None,
         metadata={
             "name": "AppealReceiverParty",
@@ -9738,7 +9738,7 @@ class AppealTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    mediation_party: None | MediationParty = field(
+    mediation_party: MediationParty | None = field(
         default=None,
         metadata={
             "name": "MediationParty",
@@ -9753,7 +9753,7 @@ class ContractingPartyType1:
     class Meta:
         name = "ContractingPartyType"
 
-    buyer_profile_uri: None | BuyerProfileUri = field(
+    buyer_profile_uri: BuyerProfileUri | None = field(
         default=None,
         metadata={
             "name": "BuyerProfileURI",
@@ -9788,7 +9788,7 @@ class ContractingPartyType1:
 
 @dataclass(frozen=True, kw_only=True)
 class CustomerPartyType:
-    customer_assigned_account_id: None | CustomerAssignedAccountId = field(
+    customer_assigned_account_id: CustomerAssignedAccountId | None = field(
         default=None,
         metadata={
             "name": "CustomerAssignedAccountID",
@@ -9796,7 +9796,7 @@ class CustomerPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    supplier_assigned_account_id: None | SupplierAssignedAccountId = field(
+    supplier_assigned_account_id: SupplierAssignedAccountId | None = field(
         default=None,
         metadata={
             "name": "SupplierAssignedAccountID",
@@ -9812,7 +9812,7 @@ class CustomerPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    party: None | Party = field(
+    party: Party | None = field(
         default=None,
         metadata={
             "name": "Party",
@@ -9820,7 +9820,7 @@ class CustomerPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery_contact: None | DeliveryContact = field(
+    delivery_contact: DeliveryContact | None = field(
         default=None,
         metadata={
             "name": "DeliveryContact",
@@ -9828,7 +9828,7 @@ class CustomerPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    accounting_contact: None | AccountingContact = field(
+    accounting_contact: AccountingContact | None = field(
         default=None,
         metadata={
             "name": "AccountingContact",
@@ -9836,7 +9836,7 @@ class CustomerPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    buyer_contact: None | BuyerContact = field(
+    buyer_contact: BuyerContact | None = field(
         default=None,
         metadata={
             "name": "BuyerContact",
@@ -9855,7 +9855,7 @@ class CustomsDeclarationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issuer_party: None | IssuerParty = field(
+    issuer_party: IssuerParty | None = field(
         default=None,
         metadata={
             "name": "IssuerParty",
@@ -9867,7 +9867,7 @@ class CustomsDeclarationType:
 
 @dataclass(frozen=True, kw_only=True)
 class DespatchType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -9875,7 +9875,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    requested_despatch_date: None | RequestedDespatchDate = field(
+    requested_despatch_date: RequestedDespatchDate | None = field(
         default=None,
         metadata={
             "name": "RequestedDespatchDate",
@@ -9883,7 +9883,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    requested_despatch_time: None | RequestedDespatchTime = field(
+    requested_despatch_time: RequestedDespatchTime | None = field(
         default=None,
         metadata={
             "name": "RequestedDespatchTime",
@@ -9891,7 +9891,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    estimated_despatch_date: None | EstimatedDespatchDate = field(
+    estimated_despatch_date: EstimatedDespatchDate | None = field(
         default=None,
         metadata={
             "name": "EstimatedDespatchDate",
@@ -9899,7 +9899,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    estimated_despatch_time: None | EstimatedDespatchTime = field(
+    estimated_despatch_time: EstimatedDespatchTime | None = field(
         default=None,
         metadata={
             "name": "EstimatedDespatchTime",
@@ -9907,7 +9907,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    actual_despatch_date: None | ActualDespatchDate = field(
+    actual_despatch_date: ActualDespatchDate | None = field(
         default=None,
         metadata={
             "name": "ActualDespatchDate",
@@ -9915,7 +9915,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    actual_despatch_time: None | ActualDespatchTime = field(
+    actual_despatch_time: ActualDespatchTime | None = field(
         default=None,
         metadata={
             "name": "ActualDespatchTime",
@@ -9923,7 +9923,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    guaranteed_despatch_date: None | GuaranteedDespatchDate = field(
+    guaranteed_despatch_date: GuaranteedDespatchDate | None = field(
         default=None,
         metadata={
             "name": "GuaranteedDespatchDate",
@@ -9931,7 +9931,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    guaranteed_despatch_time: None | GuaranteedDespatchTime = field(
+    guaranteed_despatch_time: GuaranteedDespatchTime | None = field(
         default=None,
         metadata={
             "name": "GuaranteedDespatchTime",
@@ -9939,7 +9939,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    release_id: None | ReleaseId = field(
+    release_id: ReleaseId | None = field(
         default=None,
         metadata={
             "name": "ReleaseID",
@@ -9955,7 +9955,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    despatch_address: None | DespatchAddress = field(
+    despatch_address: DespatchAddress | None = field(
         default=None,
         metadata={
             "name": "DespatchAddress",
@@ -9963,7 +9963,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    despatch_location: None | DespatchLocation = field(
+    despatch_location: DespatchLocation | None = field(
         default=None,
         metadata={
             "name": "DespatchLocation",
@@ -9971,7 +9971,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    despatch_party: None | DespatchParty = field(
+    despatch_party: DespatchParty | None = field(
         default=None,
         metadata={
             "name": "DespatchParty",
@@ -9979,7 +9979,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    carrier_party: None | CarrierParty = field(
+    carrier_party: CarrierParty | None = field(
         default=None,
         metadata={
             "name": "CarrierParty",
@@ -9995,7 +9995,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contact: None | Contact = field(
+    contact: Contact | None = field(
         default=None,
         metadata={
             "name": "Contact",
@@ -10003,7 +10003,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    estimated_despatch_period: None | EstimatedDespatchPeriod = field(
+    estimated_despatch_period: EstimatedDespatchPeriod | None = field(
         default=None,
         metadata={
             "name": "EstimatedDespatchPeriod",
@@ -10011,7 +10011,7 @@ class DespatchType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    requested_despatch_period: None | RequestedDespatchPeriod = field(
+    requested_despatch_period: RequestedDespatchPeriod | None = field(
         default=None,
         metadata={
             "name": "RequestedDespatchPeriod",
@@ -10064,7 +10064,7 @@ class DocumentResponseType:
             "min_occurs": 1,
         },
     )
-    issuer_party: None | IssuerParty = field(
+    issuer_party: IssuerParty | None = field(
         default=None,
         metadata={
             "name": "IssuerParty",
@@ -10072,7 +10072,7 @@ class DocumentResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    recipient_party: None | RecipientParty = field(
+    recipient_party: RecipientParty | None = field(
         default=None,
         metadata={
             "name": "RecipientParty",
@@ -10100,7 +10100,7 @@ class EconomicOperatorShortListType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    expected_quantity: None | ExpectedQuantity = field(
+    expected_quantity: ExpectedQuantity | None = field(
         default=None,
         metadata={
             "name": "ExpectedQuantity",
@@ -10108,7 +10108,7 @@ class EconomicOperatorShortListType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_quantity: None | MaximumQuantity = field(
+    maximum_quantity: MaximumQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumQuantity",
@@ -10116,7 +10116,7 @@ class EconomicOperatorShortListType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_quantity: None | MinimumQuantity = field(
+    minimum_quantity: MinimumQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumQuantity",
@@ -10168,7 +10168,7 @@ class EndorserPartyType:
 
 @dataclass(frozen=True, kw_only=True)
 class EvidenceType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -10176,7 +10176,7 @@ class EvidenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    evidence_type_code: None | EvidenceTypeCode = field(
+    evidence_type_code: EvidenceTypeCode | None = field(
         default=None,
         metadata={
             "name": "EvidenceTypeCode",
@@ -10200,7 +10200,7 @@ class EvidenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    evidence_issuing_party: None | EvidenceIssuingParty = field(
+    evidence_issuing_party: EvidenceIssuingParty | None = field(
         default=None,
         metadata={
             "name": "EvidenceIssuingParty",
@@ -10208,7 +10208,7 @@ class EvidenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    document_reference: None | DocumentReference = field(
+    document_reference: DocumentReference | None = field(
         default=None,
         metadata={
             "name": "DocumentReference",
@@ -10216,7 +10216,7 @@ class EvidenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    language: None | Language = field(
+    language: Language | None = field(
         default=None,
         metadata={
             "name": "Language",
@@ -10228,7 +10228,7 @@ class EvidenceType:
 
 @dataclass(frozen=True, kw_only=True)
 class HazardousItemType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -10236,7 +10236,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    placard_notation: None | PlacardNotation = field(
+    placard_notation: PlacardNotation | None = field(
         default=None,
         metadata={
             "name": "PlacardNotation",
@@ -10244,7 +10244,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    placard_endorsement: None | PlacardEndorsement = field(
+    placard_endorsement: PlacardEndorsement | None = field(
         default=None,
         metadata={
             "name": "PlacardEndorsement",
@@ -10260,7 +10260,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    undgcode: None | Undgcode = field(
+    undgcode: Undgcode | None = field(
         default=None,
         metadata={
             "name": "UNDGCode",
@@ -10268,7 +10268,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    emergency_procedures_code: None | EmergencyProceduresCode = field(
+    emergency_procedures_code: EmergencyProceduresCode | None = field(
         default=None,
         metadata={
             "name": "EmergencyProceduresCode",
@@ -10276,7 +10276,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    medical_first_aid_guide_code: None | MedicalFirstAidGuideCode = field(
+    medical_first_aid_guide_code: MedicalFirstAidGuideCode | None = field(
         default=None,
         metadata={
             "name": "MedicalFirstAidGuideCode",
@@ -10284,7 +10284,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    technical_name: None | TechnicalName = field(
+    technical_name: TechnicalName | None = field(
         default=None,
         metadata={
             "name": "TechnicalName",
@@ -10292,7 +10292,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    category_name: None | CategoryName = field(
+    category_name: CategoryName | None = field(
         default=None,
         metadata={
             "name": "CategoryName",
@@ -10300,7 +10300,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazardous_category_code: None | HazardousCategoryCode = field(
+    hazardous_category_code: HazardousCategoryCode | None = field(
         default=None,
         metadata={
             "name": "HazardousCategoryCode",
@@ -10308,7 +10308,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    upper_orange_hazard_placard_id: None | UpperOrangeHazardPlacardId = field(
+    upper_orange_hazard_placard_id: UpperOrangeHazardPlacardId | None = field(
         default=None,
         metadata={
             "name": "UpperOrangeHazardPlacardID",
@@ -10316,7 +10316,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    lower_orange_hazard_placard_id: None | LowerOrangeHazardPlacardId = field(
+    lower_orange_hazard_placard_id: LowerOrangeHazardPlacardId | None = field(
         default=None,
         metadata={
             "name": "LowerOrangeHazardPlacardID",
@@ -10324,7 +10324,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    marking_id: None | MarkingId = field(
+    marking_id: MarkingId | None = field(
         default=None,
         metadata={
             "name": "MarkingID",
@@ -10332,7 +10332,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazard_class_id: None | HazardClassId = field(
+    hazard_class_id: HazardClassId | None = field(
         default=None,
         metadata={
             "name": "HazardClassID",
@@ -10340,7 +10340,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_weight_measure: None | NetWeightMeasure = field(
+    net_weight_measure: NetWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "NetWeightMeasure",
@@ -10348,7 +10348,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_volume_measure: None | NetVolumeMeasure = field(
+    net_volume_measure: NetVolumeMeasure | None = field(
         default=None,
         metadata={
             "name": "NetVolumeMeasure",
@@ -10356,7 +10356,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -10364,7 +10364,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contact_party: None | ContactParty = field(
+    contact_party: ContactParty | None = field(
         default=None,
         metadata={
             "name": "ContactParty",
@@ -10388,7 +10388,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    emergency_temperature: None | EmergencyTemperature = field(
+    emergency_temperature: EmergencyTemperature | None = field(
         default=None,
         metadata={
             "name": "EmergencyTemperature",
@@ -10396,7 +10396,7 @@ class HazardousItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    flashpoint_temperature: None | FlashpointTemperature = field(
+    flashpoint_temperature: FlashpointTemperature | None = field(
         default=None,
         metadata={
             "name": "FlashpointTemperature",
@@ -10416,7 +10416,7 @@ class HazardousItemType:
 
 @dataclass(frozen=True, kw_only=True)
 class ImmobilizedSecurityType:
-    immobilization_certificate_id: None | ImmobilizationCertificateId = field(
+    immobilization_certificate_id: ImmobilizationCertificateId | None = field(
         default=None,
         metadata={
             "name": "ImmobilizationCertificateID",
@@ -10424,7 +10424,7 @@ class ImmobilizedSecurityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    security_id: None | SecurityId = field(
+    security_id: SecurityId | None = field(
         default=None,
         metadata={
             "name": "SecurityID",
@@ -10432,7 +10432,7 @@ class ImmobilizedSecurityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -10440,7 +10440,7 @@ class ImmobilizedSecurityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    face_value_amount: None | FaceValueAmount = field(
+    face_value_amount: FaceValueAmount | None = field(
         default=None,
         metadata={
             "name": "FaceValueAmount",
@@ -10448,7 +10448,7 @@ class ImmobilizedSecurityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    market_value_amount: None | MarketValueAmount = field(
+    market_value_amount: MarketValueAmount | None = field(
         default=None,
         metadata={
             "name": "MarketValueAmount",
@@ -10456,7 +10456,7 @@ class ImmobilizedSecurityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    shares_number_quantity: None | SharesNumberQuantity = field(
+    shares_number_quantity: SharesNumberQuantity | None = field(
         default=None,
         metadata={
             "name": "SharesNumberQuantity",
@@ -10464,7 +10464,7 @@ class ImmobilizedSecurityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issuer_party: None | IssuerParty = field(
+    issuer_party: IssuerParty | None = field(
         default=None,
         metadata={
             "name": "IssuerParty",
@@ -10483,7 +10483,7 @@ class ItemIdentificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    extended_id: None | ExtendedId = field(
+    extended_id: ExtendedId | None = field(
         default=None,
         metadata={
             "name": "ExtendedID",
@@ -10491,7 +10491,7 @@ class ItemIdentificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    barcode_symbology_id: None | BarcodeSymbologyId = field(
+    barcode_symbology_id: BarcodeSymbologyId | None = field(
         default=None,
         metadata={
             "name": "BarcodeSymbologyID",
@@ -10515,7 +10515,7 @@ class ItemIdentificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    issuer_party: None | IssuerParty = field(
+    issuer_party: IssuerParty | None = field(
         default=None,
         metadata={
             "name": "IssuerParty",
@@ -10535,7 +10535,7 @@ class NotificationRequirementType:
         }
     )
     post_event_notification_duration_measure: (
-        None | PostEventNotificationDurationMeasure
+        PostEventNotificationDurationMeasure | None
     ) = field(
         default=None,
         metadata={
@@ -10545,7 +10545,7 @@ class NotificationRequirementType:
         },
     )
     pre_event_notification_duration_measure: (
-        None | PreEventNotificationDurationMeasure
+        PreEventNotificationDurationMeasure | None
     ) = field(
         default=None,
         metadata={
@@ -10582,7 +10582,7 @@ class NotificationRequirementType:
 
 @dataclass(frozen=True, kw_only=True)
 class PaymentMandateType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -10590,7 +10590,7 @@ class PaymentMandateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    mandate_type_code: None | MandateTypeCode = field(
+    mandate_type_code: MandateTypeCode | None = field(
         default=None,
         metadata={
             "name": "MandateTypeCode",
@@ -10599,7 +10599,7 @@ class PaymentMandateType:
         },
     )
     maximum_payment_instructions_numeric: (
-        None | MaximumPaymentInstructionsNumeric
+        MaximumPaymentInstructionsNumeric | None
     ) = field(
         default=None,
         metadata={
@@ -10608,7 +10608,7 @@ class PaymentMandateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_paid_amount: None | MaximumPaidAmount = field(
+    maximum_paid_amount: MaximumPaidAmount | None = field(
         default=None,
         metadata={
             "name": "MaximumPaidAmount",
@@ -10616,7 +10616,7 @@ class PaymentMandateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    signature_id: None | SignatureId = field(
+    signature_id: SignatureId | None = field(
         default=None,
         metadata={
             "name": "SignatureID",
@@ -10624,7 +10624,7 @@ class PaymentMandateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payer_party: None | PayerParty = field(
+    payer_party: PayerParty | None = field(
         default=None,
         metadata={
             "name": "PayerParty",
@@ -10632,7 +10632,7 @@ class PaymentMandateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payer_financial_account: None | PayerFinancialAccount = field(
+    payer_financial_account: PayerFinancialAccount | None = field(
         default=None,
         metadata={
             "name": "PayerFinancialAccount",
@@ -10640,7 +10640,7 @@ class PaymentMandateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    validity_period: None | ValidityPeriod = field(
+    validity_period: ValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "ValidityPeriod",
@@ -10648,7 +10648,7 @@ class PaymentMandateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payment_reversal_period: None | PaymentReversalPeriod = field(
+    payment_reversal_period: PaymentReversalPeriod | None = field(
         default=None,
         metadata={
             "name": "PaymentReversalPeriod",
@@ -10668,7 +10668,7 @@ class PaymentMandateType:
 
 @dataclass(frozen=True, kw_only=True)
 class PickupType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -10676,7 +10676,7 @@ class PickupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    actual_pickup_date: None | ActualPickupDate = field(
+    actual_pickup_date: ActualPickupDate | None = field(
         default=None,
         metadata={
             "name": "ActualPickupDate",
@@ -10684,7 +10684,7 @@ class PickupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    actual_pickup_time: None | ActualPickupTime = field(
+    actual_pickup_time: ActualPickupTime | None = field(
         default=None,
         metadata={
             "name": "ActualPickupTime",
@@ -10692,7 +10692,7 @@ class PickupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    earliest_pickup_date: None | EarliestPickupDate = field(
+    earliest_pickup_date: EarliestPickupDate | None = field(
         default=None,
         metadata={
             "name": "EarliestPickupDate",
@@ -10700,7 +10700,7 @@ class PickupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    earliest_pickup_time: None | EarliestPickupTime = field(
+    earliest_pickup_time: EarliestPickupTime | None = field(
         default=None,
         metadata={
             "name": "EarliestPickupTime",
@@ -10708,7 +10708,7 @@ class PickupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latest_pickup_date: None | LatestPickupDate = field(
+    latest_pickup_date: LatestPickupDate | None = field(
         default=None,
         metadata={
             "name": "LatestPickupDate",
@@ -10716,7 +10716,7 @@ class PickupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latest_pickup_time: None | LatestPickupTime = field(
+    latest_pickup_time: LatestPickupTime | None = field(
         default=None,
         metadata={
             "name": "LatestPickupTime",
@@ -10724,7 +10724,7 @@ class PickupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pickup_location: None | PickupLocation = field(
+    pickup_location: PickupLocation | None = field(
         default=None,
         metadata={
             "name": "PickupLocation",
@@ -10732,7 +10732,7 @@ class PickupType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pickup_party: None | PickupParty = field(
+    pickup_party: PickupParty | None = field(
         default=None,
         metadata={
             "name": "PickupParty",
@@ -10744,7 +10744,7 @@ class PickupType:
 
 @dataclass(frozen=True, kw_only=True)
 class PowerOfAttorneyType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -10752,7 +10752,7 @@ class PowerOfAttorneyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_date: None | IssueDate = field(
+    issue_date: IssueDate | None = field(
         default=None,
         metadata={
             "name": "IssueDate",
@@ -10760,7 +10760,7 @@ class PowerOfAttorneyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -10776,7 +10776,7 @@ class PowerOfAttorneyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    notary_party: None | NotaryParty = field(
+    notary_party: NotaryParty | None = field(
         default=None,
         metadata={
             "name": "NotaryParty",
@@ -10811,7 +10811,7 @@ class PowerOfAttorneyType:
 
 @dataclass(frozen=True, kw_only=True)
 class ResultOfVerificationType:
-    validator_id: None | ValidatorId = field(
+    validator_id: ValidatorId | None = field(
         default=None,
         metadata={
             "name": "ValidatorID",
@@ -10819,7 +10819,7 @@ class ResultOfVerificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validation_result_code: None | ValidationResultCode = field(
+    validation_result_code: ValidationResultCode | None = field(
         default=None,
         metadata={
             "name": "ValidationResultCode",
@@ -10827,7 +10827,7 @@ class ResultOfVerificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validation_date: None | ValidationDate = field(
+    validation_date: ValidationDate | None = field(
         default=None,
         metadata={
             "name": "ValidationDate",
@@ -10835,7 +10835,7 @@ class ResultOfVerificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validation_time: None | ValidationTime = field(
+    validation_time: ValidationTime | None = field(
         default=None,
         metadata={
             "name": "ValidationTime",
@@ -10843,7 +10843,7 @@ class ResultOfVerificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validate_process: None | ValidateProcess = field(
+    validate_process: ValidateProcess | None = field(
         default=None,
         metadata={
             "name": "ValidateProcess",
@@ -10851,7 +10851,7 @@ class ResultOfVerificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validate_tool: None | ValidateTool = field(
+    validate_tool: ValidateTool | None = field(
         default=None,
         metadata={
             "name": "ValidateTool",
@@ -10859,7 +10859,7 @@ class ResultOfVerificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validate_tool_version: None | ValidateToolVersion = field(
+    validate_tool_version: ValidateToolVersion | None = field(
         default=None,
         metadata={
             "name": "ValidateToolVersion",
@@ -10867,7 +10867,7 @@ class ResultOfVerificationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    signatory_party: None | SignatoryParty = field(
+    signatory_party: SignatoryParty | None = field(
         default=None,
         metadata={
             "name": "SignatoryParty",
@@ -10879,7 +10879,7 @@ class ResultOfVerificationType:
 
 @dataclass(frozen=True, kw_only=True)
 class ServiceProviderPartyType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -10887,7 +10887,7 @@ class ServiceProviderPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    service_type_code: None | ServiceTypeCode = field(
+    service_type_code: ServiceTypeCode | None = field(
         default=None,
         metadata={
             "name": "ServiceTypeCode",
@@ -10910,7 +10910,7 @@ class ServiceProviderPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    seller_contact: None | SellerContact = field(
+    seller_contact: SellerContact | None = field(
         default=None,
         metadata={
             "name": "SellerContact",
@@ -10922,7 +10922,7 @@ class ServiceProviderPartyType:
 
 @dataclass(frozen=True, kw_only=True)
 class ShareholderPartyType:
-    partecipation_percent: None | PartecipationPercent = field(
+    partecipation_percent: PartecipationPercent | None = field(
         default=None,
         metadata={
             "name": "PartecipationPercent",
@@ -10930,7 +10930,7 @@ class ShareholderPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    party: None | Party = field(
+    party: Party | None = field(
         default=None,
         metadata={
             "name": "Party",
@@ -10957,7 +10957,7 @@ class SignatureType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validation_date: None | ValidationDate = field(
+    validation_date: ValidationDate | None = field(
         default=None,
         metadata={
             "name": "ValidationDate",
@@ -10965,7 +10965,7 @@ class SignatureType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validation_time: None | ValidationTime = field(
+    validation_time: ValidationTime | None = field(
         default=None,
         metadata={
             "name": "ValidationTime",
@@ -10973,7 +10973,7 @@ class SignatureType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    validator_id: None | ValidatorId = field(
+    validator_id: ValidatorId | None = field(
         default=None,
         metadata={
             "name": "ValidatorID",
@@ -10981,7 +10981,7 @@ class SignatureType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    canonicalization_method: None | CanonicalizationMethod = field(
+    canonicalization_method: CanonicalizationMethod | None = field(
         default=None,
         metadata={
             "name": "CanonicalizationMethod",
@@ -10989,7 +10989,7 @@ class SignatureType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    signature_method: None | SignatureMethod = field(
+    signature_method: SignatureMethod | None = field(
         default=None,
         metadata={
             "name": "SignatureMethod",
@@ -10997,7 +10997,7 @@ class SignatureType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    signatory_party: None | SignatoryParty = field(
+    signatory_party: SignatoryParty | None = field(
         default=None,
         metadata={
             "name": "SignatoryParty",
@@ -11005,7 +11005,7 @@ class SignatureType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    digital_signature_attachment: None | DigitalSignatureAttachment = field(
+    digital_signature_attachment: DigitalSignatureAttachment | None = field(
         default=None,
         metadata={
             "name": "DigitalSignatureAttachment",
@@ -11013,7 +11013,7 @@ class SignatureType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    original_document_reference: None | OriginalDocumentReference = field(
+    original_document_reference: OriginalDocumentReference | None = field(
         default=None,
         metadata={
             "name": "OriginalDocumentReference",
@@ -11025,7 +11025,7 @@ class SignatureType:
 
 @dataclass(frozen=True, kw_only=True)
 class SupplierPartyType:
-    customer_assigned_account_id: None | CustomerAssignedAccountId = field(
+    customer_assigned_account_id: CustomerAssignedAccountId | None = field(
         default=None,
         metadata={
             "name": "CustomerAssignedAccountID",
@@ -11041,7 +11041,7 @@ class SupplierPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    data_sending_capability: None | DataSendingCapability = field(
+    data_sending_capability: DataSendingCapability | None = field(
         default=None,
         metadata={
             "name": "DataSendingCapability",
@@ -11049,7 +11049,7 @@ class SupplierPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    party: None | Party = field(
+    party: Party | None = field(
         default=None,
         metadata={
             "name": "Party",
@@ -11057,7 +11057,7 @@ class SupplierPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    despatch_contact: None | DespatchContact = field(
+    despatch_contact: DespatchContact | None = field(
         default=None,
         metadata={
             "name": "DespatchContact",
@@ -11065,7 +11065,7 @@ class SupplierPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    accounting_contact: None | AccountingContact = field(
+    accounting_contact: AccountingContact | None = field(
         default=None,
         metadata={
             "name": "AccountingContact",
@@ -11073,7 +11073,7 @@ class SupplierPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_contact: None | SellerContact = field(
+    seller_contact: SellerContact | None = field(
         default=None,
         metadata={
             "name": "SellerContact",
@@ -11085,7 +11085,7 @@ class SupplierPartyType:
 
 @dataclass(frozen=True, kw_only=True)
 class TradeFinancingType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -11093,7 +11093,7 @@ class TradeFinancingType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    financing_instrument_code: None | FinancingInstrumentCode = field(
+    financing_instrument_code: FinancingInstrumentCode | None = field(
         default=None,
         metadata={
             "name": "FinancingInstrumentCode",
@@ -11101,7 +11101,7 @@ class TradeFinancingType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contract_document_reference: None | ContractDocumentReference = field(
+    contract_document_reference: ContractDocumentReference | None = field(
         default=None,
         metadata={
             "name": "ContractDocumentReference",
@@ -11124,7 +11124,7 @@ class TradeFinancingType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    financing_financial_account: None | FinancingFinancialAccount = field(
+    financing_financial_account: FinancingFinancialAccount | None = field(
         default=None,
         metadata={
             "name": "FinancingFinancialAccount",
@@ -11144,7 +11144,7 @@ class TradeFinancingType:
 
 @dataclass(frozen=True, kw_only=True)
 class TransportMeansType:
-    journey_id: None | JourneyId = field(
+    journey_id: JourneyId | None = field(
         default=None,
         metadata={
             "name": "JourneyID",
@@ -11152,7 +11152,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    registration_nationality_id: None | RegistrationNationalityId = field(
+    registration_nationality_id: RegistrationNationalityId | None = field(
         default=None,
         metadata={
             "name": "RegistrationNationalityID",
@@ -11168,7 +11168,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    direction_code: None | DirectionCode = field(
+    direction_code: DirectionCode | None = field(
         default=None,
         metadata={
             "name": "DirectionCode",
@@ -11176,7 +11176,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transport_means_type_code: None | TransportMeansTypeCode = field(
+    transport_means_type_code: TransportMeansTypeCode | None = field(
         default=None,
         metadata={
             "name": "TransportMeansTypeCode",
@@ -11184,7 +11184,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    trade_service_code: None | TradeServiceCode = field(
+    trade_service_code: TradeServiceCode | None = field(
         default=None,
         metadata={
             "name": "TradeServiceCode",
@@ -11192,7 +11192,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    stowage: None | Stowage = field(
+    stowage: Stowage | None = field(
         default=None,
         metadata={
             "name": "Stowage",
@@ -11200,7 +11200,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    air_transport: None | AirTransport = field(
+    air_transport: AirTransport | None = field(
         default=None,
         metadata={
             "name": "AirTransport",
@@ -11208,7 +11208,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    road_transport: None | RoadTransport = field(
+    road_transport: RoadTransport | None = field(
         default=None,
         metadata={
             "name": "RoadTransport",
@@ -11216,7 +11216,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    rail_transport: None | RailTransport = field(
+    rail_transport: RailTransport | None = field(
         default=None,
         metadata={
             "name": "RailTransport",
@@ -11224,7 +11224,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    maritime_transport: None | MaritimeTransport = field(
+    maritime_transport: MaritimeTransport | None = field(
         default=None,
         metadata={
             "name": "MaritimeTransport",
@@ -11232,7 +11232,7 @@ class TransportMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    owner_party: None | OwnerParty = field(
+    owner_party: OwnerParty | None = field(
         default=None,
         metadata={
             "name": "OwnerParty",
@@ -11252,7 +11252,7 @@ class TransportMeansType:
 
 @dataclass(frozen=True, kw_only=True)
 class WinningPartyType:
-    rank: None | Rank = field(
+    rank: Rank | None = field(
         default=None,
         metadata={
             "name": "Rank",
@@ -11591,7 +11591,7 @@ class CertificateType:
 
 @dataclass(frozen=True, kw_only=True)
 class CompletedTaskType:
-    annual_average_amount: None | AnnualAverageAmount = field(
+    annual_average_amount: AnnualAverageAmount | None = field(
         default=None,
         metadata={
             "name": "AnnualAverageAmount",
@@ -11599,7 +11599,7 @@ class CompletedTaskType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_task_amount: None | TotalTaskAmount = field(
+    total_task_amount: TotalTaskAmount | None = field(
         default=None,
         metadata={
             "name": "TotalTaskAmount",
@@ -11607,7 +11607,7 @@ class CompletedTaskType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    party_capacity_amount: None | PartyCapacityAmount = field(
+    party_capacity_amount: PartyCapacityAmount | None = field(
         default=None,
         metadata={
             "name": "PartyCapacityAmount",
@@ -11631,7 +11631,7 @@ class CompletedTaskType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    period: None | Period = field(
+    period: Period | None = field(
         default=None,
         metadata={
             "name": "Period",
@@ -11639,7 +11639,7 @@ class CompletedTaskType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    recipient_customer_party: None | RecipientCustomerParty = field(
+    recipient_customer_party: RecipientCustomerParty | None = field(
         default=None,
         metadata={
             "name": "RecipientCustomerParty",
@@ -11692,7 +11692,7 @@ class EndorsementType:
 
 @dataclass(frozen=True, kw_only=True)
 class EvaluationCriterionType:
-    evaluation_criterion_type_code: None | EvaluationCriterionTypeCode = field(
+    evaluation_criterion_type_code: EvaluationCriterionTypeCode | None = field(
         default=None,
         metadata={
             "name": "EvaluationCriterionTypeCode",
@@ -11708,7 +11708,7 @@ class EvaluationCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    threshold_amount: None | ThresholdAmount = field(
+    threshold_amount: ThresholdAmount | None = field(
         default=None,
         metadata={
             "name": "ThresholdAmount",
@@ -11716,7 +11716,7 @@ class EvaluationCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    threshold_quantity: None | ThresholdQuantity = field(
+    threshold_quantity: ThresholdQuantity | None = field(
         default=None,
         metadata={
             "name": "ThresholdQuantity",
@@ -11724,7 +11724,7 @@ class EvaluationCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    expression_code: None | ExpressionCode = field(
+    expression_code: ExpressionCode | None = field(
         default=None,
         metadata={
             "name": "ExpressionCode",
@@ -11740,7 +11740,7 @@ class EvaluationCriterionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    duration_period: None | DurationPeriod = field(
+    duration_period: DurationPeriod | None = field(
         default=None,
         metadata={
             "name": "DurationPeriod",
@@ -11760,7 +11760,7 @@ class EvaluationCriterionType:
 
 @dataclass(frozen=True, kw_only=True)
 class PartyLegalEntityType:
-    registration_name: None | RegistrationName = field(
+    registration_name: RegistrationName | None = field(
         default=None,
         metadata={
             "name": "RegistrationName",
@@ -11768,7 +11768,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    company_id: None | CompanyId = field(
+    company_id: CompanyId | None = field(
         default=None,
         metadata={
             "name": "CompanyID",
@@ -11776,7 +11776,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    registration_date: None | RegistrationDate = field(
+    registration_date: RegistrationDate | None = field(
         default=None,
         metadata={
             "name": "RegistrationDate",
@@ -11784,7 +11784,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    registration_expiration_date: None | RegistrationExpirationDate = field(
+    registration_expiration_date: RegistrationExpirationDate | None = field(
         default=None,
         metadata={
             "name": "RegistrationExpirationDate",
@@ -11792,7 +11792,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    company_legal_form_code: None | CompanyLegalFormCode = field(
+    company_legal_form_code: CompanyLegalFormCode | None = field(
         default=None,
         metadata={
             "name": "CompanyLegalFormCode",
@@ -11800,7 +11800,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    company_legal_form: None | CompanyLegalForm = field(
+    company_legal_form: CompanyLegalForm | None = field(
         default=None,
         metadata={
             "name": "CompanyLegalForm",
@@ -11808,7 +11808,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    sole_proprietorship_indicator: None | SoleProprietorshipIndicator = field(
+    sole_proprietorship_indicator: SoleProprietorshipIndicator | None = field(
         default=None,
         metadata={
             "name": "SoleProprietorshipIndicator",
@@ -11816,7 +11816,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    company_liquidation_status_code: None | CompanyLiquidationStatusCode = (
+    company_liquidation_status_code: CompanyLiquidationStatusCode | None = (
         field(
             default=None,
             metadata={
@@ -11826,7 +11826,7 @@ class PartyLegalEntityType:
             },
         )
     )
-    corporate_stock_amount: None | CorporateStockAmount = field(
+    corporate_stock_amount: CorporateStockAmount | None = field(
         default=None,
         metadata={
             "name": "CorporateStockAmount",
@@ -11834,7 +11834,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    fully_paid_shares_indicator: None | FullyPaidSharesIndicator = field(
+    fully_paid_shares_indicator: FullyPaidSharesIndicator | None = field(
         default=None,
         metadata={
             "name": "FullyPaidSharesIndicator",
@@ -11842,7 +11842,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    registration_address: None | RegistrationAddress = field(
+    registration_address: RegistrationAddress | None = field(
         default=None,
         metadata={
             "name": "RegistrationAddress",
@@ -11850,7 +11850,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    corporate_registration_scheme: None | CorporateRegistrationScheme = field(
+    corporate_registration_scheme: CorporateRegistrationScheme | None = field(
         default=None,
         metadata={
             "name": "CorporateRegistrationScheme",
@@ -11858,7 +11858,7 @@ class PartyLegalEntityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    head_office_party: None | HeadOfficeParty = field(
+    head_office_party: HeadOfficeParty | None = field(
         default=None,
         metadata={
             "name": "HeadOfficeParty",
@@ -11878,7 +11878,7 @@ class PartyLegalEntityType:
 
 @dataclass(frozen=True, kw_only=True)
 class PaymentMeansType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -11893,7 +11893,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    payment_due_date: None | PaymentDueDate = field(
+    payment_due_date: PaymentDueDate | None = field(
         default=None,
         metadata={
             "name": "PaymentDueDate",
@@ -11901,7 +11901,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_channel_code: None | PaymentChannelCode = field(
+    payment_channel_code: PaymentChannelCode | None = field(
         default=None,
         metadata={
             "name": "PaymentChannelCode",
@@ -11909,7 +11909,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    instruction_id: None | InstructionId = field(
+    instruction_id: InstructionId | None = field(
         default=None,
         metadata={
             "name": "InstructionID",
@@ -11933,7 +11933,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    card_account: None | CardAccount = field(
+    card_account: CardAccount | None = field(
         default=None,
         metadata={
             "name": "CardAccount",
@@ -11941,7 +11941,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payer_financial_account: None | PayerFinancialAccount = field(
+    payer_financial_account: PayerFinancialAccount | None = field(
         default=None,
         metadata={
             "name": "PayerFinancialAccount",
@@ -11949,7 +11949,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payee_financial_account: None | PayeeFinancialAccount = field(
+    payee_financial_account: PayeeFinancialAccount | None = field(
         default=None,
         metadata={
             "name": "PayeeFinancialAccount",
@@ -11957,7 +11957,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    credit_account: None | CreditAccount = field(
+    credit_account: CreditAccount | None = field(
         default=None,
         metadata={
             "name": "CreditAccount",
@@ -11965,7 +11965,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payment_mandate: None | PaymentMandate = field(
+    payment_mandate: PaymentMandate | None = field(
         default=None,
         metadata={
             "name": "PaymentMandate",
@@ -11973,7 +11973,7 @@ class PaymentMeansType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    trade_financing: None | TradeFinancing = field(
+    trade_financing: TradeFinancing | None = field(
         default=None,
         metadata={
             "name": "TradeFinancing",
@@ -11993,7 +11993,7 @@ class TendererRequirementType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tenderer_requirement_type_code: None | TendererRequirementTypeCode = field(
+    tenderer_requirement_type_code: TendererRequirementTypeCode | None = field(
         default=None,
         metadata={
             "name": "TendererRequirementTypeCode",
@@ -12009,7 +12009,7 @@ class TendererRequirementType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    legal_reference: None | LegalReference = field(
+    legal_reference: LegalReference | None = field(
         default=None,
         metadata={
             "name": "LegalReference",
@@ -12029,7 +12029,7 @@ class TendererRequirementType:
 
 @dataclass(frozen=True, kw_only=True)
 class TenderingProcessType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -12037,7 +12037,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    original_contracting_system_id: None | OriginalContractingSystemId = field(
+    original_contracting_system_id: OriginalContractingSystemId | None = field(
         default=None,
         metadata={
             "name": "OriginalContractingSystemID",
@@ -12061,7 +12061,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    procedure_code: None | ProcedureCode = field(
+    procedure_code: ProcedureCode | None = field(
         default=None,
         metadata={
             "name": "ProcedureCode",
@@ -12069,7 +12069,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    urgency_code: None | UrgencyCode = field(
+    urgency_code: UrgencyCode | None = field(
         default=None,
         metadata={
             "name": "UrgencyCode",
@@ -12077,7 +12077,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    expense_code: None | ExpenseCode = field(
+    expense_code: ExpenseCode | None = field(
         default=None,
         metadata={
             "name": "ExpenseCode",
@@ -12085,7 +12085,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    part_presentation_code: None | PartPresentationCode = field(
+    part_presentation_code: PartPresentationCode | None = field(
         default=None,
         metadata={
             "name": "PartPresentationCode",
@@ -12093,7 +12093,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contracting_system_code: None | ContractingSystemCode = field(
+    contracting_system_code: ContractingSystemCode | None = field(
         default=None,
         metadata={
             "name": "ContractingSystemCode",
@@ -12101,7 +12101,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    submission_method_code: None | SubmissionMethodCode = field(
+    submission_method_code: SubmissionMethodCode | None = field(
         default=None,
         metadata={
             "name": "SubmissionMethodCode",
@@ -12110,7 +12110,7 @@ class TenderingProcessType:
         },
     )
     candidate_reduction_constraint_indicator: (
-        None | CandidateReductionConstraintIndicator
+        CandidateReductionConstraintIndicator | None
     ) = field(
         default=None,
         metadata={
@@ -12120,7 +12120,7 @@ class TenderingProcessType:
         },
     )
     government_agreement_constraint_indicator: (
-        None | GovernmentAgreementConstraintIndicator
+        GovernmentAgreementConstraintIndicator | None
     ) = field(
         default=None,
         metadata={
@@ -12129,7 +12129,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    document_availability_period: None | DocumentAvailabilityPeriod = field(
+    document_availability_period: DocumentAvailabilityPeriod | None = field(
         default=None,
         metadata={
             "name": "DocumentAvailabilityPeriod",
@@ -12138,7 +12138,7 @@ class TenderingProcessType:
         },
     )
     tender_submission_deadline_period: (
-        None | TenderSubmissionDeadlinePeriod
+        TenderSubmissionDeadlinePeriod | None
     ) = field(
         default=None,
         metadata={
@@ -12147,7 +12147,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    invitation_submission_period: None | InvitationSubmissionPeriod = field(
+    invitation_submission_period: InvitationSubmissionPeriod | None = field(
         default=None,
         metadata={
             "name": "InvitationSubmissionPeriod",
@@ -12156,7 +12156,7 @@ class TenderingProcessType:
         },
     )
     participation_request_reception_period: (
-        None | ParticipationRequestReceptionPeriod
+        ParticipationRequestReceptionPeriod | None
     ) = field(
         default=None,
         metadata={
@@ -12191,7 +12191,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    economic_operator_short_list: None | EconomicOperatorShortList = field(
+    economic_operator_short_list: EconomicOperatorShortList | None = field(
         default=None,
         metadata={
             "name": "EconomicOperatorShortList",
@@ -12207,7 +12207,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    auction_terms: None | AuctionTerms = field(
+    auction_terms: AuctionTerms | None = field(
         default=None,
         metadata={
             "name": "AuctionTerms",
@@ -12215,7 +12215,7 @@ class TenderingProcessType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    framework_agreement: None | FrameworkAgreement = field(
+    framework_agreement: FrameworkAgreement | None = field(
         default=None,
         metadata={
             "name": "FrameworkAgreement",
@@ -12311,7 +12311,7 @@ class TenderingProcess(TenderingProcessType):
 
 @dataclass(frozen=True, kw_only=True)
 class AllowanceChargeType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -12326,7 +12326,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    allowance_charge_reason_code: None | AllowanceChargeReasonCode = field(
+    allowance_charge_reason_code: AllowanceChargeReasonCode | None = field(
         default=None,
         metadata={
             "name": "AllowanceChargeReasonCode",
@@ -12342,7 +12342,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    multiplier_factor_numeric: None | MultiplierFactorNumeric = field(
+    multiplier_factor_numeric: MultiplierFactorNumeric | None = field(
         default=None,
         metadata={
             "name": "MultiplierFactorNumeric",
@@ -12350,7 +12350,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    prepaid_indicator: None | PrepaidIndicator = field(
+    prepaid_indicator: PrepaidIndicator | None = field(
         default=None,
         metadata={
             "name": "PrepaidIndicator",
@@ -12358,7 +12358,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    sequence_numeric: None | SequenceNumeric = field(
+    sequence_numeric: SequenceNumeric | None = field(
         default=None,
         metadata={
             "name": "SequenceNumeric",
@@ -12373,7 +12373,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    base_amount: None | BaseAmount = field(
+    base_amount: BaseAmount | None = field(
         default=None,
         metadata={
             "name": "BaseAmount",
@@ -12381,7 +12381,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost_code: None | AccountingCostCode = field(
+    accounting_cost_code: AccountingCostCode | None = field(
         default=None,
         metadata={
             "name": "AccountingCostCode",
@@ -12389,7 +12389,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost: None | AccountingCost = field(
+    accounting_cost: AccountingCost | None = field(
         default=None,
         metadata={
             "name": "AccountingCost",
@@ -12397,7 +12397,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    per_unit_amount: None | PerUnitAmount = field(
+    per_unit_amount: PerUnitAmount | None = field(
         default=None,
         metadata={
             "name": "PerUnitAmount",
@@ -12413,7 +12413,7 @@ class AllowanceChargeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tax_total: None | TaxTotal = field(
+    tax_total: TaxTotal | None = field(
         default=None,
         metadata={
             "name": "TaxTotal",
@@ -12441,7 +12441,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pack_quantity: None | PackQuantity = field(
+    pack_quantity: PackQuantity | None = field(
         default=None,
         metadata={
             "name": "PackQuantity",
@@ -12449,7 +12449,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pack_size_numeric: None | PackSizeNumeric = field(
+    pack_size_numeric: PackSizeNumeric | None = field(
         default=None,
         metadata={
             "name": "PackSizeNumeric",
@@ -12457,7 +12457,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    catalogue_indicator: None | CatalogueIndicator = field(
+    catalogue_indicator: CatalogueIndicator | None = field(
         default=None,
         metadata={
             "name": "CatalogueIndicator",
@@ -12465,7 +12465,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -12473,7 +12473,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazardous_risk_indicator: None | HazardousRiskIndicator = field(
+    hazardous_risk_indicator: HazardousRiskIndicator | None = field(
         default=None,
         metadata={
             "name": "HazardousRiskIndicator",
@@ -12513,7 +12513,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    buyers_item_identification: None | BuyersItemIdentification = field(
+    buyers_item_identification: BuyersItemIdentification | None = field(
         default=None,
         metadata={
             "name": "BuyersItemIdentification",
@@ -12521,7 +12521,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    sellers_item_identification: None | SellersItemIdentification = field(
+    sellers_item_identification: SellersItemIdentification | None = field(
         default=None,
         metadata={
             "name": "SellersItemIdentification",
@@ -12539,7 +12539,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    standard_item_identification: None | StandardItemIdentification = field(
+    standard_item_identification: StandardItemIdentification | None = field(
         default=None,
         metadata={
             "name": "StandardItemIdentification",
@@ -12547,7 +12547,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    catalogue_item_identification: None | CatalogueItemIdentification = field(
+    catalogue_item_identification: CatalogueItemIdentification | None = field(
         default=None,
         metadata={
             "name": "CatalogueItemIdentification",
@@ -12565,7 +12565,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    catalogue_document_reference: None | CatalogueDocumentReference = field(
+    catalogue_document_reference: CatalogueDocumentReference | None = field(
         default=None,
         metadata={
             "name": "CatalogueDocumentReference",
@@ -12583,7 +12583,7 @@ class ItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    origin_country: None | OriginCountry = field(
+    origin_country: OriginCountry | None = field(
         default=None,
         metadata={
             "name": "OriginCountry",
@@ -12640,7 +12640,7 @@ class ItemType:
         },
     )
     information_content_provider_party: (
-        None | InformationContentProviderParty
+        InformationContentProviderParty | None
     ) = field(
         default=None,
         metadata={
@@ -12685,7 +12685,7 @@ class ItemType:
 
 @dataclass(frozen=True, kw_only=True)
 class QualifyingPartyType:
-    participation_percent: None | ParticipationPercent = field(
+    participation_percent: ParticipationPercent | None = field(
         default=None,
         metadata={
             "name": "ParticipationPercent",
@@ -12701,7 +12701,7 @@ class QualifyingPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    operating_years_quantity: None | OperatingYearsQuantity = field(
+    operating_years_quantity: OperatingYearsQuantity | None = field(
         default=None,
         metadata={
             "name": "OperatingYearsQuantity",
@@ -12709,7 +12709,7 @@ class QualifyingPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    employee_quantity: None | EmployeeQuantity = field(
+    employee_quantity: EmployeeQuantity | None = field(
         default=None,
         metadata={
             "name": "EmployeeQuantity",
@@ -12718,7 +12718,7 @@ class QualifyingPartyType:
         },
     )
     business_classification_evidence_id: (
-        None | BusinessClassificationEvidenceId
+        BusinessClassificationEvidenceId | None
     ) = field(
         default=None,
         metadata={
@@ -12727,7 +12727,7 @@ class QualifyingPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    business_identity_evidence_id: None | BusinessIdentityEvidenceId = field(
+    business_identity_evidence_id: BusinessIdentityEvidenceId | None = field(
         default=None,
         metadata={
             "name": "BusinessIdentityEvidenceID",
@@ -12735,7 +12735,7 @@ class QualifyingPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tenderer_role_code: None | TendererRoleCode = field(
+    tenderer_role_code: TendererRoleCode | None = field(
         default=None,
         metadata={
             "name": "TendererRoleCode",
@@ -12743,7 +12743,7 @@ class QualifyingPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    business_classification_scheme: None | BusinessClassificationScheme = (
+    business_classification_scheme: BusinessClassificationScheme | None = (
         field(
             default=None,
             metadata={
@@ -12785,7 +12785,7 @@ class QualifyingPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    party: None | Party = field(
+    party: Party | None = field(
         default=None,
         metadata={
             "name": "Party",
@@ -12793,7 +12793,7 @@ class QualifyingPartyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    economic_operator_role: None | EconomicOperatorRole = field(
+    economic_operator_role: EconomicOperatorRole | None = field(
         default=None,
         metadata={
             "name": "EconomicOperatorRole",
@@ -12805,7 +12805,7 @@ class QualifyingPartyType:
 
 @dataclass(frozen=True, kw_only=True)
 class TendererQualificationRequestType:
-    company_legal_form_code: None | CompanyLegalFormCode = field(
+    company_legal_form_code: CompanyLegalFormCode | None = field(
         default=None,
         metadata={
             "name": "CompanyLegalFormCode",
@@ -12813,7 +12813,7 @@ class TendererQualificationRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    company_legal_form: None | CompanyLegalForm = field(
+    company_legal_form: CompanyLegalForm | None = field(
         default=None,
         metadata={
             "name": "CompanyLegalForm",
@@ -12829,7 +12829,7 @@ class TendererQualificationRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    operating_years_quantity: None | OperatingYearsQuantity = field(
+    operating_years_quantity: OperatingYearsQuantity | None = field(
         default=None,
         metadata={
             "name": "OperatingYearsQuantity",
@@ -12837,7 +12837,7 @@ class TendererQualificationRequestType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    employee_quantity: None | EmployeeQuantity = field(
+    employee_quantity: EmployeeQuantity | None = field(
         default=None,
         metadata={
             "name": "EmployeeQuantity",
@@ -12972,7 +12972,7 @@ class BillingReferenceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -12999,7 +12999,7 @@ class CatalogueItemSpecificationUpdateLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    contractor_customer_party: None | ContractorCustomerParty = field(
+    contractor_customer_party: ContractorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "ContractorCustomerParty",
@@ -13007,7 +13007,7 @@ class CatalogueItemSpecificationUpdateLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -13026,7 +13026,7 @@ class CatalogueItemSpecificationUpdateLineType:
 
 @dataclass(frozen=True, kw_only=True)
 class DeliveryTermsType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -13042,7 +13042,7 @@ class DeliveryTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    loss_risk_responsibility_code: None | LossRiskResponsibilityCode = field(
+    loss_risk_responsibility_code: LossRiskResponsibilityCode | None = field(
         default=None,
         metadata={
             "name": "LossRiskResponsibilityCode",
@@ -13058,7 +13058,7 @@ class DeliveryTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -13066,7 +13066,7 @@ class DeliveryTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    delivery_location: None | DeliveryLocation = field(
+    delivery_location: DeliveryLocation | None = field(
         default=None,
         metadata={
             "name": "DeliveryLocation",
@@ -13074,7 +13074,7 @@ class DeliveryTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    allowance_charge: None | AllowanceCharge = field(
+    allowance_charge: AllowanceCharge | None = field(
         default=None,
         metadata={
             "name": "AllowanceCharge",
@@ -13093,7 +13093,7 @@ class DespatchLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -13109,7 +13109,7 @@ class DespatchLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_status_code: None | LineStatusCode = field(
+    line_status_code: LineStatusCode | None = field(
         default=None,
         metadata={
             "name": "LineStatusCode",
@@ -13117,7 +13117,7 @@ class DespatchLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    delivered_quantity: None | DeliveredQuantity = field(
+    delivered_quantity: DeliveredQuantity | None = field(
         default=None,
         metadata={
             "name": "DeliveredQuantity",
@@ -13125,7 +13125,7 @@ class DespatchLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    backorder_quantity: None | BackorderQuantity = field(
+    backorder_quantity: BackorderQuantity | None = field(
         default=None,
         metadata={
             "name": "BackorderQuantity",
@@ -13141,7 +13141,7 @@ class DespatchLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    outstanding_quantity: None | OutstandingQuantity = field(
+    outstanding_quantity: OutstandingQuantity | None = field(
         default=None,
         metadata={
             "name": "OutstandingQuantity",
@@ -13157,7 +13157,7 @@ class DespatchLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    oversupply_quantity: None | OversupplyQuantity = field(
+    oversupply_quantity: OversupplyQuantity | None = field(
         default=None,
         metadata={
             "name": "OversupplyQuantity",
@@ -13201,7 +13201,7 @@ class DespatchLineType:
 
 @dataclass(frozen=True, kw_only=True)
 class EventLineItemType:
-    line_number_numeric: None | LineNumberNumeric = field(
+    line_number_numeric: LineNumberNumeric | None = field(
         default=None,
         metadata={
             "name": "LineNumberNumeric",
@@ -13209,7 +13209,7 @@ class EventLineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    participating_locations_location: None | ParticipatingLocationsLocation = (
+    participating_locations_location: ParticipatingLocationsLocation | None = (
         field(
             default=None,
             metadata={
@@ -13267,7 +13267,7 @@ class ExceptionCriteriaLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    exception_status_code: None | ExceptionStatusCode = field(
+    exception_status_code: ExceptionStatusCode | None = field(
         default=None,
         metadata={
             "name": "ExceptionStatusCode",
@@ -13275,7 +13275,7 @@ class ExceptionCriteriaLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    collaboration_priority_code: None | CollaborationPriorityCode = field(
+    collaboration_priority_code: CollaborationPriorityCode | None = field(
         default=None,
         metadata={
             "name": "CollaborationPriorityCode",
@@ -13283,7 +13283,7 @@ class ExceptionCriteriaLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    exception_resolution_code: None | ExceptionResolutionCode = field(
+    exception_resolution_code: ExceptionResolutionCode | None = field(
         default=None,
         metadata={
             "name": "ExceptionResolutionCode",
@@ -13291,7 +13291,7 @@ class ExceptionCriteriaLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    supply_chain_activity_type_code: None | SupplyChainActivityTypeCode = (
+    supply_chain_activity_type_code: SupplyChainActivityTypeCode | None = (
         field(
             default=None,
             metadata={
@@ -13301,7 +13301,7 @@ class ExceptionCriteriaLineType:
             },
         )
     )
-    performance_metric_type_code: None | PerformanceMetricTypeCode = field(
+    performance_metric_type_code: PerformanceMetricTypeCode | None = field(
         default=None,
         metadata={
             "name": "PerformanceMetricTypeCode",
@@ -13309,7 +13309,7 @@ class ExceptionCriteriaLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    effective_period: None | EffectivePeriod = field(
+    effective_period: EffectivePeriod | None = field(
         default=None,
         metadata={
             "name": "EffectivePeriod",
@@ -13327,7 +13327,7 @@ class ExceptionCriteriaLineType:
         },
     )
     forecast_exception_criterion_line: (
-        None | ForecastExceptionCriterionLine
+        ForecastExceptionCriterionLine | None
     ) = field(
         default=None,
         metadata={
@@ -13363,7 +13363,7 @@ class ExceptionNotificationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    exception_status_code: None | ExceptionStatusCode = field(
+    exception_status_code: ExceptionStatusCode | None = field(
         default=None,
         metadata={
             "name": "ExceptionStatusCode",
@@ -13371,7 +13371,7 @@ class ExceptionNotificationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    collaboration_priority_code: None | CollaborationPriorityCode = field(
+    collaboration_priority_code: CollaborationPriorityCode | None = field(
         default=None,
         metadata={
             "name": "CollaborationPriorityCode",
@@ -13379,7 +13379,7 @@ class ExceptionNotificationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    resolution_code: None | ResolutionCode = field(
+    resolution_code: ResolutionCode | None = field(
         default=None,
         metadata={
             "name": "ResolutionCode",
@@ -13401,7 +13401,7 @@ class ExceptionNotificationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    variance_quantity: None | VarianceQuantity = field(
+    variance_quantity: VarianceQuantity | None = field(
         default=None,
         metadata={
             "name": "VarianceQuantity",
@@ -13409,7 +13409,7 @@ class ExceptionNotificationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    supply_chain_activity_type_code: None | SupplyChainActivityTypeCode = (
+    supply_chain_activity_type_code: SupplyChainActivityTypeCode | None = (
         field(
             default=None,
             metadata={
@@ -13419,7 +13419,7 @@ class ExceptionNotificationLineType:
             },
         )
     )
-    performance_metric_type_code: None | PerformanceMetricTypeCode = field(
+    performance_metric_type_code: PerformanceMetricTypeCode | None = field(
         default=None,
         metadata={
             "name": "PerformanceMetricTypeCode",
@@ -13427,7 +13427,7 @@ class ExceptionNotificationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    exception_observation_period: None | ExceptionObservationPeriod = field(
+    exception_observation_period: ExceptionObservationPeriod | None = field(
         default=None,
         metadata={
             "name": "ExceptionObservationPeriod",
@@ -13443,7 +13443,7 @@ class ExceptionNotificationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    forecast_exception: None | ForecastException = field(
+    forecast_exception: ForecastException | None = field(
         default=None,
         metadata={
             "name": "ForecastException",
@@ -13484,7 +13484,7 @@ class InstructionForReturnsLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    manufacturer_party: None | ManufacturerParty = field(
+    manufacturer_party: ManufacturerParty | None = field(
         default=None,
         metadata={
             "name": "ManufacturerParty",
@@ -13525,7 +13525,7 @@ class InventoryReportLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    inventory_value_amount: None | InventoryValueAmount = field(
+    inventory_value_amount: InventoryValueAmount | None = field(
         default=None,
         metadata={
             "name": "InventoryValueAmount",
@@ -13533,7 +13533,7 @@ class InventoryReportLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    availability_date: None | AvailabilityDate = field(
+    availability_date: AvailabilityDate | None = field(
         default=None,
         metadata={
             "name": "AvailabilityDate",
@@ -13541,7 +13541,7 @@ class InventoryReportLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    availability_status_code: None | AvailabilityStatusCode = field(
+    availability_status_code: AvailabilityStatusCode | None = field(
         default=None,
         metadata={
             "name": "AvailabilityStatusCode",
@@ -13556,7 +13556,7 @@ class InventoryReportLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    inventory_location: None | InventoryLocation = field(
+    inventory_location: InventoryLocation | None = field(
         default=None,
         metadata={
             "name": "InventoryLocation",
@@ -13597,7 +13597,7 @@ class PerformanceDataLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    period: None | Period = field(
+    period: Period | None = field(
         default=None,
         metadata={
             "name": "Period",
@@ -13605,7 +13605,7 @@ class PerformanceDataLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    item: None | Item = field(
+    item: Item | None = field(
         default=None,
         metadata={
             "name": "Item",
@@ -13624,7 +13624,7 @@ class PriceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    base_quantity: None | BaseQuantity = field(
+    base_quantity: BaseQuantity | None = field(
         default=None,
         metadata={
             "name": "BaseQuantity",
@@ -13640,7 +13640,7 @@ class PriceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    price_type_code: None | PriceTypeCode = field(
+    price_type_code: PriceTypeCode | None = field(
         default=None,
         metadata={
             "name": "PriceTypeCode",
@@ -13648,7 +13648,7 @@ class PriceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    price_type: None | UblCommonBasicComponents21PriceType = field(
+    price_type: UblCommonBasicComponents21PriceType | None = field(
         default=None,
         metadata={
             "name": "PriceType",
@@ -13656,7 +13656,7 @@ class PriceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    orderable_unit_factor_rate: None | OrderableUnitFactorRate = field(
+    orderable_unit_factor_rate: OrderableUnitFactorRate | None = field(
         default=None,
         metadata={
             "name": "OrderableUnitFactorRate",
@@ -13672,7 +13672,7 @@ class PriceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    price_list: None | PriceList = field(
+    price_list: PriceList | None = field(
         default=None,
         metadata={
             "name": "PriceList",
@@ -13688,7 +13688,7 @@ class PriceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pricing_exchange_rate: None | PricingExchangeRate = field(
+    pricing_exchange_rate: PricingExchangeRate | None = field(
         default=None,
         metadata={
             "name": "PricingExchangeRate",
@@ -13707,7 +13707,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -13723,7 +13723,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    received_quantity: None | ReceivedQuantity = field(
+    received_quantity: ReceivedQuantity | None = field(
         default=None,
         metadata={
             "name": "ReceivedQuantity",
@@ -13731,7 +13731,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    short_quantity: None | ShortQuantity = field(
+    short_quantity: ShortQuantity | None = field(
         default=None,
         metadata={
             "name": "ShortQuantity",
@@ -13739,7 +13739,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    shortage_action_code: None | ShortageActionCode = field(
+    shortage_action_code: ShortageActionCode | None = field(
         default=None,
         metadata={
             "name": "ShortageActionCode",
@@ -13747,7 +13747,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    rejected_quantity: None | RejectedQuantity = field(
+    rejected_quantity: RejectedQuantity | None = field(
         default=None,
         metadata={
             "name": "RejectedQuantity",
@@ -13755,7 +13755,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reject_reason_code: None | RejectReasonCode = field(
+    reject_reason_code: RejectReasonCode | None = field(
         default=None,
         metadata={
             "name": "RejectReasonCode",
@@ -13771,7 +13771,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reject_action_code: None | RejectActionCode = field(
+    reject_action_code: RejectActionCode | None = field(
         default=None,
         metadata={
             "name": "RejectActionCode",
@@ -13779,7 +13779,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity_discrepancy_code: None | QuantityDiscrepancyCode = field(
+    quantity_discrepancy_code: QuantityDiscrepancyCode | None = field(
         default=None,
         metadata={
             "name": "QuantityDiscrepancyCode",
@@ -13787,7 +13787,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    oversupply_quantity: None | OversupplyQuantity = field(
+    oversupply_quantity: OversupplyQuantity | None = field(
         default=None,
         metadata={
             "name": "OversupplyQuantity",
@@ -13795,7 +13795,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    received_date: None | ReceivedDate = field(
+    received_date: ReceivedDate | None = field(
         default=None,
         metadata={
             "name": "ReceivedDate",
@@ -13803,7 +13803,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    timing_complaint_code: None | TimingComplaintCode = field(
+    timing_complaint_code: TimingComplaintCode | None = field(
         default=None,
         metadata={
             "name": "TimingComplaintCode",
@@ -13811,7 +13811,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    timing_complaint: None | TimingComplaint = field(
+    timing_complaint: TimingComplaint | None = field(
         default=None,
         metadata={
             "name": "TimingComplaint",
@@ -13819,7 +13819,7 @@ class ReceiptLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    order_line_reference: None | OrderLineReference = field(
+    order_line_reference: OrderLineReference | None = field(
         default=None,
         metadata={
             "name": "OrderLineReference",
@@ -13885,7 +13885,7 @@ class StockAvailabilityReportLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    value_amount: None | ValueAmount = field(
+    value_amount: ValueAmount | None = field(
         default=None,
         metadata={
             "name": "ValueAmount",
@@ -13893,7 +13893,7 @@ class StockAvailabilityReportLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    availability_date: None | AvailabilityDate = field(
+    availability_date: AvailabilityDate | None = field(
         default=None,
         metadata={
             "name": "AvailabilityDate",
@@ -13901,7 +13901,7 @@ class StockAvailabilityReportLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    availability_status_code: None | AvailabilityStatusCode = field(
+    availability_status_code: AvailabilityStatusCode | None = field(
         default=None,
         metadata={
             "name": "AvailabilityStatusCode",
@@ -14030,7 +14030,7 @@ class TaxInclusivePrice(PriceType):
 
 @dataclass(frozen=True, kw_only=True)
 class BillingReferenceType:
-    invoice_document_reference: None | InvoiceDocumentReference = field(
+    invoice_document_reference: InvoiceDocumentReference | None = field(
         default=None,
         metadata={
             "name": "InvoiceDocumentReference",
@@ -14039,7 +14039,7 @@ class BillingReferenceType:
         },
     )
     self_billed_invoice_document_reference: (
-        None | SelfBilledInvoiceDocumentReference
+        SelfBilledInvoiceDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -14048,7 +14048,7 @@ class BillingReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    credit_note_document_reference: None | CreditNoteDocumentReference = field(
+    credit_note_document_reference: CreditNoteDocumentReference | None = field(
         default=None,
         metadata={
             "name": "CreditNoteDocumentReference",
@@ -14057,7 +14057,7 @@ class BillingReferenceType:
         },
     )
     self_billed_credit_note_document_reference: (
-        None | SelfBilledCreditNoteDocumentReference
+        SelfBilledCreditNoteDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -14066,7 +14066,7 @@ class BillingReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    debit_note_document_reference: None | DebitNoteDocumentReference = field(
+    debit_note_document_reference: DebitNoteDocumentReference | None = field(
         default=None,
         metadata={
             "name": "DebitNoteDocumentReference",
@@ -14074,7 +14074,7 @@ class BillingReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    reminder_document_reference: None | ReminderDocumentReference = field(
+    reminder_document_reference: ReminderDocumentReference | None = field(
         default=None,
         metadata={
             "name": "ReminderDocumentReference",
@@ -14082,7 +14082,7 @@ class BillingReferenceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    additional_document_reference: None | AdditionalDocumentReference = field(
+    additional_document_reference: AdditionalDocumentReference | None = field(
         default=None,
         metadata={
             "name": "AdditionalDocumentReference",
@@ -14109,7 +14109,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    carrier_assigned_id: None | CarrierAssignedId = field(
+    carrier_assigned_id: CarrierAssignedId | None = field(
         default=None,
         metadata={
             "name": "CarrierAssignedID",
@@ -14117,7 +14117,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consignee_assigned_id: None | ConsigneeAssignedId = field(
+    consignee_assigned_id: ConsigneeAssignedId | None = field(
         default=None,
         metadata={
             "name": "ConsigneeAssignedID",
@@ -14125,7 +14125,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consignor_assigned_id: None | ConsignorAssignedId = field(
+    consignor_assigned_id: ConsignorAssignedId | None = field(
         default=None,
         metadata={
             "name": "ConsignorAssignedID",
@@ -14133,7 +14133,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    freight_forwarder_assigned_id: None | FreightForwarderAssignedId = field(
+    freight_forwarder_assigned_id: FreightForwarderAssignedId | None = field(
         default=None,
         metadata={
             "name": "FreightForwarderAssignedID",
@@ -14141,7 +14141,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    broker_assigned_id: None | BrokerAssignedId = field(
+    broker_assigned_id: BrokerAssignedId | None = field(
         default=None,
         metadata={
             "name": "BrokerAssignedID",
@@ -14149,7 +14149,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contracted_carrier_assigned_id: None | ContractedCarrierAssignedId = field(
+    contracted_carrier_assigned_id: ContractedCarrierAssignedId | None = field(
         default=None,
         metadata={
             "name": "ContractedCarrierAssignedID",
@@ -14157,7 +14157,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    performing_carrier_assigned_id: None | PerformingCarrierAssignedId = field(
+    performing_carrier_assigned_id: PerformingCarrierAssignedId | None = field(
         default=None,
         metadata={
             "name": "PerformingCarrierAssignedID",
@@ -14173,7 +14173,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_invoice_amount: None | TotalInvoiceAmount = field(
+    total_invoice_amount: TotalInvoiceAmount | None = field(
         default=None,
         metadata={
             "name": "TotalInvoiceAmount",
@@ -14181,7 +14181,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    declared_customs_value_amount: None | DeclaredCustomsValueAmount = field(
+    declared_customs_value_amount: DeclaredCustomsValueAmount | None = field(
         default=None,
         metadata={
             "name": "DeclaredCustomsValueAmount",
@@ -14197,7 +14197,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tariff_code: None | TariffCode = field(
+    tariff_code: TariffCode | None = field(
         default=None,
         metadata={
             "name": "TariffCode",
@@ -14205,7 +14205,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    insurance_premium_amount: None | InsurancePremiumAmount = field(
+    insurance_premium_amount: InsurancePremiumAmount | None = field(
         default=None,
         metadata={
             "name": "InsurancePremiumAmount",
@@ -14213,7 +14213,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_weight_measure: None | GrossWeightMeasure = field(
+    gross_weight_measure: GrossWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossWeightMeasure",
@@ -14221,7 +14221,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_weight_measure: None | NetWeightMeasure = field(
+    net_weight_measure: NetWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "NetWeightMeasure",
@@ -14229,7 +14229,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_net_weight_measure: None | NetNetWeightMeasure = field(
+    net_net_weight_measure: NetNetWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "NetNetWeightMeasure",
@@ -14237,7 +14237,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    chargeable_weight_measure: None | ChargeableWeightMeasure = field(
+    chargeable_weight_measure: ChargeableWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "ChargeableWeightMeasure",
@@ -14245,7 +14245,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_volume_measure: None | GrossVolumeMeasure = field(
+    gross_volume_measure: GrossVolumeMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossVolumeMeasure",
@@ -14253,7 +14253,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_volume_measure: None | NetVolumeMeasure = field(
+    net_volume_measure: NetVolumeMeasure | None = field(
         default=None,
         metadata={
             "name": "NetVolumeMeasure",
@@ -14261,7 +14261,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    loading_length_measure: None | LoadingLengthMeasure = field(
+    loading_length_measure: LoadingLengthMeasure | None = field(
         default=None,
         metadata={
             "name": "LoadingLengthMeasure",
@@ -14277,7 +14277,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazardous_risk_indicator: None | HazardousRiskIndicator = field(
+    hazardous_risk_indicator: HazardousRiskIndicator | None = field(
         default=None,
         metadata={
             "name": "HazardousRiskIndicator",
@@ -14285,7 +14285,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    animal_food_indicator: None | AnimalFoodIndicator = field(
+    animal_food_indicator: AnimalFoodIndicator | None = field(
         default=None,
         metadata={
             "name": "AnimalFoodIndicator",
@@ -14293,7 +14293,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    human_food_indicator: None | HumanFoodIndicator = field(
+    human_food_indicator: HumanFoodIndicator | None = field(
         default=None,
         metadata={
             "name": "HumanFoodIndicator",
@@ -14301,7 +14301,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    livestock_indicator: None | LivestockIndicator = field(
+    livestock_indicator: LivestockIndicator | None = field(
         default=None,
         metadata={
             "name": "LivestockIndicator",
@@ -14309,7 +14309,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    bulk_cargo_indicator: None | BulkCargoIndicator = field(
+    bulk_cargo_indicator: BulkCargoIndicator | None = field(
         default=None,
         metadata={
             "name": "BulkCargoIndicator",
@@ -14317,7 +14317,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    containerized_indicator: None | ContainerizedIndicator = field(
+    containerized_indicator: ContainerizedIndicator | None = field(
         default=None,
         metadata={
             "name": "ContainerizedIndicator",
@@ -14325,7 +14325,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    general_cargo_indicator: None | GeneralCargoIndicator = field(
+    general_cargo_indicator: GeneralCargoIndicator | None = field(
         default=None,
         metadata={
             "name": "GeneralCargoIndicator",
@@ -14333,7 +14333,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    special_security_indicator: None | SpecialSecurityIndicator = field(
+    special_security_indicator: SpecialSecurityIndicator | None = field(
         default=None,
         metadata={
             "name": "SpecialSecurityIndicator",
@@ -14341,7 +14341,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    third_party_payer_indicator: None | ThirdPartyPayerIndicator = field(
+    third_party_payer_indicator: ThirdPartyPayerIndicator | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyPayerIndicator",
@@ -14389,7 +14389,7 @@ class ConsignmentType:
             },
         )
     )
-    sequence_id: None | SequenceId = field(
+    sequence_id: SequenceId | None = field(
         default=None,
         metadata={
             "name": "SequenceID",
@@ -14397,7 +14397,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    shipping_priority_level_code: None | ShippingPriorityLevelCode = field(
+    shipping_priority_level_code: ShippingPriorityLevelCode | None = field(
         default=None,
         metadata={
             "name": "ShippingPriorityLevelCode",
@@ -14405,7 +14405,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    handling_code: None | HandlingCode = field(
+    handling_code: HandlingCode | None = field(
         default=None,
         metadata={
             "name": "HandlingCode",
@@ -14429,7 +14429,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_goods_item_quantity: None | TotalGoodsItemQuantity = field(
+    total_goods_item_quantity: TotalGoodsItemQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalGoodsItemQuantity",
@@ -14438,7 +14438,7 @@ class ConsignmentType:
         },
     )
     total_transport_handling_unit_quantity: (
-        None | TotalTransportHandlingUnitQuantity
+        TotalTransportHandlingUnitQuantity | None
     ) = field(
         default=None,
         metadata={
@@ -14447,7 +14447,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    insurance_value_amount: None | InsuranceValueAmount = field(
+    insurance_value_amount: InsuranceValueAmount | None = field(
         default=None,
         metadata={
             "name": "InsuranceValueAmount",
@@ -14456,7 +14456,7 @@ class ConsignmentType:
         },
     )
     declared_for_carriage_value_amount: (
-        None | DeclaredForCarriageValueAmount
+        DeclaredForCarriageValueAmount | None
     ) = field(
         default=None,
         metadata={
@@ -14465,7 +14465,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    declared_statistics_value_amount: None | DeclaredStatisticsValueAmount = (
+    declared_statistics_value_amount: DeclaredStatisticsValueAmount | None = (
         field(
             default=None,
             metadata={
@@ -14475,7 +14475,7 @@ class ConsignmentType:
             },
         )
     )
-    free_on_board_value_amount: None | FreeOnBoardValueAmount = field(
+    free_on_board_value_amount: FreeOnBoardValueAmount | None = field(
         default=None,
         metadata={
             "name": "FreeOnBoardValueAmount",
@@ -14491,7 +14491,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    split_consignment_indicator: None | SplitConsignmentIndicator = field(
+    split_consignment_indicator: SplitConsignmentIndicator | None = field(
         default=None,
         metadata={
             "name": "SplitConsignmentIndicator",
@@ -14507,7 +14507,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consignment_quantity: None | ConsignmentQuantity = field(
+    consignment_quantity: ConsignmentQuantity | None = field(
         default=None,
         metadata={
             "name": "ConsignmentQuantity",
@@ -14515,7 +14515,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consolidatable_indicator: None | ConsolidatableIndicator = field(
+    consolidatable_indicator: ConsolidatableIndicator | None = field(
         default=None,
         metadata={
             "name": "ConsolidatableIndicator",
@@ -14531,7 +14531,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    loading_sequence_id: None | LoadingSequenceId = field(
+    loading_sequence_id: LoadingSequenceId | None = field(
         default=None,
         metadata={
             "name": "LoadingSequenceID",
@@ -14539,7 +14539,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    child_consignment_quantity: None | ChildConsignmentQuantity = field(
+    child_consignment_quantity: ChildConsignmentQuantity | None = field(
         default=None,
         metadata={
             "name": "ChildConsignmentQuantity",
@@ -14547,7 +14547,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_packages_quantity: None | TotalPackagesQuantity = field(
+    total_packages_quantity: TotalPackagesQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalPackagesQuantity",
@@ -14571,7 +14571,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    requested_pickup_transport_event: None | RequestedPickupTransportEvent = (
+    requested_pickup_transport_event: RequestedPickupTransportEvent | None = (
         field(
             default=None,
             metadata={
@@ -14582,7 +14582,7 @@ class ConsignmentType:
         )
     )
     requested_delivery_transport_event: (
-        None | RequestedDeliveryTransportEvent
+        RequestedDeliveryTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -14591,7 +14591,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    planned_pickup_transport_event: None | PlannedPickupTransportEvent = field(
+    planned_pickup_transport_event: PlannedPickupTransportEvent | None = field(
         default=None,
         metadata={
             "name": "PlannedPickupTransportEvent",
@@ -14599,7 +14599,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    planned_delivery_transport_event: None | PlannedDeliveryTransportEvent = (
+    planned_delivery_transport_event: PlannedDeliveryTransportEvent | None = (
         field(
             default=None,
             metadata={
@@ -14625,7 +14625,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    consignee_party: None | ConsigneeParty = field(
+    consignee_party: ConsigneeParty | None = field(
         default=None,
         metadata={
             "name": "ConsigneeParty",
@@ -14633,7 +14633,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    exporter_party: None | ExporterParty = field(
+    exporter_party: ExporterParty | None = field(
         default=None,
         metadata={
             "name": "ExporterParty",
@@ -14641,7 +14641,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    consignor_party: None | ConsignorParty = field(
+    consignor_party: ConsignorParty | None = field(
         default=None,
         metadata={
             "name": "ConsignorParty",
@@ -14649,7 +14649,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    importer_party: None | ImporterParty = field(
+    importer_party: ImporterParty | None = field(
         default=None,
         metadata={
             "name": "ImporterParty",
@@ -14657,7 +14657,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    carrier_party: None | CarrierParty = field(
+    carrier_party: CarrierParty | None = field(
         default=None,
         metadata={
             "name": "CarrierParty",
@@ -14665,7 +14665,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    freight_forwarder_party: None | FreightForwarderParty = field(
+    freight_forwarder_party: FreightForwarderParty | None = field(
         default=None,
         metadata={
             "name": "FreightForwarderParty",
@@ -14673,7 +14673,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    notify_party: None | NotifyParty = field(
+    notify_party: NotifyParty | None = field(
         default=None,
         metadata={
             "name": "NotifyParty",
@@ -14681,7 +14681,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    original_despatch_party: None | OriginalDespatchParty = field(
+    original_despatch_party: OriginalDespatchParty | None = field(
         default=None,
         metadata={
             "name": "OriginalDespatchParty",
@@ -14689,7 +14689,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    final_delivery_party: None | FinalDeliveryParty = field(
+    final_delivery_party: FinalDeliveryParty | None = field(
         default=None,
         metadata={
             "name": "FinalDeliveryParty",
@@ -14697,7 +14697,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    performing_carrier_party: None | PerformingCarrierParty = field(
+    performing_carrier_party: PerformingCarrierParty | None = field(
         default=None,
         metadata={
             "name": "PerformingCarrierParty",
@@ -14705,7 +14705,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    substitute_carrier_party: None | SubstituteCarrierParty = field(
+    substitute_carrier_party: SubstituteCarrierParty | None = field(
         default=None,
         metadata={
             "name": "SubstituteCarrierParty",
@@ -14713,7 +14713,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    logistics_operator_party: None | LogisticsOperatorParty = field(
+    logistics_operator_party: LogisticsOperatorParty | None = field(
         default=None,
         metadata={
             "name": "LogisticsOperatorParty",
@@ -14721,7 +14721,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_advisor_party: None | TransportAdvisorParty = field(
+    transport_advisor_party: TransportAdvisorParty | None = field(
         default=None,
         metadata={
             "name": "TransportAdvisorParty",
@@ -14730,7 +14730,7 @@ class ConsignmentType:
         },
     )
     hazardous_item_notification_party: (
-        None | HazardousItemNotificationParty
+        HazardousItemNotificationParty | None
     ) = field(
         default=None,
         metadata={
@@ -14739,7 +14739,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    insurance_party: None | InsuranceParty = field(
+    insurance_party: InsuranceParty | None = field(
         default=None,
         metadata={
             "name": "InsuranceParty",
@@ -14747,7 +14747,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    mortgage_holder_party: None | MortgageHolderParty = field(
+    mortgage_holder_party: MortgageHolderParty | None = field(
         default=None,
         metadata={
             "name": "MortgageHolderParty",
@@ -14755,7 +14755,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    bill_of_lading_holder_party: None | BillOfLadingHolderParty = field(
+    bill_of_lading_holder_party: BillOfLadingHolderParty | None = field(
         default=None,
         metadata={
             "name": "BillOfLadingHolderParty",
@@ -14763,7 +14763,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    original_departure_country: None | OriginalDepartureCountry = field(
+    original_departure_country: OriginalDepartureCountry | None = field(
         default=None,
         metadata={
             "name": "OriginalDepartureCountry",
@@ -14771,7 +14771,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    final_destination_country: None | FinalDestinationCountry = field(
+    final_destination_country: FinalDestinationCountry | None = field(
         default=None,
         metadata={
             "name": "FinalDestinationCountry",
@@ -14787,7 +14787,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_contract: None | TransportContract = field(
+    transport_contract: TransportContract | None = field(
         default=None,
         metadata={
             "name": "TransportContract",
@@ -14804,7 +14804,7 @@ class ConsignmentType:
         },
     )
     original_despatch_transportation_service: (
-        None | OriginalDespatchTransportationService
+        OriginalDespatchTransportationService | None
     ) = field(
         default=None,
         metadata={
@@ -14814,7 +14814,7 @@ class ConsignmentType:
         },
     )
     final_delivery_transportation_service: (
-        None | FinalDeliveryTransportationService
+        FinalDeliveryTransportationService | None
     ) = field(
         default=None,
         metadata={
@@ -14823,7 +14823,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery_terms: None | DeliveryTerms = field(
+    delivery_terms: DeliveryTerms | None = field(
         default=None,
         metadata={
             "name": "DeliveryTerms",
@@ -14831,7 +14831,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payment_terms: None | PaymentTerms = field(
+    payment_terms: PaymentTerms | None = field(
         default=None,
         metadata={
             "name": "PaymentTerms",
@@ -14839,7 +14839,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    collect_payment_terms: None | CollectPaymentTerms = field(
+    collect_payment_terms: CollectPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "CollectPaymentTerms",
@@ -14847,7 +14847,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    disbursement_payment_terms: None | DisbursementPaymentTerms = field(
+    disbursement_payment_terms: DisbursementPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "DisbursementPaymentTerms",
@@ -14855,7 +14855,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    prepaid_payment_terms: None | PrepaidPaymentTerms = field(
+    prepaid_payment_terms: PrepaidPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "PrepaidPaymentTerms",
@@ -14913,7 +14913,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    first_arrival_port_location: None | FirstArrivalPortLocation = field(
+    first_arrival_port_location: FirstArrivalPortLocation | None = field(
         default=None,
         metadata={
             "name": "FirstArrivalPortLocation",
@@ -14921,7 +14921,7 @@ class ConsignmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    last_exit_port_location: None | LastExitPortLocation = field(
+    last_exit_port_location: LastExitPortLocation | None = field(
         default=None,
         metadata={
             "name": "LastExitPortLocation",
@@ -14933,7 +14933,7 @@ class ConsignmentType:
 
 @dataclass(frozen=True, kw_only=True)
 class DeliveryType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -14941,7 +14941,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -14949,7 +14949,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_quantity: None | MinimumQuantity = field(
+    minimum_quantity: MinimumQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumQuantity",
@@ -14957,7 +14957,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_quantity: None | MaximumQuantity = field(
+    maximum_quantity: MaximumQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumQuantity",
@@ -14965,7 +14965,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    actual_delivery_date: None | ActualDeliveryDate = field(
+    actual_delivery_date: ActualDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "ActualDeliveryDate",
@@ -14973,7 +14973,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    actual_delivery_time: None | ActualDeliveryTime = field(
+    actual_delivery_time: ActualDeliveryTime | None = field(
         default=None,
         metadata={
             "name": "ActualDeliveryTime",
@@ -14981,7 +14981,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latest_delivery_date: None | LatestDeliveryDate = field(
+    latest_delivery_date: LatestDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "LatestDeliveryDate",
@@ -14989,7 +14989,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latest_delivery_time: None | LatestDeliveryTime = field(
+    latest_delivery_time: LatestDeliveryTime | None = field(
         default=None,
         metadata={
             "name": "LatestDeliveryTime",
@@ -14997,7 +14997,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    release_id: None | ReleaseId = field(
+    release_id: ReleaseId | None = field(
         default=None,
         metadata={
             "name": "ReleaseID",
@@ -15005,7 +15005,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tracking_id: None | TrackingId = field(
+    tracking_id: TrackingId | None = field(
         default=None,
         metadata={
             "name": "TrackingID",
@@ -15013,7 +15013,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    delivery_address: None | DeliveryAddress = field(
+    delivery_address: DeliveryAddress | None = field(
         default=None,
         metadata={
             "name": "DeliveryAddress",
@@ -15021,7 +15021,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery_location: None | DeliveryLocation = field(
+    delivery_location: DeliveryLocation | None = field(
         default=None,
         metadata={
             "name": "DeliveryLocation",
@@ -15029,7 +15029,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    alternative_delivery_location: None | AlternativeDeliveryLocation = field(
+    alternative_delivery_location: AlternativeDeliveryLocation | None = field(
         default=None,
         metadata={
             "name": "AlternativeDeliveryLocation",
@@ -15037,7 +15037,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    requested_delivery_period: None | RequestedDeliveryPeriod = field(
+    requested_delivery_period: RequestedDeliveryPeriod | None = field(
         default=None,
         metadata={
             "name": "RequestedDeliveryPeriod",
@@ -15045,7 +15045,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    promised_delivery_period: None | PromisedDeliveryPeriod = field(
+    promised_delivery_period: PromisedDeliveryPeriod | None = field(
         default=None,
         metadata={
             "name": "PromisedDeliveryPeriod",
@@ -15053,7 +15053,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    estimated_delivery_period: None | EstimatedDeliveryPeriod = field(
+    estimated_delivery_period: EstimatedDeliveryPeriod | None = field(
         default=None,
         metadata={
             "name": "EstimatedDeliveryPeriod",
@@ -15061,7 +15061,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    carrier_party: None | CarrierParty = field(
+    carrier_party: CarrierParty | None = field(
         default=None,
         metadata={
             "name": "CarrierParty",
@@ -15069,7 +15069,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery_party: None | DeliveryParty = field(
+    delivery_party: DeliveryParty | None = field(
         default=None,
         metadata={
             "name": "DeliveryParty",
@@ -15085,7 +15085,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    despatch: None | Despatch = field(
+    despatch: Despatch | None = field(
         default=None,
         metadata={
             "name": "Despatch",
@@ -15101,7 +15101,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    minimum_delivery_unit: None | MinimumDeliveryUnit = field(
+    minimum_delivery_unit: MinimumDeliveryUnit | None = field(
         default=None,
         metadata={
             "name": "MinimumDeliveryUnit",
@@ -15109,7 +15109,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    maximum_delivery_unit: None | MaximumDeliveryUnit = field(
+    maximum_delivery_unit: MaximumDeliveryUnit | None = field(
         default=None,
         metadata={
             "name": "MaximumDeliveryUnit",
@@ -15117,7 +15117,7 @@ class DeliveryType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    shipment: None | Shipment = field(
+    shipment: Shipment | None = field(
         default=None,
         metadata={
             "name": "Shipment",
@@ -15209,7 +15209,7 @@ class SalesItemType:
 
 @dataclass(frozen=True, kw_only=True)
 class TelecommunicationsServiceType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -15239,7 +15239,7 @@ class TelecommunicationsServiceType:
         }
     )
     telecommunications_service_category: (
-        None | TelecommunicationsServiceCategory
+        TelecommunicationsServiceCategory | None
     ) = field(
         default=None,
         metadata={
@@ -15249,7 +15249,7 @@ class TelecommunicationsServiceType:
         },
     )
     telecommunications_service_category_code: (
-        None | TelecommunicationsServiceCategoryCode
+        TelecommunicationsServiceCategoryCode | None
     ) = field(
         default=None,
         metadata={
@@ -15258,7 +15258,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    movie_title: None | MovieTitle = field(
+    movie_title: MovieTitle | None = field(
         default=None,
         metadata={
             "name": "MovieTitle",
@@ -15266,7 +15266,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    roaming_partner_name: None | RoamingPartnerName = field(
+    roaming_partner_name: RoamingPartnerName | None = field(
         default=None,
         metadata={
             "name": "RoamingPartnerName",
@@ -15274,7 +15274,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pay_per_view: None | PayPerView = field(
+    pay_per_view: PayPerView | None = field(
         default=None,
         metadata={
             "name": "PayPerView",
@@ -15282,7 +15282,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -15290,7 +15290,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    telecommunications_service_call: None | TelecommunicationsServiceCall = (
+    telecommunications_service_call: TelecommunicationsServiceCall | None = (
         field(
             default=None,
             metadata={
@@ -15301,7 +15301,7 @@ class TelecommunicationsServiceType:
         )
     )
     telecommunications_service_call_code: (
-        None | TelecommunicationsServiceCallCode
+        TelecommunicationsServiceCallCode | None
     ) = field(
         default=None,
         metadata={
@@ -15310,7 +15310,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    call_base_amount: None | CallBaseAmount = field(
+    call_base_amount: CallBaseAmount | None = field(
         default=None,
         metadata={
             "name": "CallBaseAmount",
@@ -15318,7 +15318,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    call_extension_amount: None | CallExtensionAmount = field(
+    call_extension_amount: CallExtensionAmount | None = field(
         default=None,
         metadata={
             "name": "CallExtensionAmount",
@@ -15326,7 +15326,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    price: None | Price = field(
+    price: Price | None = field(
         default=None,
         metadata={
             "name": "Price",
@@ -15334,7 +15334,7 @@ class TelecommunicationsServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    country: None | Country = field(
+    country: Country | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -15430,7 +15430,7 @@ class TransportExecutionTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    bonus_payment_terms: None | BonusPaymentTerms = field(
+    bonus_payment_terms: BonusPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "BonusPaymentTerms",
@@ -15438,7 +15438,7 @@ class TransportExecutionTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    commission_payment_terms: None | CommissionPaymentTerms = field(
+    commission_payment_terms: CommissionPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "CommissionPaymentTerms",
@@ -15446,7 +15446,7 @@ class TransportExecutionTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    penalty_payment_terms: None | PenaltyPaymentTerms = field(
+    penalty_payment_terms: PenaltyPaymentTerms | None = field(
         default=None,
         metadata={
             "name": "PenaltyPaymentTerms",
@@ -15470,7 +15470,7 @@ class TransportExecutionTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    service_charge_payment_terms: None | ServiceChargePaymentTerms = field(
+    service_charge_payment_terms: ServiceChargePaymentTerms | None = field(
         default=None,
         metadata={
             "name": "ServiceChargePaymentTerms",
@@ -15562,7 +15562,7 @@ class ActivityDataLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    buyer_customer_party: None | BuyerCustomerParty = field(
+    buyer_customer_party: BuyerCustomerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerCustomerParty",
@@ -15570,7 +15570,7 @@ class ActivityDataLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -15578,7 +15578,7 @@ class ActivityDataLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    activity_period: None | ActivityPeriod = field(
+    activity_period: ActivityPeriod | None = field(
         default=None,
         metadata={
             "name": "ActivityPeriod",
@@ -15593,7 +15593,7 @@ class ActivityDataLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    activity_final_location: None | ActivityFinalLocation = field(
+    activity_final_location: ActivityFinalLocation | None = field(
         default=None,
         metadata={
             "name": "ActivityFinalLocation",
@@ -15621,7 +15621,7 @@ class ConsumptionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    parent_document_line_reference_id: None | ParentDocumentLineReferenceId = (
+    parent_document_line_reference_id: ParentDocumentLineReferenceId | None = (
         field(
             default=None,
             metadata={
@@ -15645,7 +15645,7 @@ class ConsumptionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    period: None | Period = field(
+    period: Period | None = field(
         default=None,
         metadata={
             "name": "Period",
@@ -15684,7 +15684,7 @@ class ConsumptionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    price: None | Price = field(
+    price: Price | None = field(
         default=None,
         metadata={
             "name": "Price",
@@ -15692,7 +15692,7 @@ class ConsumptionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    unstructured_price: None | UnstructuredPrice = field(
+    unstructured_price: UnstructuredPrice | None = field(
         default=None,
         metadata={
             "name": "UnstructuredPrice",
@@ -15719,7 +15719,7 @@ class ForecastLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    frozen_document_indicator: None | FrozenDocumentIndicator = field(
+    frozen_document_indicator: FrozenDocumentIndicator | None = field(
         default=None,
         metadata={
             "name": "FrozenDocumentIndicator",
@@ -15734,7 +15734,7 @@ class ForecastLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    forecast_period: None | ForecastPeriod = field(
+    forecast_period: ForecastPeriod | None = field(
         default=None,
         metadata={
             "name": "ForecastPeriod",
@@ -15742,7 +15742,7 @@ class ForecastLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    sales_item: None | SalesItem = field(
+    sales_item: SalesItem | None = field(
         default=None,
         metadata={
             "name": "SalesItem",
@@ -15798,7 +15798,7 @@ class ForecastRevisionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    adjustment_reason_code: None | AdjustmentReasonCode = field(
+    adjustment_reason_code: AdjustmentReasonCode | None = field(
         default=None,
         metadata={
             "name": "AdjustmentReasonCode",
@@ -15806,7 +15806,7 @@ class ForecastRevisionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    forecast_period: None | ForecastPeriod = field(
+    forecast_period: ForecastPeriod | None = field(
         default=None,
         metadata={
             "name": "ForecastPeriod",
@@ -15814,7 +15814,7 @@ class ForecastRevisionLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    sales_item: None | SalesItem = field(
+    sales_item: SalesItem | None = field(
         default=None,
         metadata={
             "name": "SalesItem",
@@ -15826,7 +15826,7 @@ class ForecastRevisionLineType:
 
 @dataclass(frozen=True, kw_only=True)
 class GoodsItemType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -15834,7 +15834,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    sequence_number_id: None | SequenceNumberId = field(
+    sequence_number_id: SequenceNumberId | None = field(
         default=None,
         metadata={
             "name": "SequenceNumberID",
@@ -15850,7 +15850,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazardous_risk_indicator: None | HazardousRiskIndicator = field(
+    hazardous_risk_indicator: HazardousRiskIndicator | None = field(
         default=None,
         metadata={
             "name": "HazardousRiskIndicator",
@@ -15858,7 +15858,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    declared_customs_value_amount: None | DeclaredCustomsValueAmount = field(
+    declared_customs_value_amount: DeclaredCustomsValueAmount | None = field(
         default=None,
         metadata={
             "name": "DeclaredCustomsValueAmount",
@@ -15867,7 +15867,7 @@ class GoodsItemType:
         },
     )
     declared_for_carriage_value_amount: (
-        None | DeclaredForCarriageValueAmount
+        DeclaredForCarriageValueAmount | None
     ) = field(
         default=None,
         metadata={
@@ -15876,7 +15876,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    declared_statistics_value_amount: None | DeclaredStatisticsValueAmount = (
+    declared_statistics_value_amount: DeclaredStatisticsValueAmount | None = (
         field(
             default=None,
             metadata={
@@ -15886,7 +15886,7 @@ class GoodsItemType:
             },
         )
     )
-    free_on_board_value_amount: None | FreeOnBoardValueAmount = field(
+    free_on_board_value_amount: FreeOnBoardValueAmount | None = field(
         default=None,
         metadata={
             "name": "FreeOnBoardValueAmount",
@@ -15894,7 +15894,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    insurance_value_amount: None | InsuranceValueAmount = field(
+    insurance_value_amount: InsuranceValueAmount | None = field(
         default=None,
         metadata={
             "name": "InsuranceValueAmount",
@@ -15902,7 +15902,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    value_amount: None | ValueAmount = field(
+    value_amount: ValueAmount | None = field(
         default=None,
         metadata={
             "name": "ValueAmount",
@@ -15910,7 +15910,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_weight_measure: None | GrossWeightMeasure = field(
+    gross_weight_measure: GrossWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossWeightMeasure",
@@ -15918,7 +15918,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_weight_measure: None | NetWeightMeasure = field(
+    net_weight_measure: NetWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "NetWeightMeasure",
@@ -15926,7 +15926,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_net_weight_measure: None | NetNetWeightMeasure = field(
+    net_net_weight_measure: NetNetWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "NetNetWeightMeasure",
@@ -15934,7 +15934,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    chargeable_weight_measure: None | ChargeableWeightMeasure = field(
+    chargeable_weight_measure: ChargeableWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "ChargeableWeightMeasure",
@@ -15942,7 +15942,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_volume_measure: None | GrossVolumeMeasure = field(
+    gross_volume_measure: GrossVolumeMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossVolumeMeasure",
@@ -15950,7 +15950,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_volume_measure: None | NetVolumeMeasure = field(
+    net_volume_measure: NetVolumeMeasure | None = field(
         default=None,
         metadata={
             "name": "NetVolumeMeasure",
@@ -15958,7 +15958,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -15966,7 +15966,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    preference_criterion_code: None | PreferenceCriterionCode = field(
+    preference_criterion_code: PreferenceCriterionCode | None = field(
         default=None,
         metadata={
             "name": "PreferenceCriterionCode",
@@ -15974,7 +15974,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    required_customs_id: None | RequiredCustomsId = field(
+    required_customs_id: RequiredCustomsId | None = field(
         default=None,
         metadata={
             "name": "RequiredCustomsID",
@@ -15982,7 +15982,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customs_status_code: None | CustomsStatusCode = field(
+    customs_status_code: CustomsStatusCode | None = field(
         default=None,
         metadata={
             "name": "CustomsStatusCode",
@@ -15990,7 +15990,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customs_tariff_quantity: None | CustomsTariffQuantity = field(
+    customs_tariff_quantity: CustomsTariffQuantity | None = field(
         default=None,
         metadata={
             "name": "CustomsTariffQuantity",
@@ -15999,7 +15999,7 @@ class GoodsItemType:
         },
     )
     customs_import_classified_indicator: (
-        None | CustomsImportClassifiedIndicator
+        CustomsImportClassifiedIndicator | None
     ) = field(
         default=None,
         metadata={
@@ -16008,7 +16008,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    chargeable_quantity: None | ChargeableQuantity = field(
+    chargeable_quantity: ChargeableQuantity | None = field(
         default=None,
         metadata={
             "name": "ChargeableQuantity",
@@ -16016,7 +16016,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    returnable_quantity: None | ReturnableQuantity = field(
+    returnable_quantity: ReturnableQuantity | None = field(
         default=None,
         metadata={
             "name": "ReturnableQuantity",
@@ -16024,7 +16024,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    trace_id: None | TraceId = field(
+    trace_id: TraceId | None = field(
         default=None,
         metadata={
             "name": "TraceID",
@@ -16080,7 +16080,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    origin_address: None | OriginAddress = field(
+    origin_address: OriginAddress | None = field(
         default=None,
         metadata={
             "name": "OriginAddress",
@@ -16088,7 +16088,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery: None | Delivery = field(
+    delivery: Delivery | None = field(
         default=None,
         metadata={
             "name": "Delivery",
@@ -16096,7 +16096,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pickup: None | Pickup = field(
+    pickup: Pickup | None = field(
         default=None,
         metadata={
             "name": "Pickup",
@@ -16104,7 +16104,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    despatch: None | Despatch = field(
+    despatch: Despatch | None = field(
         default=None,
         metadata={
             "name": "Despatch",
@@ -16128,7 +16128,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    shipment_document_reference: None | ShipmentDocumentReference = field(
+    shipment_document_reference: ShipmentDocumentReference | None = field(
         default=None,
         metadata={
             "name": "ShipmentDocumentReference",
@@ -16136,7 +16136,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    minimum_temperature: None | MinimumTemperature = field(
+    minimum_temperature: MinimumTemperature | None = field(
         default=None,
         metadata={
             "name": "MinimumTemperature",
@@ -16144,7 +16144,7 @@ class GoodsItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    maximum_temperature: None | MaximumTemperature = field(
+    maximum_temperature: MaximumTemperature | None = field(
         default=None,
         metadata={
             "name": "MaximumTemperature",
@@ -16156,7 +16156,7 @@ class GoodsItemType:
 
 @dataclass(frozen=True, kw_only=True)
 class ItemInformationRequestLineType:
-    time_frequency_code: None | TimeFrequencyCode = field(
+    time_frequency_code: TimeFrequencyCode | None = field(
         default=None,
         metadata={
             "name": "TimeFrequencyCode",
@@ -16164,7 +16164,7 @@ class ItemInformationRequestLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    supply_chain_activity_type_code: None | SupplyChainActivityTypeCode = (
+    supply_chain_activity_type_code: SupplyChainActivityTypeCode | None = (
         field(
             default=None,
             metadata={
@@ -16174,7 +16174,7 @@ class ItemInformationRequestLineType:
             },
         )
     )
-    forecast_type_code: None | ForecastTypeCode = field(
+    forecast_type_code: ForecastTypeCode | None = field(
         default=None,
         metadata={
             "name": "ForecastTypeCode",
@@ -16182,7 +16182,7 @@ class ItemInformationRequestLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    performance_metric_type_code: None | PerformanceMetricTypeCode = field(
+    performance_metric_type_code: PerformanceMetricTypeCode | None = field(
         default=None,
         metadata={
             "name": "PerformanceMetricTypeCode",
@@ -16212,7 +16212,7 @@ class ItemInformationRequestLineType:
 
 @dataclass(frozen=True, kw_only=True)
 class PromotionalSpecificationType:
-    specification_id: None | SpecificationId = field(
+    specification_id: SpecificationId | None = field(
         default=None,
         metadata={
             "name": "SpecificationID",
@@ -16256,7 +16256,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -16265,7 +16265,7 @@ class ReminderLineType:
         },
     )
     balance_brought_forward_indicator: (
-        None | BalanceBroughtForwardIndicator
+        BalanceBroughtForwardIndicator | None
     ) = field(
         default=None,
         metadata={
@@ -16274,7 +16274,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    debit_line_amount: None | DebitLineAmount = field(
+    debit_line_amount: DebitLineAmount | None = field(
         default=None,
         metadata={
             "name": "DebitLineAmount",
@@ -16282,7 +16282,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    credit_line_amount: None | CreditLineAmount = field(
+    credit_line_amount: CreditLineAmount | None = field(
         default=None,
         metadata={
             "name": "CreditLineAmount",
@@ -16290,7 +16290,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost_code: None | AccountingCostCode = field(
+    accounting_cost_code: AccountingCostCode | None = field(
         default=None,
         metadata={
             "name": "AccountingCostCode",
@@ -16298,7 +16298,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost: None | AccountingCost = field(
+    accounting_cost: AccountingCost | None = field(
         default=None,
         metadata={
             "name": "AccountingCost",
@@ -16306,7 +16306,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    penalty_surcharge_percent: None | PenaltySurchargePercent = field(
+    penalty_surcharge_percent: PenaltySurchargePercent | None = field(
         default=None,
         metadata={
             "name": "PenaltySurchargePercent",
@@ -16314,7 +16314,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    amount: None | Amount = field(
+    amount: Amount | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -16322,7 +16322,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_purpose_code: None | PaymentPurposeCode = field(
+    payment_purpose_code: PaymentPurposeCode | None = field(
         default=None,
         metadata={
             "name": "PaymentPurposeCode",
@@ -16346,7 +16346,7 @@ class ReminderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    exchange_rate: None | ExchangeRate = field(
+    exchange_rate: ExchangeRate | None = field(
         default=None,
         metadata={
             "name": "ExchangeRate",
@@ -16373,7 +16373,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -16381,7 +16381,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    debit_line_amount: None | DebitLineAmount = field(
+    debit_line_amount: DebitLineAmount | None = field(
         default=None,
         metadata={
             "name": "DebitLineAmount",
@@ -16389,7 +16389,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    credit_line_amount: None | CreditLineAmount = field(
+    credit_line_amount: CreditLineAmount | None = field(
         default=None,
         metadata={
             "name": "CreditLineAmount",
@@ -16397,7 +16397,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    balance_amount: None | BalanceAmount = field(
+    balance_amount: BalanceAmount | None = field(
         default=None,
         metadata={
             "name": "BalanceAmount",
@@ -16405,7 +16405,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_purpose_code: None | PaymentPurposeCode = field(
+    payment_purpose_code: PaymentPurposeCode | None = field(
         default=None,
         metadata={
             "name": "PaymentPurposeCode",
@@ -16413,7 +16413,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    invoicing_party_reference: None | InvoicingPartyReference = field(
+    invoicing_party_reference: InvoicingPartyReference | None = field(
         default=None,
         metadata={
             "name": "InvoicingPartyReference",
@@ -16421,7 +16421,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_supplier_party: None | AccountingSupplierParty = field(
+    accounting_supplier_party: AccountingSupplierParty | None = field(
         default=None,
         metadata={
             "name": "AccountingSupplierParty",
@@ -16429,7 +16429,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    accounting_customer_party: None | AccountingCustomerParty = field(
+    accounting_customer_party: AccountingCustomerParty | None = field(
         default=None,
         metadata={
             "name": "AccountingCustomerParty",
@@ -16437,7 +16437,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    buyer_customer_party: None | BuyerCustomerParty = field(
+    buyer_customer_party: BuyerCustomerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerCustomerParty",
@@ -16445,7 +16445,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -16453,7 +16453,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    originator_customer_party: None | OriginatorCustomerParty = field(
+    originator_customer_party: OriginatorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "OriginatorCustomerParty",
@@ -16461,7 +16461,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payee_party: None | PayeeParty = field(
+    payee_party: PayeeParty | None = field(
         default=None,
         metadata={
             "name": "PayeeParty",
@@ -16493,7 +16493,7 @@ class RemittanceAdviceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    exchange_rate: None | ExchangeRate = field(
+    exchange_rate: ExchangeRate | None = field(
         default=None,
         metadata={
             "name": "ExchangeRate",
@@ -16520,7 +16520,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -16529,7 +16529,7 @@ class StatementLineType:
         },
     )
     balance_brought_forward_indicator: (
-        None | BalanceBroughtForwardIndicator
+        BalanceBroughtForwardIndicator | None
     ) = field(
         default=None,
         metadata={
@@ -16538,7 +16538,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    debit_line_amount: None | DebitLineAmount = field(
+    debit_line_amount: DebitLineAmount | None = field(
         default=None,
         metadata={
             "name": "DebitLineAmount",
@@ -16546,7 +16546,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    credit_line_amount: None | CreditLineAmount = field(
+    credit_line_amount: CreditLineAmount | None = field(
         default=None,
         metadata={
             "name": "CreditLineAmount",
@@ -16554,7 +16554,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    balance_amount: None | BalanceAmount = field(
+    balance_amount: BalanceAmount | None = field(
         default=None,
         metadata={
             "name": "BalanceAmount",
@@ -16562,7 +16562,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_purpose_code: None | PaymentPurposeCode = field(
+    payment_purpose_code: PaymentPurposeCode | None = field(
         default=None,
         metadata={
             "name": "PaymentPurposeCode",
@@ -16570,7 +16570,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_means: None | PaymentMeans = field(
+    payment_means: PaymentMeans | None = field(
         default=None,
         metadata={
             "name": "PaymentMeans",
@@ -16586,7 +16586,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    buyer_customer_party: None | BuyerCustomerParty = field(
+    buyer_customer_party: BuyerCustomerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerCustomerParty",
@@ -16594,7 +16594,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -16602,7 +16602,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    originator_customer_party: None | OriginatorCustomerParty = field(
+    originator_customer_party: OriginatorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "OriginatorCustomerParty",
@@ -16610,7 +16610,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    accounting_customer_party: None | AccountingCustomerParty = field(
+    accounting_customer_party: AccountingCustomerParty | None = field(
         default=None,
         metadata={
             "name": "AccountingCustomerParty",
@@ -16618,7 +16618,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    accounting_supplier_party: None | AccountingSupplierParty = field(
+    accounting_supplier_party: AccountingSupplierParty | None = field(
         default=None,
         metadata={
             "name": "AccountingSupplierParty",
@@ -16626,7 +16626,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    payee_party: None | PayeeParty = field(
+    payee_party: PayeeParty | None = field(
         default=None,
         metadata={
             "name": "PayeeParty",
@@ -16658,7 +16658,7 @@ class StatementLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    exchange_rate: None | ExchangeRate = field(
+    exchange_rate: ExchangeRate | None = field(
         default=None,
         metadata={
             "name": "ExchangeRate",
@@ -16708,7 +16708,7 @@ class TelecommunicationsSupplyLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_extension_amount: None | LineExtensionAmount = field(
+    line_extension_amount: LineExtensionAmount | None = field(
         default=None,
         metadata={
             "name": "LineExtensionAmount",
@@ -16837,7 +16837,7 @@ class TelecommunicationsSupplyLine(TelecommunicationsSupplyLineType):
 
 @dataclass(frozen=True, kw_only=True)
 class PackageType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -16845,7 +16845,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -16853,7 +16853,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    returnable_material_indicator: None | ReturnableMaterialIndicator = field(
+    returnable_material_indicator: ReturnableMaterialIndicator | None = field(
         default=None,
         metadata={
             "name": "ReturnableMaterialIndicator",
@@ -16861,7 +16861,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    package_level_code: None | PackageLevelCode = field(
+    package_level_code: PackageLevelCode | None = field(
         default=None,
         metadata={
             "name": "PackageLevelCode",
@@ -16869,7 +16869,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    packaging_type_code: None | PackagingTypeCode = field(
+    packaging_type_code: PackagingTypeCode | None = field(
         default=None,
         metadata={
             "name": "PackagingTypeCode",
@@ -16885,7 +16885,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    trace_id: None | TraceId = field(
+    trace_id: TraceId | None = field(
         default=None,
         metadata={
             "name": "TraceID",
@@ -16901,7 +16901,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    containing_transport_equipment: None | ContainingTransportEquipment = (
+    containing_transport_equipment: ContainingTransportEquipment | None = (
         field(
             default=None,
             metadata={
@@ -16935,7 +16935,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery: None | Delivery = field(
+    delivery: Delivery | None = field(
         default=None,
         metadata={
             "name": "Delivery",
@@ -16943,7 +16943,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pickup: None | Pickup = field(
+    pickup: Pickup | None = field(
         default=None,
         metadata={
             "name": "Pickup",
@@ -16951,7 +16951,7 @@ class PackageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    despatch: None | Despatch = field(
+    despatch: Despatch | None = field(
         default=None,
         metadata={
             "name": "Despatch",
@@ -16970,7 +16970,7 @@ class PromotionalEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    submission_date: None | SubmissionDate = field(
+    submission_date: SubmissionDate | None = field(
         default=None,
         metadata={
             "name": "SubmissionDate",
@@ -16978,7 +16978,7 @@ class PromotionalEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    first_shipment_availibility_date: None | FirstShipmentAvailibilityDate = (
+    first_shipment_availibility_date: FirstShipmentAvailibilityDate | None = (
         field(
             default=None,
             metadata={
@@ -16988,7 +16988,7 @@ class PromotionalEventType:
             },
         )
     )
-    latest_proposal_acceptance_date: None | LatestProposalAcceptanceDate = (
+    latest_proposal_acceptance_date: LatestProposalAcceptanceDate | None = (
         field(
             default=None,
             metadata={
@@ -17018,7 +17018,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    shipping_priority_level_code: None | ShippingPriorityLevelCode = field(
+    shipping_priority_level_code: ShippingPriorityLevelCode | None = field(
         default=None,
         metadata={
             "name": "ShippingPriorityLevelCode",
@@ -17026,7 +17026,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    handling_code: None | HandlingCode = field(
+    handling_code: HandlingCode | None = field(
         default=None,
         metadata={
             "name": "HandlingCode",
@@ -17050,7 +17050,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_weight_measure: None | GrossWeightMeasure = field(
+    gross_weight_measure: GrossWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossWeightMeasure",
@@ -17058,7 +17058,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_weight_measure: None | NetWeightMeasure = field(
+    net_weight_measure: NetWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "NetWeightMeasure",
@@ -17066,7 +17066,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_net_weight_measure: None | NetNetWeightMeasure = field(
+    net_net_weight_measure: NetNetWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "NetNetWeightMeasure",
@@ -17074,7 +17074,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_volume_measure: None | GrossVolumeMeasure = field(
+    gross_volume_measure: GrossVolumeMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossVolumeMeasure",
@@ -17082,7 +17082,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    net_volume_measure: None | NetVolumeMeasure = field(
+    net_volume_measure: NetVolumeMeasure | None = field(
         default=None,
         metadata={
             "name": "NetVolumeMeasure",
@@ -17090,7 +17090,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_goods_item_quantity: None | TotalGoodsItemQuantity = field(
+    total_goods_item_quantity: TotalGoodsItemQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalGoodsItemQuantity",
@@ -17099,7 +17099,7 @@ class ShipmentType:
         },
     )
     total_transport_handling_unit_quantity: (
-        None | TotalTransportHandlingUnitQuantity
+        TotalTransportHandlingUnitQuantity | None
     ) = field(
         default=None,
         metadata={
@@ -17108,7 +17108,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    insurance_value_amount: None | InsuranceValueAmount = field(
+    insurance_value_amount: InsuranceValueAmount | None = field(
         default=None,
         metadata={
             "name": "InsuranceValueAmount",
@@ -17116,7 +17116,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    declared_customs_value_amount: None | DeclaredCustomsValueAmount = field(
+    declared_customs_value_amount: DeclaredCustomsValueAmount | None = field(
         default=None,
         metadata={
             "name": "DeclaredCustomsValueAmount",
@@ -17125,7 +17125,7 @@ class ShipmentType:
         },
     )
     declared_for_carriage_value_amount: (
-        None | DeclaredForCarriageValueAmount
+        DeclaredForCarriageValueAmount | None
     ) = field(
         default=None,
         metadata={
@@ -17134,7 +17134,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    declared_statistics_value_amount: None | DeclaredStatisticsValueAmount = (
+    declared_statistics_value_amount: DeclaredStatisticsValueAmount | None = (
         field(
             default=None,
             metadata={
@@ -17144,7 +17144,7 @@ class ShipmentType:
             },
         )
     )
-    free_on_board_value_amount: None | FreeOnBoardValueAmount = field(
+    free_on_board_value_amount: FreeOnBoardValueAmount | None = field(
         default=None,
         metadata={
             "name": "FreeOnBoardValueAmount",
@@ -17168,7 +17168,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    split_consignment_indicator: None | SplitConsignmentIndicator = field(
+    split_consignment_indicator: SplitConsignmentIndicator | None = field(
         default=None,
         metadata={
             "name": "SplitConsignmentIndicator",
@@ -17176,7 +17176,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    consignment_quantity: None | ConsignmentQuantity = field(
+    consignment_quantity: ConsignmentQuantity | None = field(
         default=None,
         metadata={
             "name": "ConsignmentQuantity",
@@ -17208,7 +17208,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery: None | Delivery = field(
+    delivery: Delivery | None = field(
         default=None,
         metadata={
             "name": "Delivery",
@@ -17224,7 +17224,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    return_address: None | ReturnAddress = field(
+    return_address: ReturnAddress | None = field(
         default=None,
         metadata={
             "name": "ReturnAddress",
@@ -17232,7 +17232,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    origin_address: None | OriginAddress = field(
+    origin_address: OriginAddress | None = field(
         default=None,
         metadata={
             "name": "OriginAddress",
@@ -17240,7 +17240,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    first_arrival_port_location: None | FirstArrivalPortLocation = field(
+    first_arrival_port_location: FirstArrivalPortLocation | None = field(
         default=None,
         metadata={
             "name": "FirstArrivalPortLocation",
@@ -17248,7 +17248,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    last_exit_port_location: None | LastExitPortLocation = field(
+    last_exit_port_location: LastExitPortLocation | None = field(
         default=None,
         metadata={
             "name": "LastExitPortLocation",
@@ -17256,7 +17256,7 @@ class ShipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    export_country: None | ExportCountry = field(
+    export_country: ExportCountry | None = field(
         default=None,
         metadata={
             "name": "ExportCountry",
@@ -17277,7 +17277,7 @@ class ShipmentType:
 @dataclass(frozen=True, kw_only=True)
 class TelecommunicationsSupplyType:
     telecommunications_supply_type: (
-        None | UblCommonBasicComponents21TelecommunicationsSupplyType
+        UblCommonBasicComponents21TelecommunicationsSupplyType | None
     ) = field(
         default=None,
         metadata={
@@ -17287,7 +17287,7 @@ class TelecommunicationsSupplyType:
         },
     )
     telecommunications_supply_type_code: (
-        None | TelecommunicationsSupplyTypeCode
+        TelecommunicationsSupplyTypeCode | None
     ) = field(
         default=None,
         metadata={
@@ -17311,7 +17311,7 @@ class TelecommunicationsSupplyType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_amount: None | TotalAmount = field(
+    total_amount: TotalAmount | None = field(
         default=None,
         metadata={
             "name": "TotalAmount",
@@ -17414,7 +17414,7 @@ class CertificateOfOriginApplicationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    application_status_code: None | ApplicationStatusCode = field(
+    application_status_code: ApplicationStatusCode | None = field(
         default=None,
         metadata={
             "name": "ApplicationStatusCode",
@@ -17429,7 +17429,7 @@ class CertificateOfOriginApplicationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    previous_job_id: None | PreviousJobId = field(
+    previous_job_id: PreviousJobId | None = field(
         default=None,
         metadata={
             "name": "PreviousJobID",
@@ -17475,7 +17475,7 @@ class CertificateOfOriginApplicationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    exporter_party: None | ExporterParty = field(
+    exporter_party: ExporterParty | None = field(
         default=None,
         metadata={
             "name": "ExporterParty",
@@ -17483,7 +17483,7 @@ class CertificateOfOriginApplicationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    importer_party: None | ImporterParty = field(
+    importer_party: ImporterParty | None = field(
         default=None,
         metadata={
             "name": "ImporterParty",
@@ -17528,7 +17528,7 @@ class CertificateOfOriginApplicationType:
 
 @dataclass(frozen=True, kw_only=True)
 class ConsumptionType:
-    utility_statement_type_code: None | UtilityStatementTypeCode = field(
+    utility_statement_type_code: UtilityStatementTypeCode | None = field(
         default=None,
         metadata={
             "name": "UtilityStatementTypeCode",
@@ -17536,7 +17536,7 @@ class ConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    main_period: None | MainPeriod = field(
+    main_period: MainPeriod | None = field(
         default=None,
         metadata={
             "name": "MainPeriod",
@@ -17560,7 +17560,7 @@ class ConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    energy_water_supply: None | EnergyWaterSupply = field(
+    energy_water_supply: EnergyWaterSupply | None = field(
         default=None,
         metadata={
             "name": "EnergyWaterSupply",
@@ -17568,7 +17568,7 @@ class ConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    telecommunications_supply: None | TelecommunicationsSupply = field(
+    telecommunications_supply: TelecommunicationsSupply | None = field(
         default=None,
         metadata={
             "name": "TelecommunicationsSupply",
@@ -17587,7 +17587,7 @@ class ConsumptionType:
 
 @dataclass(frozen=True, kw_only=True)
 class ItemLocationQuantityType:
-    lead_time_measure: None | LeadTimeMeasure = field(
+    lead_time_measure: LeadTimeMeasure | None = field(
         default=None,
         metadata={
             "name": "LeadTimeMeasure",
@@ -17595,7 +17595,7 @@ class ItemLocationQuantityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_quantity: None | MinimumQuantity = field(
+    minimum_quantity: MinimumQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumQuantity",
@@ -17603,7 +17603,7 @@ class ItemLocationQuantityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_quantity: None | MaximumQuantity = field(
+    maximum_quantity: MaximumQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumQuantity",
@@ -17611,7 +17611,7 @@ class ItemLocationQuantityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazardous_risk_indicator: None | HazardousRiskIndicator = field(
+    hazardous_risk_indicator: HazardousRiskIndicator | None = field(
         default=None,
         metadata={
             "name": "HazardousRiskIndicator",
@@ -17637,7 +17637,7 @@ class ItemLocationQuantityType:
             },
         )
     )
-    price: None | Price = field(
+    price: Price | None = field(
         default=None,
         metadata={
             "name": "Price",
@@ -17661,7 +17661,7 @@ class ItemLocationQuantityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    package: None | Package = field(
+    package: Package | None = field(
         default=None,
         metadata={
             "name": "Package",
@@ -17677,7 +17677,7 @@ class ItemLocationQuantityType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    dependent_price_reference: None | DependentPriceReference = field(
+    dependent_price_reference: DependentPriceReference | None = field(
         default=None,
         metadata={
             "name": "DependentPriceReference",
@@ -17708,7 +17708,7 @@ class OrderedShipmentType:
 
 @dataclass(frozen=True, kw_only=True)
 class TransportEventType:
-    identification_id: None | IdentificationId = field(
+    identification_id: IdentificationId | None = field(
         default=None,
         metadata={
             "name": "IdentificationID",
@@ -17716,7 +17716,7 @@ class TransportEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    occurrence_date: None | OccurrenceDate = field(
+    occurrence_date: OccurrenceDate | None = field(
         default=None,
         metadata={
             "name": "OccurrenceDate",
@@ -17724,7 +17724,7 @@ class TransportEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    occurrence_time: None | OccurrenceTime = field(
+    occurrence_time: OccurrenceTime | None = field(
         default=None,
         metadata={
             "name": "OccurrenceTime",
@@ -17732,7 +17732,7 @@ class TransportEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transport_event_type_code: None | TransportEventTypeCode = field(
+    transport_event_type_code: TransportEventTypeCode | None = field(
         default=None,
         metadata={
             "name": "TransportEventTypeCode",
@@ -17748,7 +17748,7 @@ class TransportEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    completion_indicator: None | CompletionIndicator = field(
+    completion_indicator: CompletionIndicator | None = field(
         default=None,
         metadata={
             "name": "CompletionIndicator",
@@ -17756,7 +17756,7 @@ class TransportEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reported_shipment: None | ReportedShipment = field(
+    reported_shipment: ReportedShipment | None = field(
         default=None,
         metadata={
             "name": "ReportedShipment",
@@ -17780,7 +17780,7 @@ class TransportEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    location: None | Location = field(
+    location: Location | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -17788,7 +17788,7 @@ class TransportEventType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    signature: None | Signature = field(
+    signature: Signature | None = field(
         default=None,
         metadata={
             "name": "Signature",
@@ -18079,7 +18079,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    action_code: None | ActionCode = field(
+    action_code: ActionCode | None = field(
         default=None,
         metadata={
             "name": "ActionCode",
@@ -18087,7 +18087,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    life_cycle_status_code: None | LifeCycleStatusCode = field(
+    life_cycle_status_code: LifeCycleStatusCode | None = field(
         default=None,
         metadata={
             "name": "LifeCycleStatusCode",
@@ -18095,7 +18095,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contract_subdivision: None | ContractSubdivision = field(
+    contract_subdivision: ContractSubdivision | None = field(
         default=None,
         metadata={
             "name": "ContractSubdivision",
@@ -18111,7 +18111,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    orderable_indicator: None | OrderableIndicator = field(
+    orderable_indicator: OrderableIndicator | None = field(
         default=None,
         metadata={
             "name": "OrderableIndicator",
@@ -18119,7 +18119,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    orderable_unit: None | OrderableUnit = field(
+    orderable_unit: OrderableUnit | None = field(
         default=None,
         metadata={
             "name": "OrderableUnit",
@@ -18127,7 +18127,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    content_unit_quantity: None | ContentUnitQuantity = field(
+    content_unit_quantity: ContentUnitQuantity | None = field(
         default=None,
         metadata={
             "name": "ContentUnitQuantity",
@@ -18135,7 +18135,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    order_quantity_increment_numeric: None | OrderQuantityIncrementNumeric = (
+    order_quantity_increment_numeric: OrderQuantityIncrementNumeric | None = (
         field(
             default=None,
             metadata={
@@ -18145,7 +18145,7 @@ class CatalogueLineType:
             },
         )
     )
-    minimum_order_quantity: None | MinimumOrderQuantity = field(
+    minimum_order_quantity: MinimumOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumOrderQuantity",
@@ -18153,7 +18153,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_order_quantity: None | MaximumOrderQuantity = field(
+    maximum_order_quantity: MaximumOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumOrderQuantity",
@@ -18169,7 +18169,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pack_level_code: None | PackLevelCode = field(
+    pack_level_code: PackLevelCode | None = field(
         default=None,
         metadata={
             "name": "PackLevelCode",
@@ -18177,7 +18177,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    contractor_customer_party: None | ContractorCustomerParty = field(
+    contractor_customer_party: ContractorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "ContractorCustomerParty",
@@ -18185,7 +18185,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -18193,7 +18193,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warranty_party: None | WarrantyParty = field(
+    warranty_party: WarrantyParty | None = field(
         default=None,
         metadata={
             "name": "WarrantyParty",
@@ -18201,7 +18201,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warranty_validity_period: None | WarrantyValidityPeriod = field(
+    warranty_validity_period: WarrantyValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "WarrantyValidityPeriod",
@@ -18209,7 +18209,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    line_validity_period: None | LineValidityPeriod = field(
+    line_validity_period: LineValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "LineValidityPeriod",
@@ -18306,7 +18306,7 @@ class CatalogueLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    call_for_tenders_line_reference: None | CallForTendersLineReference = (
+    call_for_tenders_line_reference: CallForTendersLineReference | None = (
         field(
             default=None,
             metadata={
@@ -18317,7 +18317,7 @@ class CatalogueLineType:
         )
     )
     call_for_tenders_document_reference: (
-        None | CallForTendersDocumentReference
+        CallForTendersDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -18337,7 +18337,7 @@ class CataloguePricingUpdateLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    contractor_customer_party: None | ContractorCustomerParty = field(
+    contractor_customer_party: ContractorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "ContractorCustomerParty",
@@ -18345,7 +18345,7 @@ class CataloguePricingUpdateLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -18374,7 +18374,7 @@ class CatalogueRequestLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    contract_subdivision: None | ContractSubdivision = field(
+    contract_subdivision: ContractSubdivision | None = field(
         default=None,
         metadata={
             "name": "ContractSubdivision",
@@ -18390,7 +18390,7 @@ class CatalogueRequestLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_validity_period: None | LineValidityPeriod = field(
+    line_validity_period: LineValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "LineValidityPeriod",
@@ -18419,7 +18419,7 @@ class CatalogueRequestLineType:
 
 @dataclass(frozen=True, kw_only=True)
 class ItemManagementProfileType:
-    frozen_period_days_numeric: None | FrozenPeriodDaysNumeric = field(
+    frozen_period_days_numeric: FrozenPeriodDaysNumeric | None = field(
         default=None,
         metadata={
             "name": "FrozenPeriodDaysNumeric",
@@ -18427,7 +18427,7 @@ class ItemManagementProfileType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_inventory_quantity: None | MinimumInventoryQuantity = field(
+    minimum_inventory_quantity: MinimumInventoryQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumInventoryQuantity",
@@ -18435,7 +18435,7 @@ class ItemManagementProfileType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    multiple_order_quantity: None | MultipleOrderQuantity = field(
+    multiple_order_quantity: MultipleOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MultipleOrderQuantity",
@@ -18443,7 +18443,7 @@ class ItemManagementProfileType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    order_interval_days_numeric: None | OrderIntervalDaysNumeric = field(
+    order_interval_days_numeric: OrderIntervalDaysNumeric | None = field(
         default=None,
         metadata={
             "name": "OrderIntervalDaysNumeric",
@@ -18461,7 +18461,7 @@ class ItemManagementProfileType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    target_service_percent: None | TargetServicePercent = field(
+    target_service_percent: TargetServicePercent | None = field(
         default=None,
         metadata={
             "name": "TargetServicePercent",
@@ -18469,7 +18469,7 @@ class ItemManagementProfileType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    target_inventory_quantity: None | TargetInventoryQuantity = field(
+    target_inventory_quantity: TargetInventoryQuantity | None = field(
         default=None,
         metadata={
             "name": "TargetInventoryQuantity",
@@ -18491,7 +18491,7 @@ class ItemManagementProfileType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    item_location_quantity: None | ItemLocationQuantity = field(
+    item_location_quantity: ItemLocationQuantity | None = field(
         default=None,
         metadata={
             "name": "ItemLocationQuantity",
@@ -18503,7 +18503,7 @@ class ItemManagementProfileType:
 
 @dataclass(frozen=True, kw_only=True)
 class PricingReferenceType:
-    original_item_location_quantity: None | OriginalItemLocationQuantity = (
+    original_item_location_quantity: OriginalItemLocationQuantity | None = (
         field(
             default=None,
             metadata={
@@ -18525,7 +18525,7 @@ class PricingReferenceType:
 
 @dataclass(frozen=True, kw_only=True)
 class RequestForTenderLineType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -18533,7 +18533,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -18549,7 +18549,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -18557,7 +18557,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_quantity: None | MinimumQuantity = field(
+    minimum_quantity: MinimumQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumQuantity",
@@ -18565,7 +18565,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_quantity: None | MaximumQuantity = field(
+    maximum_quantity: MaximumQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumQuantity",
@@ -18573,7 +18573,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_included_indicator: None | TaxIncludedIndicator = field(
+    tax_included_indicator: TaxIncludedIndicator | None = field(
         default=None,
         metadata={
             "name": "TaxIncludedIndicator",
@@ -18581,7 +18581,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_amount: None | MinimumAmount = field(
+    minimum_amount: MinimumAmount | None = field(
         default=None,
         metadata={
             "name": "MinimumAmount",
@@ -18589,7 +18589,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_amount: None | MaximumAmount = field(
+    maximum_amount: MaximumAmount | None = field(
         default=None,
         metadata={
             "name": "MaximumAmount",
@@ -18597,7 +18597,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    estimated_amount: None | EstimatedAmount = field(
+    estimated_amount: EstimatedAmount | None = field(
         default=None,
         metadata={
             "name": "EstimatedAmount",
@@ -18631,7 +18631,7 @@ class RequestForTenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warranty_validity_period: None | WarrantyValidityPeriod = field(
+    warranty_validity_period: WarrantyValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "WarrantyValidityPeriod",
@@ -18658,7 +18658,7 @@ class RequestForTenderLineType:
 
 @dataclass(frozen=True, kw_only=True)
 class ShipmentStageType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -18666,7 +18666,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transport_mode_code: None | TransportModeCode = field(
+    transport_mode_code: TransportModeCode | None = field(
         default=None,
         metadata={
             "name": "TransportModeCode",
@@ -18674,7 +18674,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transport_means_type_code: None | TransportMeansTypeCode = field(
+    transport_means_type_code: TransportMeansTypeCode | None = field(
         default=None,
         metadata={
             "name": "TransportMeansTypeCode",
@@ -18682,7 +18682,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transit_direction_code: None | TransitDirectionCode = field(
+    transit_direction_code: TransitDirectionCode | None = field(
         default=None,
         metadata={
             "name": "TransitDirectionCode",
@@ -18690,7 +18690,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pre_carriage_indicator: None | PreCarriageIndicator = field(
+    pre_carriage_indicator: PreCarriageIndicator | None = field(
         default=None,
         metadata={
             "name": "PreCarriageIndicator",
@@ -18698,7 +18698,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    on_carriage_indicator: None | OnCarriageIndicator = field(
+    on_carriage_indicator: OnCarriageIndicator | None = field(
         default=None,
         metadata={
             "name": "OnCarriageIndicator",
@@ -18706,7 +18706,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    estimated_delivery_date: None | EstimatedDeliveryDate = field(
+    estimated_delivery_date: EstimatedDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "EstimatedDeliveryDate",
@@ -18714,7 +18714,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    estimated_delivery_time: None | EstimatedDeliveryTime = field(
+    estimated_delivery_time: EstimatedDeliveryTime | None = field(
         default=None,
         metadata={
             "name": "EstimatedDeliveryTime",
@@ -18722,7 +18722,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    required_delivery_date: None | RequiredDeliveryDate = field(
+    required_delivery_date: RequiredDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "RequiredDeliveryDate",
@@ -18730,7 +18730,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    required_delivery_time: None | RequiredDeliveryTime = field(
+    required_delivery_time: RequiredDeliveryTime | None = field(
         default=None,
         metadata={
             "name": "RequiredDeliveryTime",
@@ -18738,7 +18738,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    loading_sequence_id: None | LoadingSequenceId = field(
+    loading_sequence_id: LoadingSequenceId | None = field(
         default=None,
         metadata={
             "name": "LoadingSequenceID",
@@ -18746,7 +18746,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    successive_sequence_id: None | SuccessiveSequenceId = field(
+    successive_sequence_id: SuccessiveSequenceId | None = field(
         default=None,
         metadata={
             "name": "SuccessiveSequenceID",
@@ -18770,7 +18770,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    crew_quantity: None | CrewQuantity = field(
+    crew_quantity: CrewQuantity | None = field(
         default=None,
         metadata={
             "name": "CrewQuantity",
@@ -18778,7 +18778,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    passenger_quantity: None | PassengerQuantity = field(
+    passenger_quantity: PassengerQuantity | None = field(
         default=None,
         metadata={
             "name": "PassengerQuantity",
@@ -18786,7 +18786,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transit_period: None | TransitPeriod = field(
+    transit_period: TransitPeriod | None = field(
         default=None,
         metadata={
             "name": "TransitPeriod",
@@ -18802,7 +18802,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transport_means: None | TransportMeans = field(
+    transport_means: TransportMeans | None = field(
         default=None,
         metadata={
             "name": "TransportMeans",
@@ -18810,7 +18810,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    loading_port_location: None | LoadingPortLocation = field(
+    loading_port_location: LoadingPortLocation | None = field(
         default=None,
         metadata={
             "name": "LoadingPortLocation",
@@ -18818,7 +18818,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    unloading_port_location: None | UnloadingPortLocation = field(
+    unloading_port_location: UnloadingPortLocation | None = field(
         default=None,
         metadata={
             "name": "UnloadingPortLocation",
@@ -18826,7 +18826,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    transship_port_location: None | TransshipPortLocation = field(
+    transship_port_location: TransshipPortLocation | None = field(
         default=None,
         metadata={
             "name": "TransshipPortLocation",
@@ -18834,7 +18834,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    loading_transport_event: None | LoadingTransportEvent = field(
+    loading_transport_event: LoadingTransportEvent | None = field(
         default=None,
         metadata={
             "name": "LoadingTransportEvent",
@@ -18842,7 +18842,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    examination_transport_event: None | ExaminationTransportEvent = field(
+    examination_transport_event: ExaminationTransportEvent | None = field(
         default=None,
         metadata={
             "name": "ExaminationTransportEvent",
@@ -18850,7 +18850,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    availability_transport_event: None | AvailabilityTransportEvent = field(
+    availability_transport_event: AvailabilityTransportEvent | None = field(
         default=None,
         metadata={
             "name": "AvailabilityTransportEvent",
@@ -18858,7 +18858,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    exportation_transport_event: None | ExportationTransportEvent = field(
+    exportation_transport_event: ExportationTransportEvent | None = field(
         default=None,
         metadata={
             "name": "ExportationTransportEvent",
@@ -18866,7 +18866,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    discharge_transport_event: None | DischargeTransportEvent = field(
+    discharge_transport_event: DischargeTransportEvent | None = field(
         default=None,
         metadata={
             "name": "DischargeTransportEvent",
@@ -18874,7 +18874,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warehousing_transport_event: None | WarehousingTransportEvent = field(
+    warehousing_transport_event: WarehousingTransportEvent | None = field(
         default=None,
         metadata={
             "name": "WarehousingTransportEvent",
@@ -18882,7 +18882,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    takeover_transport_event: None | TakeoverTransportEvent = field(
+    takeover_transport_event: TakeoverTransportEvent | None = field(
         default=None,
         metadata={
             "name": "TakeoverTransportEvent",
@@ -18891,7 +18891,7 @@ class ShipmentStageType:
         },
     )
     optional_takeover_transport_event: (
-        None | OptionalTakeoverTransportEvent
+        OptionalTakeoverTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -18900,7 +18900,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    dropoff_transport_event: None | DropoffTransportEvent = field(
+    dropoff_transport_event: DropoffTransportEvent | None = field(
         default=None,
         metadata={
             "name": "DropoffTransportEvent",
@@ -18908,7 +18908,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    actual_pickup_transport_event: None | ActualPickupTransportEvent = field(
+    actual_pickup_transport_event: ActualPickupTransportEvent | None = field(
         default=None,
         metadata={
             "name": "ActualPickupTransportEvent",
@@ -18916,7 +18916,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery_transport_event: None | DeliveryTransportEvent = field(
+    delivery_transport_event: DeliveryTransportEvent | None = field(
         default=None,
         metadata={
             "name": "DeliveryTransportEvent",
@@ -18924,7 +18924,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    receipt_transport_event: None | ReceiptTransportEvent = field(
+    receipt_transport_event: ReceiptTransportEvent | None = field(
         default=None,
         metadata={
             "name": "ReceiptTransportEvent",
@@ -18932,7 +18932,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    storage_transport_event: None | StorageTransportEvent = field(
+    storage_transport_event: StorageTransportEvent | None = field(
         default=None,
         metadata={
             "name": "StorageTransportEvent",
@@ -18940,7 +18940,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    acceptance_transport_event: None | AcceptanceTransportEvent = field(
+    acceptance_transport_event: AcceptanceTransportEvent | None = field(
         default=None,
         metadata={
             "name": "AcceptanceTransportEvent",
@@ -18948,7 +18948,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    terminal_operator_party: None | TerminalOperatorParty = field(
+    terminal_operator_party: TerminalOperatorParty | None = field(
         default=None,
         metadata={
             "name": "TerminalOperatorParty",
@@ -18956,7 +18956,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    customs_agent_party: None | CustomsAgentParty = field(
+    customs_agent_party: CustomsAgentParty | None = field(
         default=None,
         metadata={
             "name": "CustomsAgentParty",
@@ -18964,7 +18964,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    estimated_transit_period: None | EstimatedTransitPeriod = field(
+    estimated_transit_period: EstimatedTransitPeriod | None = field(
         default=None,
         metadata={
             "name": "EstimatedTransitPeriod",
@@ -18980,7 +18980,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    freight_charge_location: None | FreightChargeLocation = field(
+    freight_charge_location: FreightChargeLocation | None = field(
         default=None,
         metadata={
             "name": "FreightChargeLocation",
@@ -18997,7 +18997,7 @@ class ShipmentStageType:
         },
     )
     requested_departure_transport_event: (
-        None | RequestedDepartureTransportEvent
+        RequestedDepartureTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -19007,7 +19007,7 @@ class ShipmentStageType:
         },
     )
     requested_arrival_transport_event: (
-        None | RequestedArrivalTransportEvent
+        RequestedArrivalTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -19027,7 +19027,7 @@ class ShipmentStageType:
         },
     )
     planned_departure_transport_event: (
-        None | PlannedDepartureTransportEvent
+        PlannedDepartureTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -19036,7 +19036,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    planned_arrival_transport_event: None | PlannedArrivalTransportEvent = (
+    planned_arrival_transport_event: PlannedArrivalTransportEvent | None = (
         field(
             default=None,
             metadata={
@@ -19056,7 +19056,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    actual_departure_transport_event: None | ActualDepartureTransportEvent = (
+    actual_departure_transport_event: ActualDepartureTransportEvent | None = (
         field(
             default=None,
             metadata={
@@ -19066,7 +19066,7 @@ class ShipmentStageType:
             },
         )
     )
-    actual_waypoint_transport_event: None | ActualWaypointTransportEvent = (
+    actual_waypoint_transport_event: ActualWaypointTransportEvent | None = (
         field(
             default=None,
             metadata={
@@ -19076,7 +19076,7 @@ class ShipmentStageType:
             },
         )
     )
-    actual_arrival_transport_event: None | ActualArrivalTransportEvent = field(
+    actual_arrival_transport_event: ActualArrivalTransportEvent | None = field(
         default=None,
         metadata={
             "name": "ActualArrivalTransportEvent",
@@ -19093,7 +19093,7 @@ class ShipmentStageType:
         },
     )
     estimated_departure_transport_event: (
-        None | EstimatedDepartureTransportEvent
+        EstimatedDepartureTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -19103,7 +19103,7 @@ class ShipmentStageType:
         },
     )
     estimated_arrival_transport_event: (
-        None | EstimatedArrivalTransportEvent
+        EstimatedArrivalTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -19128,7 +19128,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    reporting_person: None | ReportingPerson = field(
+    reporting_person: ReportingPerson | None = field(
         default=None,
         metadata={
             "name": "ReportingPerson",
@@ -19144,7 +19144,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    security_officer_person: None | SecurityOfficerPerson = field(
+    security_officer_person: SecurityOfficerPerson | None = field(
         default=None,
         metadata={
             "name": "SecurityOfficerPerson",
@@ -19152,7 +19152,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    master_person: None | MasterPerson = field(
+    master_person: MasterPerson | None = field(
         default=None,
         metadata={
             "name": "MasterPerson",
@@ -19160,7 +19160,7 @@ class ShipmentStageType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    ships_surgeon_person: None | ShipsSurgeonPerson = field(
+    ships_surgeon_person: ShipsSurgeonPerson | None = field(
         default=None,
         metadata={
             "name": "ShipsSurgeonPerson",
@@ -19180,7 +19180,7 @@ class SupplierConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    utility_supplier_party: None | UtilitySupplierParty = field(
+    utility_supplier_party: UtilitySupplierParty | None = field(
         default=None,
         metadata={
             "name": "UtilitySupplierParty",
@@ -19188,7 +19188,7 @@ class SupplierConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    utility_customer_party: None | UtilityCustomerParty = field(
+    utility_customer_party: UtilityCustomerParty | None = field(
         default=None,
         metadata={
             "name": "UtilityCustomerParty",
@@ -19203,7 +19203,7 @@ class SupplierConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    contract: None | Contract = field(
+    contract: Contract | None = field(
         default=None,
         metadata={
             "name": "Contract",
@@ -19224,7 +19224,7 @@ class SupplierConsumptionType:
 
 @dataclass(frozen=True, kw_only=True)
 class TenderLineType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -19240,7 +19240,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -19248,7 +19248,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_extension_amount: None | LineExtensionAmount = field(
+    line_extension_amount: LineExtensionAmount | None = field(
         default=None,
         metadata={
             "name": "LineExtensionAmount",
@@ -19256,7 +19256,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_tax_amount: None | TotalTaxAmount = field(
+    total_tax_amount: TotalTaxAmount | None = field(
         default=None,
         metadata={
             "name": "TotalTaxAmount",
@@ -19264,7 +19264,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    orderable_unit: None | OrderableUnit = field(
+    orderable_unit: OrderableUnit | None = field(
         default=None,
         metadata={
             "name": "OrderableUnit",
@@ -19272,7 +19272,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    content_unit_quantity: None | ContentUnitQuantity = field(
+    content_unit_quantity: ContentUnitQuantity | None = field(
         default=None,
         metadata={
             "name": "ContentUnitQuantity",
@@ -19280,7 +19280,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    order_quantity_increment_numeric: None | OrderQuantityIncrementNumeric = (
+    order_quantity_increment_numeric: OrderQuantityIncrementNumeric | None = (
         field(
             default=None,
             metadata={
@@ -19290,7 +19290,7 @@ class TenderLineType:
             },
         )
     )
-    minimum_order_quantity: None | MinimumOrderQuantity = field(
+    minimum_order_quantity: MinimumOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumOrderQuantity",
@@ -19298,7 +19298,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_order_quantity: None | MaximumOrderQuantity = field(
+    maximum_order_quantity: MaximumOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumOrderQuantity",
@@ -19314,7 +19314,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    pack_level_code: None | PackLevelCode = field(
+    pack_level_code: PackLevelCode | None = field(
         default=None,
         metadata={
             "name": "PackLevelCode",
@@ -19330,7 +19330,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    item: None | Item = field(
+    item: Item | None = field(
         default=None,
         metadata={
             "name": "Item",
@@ -19356,7 +19356,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warranty_party: None | WarrantyParty = field(
+    warranty_party: WarrantyParty | None = field(
         default=None,
         metadata={
             "name": "WarrantyParty",
@@ -19364,7 +19364,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warranty_validity_period: None | WarrantyValidityPeriod = field(
+    warranty_validity_period: WarrantyValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "WarrantyValidityPeriod",
@@ -19380,7 +19380,7 @@ class TenderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    call_for_tenders_line_reference: None | CallForTendersLineReference = (
+    call_for_tenders_line_reference: CallForTendersLineReference | None = (
         field(
             default=None,
             metadata={
@@ -19391,7 +19391,7 @@ class TenderLineType:
         )
     )
     call_for_tenders_document_reference: (
-        None | CallForTendersDocumentReference
+        CallForTendersDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -19404,7 +19404,7 @@ class TenderLineType:
 
 @dataclass(frozen=True, kw_only=True)
 class TransportEquipmentType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -19420,7 +19420,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transport_equipment_type_code: None | TransportEquipmentTypeCode = field(
+    transport_equipment_type_code: TransportEquipmentTypeCode | None = field(
         default=None,
         metadata={
             "name": "TransportEquipmentTypeCode",
@@ -19428,7 +19428,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    provider_type_code: None | ProviderTypeCode = field(
+    provider_type_code: ProviderTypeCode | None = field(
         default=None,
         metadata={
             "name": "ProviderTypeCode",
@@ -19436,7 +19436,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    owner_type_code: None | OwnerTypeCode = field(
+    owner_type_code: OwnerTypeCode | None = field(
         default=None,
         metadata={
             "name": "OwnerTypeCode",
@@ -19444,7 +19444,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    size_type_code: None | SizeTypeCode = field(
+    size_type_code: SizeTypeCode | None = field(
         default=None,
         metadata={
             "name": "SizeTypeCode",
@@ -19452,7 +19452,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    disposition_code: None | DispositionCode = field(
+    disposition_code: DispositionCode | None = field(
         default=None,
         metadata={
             "name": "DispositionCode",
@@ -19460,7 +19460,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    fullness_indication_code: None | FullnessIndicationCode = field(
+    fullness_indication_code: FullnessIndicationCode | None = field(
         default=None,
         metadata={
             "name": "FullnessIndicationCode",
@@ -19468,7 +19468,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    refrigeration_on_indicator: None | RefrigerationOnIndicator = field(
+    refrigeration_on_indicator: RefrigerationOnIndicator | None = field(
         default=None,
         metadata={
             "name": "RefrigerationOnIndicator",
@@ -19484,7 +19484,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    returnability_indicator: None | ReturnabilityIndicator = field(
+    returnability_indicator: ReturnabilityIndicator | None = field(
         default=None,
         metadata={
             "name": "ReturnabilityIndicator",
@@ -19492,7 +19492,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    legal_status_indicator: None | LegalStatusIndicator = field(
+    legal_status_indicator: LegalStatusIndicator | None = field(
         default=None,
         metadata={
             "name": "LegalStatusIndicator",
@@ -19500,7 +19500,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    air_flow_percent: None | AirFlowPercent = field(
+    air_flow_percent: AirFlowPercent | None = field(
         default=None,
         metadata={
             "name": "AirFlowPercent",
@@ -19508,7 +19508,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    humidity_percent: None | HumidityPercent = field(
+    humidity_percent: HumidityPercent | None = field(
         default=None,
         metadata={
             "name": "HumidityPercent",
@@ -19516,7 +19516,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    animal_food_approved_indicator: None | AnimalFoodApprovedIndicator = field(
+    animal_food_approved_indicator: AnimalFoodApprovedIndicator | None = field(
         default=None,
         metadata={
             "name": "AnimalFoodApprovedIndicator",
@@ -19524,7 +19524,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    human_food_approved_indicator: None | HumanFoodApprovedIndicator = field(
+    human_food_approved_indicator: HumanFoodApprovedIndicator | None = field(
         default=None,
         metadata={
             "name": "HumanFoodApprovedIndicator",
@@ -19533,7 +19533,7 @@ class TransportEquipmentType:
         },
     )
     dangerous_goods_approved_indicator: (
-        None | DangerousGoodsApprovedIndicator
+        DangerousGoodsApprovedIndicator | None
     ) = field(
         default=None,
         metadata={
@@ -19542,7 +19542,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    refrigerated_indicator: None | RefrigeratedIndicator = field(
+    refrigerated_indicator: RefrigeratedIndicator | None = field(
         default=None,
         metadata={
             "name": "RefrigeratedIndicator",
@@ -19550,7 +19550,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    characteristics: None | Characteristics = field(
+    characteristics: Characteristics | None = field(
         default=None,
         metadata={
             "name": "Characteristics",
@@ -19584,7 +19584,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_weight_measure: None | GrossWeightMeasure = field(
+    gross_weight_measure: GrossWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossWeightMeasure",
@@ -19592,7 +19592,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    gross_volume_measure: None | GrossVolumeMeasure = field(
+    gross_volume_measure: GrossVolumeMeasure | None = field(
         default=None,
         metadata={
             "name": "GrossVolumeMeasure",
@@ -19600,7 +19600,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tare_weight_measure: None | TareWeightMeasure = field(
+    tare_weight_measure: TareWeightMeasure | None = field(
         default=None,
         metadata={
             "name": "TareWeightMeasure",
@@ -19608,7 +19608,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tracking_device_code: None | TrackingDeviceCode = field(
+    tracking_device_code: TrackingDeviceCode | None = field(
         default=None,
         metadata={
             "name": "TrackingDeviceCode",
@@ -19616,7 +19616,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    power_indicator: None | PowerIndicator = field(
+    power_indicator: PowerIndicator | None = field(
         default=None,
         metadata={
             "name": "PowerIndicator",
@@ -19624,7 +19624,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    trace_id: None | TraceId = field(
+    trace_id: TraceId | None = field(
         default=None,
         metadata={
             "name": "TraceID",
@@ -19648,7 +19648,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    minimum_temperature: None | MinimumTemperature = field(
+    minimum_temperature: MinimumTemperature | None = field(
         default=None,
         metadata={
             "name": "MinimumTemperature",
@@ -19656,7 +19656,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    maximum_temperature: None | MaximumTemperature = field(
+    maximum_temperature: MaximumTemperature | None = field(
         default=None,
         metadata={
             "name": "MaximumTemperature",
@@ -19664,7 +19664,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    provider_party: None | ProviderParty = field(
+    provider_party: ProviderParty | None = field(
         default=None,
         metadata={
             "name": "ProviderParty",
@@ -19672,7 +19672,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    loading_proof_party: None | LoadingProofParty = field(
+    loading_proof_party: LoadingProofParty | None = field(
         default=None,
         metadata={
             "name": "LoadingProofParty",
@@ -19680,7 +19680,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    supplier_party: None | SupplierParty = field(
+    supplier_party: SupplierParty | None = field(
         default=None,
         metadata={
             "name": "SupplierParty",
@@ -19688,7 +19688,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    owner_party: None | OwnerParty = field(
+    owner_party: OwnerParty | None = field(
         default=None,
         metadata={
             "name": "OwnerParty",
@@ -19696,7 +19696,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    operating_party: None | OperatingParty = field(
+    operating_party: OperatingParty | None = field(
         default=None,
         metadata={
             "name": "OperatingParty",
@@ -19704,7 +19704,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    loading_location: None | LoadingLocation = field(
+    loading_location: LoadingLocation | None = field(
         default=None,
         metadata={
             "name": "LoadingLocation",
@@ -19712,7 +19712,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    unloading_location: None | UnloadingLocation = field(
+    unloading_location: UnloadingLocation | None = field(
         default=None,
         metadata={
             "name": "UnloadingLocation",
@@ -19720,7 +19720,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    storage_location: None | StorageLocation = field(
+    storage_location: StorageLocation | None = field(
         default=None,
         metadata={
             "name": "StorageLocation",
@@ -19784,7 +19784,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    applicable_transport_means: None | ApplicableTransportMeans = field(
+    applicable_transport_means: ApplicableTransportMeans | None = field(
         default=None,
         metadata={
             "name": "ApplicableTransportMeans",
@@ -19844,7 +19844,7 @@ class TransportEquipmentType:
             },
         )
     )
-    delivery: None | Delivery = field(
+    delivery: Delivery | None = field(
         default=None,
         metadata={
             "name": "Delivery",
@@ -19852,7 +19852,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pickup: None | Pickup = field(
+    pickup: Pickup | None = field(
         default=None,
         metadata={
             "name": "Pickup",
@@ -19860,7 +19860,7 @@ class TransportEquipmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    despatch: None | Despatch = field(
+    despatch: Despatch | None = field(
         default=None,
         metadata={
             "name": "Despatch",
@@ -19913,7 +19913,7 @@ class TransportScheduleType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    reference_date: None | ReferenceDate = field(
+    reference_date: ReferenceDate | None = field(
         default=None,
         metadata={
             "name": "ReferenceDate",
@@ -19921,7 +19921,7 @@ class TransportScheduleType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reference_time: None | ReferenceTime = field(
+    reference_time: ReferenceTime | None = field(
         default=None,
         metadata={
             "name": "ReferenceTime",
@@ -19929,7 +19929,7 @@ class TransportScheduleType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    reliability_percent: None | ReliabilityPercent = field(
+    reliability_percent: ReliabilityPercent | None = field(
         default=None,
         metadata={
             "name": "ReliabilityPercent",
@@ -19952,7 +19952,7 @@ class TransportScheduleType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    actual_arrival_transport_event: None | ActualArrivalTransportEvent = field(
+    actual_arrival_transport_event: ActualArrivalTransportEvent | None = field(
         default=None,
         metadata={
             "name": "ActualArrivalTransportEvent",
@@ -19960,7 +19960,7 @@ class TransportScheduleType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    actual_departure_transport_event: None | ActualDepartureTransportEvent = (
+    actual_departure_transport_event: ActualDepartureTransportEvent | None = (
         field(
             default=None,
             metadata={
@@ -19971,7 +19971,7 @@ class TransportScheduleType:
         )
     )
     estimated_departure_transport_event: (
-        None | EstimatedDepartureTransportEvent
+        EstimatedDepartureTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -19981,7 +19981,7 @@ class TransportScheduleType:
         },
     )
     estimated_arrival_transport_event: (
-        None | EstimatedArrivalTransportEvent
+        EstimatedArrivalTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -19991,7 +19991,7 @@ class TransportScheduleType:
         },
     )
     planned_departure_transport_event: (
-        None | PlannedDepartureTransportEvent
+        PlannedDepartureTransportEvent | None
     ) = field(
         default=None,
         metadata={
@@ -20000,7 +20000,7 @@ class TransportScheduleType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    planned_arrival_transport_event: None | PlannedArrivalTransportEvent = (
+    planned_arrival_transport_event: PlannedArrivalTransportEvent | None = (
         field(
             default=None,
             metadata={
@@ -20153,7 +20153,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -20169,7 +20169,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    credited_quantity: None | CreditedQuantity = field(
+    credited_quantity: CreditedQuantity | None = field(
         default=None,
         metadata={
             "name": "CreditedQuantity",
@@ -20177,7 +20177,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_extension_amount: None | LineExtensionAmount = field(
+    line_extension_amount: LineExtensionAmount | None = field(
         default=None,
         metadata={
             "name": "LineExtensionAmount",
@@ -20185,7 +20185,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tax_point_date: None | TaxPointDate = field(
+    tax_point_date: TaxPointDate | None = field(
         default=None,
         metadata={
             "name": "TaxPointDate",
@@ -20193,7 +20193,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost_code: None | AccountingCostCode = field(
+    accounting_cost_code: AccountingCostCode | None = field(
         default=None,
         metadata={
             "name": "AccountingCostCode",
@@ -20201,7 +20201,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost: None | AccountingCost = field(
+    accounting_cost: AccountingCost | None = field(
         default=None,
         metadata={
             "name": "AccountingCost",
@@ -20209,7 +20209,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_purpose_code: None | PaymentPurposeCode = field(
+    payment_purpose_code: PaymentPurposeCode | None = field(
         default=None,
         metadata={
             "name": "PaymentPurposeCode",
@@ -20217,7 +20217,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    free_of_charge_indicator: None | FreeOfChargeIndicator = field(
+    free_of_charge_indicator: FreeOfChargeIndicator | None = field(
         default=None,
         metadata={
             "name": "FreeOfChargeIndicator",
@@ -20281,7 +20281,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pricing_reference: None | PricingReference = field(
+    pricing_reference: PricingReference | None = field(
         default=None,
         metadata={
             "name": "PricingReference",
@@ -20289,7 +20289,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    originator_party: None | OriginatorParty = field(
+    originator_party: OriginatorParty | None = field(
         default=None,
         metadata={
             "name": "OriginatorParty",
@@ -20329,7 +20329,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    item: None | Item = field(
+    item: Item | None = field(
         default=None,
         metadata={
             "name": "Item",
@@ -20337,7 +20337,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    price: None | Price = field(
+    price: Price | None = field(
         default=None,
         metadata={
             "name": "Price",
@@ -20361,7 +20361,7 @@ class CreditNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    item_price_extension: None | ItemPriceExtension = field(
+    item_price_extension: ItemPriceExtension | None = field(
         default=None,
         metadata={
             "name": "ItemPriceExtension",
@@ -20380,7 +20380,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -20396,7 +20396,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    debited_quantity: None | DebitedQuantity = field(
+    debited_quantity: DebitedQuantity | None = field(
         default=None,
         metadata={
             "name": "DebitedQuantity",
@@ -20411,7 +20411,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    tax_point_date: None | TaxPointDate = field(
+    tax_point_date: TaxPointDate | None = field(
         default=None,
         metadata={
             "name": "TaxPointDate",
@@ -20419,7 +20419,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost_code: None | AccountingCostCode = field(
+    accounting_cost_code: AccountingCostCode | None = field(
         default=None,
         metadata={
             "name": "AccountingCostCode",
@@ -20427,7 +20427,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost: None | AccountingCost = field(
+    accounting_cost: AccountingCost | None = field(
         default=None,
         metadata={
             "name": "AccountingCost",
@@ -20435,7 +20435,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_purpose_code: None | PaymentPurposeCode = field(
+    payment_purpose_code: PaymentPurposeCode | None = field(
         default=None,
         metadata={
             "name": "PaymentPurposeCode",
@@ -20483,7 +20483,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pricing_reference: None | PricingReference = field(
+    pricing_reference: PricingReference | None = field(
         default=None,
         metadata={
             "name": "PricingReference",
@@ -20515,7 +20515,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    item: None | Item = field(
+    item: Item | None = field(
         default=None,
         metadata={
             "name": "Item",
@@ -20523,7 +20523,7 @@ class DebitNoteLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    price: None | Price = field(
+    price: Price | None = field(
         default=None,
         metadata={
             "name": "Price",
@@ -20550,7 +20550,7 @@ class GoodsItemContainerType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -20577,7 +20577,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -20593,7 +20593,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    invoiced_quantity: None | InvoicedQuantity = field(
+    invoiced_quantity: InvoicedQuantity | None = field(
         default=None,
         metadata={
             "name": "InvoicedQuantity",
@@ -20608,7 +20608,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    tax_point_date: None | TaxPointDate = field(
+    tax_point_date: TaxPointDate | None = field(
         default=None,
         metadata={
             "name": "TaxPointDate",
@@ -20616,7 +20616,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost_code: None | AccountingCostCode = field(
+    accounting_cost_code: AccountingCostCode | None = field(
         default=None,
         metadata={
             "name": "AccountingCostCode",
@@ -20624,7 +20624,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost: None | AccountingCost = field(
+    accounting_cost: AccountingCost | None = field(
         default=None,
         metadata={
             "name": "AccountingCost",
@@ -20632,7 +20632,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_purpose_code: None | PaymentPurposeCode = field(
+    payment_purpose_code: PaymentPurposeCode | None = field(
         default=None,
         metadata={
             "name": "PaymentPurposeCode",
@@ -20640,7 +20640,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    free_of_charge_indicator: None | FreeOfChargeIndicator = field(
+    free_of_charge_indicator: FreeOfChargeIndicator | None = field(
         default=None,
         metadata={
             "name": "FreeOfChargeIndicator",
@@ -20696,7 +20696,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pricing_reference: None | PricingReference = field(
+    pricing_reference: PricingReference | None = field(
         default=None,
         metadata={
             "name": "PricingReference",
@@ -20704,7 +20704,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    originator_party: None | OriginatorParty = field(
+    originator_party: OriginatorParty | None = field(
         default=None,
         metadata={
             "name": "OriginatorParty",
@@ -20759,7 +20759,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    price: None | Price = field(
+    price: Price | None = field(
         default=None,
         metadata={
             "name": "Price",
@@ -20767,7 +20767,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery_terms: None | DeliveryTerms = field(
+    delivery_terms: DeliveryTerms | None = field(
         default=None,
         metadata={
             "name": "DeliveryTerms",
@@ -20783,7 +20783,7 @@ class InvoiceLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    item_price_extension: None | ItemPriceExtension = field(
+    item_price_extension: ItemPriceExtension | None = field(
         default=None,
         metadata={
             "name": "ItemPriceExtension",
@@ -20802,7 +20802,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    sales_order_id: None | SalesOrderId = field(
+    sales_order_id: SalesOrderId | None = field(
         default=None,
         metadata={
             "name": "SalesOrderID",
@@ -20810,7 +20810,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -20826,7 +20826,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_status_code: None | LineStatusCode = field(
+    line_status_code: LineStatusCode | None = field(
         default=None,
         metadata={
             "name": "LineStatusCode",
@@ -20834,7 +20834,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -20842,7 +20842,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_extension_amount: None | LineExtensionAmount = field(
+    line_extension_amount: LineExtensionAmount | None = field(
         default=None,
         metadata={
             "name": "LineExtensionAmount",
@@ -20850,7 +20850,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_tax_amount: None | TotalTaxAmount = field(
+    total_tax_amount: TotalTaxAmount | None = field(
         default=None,
         metadata={
             "name": "TotalTaxAmount",
@@ -20858,7 +20858,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_quantity: None | MinimumQuantity = field(
+    minimum_quantity: MinimumQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumQuantity",
@@ -20866,7 +20866,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_quantity: None | MaximumQuantity = field(
+    maximum_quantity: MaximumQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumQuantity",
@@ -20874,7 +20874,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    minimum_backorder_quantity: None | MinimumBackorderQuantity = field(
+    minimum_backorder_quantity: MinimumBackorderQuantity | None = field(
         default=None,
         metadata={
             "name": "MinimumBackorderQuantity",
@@ -20882,7 +20882,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_backorder_quantity: None | MaximumBackorderQuantity = field(
+    maximum_backorder_quantity: MaximumBackorderQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumBackorderQuantity",
@@ -20890,7 +20890,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    inspection_method_code: None | InspectionMethodCode = field(
+    inspection_method_code: InspectionMethodCode | None = field(
         default=None,
         metadata={
             "name": "InspectionMethodCode",
@@ -20898,7 +20898,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    partial_delivery_indicator: None | PartialDeliveryIndicator = field(
+    partial_delivery_indicator: PartialDeliveryIndicator | None = field(
         default=None,
         metadata={
             "name": "PartialDeliveryIndicator",
@@ -20906,7 +20906,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    back_order_allowed_indicator: None | BackOrderAllowedIndicator = field(
+    back_order_allowed_indicator: BackOrderAllowedIndicator | None = field(
         default=None,
         metadata={
             "name": "BackOrderAllowedIndicator",
@@ -20914,7 +20914,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost_code: None | AccountingCostCode = field(
+    accounting_cost_code: AccountingCostCode | None = field(
         default=None,
         metadata={
             "name": "AccountingCostCode",
@@ -20922,7 +20922,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    accounting_cost: None | AccountingCost = field(
+    accounting_cost: AccountingCost | None = field(
         default=None,
         metadata={
             "name": "AccountingCost",
@@ -20946,7 +20946,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    delivery_terms: None | DeliveryTerms = field(
+    delivery_terms: DeliveryTerms | None = field(
         default=None,
         metadata={
             "name": "DeliveryTerms",
@@ -20954,7 +20954,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    originator_party: None | OriginatorParty = field(
+    originator_party: OriginatorParty | None = field(
         default=None,
         metadata={
             "name": "OriginatorParty",
@@ -20970,7 +20970,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    pricing_reference: None | PricingReference = field(
+    pricing_reference: PricingReference | None = field(
         default=None,
         metadata={
             "name": "PricingReference",
@@ -20986,7 +20986,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    price: None | Price = field(
+    price: Price | None = field(
         default=None,
         metadata={
             "name": "Price",
@@ -21009,7 +21009,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warranty_validity_period: None | WarrantyValidityPeriod = field(
+    warranty_validity_period: WarrantyValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "WarrantyValidityPeriod",
@@ -21017,7 +21017,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warranty_party: None | WarrantyParty = field(
+    warranty_party: WarrantyParty | None = field(
         default=None,
         metadata={
             "name": "WarrantyParty",
@@ -21033,7 +21033,7 @@ class LineItemType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    item_price_extension: None | ItemPriceExtension = field(
+    item_price_extension: ItemPriceExtension | None = field(
         default=None,
         metadata={
             "name": "ItemPriceExtension",
@@ -21053,7 +21053,7 @@ class LineItemType:
 
 @dataclass(frozen=True, kw_only=True)
 class ProcurementProjectType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -21078,7 +21078,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    procurement_type_code: None | ProcurementTypeCode = field(
+    procurement_type_code: ProcurementTypeCode | None = field(
         default=None,
         metadata={
             "name": "ProcurementTypeCode",
@@ -21086,7 +21086,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    procurement_sub_type_code: None | ProcurementSubTypeCode = field(
+    procurement_sub_type_code: ProcurementSubTypeCode | None = field(
         default=None,
         metadata={
             "name": "ProcurementSubTypeCode",
@@ -21094,7 +21094,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quality_control_code: None | QualityControlCode = field(
+    quality_control_code: QualityControlCode | None = field(
         default=None,
         metadata={
             "name": "QualityControlCode",
@@ -21102,7 +21102,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    required_fee_amount: None | RequiredFeeAmount = field(
+    required_fee_amount: RequiredFeeAmount | None = field(
         default=None,
         metadata={
             "name": "RequiredFeeAmount",
@@ -21118,7 +21118,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    requested_delivery_date: None | RequestedDeliveryDate = field(
+    requested_delivery_date: RequestedDeliveryDate | None = field(
         default=None,
         metadata={
             "name": "RequestedDeliveryDate",
@@ -21127,7 +21127,7 @@ class ProcurementProjectType:
         },
     )
     estimated_overall_contract_quantity: (
-        None | EstimatedOverallContractQuantity
+        EstimatedOverallContractQuantity | None
     ) = field(
         default=None,
         metadata={
@@ -21144,7 +21144,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    requested_tender_total: None | RequestedTenderTotal = field(
+    requested_tender_total: RequestedTenderTotal | None = field(
         default=None,
         metadata={
             "name": "RequestedTenderTotal",
@@ -21152,7 +21152,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    main_commodity_classification: None | MainCommodityClassification = field(
+    main_commodity_classification: MainCommodityClassification | None = field(
         default=None,
         metadata={
             "name": "MainCommodityClassification",
@@ -21178,7 +21178,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    planned_period: None | PlannedPeriod = field(
+    planned_period: PlannedPeriod | None = field(
         default=None,
         metadata={
             "name": "PlannedPeriod",
@@ -21186,7 +21186,7 @@ class ProcurementProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contract_extension: None | ContractExtension = field(
+    contract_extension: ContractExtension | None = field(
         default=None,
         metadata={
             "name": "ContractExtension",
@@ -21206,7 +21206,7 @@ class ProcurementProjectType:
 
 @dataclass(frozen=True, kw_only=True)
 class SubscriberConsumptionType:
-    consumption_id: None | ConsumptionId = field(
+    consumption_id: ConsumptionId | None = field(
         default=None,
         metadata={
             "name": "ConsumptionID",
@@ -21214,7 +21214,7 @@ class SubscriberConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    specification_type_code: None | SpecificationTypeCode = field(
+    specification_type_code: SpecificationTypeCode | None = field(
         default=None,
         metadata={
             "name": "SpecificationTypeCode",
@@ -21230,7 +21230,7 @@ class SubscriberConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_metered_quantity: None | TotalMeteredQuantity = field(
+    total_metered_quantity: TotalMeteredQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalMeteredQuantity",
@@ -21238,7 +21238,7 @@ class SubscriberConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    subscriber_party: None | SubscriberParty = field(
+    subscriber_party: SubscriberParty | None = field(
         default=None,
         metadata={
             "name": "SubscriberParty",
@@ -21261,7 +21261,7 @@ class SubscriberConsumptionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    consumption: None | Consumption = field(
+    consumption: Consumption | None = field(
         default=None,
         metadata={
             "name": "Consumption",
@@ -21281,7 +21281,7 @@ class SubscriberConsumptionType:
 
 @dataclass(frozen=True, kw_only=True)
 class TransportHandlingUnitType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -21289,7 +21289,7 @@ class TransportHandlingUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    transport_handling_unit_type_code: None | TransportHandlingUnitTypeCode = (
+    transport_handling_unit_type_code: TransportHandlingUnitTypeCode | None = (
         field(
             default=None,
             metadata={
@@ -21299,7 +21299,7 @@ class TransportHandlingUnitType:
             },
         )
     )
-    handling_code: None | HandlingCode = field(
+    handling_code: HandlingCode | None = field(
         default=None,
         metadata={
             "name": "HandlingCode",
@@ -21315,7 +21315,7 @@ class TransportHandlingUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    hazardous_risk_indicator: None | HazardousRiskIndicator = field(
+    hazardous_risk_indicator: HazardousRiskIndicator | None = field(
         default=None,
         metadata={
             "name": "HazardousRiskIndicator",
@@ -21323,7 +21323,7 @@ class TransportHandlingUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_goods_item_quantity: None | TotalGoodsItemQuantity = field(
+    total_goods_item_quantity: TotalGoodsItemQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalGoodsItemQuantity",
@@ -21331,7 +21331,7 @@ class TransportHandlingUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_package_quantity: None | TotalPackageQuantity = field(
+    total_package_quantity: TotalPackageQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalPackageQuantity",
@@ -21355,7 +21355,7 @@ class TransportHandlingUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    trace_id: None | TraceId = field(
+    trace_id: TraceId | None = field(
         default=None,
         metadata={
             "name": "TraceID",
@@ -21421,7 +21421,7 @@ class TransportHandlingUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    minimum_temperature: None | MinimumTemperature = field(
+    minimum_temperature: MinimumTemperature | None = field(
         default=None,
         metadata={
             "name": "MinimumTemperature",
@@ -21429,7 +21429,7 @@ class TransportHandlingUnitType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    maximum_temperature: None | MaximumTemperature = field(
+    maximum_temperature: MaximumTemperature | None = field(
         default=None,
         metadata={
             "name": "MaximumTemperature",
@@ -21446,7 +21446,7 @@ class TransportHandlingUnitType:
         },
     )
     floor_space_measurement_dimension: (
-        None | FloorSpaceMeasurementDimension
+        FloorSpaceMeasurementDimension | None
     ) = field(
         default=None,
         metadata={
@@ -21456,7 +21456,7 @@ class TransportHandlingUnitType:
         },
     )
     pallet_space_measurement_dimension: (
-        None | PalletSpaceMeasurementDimension
+        PalletSpaceMeasurementDimension | None
     ) = field(
         default=None,
         metadata={
@@ -21516,7 +21516,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    tariff_class_code: None | TariffClassCode = field(
+    tariff_class_code: TariffClassCode | None = field(
         default=None,
         metadata={
             "name": "TariffClassCode",
@@ -21524,7 +21524,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    priority: None | Priority = field(
+    priority: Priority | None = field(
         default=None,
         metadata={
             "name": "Priority",
@@ -21532,7 +21532,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    freight_rate_class_code: None | FreightRateClassCode = field(
+    freight_rate_class_code: FreightRateClassCode | None = field(
         default=None,
         metadata={
             "name": "FreightRateClassCode",
@@ -21551,7 +21551,7 @@ class TransportationServiceType:
         },
     )
     transportation_service_details_uri: (
-        None | TransportationServiceDetailsUri
+        TransportationServiceDetailsUri | None
     ) = field(
         default=None,
         metadata={
@@ -21560,7 +21560,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    nomination_date: None | NominationDate = field(
+    nomination_date: NominationDate | None = field(
         default=None,
         metadata={
             "name": "NominationDate",
@@ -21568,7 +21568,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    nomination_time: None | NominationTime = field(
+    nomination_time: NominationTime | None = field(
         default=None,
         metadata={
             "name": "NominationTime",
@@ -21576,7 +21576,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -21584,7 +21584,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    sequence_numeric: None | SequenceNumeric = field(
+    sequence_numeric: SequenceNumeric | None = field(
         default=None,
         metadata={
             "name": "SequenceNumeric",
@@ -21648,7 +21648,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    total_capacity_dimension: None | TotalCapacityDimension = field(
+    total_capacity_dimension: TotalCapacityDimension | None = field(
         default=None,
         metadata={
             "name": "TotalCapacityDimension",
@@ -21673,7 +21673,7 @@ class TransportationServiceType:
         },
     )
     responsible_transport_service_provider_party: (
-        None | ResponsibleTransportServiceProviderParty
+        ResponsibleTransportServiceProviderParty | None
     ) = field(
         default=None,
         metadata={
@@ -21690,7 +21690,7 @@ class TransportationServiceType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    estimated_duration_period: None | EstimatedDurationPeriod = field(
+    estimated_duration_period: EstimatedDurationPeriod | None = field(
         default=None,
         metadata={
             "name": "EstimatedDurationPeriod",
@@ -21842,7 +21842,7 @@ class TransportationService(TransportationServiceType):
 
 @dataclass(frozen=True, kw_only=True)
 class OrderLineType:
-    substitution_status_code: None | SubstitutionStatusCode = field(
+    substitution_status_code: SubstitutionStatusCode | None = field(
         default=None,
         metadata={
             "name": "SubstitutionStatusCode",
@@ -21895,7 +21895,7 @@ class OrderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    catalogue_line_reference: None | CatalogueLineReference = field(
+    catalogue_line_reference: CatalogueLineReference | None = field(
         default=None,
         metadata={
             "name": "CatalogueLineReference",
@@ -21903,7 +21903,7 @@ class OrderLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    quotation_line_reference: None | QuotationLineReference = field(
+    quotation_line_reference: QuotationLineReference | None = field(
         default=None,
         metadata={
             "name": "QuotationLineReference",
@@ -21938,7 +21938,7 @@ class ProcurementProjectLotType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    tendering_terms: None | TenderingTerms = field(
+    tendering_terms: TenderingTerms | None = field(
         default=None,
         metadata={
             "name": "TenderingTerms",
@@ -21946,7 +21946,7 @@ class ProcurementProjectLotType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    procurement_project: None | ProcurementProject = field(
+    procurement_project: ProcurementProject | None = field(
         default=None,
         metadata={
             "name": "ProcurementProject",
@@ -21958,7 +21958,7 @@ class ProcurementProjectLotType:
 
 @dataclass(frozen=True, kw_only=True)
 class QuotationLineType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -21974,7 +21974,7 @@ class QuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    quantity: None | Quantity = field(
+    quantity: Quantity | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -21982,7 +21982,7 @@ class QuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_extension_amount: None | LineExtensionAmount = field(
+    line_extension_amount: LineExtensionAmount | None = field(
         default=None,
         metadata={
             "name": "LineExtensionAmount",
@@ -21990,7 +21990,7 @@ class QuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    total_tax_amount: None | TotalTaxAmount = field(
+    total_tax_amount: TotalTaxAmount | None = field(
         default=None,
         metadata={
             "name": "TotalTaxAmount",
@@ -21998,7 +21998,7 @@ class QuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    request_for_quotation_line_id: None | RequestForQuotationLineId = field(
+    request_for_quotation_line_id: RequestForQuotationLineId | None = field(
         default=None,
         metadata={
             "name": "RequestForQuotationLineID",
@@ -22039,7 +22039,7 @@ class QuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    request_line_reference: None | RequestLineReference = field(
+    request_line_reference: RequestLineReference | None = field(
         default=None,
         metadata={
             "name": "RequestLineReference",
@@ -22051,7 +22051,7 @@ class QuotationLineType:
 
 @dataclass(frozen=True, kw_only=True)
 class RequestForQuotationLineType:
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -22059,7 +22059,7 @@ class RequestForQuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -22075,7 +22075,7 @@ class RequestForQuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    optional_line_item_indicator: None | OptionalLineItemIndicator = field(
+    optional_line_item_indicator: OptionalLineItemIndicator | None = field(
         default=None,
         metadata={
             "name": "OptionalLineItemIndicator",
@@ -22083,7 +22083,7 @@ class RequestForQuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    privacy_code: None | PrivacyCode = field(
+    privacy_code: PrivacyCode | None = field(
         default=None,
         metadata={
             "name": "PrivacyCode",
@@ -22091,7 +22091,7 @@ class RequestForQuotationLineType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    security_classification_code: None | SecurityClassificationCode = field(
+    security_classification_code: SecurityClassificationCode | None = field(
         default=None,
         metadata={
             "name": "SecurityClassificationCode",
@@ -22126,7 +22126,7 @@ class TransportationSegmentType:
         }
     )
     transport_execution_plan_reference_id: (
-        None | TransportExecutionPlanReferenceId
+        TransportExecutionPlanReferenceId | None
     ) = field(
         default=None,
         metadata={
@@ -22149,7 +22149,7 @@ class TransportationSegmentType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    referenced_consignment: None | ReferencedConsignment = field(
+    referenced_consignment: ReferencedConsignment | None = field(
         default=None,
         metadata={
             "name": "ReferencedConsignment",
@@ -22235,7 +22235,7 @@ class QualificationResolutionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    resolution_time: None | ResolutionTime = field(
+    resolution_time: ResolutionTime | None = field(
         default=None,
         metadata={
             "name": "ResolutionTime",
@@ -22243,7 +22243,7 @@ class QualificationResolutionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    procurement_project_lot: None | ProcurementProjectLot = field(
+    procurement_project_lot: ProcurementProjectLot | None = field(
         default=None,
         metadata={
             "name": "ProcurementProjectLot",
@@ -22262,7 +22262,7 @@ class TenderPreparationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    tender_envelope_type_code: None | TenderEnvelopeTypeCode = field(
+    tender_envelope_type_code: TenderEnvelopeTypeCode | None = field(
         default=None,
         metadata={
             "name": "TenderEnvelopeTypeCode",
@@ -22278,7 +22278,7 @@ class TenderPreparationType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    open_tender_id: None | OpenTenderId = field(
+    open_tender_id: OpenTenderId | None = field(
         default=None,
         metadata={
             "name": "OpenTenderID",
@@ -22306,7 +22306,7 @@ class TenderPreparationType:
 
 @dataclass(frozen=True, kw_only=True)
 class TenderedProjectType:
-    variant_id: None | VariantId = field(
+    variant_id: VariantId | None = field(
         default=None,
         metadata={
             "name": "VariantID",
@@ -22314,7 +22314,7 @@ class TenderedProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    fee_amount: None | FeeAmount = field(
+    fee_amount: FeeAmount | None = field(
         default=None,
         metadata={
             "name": "FeeAmount",
@@ -22330,7 +22330,7 @@ class TenderedProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tender_envelope_id: None | TenderEnvelopeId = field(
+    tender_envelope_id: TenderEnvelopeId | None = field(
         default=None,
         metadata={
             "name": "TenderEnvelopeID",
@@ -22338,7 +22338,7 @@ class TenderedProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    tender_envelope_type_code: None | TenderEnvelopeTypeCode = field(
+    tender_envelope_type_code: TenderEnvelopeTypeCode | None = field(
         default=None,
         metadata={
             "name": "TenderEnvelopeTypeCode",
@@ -22346,7 +22346,7 @@ class TenderedProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    procurement_project_lot: None | ProcurementProjectLot = field(
+    procurement_project_lot: ProcurementProjectLot | None = field(
         default=None,
         metadata={
             "name": "ProcurementProjectLot",
@@ -22370,7 +22370,7 @@ class TenderedProjectType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    legal_monetary_total: None | LegalMonetaryTotal = field(
+    legal_monetary_total: LegalMonetaryTotal | None = field(
         default=None,
         metadata={
             "name": "LegalMonetaryTotal",
@@ -22457,7 +22457,7 @@ class TendererPartyQualification(TendererPartyQualificationType):
 
 @dataclass(frozen=True, kw_only=True)
 class TenderResultType:
-    tender_result_code: None | TenderResultCode = field(
+    tender_result_code: TenderResultCode | None = field(
         default=None,
         metadata={
             "name": "TenderResultCode",
@@ -22473,7 +22473,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    advertisement_amount: None | AdvertisementAmount = field(
+    advertisement_amount: AdvertisementAmount | None = field(
         default=None,
         metadata={
             "name": "AdvertisementAmount",
@@ -22488,7 +22488,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    award_time: None | AwardTime = field(
+    award_time: AwardTime | None = field(
         default=None,
         metadata={
             "name": "AwardTime",
@@ -22496,7 +22496,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    received_tender_quantity: None | ReceivedTenderQuantity = field(
+    received_tender_quantity: ReceivedTenderQuantity | None = field(
         default=None,
         metadata={
             "name": "ReceivedTenderQuantity",
@@ -22504,7 +22504,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    lower_tender_amount: None | LowerTenderAmount = field(
+    lower_tender_amount: LowerTenderAmount | None = field(
         default=None,
         metadata={
             "name": "LowerTenderAmount",
@@ -22512,7 +22512,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    higher_tender_amount: None | HigherTenderAmount = field(
+    higher_tender_amount: HigherTenderAmount | None = field(
         default=None,
         metadata={
             "name": "HigherTenderAmount",
@@ -22520,7 +22520,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    start_date: None | StartDate = field(
+    start_date: StartDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -22529,7 +22529,7 @@ class TenderResultType:
         },
     )
     received_electronic_tender_quantity: (
-        None | ReceivedElectronicTenderQuantity
+        ReceivedElectronicTenderQuantity | None
     ) = field(
         default=None,
         metadata={
@@ -22538,7 +22538,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    received_foreign_tender_quantity: None | ReceivedForeignTenderQuantity = (
+    received_foreign_tender_quantity: ReceivedForeignTenderQuantity | None = (
         field(
             default=None,
             metadata={
@@ -22548,7 +22548,7 @@ class TenderResultType:
             },
         )
     )
-    contract: None | Contract = field(
+    contract: Contract | None = field(
         default=None,
         metadata={
             "name": "Contract",
@@ -22556,7 +22556,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    awarded_tendered_project: None | AwardedTenderedProject = field(
+    awarded_tendered_project: AwardedTenderedProject | None = field(
         default=None,
         metadata={
             "name": "AwardedTenderedProject",
@@ -22564,7 +22564,7 @@ class TenderResultType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contract_formalization_period: None | ContractFormalizationPeriod = field(
+    contract_formalization_period: ContractFormalizationPeriod | None = field(
         default=None,
         metadata={
             "name": "ContractFormalizationPeriod",
@@ -22592,7 +22592,7 @@ class TenderResultType:
 
 @dataclass(frozen=True, kw_only=True)
 class TenderingTermsType:
-    awarding_method_type_code: None | AwardingMethodTypeCode = field(
+    awarding_method_type_code: AwardingMethodTypeCode | None = field(
         default=None,
         metadata={
             "name": "AwardingMethodTypeCode",
@@ -22600,7 +22600,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    price_evaluation_code: None | PriceEvaluationCode = field(
+    price_evaluation_code: PriceEvaluationCode | None = field(
         default=None,
         metadata={
             "name": "PriceEvaluationCode",
@@ -22608,7 +22608,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_variant_quantity: None | MaximumVariantQuantity = field(
+    maximum_variant_quantity: MaximumVariantQuantity | None = field(
         default=None,
         metadata={
             "name": "MaximumVariantQuantity",
@@ -22616,7 +22616,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    variant_constraint_indicator: None | VariantConstraintIndicator = field(
+    variant_constraint_indicator: VariantConstraintIndicator | None = field(
         default=None,
         metadata={
             "name": "VariantConstraintIndicator",
@@ -22644,7 +22644,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    funding_program_code: None | FundingProgramCode = field(
+    funding_program_code: FundingProgramCode | None = field(
         default=None,
         metadata={
             "name": "FundingProgramCode",
@@ -22660,7 +22660,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    maximum_advertisement_amount: None | MaximumAdvertisementAmount = field(
+    maximum_advertisement_amount: MaximumAdvertisementAmount | None = field(
         default=None,
         metadata={
             "name": "MaximumAdvertisementAmount",
@@ -22676,7 +22676,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    payment_frequency_code: None | PaymentFrequencyCode = field(
+    payment_frequency_code: PaymentFrequencyCode | None = field(
         default=None,
         metadata={
             "name": "PaymentFrequencyCode",
@@ -22684,7 +22684,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    economic_operator_registry_uri: None | EconomicOperatorRegistryUri = field(
+    economic_operator_registry_uri: EconomicOperatorRegistryUri | None = field(
         default=None,
         metadata={
             "name": "EconomicOperatorRegistryURI",
@@ -22692,7 +22692,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    required_curricula_indicator: None | RequiredCurriculaIndicator = field(
+    required_curricula_indicator: RequiredCurriculaIndicator | None = field(
         default=None,
         metadata={
             "name": "RequiredCurriculaIndicator",
@@ -22700,7 +22700,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    other_conditions_indicator: None | OtherConditionsIndicator = field(
+    other_conditions_indicator: OtherConditionsIndicator | None = field(
         default=None,
         metadata={
             "name": "OtherConditionsIndicator",
@@ -22716,7 +22716,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    latest_security_clearance_date: None | LatestSecurityClearanceDate = field(
+    latest_security_clearance_date: LatestSecurityClearanceDate | None = field(
         default=None,
         metadata={
             "name": "LatestSecurityClearanceDate",
@@ -22724,7 +22724,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    documentation_fee_amount: None | DocumentationFeeAmount = field(
+    documentation_fee_amount: DocumentationFeeAmount | None = field(
         default=None,
         metadata={
             "name": "DocumentationFeeAmount",
@@ -22751,7 +22751,7 @@ class TenderingTermsType:
         )
     )
     procurement_legislation_document_reference: (
-        None | ProcurementLegislationDocumentReference
+        ProcurementLegislationDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -22761,7 +22761,7 @@ class TenderingTermsType:
         },
     )
     fiscal_legislation_document_reference: (
-        None | FiscalLegislationDocumentReference
+        FiscalLegislationDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -22771,7 +22771,7 @@ class TenderingTermsType:
         },
     )
     environmental_legislation_document_reference: (
-        None | EnvironmentalLegislationDocumentReference
+        EnvironmentalLegislationDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -22781,7 +22781,7 @@ class TenderingTermsType:
         },
     )
     employment_legislation_document_reference: (
-        None | EmploymentLegislationDocumentReference
+        EmploymentLegislationDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -22801,7 +22801,7 @@ class TenderingTermsType:
         },
     )
     call_for_tenders_document_reference: (
-        None | CallForTendersDocumentReference
+        CallForTendersDocumentReference | None
     ) = field(
         default=None,
         metadata={
@@ -22810,7 +22810,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    warranty_validity_period: None | WarrantyValidityPeriod = field(
+    warranty_validity_period: WarrantyValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "WarrantyValidityPeriod",
@@ -22862,7 +22862,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    awarding_terms: None | AwardingTerms = field(
+    awarding_terms: AwardingTerms | None = field(
         default=None,
         metadata={
             "name": "AwardingTerms",
@@ -22870,7 +22870,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    additional_information_party: None | AdditionalInformationParty = field(
+    additional_information_party: AdditionalInformationParty | None = field(
         default=None,
         metadata={
             "name": "AdditionalInformationParty",
@@ -22878,7 +22878,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    document_provider_party: None | DocumentProviderParty = field(
+    document_provider_party: DocumentProviderParty | None = field(
         default=None,
         metadata={
             "name": "DocumentProviderParty",
@@ -22886,7 +22886,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tender_recipient_party: None | TenderRecipientParty = field(
+    tender_recipient_party: TenderRecipientParty | None = field(
         default=None,
         metadata={
             "name": "TenderRecipientParty",
@@ -22894,7 +22894,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contract_responsible_party: None | ContractResponsibleParty = field(
+    contract_responsible_party: ContractResponsibleParty | None = field(
         default=None,
         metadata={
             "name": "ContractResponsibleParty",
@@ -22910,7 +22910,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tender_validity_period: None | TenderValidityPeriod = field(
+    tender_validity_period: TenderValidityPeriod | None = field(
         default=None,
         metadata={
             "name": "TenderValidityPeriod",
@@ -22918,7 +22918,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contract_acceptance_period: None | ContractAcceptancePeriod = field(
+    contract_acceptance_period: ContractAcceptancePeriod | None = field(
         default=None,
         metadata={
             "name": "ContractAcceptancePeriod",
@@ -22926,7 +22926,7 @@ class TenderingTermsType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    appeal_terms: None | AppealTerms = field(
+    appeal_terms: AppealTerms | None = field(
         default=None,
         metadata={
             "name": "AppealTerms",
@@ -22951,7 +22951,7 @@ class TenderingTermsType:
         },
     )
     replaced_notice_document_reference: (
-        None | ReplacedNoticeDocumentReference
+        ReplacedNoticeDocumentReference | None
     ) = field(
         default=None,
         metadata={

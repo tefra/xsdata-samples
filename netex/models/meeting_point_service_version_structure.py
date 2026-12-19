@@ -21,7 +21,7 @@ class MeetingPointServiceVersionStructure(CustomerServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",

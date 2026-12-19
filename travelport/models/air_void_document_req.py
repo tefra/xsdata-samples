@@ -39,7 +39,7 @@ class AirVoidDocumentReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    air_reservation_locator_code: None | AirReservationLocatorCode = field(
+    air_reservation_locator_code: AirReservationLocatorCode | None = field(
         default=None,
         metadata={
             "name": "AirReservationLocatorCode",
@@ -61,7 +61,7 @@ class AirVoidDocumentReq(BaseReq1):
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -70,7 +70,7 @@ class AirVoidDocumentReq(BaseReq1):
             "max_length": 5,
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",

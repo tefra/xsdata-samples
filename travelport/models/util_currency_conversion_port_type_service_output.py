@@ -23,7 +23,7 @@ class UtilCurrencyConversionPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        currency_conversion_rsp: None | CurrencyConversionRsp = field(
+        currency_conversion_rsp: CurrencyConversionRsp | None = field(
             default=None,
             metadata={
                 "name": "CurrencyConversionRsp",
@@ -32,7 +32,7 @@ class UtilCurrencyConversionPortTypeServiceOutput:
             },
         )
         fault: (
-            None | UtilCurrencyConversionPortTypeServiceOutput.Body.Fault
+            UtilCurrencyConversionPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class UtilCurrencyConversionPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class UtilCurrencyConversionPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | UtilCurrencyConversionPortTypeServiceOutput.Body.Fault.Detail
+                UtilCurrencyConversionPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class UtilCurrencyConversionPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

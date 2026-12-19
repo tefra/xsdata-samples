@@ -60,7 +60,7 @@ class AirTravelerType:
             traveler is with or without a seat.
     """
 
-    profile_ref: None | AirTravelerType.ProfileRef = field(
+    profile_ref: AirTravelerType.ProfileRef | None = field(
         default=None,
         metadata={
             "name": "ProfileRef",
@@ -120,7 +120,7 @@ class AirTravelerType:
             "max_occurs": 10,
         },
     )
-    passenger_type_quantity: None | PassengerTypeQuantityType = field(
+    passenger_type_quantity: PassengerTypeQuantityType | None = field(
         default=None,
         metadata={
             "name": "PassengerTypeQuantity",
@@ -135,7 +135,7 @@ class AirTravelerType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    flight_segment_rphs: None | AirTravelerType.FlightSegmentRphs = field(
+    flight_segment_rphs: AirTravelerType.FlightSegmentRphs | None = field(
         default=None,
         metadata={
             "name": "FlightSegmentRPHs",
@@ -143,35 +143,35 @@ class AirTravelerType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    gender: None | AirTravelerTypeGender = field(
+    gender: AirTravelerTypeGender | None = field(
         default=None,
         metadata={
             "name": "Gender",
             "type": "Attribute",
         },
     )
-    share_synch_ind: None | AirTravelerTypeShareSynchInd = field(
+    share_synch_ind: AirTravelerTypeShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: None | AirTravelerTypeShareMarketInd = field(
+    share_market_ind: AirTravelerTypeShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
             "type": "Attribute",
         },
     )
-    birth_date: None | XmlDate = field(
+    birth_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BirthDate",
             "type": "Attribute",
         },
     )
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",
@@ -186,7 +186,7 @@ class AirTravelerType:
             "pattern": r"[a-zA-Z]{3}",
         }
     )
-    accompanied_by_infant: None | bool = field(
+    accompanied_by_infant: bool | None = field(
         default=None,
         metadata={
             "name": "AccompaniedByInfant",

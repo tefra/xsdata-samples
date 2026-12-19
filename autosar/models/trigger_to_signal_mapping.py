@@ -61,7 +61,7 @@ class TriggerToSignalMapping:
     class Meta:
         name = "TRIGGER-TO-SIGNAL-MAPPING"
 
-    communication_direction: None | CommunicationDirectionType = field(
+    communication_direction: CommunicationDirectionType | None = field(
         default=None,
         metadata={
             "name": "COMMUNICATION-DIRECTION",
@@ -69,7 +69,7 @@ class TriggerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_group_refs: None | TriggerToSignalMapping.EventGroupRefs = field(
+    event_group_refs: TriggerToSignalMapping.EventGroupRefs | None = field(
         default=None,
         metadata={
             "name": "EVENT-GROUP-REFS",
@@ -77,7 +77,7 @@ class TriggerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_handler_refs: None | TriggerToSignalMapping.EventHandlerRefs = field(
+    event_handler_refs: TriggerToSignalMapping.EventHandlerRefs | None = field(
         default=None,
         metadata={
             "name": "EVENT-HANDLER-REFS",
@@ -85,7 +85,7 @@ class TriggerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -94,7 +94,7 @@ class TriggerToSignalMapping:
         },
     )
     service_instance_refs: (
-        None | TriggerToSignalMapping.ServiceInstanceRefs
+        TriggerToSignalMapping.ServiceInstanceRefs | None
     ) = field(
         default=None,
         metadata={
@@ -103,7 +103,7 @@ class TriggerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -111,7 +111,7 @@ class TriggerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trigger_iref: None | TriggerInSystemInstanceRef = field(
+    trigger_iref: TriggerInSystemInstanceRef | None = field(
         default=None,
         metadata={
             "name": "TRIGGER-IREF",
@@ -119,7 +119,7 @@ class TriggerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    system_signal_ref: None | TriggerToSignalMapping.SystemSignalRef = field(
+    system_signal_ref: TriggerToSignalMapping.SystemSignalRef | None = field(
         default=None,
         metadata={
             "name": "SYSTEM-SIGNAL-REF",
@@ -127,14 +127,14 @@ class TriggerToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

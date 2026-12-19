@@ -22,7 +22,7 @@ class MctCount:
             "type": "Attribute",
         }
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",

@@ -34,7 +34,7 @@ class CoctMt030207UvLanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -57,7 +57,7 @@ class CoctMt030207UvLanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -65,7 +65,7 @@ class CoctMt030207UvLanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    proficiency_level_code: None | Ce = field(
+    proficiency_level_code: Ce | None = field(
         default=None,
         metadata={
             "name": "proficiencyLevelCode",
@@ -73,7 +73,7 @@ class CoctMt030207UvLanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    preference_ind: None | Bl = field(
+    preference_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "preferenceInd",
@@ -81,7 +81,7 @@ class CoctMt030207UvLanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -103,7 +103,7 @@ class CoctMt030207UvPerson:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -141,7 +141,7 @@ class CoctMt030207UvPerson:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    administrative_gender_code: None | Ce = field(
+    administrative_gender_code: Ce | None = field(
         default=None,
         metadata={
             "name": "administrativeGenderCode",
@@ -149,7 +149,7 @@ class CoctMt030207UvPerson:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birth_time: None | TsExplicit = field(
+    birth_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "birthTime",
@@ -165,7 +165,7 @@ class CoctMt030207UvPerson:
         },
     )
     language_communication: list[
-        None | CoctMt030207UvLanguageCommunication
+        CoctMt030207UvLanguageCommunication | None
     ] = field(
         default_factory=list,
         metadata={
@@ -175,7 +175,7 @@ class CoctMt030207UvPerson:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

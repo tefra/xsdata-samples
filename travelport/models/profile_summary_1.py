@@ -81,56 +81,56 @@ class ProfileSummary1:
         name = "ProfileSummary"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    agency_group_info: None | AgencyGroupInfo1 = field(
+    agency_group_info: AgencyGroupInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyGroupInfo",
             "type": "Element",
         },
     )
-    agency_info: None | AgencyInfo2 = field(
+    agency_info: AgencyInfo2 | None = field(
         default=None,
         metadata={
             "name": "AgencyInfo",
             "type": "Element",
         },
     )
-    branch_group_info: None | BranchGroupInfo1 = field(
+    branch_group_info: BranchGroupInfo1 | None = field(
         default=None,
         metadata={
             "name": "BranchGroupInfo",
             "type": "Element",
         },
     )
-    branch_info: None | BranchInfo1 = field(
+    branch_info: BranchInfo1 | None = field(
         default=None,
         metadata={
             "name": "BranchInfo",
             "type": "Element",
         },
     )
-    agent_info: None | AgentInfo1 = field(
+    agent_info: AgentInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgentInfo",
             "type": "Element",
         },
     )
-    account_info: None | AccountInfo1 = field(
+    account_info: AccountInfo1 | None = field(
         default=None,
         metadata={
             "name": "AccountInfo",
             "type": "Element",
         },
     )
-    traveler_group_info: None | TravelerGroupInfo1 = field(
+    traveler_group_info: TravelerGroupInfo1 | None = field(
         default=None,
         metadata={
             "name": "TravelerGroupInfo",
             "type": "Element",
         },
     )
-    traveler_info: None | TravelerInfo1 = field(
+    traveler_info: TravelerInfo1 | None = field(
         default=None,
         metadata={
             "name": "TravelerInfo",
@@ -247,14 +247,14 @@ class ProfileSummary1:
             wise doesn't show this attribute.
         """
 
-        immediate_parent_ref: None | str = field(
+        immediate_parent_ref: str | None = field(
             default=None,
             metadata={
                 "name": "ImmediateParentRef",
                 "type": "Attribute",
             },
         )
-        control_branch: None | bool = field(
+        control_branch: bool | None = field(
             default=None,
             metadata={
                 "name": "ControlBranch",

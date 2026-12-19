@@ -51,7 +51,7 @@ class PenaltyInformation:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
     value: str = field()
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",
@@ -59,28 +59,28 @@ class PenaltyInformation:
             "length": 2,
         },
     )
-    fare_basis: None | str = field(
+    fare_basis: str | None = field(
         default=None,
         metadata={
             "name": "FareBasis",
             "type": "Attribute",
         },
     )
-    fare_component: None | int = field(
+    fare_component: int | None = field(
         default=None,
         metadata={
             "name": "FareComponent",
             "type": "Attribute",
         },
     )
-    priceable_unit: None | int = field(
+    priceable_unit: int | None = field(
         default=None,
         metadata={
             "name": "PriceableUnit",
             "type": "Attribute",
         },
     )
-    board_point: None | str = field(
+    board_point: str | None = field(
         default=None,
         metadata={
             "name": "BoardPoint",
@@ -89,7 +89,7 @@ class PenaltyInformation:
             "white_space": "collapse",
         },
     )
-    off_point: None | str = field(
+    off_point: str | None = field(
         default=None,
         metadata={
             "name": "OffPoint",
@@ -98,21 +98,21 @@ class PenaltyInformation:
             "white_space": "collapse",
         },
     )
-    minimum_change_fee: None | str = field(
+    minimum_change_fee: str | None = field(
         default=None,
         metadata={
             "name": "MinimumChangeFee",
             "type": "Attribute",
         },
     )
-    maximum_change_fee: None | str = field(
+    maximum_change_fee: str | None = field(
         default=None,
         metadata={
             "name": "MaximumChangeFee",
             "type": "Attribute",
         },
     )
-    filed_currency: None | str = field(
+    filed_currency: str | None = field(
         default=None,
         metadata={
             "name": "FiledCurrency",
@@ -120,21 +120,21 @@ class PenaltyInformation:
             "length": 3,
         },
     )
-    conversion_rate: None | Decimal = field(
+    conversion_rate: Decimal | None = field(
         default=None,
         metadata={
             "name": "ConversionRate",
             "type": "Attribute",
         },
     )
-    refundable: None | bool = field(
+    refundable: bool | None = field(
         default=None,
         metadata={
             "name": "Refundable",
             "type": "Attribute",
         },
     )
-    change_fee_application_code: None | str = field(
+    change_fee_application_code: str | None = field(
         default=None,
         metadata={
             "name": "ChangeFeeApplicationCode",

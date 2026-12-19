@@ -25,7 +25,7 @@ class TActivity(TFlowNode):
     class Meta:
         name = "tActivity"
 
-    io_specification: None | IoSpecification = field(
+    io_specification: IoSpecification | None = field(
         default=None,
         metadata={
             "name": "ioSpecification",
@@ -87,7 +87,7 @@ class TActivity(TFlowNode):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    standard_loop_characteristics: None | StandardLoopCharacteristics = field(
+    standard_loop_characteristics: StandardLoopCharacteristics | None = field(
         default=None,
         metadata={
             "name": "standardLoopCharacteristics",
@@ -96,7 +96,7 @@ class TActivity(TFlowNode):
         },
     )
     multi_instance_loop_characteristics: (
-        None | MultiInstanceLoopCharacteristics
+        MultiInstanceLoopCharacteristics | None
     ) = field(
         default=None,
         metadata={
@@ -105,7 +105,7 @@ class TActivity(TFlowNode):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    loop_characteristics: None | LoopCharacteristics = field(
+    loop_characteristics: LoopCharacteristics | None = field(
         default=None,
         metadata={
             "name": "loopCharacteristics",
@@ -134,7 +134,7 @@ class TActivity(TFlowNode):
             "type": "Attribute",
         },
     )
-    default: None | str = field(
+    default: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

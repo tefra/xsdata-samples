@@ -21,7 +21,7 @@ class AssistanceServiceVersionStructure(LocalServiceVersionStructure):
     class Meta:
         name = "AssistanceService_VersionStructure"
 
-    assistance_facility_list: None | AssistanceFacilityList = field(
+    assistance_facility_list: AssistanceFacilityList | None = field(
         default=None,
         metadata={
             "name": "AssistanceFacilityList",
@@ -29,7 +29,7 @@ class AssistanceServiceVersionStructure(LocalServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    assistance_availability: None | AssistanceAvailabilityEnumeration = field(
+    assistance_availability: AssistanceAvailabilityEnumeration | None = field(
         default=None,
         metadata={
             "name": "AssistanceAvailability",
@@ -37,7 +37,7 @@ class AssistanceServiceVersionStructure(LocalServiceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    staffing: None | StaffingEnumeration = field(
+    staffing: StaffingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Staffing",
@@ -63,7 +63,7 @@ class AssistanceServiceVersionStructure(LocalServiceVersionStructure):
             "tokens": True,
         },
     )
-    accessibility_trained_staff: None | bool = field(
+    accessibility_trained_staff: bool | None = field(
         default=None,
         metadata={
             "name": "AccessibilityTrainedStaff",

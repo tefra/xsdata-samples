@@ -30,7 +30,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
     class Meta:
         name = "SeriesConstraint_VersionStructure"
 
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -38,7 +38,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    itinerary: None | MultilingualString = field(
+    itinerary: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Itinerary",
@@ -46,7 +46,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    symbol_marking_usual_route: None | str = field(
+    symbol_marking_usual_route: str | None = field(
         default=None,
         metadata={
             "name": "SymbolMarkingUsualRoute",
@@ -54,7 +54,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    series_type: None | SeriesTypeEnumeration = field(
+    series_type: SeriesTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "SeriesType",
@@ -63,7 +63,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "empty_value": "stationToStation",
         },
     )
-    routing_type: None | RoutingTypeEnumeration = field(
+    routing_type: RoutingTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "RoutingType",
@@ -72,7 +72,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "empty_value": "both",
         },
     )
-    fare_basis: None | FareBasisEnumeration = field(
+    fare_basis: FareBasisEnumeration | None = field(
         default=None,
         metadata={
             "name": "FareBasis",
@@ -81,7 +81,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "empty_value": "route",
         },
     )
-    first_class_distance: None | Decimal = field(
+    first_class_distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "FirstClassDistance",
@@ -89,7 +89,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    second_class_distance: None | Decimal = field(
+    second_class_distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "SecondClassDistance",
@@ -97,7 +97,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    discrete: None | bool = field(
+    discrete: bool | None = field(
         default=None,
         metadata={
             "name": "Discrete",
@@ -106,7 +106,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "empty_value": "true",
         },
     )
-    from_connection_ref: None | ConnectionRefStructure = field(
+    from_connection_ref: ConnectionRefStructure | None = field(
         default=None,
         metadata={
             "name": "FromConnectionRef",
@@ -114,7 +114,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_connection_ref: None | ConnectionRefStructure = field(
+    to_connection_ref: ConnectionRefStructure | None = field(
         default=None,
         metadata={
             "name": "ToConnectionRef",
@@ -152,7 +152,7 @@ class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

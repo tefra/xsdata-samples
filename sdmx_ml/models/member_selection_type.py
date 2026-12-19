@@ -69,14 +69,14 @@ class MemberSelectionType:
             "type": "Attribute",
         },
     )
-    remove_prefix: None | bool = field(
+    remove_prefix: bool | None = field(
         default=None,
         metadata={
             "name": "removePrefix",
             "type": "Attribute",
         },
     )
-    valid_from: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    valid_from: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "validFrom",
@@ -84,7 +84,7 @@ class MemberSelectionType:
             "pattern": r".{5}A1.*",
         },
     )
-    valid_to: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    valid_to: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "validTo",

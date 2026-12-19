@@ -31,7 +31,7 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:TendererQualificat
 
 @dataclass(frozen=True, kw_only=True)
 class TendererQualificationResponseType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -39,7 +39,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -47,7 +47,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -55,7 +55,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -63,7 +63,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -71,7 +71,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -79,7 +79,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -87,7 +87,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -117,7 +117,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -147,7 +147,7 @@ class TendererQualificationResponseType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    resolution_document_reference: None | ResolutionDocumentReference = field(
+    resolution_document_reference: ResolutionDocumentReference | None = field(
         default=None,
         metadata={
             "name": "ResolutionDocumentReference",
@@ -164,7 +164,7 @@ class TendererQualificationResponseType:
             "min_occurs": 1,
         },
     )
-    appeal_terms: None | AppealTerms = field(
+    appeal_terms: AppealTerms | None = field(
         default=None,
         metadata={
             "name": "AppealTerms",

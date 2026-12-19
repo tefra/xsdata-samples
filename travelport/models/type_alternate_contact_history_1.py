@@ -41,14 +41,14 @@ class TypeAlternateContactHistory1(TypeKeyElement1):
     class Meta:
         name = "typeAlternateContactHistory"
 
-    type_value: None | TypeContactType1 = field(
+    type_value: TypeContactType1 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
@@ -57,7 +57,7 @@ class TypeAlternateContactHistory1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
@@ -66,7 +66,7 @@ class TypeAlternateContactHistory1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    other_name: None | str = field(
+    other_name: str | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -75,7 +75,7 @@ class TypeAlternateContactHistory1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    nickname: None | str = field(
+    nickname: str | None = field(
         default=None,
         metadata={
             "name": "Nickname",
@@ -84,7 +84,7 @@ class TypeAlternateContactHistory1(TypeKeyElement1):
             "max_length": 128,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

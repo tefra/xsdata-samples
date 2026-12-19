@@ -53,7 +53,7 @@ class ParameterProvideComSpec:
     class Meta:
         name = "PARAMETER-PROVIDE-COM-SPEC"
 
-    init_value: None | ParameterProvideComSpec.InitValue = field(
+    init_value: ParameterProvideComSpec.InitValue | None = field(
         default=None,
         metadata={
             "name": "INIT-VALUE",
@@ -61,7 +61,7 @@ class ParameterProvideComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    parameter_ref: None | ParameterProvideComSpec.ParameterRef = field(
+    parameter_ref: ParameterProvideComSpec.ParameterRef | None = field(
         default=None,
         metadata={
             "name": "PARAMETER-REF",
@@ -69,14 +69,14 @@ class ParameterProvideComSpec:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -88,7 +88,7 @@ class ParameterProvideComSpec:
     @dataclass(kw_only=True)
     class InitValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -98,7 +98,7 @@ class ParameterProvideComSpec:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -108,7 +108,7 @@ class ParameterProvideComSpec:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -117,7 +117,7 @@ class ParameterProvideComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -126,7 +126,7 @@ class ParameterProvideComSpec:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -135,7 +135,7 @@ class ParameterProvideComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -144,7 +144,7 @@ class ParameterProvideComSpec:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -154,7 +154,7 @@ class ParameterProvideComSpec:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -163,7 +163,7 @@ class ParameterProvideComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -173,7 +173,7 @@ class ParameterProvideComSpec:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -181,7 +181,7 @@ class ParameterProvideComSpec:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -191,7 +191,7 @@ class ParameterProvideComSpec:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",

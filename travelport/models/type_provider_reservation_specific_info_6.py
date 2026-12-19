@@ -38,7 +38,7 @@ class TypeProviderReservationSpecificInfo6:
             "max_occurs": 999,
         },
     )
-    provider_reservation_info_ref: None | ProviderReservationInfoRef7 = field(
+    provider_reservation_info_ref: ProviderReservationInfoRef7 | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
@@ -46,14 +46,14 @@ class TypeProviderReservationSpecificInfo6:
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    provider_reservation_level: None | bool = field(
+    provider_reservation_level: bool | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationLevel",
             "type": "Attribute",
         },
     )
-    reservation_level: None | bool = field(
+    reservation_level: bool | None = field(
         default=None,
         metadata={
             "name": "ReservationLevel",

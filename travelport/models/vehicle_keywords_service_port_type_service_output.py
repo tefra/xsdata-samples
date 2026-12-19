@@ -23,7 +23,7 @@ class VehicleKeywordsServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        vehicle_keyword_rsp: None | VehicleKeywordRsp = field(
+        vehicle_keyword_rsp: VehicleKeywordRsp | None = field(
             default=None,
             metadata={
                 "name": "VehicleKeywordRsp",
@@ -32,7 +32,7 @@ class VehicleKeywordsServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | VehicleKeywordsServicePortTypeServiceOutput.Body.Fault
+            VehicleKeywordsServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class VehicleKeywordsServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class VehicleKeywordsServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | VehicleKeywordsServicePortTypeServiceOutput.Body.Fault.Detail
+                VehicleKeywordsServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class VehicleKeywordsServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

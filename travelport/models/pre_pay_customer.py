@@ -32,7 +32,7 @@ class PrePayCustomer:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    person_name: None | PersonName = field(
+    person_name: PersonName | None = field(
         default=None,
         metadata={
             "name": "PersonName",

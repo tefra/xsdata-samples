@@ -321,7 +321,7 @@ obj = ForecastRevision(
             ),
             sales_item=SalesItem(
                 quantity=Quantity(
-                    value=Decimal('20'),
+                    value=Decimal(20),
                     unit_code='KGM'
                 ),
                 item=Item(

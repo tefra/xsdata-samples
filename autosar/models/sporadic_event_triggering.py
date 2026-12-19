@@ -111,7 +111,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SporadicEventTriggering.ShortNameFragments = (
+    short_name_fragments: SporadicEventTriggering.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -121,7 +121,7 @@ class SporadicEventTriggering:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -129,7 +129,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -137,7 +137,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -145,7 +145,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -153,7 +153,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -161,7 +161,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SporadicEventTriggering.Annotations = field(
+    annotations: SporadicEventTriggering.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -169,7 +169,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | SporadicEventTriggering.TraceRefs = field(
+    trace_refs: SporadicEventTriggering.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -177,7 +177,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_condition_ref: None | SporadicEventTriggering.TimingConditionRef = (
+    timing_condition_ref: SporadicEventTriggering.TimingConditionRef | None = (
         field(
             default=None,
             metadata={
@@ -187,7 +187,7 @@ class SporadicEventTriggering:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -195,7 +195,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | SporadicEventTriggering.EventRef = field(
+    event_ref: SporadicEventTriggering.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -203,7 +203,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_inter_arrival_time: None | MultidimensionalTime = field(
+    minimum_inter_arrival_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-INTER-ARRIVAL-TIME",
@@ -211,7 +211,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_inter_arrival_time: None | MultidimensionalTime = field(
+    maximum_inter_arrival_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-INTER-ARRIVAL-TIME",
@@ -219,7 +219,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    jitter: None | MultidimensionalTime = field(
+    jitter: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "JITTER",
@@ -227,7 +227,7 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    period: None | MultidimensionalTime = field(
+    period: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "PERIOD",
@@ -235,14 +235,14 @@ class SporadicEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -250,7 +250,7 @@ class SporadicEventTriggering:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

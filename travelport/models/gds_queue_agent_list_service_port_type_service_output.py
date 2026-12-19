@@ -23,7 +23,7 @@ class GdsQueueAgentListServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        gds_queue_agent_list_rsp: None | GdsQueueAgentListRsp = field(
+        gds_queue_agent_list_rsp: GdsQueueAgentListRsp | None = field(
             default=None,
             metadata={
                 "name": "GdsQueueAgentListRsp",
@@ -32,7 +32,7 @@ class GdsQueueAgentListServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | GdsQueueAgentListServicePortTypeServiceOutput.Body.Fault
+            GdsQueueAgentListServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class GdsQueueAgentListServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class GdsQueueAgentListServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | GdsQueueAgentListServicePortTypeServiceOutput.Body.Fault.Detail
+                GdsQueueAgentListServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class GdsQueueAgentListServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

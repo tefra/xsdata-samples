@@ -38,7 +38,7 @@ class DiagnosticComControlSpecificChannel:
         name = "DIAGNOSTIC-COM-CONTROL-SPECIFIC-CHANNEL"
 
     specific_channel_ref: (
-        None | DiagnosticComControlSpecificChannel.SpecificChannelRef
+        DiagnosticComControlSpecificChannel.SpecificChannelRef | None
     ) = field(
         default=None,
         metadata={
@@ -47,7 +47,7 @@ class DiagnosticComControlSpecificChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    subnet_number: None | PositiveInteger = field(
+    subnet_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SUBNET-NUMBER",
@@ -55,14 +55,14 @@ class DiagnosticComControlSpecificChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

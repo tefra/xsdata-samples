@@ -32,7 +32,7 @@ class RemotingTechnology:
     class Meta:
         name = "REMOTING-TECHNOLOGY"
 
-    name: None | RemotingTechnologyEnum = field(
+    name: RemotingTechnologyEnum | None = field(
         default=None,
         metadata={
             "name": "NAME",
@@ -40,7 +40,7 @@ class RemotingTechnology:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    version: None | String = field(
+    version: String | None = field(
         default=None,
         metadata={
             "name": "VERSION",
@@ -48,14 +48,14 @@ class RemotingTechnology:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

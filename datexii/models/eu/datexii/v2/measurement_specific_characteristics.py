@@ -40,21 +40,21 @@ class MeasurementSpecificCharacteristics:
     :ivar measurement_specific_characteristics_extension:
     """
 
-    accuracy: None | float = field(
+    accuracy: float | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    period: None | float = field(
+    period: float | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    smoothing_factor: None | float = field(
+    smoothing_factor: float | None = field(
         default=None,
         metadata={
             "name": "smoothingFactor",
@@ -62,7 +62,7 @@ class MeasurementSpecificCharacteristics:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    specific_lane: None | LaneEnum = field(
+    specific_lane: LaneEnum | None = field(
         default=None,
         metadata={
             "name": "specificLane",
@@ -77,7 +77,7 @@ class MeasurementSpecificCharacteristics:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    specific_vehicle_characteristics: None | VehicleCharacteristics = field(
+    specific_vehicle_characteristics: VehicleCharacteristics | None = field(
         default=None,
         metadata={
             "name": "specificVehicleCharacteristics",
@@ -85,7 +85,7 @@ class MeasurementSpecificCharacteristics:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    measurement_specific_characteristics_extension: None | ExtensionType = (
+    measurement_specific_characteristics_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

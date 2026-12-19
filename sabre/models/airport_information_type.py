@@ -16,7 +16,7 @@ class AirportInformationType(ResponseLocationType):
         terminal_id: Location terminal identifier.
     """
 
-    terminal_id: None | str = field(
+    terminal_id: str | None = field(
         default=None,
         metadata={
             "name": "TerminalID",

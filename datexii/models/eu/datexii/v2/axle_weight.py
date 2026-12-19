@@ -31,7 +31,7 @@ class AxleWeight:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    axle_weight: None | float = field(
+    axle_weight: float | None = field(
         default=None,
         metadata={
             "name": "axleWeight",
@@ -39,7 +39,7 @@ class AxleWeight:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    maximum_permitted_axle_weight: None | float = field(
+    maximum_permitted_axle_weight: float | None = field(
         default=None,
         metadata={
             "name": "maximumPermittedAxleWeight",
@@ -47,7 +47,7 @@ class AxleWeight:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    axle_weight_extension: None | ExtensionType = field(
+    axle_weight_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "axleWeightExtension",

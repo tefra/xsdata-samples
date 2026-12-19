@@ -53,7 +53,7 @@ class EmdissuanceReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         }
     )
-    ticket_number: None | TicketNumber1 = field(
+    ticket_number: TicketNumber1 | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
@@ -61,14 +61,14 @@ class EmdissuanceReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    issuance_modifiers: None | IssuanceModifiers = field(
+    issuance_modifiers: IssuanceModifiers | None = field(
         default=None,
         metadata={
             "name": "IssuanceModifiers",
             "type": "Element",
         },
     )
-    selection_modifiers: None | SelectionModifiers = field(
+    selection_modifiers: SelectionModifiers | None = field(
         default=None,
         metadata={
             "name": "SelectionModifiers",

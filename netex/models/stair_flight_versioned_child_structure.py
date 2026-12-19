@@ -17,7 +17,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "StairFlight_VersionedChildStructure"
 
-    depth: None | Decimal = field(
+    depth: Decimal | None = field(
         default=None,
         metadata={
             "name": "Depth",
@@ -25,7 +25,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    number_of_steps: None | int = field(
+    number_of_steps: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfSteps",
@@ -33,7 +33,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    step_height: None | Decimal = field(
+    step_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "StepHeight",
@@ -41,7 +41,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    step_length: None | Decimal = field(
+    step_length: Decimal | None = field(
         default=None,
         metadata={
             "name": "StepLength",
@@ -49,7 +49,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    step_colour_contrast: None | bool = field(
+    step_colour_contrast: bool | None = field(
         default=None,
         metadata={
             "name": "StepColourContrast",
@@ -57,7 +57,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    step_condition: None | StepConditionEnumeration = field(
+    step_condition: StepConditionEnumeration | None = field(
         default=None,
         metadata={
             "name": "StepCondition",
@@ -65,7 +65,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    handrail_type: None | HandrailEnumeration = field(
+    handrail_type: HandrailEnumeration | None = field(
         default=None,
         metadata={
             "name": "HandrailType",
@@ -73,7 +73,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    handrail_height: None | Decimal = field(
+    handrail_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "HandrailHeight",
@@ -81,7 +81,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lower_handrail_height: None | Decimal = field(
+    lower_handrail_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "LowerHandrailHeight",
@@ -89,7 +89,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tactile_writing: None | bool = field(
+    tactile_writing: bool | None = field(
         default=None,
         metadata={
             "name": "TactileWriting",
@@ -97,7 +97,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stair_ramp: None | StairRampEnumeration = field(
+    stair_ramp: StairRampEnumeration | None = field(
         default=None,
         metadata={
             "name": "StairRamp",
@@ -106,7 +106,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "empty_value": "none",
         },
     )
-    top_end: None | StairEndStructure = field(
+    top_end: StairEndStructure | None = field(
         default=None,
         metadata={
             "name": "TopEnd",
@@ -114,7 +114,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    bottom_end: None | StairEndStructure = field(
+    bottom_end: StairEndStructure | None = field(
         default=None,
         metadata={
             "name": "BottomEnd",
@@ -122,7 +122,7 @@ class StairFlightVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    continuous_handrail: None | bool = field(
+    continuous_handrail: bool | None = field(
         default=None,
         metadata={
             "name": "ContinuousHandrail",

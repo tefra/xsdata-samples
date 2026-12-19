@@ -16,7 +16,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "DestinationDisplay_DerivedViewStructure"
 
-    key_list: None | KeyList = field(
+    key_list: KeyList | None = field(
         default=None,
         metadata={
             "name": "keyList",
@@ -24,7 +24,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destination_display_ref: None | DestinationDisplayRef = field(
+    destination_display_ref: DestinationDisplayRef | None = field(
         default=None,
         metadata={
             "name": "DestinationDisplayRef",
@@ -32,7 +32,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -40,7 +40,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -48,7 +48,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    side_text: None | MultilingualString = field(
+    side_text: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "SideText",
@@ -56,7 +56,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    front_text: None | MultilingualString = field(
+    front_text: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "FrontText",
@@ -64,7 +64,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    driver_display_text: None | MultilingualString = field(
+    driver_display_text: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "DriverDisplayText",
@@ -72,7 +72,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_code: None | str = field(
+    short_code: str | None = field(
         default=None,
         metadata={
             "name": "ShortCode",
@@ -80,7 +80,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: None | str = field(
+    public_code: str | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -88,7 +88,7 @@ class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",

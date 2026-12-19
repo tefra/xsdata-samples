@@ -27,8 +27,8 @@ from .ws_addr import (
 __all__ = [
     "Action",
     "AttributedQnameType",
-    "AttributedUritype",
     "AttributedUnsignedLongType",
+    "AttributedUritype",
     "EndpointReference",
     "EndpointReferenceType",
     "FaultTo",

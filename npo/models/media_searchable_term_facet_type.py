@@ -13,7 +13,7 @@ class MediaSearchableTermFacetType(MediaFacetType):
     class Meta:
         name = "mediaSearchableTermFacetType"
 
-    sub_search: None | TermSearchType = field(
+    sub_search: TermSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",

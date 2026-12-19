@@ -26,7 +26,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/enterprise/org
 
 @dataclass(kw_only=True)
 class ExtendedRecordType:
-    company_info: None | CompanyInfoType = field(
+    company_info: CompanyInfoType | None = field(
         default=None,
         metadata={
             "name": "CompanyInfo",
@@ -34,7 +34,7 @@ class ExtendedRecordType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    global_ultimate_info: None | GlobalUltimateInfoType = field(
+    global_ultimate_info: GlobalUltimateInfoType | None = field(
         default=None,
         metadata={
             "name": "GlobalUltimateInfo",
@@ -42,7 +42,7 @@ class ExtendedRecordType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    domestic_ultimate_info: None | DomesticUltimateInfoType = field(
+    domestic_ultimate_info: DomesticUltimateInfoType | None = field(
         default=None,
         metadata={
             "name": "DomesticUltimateInfo",
@@ -50,7 +50,7 @@ class ExtendedRecordType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    tree_below_info: None | TreeBelowType = field(
+    tree_below_info: TreeBelowType | None = field(
         default=None,
         metadata={
             "name": "TreeBelowInfo",
@@ -58,7 +58,7 @@ class ExtendedRecordType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
         },
     )
-    duplicated_gunsnumbers: None | ExtendedRecordTypeDuplicatedGunsnumbers = (
+    duplicated_gunsnumbers: ExtendedRecordTypeDuplicatedGunsnumbers | None = (
         field(
             default=None,
             metadata={
@@ -68,7 +68,7 @@ class ExtendedRecordType:
             },
         )
     )
-    party_roles: None | ExtendedRecordTypePartyRoles = field(
+    party_roles: ExtendedRecordTypePartyRoles | None = field(
         default=None,
         metadata={
             "name": "PartyRoles",

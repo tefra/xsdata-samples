@@ -34,7 +34,7 @@ class FramePid:
     class Meta:
         name = "FRAME-PID"
 
-    index: None | Integer = field(
+    index: Integer | None = field(
         default=None,
         metadata={
             "name": "INDEX",
@@ -42,7 +42,7 @@ class FramePid:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pid: None | PositiveInteger = field(
+    pid: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PID",
@@ -50,14 +50,14 @@ class FramePid:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

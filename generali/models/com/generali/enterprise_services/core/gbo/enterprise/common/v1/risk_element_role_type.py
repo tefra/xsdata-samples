@@ -52,7 +52,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class RiskElementRoleType(BaseReferenceComponentOptionalType):
-    building: None | BuildingType = field(
+    building: BuildingType | None = field(
         default=None,
         metadata={
             "name": "Building",
@@ -60,7 +60,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    pipe_line: None | PipeLineType = field(
+    pipe_line: PipeLineType | None = field(
         default=None,
         metadata={
             "name": "PipeLine",
@@ -68,7 +68,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    land: None | LandType = field(
+    land: LandType | None = field(
         default=None,
         metadata={
             "name": "Land",
@@ -76,7 +76,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    railway_track: None | RailwayTrackType = field(
+    railway_track: RailwayTrackType | None = field(
         default=None,
         metadata={
             "name": "RailwayTrack",
@@ -84,7 +84,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    liability: None | LiabilityType = field(
+    liability: LiabilityType | None = field(
         default=None,
         metadata={
             "name": "Liability",
@@ -92,7 +92,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    train: None | TrainType = field(
+    train: TrainType | None = field(
         default=None,
         metadata={
             "name": "Train",
@@ -100,7 +100,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    aircraft: None | AircraftType = field(
+    aircraft: AircraftType | None = field(
         default=None,
         metadata={
             "name": "Aircraft",
@@ -108,7 +108,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    helicopter: None | HelicopterType = field(
+    helicopter: HelicopterType | None = field(
         default=None,
         metadata={
             "name": "Helicopter",
@@ -116,7 +116,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    ship: None | ShipType = field(
+    ship: ShipType | None = field(
         default=None,
         metadata={
             "name": "Ship",
@@ -124,7 +124,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    hovercraft: None | HovercraftType = field(
+    hovercraft: HovercraftType | None = field(
         default=None,
         metadata={
             "name": "Hovercraft",
@@ -132,7 +132,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    vessel: None | VesselType = field(
+    vessel: VesselType | None = field(
         default=None,
         metadata={
             "name": "Vessel",
@@ -140,7 +140,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    single_point: None | SinglePointStructureType = field(
+    single_point: SinglePointStructureType | None = field(
         default=None,
         metadata={
             "name": "SinglePoint",
@@ -148,7 +148,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    expansive_structure: None | ExpansiveStructureType = field(
+    expansive_structure: ExpansiveStructureType | None = field(
         default=None,
         metadata={
             "name": "ExpansiveStructure",
@@ -156,7 +156,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    owner: None | str = field(
+    owner: str | None = field(
         default=None,
         metadata={
             "name": "Owner",
@@ -166,7 +166,7 @@ class RiskElementRoleType(BaseReferenceComponentOptionalType):
             "pattern": r"G([0-9]{9})",
         },
     )
-    floater: None | bool = field(
+    floater: bool | None = field(
         default=None,
         metadata={
             "name": "Floater",

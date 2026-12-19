@@ -25,73 +25,73 @@ class Response:
         name = "response"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    processing_meta: None | ProcessingMeta = field(
+    processing_meta: ProcessingMeta | None = field(
         default=None,
         metadata={
             "name": "processing-meta",
             "type": "Element",
         },
     )
-    front: None | Front = field(
+    front: Front | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    front_stub: None | FrontStub = field(
+    front_stub: FrontStub | None = field(
         default=None,
         metadata={
             "name": "front-stub",
             "type": "Element",
         },
     )
-    body: None | Body = field(
+    body: Body | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    back: None | Back = field(
+    back: Back | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    floats_group: None | FloatsGroup = field(
+    floats_group: FloatsGroup | None = field(
         default=None,
         metadata={
             "name": "floats-group",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    response_type: None | str = field(
+    response_type: str | None = field(
         default=None,
         metadata={
             "name": "response-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

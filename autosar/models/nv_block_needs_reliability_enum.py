@@ -36,14 +36,14 @@ class NvBlockNeedsReliabilityEnum:
         name = "NV-BLOCK-NEEDS-RELIABILITY-ENUM"
 
     value: NvBlockNeedsReliabilityEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

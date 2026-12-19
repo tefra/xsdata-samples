@@ -29,7 +29,7 @@ class UniversalModifyFailureInfo:
             "max_occurs": 999,
         },
     )
-    air_segment_sell_failure_info: None | AirSegmentSellFailureInfo = field(
+    air_segment_sell_failure_info: AirSegmentSellFailureInfo | None = field(
         default=None,
         metadata={
             "name": "AirSegmentSellFailureInfo",

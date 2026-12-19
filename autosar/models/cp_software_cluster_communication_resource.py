@@ -106,7 +106,7 @@ class CpSoftwareClusterCommunicationResource:
         }
     )
     short_name_fragments: (
-        None | CpSoftwareClusterCommunicationResource.ShortNameFragments
+        CpSoftwareClusterCommunicationResource.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -115,7 +115,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -123,7 +123,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -131,7 +131,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -139,7 +139,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -147,7 +147,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -155,7 +155,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CpSoftwareClusterCommunicationResource.Annotations = (
+    annotations: CpSoftwareClusterCommunicationResource.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -166,7 +166,7 @@ class CpSoftwareClusterCommunicationResource:
         )
     )
     dependent_resources: (
-        None | CpSoftwareClusterCommunicationResource.DependentResources
+        CpSoftwareClusterCommunicationResource.DependentResources | None
     ) = field(
         default=None,
         metadata={
@@ -175,7 +175,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_resource_id: None | PositiveInteger = field(
+    global_resource_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-RESOURCE-ID",
@@ -183,7 +183,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_mandatory: None | Boolean = field(
+    is_mandatory: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-MANDATORY",
@@ -191,7 +191,7 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    com_props: None | DataComProps = field(
+    com_props: DataComProps | None = field(
         default=None,
         metadata={
             "name": "COM-PROPS",
@@ -199,14 +199,14 @@ class CpSoftwareClusterCommunicationResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -214,7 +214,7 @@ class CpSoftwareClusterCommunicationResource:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

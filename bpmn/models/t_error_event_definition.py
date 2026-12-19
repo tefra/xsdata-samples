@@ -13,7 +13,7 @@ class TErrorEventDefinition(TEventDefinition):
     class Meta:
         name = "tErrorEventDefinition"
 
-    error_ref: None | QName = field(
+    error_ref: QName | None = field(
         default=None,
         metadata={
             "name": "errorRef",

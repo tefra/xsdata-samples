@@ -29,14 +29,14 @@ class DoIpEntityRoleEnum:
         name = "DO-IP-ENTITY-ROLE-ENUM"
 
     value: DoIpEntityRoleEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

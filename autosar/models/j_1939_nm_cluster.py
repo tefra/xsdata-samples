@@ -127,7 +127,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | J1939NmCluster.ShortNameFragments = field(
+    short_name_fragments: J1939NmCluster.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -135,7 +135,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -143,7 +143,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -151,7 +151,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -159,7 +159,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -167,7 +167,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -175,7 +175,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | J1939NmCluster.Annotations = field(
+    annotations: J1939NmCluster.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -184,7 +184,7 @@ class J1939NmCluster:
         },
     )
     communication_cluster_ref: (
-        None | J1939NmCluster.CommunicationClusterRef
+        J1939NmCluster.CommunicationClusterRef | None
     ) = field(
         default=None,
         metadata={
@@ -193,7 +193,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_channel_id: None | PositiveInteger = field(
+    nm_channel_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "NM-CHANNEL-ID",
@@ -201,7 +201,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_channel_sleep_master: None | Boolean = field(
+    nm_channel_sleep_master: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-CHANNEL-SLEEP-MASTER",
@@ -209,7 +209,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_nodes: None | J1939NmCluster.NmNodes = field(
+    nm_nodes: J1939NmCluster.NmNodes | None = field(
         default=None,
         metadata={
             "name": "NM-NODES",
@@ -217,7 +217,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_node_detection_enabled: None | Boolean = field(
+    nm_node_detection_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-NODE-DETECTION-ENABLED",
@@ -225,7 +225,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_node_id_enabled: None | Boolean = field(
+    nm_node_id_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-NODE-ID-ENABLED",
@@ -233,7 +233,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_pnc_participation: None | Boolean = field(
+    nm_pnc_participation: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-PNC-PARTICIPATION",
@@ -241,7 +241,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_repeat_msg_ind_enabled: None | Boolean = field(
+    nm_repeat_msg_ind_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-REPEAT-MSG-IND-ENABLED",
@@ -249,7 +249,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_synchronizing_network: None | Boolean = field(
+    nm_synchronizing_network: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-SYNCHRONIZING-NETWORK",
@@ -257,7 +257,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -265,7 +265,7 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    address_claim_enabled: None | Boolean = field(
+    address_claim_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "ADDRESS-CLAIM-ENABLED",
@@ -273,14 +273,14 @@ class J1939NmCluster:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -288,7 +288,7 @@ class J1939NmCluster:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -46,13 +46,13 @@ class Crossmark:
         name = "crossmark"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    crossmark_version: None | CrossmarkVersion = field(
+    crossmark_version: CrossmarkVersion | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    crossmark_policy: None | CrossmarkPolicy = field(
+    crossmark_policy: CrossmarkPolicy | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -64,19 +64,19 @@ class Crossmark:
             "type": "Element",
         },
     )
-    crossmark_domain_exclusive: None | CrossmarkDomainExclusive = field(
+    crossmark_domain_exclusive: CrossmarkDomainExclusive | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    updates: None | Updates = field(
+    updates: Updates | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    custom_metadata: None | CustomMetadata = field(
+    custom_metadata: CustomMetadata | None = field(
         default=None,
         metadata={
             "type": "Element",

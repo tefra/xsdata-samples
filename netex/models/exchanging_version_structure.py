@@ -15,7 +15,7 @@ class ExchangingVersionStructure(ResellingVersionStructure):
     class Meta:
         name = "Exchanging_VersionStructure"
 
-    number_of_exchanges_allowed: None | int = field(
+    number_of_exchanges_allowed: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfExchangesAllowed",
@@ -23,7 +23,7 @@ class ExchangingVersionStructure(ResellingVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_fare_class: None | FareClassEnumeration = field(
+    to_fare_class: FareClassEnumeration | None = field(
         default=None,
         metadata={
             "name": "ToFareClass",
@@ -32,7 +32,7 @@ class ExchangingVersionStructure(ResellingVersionStructure):
             "empty_value": "any",
         },
     )
-    to_class_of_use_ref: None | ClassOfUseRefStructure = field(
+    to_class_of_use_ref: ClassOfUseRefStructure | None = field(
         default=None,
         metadata={
             "name": "ToClassOfUseRef",
@@ -40,7 +40,7 @@ class ExchangingVersionStructure(ResellingVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    exchangable_to: None | ExchangableToEnumeration = field(
+    exchangable_to: ExchangableToEnumeration | None = field(
         default=None,
         metadata={
             "name": "ExchangableTo",

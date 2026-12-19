@@ -105,7 +105,7 @@ class OrderStatusRequestId:
 
 @dataclass(kw_only=True)
 class OrderStatusRequestSummary:
-    total_number_of_line_item: None | TotalNumberOfLineItem = field(
+    total_number_of_line_item: TotalNumberOfLineItem | None = field(
         default=None,
         metadata={
             "name": "TotalNumberOfLineItem",
@@ -122,126 +122,126 @@ class OrderStatusItem:
             "type": "Element",
         }
     )
-    line_item_type: None | LineItemType = field(
+    line_item_type: LineItemType | None = field(
         default=None,
         metadata={
             "name": "LineItemType",
             "type": "Element",
         },
     )
-    parent_item_number: None | ParentItemNumber = field(
+    parent_item_number: ParentItemNumber | None = field(
         default=None,
         metadata={
             "name": "ParentItemNumber",
             "type": "Element",
         },
     )
-    item_identifiers: None | ItemIdentifiers = field(
+    item_identifiers: ItemIdentifiers | None = field(
         default=None,
         metadata={
             "name": "ItemIdentifiers",
             "type": "Element",
         },
     )
-    list_of_dimension: None | ListOfDimension = field(
+    list_of_dimension: ListOfDimension | None = field(
         default=None,
         metadata={
             "name": "ListOfDimension",
             "type": "Element",
         },
     )
-    total_quantity: None | TotalQuantity = field(
+    total_quantity: TotalQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalQuantity",
             "type": "Element",
         },
     )
-    max_back_order_quantity: None | MaxBackOrderQuantity = field(
+    max_back_order_quantity: MaxBackOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MaxBackOrderQuantity",
             "type": "Element",
         },
     )
-    list_of_quantity_coded: None | ListOfQuantityCoded = field(
+    list_of_quantity_coded: ListOfQuantityCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfQuantityCoded",
             "type": "Element",
         },
     )
-    off_catalog_flag: None | OffCatalogFlag = field(
+    off_catalog_flag: OffCatalogFlag | None = field(
         default=None,
         metadata={
             "name": "OffCatalogFlag",
             "type": "Element",
         },
     )
-    catalog_reference: None | CatalogReference = field(
+    catalog_reference: CatalogReference | None = field(
         default=None,
         metadata={
             "name": "CatalogReference",
             "type": "Element",
         },
     )
-    item_contract_references: None | ItemContractReferences = field(
+    item_contract_references: ItemContractReferences | None = field(
         default=None,
         metadata={
             "name": "ItemContractReferences",
             "type": "Element",
         },
     )
-    list_of_item_references: None | ListOfItemReferences = field(
+    list_of_item_references: ListOfItemReferences | None = field(
         default=None,
         metadata={
             "name": "ListOfItemReferences",
             "type": "Element",
         },
     )
-    country_of_origin: None | CountryOfOrigin = field(
+    country_of_origin: CountryOfOrigin | None = field(
         default=None,
         metadata={
             "name": "CountryOfOrigin",
             "type": "Element",
         },
     )
-    country_of_destination: None | CountryOfDestination = field(
+    country_of_destination: CountryOfDestination | None = field(
         default=None,
         metadata={
             "name": "CountryOfDestination",
             "type": "Element",
         },
     )
-    final_recipient: None | FinalRecipient = field(
+    final_recipient: FinalRecipient | None = field(
         default=None,
         metadata={
             "name": "FinalRecipient",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
             "type": "Element",
         },
     )
-    conditions_of_sale: None | ConditionsOfSale = field(
+    conditions_of_sale: ConditionsOfSale | None = field(
         default=None,
         metadata={
             "name": "ConditionsOfSale",
             "type": "Element",
         },
     )
-    hazardous_materials: None | HazardousMaterials = field(
+    hazardous_materials: HazardousMaterials | None = field(
         default=None,
         metadata={
             "name": "HazardousMaterials",
             "type": "Element",
         },
     )
-    order_status_item_transport: None | OrderStatusItemTransport = field(
+    order_status_item_transport: OrderStatusItemTransport | None = field(
         default=None,
         metadata={
             "name": "OrderStatusItemTransport",
@@ -276,21 +276,21 @@ class OrderStatusRequestHeader:
             "type": "Element",
         }
     )
-    order_status_language: None | OrderStatusLanguage = field(
+    order_status_language: OrderStatusLanguage | None = field(
         default=None,
         metadata={
             "name": "OrderStatusLanguage",
             "type": "Element",
         },
     )
-    order_status_request_note: None | OrderStatusRequestNote = field(
+    order_status_request_note: OrderStatusRequestNote | None = field(
         default=None,
         metadata={
             "name": "OrderStatusRequestNote",
             "type": "Element",
         },
     )
-    order_status_list_of_attachment: None | OrderStatusListOfAttachment = (
+    order_status_list_of_attachment: OrderStatusListOfAttachment | None = (
         field(
             default=None,
             metadata={
@@ -315,7 +315,7 @@ class ListOfOrderStatusItem:
 
 @dataclass(kw_only=True)
 class OrderStatusReference:
-    account_code: None | AccountCode = field(
+    account_code: AccountCode | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
@@ -334,7 +334,7 @@ class OrderStatusReference:
             "type": "Element",
         }
     )
-    other_reference: None | OtherReference = field(
+    other_reference: OtherReference | None = field(
         default=None,
         metadata={
             "name": "OtherReference",
@@ -347,7 +347,7 @@ class OrderStatusReference:
             "type": "Element",
         }
     )
-    list_of_order_status_item: None | ListOfOrderStatusItem = field(
+    list_of_order_status_item: ListOfOrderStatusItem | None = field(
         default=None,
         metadata={
             "name": "ListOfOrderStatusItem",
@@ -364,14 +364,14 @@ class OrderStatusDetailRequest:
             "type": "Element",
         }
     )
-    general_line_item_note: None | GeneralLineItemNote = field(
+    general_line_item_note: GeneralLineItemNote | None = field(
         default=None,
         metadata={
             "name": "GeneralLineItemNote",
             "type": "Element",
         },
     )
-    line_item_attachment: None | LineItemAttachment = field(
+    line_item_attachment: LineItemAttachment | None = field(
         default=None,
         metadata={
             "name": "LineItemAttachment",
@@ -412,14 +412,14 @@ class OrderStatusRequest:
             "type": "Element",
         }
     )
-    order_status_request_detail: None | OrderStatusRequestDetail = field(
+    order_status_request_detail: OrderStatusRequestDetail | None = field(
         default=None,
         metadata={
             "name": "OrderStatusRequestDetail",
             "type": "Element",
         },
     )
-    order_status_request_summary: None | OrderStatusRequestSummary = field(
+    order_status_request_summary: OrderStatusRequestSummary | None = field(
         default=None,
         metadata={
             "name": "OrderStatusRequestSummary",

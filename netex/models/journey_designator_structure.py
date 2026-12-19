@@ -18,7 +18,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyDesignatorStructure:
-    from_point_ref: None | TimingPointRefStructure = field(
+    from_point_ref: TimingPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "FromPointRef",
@@ -26,7 +26,7 @@ class JourneyDesignatorStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_point_ref: None | TimingPointRefStructure = field(
+    to_point_ref: TimingPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ToPointRef",
@@ -34,7 +34,7 @@ class JourneyDesignatorStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    date: None | XmlDate = field(
+    date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "Date",
@@ -42,7 +42,7 @@ class JourneyDesignatorStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_time: None | XmlTime = field(
+    departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
@@ -50,7 +50,7 @@ class JourneyDesignatorStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_day_offset: None | int = field(
+    departure_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DepartureDayOffset",
@@ -58,7 +58,7 @@ class JourneyDesignatorStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    arrival_time: None | XmlTime = field(
+    arrival_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
@@ -66,7 +66,7 @@ class JourneyDesignatorStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    arrival_day_offset: None | int = field(
+    arrival_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "ArrivalDayOffset",
@@ -74,7 +74,7 @@ class JourneyDesignatorStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_type_ref: None | FareDayTypeRef | DayTypeRef = field(
+    day_type_ref: FareDayTypeRef | DayTypeRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -92,7 +92,7 @@ class JourneyDesignatorStructure:
             ),
         },
     )
-    transport_organisation_ref: None | AuthorityRef | OperatorRef = field(
+    transport_organisation_ref: AuthorityRef | OperatorRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -110,7 +110,7 @@ class JourneyDesignatorStructure:
             ),
         },
     )
-    line_ref: None | FlexibleLineRef | LineRef = field(
+    line_ref: FlexibleLineRef | LineRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -128,7 +128,7 @@ class JourneyDesignatorStructure:
             ),
         },
     )
-    direction_ref: None | DirectionRef = field(
+    direction_ref: DirectionRef | None = field(
         default=None,
         metadata={
             "name": "DirectionRef",
@@ -136,7 +136,7 @@ class JourneyDesignatorStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_journey_ref: None | str = field(
+    alternative_journey_ref: str | None = field(
         default=None,
         metadata={
             "name": "AlternativeJourneyRef",

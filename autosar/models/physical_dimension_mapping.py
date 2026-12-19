@@ -34,7 +34,7 @@ class PhysicalDimensionMapping:
         name = "PHYSICAL-DIMENSION-MAPPING"
 
     first_physical_dimension_ref: (
-        None | PhysicalDimensionMapping.FirstPhysicalDimensionRef
+        PhysicalDimensionMapping.FirstPhysicalDimensionRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class PhysicalDimensionMapping:
         },
     )
     second_physical_dimension_ref: (
-        None | PhysicalDimensionMapping.SecondPhysicalDimensionRef
+        PhysicalDimensionMapping.SecondPhysicalDimensionRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,14 +53,14 @@ class PhysicalDimensionMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

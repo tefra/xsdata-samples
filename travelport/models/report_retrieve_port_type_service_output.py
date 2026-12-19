@@ -23,7 +23,7 @@ class ReportRetrievePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        mir_report_retrieve_rsp: None | MirReportRetrieveRsp = field(
+        mir_report_retrieve_rsp: MirReportRetrieveRsp | None = field(
             default=None,
             metadata={
                 "name": "MirReportRetrieveRsp",
@@ -31,7 +31,7 @@ class ReportRetrievePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | ReportRetrievePortTypeServiceOutput.Body.Fault = field(
+        fault: ReportRetrievePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class ReportRetrievePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class ReportRetrievePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | ReportRetrievePortTypeServiceOutput.Body.Fault.Detail
+                ReportRetrievePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class ReportRetrievePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

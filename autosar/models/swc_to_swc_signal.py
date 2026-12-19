@@ -39,7 +39,7 @@ class SwcToSwcSignal:
     class Meta:
         name = "SWC-TO-SWC-SIGNAL"
 
-    data_element_irefs: None | SwcToSwcSignal.DataElementIrefs = field(
+    data_element_irefs: SwcToSwcSignal.DataElementIrefs | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-IREFS",
@@ -47,14 +47,14 @@ class SwcToSwcSignal:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

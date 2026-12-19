@@ -50,7 +50,7 @@ class GeographicLocationType(BaseSimpleComponentType):
         Global Positioning System</description>
     """
 
-    altitude_measure: None | MeasureType = field(
+    altitude_measure: MeasureType | None = field(
         default=None,
         metadata={
             "name": "AltitudeMeasure",
@@ -58,7 +58,7 @@ class GeographicLocationType(BaseSimpleComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    latitude_measure: None | MeasureType = field(
+    latitude_measure: MeasureType | None = field(
         default=None,
         metadata={
             "name": "LatitudeMeasure",
@@ -66,7 +66,7 @@ class GeographicLocationType(BaseSimpleComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    longitude_measure: None | MeasureType = field(
+    longitude_measure: MeasureType | None = field(
         default=None,
         metadata={
             "name": "LongitudeMeasure",
@@ -74,7 +74,7 @@ class GeographicLocationType(BaseSimpleComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    latitude_direction_code: None | CodeType = field(
+    latitude_direction_code: CodeType | None = field(
         default=None,
         metadata={
             "name": "LatitudeDirectionCode",
@@ -82,7 +82,7 @@ class GeographicLocationType(BaseSimpleComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    longitude_direction_code: None | CodeType = field(
+    longitude_direction_code: CodeType | None = field(
         default=None,
         metadata={
             "name": "LongitudeDirectionCode",
@@ -90,7 +90,7 @@ class GeographicLocationType(BaseSimpleComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    system_id: None | Idtype = field(
+    system_id: Idtype | None = field(
         default=None,
         metadata={
             "name": "SystemID",

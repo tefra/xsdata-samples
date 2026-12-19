@@ -60,7 +60,7 @@ class Profile2:
         name = "Profile"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    profile_data: None | ProfileData2 = field(
+    profile_data: ProfileData2 | None = field(
         default=None,
         metadata={
             "name": "ProfileData",
@@ -75,7 +75,7 @@ class Profile2:
             "max_occurs": 999,
         },
     )
-    profile_parent: None | ProfileParent2 = field(
+    profile_parent: ProfileParent2 | None = field(
         default=None,
         metadata={
             "name": "ProfileParent",
@@ -114,7 +114,7 @@ class Profile2:
             "type": "Attribute",
         }
     )
-    hierarchy_level_id: None | str = field(
+    hierarchy_level_id: str | None = field(
         default=None,
         metadata={
             "name": "HierarchyLevelID",
@@ -128,14 +128,14 @@ class Profile2:
             "min_inclusive": 0,
         }
     )
-    template_id: None | int = field(
+    template_id: int | None = field(
         default=None,
         metadata={
             "name": "TemplateID",
             "type": "Attribute",
         },
     )
-    template_version: None | int = field(
+    template_version: int | None = field(
         default=None,
         metadata={
             "name": "TemplateVersion",

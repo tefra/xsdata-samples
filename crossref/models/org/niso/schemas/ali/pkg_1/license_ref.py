@@ -15,27 +15,27 @@ class LicenseRef:
         name = "license_ref"
         namespace = "http://www.niso.org/schemas/ali/1.0/"
 
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    start_date: None | str = field(
+    start_date: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

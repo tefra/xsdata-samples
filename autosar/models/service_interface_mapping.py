@@ -92,7 +92,7 @@ class ServiceInterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ServiceInterfaceMapping.ShortNameFragments = (
+    short_name_fragments: ServiceInterfaceMapping.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -102,7 +102,7 @@ class ServiceInterfaceMapping:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -110,7 +110,7 @@ class ServiceInterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -118,7 +118,7 @@ class ServiceInterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -126,7 +126,7 @@ class ServiceInterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -134,7 +134,7 @@ class ServiceInterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -142,7 +142,7 @@ class ServiceInterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ServiceInterfaceMapping.Annotations = field(
+    annotations: ServiceInterfaceMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -151,7 +151,7 @@ class ServiceInterfaceMapping:
         },
     )
     composite_service_interface_ref: (
-        None | ServiceInterfaceMapping.CompositeServiceInterfaceRef
+        ServiceInterfaceMapping.CompositeServiceInterfaceRef | None
     ) = field(
         default=None,
         metadata={
@@ -161,7 +161,7 @@ class ServiceInterfaceMapping:
         },
     )
     source_service_interface_refs: (
-        None | ServiceInterfaceMapping.SourceServiceInterfaceRefs
+        ServiceInterfaceMapping.SourceServiceInterfaceRefs | None
     ) = field(
         default=None,
         metadata={
@@ -170,14 +170,14 @@ class ServiceInterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -185,7 +185,7 @@ class ServiceInterfaceMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

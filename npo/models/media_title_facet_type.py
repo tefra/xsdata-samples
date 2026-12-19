@@ -13,7 +13,7 @@ class MediaTitleFacetType(TextFacetType):
     class Meta:
         name = "mediaTitleFacetType"
 
-    sub_search: None | TitleSearchType = field(
+    sub_search: TitleSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",
@@ -21,7 +21,7 @@ class MediaTitleFacetType(TextFacetType):
             "namespace": "urn:vpro:api:2013",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -17,54 +17,54 @@ class UnstructuredKwdGroup:
         name = "unstructured-kwd-group"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    kwd_group_type: None | str = field(
+    kwd_group_type: str | None = field(
         default=None,
         metadata={
             "name": "kwd-group-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    vocab: None | str = field(
+    vocab: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    vocab_identifier: None | str = field(
+    vocab_identifier: str | None = field(
         default=None,
         metadata={
             "name": "vocab-identifier",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

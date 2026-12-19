@@ -49,21 +49,21 @@ class GuaranteeInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    deposit_amount: None | DepositAmount = field(
+    deposit_amount: DepositAmount | None = field(
         default=None,
         metadata={
             "name": "DepositAmount",
             "type": "Element",
         },
     )
-    deposit_nights: None | int = field(
+    deposit_nights: int | None = field(
         default=None,
         metadata={
             "name": "DepositNights",
             "type": "Element",
         },
     )
-    deposit_percent: None | int = field(
+    deposit_percent: int | None = field(
         default=None,
         metadata={
             "name": "DepositPercent",
@@ -78,35 +78,35 @@ class GuaranteeInfo:
             "max_occurs": 999,
         },
     )
-    absolute_deadline: None | XmlDateTime = field(
+    absolute_deadline: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "AbsoluteDeadline",
             "type": "Attribute",
         },
     )
-    credentials_required: None | bool = field(
+    credentials_required: bool | None = field(
         default=None,
         metadata={
             "name": "CredentialsRequired",
             "type": "Attribute",
         },
     )
-    hold_time: None | str = field(
+    hold_time: str | None = field(
         default=None,
         metadata={
             "name": "HoldTime",
             "type": "Attribute",
         },
     )
-    guarantee_type: None | GuaranteeInfoGuaranteeType = field(
+    guarantee_type: GuaranteeInfoGuaranteeType | None = field(
         default=None,
         metadata={
             "name": "GuaranteeType",
             "type": "Attribute",
         },
     )
-    offset_time_unit: None | str = field(
+    offset_time_unit: str | None = field(
         default=None,
         metadata={
             "name": "OffsetTimeUnit",
@@ -115,7 +115,7 @@ class GuaranteeInfo:
             "max_length": 16,
         },
     )
-    offset_unit_multiplier: None | int = field(
+    offset_unit_multiplier: int | None = field(
         default=None,
         metadata={
             "name": "OffsetUnitMultiplier",
@@ -124,7 +124,7 @@ class GuaranteeInfo:
             "max_inclusive": 999,
         },
     )
-    offset_drop_time: None | str = field(
+    offset_drop_time: str | None = field(
         default=None,
         metadata={
             "name": "OffsetDropTime",

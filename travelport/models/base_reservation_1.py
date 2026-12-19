@@ -60,7 +60,7 @@ class BaseReservation1:
             "max_occurs": 999,
         },
     )
-    passive_info: None | PassiveInfo1 = field(
+    passive_info: PassiveInfo1 | None = field(
         default=None,
         metadata={
             "name": "PassiveInfo",
@@ -88,7 +88,7 @@ class BaseReservation1:
             "type": "Attribute",
         }
     )
-    customer_number: None | str = field(
+    customer_number: str | None = field(
         default=None,
         metadata={
             "name": "CustomerNumber",

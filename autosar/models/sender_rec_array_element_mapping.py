@@ -57,7 +57,7 @@ class SenderRecArrayElementMapping:
         name = "SENDER-REC-ARRAY-ELEMENT-MAPPING"
 
     complex_type_mapping: (
-        None | SenderRecArrayElementMapping.ComplexTypeMapping
+        SenderRecArrayElementMapping.ComplexTypeMapping | None
     ) = field(
         default=None,
         metadata={
@@ -66,7 +66,7 @@ class SenderRecArrayElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    indexed_array_element: None | IndexedArrayElement = field(
+    indexed_array_element: IndexedArrayElement | None = field(
         default=None,
         metadata={
             "name": "INDEXED-ARRAY-ELEMENT",
@@ -74,7 +74,7 @@ class SenderRecArrayElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    system_signal_ref: None | SenderRecArrayElementMapping.SystemSignalRef = (
+    system_signal_ref: SenderRecArrayElementMapping.SystemSignalRef | None = (
         field(
             default=None,
             metadata={
@@ -84,14 +84,14 @@ class SenderRecArrayElementMapping:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -102,7 +102,7 @@ class SenderRecArrayElementMapping:
 
     @dataclass(kw_only=True)
     class ComplexTypeMapping:
-        sender_rec_array_type_mapping: None | SenderRecArrayTypeMapping = (
+        sender_rec_array_type_mapping: SenderRecArrayTypeMapping | None = (
             field(
                 default=None,
                 metadata={
@@ -112,7 +112,7 @@ class SenderRecArrayElementMapping:
                 },
             )
         )
-        sender_rec_record_type_mapping: None | SenderRecRecordTypeMapping = (
+        sender_rec_record_type_mapping: SenderRecRecordTypeMapping | None = (
             field(
                 default=None,
                 metadata={
@@ -165,7 +165,7 @@ class SenderRecArrayTypeMapping:
         name = "SENDER-REC-ARRAY-TYPE-MAPPING"
 
     array_element_mappings: (
-        None | SenderRecArrayTypeMapping.ArrayElementMappings
+        SenderRecArrayTypeMapping.ArrayElementMappings | None
     ) = field(
         default=None,
         metadata={
@@ -174,7 +174,7 @@ class SenderRecArrayTypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sender_to_signal_text_table_mapping: None | TextTableMapping = field(
+    sender_to_signal_text_table_mapping: TextTableMapping | None = field(
         default=None,
         metadata={
             "name": "SENDER-TO-SIGNAL-TEXT-TABLE-MAPPING",
@@ -182,7 +182,7 @@ class SenderRecArrayTypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    signal_to_receiver_text_table_mapping: None | TextTableMapping = field(
+    signal_to_receiver_text_table_mapping: TextTableMapping | None = field(
         default=None,
         metadata={
             "name": "SIGNAL-TO-RECEIVER-TEXT-TABLE-MAPPING",
@@ -190,14 +190,14 @@ class SenderRecArrayTypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -270,7 +270,7 @@ class SenderRecRecordElementMapping:
         name = "SENDER-REC-RECORD-ELEMENT-MAPPING"
 
     application_record_element_ref: (
-        None | SenderRecRecordElementMapping.ApplicationRecordElementRef
+        SenderRecRecordElementMapping.ApplicationRecordElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -280,7 +280,7 @@ class SenderRecRecordElementMapping:
         },
     )
     complex_type_mapping: (
-        None | SenderRecRecordElementMapping.ComplexTypeMapping
+        SenderRecRecordElementMapping.ComplexTypeMapping | None
     ) = field(
         default=None,
         metadata={
@@ -290,7 +290,7 @@ class SenderRecRecordElementMapping:
         },
     )
     implementation_record_element_ref: (
-        None | SenderRecRecordElementMapping.ImplementationRecordElementRef
+        SenderRecRecordElementMapping.ImplementationRecordElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -299,7 +299,7 @@ class SenderRecRecordElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sender_to_signal_text_table_mapping: None | TextTableMapping = field(
+    sender_to_signal_text_table_mapping: TextTableMapping | None = field(
         default=None,
         metadata={
             "name": "SENDER-TO-SIGNAL-TEXT-TABLE-MAPPING",
@@ -307,7 +307,7 @@ class SenderRecRecordElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    signal_to_receiver_text_table_mapping: None | TextTableMapping = field(
+    signal_to_receiver_text_table_mapping: TextTableMapping | None = field(
         default=None,
         metadata={
             "name": "SIGNAL-TO-RECEIVER-TEXT-TABLE-MAPPING",
@@ -315,7 +315,7 @@ class SenderRecRecordElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    system_signal_ref: None | SenderRecRecordElementMapping.SystemSignalRef = (
+    system_signal_ref: SenderRecRecordElementMapping.SystemSignalRef | None = (
         field(
             default=None,
             metadata={
@@ -325,14 +325,14 @@ class SenderRecRecordElementMapping:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -352,7 +352,7 @@ class SenderRecRecordElementMapping:
 
     @dataclass(kw_only=True)
     class ComplexTypeMapping:
-        sender_rec_array_type_mapping: None | SenderRecArrayTypeMapping = (
+        sender_rec_array_type_mapping: SenderRecArrayTypeMapping | None = (
             field(
                 default=None,
                 metadata={
@@ -362,7 +362,7 @@ class SenderRecRecordElementMapping:
                 },
             )
         )
-        sender_rec_record_type_mapping: None | SenderRecRecordTypeMapping = (
+        sender_rec_record_type_mapping: SenderRecRecordTypeMapping | None = (
             field(
                 default=None,
                 metadata={
@@ -416,7 +416,7 @@ class SenderRecRecordTypeMapping:
         name = "SENDER-REC-RECORD-TYPE-MAPPING"
 
     record_element_mappings: (
-        None | SenderRecRecordTypeMapping.RecordElementMappings
+        SenderRecRecordTypeMapping.RecordElementMappings | None
     ) = field(
         default=None,
         metadata={
@@ -425,14 +425,14 @@ class SenderRecRecordTypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

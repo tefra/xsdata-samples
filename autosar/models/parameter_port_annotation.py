@@ -42,7 +42,7 @@ class ParameterPortAnnotation:
     class Meta:
         name = "PARAMETER-PORT-ANNOTATION"
 
-    label: None | MultilanguageLongName = field(
+    label: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LABEL",
@@ -50,7 +50,7 @@ class ParameterPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_origin: None | String = field(
+    annotation_origin: String | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-ORIGIN",
@@ -58,7 +58,7 @@ class ParameterPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_text: None | DocumentationBlock = field(
+    annotation_text: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-TEXT",
@@ -66,7 +66,7 @@ class ParameterPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    parameter_ref: None | ParameterPortAnnotation.ParameterRef = field(
+    parameter_ref: ParameterPortAnnotation.ParameterRef | None = field(
         default=None,
         metadata={
             "name": "PARAMETER-REF",
@@ -74,14 +74,14 @@ class ParameterPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -42,7 +42,7 @@ class ReferenceDataItem:
             "max_length": 128,
         }
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -51,7 +51,7 @@ class ReferenceDataItem:
             "max_length": 128,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -83,7 +83,7 @@ class ReferenceDataItem:
                 "max_length": 255,
             }
         )
-        type_value: None | str = field(
+        type_value: str | None = field(
             default=None,
             metadata={
                 "name": "Type",

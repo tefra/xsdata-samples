@@ -19,7 +19,7 @@ class AppliedProfileCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    traveler_profile_id: None | int = field(
+    traveler_profile_id: int | None = field(
         default=None,
         metadata={
             "name": "TravelerProfileId",

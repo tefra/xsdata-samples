@@ -19,19 +19,19 @@ class Status:
     class Meta:
         name = "status"
 
-    no: None | No = field(
+    no: No | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    maybe: None | Maybe = field(
+    maybe: Maybe | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    yes: None | Yes = field(
+    yes: Yes | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -14,7 +14,7 @@ class HotelRateInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    rate_plan_type: None | str = field(
+    rate_plan_type: str | None = field(
         default=None,
         metadata={
             "name": "RatePlanType",

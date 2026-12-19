@@ -164,7 +164,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DiagnosticEventNeeds.ShortNameFragments = (
+    short_name_fragments: DiagnosticEventNeeds.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -174,7 +174,7 @@ class DiagnosticEventNeeds:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -182,7 +182,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -190,7 +190,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -198,7 +198,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -206,7 +206,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -214,7 +214,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticEventNeeds.Annotations = field(
+    annotations: DiagnosticEventNeeds.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -222,7 +222,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    audiences: None | DiagnosticEventNeeds.Audiences = field(
+    audiences: DiagnosticEventNeeds.Audiences | None = field(
         default=None,
         metadata={
             "name": "AUDIENCES",
@@ -230,7 +230,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diag_requirement: None | DiagRequirementIdString = field(
+    diag_requirement: DiagRequirementIdString | None = field(
         default=None,
         metadata={
             "name": "DIAG-REQUIREMENT",
@@ -238,7 +238,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    security_access_level: None | PositiveInteger = field(
+    security_access_level: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SECURITY-ACCESS-LEVEL",
@@ -246,7 +246,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    consider_pto_status: None | Boolean = field(
+    consider_pto_status: Boolean | None = field(
         default=None,
         metadata={
             "name": "CONSIDER-PTO-STATUS",
@@ -254,7 +254,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    deferring_fid_refs: None | DiagnosticEventNeeds.DeferringFidRefs = field(
+    deferring_fid_refs: DiagnosticEventNeeds.DeferringFidRefs | None = field(
         default=None,
         metadata={
             "name": "DEFERRING-FID-REFS",
@@ -263,7 +263,7 @@ class DiagnosticEventNeeds:
         },
     )
     diag_event_debounce_algorithm: (
-        None | DiagnosticEventNeeds.DiagEventDebounceAlgorithm
+        DiagnosticEventNeeds.DiagEventDebounceAlgorithm | None
     ) = field(
         default=None,
         metadata={
@@ -272,7 +272,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dtc_kind: None | DtcKindEnum = field(
+    dtc_kind: DtcKindEnum | None = field(
         default=None,
         metadata={
             "name": "DTC-KIND",
@@ -280,7 +280,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dtc_number: None | PositiveInteger = field(
+    dtc_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DTC-NUMBER",
@@ -288,7 +288,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    inhibiting_fid_ref: None | DiagnosticEventNeeds.InhibitingFidRef = field(
+    inhibiting_fid_ref: DiagnosticEventNeeds.InhibitingFidRef | None = field(
         default=None,
         metadata={
             "name": "INHIBITING-FID-REF",
@@ -297,7 +297,7 @@ class DiagnosticEventNeeds:
         },
     )
     inhibiting_secondary_fid_refs: (
-        None | DiagnosticEventNeeds.InhibitingSecondaryFidRefs
+        DiagnosticEventNeeds.InhibitingSecondaryFidRefs | None
     ) = field(
         default=None,
         metadata={
@@ -306,7 +306,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    obd_dtc_number: None | PositiveInteger = field(
+    obd_dtc_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "OBD-DTC-NUMBER",
@@ -314,7 +314,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    prestored_freezeframe_stored_in_nvm: None | Boolean = field(
+    prestored_freezeframe_stored_in_nvm: Boolean | None = field(
         default=None,
         metadata={
             "name": "PRESTORED-FREEZEFRAME-STORED-IN-NVM",
@@ -322,7 +322,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    report_behavior: None | ReportBehaviorEnum = field(
+    report_behavior: ReportBehaviorEnum | None = field(
         default=None,
         metadata={
             "name": "REPORT-BEHAVIOR",
@@ -330,7 +330,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uds_dtc_number: None | PositiveInteger = field(
+    uds_dtc_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UDS-DTC-NUMBER",
@@ -338,7 +338,7 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uses_monitor_data: None | Boolean = field(
+    uses_monitor_data: Boolean | None = field(
         default=None,
         metadata={
             "name": "USES-MONITOR-DATA",
@@ -346,14 +346,14 @@ class DiagnosticEventNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -361,7 +361,7 @@ class DiagnosticEventNeeds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -434,7 +434,7 @@ class DiagnosticEventNeeds:
     @dataclass(kw_only=True)
     class DiagEventDebounceAlgorithm:
         diag_event_debounce_counter_based: (
-            None | DiagEventDebounceCounterBased
+            DiagEventDebounceCounterBased | None
         ) = field(
             default=None,
             metadata={
@@ -444,7 +444,7 @@ class DiagnosticEventNeeds:
             },
         )
         diag_event_debounce_monitor_internal: (
-            None | DiagEventDebounceMonitorInternal
+            DiagEventDebounceMonitorInternal | None
         ) = field(
             default=None,
             metadata={
@@ -453,7 +453,7 @@ class DiagnosticEventNeeds:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diag_event_debounce_time_based: None | DiagEventDebounceTimeBased = (
+        diag_event_debounce_time_based: DiagEventDebounceTimeBased | None = (
             field(
                 default=None,
                 metadata={

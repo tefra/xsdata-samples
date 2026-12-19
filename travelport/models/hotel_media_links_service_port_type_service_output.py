@@ -23,7 +23,7 @@ class HotelMediaLinksServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        hotel_media_links_rsp: None | HotelMediaLinksRsp = field(
+        hotel_media_links_rsp: HotelMediaLinksRsp | None = field(
             default=None,
             metadata={
                 "name": "HotelMediaLinksRsp",
@@ -32,7 +32,7 @@ class HotelMediaLinksServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | HotelMediaLinksServicePortTypeServiceOutput.Body.Fault
+            HotelMediaLinksServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class HotelMediaLinksServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class HotelMediaLinksServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | HotelMediaLinksServicePortTypeServiceOutput.Body.Fault.Detail
+                HotelMediaLinksServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class HotelMediaLinksServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

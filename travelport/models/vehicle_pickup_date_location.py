@@ -32,14 +32,14 @@ class VehiclePickupDateLocation:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    pickup_date_time: None | XmlDateTime = field(
+    pickup_date_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "PickupDateTime",
             "type": "Attribute",
         },
     )
-    pickup_location: None | str = field(
+    pickup_location: str | None = field(
         default=None,
         metadata={
             "name": "PickupLocation",
@@ -48,14 +48,14 @@ class VehiclePickupDateLocation:
             "white_space": "collapse",
         },
     )
-    pickup_location_type: None | TypeVehicleLocation = field(
+    pickup_location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "PickupLocationType",
             "type": "Attribute",
         },
     )
-    pickup_location_number: None | str = field(
+    pickup_location_number: str | None = field(
         default=None,
         metadata={
             "name": "PickupLocationNumber",

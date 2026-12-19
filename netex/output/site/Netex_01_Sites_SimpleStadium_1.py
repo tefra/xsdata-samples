@@ -204,9 +204,9 @@ obj = PublicationDelivery(
                             ),
                             centroid=SimplePointVersionStructure(
                                 location=LocationStructure2(
-                                    longitude=Decimal('-180'),
-                                    latitude=Decimal('-90'),
-                                    altitude=Decimal('-1000')
+                                    longitude=Decimal(-180),
+                                    latitude=Decimal(-90),
+                                    altitude=Decimal(-1000)
                                 )
                             ),
                             image='http://www.amy.com/stad.gif',
@@ -302,9 +302,9 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90'),
-                                                altitude=Decimal('-1000')
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90),
+                                                altitude=Decimal(-1000)
                                             )
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
@@ -401,12 +401,12 @@ obj = PublicationDelivery(
                                                                     ref='tbd:POI_23_A1-E1_Eq2@validator'
                                                                 ),
                                                                 location=LocationStructure2(
-                                                                    longitude=Decimal('-180'),
-                                                                    latitude=Decimal('-90'),
-                                                                    altitude=Decimal('-1000'),
+                                                                    longitude=Decimal(-180),
+                                                                    latitude=Decimal(-90),
+                                                                    altitude=Decimal(-1000),
                                                                     precision=Decimal('0.0')
                                                                 ),
-                                                                xoffset=Decimal('50'),
+                                                                xoffset=Decimal(50),
                                                                 yoffset=Decimal('10.0')
                                                             ),
                                                         ]
@@ -452,8 +452,8 @@ obj = PublicationDelivery(
                                         is_external=True,
                                         is_entry=True,
                                         is_exit=True,
-                                        width=Decimal('2'),
-                                        height=Decimal('2')
+                                        width=Decimal(2),
+                                        height=Decimal(2)
                                     ),
                                     PointOfInterestEntrance(
                                         id='tbd:POI_23_B1-E1',
@@ -466,9 +466,9 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90'),
-                                                altitude=Decimal('-1000')
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90),
+                                                altitude=Decimal(-1000)
                                             )
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
@@ -565,12 +565,12 @@ obj = PublicationDelivery(
                                                                     ref='tbd:POI_23_A1-E1_Eq1'
                                                                 ),
                                                                 location=LocationStructure2(
-                                                                    longitude=Decimal('-180'),
-                                                                    latitude=Decimal('-90'),
-                                                                    altitude=Decimal('-1000'),
+                                                                    longitude=Decimal(-180),
+                                                                    latitude=Decimal(-90),
+                                                                    altitude=Decimal(-1000),
                                                                     precision=Decimal('0.0')
                                                                 ),
-                                                                xoffset=Decimal('50'),
+                                                                xoffset=Decimal(50),
                                                                 yoffset=Decimal('10.0')
                                                             ),
                                                         ]
@@ -627,8 +627,8 @@ obj = PublicationDelivery(
                                         is_external=True,
                                         is_entry=True,
                                         is_exit=True,
-                                        width=Decimal('2'),
-                                        height=Decimal('2')
+                                        width=Decimal(2),
+                                        height=Decimal(2)
                                     ),
                                 ]
                             ),
@@ -650,9 +650,9 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90'),
-                                                altitude=Decimal('-1000'),
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90),
+                                                altitude=Decimal(-1000),
                                                 precision=Decimal('0.0')
                                             )
                                         ),
@@ -706,9 +706,9 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90'),
-                                                altitude=Decimal('-1000'),
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90),
+                                                altitude=Decimal(-1000),
                                                 precision=Decimal('0.0')
                                             )
                                         ),
@@ -762,9 +762,9 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90'),
-                                                altitude=Decimal('-1000'),
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90),
+                                                altitude=Decimal(-1000),
                                                 precision=Decimal('0.0')
                                             )
                                         ),
@@ -818,9 +818,9 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90'),
-                                                altitude=Decimal('-1000'),
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90),
+                                                altitude=Decimal(-1000),
                                                 precision=Decimal('0.0')
                                             )
                                         ),
@@ -874,9 +874,9 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90'),
-                                                altitude=Decimal('-1000'),
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90),
+                                                altitude=Decimal(-1000),
                                                 precision=Decimal('0.0')
                                             )
                                         ),
@@ -930,8 +930,8 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90')
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90)
                                             )
                                         ),
                                         parent_zone_ref=ZoneRefStructure(
@@ -986,7 +986,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='From entrance A to main concourse J1'
                                         ),
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PointOfInterestRefStructure(
                                                 value='',
@@ -1069,7 +1069,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='from concourse J1 to lower terrace '
                                         ),
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1147,7 +1147,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='from entrance concourse J1 to upper terrace A'
                                         ),
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1219,7 +1219,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='From entrance A to main concourse J1'
                                         ),
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PointOfInterestRefStructure(
                                                 value='',
@@ -1302,7 +1302,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='from concourse J1 to lower terrace '
                                         ),
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1380,7 +1380,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='from entrance concourse J1 to upper terrace A'
                                         ),
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',

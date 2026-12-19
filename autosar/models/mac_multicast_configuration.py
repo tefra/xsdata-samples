@@ -30,7 +30,7 @@ class MacMulticastConfiguration:
         name = "MAC-MULTICAST-CONFIGURATION"
 
     mac_multicast_group_ref: (
-        None | MacMulticastConfiguration.MacMulticastGroupRef
+        MacMulticastConfiguration.MacMulticastGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -39,14 +39,14 @@ class MacMulticastConfiguration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

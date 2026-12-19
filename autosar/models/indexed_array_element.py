@@ -44,7 +44,7 @@ class IndexedArrayElement:
         name = "INDEXED-ARRAY-ELEMENT"
 
     application_array_element_ref: (
-        None | IndexedArrayElement.ApplicationArrayElementRef
+        IndexedArrayElement.ApplicationArrayElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -54,7 +54,7 @@ class IndexedArrayElement:
         },
     )
     implementation_array_element_ref: (
-        None | IndexedArrayElement.ImplementationArrayElementRef
+        IndexedArrayElement.ImplementationArrayElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -63,7 +63,7 @@ class IndexedArrayElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    index: None | Integer = field(
+    index: Integer | None = field(
         default=None,
         metadata={
             "name": "INDEX",
@@ -71,14 +71,14 @@ class IndexedArrayElement:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

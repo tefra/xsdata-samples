@@ -32,7 +32,7 @@ class TargetIPduRef:
     class Meta:
         name = "TARGET-I-PDU-REF"
 
-    default_value: None | PduMappingDefaultValue = field(
+    default_value: PduMappingDefaultValue | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VALUE",
@@ -40,7 +40,7 @@ class TargetIPduRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_i_pdu_ref: None | TargetIPduRef.TargetIPduRefInner = field(
+    target_i_pdu_ref: TargetIPduRef.TargetIPduRefInner | None = field(
         default=None,
         metadata={
             "name": "TARGET-I-PDU-REF",
@@ -48,14 +48,14 @@ class TargetIPduRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

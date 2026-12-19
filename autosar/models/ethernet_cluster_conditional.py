@@ -65,7 +65,7 @@ class EthernetClusterConditional:
     class Meta:
         name = "ETHERNET-CLUSTER-CONDITIONAL"
 
-    baudrate: None | PositiveUnlimitedInteger = field(
+    baudrate: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "BAUDRATE",
@@ -73,7 +73,7 @@ class EthernetClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_channels: None | EthernetClusterConditional.PhysicalChannels = (
+    physical_channels: EthernetClusterConditional.PhysicalChannels | None = (
         field(
             default=None,
             metadata={
@@ -83,7 +83,7 @@ class EthernetClusterConditional:
             },
         )
     )
-    protocol_name: None | String = field(
+    protocol_name: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-NAME",
@@ -91,7 +91,7 @@ class EthernetClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    protocol_version: None | String = field(
+    protocol_version: String | None = field(
         default=None,
         metadata={
             "name": "PROTOCOL-VERSION",
@@ -99,7 +99,7 @@ class EthernetClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    speed: None | Integer = field(
+    speed: Integer | None = field(
         default=None,
         metadata={
             "name": "SPEED",
@@ -108,7 +108,7 @@ class EthernetClusterConditional:
         },
     )
     coupling_port_connections: (
-        None | EthernetClusterConditional.CouplingPortConnections
+        EthernetClusterConditional.CouplingPortConnections | None
     ) = field(
         default=None,
         metadata={
@@ -117,7 +117,7 @@ class EthernetClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    coupling_port_startup_active_time: None | TimeValue = field(
+    coupling_port_startup_active_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "COUPLING-PORT-STARTUP-ACTIVE-TIME",
@@ -125,7 +125,7 @@ class EthernetClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    coupling_port_switchoff_delay: None | TimeValue = field(
+    coupling_port_switchoff_delay: TimeValue | None = field(
         default=None,
         metadata={
             "name": "COUPLING-PORT-SWITCHOFF-DELAY",
@@ -134,7 +134,7 @@ class EthernetClusterConditional:
         },
     )
     mac_multicast_groups: (
-        None | EthernetClusterConditional.MacMulticastGroups
+        EthernetClusterConditional.MacMulticastGroups | None
     ) = field(
         default=None,
         metadata={
@@ -143,7 +143,7 @@ class EthernetClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -151,14 +151,14 @@ class EthernetClusterConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

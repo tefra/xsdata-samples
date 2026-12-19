@@ -26,7 +26,7 @@ class GdsNextOnQueueRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/gdsQueue_v52_0"
 
-    universal_record: None | UniversalRecord = field(
+    universal_record: UniversalRecord | None = field(
         default=None,
         metadata={
             "name": "UniversalRecord",
@@ -34,7 +34,7 @@ class GdsNextOnQueueRsp(BaseRsp1):
             "namespace": "http://www.travelport.com/schema/universal_v52_0",
         },
     )
-    queue_session_token: None | str = field(
+    queue_session_token: str | None = field(
         default=None,
         metadata={
             "name": "QueueSessionToken",

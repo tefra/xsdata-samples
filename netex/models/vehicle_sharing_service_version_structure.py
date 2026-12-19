@@ -27,7 +27,7 @@ class VehicleSharingServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    sharing_policy_url: None | str = field(
+    sharing_policy_url: str | None = field(
         default=None,
         metadata={
             "name": "SharingPolicyUrl",
@@ -35,7 +35,7 @@ class VehicleSharingServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_sharing_period: None | XmlDuration = field(
+    minimum_sharing_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumSharingPeriod",
@@ -43,7 +43,7 @@ class VehicleSharingServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_sharing_period: None | XmlDuration = field(
+    maximum_sharing_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumSharingPeriod",
@@ -51,7 +51,7 @@ class VehicleSharingServiceVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    floating_vehicles: None | bool = field(
+    floating_vehicles: bool | None = field(
         default=None,
         metadata={
             "name": "FloatingVehicles",
@@ -60,7 +60,7 @@ class VehicleSharingServiceVersionStructure(
             "empty_value": "false",
         },
     )
-    fleets: None | FleetRefsRelStructure = field(
+    fleets: FleetRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

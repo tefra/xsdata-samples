@@ -121,7 +121,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TdEventFrameEthernet.ShortNameFragments = (
+    short_name_fragments: TdEventFrameEthernet.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -131,7 +131,7 @@ class TdEventFrameEthernet:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -139,7 +139,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -147,7 +147,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -155,7 +155,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -163,7 +163,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -171,7 +171,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TdEventFrameEthernet.Annotations = field(
+    annotations: TdEventFrameEthernet.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -179,7 +179,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -187,7 +187,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    occurrence_expression: None | TdEventOccurrenceExpression = field(
+    occurrence_expression: TdEventOccurrenceExpression | None = field(
         default=None,
         metadata={
             "name": "OCCURRENCE-EXPRESSION",
@@ -195,7 +195,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ecu_instance_ref: None | TdEventFrameEthernet.EcuInstanceRef = field(
+    ecu_instance_ref: TdEventFrameEthernet.EcuInstanceRef | None = field(
         default=None,
         metadata={
             "name": "ECU-INSTANCE-REF",
@@ -204,7 +204,7 @@ class TdEventFrameEthernet:
         },
     )
     socket_connection_bundle_ref: (
-        None | TdEventFrameEthernet.SocketConnectionBundleRef
+        TdEventFrameEthernet.SocketConnectionBundleRef | None
     ) = field(
         default=None,
         metadata={
@@ -214,7 +214,7 @@ class TdEventFrameEthernet:
         },
     )
     static_socket_connection_ref: (
-        None | TdEventFrameEthernet.StaticSocketConnectionRef
+        TdEventFrameEthernet.StaticSocketConnectionRef | None
     ) = field(
         default=None,
         metadata={
@@ -223,7 +223,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    td_event_type: None | TdEventFrameEthernetTypeEnum = field(
+    td_event_type: TdEventFrameEthernetTypeEnum | None = field(
         default=None,
         metadata={
             "name": "TD-EVENT-TYPE",
@@ -231,7 +231,7 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    td_header_id_filters: None | TdEventFrameEthernet.TdHeaderIdFilters = (
+    td_header_id_filters: TdEventFrameEthernet.TdHeaderIdFilters | None = (
         field(
             default=None,
             metadata={
@@ -242,7 +242,7 @@ class TdEventFrameEthernet:
         )
     )
     td_pdu_triggering_filter_refs: (
-        None | TdEventFrameEthernet.TdPduTriggeringFilterRefs
+        TdEventFrameEthernet.TdPduTriggeringFilterRefs | None
     ) = field(
         default=None,
         metadata={
@@ -251,14 +251,14 @@ class TdEventFrameEthernet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -266,7 +266,7 @@ class TdEventFrameEthernet:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

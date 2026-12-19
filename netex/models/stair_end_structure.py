@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StairEndStructure:
-    continuing_handrail: None | bool = field(
+    continuing_handrail: bool | None = field(
         default=None,
         metadata={
             "name": "ContinuingHandrail",
@@ -15,7 +15,7 @@ class StairEndStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    textured_surface: None | bool = field(
+    textured_surface: bool | None = field(
         default=None,
         metadata={
             "name": "TexturedSurface",
@@ -23,7 +23,7 @@ class StairEndStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    visual_contrast: None | bool = field(
+    visual_contrast: bool | None = field(
         default=None,
         metadata={
             "name": "VisualContrast",

@@ -32,7 +32,7 @@ class Modification:
     class Meta:
         name = "MODIFICATION"
 
-    change: None | MultiLanguageOverviewParagraph = field(
+    change: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "CHANGE",
@@ -40,7 +40,7 @@ class Modification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reason: None | MultiLanguageOverviewParagraph = field(
+    reason: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "REASON",
@@ -48,14 +48,14 @@ class Modification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

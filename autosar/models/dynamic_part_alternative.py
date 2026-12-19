@@ -44,7 +44,7 @@ class DynamicPartAlternative:
     class Meta:
         name = "DYNAMIC-PART-ALTERNATIVE"
 
-    i_pdu_ref: None | DynamicPartAlternative.IPduRef = field(
+    i_pdu_ref: DynamicPartAlternative.IPduRef | None = field(
         default=None,
         metadata={
             "name": "I-PDU-REF",
@@ -52,7 +52,7 @@ class DynamicPartAlternative:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    initial_dynamic_part: None | Boolean = field(
+    initial_dynamic_part: Boolean | None = field(
         default=None,
         metadata={
             "name": "INITIAL-DYNAMIC-PART",
@@ -60,7 +60,7 @@ class DynamicPartAlternative:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    selector_field_code: None | Integer = field(
+    selector_field_code: Integer | None = field(
         default=None,
         metadata={
             "name": "SELECTOR-FIELD-CODE",
@@ -68,14 +68,14 @@ class DynamicPartAlternative:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

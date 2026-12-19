@@ -34,7 +34,7 @@ class HierarchyType(HierarchyBaseType):
         formal level structure.
     """
 
-    level: None | LevelType = field(
+    level: LevelType | None = field(
         default=None,
         metadata={
             "name": "Level",

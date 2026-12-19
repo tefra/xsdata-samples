@@ -20,7 +20,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    is_operational: None | bool = field(
+    is_operational: bool | None = field(
         default=None,
         metadata={
             "name": "IsOperational",
@@ -28,7 +28,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_renting: None | bool = field(
+    is_renting: bool | None = field(
         default=None,
         metadata={
             "name": "IsRenting",
@@ -36,7 +36,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    is_accepting_returns: None | bool = field(
+    is_accepting_returns: bool | None = field(
         default=None,
         metadata={
             "name": "IsAcceptingReturns",
@@ -44,7 +44,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    available_vehicles: None | int = field(
+    available_vehicles: int | None = field(
         default=None,
         metadata={
             "name": "AvailableVehicles",
@@ -52,7 +52,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    disabled_vehicles: None | int = field(
+    disabled_vehicles: int | None = field(
         default=None,
         metadata={
             "name": "DisabledVehicles",
@@ -60,7 +60,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    available_docks: None | int = field(
+    available_docks: int | None = field(
         default=None,
         metadata={
             "name": "AvailableDocks",
@@ -68,7 +68,7 @@ class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    disabled_docks: None | int = field(
+    disabled_docks: int | None = field(
         default=None,
         metadata={
             "name": "DisabledDocks",

@@ -16,7 +16,7 @@ class AliasStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    identifier_type: None | str = field(
+    identifier_type: str | None = field(
         default=None,
         metadata={
             "name": "IdentifierType",

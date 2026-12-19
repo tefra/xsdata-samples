@@ -28,28 +28,28 @@ class TypeVoucherInformationHistory1:
     class Meta:
         name = "typeVoucherInformationHistory"
 
-    voucher_type: None | TypeVoucherType2 = field(
+    voucher_type: TypeVoucherType2 | None = field(
         default=None,
         metadata={
             "name": "VoucherType",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    confirmation_number: None | str = field(
+    confirmation_number: str | None = field(
         default=None,
         metadata={
             "name": "ConfirmationNumber",
             "type": "Attribute",
         },
     )
-    account_name: None | str = field(
+    account_name: str | None = field(
         default=None,
         metadata={
             "name": "AccountName",

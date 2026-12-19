@@ -36,14 +36,14 @@ class SimpleComponentValueType:
             "type": "Attribute",
         },
     )
-    lang: None | str = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    valid_from: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    valid_from: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "validFrom",
@@ -51,7 +51,7 @@ class SimpleComponentValueType:
             "pattern": r".{5}A1.*",
         },
     )
-    valid_to: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    valid_to: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "validTo",

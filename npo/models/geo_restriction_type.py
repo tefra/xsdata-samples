@@ -16,26 +16,26 @@ class GeoRestrictionType:
         name = "geoRestrictionType"
 
     value: str = field()
-    region_id: None | GeoRestrictionEnum = field(
+    region_id: GeoRestrictionEnum | None = field(
         default=None,
         metadata={
             "name": "regionId",
             "type": "Attribute",
         },
     )
-    start: None | XmlDateTime = field(
+    start: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    stop: None | XmlDateTime = field(
+    stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    platform: None | PlatformTypeEnum = field(
+    platform: PlatformTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",

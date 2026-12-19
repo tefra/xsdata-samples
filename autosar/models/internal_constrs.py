@@ -44,7 +44,7 @@ class InternalConstrs:
     class Meta:
         name = "INTERNAL-CONSTRS"
 
-    lower_limit: None | Limit = field(
+    lower_limit: Limit | None = field(
         default=None,
         metadata={
             "name": "LOWER-LIMIT",
@@ -52,7 +52,7 @@ class InternalConstrs:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_limit: None | Limit = field(
+    upper_limit: Limit | None = field(
         default=None,
         metadata={
             "name": "UPPER-LIMIT",
@@ -60,7 +60,7 @@ class InternalConstrs:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    scale_constrs: None | InternalConstrs.ScaleConstrs = field(
+    scale_constrs: InternalConstrs.ScaleConstrs | None = field(
         default=None,
         metadata={
             "name": "SCALE-CONSTRS",
@@ -68,7 +68,7 @@ class InternalConstrs:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_gradient: None | NumericalValue = field(
+    max_gradient: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "MAX-GRADIENT",
@@ -76,7 +76,7 @@ class InternalConstrs:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_diff: None | NumericalValue = field(
+    max_diff: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "MAX-DIFF",
@@ -84,7 +84,7 @@ class InternalConstrs:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    monotony: None | MonotonyEnum = field(
+    monotony: MonotonyEnum | None = field(
         default=None,
         metadata={
             "name": "MONOTONY",
@@ -92,14 +92,14 @@ class InternalConstrs:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

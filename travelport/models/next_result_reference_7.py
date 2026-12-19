@@ -28,7 +28,7 @@ class NextResultReference7:
             "white_space": "collapse",
         }
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",

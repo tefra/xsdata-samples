@@ -41,7 +41,7 @@ class PersistencyRedundancyMOutOfN:
     class Meta:
         name = "PERSISTENCY-REDUNDANCY-M-OUT-OF-N"
 
-    scope: None | PersistencyRedundancyHandlingScopeEnum = field(
+    scope: PersistencyRedundancyHandlingScopeEnum | None = field(
         default=None,
         metadata={
             "name": "SCOPE",
@@ -49,7 +49,7 @@ class PersistencyRedundancyMOutOfN:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    m: None | PositiveInteger = field(
+    m: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "M",
@@ -57,7 +57,7 @@ class PersistencyRedundancyMOutOfN:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    n: None | PositiveInteger = field(
+    n: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "N",
@@ -65,14 +65,14 @@ class PersistencyRedundancyMOutOfN:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

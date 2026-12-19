@@ -112,7 +112,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ISignalIPduGroup.ShortNameFragments = field(
+    short_name_fragments: ISignalIPduGroup.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -120,7 +120,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -128,7 +128,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -136,7 +136,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -144,7 +144,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -152,7 +152,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -160,7 +160,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ISignalIPduGroup.Annotations = field(
+    annotations: ISignalIPduGroup.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -168,7 +168,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -176,7 +176,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    communication_direction: None | CommunicationDirectionType = field(
+    communication_direction: CommunicationDirectionType | None = field(
         default=None,
         metadata={
             "name": "COMMUNICATION-DIRECTION",
@@ -184,7 +184,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    communication_mode: None | String = field(
+    communication_mode: String | None = field(
         default=None,
         metadata={
             "name": "COMMUNICATION-MODE",
@@ -193,7 +193,7 @@ class ISignalIPduGroup:
         },
     )
     contained_i_signal_i_pdu_group_refs: (
-        None | ISignalIPduGroup.ContainedISignalIPduGroupRefs
+        ISignalIPduGroup.ContainedISignalIPduGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -202,7 +202,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_signal_i_pdus: None | ISignalIPduGroup.ISignalIPdus = field(
+    i_signal_i_pdus: ISignalIPduGroup.ISignalIPdus | None = field(
         default=None,
         metadata={
             "name": "I-SIGNAL-I-PDUS",
@@ -210,7 +210,7 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_pdus: None | ISignalIPduGroup.NmPdus = field(
+    nm_pdus: ISignalIPduGroup.NmPdus | None = field(
         default=None,
         metadata={
             "name": "NM-PDUS",
@@ -218,14 +218,14 @@ class ISignalIPduGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -233,7 +233,7 @@ class ISignalIPduGroup:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

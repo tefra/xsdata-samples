@@ -44,7 +44,7 @@ class AirCancelReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    continuity_check_override: None | ContinuityCheckOverride1 = field(
+    continuity_check_override: ContinuityCheckOverride1 | None = field(
         default=None,
         metadata={
             "name": "ContinuityCheckOverride",
@@ -77,7 +77,7 @@ class AirCancelReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    file_finishing_info: None | FileFinishingInfo1 = field(
+    file_finishing_info: FileFinishingInfo1 | None = field(
         default=None,
         metadata={
             "name": "FileFinishingInfo",

@@ -25,7 +25,7 @@ class BrandInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -40,14 +40,14 @@ class BrandInfo:
             "max_length": 19,
         }
     )
-    air_pricing_info_ref: None | str = field(
+    air_pricing_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirPricingInfoRef",
             "type": "Attribute",
         },
     )
-    fare_info_ref: None | str = field(
+    fare_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "FareInfoRef",

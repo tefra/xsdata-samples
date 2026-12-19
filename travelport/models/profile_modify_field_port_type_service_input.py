@@ -13,7 +13,7 @@ class ProfileModifyFieldPortTypeServiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
-    header: None | object = field(
+    header: object | None = field(
         default=None,
         metadata={
             "name": "Header",

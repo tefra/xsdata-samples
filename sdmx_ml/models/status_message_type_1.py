@@ -37,7 +37,7 @@ class StatusMessageType1:
             "min_occurs": 1,
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

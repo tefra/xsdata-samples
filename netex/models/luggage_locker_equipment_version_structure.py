@@ -15,7 +15,7 @@ class LuggageLockerEquipmentVersionStructure(SiteEquipmentVersionStructure):
     class Meta:
         name = "LuggageLockerEquipment_VersionStructure"
 
-    number_of_lockers: None | int = field(
+    number_of_lockers: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfLockers",
@@ -23,7 +23,7 @@ class LuggageLockerEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    locker_width: None | Decimal = field(
+    locker_width: Decimal | None = field(
         default=None,
         metadata={
             "name": "LockerWidth",
@@ -31,7 +31,7 @@ class LuggageLockerEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    locker_height: None | Decimal = field(
+    locker_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "LockerHeight",
@@ -39,7 +39,7 @@ class LuggageLockerEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    locker_depth: None | Decimal = field(
+    locker_depth: Decimal | None = field(
         default=None,
         metadata={
             "name": "LockerDepth",
@@ -47,7 +47,7 @@ class LuggageLockerEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    locker_type: None | LockerTypeEnumeration = field(
+    locker_type: LockerTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "LockerType",
@@ -55,7 +55,7 @@ class LuggageLockerEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    locking_type: None | LockingTypeEnumeration = field(
+    locking_type: LockingTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "LockingType",
@@ -63,7 +63,7 @@ class LuggageLockerEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wheelchair_accepted: None | bool = field(
+    wheelchair_accepted: bool | None = field(
         default=None,
         metadata={
             "name": "WheelchairAccepted",
@@ -71,7 +71,7 @@ class LuggageLockerEquipmentVersionStructure(SiteEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    blind_accessible: None | bool = field(
+    blind_accessible: bool | None = field(
         default=None,
         metadata={
             "name": "BlindAccessible",

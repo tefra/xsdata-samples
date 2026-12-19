@@ -47,7 +47,7 @@ class AlertCPoint:
             "max_length": 1024,
         }
     )
-    alert_cpoint_extension: None | ExtensionType = field(
+    alert_cpoint_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "alertCPointExtension",

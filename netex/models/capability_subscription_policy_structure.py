@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilitySubscriptionPolicyStructure:
-    has_incremental_updates: None | bool = field(
+    has_incremental_updates: bool | None = field(
         default=None,
         metadata={
             "name": "HasIncrementalUpdates",
@@ -16,7 +16,7 @@ class CapabilitySubscriptionPolicyStructure:
             "empty_value": "true",
         },
     )
-    has_change_sensitivity: None | bool = field(
+    has_change_sensitivity: bool | None = field(
         default=None,
         metadata={
             "name": "HasChangeSensitivity",

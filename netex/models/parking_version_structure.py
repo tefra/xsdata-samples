@@ -37,7 +37,7 @@ class ParkingVersionStructure(SiteVersionStructure):
     class Meta:
         name = "Parking_VersionStructure"
 
-    path_links: None | SitePathLinksRelStructure = field(
+    path_links: SitePathLinksRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathLinks",
@@ -45,7 +45,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_junctions: None | PathJunctionsRelStructure = field(
+    path_junctions: PathJunctionsRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathJunctions",
@@ -53,14 +53,14 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accesses: None | AccessesRelStructure = field(
+    accesses: AccessesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    navigation_paths: None | NavigationPathsRelStructure = field(
+    navigation_paths: NavigationPathsRelStructure | None = field(
         default=None,
         metadata={
             "name": "navigationPaths",
@@ -68,7 +68,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: None | str = field(
+    public_code: str | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -76,7 +76,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -84,7 +84,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_type: None | ParkingTypeEnumeration = field(
+    parking_type: ParkingTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "ParkingType",
@@ -92,7 +92,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_parking_ref: None | TypeOfParkingRef = field(
+    type_of_parking_ref: TypeOfParkingRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfParkingRef",
@@ -109,7 +109,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "tokens": True,
         },
     )
-    vehicle_types: None | TransportTypeRefsRelStructure = field(
+    vehicle_types: TransportTypeRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleTypes",
@@ -117,7 +117,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_layout: None | ParkingLayoutEnumeration = field(
+    parking_layout: ParkingLayoutEnumeration | None = field(
         default=None,
         metadata={
             "name": "ParkingLayout",
@@ -125,7 +125,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    number_of_parking_levels: None | int = field(
+    number_of_parking_levels: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfParkingLevels",
@@ -133,7 +133,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    principal_capacity: None | int = field(
+    principal_capacity: int | None = field(
         default=None,
         metadata={
             "name": "PrincipalCapacity",
@@ -141,7 +141,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    total_capacity: None | int = field(
+    total_capacity: int | None = field(
         default=None,
         metadata={
             "name": "TotalCapacity",
@@ -149,7 +149,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    overnight_parking_permitted: None | bool = field(
+    overnight_parking_permitted: bool | None = field(
         default=None,
         metadata={
             "name": "OvernightParkingPermitted",
@@ -157,7 +157,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prohibited_for_hazardous_materials: None | bool = field(
+    prohibited_for_hazardous_materials: bool | None = field(
         default=None,
         metadata={
             "name": "ProhibitedForHazardousMaterials",
@@ -166,7 +166,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "empty_value": "true",
         },
     )
-    recharging_available: None | bool = field(
+    recharging_available: bool | None = field(
         default=None,
         metadata={
             "name": "RechargingAvailable",
@@ -174,7 +174,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    secure: None | bool = field(
+    secure: bool | None = field(
         default=None,
         metadata={
             "name": "Secure",
@@ -182,7 +182,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    real_time_occupancy_available: None | bool = field(
+    real_time_occupancy_available: bool | None = field(
         default=None,
         metadata={
             "name": "RealTimeOccupancyAvailable",
@@ -210,7 +210,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "tokens": True,
         },
     )
-    types_of_payment_method: None | TypeOfPaymentMethodRefsRelStructure = (
+    types_of_payment_method: TypeOfPaymentMethodRefsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -220,7 +220,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             },
         )
     )
-    default_currency: None | str = field(
+    default_currency: str | None = field(
         default=None,
         metadata={
             "name": "DefaultCurrency",
@@ -252,7 +252,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "tokens": True,
         },
     )
-    parking_reservation: None | ParkingReservationEnumeration = field(
+    parking_reservation: ParkingReservationEnumeration | None = field(
         default=None,
         metadata={
             "name": "ParkingReservation",
@@ -260,7 +260,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_url: None | str = field(
+    booking_url: str | None = field(
         default=None,
         metadata={
             "name": "BookingUrl",
@@ -268,7 +268,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    payment_by_mobile: None | PaymentByMobileStructure = field(
+    payment_by_mobile: PaymentByMobileStructure | None = field(
         default=None,
         metadata={
             "name": "PaymentByMobile",
@@ -276,7 +276,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    free_parking_out_of_hours: None | bool = field(
+    free_parking_out_of_hours: bool | None = field(
         default=None,
         metadata={
             "name": "FreeParkingOutOfHours",
@@ -285,7 +285,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "empty_value": "true",
         },
     )
-    parking_properties: None | ParkingPropertiesRelStructure = field(
+    parking_properties: ParkingPropertiesRelStructure | None = field(
         default=None,
         metadata={
             "name": "parkingProperties",
@@ -293,7 +293,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_areas: None | ParkingAreasRelStructure = field(
+    parking_areas: ParkingAreasRelStructure | None = field(
         default=None,
         metadata={
             "name": "parkingAreas",
@@ -301,7 +301,7 @@ class ParkingVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_entrances: None | ParkingEntrancesForVehiclesRelStructure = field(
+    vehicle_entrances: ParkingEntrancesForVehiclesRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleEntrances",

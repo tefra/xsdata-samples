@@ -18,7 +18,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
     class Meta:
         name = "FlexibleQuay_VersionStructure"
 
-    name_suffix: None | MultilingualString = field(
+    name_suffix: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "NameSuffix",
@@ -26,7 +26,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_names: None | AlternativeNamesRelStructure = field(
+    alternative_names: AlternativeNamesRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeNames",
@@ -34,7 +34,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_stop_place_ref: None | FlexibleStopPlaceRef = field(
+    flexible_stop_place_ref: FlexibleStopPlaceRef | None = field(
         default=None,
         metadata={
             "name": "FlexibleStopPlaceRef",
@@ -42,7 +42,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -50,7 +50,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    boarding_use: None | bool = field(
+    boarding_use: bool | None = field(
         default=None,
         metadata={
             "name": "BoardingUse",
@@ -59,7 +59,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
             "empty_value": "true",
         },
     )
-    alighting_use: None | bool = field(
+    alighting_use: bool | None = field(
         default=None,
         metadata={
             "name": "AlightingUse",
@@ -68,7 +68,7 @@ class FlexibleQuayVersionStructure(PlaceVersionStructure):
             "empty_value": "true",
         },
     )
-    public_code: None | str = field(
+    public_code: str | None = field(
         default=None,
         metadata={
             "name": "PublicCode",

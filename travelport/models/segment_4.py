@@ -52,35 +52,35 @@ class Segment4:
             "type": "Attribute",
         }
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    passive: None | bool = field(
+    passive: bool | None = field(
         default=None,
         metadata={
             "name": "Passive",
             "type": "Attribute",
         },
     )
-    travel_order: None | int = field(
+    travel_order: int | None = field(
         default=None,
         metadata={
             "name": "TravelOrder",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus5 = field(
+    el_stat: TypeElementStatus5 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

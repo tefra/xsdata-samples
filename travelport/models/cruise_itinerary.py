@@ -41,49 +41,49 @@ class CruiseItinerary:
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    departure_date: None | XmlDate = field(
+    departure_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",
             "type": "Attribute",
         },
     )
-    departure_time: None | XmlTime = field(
+    departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
             "type": "Attribute",
         },
     )
-    arrival_date: None | XmlDate = field(
+    arrival_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ArrivalDate",
             "type": "Attribute",
         },
     )
-    arrival_time: None | XmlTime = field(
+    arrival_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
             "type": "Attribute",
         },
     )
-    boarding_date: None | XmlDate = field(
+    boarding_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BoardingDate",
             "type": "Attribute",
         },
     )
-    boarding_time: None | XmlTime = field(
+    boarding_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "BoardingTime",
             "type": "Attribute",
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -92,7 +92,7 @@ class CruiseItinerary:
             "white_space": "collapse",
         },
     )
-    port_name: None | str = field(
+    port_name: str | None = field(
         default=None,
         metadata={
             "name": "PortName",
@@ -101,7 +101,7 @@ class CruiseItinerary:
             "max_length": 20,
         },
     )
-    port_indicator: None | str = field(
+    port_indicator: str | None = field(
         default=None,
         metadata={
             "name": "PortIndicator",

@@ -47,7 +47,7 @@ class ExchangeSourceType:
         co_host_id: CoHostID
     """
 
-    booking_channel: None | SourceBookingChannelType = field(
+    booking_channel: SourceBookingChannelType | None = field(
         default=None,
         metadata={
             "name": "BookingChannel",
@@ -55,7 +55,7 @@ class ExchangeSourceType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    agent_sine: None | str = field(
+    agent_sine: str | None = field(
         default=None,
         metadata={
             "name": "AgentSine",
@@ -64,7 +64,7 @@ class ExchangeSourceType:
             "max_length": 16,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -73,7 +73,7 @@ class ExchangeSourceType:
             "max_length": 16,
         },
     )
-    isocountry: None | str = field(
+    isocountry: str | None = field(
         default=None,
         metadata={
             "name": "ISOCountry",
@@ -81,7 +81,7 @@ class ExchangeSourceType:
             "pattern": r"[a-zA-Z]{2}",
         },
     )
-    isocurrency: None | str = field(
+    isocurrency: str | None = field(
         default=None,
         metadata={
             "name": "ISOCurrency",
@@ -89,7 +89,7 @@ class ExchangeSourceType:
             "pattern": r"[a-zA-Z]{3}",
         },
     )
-    agent_duty_code: None | str = field(
+    agent_duty_code: str | None = field(
         default=None,
         metadata={
             "name": "AgentDutyCode",
@@ -98,7 +98,7 @@ class ExchangeSourceType:
             "max_length": 16,
         },
     )
-    airline_vendor_id: None | str = field(
+    airline_vendor_id: str | None = field(
         default=None,
         metadata={
             "name": "AirlineVendorID",
@@ -106,7 +106,7 @@ class ExchangeSourceType:
             "pattern": r"[A-Z0-9]{2,3}",
         },
     )
-    airport_code: None | str = field(
+    airport_code: str | None = field(
         default=None,
         metadata={
             "name": "AirportCode",
@@ -114,7 +114,7 @@ class ExchangeSourceType:
             "pattern": r"[A-Z0-9]{3,5}",
         },
     )
-    first_depart_point: None | str = field(
+    first_depart_point: str | None = field(
         default=None,
         metadata={
             "name": "FirstDepartPoint",
@@ -123,7 +123,7 @@ class ExchangeSourceType:
             "max_length": 3,
         },
     )
-    ersp_user_id: None | str = field(
+    ersp_user_id: str | None = field(
         default=None,
         metadata={
             "name": "ERSP_UserID",
@@ -132,7 +132,7 @@ class ExchangeSourceType:
             "max_length": 16,
         },
     )
-    personal_city_code: None | str = field(
+    personal_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PersonalCityCode",
@@ -140,7 +140,7 @@ class ExchangeSourceType:
             "pattern": r"[0-9A-Z]{3,4}",
         },
     )
-    accounting_code: None | str = field(
+    accounting_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountingCode",
@@ -148,7 +148,7 @@ class ExchangeSourceType:
             "pattern": r"[0-9a-zA-Z]{2,3}",
         },
     )
-    office_code: None | str = field(
+    office_code: str | None = field(
         default=None,
         metadata={
             "name": "OfficeCode",
@@ -156,7 +156,7 @@ class ExchangeSourceType:
             "pattern": r"[0-9]{7}",
         },
     )
-    default_ticketing_carrier: None | str = field(
+    default_ticketing_carrier: str | None = field(
         default=None,
         metadata={
             "name": "DefaultTicketingCarrier",
@@ -164,7 +164,7 @@ class ExchangeSourceType:
             "pattern": r"[A-Z0-9]{2}[A-Z]?",
         },
     )
-    airline_channel_code: None | str = field(
+    airline_channel_code: str | None = field(
         default=None,
         metadata={
             "name": "AirlineChannelCode",
@@ -172,7 +172,7 @@ class ExchangeSourceType:
             "pattern": r"[A-Z]{3}",
         },
     )
-    agent_department_code: None | str = field(
+    agent_department_code: str | None = field(
         default=None,
         metadata={
             "name": "AgentDepartmentCode",
@@ -180,7 +180,7 @@ class ExchangeSourceType:
             "max_length": 6,
         },
     )
-    agent_function: None | str = field(
+    agent_function: str | None = field(
         default=None,
         metadata={
             "name": "AgentFunction",
@@ -188,7 +188,7 @@ class ExchangeSourceType:
             "max_length": 3,
         },
     )
-    travel_agency_iata: None | str = field(
+    travel_agency_iata: str | None = field(
         default=None,
         metadata={
             "name": "TravelAgencyIATA",
@@ -196,7 +196,7 @@ class ExchangeSourceType:
             "pattern": r"[0-9]{1,14}",
         },
     )
-    home_agency_iata: None | str = field(
+    home_agency_iata: str | None = field(
         default=None,
         metadata={
             "name": "HomeAgencyIATA",
@@ -204,7 +204,7 @@ class ExchangeSourceType:
             "pattern": r"[0-9]{1,14}",
         },
     )
-    agent_iata: None | str = field(
+    agent_iata: str | None = field(
         default=None,
         metadata={
             "name": "AgentIATA",
@@ -212,14 +212,14 @@ class ExchangeSourceType:
             "pattern": r"[0-9]{1,14}",
         },
     )
-    vendor_crscode: None | str = field(
+    vendor_crscode: str | None = field(
         default=None,
         metadata={
             "name": "VendorCRSCode",
             "type": "Attribute",
         },
     )
-    agent_duty: None | str = field(
+    agent_duty: str | None = field(
         default=None,
         metadata={
             "name": "AgentDuty",
@@ -256,7 +256,7 @@ class ExchangeSourceType:
             "pattern": r"[0-9A-Z]{2,3}",
         }
     )
-    host_carrier: None | str = field(
+    host_carrier: str | None = field(
         default=None,
         metadata={
             "name": "HostCarrier",
@@ -271,7 +271,7 @@ class ExchangeSourceType:
             "type": "Attribute",
         },
     )
-    co_host_id: None | int = field(
+    co_host_id: int | None = field(
         default=None,
         metadata={
             "name": "CoHostID",

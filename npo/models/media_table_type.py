@@ -17,7 +17,7 @@ class MediaTableType:
     class Meta:
         name = "mediaTableType"
 
-    program_table: None | ProgramTableType = field(
+    program_table: ProgramTableType | None = field(
         default=None,
         metadata={
             "name": "programTable",
@@ -26,7 +26,7 @@ class MediaTableType:
             "doc": "A table with all program objects in this container",
         },
     )
-    group_table: None | GroupTableType = field(
+    group_table: GroupTableType | None = field(
         default=None,
         metadata={
             "name": "groupTable",
@@ -35,7 +35,7 @@ class MediaTableType:
             "doc": "A table with all group objects in this container",
         },
     )
-    location_table: None | LocationTableType = field(
+    location_table: LocationTableType | None = field(
         default=None,
         metadata={
             "name": "locationTable",
@@ -43,7 +43,7 @@ class MediaTableType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    schedule: None | Schedule = field(
+    schedule: Schedule | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -51,20 +51,20 @@ class MediaTableType:
             "doc": "A table with all schedule information in this container",
         },
     )
-    publisher: None | str = field(
+    publisher: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publication_time: None | XmlDateTime = field(
+    publication_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publicationTime",
             "type": "Attribute",
         },
     )
-    version: None | int = field(
+    version: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

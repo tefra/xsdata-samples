@@ -67,7 +67,7 @@ class SenderReceiverToSignalMapping:
     class Meta:
         name = "SENDER-RECEIVER-TO-SIGNAL-MAPPING"
 
-    communication_direction: None | CommunicationDirectionType = field(
+    communication_direction: CommunicationDirectionType | None = field(
         default=None,
         metadata={
             "name": "COMMUNICATION-DIRECTION",
@@ -75,7 +75,7 @@ class SenderReceiverToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_group_refs: None | SenderReceiverToSignalMapping.EventGroupRefs = (
+    event_group_refs: SenderReceiverToSignalMapping.EventGroupRefs | None = (
         field(
             default=None,
             metadata={
@@ -86,7 +86,7 @@ class SenderReceiverToSignalMapping:
         )
     )
     event_handler_refs: (
-        None | SenderReceiverToSignalMapping.EventHandlerRefs
+        SenderReceiverToSignalMapping.EventHandlerRefs | None
     ) = field(
         default=None,
         metadata={
@@ -95,7 +95,7 @@ class SenderReceiverToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -104,7 +104,7 @@ class SenderReceiverToSignalMapping:
         },
     )
     service_instance_refs: (
-        None | SenderReceiverToSignalMapping.ServiceInstanceRefs
+        SenderReceiverToSignalMapping.ServiceInstanceRefs | None
     ) = field(
         default=None,
         metadata={
@@ -113,7 +113,7 @@ class SenderReceiverToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -121,7 +121,7 @@ class SenderReceiverToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_element_iref: None | VariableDataPrototypeInSystemInstanceRef = field(
+    data_element_iref: VariableDataPrototypeInSystemInstanceRef | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-IREF",
@@ -129,7 +129,7 @@ class SenderReceiverToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sender_to_signal_text_table_mapping: None | TextTableMapping = field(
+    sender_to_signal_text_table_mapping: TextTableMapping | None = field(
         default=None,
         metadata={
             "name": "SENDER-TO-SIGNAL-TEXT-TABLE-MAPPING",
@@ -137,7 +137,7 @@ class SenderReceiverToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    signal_to_receiver_text_table_mapping: None | TextTableMapping = field(
+    signal_to_receiver_text_table_mapping: TextTableMapping | None = field(
         default=None,
         metadata={
             "name": "SIGNAL-TO-RECEIVER-TEXT-TABLE-MAPPING",
@@ -145,7 +145,7 @@ class SenderReceiverToSignalMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    system_signal_ref: None | SenderReceiverToSignalMapping.SystemSignalRef = (
+    system_signal_ref: SenderReceiverToSignalMapping.SystemSignalRef | None = (
         field(
             default=None,
             metadata={
@@ -155,14 +155,14 @@ class SenderReceiverToSignalMapping:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -1024,12 +1024,12 @@ obj = PublicationDelivery(
                                                                     version='01',
                                                                     amount=Decimal('21.00'),
                                                                     currency='EUR',
-                                                                    units=Decimal('1'),
+                                                                    units=Decimal(1),
                                                                     discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=LimitingRule(
                                                                         id='tlx:Trilex@Tariff@Tagesticket@price_per_person',
                                                                         version='01',
-                                                                        minimum_price=Decimal('7'),
-                                                                        minimum_limit_price=Decimal('21')
+                                                                        minimum_price=Decimal(7),
+                                                                        minimum_limit_price=Decimal(21)
                                                                     ),
                                                                     can_be_cumulative=False,
                                                                     choice=GroupTicketRef(
@@ -1048,7 +1048,7 @@ obj = PublicationDelivery(
                                                                     version='01',
                                                                     amount=Decimal('28.00'),
                                                                     currency='EUR',
-                                                                    units=Decimal('2'),
+                                                                    units=Decimal(2),
                                                                     rule_step_results=PriceRuleStepResultsRelStructure(
                                                                         rule_step_result=[
                                                                             PriceRuleStepResultStructure(
@@ -1058,7 +1058,7 @@ obj = PublicationDelivery(
                                                                                     ref='tlx:Trilex@Tariff@Tagesticket@1'
                                                                                 ),
                                                                                 adjustment_amount=Decimal('7.00'),
-                                                                                adjustment_units=Decimal('2'),
+                                                                                adjustment_units=Decimal(2),
                                                                                 discounting_rule_ref_or_pricing_rule_ref=LimitingRuleRef(
                                                                                     value='',
                                                                                     version='01',
@@ -1086,7 +1086,7 @@ obj = PublicationDelivery(
                                                                     version='01',
                                                                     amount=Decimal('28.00'),
                                                                     currency='EUR',
-                                                                    units=Decimal('3'),
+                                                                    units=Decimal(3),
                                                                     rule_step_results=PriceRuleStepResultsRelStructure(
                                                                         rule_step_result=[
                                                                             PriceRuleStepResultStructure(
@@ -1096,7 +1096,7 @@ obj = PublicationDelivery(
                                                                                     ref='tlx:Trilex@Tariff@Tagesticket@1'
                                                                                 ),
                                                                                 adjustment_amount=Decimal('7.00'),
-                                                                                adjustment_units=Decimal('3'),
+                                                                                adjustment_units=Decimal(3),
                                                                                 discounting_rule_ref_or_pricing_rule_ref=LimitingRuleRef(
                                                                                     value='',
                                                                                     version='01',
@@ -1124,7 +1124,7 @@ obj = PublicationDelivery(
                                                                     version='01',
                                                                     amount=Decimal('35.00'),
                                                                     currency='EUR',
-                                                                    units=Decimal('4'),
+                                                                    units=Decimal(4),
                                                                     rule_step_results=PriceRuleStepResultsRelStructure(
                                                                         rule_step_result=[
                                                                             PriceRuleStepResultStructure(
@@ -1134,7 +1134,7 @@ obj = PublicationDelivery(
                                                                                     ref='tlx:Trilex@Tariff@Tagesticket@1'
                                                                                 ),
                                                                                 adjustment_amount=Decimal('7.00'),
-                                                                                adjustment_units=Decimal('4'),
+                                                                                adjustment_units=Decimal(4),
                                                                                 discounting_rule_ref_or_pricing_rule_ref=LimitingRuleRef(
                                                                                     value='',
                                                                                     version='01',
@@ -1162,7 +1162,7 @@ obj = PublicationDelivery(
                                                                     version='01',
                                                                     amount=Decimal('49.00'),
                                                                     currency='EUR',
-                                                                    units=Decimal('5'),
+                                                                    units=Decimal(5),
                                                                     rule_step_results=PriceRuleStepResultsRelStructure(
                                                                         rule_step_result=[
                                                                             PriceRuleStepResultStructure(
@@ -1172,7 +1172,7 @@ obj = PublicationDelivery(
                                                                                     ref='tlx:Trilex@Tariff@Tagesticket@1'
                                                                                 ),
                                                                                 adjustment_amount=Decimal('7.00'),
-                                                                                adjustment_units=Decimal('5'),
+                                                                                adjustment_units=Decimal(5),
                                                                                 discounting_rule_ref_or_pricing_rule_ref=LimitingRuleRef(
                                                                                     value='',
                                                                                     version='01',
@@ -1470,7 +1470,7 @@ obj = PublicationDelivery(
                                                                 version='01',
                                                                 amount=Decimal('35.00'),
                                                                 currency='EUR',
-                                                                units=Decimal('1'),
+                                                                units=Decimal(1),
                                                                 can_be_cumulative=False
                                                             ),
                                                             SalesOfferPackagePrice(
@@ -1478,7 +1478,7 @@ obj = PublicationDelivery(
                                                                 version='01',
                                                                 amount=Decimal('69.00'),
                                                                 currency='EUR',
-                                                                units=Decimal('2'),
+                                                                units=Decimal(2),
                                                                 can_be_cumulative=False
                                                             ),
                                                             SalesOfferPackagePrice(
@@ -1486,7 +1486,7 @@ obj = PublicationDelivery(
                                                                 version='01',
                                                                 amount=Decimal('89.00'),
                                                                 currency='EUR',
-                                                                units=Decimal('3'),
+                                                                units=Decimal(3),
                                                                 can_be_cumulative=False
                                                             ),
                                                             SalesOfferPackagePrice(
@@ -1494,7 +1494,7 @@ obj = PublicationDelivery(
                                                                 version='01',
                                                                 amount=Decimal('94.00'),
                                                                 currency='EUR',
-                                                                units=Decimal('4'),
+                                                                units=Decimal(4),
                                                                 can_be_cumulative=False
                                                             ),
                                                             SalesOfferPackagePrice(
@@ -1502,7 +1502,7 @@ obj = PublicationDelivery(
                                                                 version='01',
                                                                 amount=Decimal('99.00'),
                                                                 currency='EUR',
-                                                                units=Decimal('5'),
+                                                                units=Decimal(5),
                                                                 can_be_cumulative=False
                                                             ),
                                                         ]
@@ -7751,7 +7751,7 @@ obj = PublicationDelivery(
                                                                     ref='tlx:Trilex@Tariff@Tagesticket@4'
                                                                 ),
                                                                 amount=Decimal('42.00'),
-                                                                units=Decimal('4'),
+                                                                units=Decimal(4),
                                                                 start_of_validity=XmlDateTime(2018, 7, 8, 1, 7, 0),
                                                                 specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                                     specific_parameter_assignment=[

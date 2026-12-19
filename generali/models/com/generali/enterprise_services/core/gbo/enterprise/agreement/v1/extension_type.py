@@ -34,7 +34,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class ExtensionType:
-    effective_date: None | DateTimeType = field(
+    effective_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
@@ -42,7 +42,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    end_date: None | DateTimeType = field(
+    end_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -50,7 +50,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    retroactive_date: None | DateTimeType = field(
+    retroactive_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "RetroactiveDate",
@@ -58,7 +58,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    term_date: None | DateTimeType = field(
+    term_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "TermDate",
@@ -66,7 +66,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    premium: None | PremiumType = field(
+    premium: PremiumType | None = field(
         default=None,
         metadata={
             "name": "Premium",
@@ -74,7 +74,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    exposures: None | ExposuresType = field(
+    exposures: ExposuresType | None = field(
         default=None,
         metadata={
             "name": "Exposures",
@@ -82,7 +82,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductibles: None | DeductiblesType = field(
+    deductibles: DeductiblesType | None = field(
         default=None,
         metadata={
             "name": "Deductibles",
@@ -90,7 +90,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    clauses: None | ClausesType = field(
+    clauses: ClausesType | None = field(
         default=None,
         metadata={
             "name": "Clauses",
@@ -98,7 +98,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    limits: None | LimitsType = field(
+    limits: LimitsType | None = field(
         default=None,
         metadata={
             "name": "Limits",
@@ -113,7 +113,7 @@ class ExtensionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    geographical_scope: None | GeographicalScope = field(
+    geographical_scope: GeographicalScope | None = field(
         default=None,
         metadata={
             "name": "GeographicalScope",

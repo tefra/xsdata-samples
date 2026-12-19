@@ -30,7 +30,7 @@ class UniversalRecordImportReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    file_finishing_info: None | FileFinishingInfo1 = field(
+    file_finishing_info: FileFinishingInfo1 | None = field(
         default=None,
         metadata={
             "name": "FileFinishingInfo",
@@ -53,7 +53,7 @@ class UniversalRecordImportReq(BaseReq1):
             "max_length": 15,
         }
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
@@ -62,7 +62,7 @@ class UniversalRecordImportReq(BaseReq1):
             "max_length": 8,
         },
     )
-    return_unmasked_data: None | bool = field(
+    return_unmasked_data: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnUnmaskedData",

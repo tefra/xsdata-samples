@@ -12,7 +12,7 @@ class RangeFacetResultItem(FacetResultItem):
     class Meta:
         name = "rangeFacetResultItem"
 
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

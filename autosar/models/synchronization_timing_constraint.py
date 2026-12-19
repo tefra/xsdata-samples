@@ -140,7 +140,7 @@ class SynchronizationTimingConstraint:
         }
     )
     short_name_fragments: (
-        None | SynchronizationTimingConstraint.ShortNameFragments
+        SynchronizationTimingConstraint.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -149,7 +149,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -157,7 +157,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -165,7 +165,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -173,7 +173,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -181,7 +181,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -189,7 +189,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SynchronizationTimingConstraint.Annotations = field(
+    annotations: SynchronizationTimingConstraint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -197,7 +197,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | SynchronizationTimingConstraint.TraceRefs = field(
+    trace_refs: SynchronizationTimingConstraint.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -206,7 +206,7 @@ class SynchronizationTimingConstraint:
         },
     )
     timing_condition_ref: (
-        None | SynchronizationTimingConstraint.TimingConditionRef
+        SynchronizationTimingConstraint.TimingConditionRef | None
     ) = field(
         default=None,
         metadata={
@@ -215,7 +215,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -223,7 +223,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_occurrence_kind: None | EventOccurrenceKindEnum = field(
+    event_occurrence_kind: EventOccurrenceKindEnum | None = field(
         default=None,
         metadata={
             "name": "EVENT-OCCURRENCE-KIND",
@@ -231,7 +231,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    scope_event_refs: None | SynchronizationTimingConstraint.ScopeEventRefs = (
+    scope_event_refs: SynchronizationTimingConstraint.ScopeEventRefs | None = (
         field(
             default=None,
             metadata={
@@ -241,7 +241,7 @@ class SynchronizationTimingConstraint:
             },
         )
     )
-    scope_refs: None | SynchronizationTimingConstraint.ScopeRefs = field(
+    scope_refs: SynchronizationTimingConstraint.ScopeRefs | None = field(
         default=None,
         metadata={
             "name": "SCOPE-REFS",
@@ -249,7 +249,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    synchronization_constraint_type: None | SynchronizationTypeEnum = field(
+    synchronization_constraint_type: SynchronizationTypeEnum | None = field(
         default=None,
         metadata={
             "name": "SYNCHRONIZATION-CONSTRAINT-TYPE",
@@ -257,7 +257,7 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tolerance: None | MultidimensionalTime = field(
+    tolerance: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "TOLERANCE",
@@ -265,14 +265,14 @@ class SynchronizationTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -280,7 +280,7 @@ class SynchronizationTimingConstraint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

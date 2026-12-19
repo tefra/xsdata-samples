@@ -15,7 +15,7 @@ class UnitedNationsHistory2:
         name = "UnitedNationsHistory"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",

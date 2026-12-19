@@ -43,7 +43,7 @@ class VehiclePreference1(TypeBasePreference1):
         name = "VehiclePreference"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    corporate_id: None | str = field(
+    corporate_id: str | None = field(
         default=None,
         metadata={
             "name": "CorporateID",
@@ -51,21 +51,21 @@ class VehiclePreference1(TypeBasePreference1):
             "max_length": 25,
         },
     )
-    pick_up_start_date: None | XmlDate = field(
+    pick_up_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "PickUpStartDate",
             "type": "Attribute",
         },
     )
-    pick_up_end_date: None | XmlDate = field(
+    pick_up_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "PickUpEndDate",
             "type": "Attribute",
         },
     )
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",
@@ -73,7 +73,7 @@ class VehiclePreference1(TypeBasePreference1):
             "max_length": 25,
         },
     )
-    special_equip_misc_travel: None | str = field(
+    special_equip_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "SpecialEquipMiscTravel",
@@ -89,7 +89,7 @@ class VehiclePreference1(TypeBasePreference1):
             "max_length": 4,
         },
     )
-    special_request_misc_travel: None | str = field(
+    special_request_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "SpecialRequestMiscTravel",
@@ -97,7 +97,7 @@ class VehiclePreference1(TypeBasePreference1):
             "max_length": 6,
         },
     )
-    special_request_ref_category: None | str = field(
+    special_request_ref_category: str | None = field(
         default=None,
         metadata={
             "name": "SpecialRequestRefCategory",
@@ -105,7 +105,7 @@ class VehiclePreference1(TypeBasePreference1):
             "max_length": 3,
         },
     )
-    vehicle_type_misc_travel: None | str = field(
+    vehicle_type_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "VehicleTypeMiscTravel",

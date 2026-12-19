@@ -31,14 +31,14 @@ class Address:
             "pattern": r"0x[0-9a-z]*",
         }
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

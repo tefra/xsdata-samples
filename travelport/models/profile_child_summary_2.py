@@ -63,7 +63,7 @@ class ProfileChildSummary2:
             "max_length": 128,
         }
     )
-    provisioning_code: None | str = field(
+    provisioning_code: str | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
@@ -72,7 +72,7 @@ class ProfileChildSummary2:
             "max_length": 128,
         },
     )
-    hierarchy_level_id: None | str = field(
+    hierarchy_level_id: str | None = field(
         default=None,
         metadata={
             "name": "HierarchyLevelID",
@@ -99,7 +99,7 @@ class ProfileChildSummary2:
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

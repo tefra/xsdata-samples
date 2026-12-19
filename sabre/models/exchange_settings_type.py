@@ -47,28 +47,28 @@ class ExchangeSettingsType:
             "type": "Attribute",
         },
     )
-    reissue_exchange: None | ExchangeSettingsTypeReissueExchange = field(
+    reissue_exchange: ExchangeSettingsTypeReissueExchange | None = field(
         default=None,
         metadata={
             "name": "ReissueExchange",
             "type": "Attribute",
         },
     )
-    branded_results: None | bool = field(
+    branded_results: bool | None = field(
         default=None,
         metadata={
             "name": "BrandedResults",
             "type": "Attribute",
         },
     )
-    miptimeout_threshold: None | int = field(
+    miptimeout_threshold: int | None = field(
         default=None,
         metadata={
             "name": "MIPTimeoutThreshold",
             "type": "Attribute",
         },
     )
-    request_type: None | ExchangeSettingsTypeRequestType = field(
+    request_type: ExchangeSettingsTypeRequestType | None = field(
         default=None,
         metadata={
             "name": "RequestType",

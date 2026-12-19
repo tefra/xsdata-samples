@@ -29,14 +29,14 @@ class FlightTypePrefType:
             "type": "Attribute",
         },
     )
-    flight_type: None | FlightTypeType = field(
+    flight_type: FlightTypeType | None = field(
         default=None,
         metadata={
             "name": "FlightType",
             "type": "Attribute",
         },
     )
-    max_connections: None | int | bool = field(
+    max_connections: int | bool | None = field(
         default=None,
         metadata={
             "name": "MaxConnections",

@@ -23,28 +23,28 @@ class QueueSelectorType:
         Surname as in queue ,supports alpha characters only.
     """
 
-    queue: None | str = field(
+    queue: str | None = field(
         default=None,
         metadata={
             "name": "Queue",
             "type": "Attribute",
         },
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    date_range: None | str = field(
+    date_range: str | None = field(
         default=None,
         metadata={
             "name": "DateRange",
             "type": "Attribute",
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",

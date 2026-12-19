@@ -47,14 +47,14 @@ class PointOfSale6:
             "max_length": 10,
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    iata: None | str = field(
+    iata: str | None = field(
         default=None,
         metadata={
             "name": "IATA",

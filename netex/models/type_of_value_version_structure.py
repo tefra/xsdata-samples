@@ -14,7 +14,7 @@ class TypeOfValueVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "TypeOfValue_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -22,7 +22,7 @@ class TypeOfValueVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -30,7 +30,7 @@ class TypeOfValueVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -38,7 +38,7 @@ class TypeOfValueVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    image: None | str = field(
+    image: str | None = field(
         default=None,
         metadata={
             "name": "Image",
@@ -46,7 +46,7 @@ class TypeOfValueVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "name": "Url",
@@ -54,7 +54,7 @@ class TypeOfValueVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",

@@ -86,7 +86,7 @@ class AirTicketingReq(AirBaseReq):
             "max_occurs": 999,
         },
     )
-    waiver_code: None | WaiverCode = field(
+    waiver_code: WaiverCode | None = field(
         default=None,
         metadata={
             "name": "WaiverCode",
@@ -110,7 +110,7 @@ class AirTicketingReq(AirBaseReq):
             "max_occurs": 999,
         },
     )
-    fax_details_information: None | FaxDetailsInformation = field(
+    fax_details_information: FaxDetailsInformation | None = field(
         default=None,
         metadata={
             "name": "FaxDetailsInformation",

@@ -23,7 +23,7 @@ class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "TimeDemandType_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -31,7 +31,7 @@ class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -39,7 +39,7 @@ class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -47,7 +47,7 @@ class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_time_demand_type_ref: None | TypeOfTimeDemandTypeRef = field(
+    type_of_time_demand_type_ref: TypeOfTimeDemandTypeRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfTimeDemandTypeRef",
@@ -55,7 +55,7 @@ class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",
@@ -63,7 +63,7 @@ class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    run_times: None | JourneyRunTimesRelStructure = field(
+    run_times: JourneyRunTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "runTimes",
@@ -71,7 +71,7 @@ class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wait_times: None | JourneyWaitTimesRelStructure = field(
+    wait_times: JourneyWaitTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "waitTimes",
@@ -79,21 +79,21 @@ class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    layovers: None | JourneyLayoversRelStructure = field(
+    layovers: JourneyLayoversRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    headways: None | JourneyHeadwaysRelStructure = field(
+    headways: JourneyHeadwaysRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_preferences: None | VehicleTypePreferencesRelStructure = field(
+    vehicle_preferences: VehicleTypePreferencesRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehiclePreferences",

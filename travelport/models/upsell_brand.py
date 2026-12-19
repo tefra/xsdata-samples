@@ -14,14 +14,14 @@ class UpsellBrand:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    fare_basis: None | str = field(
+    fare_basis: str | None = field(
         default=None,
         metadata={
             "name": "FareBasis",
             "type": "Attribute",
         },
     )
-    fare_info_ref: None | str = field(
+    fare_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "FareInfoRef",

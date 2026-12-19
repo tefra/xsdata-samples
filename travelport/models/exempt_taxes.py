@@ -47,14 +47,14 @@ class ExemptTaxes:
             "max_occurs": 999,
         },
     )
-    all_taxes: None | bool = field(
+    all_taxes: bool | None = field(
         default=None,
         metadata={
             "name": "AllTaxes",
             "type": "Attribute",
         },
     )
-    tax_territory: None | str = field(
+    tax_territory: str | None = field(
         default=None,
         metadata={
             "name": "TaxTerritory",
@@ -62,7 +62,7 @@ class ExemptTaxes:
             "length": 2,
         },
     )
-    company_name: None | str = field(
+    company_name: str | None = field(
         default=None,
         metadata={
             "name": "CompanyName",

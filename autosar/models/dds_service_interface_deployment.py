@@ -125,7 +125,7 @@ class DdsServiceInterfaceDeployment:
         }
     )
     short_name_fragments: (
-        None | DdsServiceInterfaceDeployment.ShortNameFragments
+        DdsServiceInterfaceDeployment.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -134,7 +134,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -142,7 +142,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -150,7 +150,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -158,7 +158,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -166,7 +166,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -174,7 +174,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DdsServiceInterfaceDeployment.Annotations = field(
+    annotations: DdsServiceInterfaceDeployment.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -182,7 +182,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -191,7 +191,7 @@ class DdsServiceInterfaceDeployment:
         },
     )
     event_deployments: (
-        None | DdsServiceInterfaceDeployment.EventDeployments
+        DdsServiceInterfaceDeployment.EventDeployments | None
     ) = field(
         default=None,
         metadata={
@@ -201,7 +201,7 @@ class DdsServiceInterfaceDeployment:
         },
     )
     field_deployments: (
-        None | DdsServiceInterfaceDeployment.FieldDeployments
+        DdsServiceInterfaceDeployment.FieldDeployments | None
     ) = field(
         default=None,
         metadata={
@@ -211,7 +211,7 @@ class DdsServiceInterfaceDeployment:
         },
     )
     method_deployments: (
-        None | DdsServiceInterfaceDeployment.MethodDeployments
+        DdsServiceInterfaceDeployment.MethodDeployments | None
     ) = field(
         default=None,
         metadata={
@@ -221,7 +221,7 @@ class DdsServiceInterfaceDeployment:
         },
     )
     service_interface_ref: (
-        None | DdsServiceInterfaceDeployment.ServiceInterfaceRef
+        DdsServiceInterfaceDeployment.ServiceInterfaceRef | None
     ) = field(
         default=None,
         metadata={
@@ -230,7 +230,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    field_reply_topic_name: None | String = field(
+    field_reply_topic_name: String | None = field(
         default=None,
         metadata={
             "name": "FIELD-REPLY-TOPIC-NAME",
@@ -238,7 +238,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    field_request_topic_name: None | String = field(
+    field_request_topic_name: String | None = field(
         default=None,
         metadata={
             "name": "FIELD-REQUEST-TOPIC-NAME",
@@ -246,7 +246,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    method_reply_topic_name: None | String = field(
+    method_reply_topic_name: String | None = field(
         default=None,
         metadata={
             "name": "METHOD-REPLY-TOPIC-NAME",
@@ -254,7 +254,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    method_request_topic_name: None | String = field(
+    method_request_topic_name: String | None = field(
         default=None,
         metadata={
             "name": "METHOD-REQUEST-TOPIC-NAME",
@@ -262,7 +262,7 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_interface_id: None | String = field(
+    service_interface_id: String | None = field(
         default=None,
         metadata={
             "name": "SERVICE-INTERFACE-ID",
@@ -271,7 +271,7 @@ class DdsServiceInterfaceDeployment:
         },
     )
     transport_protocols: (
-        None | DdsServiceInterfaceDeployment.TransportProtocols
+        DdsServiceInterfaceDeployment.TransportProtocols | None
     ) = field(
         default=None,
         metadata={
@@ -280,14 +280,14 @@ class DdsServiceInterfaceDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -295,7 +295,7 @@ class DdsServiceInterfaceDeployment:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

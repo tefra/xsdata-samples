@@ -37,13 +37,13 @@ class Mspace:
         name = "mspace"
         namespace = "http://www.w3.org/1998/Math/MathML"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    xref: None | object = field(
+    xref: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -57,19 +57,19 @@ class Mspace:
             "tokens": True,
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    other: None | object = field(
+    other: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -82,144 +82,144 @@ class Mspace:
             "namespace": "##other",
         },
     )
-    mathcolor: None | str = field(
+    mathcolor: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathbackground: None | str | MspaceValue = field(
+    mathbackground: str | MspaceValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    mathvariant: None | MspaceMathvariant = field(
+    mathvariant: MspaceMathvariant | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mathsize: None | str | MspaceValue = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
-        },
-    )
-    dir: None | MspaceDir = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    fontfamily: None | object = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    fontweight: None | MspaceFontweight = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    fontstyle: None | MspaceFontstyle = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    fontsize: None | str = field(
+    mathsize: str | MspaceValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    color: None | str = field(
+    dir: MspaceDir | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    fontfamily: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    fontweight: MspaceFontweight | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    fontstyle: MspaceFontstyle | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    fontsize: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+        },
+    )
+    color: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    background: None | str | MspaceValue = field(
+    background: str | MspaceValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
         },
     )
-    width: None | str = field(
+    width: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    height: None | str = field(
+    height: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    depth: None | str = field(
+    depth: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    linebreak: None | MspaceLinebreak = field(
+    linebreak: MspaceLinebreak | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentalign: None | MspaceIndentalign = field(
+    indentalign: MspaceIndentalign | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentshift: None | str = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
-        },
-    )
-    indenttarget: None | object = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    indentalignfirst: None | MspaceIndentalignfirst = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    indentshiftfirst: None | str | MspaceValue = field(
+    indentshift: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
         },
     )
-    indentalignlast: None | MspaceIndentalignlast = field(
+    indenttarget: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    indentshiftlast: None | str | MspaceValue = field(
+    indentalignfirst: MspaceIndentalignfirst | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    indentshiftfirst: str | MspaceValue | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+        },
+    )
+    indentalignlast: MspaceIndentalignlast | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    indentshiftlast: str | MspaceValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

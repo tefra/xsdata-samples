@@ -51,7 +51,7 @@ class ProfileParentSearchSummary1:
             "type": "Attribute",
         }
     )
-    provisioning_code: None | str = field(
+    provisioning_code: str | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
@@ -81,7 +81,7 @@ class ProfileParentSearchSummary1:
             "type": "Attribute",
         }
     )
-    immediate_parent_ref: None | str = field(
+    immediate_parent_ref: str | None = field(
         default=None,
         metadata={
             "name": "ImmediateParentRef",

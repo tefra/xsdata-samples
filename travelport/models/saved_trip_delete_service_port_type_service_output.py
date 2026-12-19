@@ -23,7 +23,7 @@ class SavedTripDeleteServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        saved_trip_delete_rsp: None | SavedTripDeleteRsp = field(
+        saved_trip_delete_rsp: SavedTripDeleteRsp | None = field(
             default=None,
             metadata={
                 "name": "SavedTripDeleteRsp",
@@ -32,7 +32,7 @@ class SavedTripDeleteServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | SavedTripDeleteServicePortTypeServiceOutput.Body.Fault
+            SavedTripDeleteServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class SavedTripDeleteServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class SavedTripDeleteServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | SavedTripDeleteServicePortTypeServiceOutput.Body.Fault.Detail
+                SavedTripDeleteServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class SavedTripDeleteServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

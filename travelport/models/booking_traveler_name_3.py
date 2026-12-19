@@ -28,7 +28,7 @@ class BookingTravelerName3:
         name = "BookingTravelerName"
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
-    prefix: None | str = field(
+    prefix: str | None = field(
         default=None,
         metadata={
             "name": "Prefix",
@@ -45,7 +45,7 @@ class BookingTravelerName3:
             "max_length": 256,
         }
     )
-    middle: None | str = field(
+    middle: str | None = field(
         default=None,
         metadata={
             "name": "Middle",
@@ -62,7 +62,7 @@ class BookingTravelerName3:
             "max_length": 256,
         }
     )
-    suffix: None | str = field(
+    suffix: str | None = field(
         default=None,
         metadata={
             "name": "Suffix",

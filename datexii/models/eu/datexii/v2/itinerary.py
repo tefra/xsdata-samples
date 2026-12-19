@@ -28,7 +28,7 @@ class Itinerary(GroupOfLocations):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    itinerary_extension: None | ExtensionType = field(
+    itinerary_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "itineraryExtension",

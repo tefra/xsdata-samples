@@ -144,7 +144,7 @@ class SomeipServiceInstanceToMachineMapping:
         }
     )
     short_name_fragments: (
-        None | SomeipServiceInstanceToMachineMapping.ShortNameFragments
+        SomeipServiceInstanceToMachineMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -153,7 +153,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -161,7 +161,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -169,7 +169,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -177,7 +177,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -185,7 +185,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -193,7 +193,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SomeipServiceInstanceToMachineMapping.Annotations = (
+    annotations: SomeipServiceInstanceToMachineMapping.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -203,7 +203,7 @@ class SomeipServiceInstanceToMachineMapping:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -212,7 +212,7 @@ class SomeipServiceInstanceToMachineMapping:
         },
     )
     communication_connector_ref: (
-        None | SomeipServiceInstanceToMachineMapping.CommunicationConnectorRef
+        SomeipServiceInstanceToMachineMapping.CommunicationConnectorRef | None
     ) = field(
         default=None,
         metadata={
@@ -222,8 +222,8 @@ class SomeipServiceInstanceToMachineMapping:
         },
     )
     sec_oc_com_props_for_multicast_refs: (
-        None
-        | SomeipServiceInstanceToMachineMapping.SecOcComPropsForMulticastRefs
+        SomeipServiceInstanceToMachineMapping.SecOcComPropsForMulticastRefs
+        | None
     ) = field(
         default=None,
         metadata={
@@ -233,7 +233,7 @@ class SomeipServiceInstanceToMachineMapping:
         },
     )
     secure_com_props_for_tcp_refs: (
-        None | SomeipServiceInstanceToMachineMapping.SecureComPropsForTcpRefs
+        SomeipServiceInstanceToMachineMapping.SecureComPropsForTcpRefs | None
     ) = field(
         default=None,
         metadata={
@@ -243,7 +243,7 @@ class SomeipServiceInstanceToMachineMapping:
         },
     )
     secure_com_props_for_udp_refs: (
-        None | SomeipServiceInstanceToMachineMapping.SecureComPropsForUdpRefs
+        SomeipServiceInstanceToMachineMapping.SecureComPropsForUdpRefs | None
     ) = field(
         default=None,
         metadata={
@@ -253,7 +253,7 @@ class SomeipServiceInstanceToMachineMapping:
         },
     )
     service_instance_refs: (
-        None | SomeipServiceInstanceToMachineMapping.ServiceInstanceRefs
+        SomeipServiceInstanceToMachineMapping.ServiceInstanceRefs | None
     ) = field(
         default=None,
         metadata={
@@ -262,7 +262,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_port: None | PositiveInteger = field(
+    tcp_port: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TCP-PORT",
@@ -270,7 +270,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    udp_collection_buffer_size_threshold: None | PositiveInteger = field(
+    udp_collection_buffer_size_threshold: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UDP-COLLECTION-BUFFER-SIZE-THRESHOLD",
@@ -278,7 +278,7 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    udp_port: None | PositiveInteger = field(
+    udp_port: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UDP-PORT",
@@ -286,14 +286,14 @@ class SomeipServiceInstanceToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -301,7 +301,7 @@ class SomeipServiceInstanceToMachineMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

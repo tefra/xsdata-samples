@@ -41,7 +41,7 @@ class CoctMt960000Uv05Author:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -57,7 +57,7 @@ class CoctMt960000Uv05Author:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090108UvAssignedPerson = field(
+    assigned_person: CoctMt090108UvAssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -65,7 +65,7 @@ class CoctMt960000Uv05Author:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -101,7 +101,7 @@ class CoctMt960000Uv05Device1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -117,7 +117,7 @@ class CoctMt960000Uv05Device1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_device: None | CoctMt090303Uv01AssignedDevice = field(
+    assigned_device: CoctMt090303Uv01AssignedDevice | None = field(
         metadata={
             "name": "assignedDevice",
             "type": "Element",
@@ -125,7 +125,7 @@ class CoctMt960000Uv05Device1:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -160,7 +160,7 @@ class CoctMt960000Uv05Device2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -176,7 +176,7 @@ class CoctMt960000Uv05Device2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_device: None | CoctMt090303Uv01AssignedDevice = field(
+    assigned_device: CoctMt090303Uv01AssignedDevice | None = field(
         metadata={
             "name": "assignedDevice",
             "type": "Element",
@@ -184,7 +184,7 @@ class CoctMt960000Uv05Device2:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -219,7 +219,7 @@ class CoctMt960000Uv05PositionAccuracy:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -235,21 +235,21 @@ class CoctMt960000Uv05PositionAccuracy:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: None | Ce = field(
+    value: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -289,7 +289,7 @@ class CoctMt960000Uv05Component2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -305,7 +305,7 @@ class CoctMt960000Uv05Component2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    position_accuracy: None | CoctMt960000Uv05PositionAccuracy = field(
+    position_accuracy: CoctMt960000Uv05PositionAccuracy | None = field(
         metadata={
             "name": "positionAccuracy",
             "type": "Element",
@@ -313,7 +313,7 @@ class CoctMt960000Uv05Component2:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -356,7 +356,7 @@ class CoctMt960000Uv05PositionCoordinate:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -378,7 +378,7 @@ class CoctMt960000Uv05PositionCoordinate:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -391,7 +391,7 @@ class CoctMt960000Uv05PositionCoordinate:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    method_code: None | Ce = field(
+    method_code: Ce | None = field(
         default=None,
         metadata={
             "name": "methodCode",
@@ -399,7 +399,7 @@ class CoctMt960000Uv05PositionCoordinate:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    device: list[None | CoctMt960000Uv05Device1] = field(
+    device: list[CoctMt960000Uv05Device1 | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -407,7 +407,7 @@ class CoctMt960000Uv05PositionCoordinate:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -447,7 +447,7 @@ class CoctMt960000Uv05Component1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -463,7 +463,7 @@ class CoctMt960000Uv05Component1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    sequence_number: None | Int = field(
+    sequence_number: Int | None = field(
         default=None,
         metadata={
             "name": "sequenceNumber",
@@ -471,7 +471,7 @@ class CoctMt960000Uv05Component1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    position_coordinate: None | CoctMt960000Uv05PositionCoordinate = field(
+    position_coordinate: CoctMt960000Uv05PositionCoordinate | None = field(
         metadata={
             "name": "positionCoordinate",
             "type": "Element",
@@ -479,7 +479,7 @@ class CoctMt960000Uv05Component1:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -522,7 +522,7 @@ class CoctMt960000Uv05Position:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -551,14 +551,14 @@ class CoctMt960000Uv05Position:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -566,7 +566,7 @@ class CoctMt960000Uv05Position:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    activity_time: None | IvlTsExplicit = field(
+    activity_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "activityTime",
@@ -574,14 +574,14 @@ class CoctMt960000Uv05Position:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: None | St = field(
+    value: St | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    device: list[None | CoctMt960000Uv05Device2] = field(
+    device: list[CoctMt960000Uv05Device2 | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -589,7 +589,7 @@ class CoctMt960000Uv05Position:
             "nillable": True,
         },
     )
-    author: None | CoctMt960000Uv05Author = field(
+    author: CoctMt960000Uv05Author | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -597,7 +597,7 @@ class CoctMt960000Uv05Position:
             "nillable": True,
         },
     )
-    component1: list[None | CoctMt960000Uv05Component1] = field(
+    component1: list[CoctMt960000Uv05Component1 | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -605,7 +605,7 @@ class CoctMt960000Uv05Position:
             "nillable": True,
         },
     )
-    component2: None | CoctMt960000Uv05Component2 = field(
+    component2: CoctMt960000Uv05Component2 | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -613,7 +613,7 @@ class CoctMt960000Uv05Position:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

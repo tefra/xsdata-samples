@@ -75,35 +75,35 @@ class TravelComplianceData2:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    air_segment_ref: None | str = field(
+    air_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirSegmentRef",
             "type": "Attribute",
         },
     )
-    passive_segment_ref: None | str = field(
+    passive_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassiveSegmentRef",
             "type": "Attribute",
         },
     )
-    rail_segment_ref: None | str = field(
+    rail_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "RailSegmentRef",
             "type": "Attribute",
         },
     )
-    reservation_locator_ref: None | str = field(
+    reservation_locator_ref: str | None = field(
         default=None,
         metadata={
             "name": "ReservationLocatorRef",
@@ -112,14 +112,14 @@ class TravelComplianceData2:
             "max_length": 8,
         },
     )
-    el_stat: None | TypeElementStatus3 = field(
+    el_stat: TypeElementStatus3 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
@@ -146,7 +146,7 @@ class TravelComplianceData2:
                 "type": "Attribute",
             }
         )
-        policy_token: None | str = field(
+        policy_token: str | None = field(
             default=None,
             metadata={
                 "name": "PolicyToken",
@@ -175,7 +175,7 @@ class TravelComplianceData2:
                 "type": "Attribute",
             }
         )
-        contract_token: None | str = field(
+        contract_token: str | None = field(
             default=None,
             metadata={
                 "name": "ContractToken",

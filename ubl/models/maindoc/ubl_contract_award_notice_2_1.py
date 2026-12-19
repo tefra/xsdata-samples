@@ -39,7 +39,7 @@ __NAMESPACE__ = (
 
 @dataclass(frozen=True, kw_only=True)
 class ContractAwardNoticeType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -47,7 +47,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -55,7 +55,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -63,7 +63,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -71,7 +71,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -79,7 +79,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -87,7 +87,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    copy_indicator: None | CopyIndicator = field(
+    copy_indicator: CopyIndicator | None = field(
         default=None,
         metadata={
             "name": "CopyIndicator",
@@ -95,7 +95,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -117,7 +117,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -141,7 +141,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    publish_award_indicator: None | PublishAwardIndicator = field(
+    publish_award_indicator: PublishAwardIndicator | None = field(
         default=None,
         metadata={
             "name": "PublishAwardIndicator",
@@ -180,7 +180,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    originator_customer_party: None | OriginatorCustomerParty = field(
+    originator_customer_party: OriginatorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "OriginatorCustomerParty",
@@ -188,7 +188,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    receiver_party: None | ReceiverParty = field(
+    receiver_party: ReceiverParty | None = field(
         default=None,
         metadata={
             "name": "ReceiverParty",
@@ -196,7 +196,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tendering_terms: None | TenderingTerms = field(
+    tendering_terms: TenderingTerms | None = field(
         default=None,
         metadata={
             "name": "TenderingTerms",
@@ -204,7 +204,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    tendering_process: None | TenderingProcess = field(
+    tendering_process: TenderingProcess | None = field(
         default=None,
         metadata={
             "name": "TenderingProcess",
@@ -212,7 +212,7 @@ class ContractAwardNoticeType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    procurement_project: None | ProcurementProject = field(
+    procurement_project: ProcurementProject | None = field(
         default=None,
         metadata={
             "name": "ProcurementProject",

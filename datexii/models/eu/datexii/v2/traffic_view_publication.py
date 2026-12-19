@@ -32,7 +32,7 @@ class TrafficViewPublication(PayloadPublication):
             "min_occurs": 1,
         },
     )
-    traffic_view_publication_extension: None | ExtensionType = field(
+    traffic_view_publication_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "trafficViewPublicationExtension",

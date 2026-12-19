@@ -35,63 +35,63 @@ class HotelRateByDate:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    effective_date: None | str = field(
+    effective_date: str | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
             "type": "Attribute",
         },
     )
-    expire_date: None | str = field(
+    expire_date: str | None = field(
         default=None,
         metadata={
             "name": "ExpireDate",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "name": "Base",
             "type": "Attribute",
         },
     )
-    tax: None | str = field(
+    tax: str | None = field(
         default=None,
         metadata={
             "name": "Tax",
             "type": "Attribute",
         },
     )
-    total: None | str = field(
+    total: str | None = field(
         default=None,
         metadata={
             "name": "Total",
             "type": "Attribute",
         },
     )
-    surcharge: None | str = field(
+    surcharge: str | None = field(
         default=None,
         metadata={
             "name": "Surcharge",
             "type": "Attribute",
         },
     )
-    approximate_base: None | str = field(
+    approximate_base: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBase",
             "type": "Attribute",
         },
     )
-    approximate_total: None | str = field(
+    approximate_total: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotal",
             "type": "Attribute",
         },
     )
-    contents: None | str = field(
+    contents: str | None = field(
         default=None,
         metadata={
             "name": "Contents",

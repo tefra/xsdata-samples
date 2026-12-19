@@ -9,26 +9,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkRefByValueStructure:
-    name_of_class: None | str = field(
+    name_of_class: str | None = field(
         default=None,
         metadata={
             "name": "nameOfClass",
             "type": "Attribute",
         },
     )
-    created: None | XmlDateTime = field(
+    created: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    changed: None | XmlDateTime = field(
+    changed: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    version: None | str = field(
+    version: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -46,14 +46,14 @@ class LinkRefByValueStructure:
             "type": "Attribute",
         }
     )
-    name_of_point_ref_class: None | str = field(
+    name_of_point_ref_class: str | None = field(
         default=None,
         metadata={
             "name": "nameOfPointRefClass",
             "type": "Attribute",
         },
     )
-    type_of_link_ref: None | str = field(
+    type_of_link_ref: str | None = field(
         default=None,
         metadata={
             "name": "typeOfLinkRef",

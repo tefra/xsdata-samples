@@ -45,7 +45,7 @@ class TypeContractHistory2(TypeKeyElement2):
     class Meta:
         name = "typeContractHistory"
 
-    supplier: None | str = field(
+    supplier: str | None = field(
         default=None,
         metadata={
             "name": "Supplier",
@@ -53,14 +53,14 @@ class TypeContractHistory2(TypeKeyElement2):
             "max_length": 6,
         },
     )
-    supplier_type: None | TypeSupplierType2 = field(
+    supplier_type: TypeSupplierType2 | None = field(
         default=None,
         metadata={
             "name": "SupplierType",
             "type": "Attribute",
         },
     )
-    provider: None | str = field(
+    provider: str | None = field(
         default=None,
         metadata={
             "name": "Provider",
@@ -69,21 +69,21 @@ class TypeContractHistory2(TypeKeyElement2):
             "max_length": 5,
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    expiration_date: None | XmlDate = field(
+    expiration_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpirationDate",
             "type": "Attribute",
         },
     )
-    discount_percentage: None | str = field(
+    discount_percentage: str | None = field(
         default=None,
         metadata={
             "name": "DiscountPercentage",
@@ -91,14 +91,14 @@ class TypeContractHistory2(TypeKeyElement2):
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    discount_value: None | str = field(
+    discount_value: str | None = field(
         default=None,
         metadata={
             "name": "DiscountValue",
             "type": "Attribute",
         },
     )
-    supplier_contract_number: None | str = field(
+    supplier_contract_number: str | None = field(
         default=None,
         metadata={
             "name": "SupplierContractNumber",
@@ -107,7 +107,7 @@ class TypeContractHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    promotional_designator_name: None | str = field(
+    promotional_designator_name: str | None = field(
         default=None,
         metadata={
             "name": "PromotionalDesignatorName",
@@ -116,7 +116,7 @@ class TypeContractHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -125,7 +125,7 @@ class TypeContractHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

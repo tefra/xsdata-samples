@@ -139,7 +139,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PrPortPrototype.ShortNameFragments = field(
+    short_name_fragments: PrPortPrototype.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -147,7 +147,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -155,7 +155,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -163,7 +163,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -171,7 +171,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -179,7 +179,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -187,7 +187,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PrPortPrototype.Annotations = field(
+    annotations: PrPortPrototype.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -196,7 +196,7 @@ class PrPortPrototype:
         },
     )
     client_server_annotations: (
-        None | PrPortPrototype.ClientServerAnnotations
+        PrPortPrototype.ClientServerAnnotations | None
     ) = field(
         default=None,
         metadata={
@@ -205,7 +205,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    delegated_port_annotation: None | DelegatedPortAnnotation = field(
+    delegated_port_annotation: DelegatedPortAnnotation | None = field(
         default=None,
         metadata={
             "name": "DELEGATED-PORT-ANNOTATION",
@@ -214,7 +214,7 @@ class PrPortPrototype:
         },
     )
     io_hw_abstraction_server_annotations: (
-        None | PrPortPrototype.IoHwAbstractionServerAnnotations
+        PrPortPrototype.IoHwAbstractionServerAnnotations | None
     ) = field(
         default=None,
         metadata={
@@ -223,7 +223,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_port_annotations: None | PrPortPrototype.ModePortAnnotations = field(
+    mode_port_annotations: PrPortPrototype.ModePortAnnotations | None = field(
         default=None,
         metadata={
             "name": "MODE-PORT-ANNOTATIONS",
@@ -231,7 +231,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nv_data_port_annotations: None | PrPortPrototype.NvDataPortAnnotations = (
+    nv_data_port_annotations: PrPortPrototype.NvDataPortAnnotations | None = (
         field(
             default=None,
             metadata={
@@ -242,7 +242,7 @@ class PrPortPrototype:
         )
     )
     parameter_port_annotations: (
-        None | PrPortPrototype.ParameterPortAnnotations
+        PrPortPrototype.ParameterPortAnnotations | None
     ) = field(
         default=None,
         metadata={
@@ -251,7 +251,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_props: None | RPortPrototypeProps = field(
+    port_prototype_props: RPortPrototypeProps | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-PROPS",
@@ -260,7 +260,7 @@ class PrPortPrototype:
         },
     )
     sender_receiver_annotations: (
-        None | PrPortPrototype.SenderReceiverAnnotations
+        PrPortPrototype.SenderReceiverAnnotations | None
     ) = field(
         default=None,
         metadata={
@@ -269,7 +269,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trigger_port_annotations: None | PrPortPrototype.TriggerPortAnnotations = (
+    trigger_port_annotations: PrPortPrototype.TriggerPortAnnotations | None = (
         field(
             default=None,
             metadata={
@@ -279,7 +279,7 @@ class PrPortPrototype:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -287,7 +287,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    provided_com_specs: None | PrPortPrototype.ProvidedComSpecs = field(
+    provided_com_specs: PrPortPrototype.ProvidedComSpecs | None = field(
         default=None,
         metadata={
             "name": "PROVIDED-COM-SPECS",
@@ -295,7 +295,7 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_com_specs: None | PrPortPrototype.RequiredComSpecs = field(
+    required_com_specs: PrPortPrototype.RequiredComSpecs | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-COM-SPECS",
@@ -304,7 +304,7 @@ class PrPortPrototype:
         },
     )
     provided_required_interface_tref: (
-        None | PrPortPrototype.ProvidedRequiredInterfaceTref
+        PrPortPrototype.ProvidedRequiredInterfaceTref | None
     ) = field(
         default=None,
         metadata={
@@ -313,14 +313,14 @@ class PrPortPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -328,7 +328,7 @@ class PrPortPrototype:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

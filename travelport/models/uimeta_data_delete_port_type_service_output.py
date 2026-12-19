@@ -23,7 +23,7 @@ class UimetaDataDeletePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        uimeta_data_delete_rsp: None | UimetaDataDeleteRsp = field(
+        uimeta_data_delete_rsp: UimetaDataDeleteRsp | None = field(
             default=None,
             metadata={
                 "name": "UIMetaDataDeleteRsp",
@@ -31,7 +31,7 @@ class UimetaDataDeletePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
             },
         )
-        fault: None | UimetaDataDeletePortTypeServiceOutput.Body.Fault = field(
+        fault: UimetaDataDeletePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class UimetaDataDeletePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class UimetaDataDeletePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | UimetaDataDeletePortTypeServiceOutput.Body.Fault.Detail
+                UimetaDataDeletePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class UimetaDataDeletePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

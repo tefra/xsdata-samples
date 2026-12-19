@@ -101,7 +101,7 @@ class ModeDeclarationGroupPrototype:
         }
     )
     short_name_fragments: (
-        None | ModeDeclarationGroupPrototype.ShortNameFragments
+        ModeDeclarationGroupPrototype.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -110,7 +110,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -118,7 +118,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -126,7 +126,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -134,7 +134,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -142,7 +142,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -150,7 +150,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ModeDeclarationGroupPrototype.Annotations = field(
+    annotations: ModeDeclarationGroupPrototype.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -158,7 +158,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_calibration_access: None | SwCalibrationAccessEnum = field(
+    sw_calibration_access: SwCalibrationAccessEnum | None = field(
         default=None,
         metadata={
             "name": "SW-CALIBRATION-ACCESS",
@@ -166,7 +166,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_tref: None | ModeDeclarationGroupPrototype.TypeTref = field(
+    type_tref: ModeDeclarationGroupPrototype.TypeTref | None = field(
         default=None,
         metadata={
             "name": "TYPE-TREF",
@@ -174,7 +174,7 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -182,14 +182,14 @@ class ModeDeclarationGroupPrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -197,7 +197,7 @@ class ModeDeclarationGroupPrototype:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -17,7 +17,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
     class Meta:
         name = "LiftEquipment_VersionStructure"
 
-    depth: None | Decimal = field(
+    depth: Decimal | None = field(
         default=None,
         metadata={
             "name": "Depth",
@@ -25,7 +25,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_load: None | Decimal = field(
+    maximum_load: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumLoad",
@@ -33,7 +33,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wheelchair_passable: None | bool = field(
+    wheelchair_passable: bool | None = field(
         default=None,
         metadata={
             "name": "WheelchairPassable",
@@ -41,7 +41,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wheelchair_turning_circle: None | Decimal = field(
+    wheelchair_turning_circle: Decimal | None = field(
         default=None,
         metadata={
             "name": "WheelchairTurningCircle",
@@ -49,7 +49,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    internal_width: None | Decimal = field(
+    internal_width: Decimal | None = field(
         default=None,
         metadata={
             "name": "InternalWidth",
@@ -57,7 +57,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    internal_height: None | Decimal = field(
+    internal_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "InternalHeight",
@@ -65,7 +65,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    handrail_type: None | HandrailEnumeration = field(
+    handrail_type: HandrailEnumeration | None = field(
         default=None,
         metadata={
             "name": "HandrailType",
@@ -73,7 +73,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    handrail_height: None | Decimal = field(
+    handrail_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "HandrailHeight",
@@ -81,7 +81,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lower_handrail_height: None | Decimal = field(
+    lower_handrail_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "LowerHandrailHeight",
@@ -89,7 +89,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tactile_writing: None | bool = field(
+    tactile_writing: bool | None = field(
         default=None,
         metadata={
             "name": "TactileWriting",
@@ -97,7 +97,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    call_button_height: None | Decimal = field(
+    call_button_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "CallButtonHeight",
@@ -105,7 +105,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_button_height: None | Decimal = field(
+    direction_button_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "DirectionButtonHeight",
@@ -113,7 +113,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    raised_buttons: None | bool = field(
+    raised_buttons: bool | None = field(
         default=None,
         metadata={
             "name": "RaisedButtons",
@@ -121,7 +121,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    braille_buttons: None | bool = field(
+    braille_buttons: bool | None = field(
         default=None,
         metadata={
             "name": "BrailleButtons",
@@ -129,7 +129,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tactile_ground_floor_button: None | bool = field(
+    tactile_ground_floor_button: bool | None = field(
         default=None,
         metadata={
             "name": "TactileGroundFloorButton",
@@ -137,7 +137,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    ground_mark_aligned_with_button: None | bool = field(
+    ground_mark_aligned_with_button: bool | None = field(
         default=None,
         metadata={
             "name": "GroundMarkAlignedWithButton",
@@ -145,7 +145,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    through_loader: None | bool = field(
+    through_loader: bool | None = field(
         default=None,
         metadata={
             "name": "ThroughLoader",
@@ -153,7 +153,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    mirror_on_opposite_side: None | bool = field(
+    mirror_on_opposite_side: bool | None = field(
         default=None,
         metadata={
             "name": "MirrorOnOppositeSide",
@@ -161,7 +161,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    attendant: None | bool = field(
+    attendant: bool | None = field(
         default=None,
         metadata={
             "name": "Attendant",
@@ -169,7 +169,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    automatic: None | bool = field(
+    automatic: bool | None = field(
         default=None,
         metadata={
             "name": "Automatic",
@@ -177,7 +177,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    external_floor_selection: None | bool = field(
+    external_floor_selection: bool | None = field(
         default=None,
         metadata={
             "name": "ExternalFloorSelection",
@@ -185,7 +185,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alarm_button: None | bool = field(
+    alarm_button: bool | None = field(
         default=None,
         metadata={
             "name": "AlarmButton",
@@ -193,7 +193,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tactile_actuators: None | bool = field(
+    tactile_actuators: bool | None = field(
         default=None,
         metadata={
             "name": "TactileActuators",
@@ -201,7 +201,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    audio_announcements: None | bool = field(
+    audio_announcements: bool | None = field(
         default=None,
         metadata={
             "name": "AudioAnnouncements",
@@ -209,7 +209,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accoustic_announcements: None | bool = field(
+    accoustic_announcements: bool | None = field(
         default=None,
         metadata={
             "name": "AccousticAnnouncements",
@@ -217,7 +217,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    reached_floor_announcement: None | ReachedFloorAnnouncementEnumeration = (
+    reached_floor_announcement: ReachedFloorAnnouncementEnumeration | None = (
         field(
             default=None,
             metadata={
@@ -228,7 +228,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             },
         )
     )
-    magnetic_induction_loop: None | bool = field(
+    magnetic_induction_loop: bool | None = field(
         default=None,
         metadata={
             "name": "MagneticInductionLoop",
@@ -236,7 +236,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    signage_to_lift: None | bool = field(
+    signage_to_lift: bool | None = field(
         default=None,
         metadata={
             "name": "SignageToLift",
@@ -244,7 +244,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    suitable_for_cycles: None | bool = field(
+    suitable_for_cycles: bool | None = field(
         default=None,
         metadata={
             "name": "SuitableForCycles",
@@ -252,7 +252,7 @@ class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    buttons_height: None | Decimal = field(
+    buttons_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "ButtonsHeight",

@@ -36,7 +36,7 @@ class HealthChannelExternalReportedStatus:
     class Meta:
         name = "HEALTH-CHANNEL-EXTERNAL-REPORTED-STATUS"
 
-    status_id: None | PositiveInteger = field(
+    status_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "STATUS-ID",
@@ -44,7 +44,7 @@ class HealthChannelExternalReportedStatus:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    status_ref: None | HealthChannelExternalReportedStatus.StatusRef = field(
+    status_ref: HealthChannelExternalReportedStatus.StatusRef | None = field(
         default=None,
         metadata={
             "name": "STATUS-REF",
@@ -52,14 +52,14 @@ class HealthChannelExternalReportedStatus:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

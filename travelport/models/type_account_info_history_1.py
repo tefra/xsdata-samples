@@ -25,7 +25,7 @@ class TypeAccountInfoHistory1(TypeAccountTypeProfileInfo1):
     class Meta:
         name = "typeAccountInfoHistory"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -34,7 +34,7 @@ class TypeAccountInfoHistory1(TypeAccountTypeProfileInfo1):
             "max_length": 128,
         },
     )
-    local_language_name: None | str = field(
+    local_language_name: str | None = field(
         default=None,
         metadata={
             "name": "LocalLanguageName",

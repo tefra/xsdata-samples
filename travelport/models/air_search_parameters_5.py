@@ -15,28 +15,28 @@ class AirSearchParameters5:
         name = "AirSearchParameters"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    no_advance_purchase: None | bool = field(
+    no_advance_purchase: bool | None = field(
         default=None,
         metadata={
             "name": "NoAdvancePurchase",
             "type": "Attribute",
         },
     )
-    refundable_fares: None | bool = field(
+    refundable_fares: bool | None = field(
         default=None,
         metadata={
             "name": "RefundableFares",
             "type": "Attribute",
         },
     )
-    non_penalty_fares: None | bool = field(
+    non_penalty_fares: bool | None = field(
         default=None,
         metadata={
             "name": "NonPenaltyFares",
             "type": "Attribute",
         },
     )
-    un_restricted_fares: None | bool = field(
+    un_restricted_fares: bool | None = field(
         default=None,
         metadata={
             "name": "UnRestrictedFares",

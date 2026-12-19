@@ -31,7 +31,7 @@ class OpenlrBaseLocationReferencePoint:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    openlr_base_location_reference_point_extension: None | ExtensionType = (
+    openlr_base_location_reference_point_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

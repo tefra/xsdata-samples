@@ -107,7 +107,7 @@ class EcucDestinationUriDefSet:
         }
     )
     short_name_fragments: (
-        None | EcucDestinationUriDefSet.ShortNameFragments
+        EcucDestinationUriDefSet.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -116,7 +116,7 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -124,7 +124,7 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -132,7 +132,7 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -140,7 +140,7 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -148,7 +148,7 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -156,7 +156,7 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EcucDestinationUriDefSet.Annotations = field(
+    annotations: EcucDestinationUriDefSet.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -164,7 +164,7 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -172,7 +172,7 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | EcucDestinationUriDefSet.BlueprintPolicys = (
+    blueprint_policys: EcucDestinationUriDefSet.BlueprintPolicys | None = (
         field(
             default=None,
             metadata={
@@ -182,7 +182,7 @@ class EcucDestinationUriDefSet:
             },
         )
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -191,7 +191,7 @@ class EcucDestinationUriDefSet:
         },
     )
     destination_uri_defs: (
-        None | EcucDestinationUriDefSet.DestinationUriDefs
+        EcucDestinationUriDefSet.DestinationUriDefs | None
     ) = field(
         default=None,
         metadata={
@@ -200,14 +200,14 @@ class EcucDestinationUriDefSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -215,7 +215,7 @@ class EcucDestinationUriDefSet:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

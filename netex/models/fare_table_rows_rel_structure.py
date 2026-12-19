@@ -38,7 +38,7 @@ class FareTableRowVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "FareTableRow_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -46,7 +46,7 @@ class FareTableRowVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -54,7 +54,7 @@ class FareTableRowVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_table_ref: None | StandardFareTableRef | FareTableRef = field(
+    fare_table_ref: StandardFareTableRef | FareTableRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -72,7 +72,7 @@ class FareTableRowVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -80,21 +80,21 @@ class FareTableRowVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    representing: None | ObjectRefsRelStructure = field(
+    representing: ObjectRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rows: None | FareTableRowsRelStructure = field(
+    rows: FareTableRowsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

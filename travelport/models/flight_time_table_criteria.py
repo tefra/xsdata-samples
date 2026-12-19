@@ -17,14 +17,14 @@ class FlightTimeTableCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    general_time_table: None | GeneralTimeTable = field(
+    general_time_table: GeneralTimeTable | None = field(
         default=None,
         metadata={
             "name": "GeneralTimeTable",
             "type": "Element",
         },
     )
-    specific_time_table: None | SpecificTimeTable = field(
+    specific_time_table: SpecificTimeTable | None = field(
         default=None,
         metadata={
             "name": "SpecificTimeTable",

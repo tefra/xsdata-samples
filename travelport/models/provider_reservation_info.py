@@ -74,7 +74,7 @@ class ProviderReservationInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    provider_reservation_details: None | ProviderReservationDetails = field(
+    provider_reservation_details: ProviderReservationDetails | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationDetails",
@@ -82,7 +82,7 @@ class ProviderReservationInfo:
         },
     )
     provider_reservation_display_details_list: (
-        None | ProviderReservationDisplayDetailsList
+        ProviderReservationDisplayDetailsList | None
     ) = field(
         default=None,
         metadata={
@@ -117,14 +117,14 @@ class ProviderReservationInfo:
             "type": "Attribute",
         }
     )
-    host_create_date: None | XmlDate = field(
+    host_create_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "HostCreateDate",
             "type": "Attribute",
         },
     )
-    host_create_time: None | XmlTime = field(
+    host_create_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "HostCreateTime",
@@ -137,49 +137,49 @@ class ProviderReservationInfo:
             "type": "Attribute",
         }
     )
-    imported: None | bool = field(
+    imported: bool | None = field(
         default=None,
         metadata={
             "name": "Imported",
             "type": "Attribute",
         },
     )
-    ticketing_modifiers_ref: None | str = field(
+    ticketing_modifiers_ref: str | None = field(
         default=None,
         metadata={
             "name": "TicketingModifiersRef",
             "type": "Attribute",
         },
     )
-    in_queue_mode: None | bool = field(
+    in_queue_mode: bool | None = field(
         default=None,
         metadata={
             "name": "InQueueMode",
             "type": "Attribute",
         },
     )
-    group_ref: None | str = field(
+    group_ref: str | None = field(
         default=None,
         metadata={
             "name": "GroupRef",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    owning_pcc: None | str = field(
+    owning_pcc: str | None = field(
         default=None,
         metadata={
             "name": "OwningPCC",
@@ -188,7 +188,7 @@ class ProviderReservationInfo:
             "max_length": 10,
         },
     )
-    agent_override: None | str = field(
+    agent_override: str | None = field(
         default=None,
         metadata={
             "name": "AgentOverride",

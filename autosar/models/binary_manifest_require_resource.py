@@ -117,7 +117,7 @@ class BinaryManifestRequireResource:
         }
     )
     short_name_fragments: (
-        None | BinaryManifestRequireResource.ShortNameFragments
+        BinaryManifestRequireResource.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -126,7 +126,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -134,7 +134,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -142,7 +142,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -150,7 +150,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -158,7 +158,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -166,7 +166,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BinaryManifestRequireResource.Annotations = field(
+    annotations: BinaryManifestRequireResource.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -174,7 +174,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_resource_id: None | PositiveInteger = field(
+    global_resource_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-RESOURCE-ID",
@@ -182,7 +182,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    items: None | BinaryManifestRequireResource.Items = field(
+    items: BinaryManifestRequireResource.Items | None = field(
         default=None,
         metadata={
             "name": "ITEMS",
@@ -191,7 +191,7 @@ class BinaryManifestRequireResource:
         },
     )
     resource_definition_ref: (
-        None | BinaryManifestRequireResource.ResourceDefinitionRef
+        BinaryManifestRequireResource.ResourceDefinitionRef | None
     ) = field(
         default=None,
         metadata={
@@ -200,7 +200,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_guard_value: None | String = field(
+    resource_guard_value: String | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-GUARD-VALUE",
@@ -208,7 +208,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_ref: None | BinaryManifestRequireResource.ResourceRef = field(
+    resource_ref: BinaryManifestRequireResource.ResourceRef | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-REF",
@@ -216,7 +216,7 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    connection_is_mandatory: None | Boolean = field(
+    connection_is_mandatory: Boolean | None = field(
         default=None,
         metadata={
             "name": "CONNECTION-IS-MANDATORY",
@@ -224,14 +224,14 @@ class BinaryManifestRequireResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -239,7 +239,7 @@ class BinaryManifestRequireResource:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

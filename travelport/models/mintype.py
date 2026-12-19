@@ -38,56 +38,56 @@ class Mintype:
     class Meta:
         name = "MINType"
 
-    hours_min: None | bool = field(
+    hours_min: bool | None = field(
         default=None,
         metadata={
             "name": "HoursMin",
             "type": "Attribute",
         },
     )
-    days_min: None | bool = field(
+    days_min: bool | None = field(
         default=None,
         metadata={
             "name": "DaysMin",
             "type": "Attribute",
         },
     )
-    months_min: None | bool = field(
+    months_min: bool | None = field(
         default=None,
         metadata={
             "name": "MonthsMin",
             "type": "Attribute",
         },
     )
-    occur_ind_min: None | bool = field(
+    occur_ind_min: bool | None = field(
         default=None,
         metadata={
             "name": "OccurIndMin",
             "type": "Attribute",
         },
     )
-    same_day_min: None | bool = field(
+    same_day_min: bool | None = field(
         default=None,
         metadata={
             "name": "SameDayMin",
             "type": "Attribute",
         },
     )
-    tm_dowmin: None | int = field(
+    tm_dowmin: int | None = field(
         default=None,
         metadata={
             "name": "TmDOWMin",
             "type": "Attribute",
         },
     )
-    fare_component: None | int = field(
+    fare_component: int | None = field(
         default=None,
         metadata={
             "name": "FareComponent",
             "type": "Attribute",
         },
     )
-    num_occur_min: None | int = field(
+    num_occur_min: int | None = field(
         default=None,
         metadata={
             "name": "NumOccurMin",

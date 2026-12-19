@@ -46,14 +46,14 @@ class GuestReviews:
         """
 
         value: str = field()
-        comment_id: None | str = field(
+        comment_id: str | None = field(
             default=None,
             metadata={
                 "name": "CommentId",
                 "type": "Attribute",
             },
         )
-        date: None | str = field(
+        date: str | None = field(
             default=None,
             metadata={
                 "name": "Date",
@@ -61,7 +61,7 @@ class GuestReviews:
                 "pattern": r"[^:Z].*",
             },
         )
-        commenter_language: None | str = field(
+        commenter_language: str | None = field(
             default=None,
             metadata={
                 "name": "CommenterLanguage",
@@ -69,21 +69,21 @@ class GuestReviews:
                 "length": 2,
             },
         )
-        source: None | str = field(
+        source: str | None = field(
             default=None,
             metadata={
                 "name": "Source",
                 "type": "Attribute",
             },
         )
-        comment_source_name: None | str = field(
+        comment_source_name: str | None = field(
             default=None,
             metadata={
                 "name": "CommentSourceName",
                 "type": "Attribute",
             },
         )
-        commenter: None | str = field(
+        commenter: str | None = field(
             default=None,
             metadata={
                 "name": "Commenter",

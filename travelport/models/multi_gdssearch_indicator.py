@@ -40,14 +40,14 @@ class MultiGdssearchIndicator:
         name = "MultiGDSSearchIndicator"
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -56,21 +56,21 @@ class MultiGdssearchIndicator:
             "max_length": 5,
         },
     )
-    default_provider: None | bool = field(
+    default_provider: bool | None = field(
         default=None,
         metadata={
             "name": "DefaultProvider",
             "type": "Attribute",
         },
     )
-    private_fare_code: None | str = field(
+    private_fare_code: str | None = field(
         default=None,
         metadata={
             "name": "PrivateFareCode",
             "type": "Attribute",
         },
     )
-    private_fare_code_only: None | bool = field(
+    private_fare_code_only: bool | None = field(
         default=None,
         metadata={
             "name": "PrivateFareCodeOnly",

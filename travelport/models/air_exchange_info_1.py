@@ -61,7 +61,7 @@ class AirExchangeInfo1:
         name = "AirExchangeInfo"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    total_penalty_tax_info: None | AirExchangeInfo1.TotalPenaltyTaxInfo = (
+    total_penalty_tax_info: AirExchangeInfo1.TotalPenaltyTaxInfo | None = (
         field(
             default=None,
             metadata={
@@ -116,140 +116,140 @@ class AirExchangeInfo1:
             "type": "Attribute",
         }
     )
-    base_fare: None | str = field(
+    base_fare: str | None = field(
         default=None,
         metadata={
             "name": "BaseFare",
             "type": "Attribute",
         },
     )
-    equivalent_base_fare: None | str = field(
+    equivalent_base_fare: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentBaseFare",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    change_fee: None | str = field(
+    change_fee: str | None = field(
         default=None,
         metadata={
             "name": "ChangeFee",
             "type": "Attribute",
         },
     )
-    forfeit_amount: None | str = field(
+    forfeit_amount: str | None = field(
         default=None,
         metadata={
             "name": "ForfeitAmount",
             "type": "Attribute",
         },
     )
-    refundable: None | bool = field(
+    refundable: bool | None = field(
         default=None,
         metadata={
             "name": "Refundable",
             "type": "Attribute",
         },
     )
-    exchangeable: None | bool = field(
+    exchangeable: bool | None = field(
         default=None,
         metadata={
             "name": "Exchangeable",
             "type": "Attribute",
         },
     )
-    first_class_upgrade: None | bool = field(
+    first_class_upgrade: bool | None = field(
         default=None,
         metadata={
             "name": "FirstClassUpgrade",
             "type": "Attribute",
         },
     )
-    ticket_by_date: None | str = field(
+    ticket_by_date: str | None = field(
         default=None,
         metadata={
             "name": "TicketByDate",
             "type": "Attribute",
         },
     )
-    pricing_tag: None | str = field(
+    pricing_tag: str | None = field(
         default=None,
         metadata={
             "name": "PricingTag",
             "type": "Attribute",
         },
     )
-    equivalent_change_fee: None | str = field(
+    equivalent_change_fee: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentChangeFee",
             "type": "Attribute",
         },
     )
-    equivalent_exchange_amount: None | str = field(
+    equivalent_exchange_amount: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentExchangeAmount",
             "type": "Attribute",
         },
     )
-    add_collection: None | str = field(
+    add_collection: str | None = field(
         default=None,
         metadata={
             "name": "AddCollection",
             "type": "Attribute",
         },
     )
-    residual_value: None | str = field(
+    residual_value: str | None = field(
         default=None,
         metadata={
             "name": "ResidualValue",
             "type": "Attribute",
         },
     )
-    total_residual_value: None | str = field(
+    total_residual_value: str | None = field(
         default=None,
         metadata={
             "name": "TotalResidualValue",
             "type": "Attribute",
         },
     )
-    original_flight_value: None | str = field(
+    original_flight_value: str | None = field(
         default=None,
         metadata={
             "name": "OriginalFlightValue",
             "type": "Attribute",
         },
     )
-    flown_segment_value: None | str = field(
+    flown_segment_value: str | None = field(
         default=None,
         metadata={
             "name": "FlownSegmentValue",
             "type": "Attribute",
         },
     )
-    bulk_ticket_advisory: None | bool = field(
+    bulk_ticket_advisory: bool | None = field(
         default=None,
         metadata={
             "name": "BulkTicketAdvisory",
             "type": "Attribute",
         },
     )
-    fare_pull: None | TypeFarePull1 = field(
+    fare_pull: TypeFarePull1 | None = field(
         default=None,
         metadata={
             "name": "FarePull",
             "type": "Attribute",
         },
     )
-    passenger_type_code: None | str = field(
+    passenger_type_code: str | None = field(
         default=None,
         metadata={
             "name": "PassengerTypeCode",
@@ -258,21 +258,21 @@ class AirExchangeInfo1:
             "max_length": 5,
         },
     )
-    passenger_count: None | int = field(
+    passenger_count: int | None = field(
         default=None,
         metadata={
             "name": "PassengerCount",
             "type": "Attribute",
         },
     )
-    form_of_refund: None | TypeFormOfRefund = field(
+    form_of_refund: TypeFormOfRefund | None = field(
         default=None,
         metadata={
             "name": "FormOfRefund",
             "type": "Attribute",
         },
     )
-    refund: None | str = field(
+    refund: str | None = field(
         default=None,
         metadata={
             "name": "Refund",
@@ -290,7 +290,7 @@ class AirExchangeInfo1:
                 "max_occurs": 999,
             },
         )
-        total_penalty_tax: None | str = field(
+        total_penalty_tax: str | None = field(
             default=None,
             metadata={
                 "name": "TotalPenaltyTax",
@@ -300,21 +300,21 @@ class AirExchangeInfo1:
 
     @dataclass(kw_only=True)
     class TicketFeeInfo:
-        base: None | str = field(
+        base: str | None = field(
             default=None,
             metadata={
                 "name": "Base",
                 "type": "Attribute",
             },
         )
-        tax: None | str = field(
+        tax: str | None = field(
             default=None,
             metadata={
                 "name": "Tax",
                 "type": "Attribute",
             },
         )
-        total: None | str = field(
+        total: str | None = field(
             default=None,
             metadata={
                 "name": "Total",

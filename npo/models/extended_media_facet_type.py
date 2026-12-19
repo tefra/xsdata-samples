@@ -13,14 +13,14 @@ class ExtendedMediaFacetType(TextFacetType):
     class Meta:
         name = "extendedMediaFacetType"
 
-    filter: None | MediaSearchType = field(
+    filter: MediaSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    case_sensitive: None | bool = field(
+    case_sensitive: bool | None = field(
         default=None,
         metadata={
             "name": "caseSensitive",

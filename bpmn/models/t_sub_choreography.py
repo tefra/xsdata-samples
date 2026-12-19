@@ -656,7 +656,7 @@ class TAdHocSubProcess(TSubProcess):
     class Meta:
         name = "tAdHocSubProcess"
 
-    completion_condition: None | TExpression = field(
+    completion_condition: TExpression | None = field(
         default=None,
         metadata={
             "name": "completionCondition",
@@ -671,7 +671,7 @@ class TAdHocSubProcess(TSubProcess):
             "type": "Attribute",
         },
     )
-    ordering: None | TAdHocOrdering = field(
+    ordering: TAdHocOrdering | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -30,14 +30,14 @@ class HandleOutOfRangeEnum:
         name = "HANDLE-OUT-OF-RANGE-ENUM"
 
     value: HandleOutOfRangeEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

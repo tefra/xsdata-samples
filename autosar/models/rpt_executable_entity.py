@@ -103,7 +103,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | RptExecutableEntity.ShortNameFragments = (
+    short_name_fragments: RptExecutableEntity.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -113,7 +113,7 @@ class RptExecutableEntity:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -153,7 +153,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RptExecutableEntity.Annotations = field(
+    annotations: RptExecutableEntity.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -162,7 +162,7 @@ class RptExecutableEntity:
         },
     )
     rpt_executable_entity_events: (
-        None | RptExecutableEntity.RptExecutableEntityEvents
+        RptExecutableEntity.RptExecutableEntityEvents | None
     ) = field(
         default=None,
         metadata={
@@ -171,7 +171,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_reads: None | RptExecutableEntity.RptReads = field(
+    rpt_reads: RptExecutableEntity.RptReads | None = field(
         default=None,
         metadata={
             "name": "RPT-READS",
@@ -179,7 +179,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rpt_writes: None | RptExecutableEntity.RptWrites = field(
+    rpt_writes: RptExecutableEntity.RptWrites | None = field(
         default=None,
         metadata={
             "name": "RPT-WRITES",
@@ -187,7 +187,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol: None | CIdentifier = field(
+    symbol: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "SYMBOL",
@@ -195,7 +195,7 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -203,14 +203,14 @@ class RptExecutableEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -218,7 +218,7 @@ class RptExecutableEntity:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

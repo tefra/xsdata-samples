@@ -29,7 +29,7 @@ class PaymentPhone2:
         name = "PaymentPhone"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -37,7 +37,7 @@ class PaymentPhone2:
             "max_length": 5,
         },
     )
-    area_code: None | str = field(
+    area_code: str | None = field(
         default=None,
         metadata={
             "name": "AreaCode",
@@ -45,7 +45,7 @@ class PaymentPhone2:
             "max_length": 5,
         },
     )
-    local_number: None | str = field(
+    local_number: str | None = field(
         default=None,
         metadata={
             "name": "LocalNumber",
@@ -53,7 +53,7 @@ class PaymentPhone2:
             "max_length": 50,
         },
     )
-    extension: None | str = field(
+    extension: str | None = field(
         default=None,
         metadata={
             "name": "Extension",
@@ -61,7 +61,7 @@ class PaymentPhone2:
             "max_length": 10,
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",

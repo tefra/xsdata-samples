@@ -37,7 +37,7 @@ class CacheType(BaseHeaderType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
         }
     )
-    max_age_quantity: None | int = field(
+    max_age_quantity: int | None = field(
         default=None,
         metadata={
             "name": "MaxAgeQuantity",
@@ -45,7 +45,7 @@ class CacheType(BaseHeaderType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
         },
     )
-    last_modified_date_time: None | XmlDateTime = field(
+    last_modified_date_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "LastModifiedDateTime",

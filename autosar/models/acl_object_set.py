@@ -140,7 +140,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | AclObjectSet.ShortNameFragments = field(
+    short_name_fragments: AclObjectSet.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -148,7 +148,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -156,7 +156,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -164,7 +164,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -172,7 +172,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -180,7 +180,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -188,7 +188,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | AclObjectSet.Annotations = field(
+    annotations: AclObjectSet.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -196,7 +196,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -204,7 +204,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | AclObjectSet.BlueprintPolicys = field(
+    blueprint_policys: AclObjectSet.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -212,7 +212,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -220,7 +220,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    acl_object_classs: None | AclObjectSet.AclObjectClasss = field(
+    acl_object_classs: AclObjectSet.AclObjectClasss | None = field(
         default=None,
         metadata={
             "name": "ACL-OBJECT-CLASSS",
@@ -228,7 +228,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    acl_scope: None | AclScopeEnum = field(
+    acl_scope: AclScopeEnum | None = field(
         default=None,
         metadata={
             "name": "ACL-SCOPE",
@@ -236,7 +236,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    collection_ref: None | AclObjectSet.CollectionRef = field(
+    collection_ref: AclObjectSet.CollectionRef | None = field(
         default=None,
         metadata={
             "name": "COLLECTION-REF",
@@ -245,7 +245,7 @@ class AclObjectSet:
         },
     )
     derived_from_blueprint_refs: (
-        None | AclObjectSet.DerivedFromBlueprintRefs
+        AclObjectSet.DerivedFromBlueprintRefs | None
     ) = field(
         default=None,
         metadata={
@@ -254,7 +254,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    engineering_objects: None | AclObjectSet.EngineeringObjects = field(
+    engineering_objects: AclObjectSet.EngineeringObjects | None = field(
         default=None,
         metadata={
             "name": "ENGINEERING-OBJECTS",
@@ -262,7 +262,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    object_definition_refs: None | AclObjectSet.ObjectDefinitionRefs = field(
+    object_definition_refs: AclObjectSet.ObjectDefinitionRefs | None = field(
         default=None,
         metadata={
             "name": "OBJECT-DEFINITION-REFS",
@@ -270,7 +270,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    object_defintion_refs: None | AclObjectSet.ObjectDefintionRefs = field(
+    object_defintion_refs: AclObjectSet.ObjectDefintionRefs | None = field(
         default=None,
         metadata={
             "name": "OBJECT-DEFINTION-REFS",
@@ -278,7 +278,7 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    object_refs: None | AclObjectSet.ObjectRefs = field(
+    object_refs: AclObjectSet.ObjectRefs | None = field(
         default=None,
         metadata={
             "name": "OBJECT-REFS",
@@ -286,14 +286,14 @@ class AclObjectSet:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -301,7 +301,7 @@ class AclObjectSet:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

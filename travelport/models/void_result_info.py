@@ -30,14 +30,14 @@ class VoidResultInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    failure_remark: None | str = field(
+    failure_remark: str | None = field(
         default=None,
         metadata={
             "name": "FailureRemark",
             "type": "Element",
         },
     )
-    document_number: None | str = field(
+    document_number: str | None = field(
         default=None,
         metadata={
             "name": "DocumentNumber",
@@ -46,14 +46,14 @@ class VoidResultInfo:
             "max_length": 13,
         },
     )
-    document_type: None | VoidResultInfoDocumentType = field(
+    document_type: VoidResultInfoDocumentType | None = field(
         default=None,
         metadata={
             "name": "DocumentType",
             "type": "Attribute",
         },
     )
-    result_type: None | str = field(
+    result_type: str | None = field(
         default=None,
         metadata={
             "name": "ResultType",

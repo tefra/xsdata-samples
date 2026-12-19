@@ -29,7 +29,7 @@ class TDataAssociation(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         }
     )
-    transformation: None | TFormalExpression = field(
+    transformation: TFormalExpression | None = field(
         default=None,
         metadata={
             "type": "Element",

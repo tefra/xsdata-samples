@@ -15,7 +15,7 @@ class GroupOfPointsVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "GroupOfPoints_VersionStructure"
 
-    members: None | PointRefsRelStructure = field(
+    members: PointRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

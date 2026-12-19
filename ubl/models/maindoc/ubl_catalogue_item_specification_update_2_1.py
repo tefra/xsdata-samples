@@ -39,7 +39,7 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:CatalogueItemSpeci
 
 @dataclass(frozen=True, kw_only=True)
 class CatalogueItemSpecificationUpdateType:
-    ublextensions: None | Ublextensions = field(
+    ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
             "name": "UBLExtensions",
@@ -47,7 +47,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    ublversion_id: None | UblversionId = field(
+    ublversion_id: UblversionId | None = field(
         default=None,
         metadata={
             "name": "UBLVersionID",
@@ -55,7 +55,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    customization_id: None | CustomizationId = field(
+    customization_id: CustomizationId | None = field(
         default=None,
         metadata={
             "name": "CustomizationID",
@@ -63,7 +63,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_id: None | ProfileId = field(
+    profile_id: ProfileId | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
@@ -71,7 +71,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    profile_execution_id: None | ProfileExecutionId = field(
+    profile_execution_id: ProfileExecutionId | None = field(
         default=None,
         metadata={
             "name": "ProfileExecutionID",
@@ -86,7 +86,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    uuid: None | Uuid = field(
+    uuid: Uuid | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -94,7 +94,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -109,7 +109,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         }
     )
-    issue_time: None | IssueTime = field(
+    issue_time: IssueTime | None = field(
         default=None,
         metadata={
             "name": "IssueTime",
@@ -117,7 +117,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    revision_date: None | RevisionDate = field(
+    revision_date: RevisionDate | None = field(
         default=None,
         metadata={
             "name": "RevisionDate",
@@ -125,7 +125,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    revision_time: None | RevisionTime = field(
+    revision_time: RevisionTime | None = field(
         default=None,
         metadata={
             "name": "RevisionTime",
@@ -149,7 +149,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    version_id: None | VersionId = field(
+    version_id: VersionId | None = field(
         default=None,
         metadata={
             "name": "VersionID",
@@ -157,7 +157,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    line_count_numeric: None | LineCountNumeric = field(
+    line_count_numeric: LineCountNumeric | None = field(
         default=None,
         metadata={
             "name": "LineCountNumeric",
@@ -210,7 +210,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         }
     )
-    seller_supplier_party: None | SellerSupplierParty = field(
+    seller_supplier_party: SellerSupplierParty | None = field(
         default=None,
         metadata={
             "name": "SellerSupplierParty",
@@ -218,7 +218,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    contractor_customer_party: None | ContractorCustomerParty = field(
+    contractor_customer_party: ContractorCustomerParty | None = field(
         default=None,
         metadata={
             "name": "ContractorCustomerParty",
@@ -226,7 +226,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    trading_terms: None | TradingTerms = field(
+    trading_terms: TradingTerms | None = field(
         default=None,
         metadata={
             "name": "TradingTerms",
@@ -234,7 +234,7 @@ class CatalogueItemSpecificationUpdateType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2",
         },
     )
-    default_language: None | DefaultLanguage = field(
+    default_language: DefaultLanguage | None = field(
         default=None,
         metadata={
             "name": "DefaultLanguage",

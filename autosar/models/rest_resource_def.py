@@ -99,7 +99,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | RestResourceDef.ShortNameFragments = field(
+    short_name_fragments: RestResourceDef.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -107,7 +107,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -115,7 +115,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -123,7 +123,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -131,7 +131,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -139,7 +139,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -147,7 +147,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | RestResourceDef.Annotations = field(
+    annotations: RestResourceDef.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -155,7 +155,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    elements: None | RestResourceDef.Elements = field(
+    elements: RestResourceDef.Elements | None = field(
         default=None,
         metadata={
             "name": "ELEMENTS",
@@ -163,7 +163,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    endpoints: None | RestResourceDef.Endpoints = field(
+    endpoints: RestResourceDef.Endpoints | None = field(
         default=None,
         metadata={
             "name": "ENDPOINTS",
@@ -171,7 +171,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resources: None | RestResourceDef.Resources = field(
+    resources: RestResourceDef.Resources | None = field(
         default=None,
         metadata={
             "name": "RESOURCES",
@@ -179,7 +179,7 @@ class RestResourceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    system_triggered_events: None | RestResourceDef.SystemTriggeredEvents = (
+    system_triggered_events: RestResourceDef.SystemTriggeredEvents | None = (
         field(
             default=None,
             metadata={
@@ -189,14 +189,14 @@ class RestResourceDef:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -204,7 +204,7 @@ class RestResourceDef:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -15,14 +15,14 @@ class MediaRelationFacetListType(AbstractFacetType):
     class Meta:
         name = "mediaRelationFacetListType"
 
-    filter: None | MediaSearchType = field(
+    filter: MediaSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sub_search: None | MediaRelationSearchType = field(
+    sub_search: MediaRelationSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",

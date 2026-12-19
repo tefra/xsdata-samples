@@ -152,7 +152,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ServiceTiming.ShortNameFragments = field(
+    short_name_fragments: ServiceTiming.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -160,7 +160,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -168,7 +168,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -176,7 +176,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -184,7 +184,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -192,7 +192,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -200,7 +200,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ServiceTiming.Annotations = field(
+    annotations: ServiceTiming.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -208,7 +208,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -216,7 +216,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_conditions: None | ServiceTiming.TimingConditions = field(
+    timing_conditions: ServiceTiming.TimingConditions | None = field(
         default=None,
         metadata={
             "name": "TIMING-CONDITIONS",
@@ -224,7 +224,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_descriptions: None | ServiceTiming.TimingDescriptions = field(
+    timing_descriptions: ServiceTiming.TimingDescriptions | None = field(
         default=None,
         metadata={
             "name": "TIMING-DESCRIPTIONS",
@@ -232,7 +232,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_guarantees: None | ServiceTiming.TimingGuarantees = field(
+    timing_guarantees: ServiceTiming.TimingGuarantees | None = field(
         default=None,
         metadata={
             "name": "TIMING-GUARANTEES",
@@ -240,7 +240,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_requirements: None | ServiceTiming.TimingRequirements = field(
+    timing_requirements: ServiceTiming.TimingRequirements | None = field(
         default=None,
         metadata={
             "name": "TIMING-REQUIREMENTS",
@@ -248,7 +248,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_resource: None | TimingExtensionResource = field(
+    timing_resource: TimingExtensionResource | None = field(
         default=None,
         metadata={
             "name": "TIMING-RESOURCE",
@@ -256,7 +256,7 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_instance_refs: None | ServiceTiming.ServiceInstanceRefs = field(
+    service_instance_refs: ServiceTiming.ServiceInstanceRefs | None = field(
         default=None,
         metadata={
             "name": "SERVICE-INSTANCE-REFS",
@@ -264,14 +264,14 @@ class ServiceTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -279,7 +279,7 @@ class ServiceTiming:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

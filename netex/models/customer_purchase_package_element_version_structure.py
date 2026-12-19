@@ -26,7 +26,7 @@ class CustomerPurchasePackageElementVersionStructure(
     class Meta:
         name = "CustomerPurchasePackageElement_VersionStructure"
 
-    customer_purchase_package_ref: None | CustomerPurchasePackageRef = field(
+    customer_purchase_package_ref: CustomerPurchasePackageRef | None = field(
         default=None,
         metadata={
             "name": "CustomerPurchasePackageRef",
@@ -34,7 +34,7 @@ class CustomerPurchasePackageElementVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sales_offer_package_element_ref: None | SalesOfferPackageElementRef = (
+    sales_offer_package_element_ref: SalesOfferPackageElementRef | None = (
         field(
             default=None,
             metadata={
@@ -44,7 +44,7 @@ class CustomerPurchasePackageElementVersionStructure(
             },
         )
     )
-    marked_as: None | MarkedAsEnumeration = field(
+    marked_as: MarkedAsEnumeration | None = field(
         default=None,
         metadata={
             "name": "MarkedAs",
@@ -52,7 +52,7 @@ class CustomerPurchasePackageElementVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    blocked: None | bool = field(
+    blocked: bool | None = field(
         default=None,
         metadata={
             "name": "Blocked",
@@ -61,7 +61,7 @@ class CustomerPurchasePackageElementVersionStructure(
         },
     )
     element_accesses: (
-        None | CustomerPurchasePackageElementAccessesRelStructure
+        CustomerPurchasePackageElementAccessesRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -71,7 +71,7 @@ class CustomerPurchasePackageElementVersionStructure(
         },
     )
     validity_parameter_assignments: (
-        None | CustomerPurchaseParameterAssignmentsRelStructure
+        CustomerPurchaseParameterAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -80,14 +80,14 @@ class CustomerPurchasePackageElementVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | CustomerPurchasePackagePricesRelStructure = field(
+    prices: CustomerPurchasePackagePricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

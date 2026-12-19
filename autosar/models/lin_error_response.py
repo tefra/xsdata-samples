@@ -47,7 +47,7 @@ class LinErrorResponse:
     class Meta:
         name = "LIN-ERROR-RESPONSE"
 
-    frame_triggering_ref: None | LinErrorResponse.FrameTriggeringRef = field(
+    frame_triggering_ref: LinErrorResponse.FrameTriggeringRef | None = field(
         default=None,
         metadata={
             "name": "FRAME-TRIGGERING-REF",
@@ -55,7 +55,7 @@ class LinErrorResponse:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    response_error_position: None | Integer = field(
+    response_error_position: Integer | None = field(
         default=None,
         metadata={
             "name": "RESPONSE-ERROR-POSITION",
@@ -63,7 +63,7 @@ class LinErrorResponse:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    response_error_ref: None | LinErrorResponse.ResponseErrorRef = field(
+    response_error_ref: LinErrorResponse.ResponseErrorRef | None = field(
         default=None,
         metadata={
             "name": "RESPONSE-ERROR-REF",
@@ -71,14 +71,14 @@ class LinErrorResponse:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

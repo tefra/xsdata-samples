@@ -28,7 +28,7 @@ class DirectionCompassValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    direction_compass_value_extension: None | ExtensionType = field(
+    direction_compass_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "directionCompassValueExtension",

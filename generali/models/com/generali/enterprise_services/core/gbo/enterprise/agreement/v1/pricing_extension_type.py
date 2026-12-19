@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PricingExtensionType(BaseIdentifiedComponentType):
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",
@@ -24,7 +24,7 @@ class PricingExtensionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    rate_basis: None | str = field(
+    rate_basis: str | None = field(
         default=None,
         metadata={
             "name": "RateBasis",
@@ -32,7 +32,7 @@ class PricingExtensionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    rate_pc: None | NumericType = field(
+    rate_pc: NumericType | None = field(
         default=None,
         metadata={
             "name": "RatePC",
@@ -40,7 +40,7 @@ class PricingExtensionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    exposure: None | NumericType = field(
+    exposure: NumericType | None = field(
         default=None,
         metadata={
             "name": "Exposure",
@@ -48,7 +48,7 @@ class PricingExtensionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    sublimit: None | NumericType = field(
+    sublimit: NumericType | None = field(
         default=None,
         metadata={
             "name": "Sublimit",
@@ -56,7 +56,7 @@ class PricingExtensionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    premium: None | NumericType = field(
+    premium: NumericType | None = field(
         default=None,
         metadata={
             "name": "Premium",
@@ -64,7 +64,7 @@ class PricingExtensionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    comment: None | str = field(
+    comment: str | None = field(
         default=None,
         metadata={
             "name": "Comment",

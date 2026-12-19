@@ -59,28 +59,28 @@ class AirRefundBundle:
             "max_occurs": 999,
         },
     )
-    waiver_code: None | WaiverCode = field(
+    waiver_code: WaiverCode | None = field(
         default=None,
         metadata={
             "name": "WaiverCode",
             "type": "Element",
         },
     )
-    ticket_number: None | str = field(
+    ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",
             "type": "Attribute",
         },
     )
-    ptc: None | object = field(
+    ptc: object | None = field(
         default=None,
         metadata={
             "name": "PTC",
             "type": "Attribute",
         },
     )
-    refund_type: None | AirRefundBundleRefundType = field(
+    refund_type: AirRefundBundleRefundType | None = field(
         default=None,
         metadata={
             "name": "RefundType",

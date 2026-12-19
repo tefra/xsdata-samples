@@ -25,7 +25,7 @@ class BookingAirExchangeQuotePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        booking_air_exchange_quote_rsp: None | BookingAirExchangeQuoteRsp = (
+        booking_air_exchange_quote_rsp: BookingAirExchangeQuoteRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class BookingAirExchangeQuotePortTypeServiceOutput:
             )
         )
         fault: (
-            None | BookingAirExchangeQuotePortTypeServiceOutput.Body.Fault
+            BookingAirExchangeQuotePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class BookingAirExchangeQuotePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class BookingAirExchangeQuotePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | BookingAirExchangeQuotePortTypeServiceOutput.Body.Fault.Detail
+                BookingAirExchangeQuotePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class BookingAirExchangeQuotePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

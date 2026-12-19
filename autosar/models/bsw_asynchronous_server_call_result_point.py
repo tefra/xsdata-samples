@@ -57,7 +57,7 @@ class BswAsynchronousServerCallResultPoint:
         }
     )
     short_name_fragments: (
-        None | BswAsynchronousServerCallResultPoint.ShortNameFragments
+        BswAsynchronousServerCallResultPoint.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -67,7 +67,7 @@ class BswAsynchronousServerCallResultPoint:
         },
     )
     context_limitation_refs: (
-        None | BswAsynchronousServerCallResultPoint.ContextLimitationRefs
+        BswAsynchronousServerCallResultPoint.ContextLimitationRefs | None
     ) = field(
         default=None,
         metadata={
@@ -76,7 +76,7 @@ class BswAsynchronousServerCallResultPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -85,8 +85,8 @@ class BswAsynchronousServerCallResultPoint:
         },
     )
     asynchronous_server_call_point_ref: (
-        None
-        | BswAsynchronousServerCallResultPoint.AsynchronousServerCallPointRef
+        BswAsynchronousServerCallResultPoint.AsynchronousServerCallPointRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -95,14 +95,14 @@ class BswAsynchronousServerCallResultPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

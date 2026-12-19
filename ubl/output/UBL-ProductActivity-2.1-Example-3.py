@@ -200,7 +200,7 @@ obj = ProductActivity(
             sales_item=[
                 SalesItem(
                     quantity=Quantity(
-                        value=Decimal('8'),
+                        value=Decimal(8),
                         unit_code='NAR'
                     ),
                     item=Item(
@@ -223,7 +223,7 @@ obj = ProductActivity(
                 ),
                 SalesItem(
                     quantity=Quantity(
-                        value=Decimal('3'),
+                        value=Decimal(3),
                         unit_code='NAR'
                     ),
                     item=Item(

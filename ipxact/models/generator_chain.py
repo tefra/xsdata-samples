@@ -77,21 +77,21 @@ class GeneratorChain:
             "type": "Element",
         }
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -126,25 +126,25 @@ class GeneratorChain:
             "type": "Element",
         },
     )
-    choices: None | Choices = field(
+    choices: Choices | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    assertions: None | Assertions = field(
+    assertions: Assertions | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -157,7 +157,7 @@ class GeneratorChain:
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -168,7 +168,7 @@ class GeneratorChain:
     @dataclass(kw_only=True)
     class ChainGroup:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -189,14 +189,14 @@ class GeneratorChain:
         :ivar id:
         """
 
-        group_selector: None | GroupSelector = field(
+        group_selector: GroupSelector | None = field(
             default=None,
             metadata={
                 "name": "groupSelector",
                 "type": "Element",
             },
         )
-        generator_chain_ref: None | ConfigurableLibraryRefType = field(
+        generator_chain_ref: ConfigurableLibraryRefType | None = field(
             default=None,
             metadata={
                 "name": "generatorChainRef",
@@ -209,7 +209,7 @@ class GeneratorChain:
                 "type": "Attribute",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

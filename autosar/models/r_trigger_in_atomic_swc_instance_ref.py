@@ -32,7 +32,7 @@ class RTriggerInAtomicSwcInstanceRef:
         name = "R-TRIGGER-IN-ATOMIC-SWC-INSTANCE-REF"
 
     context_r_port_ref: (
-        None | RTriggerInAtomicSwcInstanceRef.ContextRPortRef
+        RTriggerInAtomicSwcInstanceRef.ContextRPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -42,7 +42,7 @@ class RTriggerInAtomicSwcInstanceRef:
         },
     )
     target_trigger_ref: (
-        None | RTriggerInAtomicSwcInstanceRef.TargetTriggerRef
+        RTriggerInAtomicSwcInstanceRef.TargetTriggerRef | None
     ) = field(
         default=None,
         metadata={
@@ -51,14 +51,14 @@ class RTriggerInAtomicSwcInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

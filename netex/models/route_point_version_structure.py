@@ -12,7 +12,7 @@ class RoutePointVersionStructure(PointVersionStructure):
     class Meta:
         name = "RoutePoint_VersionStructure"
 
-    via_flag: None | bool = field(
+    via_flag: bool | None = field(
         default=None,
         metadata={
             "name": "ViaFlag",
@@ -21,7 +21,7 @@ class RoutePointVersionStructure(PointVersionStructure):
             "empty_value": "false",
         },
     )
-    border_crossing: None | bool = field(
+    border_crossing: bool | None = field(
         default=None,
         metadata={
             "name": "BorderCrossing",

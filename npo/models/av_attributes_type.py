@@ -14,14 +14,14 @@ class AvAttributesType:
     class Meta:
         name = "avAttributesType"
 
-    bitrate: None | int = field(
+    bitrate: int | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    byte_size: None | int = field(
+    byte_size: int | None = field(
         default=None,
         metadata={
             "name": "byteSize",
@@ -29,7 +29,7 @@ class AvAttributesType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    av_file_format: None | AvFileFormatEnum = field(
+    av_file_format: AvFileFormatEnum | None = field(
         default=None,
         metadata={
             "name": "avFileFormat",
@@ -37,7 +37,7 @@ class AvAttributesType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    video_attributes: None | VideoAttributesType = field(
+    video_attributes: VideoAttributesType | None = field(
         default=None,
         metadata={
             "name": "videoAttributes",
@@ -45,7 +45,7 @@ class AvAttributesType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    audio_attributes: None | AudioAttributesType = field(
+    audio_attributes: AudioAttributesType | None = field(
         default=None,
         metadata={
             "name": "audioAttributes",

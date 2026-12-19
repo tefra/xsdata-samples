@@ -104,7 +104,7 @@ class Entry:
     class Meta:
         name = "ENTRY"
 
-    bgcolor: None | String = field(
+    bgcolor: String | None = field(
         default=None,
         metadata={
             "name": "BGCOLOR",
@@ -200,14 +200,14 @@ class Entry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -215,28 +215,28 @@ class Entry:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    align: None | AlignEnumSimple = field(
+    align: AlignEnumSimple | None = field(
         default=None,
         metadata={
             "name": "ALIGN",
             "type": "Attribute",
         },
     )
-    bgcolor_attribute: None | str = field(
+    bgcolor_attribute: str | None = field(
         default=None,
         metadata={
             "name": "BGCOLOR",
             "type": "Attribute",
         },
     )
-    colname: None | str = field(
+    colname: str | None = field(
         default=None,
         metadata={
             "name": "COLNAME",
             "type": "Attribute",
         },
     )
-    colsep: None | str = field(
+    colsep: str | None = field(
         default=None,
         metadata={
             "name": "COLSEP",
@@ -244,35 +244,35 @@ class Entry:
             "pattern": r"[0-1]",
         },
     )
-    morerows: None | str = field(
+    morerows: str | None = field(
         default=None,
         metadata={
             "name": "MOREROWS",
             "type": "Attribute",
         },
     )
-    nameend: None | str = field(
+    nameend: str | None = field(
         default=None,
         metadata={
             "name": "NAMEEND",
             "type": "Attribute",
         },
     )
-    namest: None | str = field(
+    namest: str | None = field(
         default=None,
         metadata={
             "name": "NAMEST",
             "type": "Attribute",
         },
     )
-    rotate: None | str = field(
+    rotate: str | None = field(
         default=None,
         metadata={
             "name": "ROTATE",
             "type": "Attribute",
         },
     )
-    rowsep: None | str = field(
+    rowsep: str | None = field(
         default=None,
         metadata={
             "name": "ROWSEP",
@@ -280,14 +280,14 @@ class Entry:
             "pattern": r"[0-1]",
         },
     )
-    spanname: None | str = field(
+    spanname: str | None = field(
         default=None,
         metadata={
             "name": "SPANNAME",
             "type": "Attribute",
         },
     )
-    valign: None | ValignEnumSimple = field(
+    valign: ValignEnumSimple | None = field(
         default=None,
         metadata={
             "name": "VALIGN",

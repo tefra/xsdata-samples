@@ -25,7 +25,7 @@ class ToVtlMappingType:
         default is Basic.
     """
 
-    to_vtl_sub_space: None | SpaceKeyType = field(
+    to_vtl_sub_space: SpaceKeyType | None = field(
         default=None,
         metadata={
             "name": "ToVtlSubSpace",
@@ -33,7 +33,7 @@ class ToVtlMappingType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    method: None | StandardToVtlMappingMethodType | str = field(
+    method: StandardToVtlMappingMethodType | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

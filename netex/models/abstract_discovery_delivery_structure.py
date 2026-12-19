@@ -15,7 +15,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractDiscoveryDeliveryStructure(ResponseStructure):
-    status: None | Status = field(
+    status: Status | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -23,7 +23,7 @@ class AbstractDiscoveryDeliveryStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    error_condition: None | ServiceDeliveryErrorConditionStructure = field(
+    error_condition: ServiceDeliveryErrorConditionStructure | None = field(
         default=None,
         metadata={
             "name": "ErrorCondition",
@@ -31,7 +31,7 @@ class AbstractDiscoveryDeliveryStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    valid_until: None | XmlDateTime = field(
+    valid_until: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "ValidUntil",
@@ -39,7 +39,7 @@ class AbstractDiscoveryDeliveryStructure(ResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    shortest_possible_cycle: None | XmlDuration = field(
+    shortest_possible_cycle: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ShortestPossibleCycle",

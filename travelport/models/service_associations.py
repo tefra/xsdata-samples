@@ -41,7 +41,7 @@ class ServiceAssociations:
             Applicable air segment key
         """
 
-        response_message: None | ResponseMessage1 = field(
+        response_message: ResponseMessage1 | None = field(
             default=None,
             metadata={
                 "name": "ResponseMessage",
@@ -49,14 +49,14 @@ class ServiceAssociations:
                 "namespace": "http://www.travelport.com/schema/common_v52_0",
             },
         )
-        optional_service_ref: None | OptionalServiceRef = field(
+        optional_service_ref: OptionalServiceRef | None = field(
             default=None,
             metadata={
                 "name": "OptionalServiceRef",
                 "type": "Element",
             },
         )
-        key: None | str = field(
+        key: str | None = field(
             default=None,
             metadata={
                 "name": "Key",

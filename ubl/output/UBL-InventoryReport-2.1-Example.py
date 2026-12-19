@@ -220,11 +220,11 @@ obj = InventoryReport(
                 value='1'
             ),
             quantity=Quantity(
-                value=Decimal('10'),
+                value=Decimal(10),
                 unit_code='NAR'
             ),
             inventory_value_amount=InventoryValueAmount(
-                value=Decimal('200'),
+                value=Decimal(200),
                 currency_id='EUR'
             ),
             item=Item(
@@ -250,11 +250,11 @@ obj = InventoryReport(
                 value='2'
             ),
             quantity=Quantity(
-                value=Decimal('15'),
+                value=Decimal(15),
                 unit_code='NAR'
             ),
             inventory_value_amount=InventoryValueAmount(
-                value=Decimal('750'),
+                value=Decimal(750),
                 currency_id='EUR'
             ),
             item=Item(
@@ -280,11 +280,11 @@ obj = InventoryReport(
                 value='3'
             ),
             quantity=Quantity(
-                value=Decimal('5'),
+                value=Decimal(5),
                 unit_code='NAR'
             ),
             inventory_value_amount=InventoryValueAmount(
-                value=Decimal('300'),
+                value=Decimal(300),
                 currency_id='EUR'
             ),
             item=Item(

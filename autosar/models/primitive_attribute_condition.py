@@ -55,7 +55,7 @@ class PrimitiveAttributeCondition:
     class Meta:
         name = "PRIMITIVE-ATTRIBUTE-CONDITION"
 
-    lower_multiplicity: None | PositiveInteger = field(
+    lower_multiplicity: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOWER-MULTIPLICITY",
@@ -63,7 +63,7 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_multiplicity: None | PositiveInteger = field(
+    upper_multiplicity: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UPPER-MULTIPLICITY",
@@ -71,7 +71,7 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_multiplicity_infinite: None | Boolean = field(
+    upper_multiplicity_infinite: Boolean | None = field(
         default=None,
         metadata={
             "name": "UPPER-MULTIPLICITY-INFINITE",
@@ -79,7 +79,7 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max: None | LimitValue = field(
+    max: LimitValue | None = field(
         default=None,
         metadata={
             "name": "MAX",
@@ -87,7 +87,7 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_length: None | PositiveInteger = field(
+    max_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-LENGTH",
@@ -95,7 +95,7 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min: None | LimitValue = field(
+    min: LimitValue | None = field(
         default=None,
         metadata={
             "name": "MIN",
@@ -103,7 +103,7 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_length: None | PositiveInteger = field(
+    min_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN-LENGTH",
@@ -111,7 +111,7 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pattern: None | RegularExpression = field(
+    pattern: RegularExpression | None = field(
         default=None,
         metadata={
             "name": "PATTERN",
@@ -119,7 +119,7 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    attribute_ref: None | PrimitiveAttributeCondition.AttributeRef = field(
+    attribute_ref: PrimitiveAttributeCondition.AttributeRef | None = field(
         default=None,
         metadata={
             "name": "ATTRIBUTE-REF",
@@ -127,14 +127,14 @@ class PrimitiveAttributeCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

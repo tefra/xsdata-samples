@@ -36,7 +36,7 @@ class SoftwareClusterDoipDiagnosticAddress:
     class Meta:
         name = "SOFTWARE-CLUSTER-DOIP-DIAGNOSTIC-ADDRESS"
 
-    address_semantics: None | SoftwareClusterDiagnosticAddressSemanticsEnum = (
+    address_semantics: SoftwareClusterDiagnosticAddressSemanticsEnum | None = (
         field(
             default=None,
             metadata={
@@ -46,7 +46,7 @@ class SoftwareClusterDoipDiagnosticAddress:
             },
         )
     )
-    diagnostic_address: None | PositiveInteger = field(
+    diagnostic_address: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DIAGNOSTIC-ADDRESS",
@@ -54,14 +54,14 @@ class SoftwareClusterDoipDiagnosticAddress:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

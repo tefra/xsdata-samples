@@ -111,7 +111,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | Executable.ShortNameFragments = field(
+    short_name_fragments: Executable.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -119,7 +119,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -127,7 +127,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -135,7 +135,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -143,7 +143,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -151,7 +151,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -159,7 +159,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | Executable.Annotations = field(
+    annotations: Executable.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -167,7 +167,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -175,7 +175,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    build_type: None | BuildTypeEnum = field(
+    build_type: BuildTypeEnum | None = field(
         default=None,
         metadata={
             "name": "BUILD-TYPE",
@@ -183,7 +183,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    logging_behavior: None | LoggingBehaviorEnum = field(
+    logging_behavior: LoggingBehaviorEnum | None = field(
         default=None,
         metadata={
             "name": "LOGGING-BEHAVIOR",
@@ -191,7 +191,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_timer_granularity: None | TimeValue = field(
+    minimum_timer_granularity: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-TIMER-GRANULARITY",
@@ -199,7 +199,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reporting_behavior: None | ExecutionStateReportingBehaviorEnum = field(
+    reporting_behavior: ExecutionStateReportingBehaviorEnum | None = field(
         default=None,
         metadata={
             "name": "REPORTING-BEHAVIOR",
@@ -207,7 +207,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    root_sw_component_prototype: None | RootSwComponentPrototype = field(
+    root_sw_component_prototype: RootSwComponentPrototype | None = field(
         default=None,
         metadata={
             "name": "ROOT-SW-COMPONENT-PROTOTYPE",
@@ -215,7 +215,7 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    version: None | StrongRevisionLabelString = field(
+    version: StrongRevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "VERSION",
@@ -223,14 +223,14 @@ class Executable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -238,7 +238,7 @@ class Executable:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -58,7 +58,7 @@ class Group3:
             "white_space": "collapse",
         }
     )
-    delivery_info: None | DeliveryInfo3 = field(
+    delivery_info: DeliveryInfo3 | None = field(
         default=None,
         metadata={
             "name": "DeliveryInfo",
@@ -81,7 +81,7 @@ class Group3:
             "max_occurs": 999,
         },
     )
-    address: None | TypeStructuredAddress4 = field(
+    address: TypeStructuredAddress4 | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -96,14 +96,14 @@ class Group3:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    traveler_type: None | str = field(
+    traveler_type: str | None = field(
         default=None,
         metadata={
             "name": "TravelerType",
@@ -118,14 +118,14 @@ class Group3:
             "type": "Attribute",
         }
     )
-    el_stat: None | TypeElementStatus4 = field(
+    el_stat: TypeElementStatus4 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

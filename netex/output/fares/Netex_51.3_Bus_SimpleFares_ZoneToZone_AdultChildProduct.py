@@ -456,12 +456,12 @@ obj = PublicationDelivery(
                                         DiscountingRule(
                                             id='myfares:0%',
                                             version='any',
-                                            discount_as_percentage=Decimal('0')
+                                            discount_as_percentage=Decimal(0)
                                         ),
                                         DiscountingRule(
                                             id='myfares:50%',
                                             version='any',
-                                            discount_as_percentage=Decimal('50')
+                                            discount_as_percentage=Decimal(50)
                                         ),
                                     ]
                                 )
@@ -904,12 +904,12 @@ obj = PublicationDelivery(
                                         DiscountingRule(
                                             id='myfares:0%',
                                             version='1.0',
-                                            discount_as_percentage=Decimal('0')
+                                            discount_as_percentage=Decimal(0)
                                         ),
                                         DiscountingRule(
                                             id='myfares:50%',
                                             version='1.0',
-                                            discount_as_percentage=Decimal('50')
+                                            discount_as_percentage=Decimal(50)
                                         ),
                                     ]
                                 )

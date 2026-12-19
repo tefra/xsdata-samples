@@ -42,7 +42,7 @@ class InterpolationRoutineMapping:
         name = "INTERPOLATION-ROUTINE-MAPPING"
 
     interpolation_routines: (
-        None | InterpolationRoutineMapping.InterpolationRoutines
+        InterpolationRoutineMapping.InterpolationRoutines | None
     ) = field(
         default=None,
         metadata={
@@ -52,7 +52,7 @@ class InterpolationRoutineMapping:
         },
     )
     sw_record_layout_ref: (
-        None | InterpolationRoutineMapping.SwRecordLayoutRef
+        InterpolationRoutineMapping.SwRecordLayoutRef | None
     ) = field(
         default=None,
         metadata={
@@ -61,14 +61,14 @@ class InterpolationRoutineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

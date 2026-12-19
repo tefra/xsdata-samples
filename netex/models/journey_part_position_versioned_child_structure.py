@@ -16,7 +16,7 @@ class JourneyPartPositionVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "JourneyPartPosition_VersionedChildStructure"
 
-    parent_journey_part_ref: None | JourneyPartRefStructure = field(
+    parent_journey_part_ref: JourneyPartRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentJourneyPartRef",
@@ -51,7 +51,7 @@ class JourneyPartPositionVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

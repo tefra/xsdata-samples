@@ -33,7 +33,7 @@ class RateMatchIndicator:
             "type": "Attribute",
         }
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "name": "Value",

@@ -42,7 +42,7 @@ class InsuranceFlowType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    cedants: None | InsuranceFlowTypeCedants = field(
+    cedants: InsuranceFlowTypeCedants | None = field(
         default=None,
         metadata={
             "name": "Cedants",
@@ -50,7 +50,7 @@ class InsuranceFlowType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    coinsurer_involvements: None | InsuranceFlowTypeCoinsurerInvolvements = (
+    coinsurer_involvements: InsuranceFlowTypeCoinsurerInvolvements | None = (
         field(
             default=None,
             metadata={
@@ -60,7 +60,7 @@ class InsuranceFlowType(OrganisationInvolvementType):
             },
         )
     )
-    reinsurers: None | InsuranceFlowTypeReinsurers = field(
+    reinsurers: InsuranceFlowTypeReinsurers | None = field(
         default=None,
         metadata={
             "name": "Reinsurers",

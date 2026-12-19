@@ -28,21 +28,21 @@ class VehicleReservationCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    pick_up_date: None | TypeDateSpec = field(
+    pick_up_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "PickUpDate",
             "type": "Element",
         },
     )
-    vehicle_confirmation: None | str = field(
+    vehicle_confirmation: str | None = field(
         default=None,
         metadata={
             "name": "VehicleConfirmation",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -51,7 +51,7 @@ class VehicleReservationCriteria:
             "white_space": "collapse",
         },
     )
-    vendor_code: None | str = field(
+    vendor_code: str | None = field(
         default=None,
         metadata={
             "name": "VendorCode",
@@ -60,7 +60,7 @@ class VehicleReservationCriteria:
             "max_length": 5,
         },
     )
-    location_number: None | str = field(
+    location_number: str | None = field(
         default=None,
         metadata={
             "name": "LocationNumber",

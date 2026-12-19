@@ -21,7 +21,7 @@ class WaiverCode:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    tour_code: None | str = field(
+    tour_code: str | None = field(
         default=None,
         metadata={
             "name": "TourCode",
@@ -29,7 +29,7 @@ class WaiverCode:
             "max_length": 15,
         },
     )
-    ticket_designator: None | str = field(
+    ticket_designator: str | None = field(
         default=None,
         metadata={
             "name": "TicketDesignator",
@@ -38,7 +38,7 @@ class WaiverCode:
             "max_length": 20,
         },
     )
-    endorsement: None | str = field(
+    endorsement: str | None = field(
         default=None,
         metadata={
             "name": "Endorsement",

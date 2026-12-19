@@ -13,7 +13,7 @@ class RegisterFileRef:
         name = "registerFileRef"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    indices: None | Indices = field(
+    indices: Indices | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -25,7 +25,7 @@ class RegisterFileRef:
             "type": "Attribute",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -47,7 +47,7 @@ class TypeAddress2(TypeKeyElement2):
             "max_occurs": 3,
         },
     )
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -55,7 +55,7 @@ class TypeAddress2(TypeKeyElement2):
             "max_length": 128,
         },
     )
-    state: None | str = field(
+    state: str | None = field(
         default=None,
         metadata={
             "name": "State",
@@ -63,7 +63,7 @@ class TypeAddress2(TypeKeyElement2):
             "max_length": 6,
         },
     )
-    other_state_province: None | str = field(
+    other_state_province: str | None = field(
         default=None,
         metadata={
             "name": "OtherStateProvince",
@@ -72,7 +72,7 @@ class TypeAddress2(TypeKeyElement2):
             "max_length": 128,
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -80,7 +80,7 @@ class TypeAddress2(TypeKeyElement2):
             "length": 2,
         },
     )
-    postal: None | str = field(
+    postal: str | None = field(
         default=None,
         metadata={
             "name": "Postal",

@@ -125,7 +125,7 @@ class DiagnosticOperationCyclePortMapping:
         }
     )
     short_name_fragments: (
-        None | DiagnosticOperationCyclePortMapping.ShortNameFragments
+        DiagnosticOperationCyclePortMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -134,7 +134,7 @@ class DiagnosticOperationCyclePortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -142,7 +142,7 @@ class DiagnosticOperationCyclePortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -150,7 +150,7 @@ class DiagnosticOperationCyclePortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -158,7 +158,7 @@ class DiagnosticOperationCyclePortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -166,7 +166,7 @@ class DiagnosticOperationCyclePortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -174,7 +174,7 @@ class DiagnosticOperationCyclePortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticOperationCyclePortMapping.Annotations = (
+    annotations: DiagnosticOperationCyclePortMapping.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -184,7 +184,7 @@ class DiagnosticOperationCyclePortMapping:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -193,7 +193,7 @@ class DiagnosticOperationCyclePortMapping:
         },
     )
     operation_cycle_ref: (
-        None | DiagnosticOperationCyclePortMapping.OperationCycleRef
+        DiagnosticOperationCyclePortMapping.OperationCycleRef | None
     ) = field(
         default=None,
         metadata={
@@ -202,7 +202,7 @@ class DiagnosticOperationCyclePortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: None | DiagnosticOperationCyclePortMapping.ProcessRef = field(
+    process_ref: DiagnosticOperationCyclePortMapping.ProcessRef | None = field(
         default=None,
         metadata={
             "name": "PROCESS-REF",
@@ -211,7 +211,7 @@ class DiagnosticOperationCyclePortMapping:
         },
     )
     swc_flat_service_dependency_ref: (
-        None | DiagnosticOperationCyclePortMapping.SwcFlatServiceDependencyRef
+        DiagnosticOperationCyclePortMapping.SwcFlatServiceDependencyRef | None
     ) = field(
         default=None,
         metadata={
@@ -221,7 +221,7 @@ class DiagnosticOperationCyclePortMapping:
         },
     )
     swc_service_dependency_in_executable_iref: (
-        None | SwcServiceDependencyInExecutableInstanceRef
+        SwcServiceDependencyInExecutableInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -231,7 +231,7 @@ class DiagnosticOperationCyclePortMapping:
         },
     )
     swc_service_dependency_in_system_iref: (
-        None | SwcServiceDependencyInSystemInstanceRef
+        SwcServiceDependencyInSystemInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -241,7 +241,7 @@ class DiagnosticOperationCyclePortMapping:
         },
     )
     swc_service_dependency_iref: (
-        None | SwcServiceDependencyInCompositionInstanceRef
+        SwcServiceDependencyInCompositionInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -250,14 +250,14 @@ class DiagnosticOperationCyclePortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -265,7 +265,7 @@ class DiagnosticOperationCyclePortMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

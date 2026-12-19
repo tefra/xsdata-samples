@@ -30,8 +30,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 @dataclass(kw_only=True)
 class ErrorConditionElementStructure:
     choice: (
-        None
-        | UnapprovedKeyAccessError
+        UnapprovedKeyAccessError
         | UnknownParticipantError
         | UnknownEndpointError
         | EndpointDeniedAccessError
@@ -47,6 +46,7 @@ class ErrorConditionElementStructure:
         | AllowedResourceUsageExceededError
         | OtherError
         | UnknownSubscriptionError
+        | None
     ) = field(
         default=None,
         metadata={
@@ -135,7 +135,7 @@ class ErrorConditionElementStructure:
             ),
         },
     )
-    description: None | ErrorDescriptionStructure = field(
+    description: ErrorDescriptionStructure | None = field(
         default=None,
         metadata={
             "name": "Description",

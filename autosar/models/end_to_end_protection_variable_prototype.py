@@ -53,7 +53,7 @@ class EndToEndProtectionVariablePrototype:
         name = "END-TO-END-PROTECTION-VARIABLE-PROTOTYPE"
 
     receiver_irefs: (
-        None | EndToEndProtectionVariablePrototype.ReceiverIrefs
+        EndToEndProtectionVariablePrototype.ReceiverIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class EndToEndProtectionVariablePrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sender_iref: None | VariableDataPrototypeInSystemInstanceRef = field(
+    sender_iref: VariableDataPrototypeInSystemInstanceRef | None = field(
         default=None,
         metadata={
             "name": "SENDER-IREF",
@@ -70,7 +70,7 @@ class EndToEndProtectionVariablePrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -78,7 +78,7 @@ class EndToEndProtectionVariablePrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -86,14 +86,14 @@ class EndToEndProtectionVariablePrototype:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

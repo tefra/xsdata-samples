@@ -39,7 +39,7 @@ class TypeVendorLocation3:
             "max_length": 5,
         }
     )
-    vendor_location_id: None | str = field(
+    vendor_location_id: str | None = field(
         default=None,
         metadata={
             "name": "VendorLocationID",
@@ -48,7 +48,7 @@ class TypeVendorLocation3:
             "white_space": "collapse",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

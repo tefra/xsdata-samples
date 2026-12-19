@@ -27,7 +27,7 @@ class TInterface(TRootElement):
             "type": "Attribute",
         }
     )
-    implementation_ref: None | QName = field(
+    implementation_ref: QName | None = field(
         default=None,
         metadata={
             "name": "implementationRef",

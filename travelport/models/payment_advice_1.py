@@ -61,7 +61,7 @@ class PaymentAdvice1:
             "white_space": "collapse",
         }
     )
-    original_fop: None | str = field(
+    original_fop: str | None = field(
         default=None,
         metadata={
             "name": "OriginalFOP",

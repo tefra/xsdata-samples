@@ -109,7 +109,7 @@ class SdgAggregationWithVariation:
         }
     )
     short_name_fragments: (
-        None | SdgAggregationWithVariation.ShortNameFragments
+        SdgAggregationWithVariation.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -118,7 +118,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -126,7 +126,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -134,7 +134,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -142,7 +142,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -150,7 +150,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -158,7 +158,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SdgAggregationWithVariation.Annotations = field(
+    annotations: SdgAggregationWithVariation.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -166,7 +166,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    lower_multiplicity: None | PositiveInteger = field(
+    lower_multiplicity: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOWER-MULTIPLICITY",
@@ -174,7 +174,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_multiplicity: None | PositiveInteger = field(
+    upper_multiplicity: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UPPER-MULTIPLICITY",
@@ -182,7 +182,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_multiplicity_infinite: None | Boolean = field(
+    upper_multiplicity_infinite: Boolean | None = field(
         default=None,
         metadata={
             "name": "UPPER-MULTIPLICITY-INFINITE",
@@ -190,7 +190,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    gid: None | NmtokenString = field(
+    gid: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "GID",
@@ -198,7 +198,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation: None | Boolean = field(
+    variation: Boolean | None = field(
         default=None,
         metadata={
             "name": "VARIATION",
@@ -207,7 +207,7 @@ class SdgAggregationWithVariation:
         },
     )
     valid_binding_times: (
-        None | SdgAggregationWithVariation.ValidBindingTimes
+        SdgAggregationWithVariation.ValidBindingTimes | None
     ) = field(
         default=None,
         metadata={
@@ -216,7 +216,7 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_sdg_ref: None | SdgAggregationWithVariation.SubSdgRef = field(
+    sub_sdg_ref: SdgAggregationWithVariation.SubSdgRef | None = field(
         default=None,
         metadata={
             "name": "SUB-SDG-REF",
@@ -224,14 +224,14 @@ class SdgAggregationWithVariation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -239,7 +239,7 @@ class SdgAggregationWithVariation:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

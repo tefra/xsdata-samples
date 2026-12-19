@@ -25,7 +25,7 @@ class AgencyCreateServiceFeePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        agency_service_fee_create_rsp: None | AgencyServiceFeeCreateRsp = (
+        agency_service_fee_create_rsp: AgencyServiceFeeCreateRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class AgencyCreateServiceFeePortTypeServiceOutput:
             )
         )
         fault: (
-            None | AgencyCreateServiceFeePortTypeServiceOutput.Body.Fault
+            AgencyCreateServiceFeePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class AgencyCreateServiceFeePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class AgencyCreateServiceFeePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | AgencyCreateServiceFeePortTypeServiceOutput.Body.Fault.Detail
+                AgencyCreateServiceFeePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class AgencyCreateServiceFeePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

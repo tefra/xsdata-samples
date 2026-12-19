@@ -70,7 +70,7 @@ class GroupTypeAbstract(AnnotableType):
             "namespace": "",
         },
     )
-    metadata: None | MetadataType = field(
+    metadata: MetadataType | None = field(
         default=None,
         metadata={
             "name": "Metadata",
@@ -78,7 +78,7 @@ class GroupTypeAbstract(AnnotableType):
             "namespace": "",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",

@@ -18,7 +18,7 @@ class MonitoredVehicleSharingParkingBayVersionStructure(
     class Meta:
         name = "MonitoredVehicleSharingParkingBay_VersionStructure"
 
-    status: None | ParkingBayStatusEnumeration = field(
+    status: ParkingBayStatusEnumeration | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -26,7 +26,7 @@ class MonitoredVehicleSharingParkingBayVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_bay_status_ref: None | ParkingBayStatusRef = field(
+    parking_bay_status_ref: ParkingBayStatusRef | None = field(
         default=None,
         metadata={
             "name": "ParkingBayStatusRef",

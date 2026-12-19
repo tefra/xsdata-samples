@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class OrganisationReferenceType(BaseIdentifiedComponentType):
-    sender: None | OrganisationReferenceTypeSender = field(
+    sender: OrganisationReferenceTypeSender | None = field(
         default=None,
         metadata={
             "name": "Sender",
@@ -24,13 +24,13 @@ class OrganisationReferenceType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    active: None | bool = field(
+    active: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    external: None | bool = field(
+    external: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

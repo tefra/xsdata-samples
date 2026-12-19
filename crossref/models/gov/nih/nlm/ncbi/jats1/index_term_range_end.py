@@ -15,7 +15,7 @@ class IndexTermRangeEnd:
         name = "index-term-range-end"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -26,7 +26,7 @@ class IndexTermRangeEnd:
             "type": "Attribute",
         }
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

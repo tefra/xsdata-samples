@@ -71,7 +71,7 @@ class BookFlightSegmentType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    operating_airline: None | OperatingAirlineType = field(
+    operating_airline: OperatingAirlineType | None = field(
         default=None,
         metadata={
             "name": "OperatingAirline",
@@ -88,7 +88,7 @@ class BookFlightSegmentType:
             "max_occurs": 2,
         },
     )
-    marketing_airline: None | CompanyNameType = field(
+    marketing_airline: CompanyNameType | None = field(
         default=None,
         metadata={
             "name": "MarketingAirline",
@@ -96,7 +96,7 @@ class BookFlightSegmentType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    disclosure_airline: None | CompanyNameType = field(
+    disclosure_airline: CompanyNameType | None = field(
         default=None,
         metadata={
             "name": "DisclosureAirline",
@@ -104,7 +104,7 @@ class BookFlightSegmentType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    marriage_grp: None | str = field(
+    marriage_grp: str | None = field(
         default=None,
         metadata={
             "name": "MarriageGrp",
@@ -114,7 +114,7 @@ class BookFlightSegmentType:
             "max_length": 16,
         },
     )
-    stop_airports: None | BookFlightSegmentType.StopAirports = field(
+    stop_airports: BookFlightSegmentType.StopAirports | None = field(
         default=None,
         metadata={
             "name": "StopAirports",
@@ -122,7 +122,7 @@ class BookFlightSegmentType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    departure_time_zone: None | BookFlightSegmentType.DepartureTimeZone = (
+    departure_time_zone: BookFlightSegmentType.DepartureTimeZone | None = (
         field(
             default=None,
             metadata={
@@ -132,7 +132,7 @@ class BookFlightSegmentType:
             },
         )
     )
-    arrival_time_zone: None | BookFlightSegmentType.ArrivalTimeZone = field(
+    arrival_time_zone: BookFlightSegmentType.ArrivalTimeZone | None = field(
         default=None,
         metadata={
             "name": "ArrivalTimeZone",
@@ -140,7 +140,7 @@ class BookFlightSegmentType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    on_time_performance: None | BookFlightSegmentType.OnTimePerformance = (
+    on_time_performance: BookFlightSegmentType.OnTimePerformance | None = (
         field(
             default=None,
             metadata={
@@ -150,7 +150,7 @@ class BookFlightSegmentType:
             },
         )
     )
-    tpa_extensions: None | BookFlightSegmentType.TpaExtensions = field(
+    tpa_extensions: BookFlightSegmentType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -164,21 +164,21 @@ class BookFlightSegmentType:
             "type": "Attribute",
         }
     )
-    arrival_date_time: None | str = field(
+    arrival_date_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalDateTime",
             "type": "Attribute",
         },
     )
-    stop_quantity: None | int = field(
+    stop_quantity: int | None = field(
         default=None,
         metadata={
             "name": "StopQuantity",
             "type": "Attribute",
         },
     )
-    rph: None | str = field(
+    rph: str | None = field(
         default=None,
         metadata={
             "name": "RPH",
@@ -186,7 +186,7 @@ class BookFlightSegmentType:
             "pattern": r"[0-9]{1,8}",
         },
     )
-    info_source: None | str = field(
+    info_source: str | None = field(
         default=None,
         metadata={
             "name": "InfoSource",
@@ -195,7 +195,7 @@ class BookFlightSegmentType:
             "max_length": 32,
         },
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",
@@ -203,7 +203,7 @@ class BookFlightSegmentType:
             "pattern": r"[0-9]{1,4}[A-Z]?",
         },
     )
-    tour_operator_flight_id: None | str = field(
+    tour_operator_flight_id: str | None = field(
         default=None,
         metadata={
             "name": "TourOperatorFlightID",
@@ -212,7 +212,7 @@ class BookFlightSegmentType:
             "max_length": 8,
         },
     )
-    res_book_desig_code: None | str = field(
+    res_book_desig_code: str | None = field(
         default=None,
         metadata={
             "name": "ResBookDesigCode",
@@ -220,21 +220,21 @@ class BookFlightSegmentType:
             "pattern": r"[A-Z\s]{1,2}",
         },
     )
-    action_code: None | ActionCodeType = field(
+    action_code: ActionCodeType | None = field(
         default=None,
         metadata={
             "name": "ActionCode",
             "type": "Attribute",
         },
     )
-    number_in_party: None | int = field(
+    number_in_party: int | None = field(
         default=None,
         metadata={
             "name": "NumberInParty",
             "type": "Attribute",
         },
     )
-    elapsed_time: None | int = field(
+    elapsed_time: int | None = field(
         default=None,
         metadata={
             "name": "ElapsedTime",
@@ -275,42 +275,42 @@ class BookFlightSegmentType:
                 equipment: Equipment type
             """
 
-            arrival_date_time: None | str = field(
+            arrival_date_time: str | None = field(
                 default=None,
                 metadata={
                     "name": "ArrivalDateTime",
                     "type": "Attribute",
                 },
             )
-            departure_date_time: None | str = field(
+            departure_date_time: str | None = field(
                 default=None,
                 metadata={
                     "name": "DepartureDateTime",
                     "type": "Attribute",
                 },
             )
-            elapsed_time: None | int = field(
+            elapsed_time: int | None = field(
                 default=None,
                 metadata={
                     "name": "ElapsedTime",
                     "type": "Attribute",
                 },
             )
-            duration: None | int = field(
+            duration: int | None = field(
                 default=None,
                 metadata={
                     "name": "Duration",
                     "type": "Attribute",
                 },
             )
-            gmtoffset: None | float = field(
+            gmtoffset: float | None = field(
                 default=None,
                 metadata={
                     "name": "GMTOffset",
                     "type": "Attribute",
                 },
             )
-            equipment: None | object = field(
+            equipment: object | None = field(
                 default=None,
                 metadata={
                     "name": "Equipment",
@@ -320,7 +320,7 @@ class BookFlightSegmentType:
 
     @dataclass(kw_only=True)
     class DepartureTimeZone:
-        gmtoffset: None | float = field(
+        gmtoffset: float | None = field(
             default=None,
             metadata={
                 "name": "GMTOffset",
@@ -330,7 +330,7 @@ class BookFlightSegmentType:
 
     @dataclass(kw_only=True)
     class ArrivalTimeZone:
-        gmtoffset: None | float = field(
+        gmtoffset: float | None = field(
             default=None,
             metadata={
                 "name": "GMTOffset",
@@ -340,14 +340,14 @@ class BookFlightSegmentType:
 
     @dataclass(kw_only=True)
     class OnTimePerformance:
-        level: None | str = field(
+        level: str | None = field(
             default=None,
             metadata={
                 "name": "Level",
                 "type": "Attribute",
             },
         )
-        percentage: None | str = field(
+        percentage: str | None = field(
             default=None,
             metadata={
                 "name": "Percentage",
@@ -357,7 +357,7 @@ class BookFlightSegmentType:
 
     @dataclass(kw_only=True)
     class TpaExtensions:
-        e_ticket: None | BookFlightSegmentType.TpaExtensions.ETicket = field(
+        e_ticket: BookFlightSegmentType.TpaExtensions.ETicket | None = field(
             default=None,
             metadata={
                 "name": "eTicket",
@@ -366,7 +366,7 @@ class BookFlightSegmentType:
             },
         )
         data_element: (
-            None | BookFlightSegmentType.TpaExtensions.DataElement
+            BookFlightSegmentType.TpaExtensions.DataElement | None
         ) = field(
             default=None,
             metadata={
@@ -375,7 +375,7 @@ class BookFlightSegmentType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        message: None | BookFlightSegmentType.TpaExtensions.Message = field(
+        message: BookFlightSegmentType.TpaExtensions.Message | None = field(
             default=None,
             metadata={
                 "name": "Message",
@@ -386,7 +386,7 @@ class BookFlightSegmentType:
 
         @dataclass(kw_only=True)
         class ETicket:
-            ind: None | bool = field(
+            ind: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Ind",
@@ -396,7 +396,7 @@ class BookFlightSegmentType:
 
         @dataclass(kw_only=True)
         class DataElement:
-            subject_to_government_approval: None | bool = field(
+            subject_to_government_approval: bool | None = field(
                 default=None,
                 metadata={
                     "name": "SubjectToGovernmentApproval",
@@ -406,14 +406,14 @@ class BookFlightSegmentType:
 
         @dataclass(kw_only=True)
         class Message:
-            type_value: None | str = field(
+            type_value: str | None = field(
                 default=None,
                 metadata={
                     "name": "Type",
                     "type": "Attribute",
                 },
             )
-            text: None | str = field(
+            text: str | None = field(
                 default=None,
                 metadata={
                     "name": "Text",

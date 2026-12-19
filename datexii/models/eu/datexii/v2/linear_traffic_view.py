@@ -41,7 +41,7 @@ class LinearTrafficView:
             "min_occurs": 1,
         },
     )
-    linear_traffic_view_extension: None | ExtensionType = field(
+    linear_traffic_view_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "linearTrafficViewExtension",

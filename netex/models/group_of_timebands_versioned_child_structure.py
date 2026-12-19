@@ -15,7 +15,7 @@ class GroupOfTimebandsVersionedChildStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "GroupOfTimebands_VersionedChildStructure"
 
-    timebands: None | TimebandRefsRelStructure = field(
+    timebands: TimebandRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

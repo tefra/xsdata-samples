@@ -60,7 +60,7 @@ class ActionStatus6:
         name = "ActionStatus"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    remark: None | Remark8 = field(
+    remark: Remark8 | None = field(
         default=None,
         metadata={
             "name": "Remark",
@@ -73,28 +73,28 @@ class ActionStatus6:
             "type": "Attribute",
         }
     )
-    ticket_date: None | str = field(
+    ticket_date: str | None = field(
         default=None,
         metadata={
             "name": "TicketDate",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    queue_category: None | str = field(
+    queue_category: str | None = field(
         default=None,
         metadata={
             "name": "QueueCategory",
@@ -103,7 +103,7 @@ class ActionStatus6:
             "white_space": "collapse",
         },
     )
-    airport_code: None | str = field(
+    airport_code: str | None = field(
         default=None,
         metadata={
             "name": "AirportCode",
@@ -111,7 +111,7 @@ class ActionStatus6:
             "length": 3,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -120,7 +120,7 @@ class ActionStatus6:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -129,7 +129,7 @@ class ActionStatus6:
             "max_length": 5,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -138,21 +138,21 @@ class ActionStatus6:
             "max_length": 10,
         },
     )
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus7 = field(
+    el_stat: TypeElementStatus7 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

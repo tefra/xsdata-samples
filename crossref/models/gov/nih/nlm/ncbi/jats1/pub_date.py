@@ -22,19 +22,19 @@ class PubDate:
         name = "pub-date"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    day: None | Day = field(
+    day: Day | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    month: None | Month = field(
+    month: Month | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    season: None | Season = field(
+    season: Season | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -45,67 +45,67 @@ class PubDate:
             "type": "Element",
         }
     )
-    era: None | Era = field(
+    era: Era | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    assigning_authority: None | str = field(
+    assigning_authority: str | None = field(
         default=None,
         metadata={
             "name": "assigning-authority",
             "type": "Attribute",
         },
     )
-    calendar: None | str = field(
+    calendar: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    date_type: None | str = field(
+    date_type: str | None = field(
         default=None,
         metadata={
             "name": "date-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    iso_8601_date: None | str = field(
+    iso_8601_date: str | None = field(
         default=None,
         metadata={
             "name": "iso-8601-date",
             "type": "Attribute",
         },
     )
-    pub_type: None | str = field(
+    pub_type: str | None = field(
         default=None,
         metadata={
             "name": "pub-type",
             "type": "Attribute",
         },
     )
-    publication_format: None | str = field(
+    publication_format: str | None = field(
         default=None,
         metadata={
             "name": "publication-format",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

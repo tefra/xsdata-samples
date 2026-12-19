@@ -50,7 +50,7 @@ class AirRefundReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    air_refund_modifiers: None | AirRefundModifiers = field(
+    air_refund_modifiers: AirRefundModifiers | None = field(
         default=None,
         metadata={
             "name": "AirRefundModifiers",
@@ -66,7 +66,7 @@ class AirRefundReq(BaseReq1):
             "max_occurs": 9,
         },
     )
-    form_of_payment: None | FormOfPayment1 = field(
+    form_of_payment: FormOfPayment1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",

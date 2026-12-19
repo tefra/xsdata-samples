@@ -2084,7 +2084,7 @@ obj = PublicationDelivery(
                                                                     version='any',
                                                                     ref='nptg:toe_21'
                                                                 ),
-                                                                width=Decimal('2'),
+                                                                width=Decimal(2),
                                                                 number_of_gates=1,
                                                                 staffing=StaffingEnumeration.FULL_TIME,
                                                                 entrance_requires_staffing=True,
@@ -3767,7 +3767,7 @@ obj = PublicationDelivery(
                                                                             ),
                                                                             width=Decimal('0.08'),
                                                                             depth=Decimal('1.4'),
-                                                                            wheelchair_turning_circle=Decimal('1'),
+                                                                            wheelchair_turning_circle=Decimal(1),
                                                                             internal_width=Decimal('1.4'),
                                                                             call_button_height=Decimal('1.1'),
                                                                             direction_button_height=Decimal('1.1'),
@@ -3851,7 +3851,7 @@ obj = PublicationDelivery(
                                                                                 value='Lift to Platforms 5 and 6'
                                                                             ),
                                                                             width=Decimal('1.5'),
-                                                                            wheelchair_turning_circle=Decimal('1'),
+                                                                            wheelchair_turning_circle=Decimal(1),
                                                                             through_loader=False,
                                                                             automatic=True
                                                                         ),
@@ -3930,7 +3930,7 @@ obj = PublicationDelivery(
                                                                                 value='Lift to Platforms 5 and 6'
                                                                             ),
                                                                             width=Decimal('1.5'),
-                                                                            wheelchair_turning_circle=Decimal('1'),
+                                                                            wheelchair_turning_circle=Decimal(1),
                                                                             through_loader=False,
                                                                             automatic=True
                                                                         ),
@@ -4009,7 +4009,7 @@ obj = PublicationDelivery(
                                                                                 value='Lift to Platforms 5 and 6'
                                                                             ),
                                                                             width=Decimal('1.5'),
-                                                                            wheelchair_turning_circle=Decimal('1'),
+                                                                            wheelchair_turning_circle=Decimal(1),
                                                                             through_loader=False,
                                                                             automatic=True
                                                                         ),
@@ -5325,7 +5325,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Upper Concourse Lift Area Corridor to Platforms 5 and 6 by lift 2'
                                                     ),
-                                                    distance=Decimal('0'),
+                                                    distance=Decimal(0),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PlaceRefStructure(
                                                             value='',
@@ -5440,7 +5440,7 @@ obj = PublicationDelivery(
                                                                     value='Lift to Platforms 5 and 6'
                                                                 ),
                                                                 width=Decimal('1.5'),
-                                                                wheelchair_turning_circle=Decimal('1'),
+                                                                wheelchair_turning_circle=Decimal(1),
                                                                 through_loader=False,
                                                                 automatic=True
                                                             ),
@@ -5454,7 +5454,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Upper Concourse  Lift Area  Corridor to Platforms 7 and 8 by lift 3'
                                                     ),
-                                                    distance=Decimal('0'),
+                                                    distance=Decimal(0),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PlaceRefStructure(
                                                             value='',
@@ -5569,7 +5569,7 @@ obj = PublicationDelivery(
                                                                     value='Lift to Platforms7 and 8'
                                                                 ),
                                                                 width=Decimal('1.5'),
-                                                                wheelchair_turning_circle=Decimal('1'),
+                                                                wheelchair_turning_circle=Decimal(1),
                                                                 through_loader=False,
                                                                 automatic=True
                                                             ),
@@ -5583,7 +5583,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Upper Concourse  Lift Area  Corridor to Platforms 9 and 10 by lift 4'
                                                     ),
-                                                    distance=Decimal('0'),
+                                                    distance=Decimal(0),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PlaceRefStructure(
                                                             value='',
@@ -5695,7 +5695,7 @@ obj = PublicationDelivery(
                                                                     value='Lift to Platforms 9 and 10'
                                                                 ),
                                                                 width=Decimal('1.5'),
-                                                                wheelchair_turning_circle=Decimal('1'),
+                                                                wheelchair_turning_circle=Decimal(1),
                                                                 through_loader=False,
                                                                 automatic=True
                                                             ),
@@ -6257,8 +6257,8 @@ obj = PublicationDelivery(
                                                         value='Branch from main entrance to DL stairs 1-4'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -6275,8 +6275,8 @@ obj = PublicationDelivery(
                                                         value='Branch from main entrance to Rail stairs to  5 and 6'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -6293,8 +6293,8 @@ obj = PublicationDelivery(
                                                         value='Branch from path junction 2 to Rail stairs to  7 and 8'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -6311,8 +6311,8 @@ obj = PublicationDelivery(
                                                         value='Branch from path junction 3 to Rail stairs  to 9 and 10'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -6329,8 +6329,8 @@ obj = PublicationDelivery(
                                                         value='Branch from lift area  internal entrance 5  to Lift 1 and Lift 2 '
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -6347,8 +6347,8 @@ obj = PublicationDelivery(
                                                         value='Branch from lift area  internal entrance 6 to Lift 3 and Lift 4'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -6365,8 +6365,8 @@ obj = PublicationDelivery(
                                                         value='Branch in front foreCourt Near entrance'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -6383,8 +6383,8 @@ obj = PublicationDelivery(
                                                         value='Branch in front foreCourt near street'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -10644,8 +10644,8 @@ obj = PublicationDelivery(
                                                                                 version='001',
                                                                                 ref='nptg:9100WIMBLDN_A5-EI1'
                                                                             ),
-                                                                            xoffset=Decimal('1'),
-                                                                            yoffset=Decimal('20')
+                                                                            xoffset=Decimal(1),
+                                                                            yoffset=Decimal(20)
                                                                         ),
                                                                     ]
                                                                 ),
@@ -10827,8 +10827,8 @@ obj = PublicationDelivery(
                                                                                 version='001',
                                                                                 ref='nptg:9100WIMBLDN_5n6-EL1p'
                                                                             ),
-                                                                            xoffset=Decimal('1'),
-                                                                            yoffset=Decimal('20')
+                                                                            xoffset=Decimal(1),
+                                                                            yoffset=Decimal(20)
                                                                         ),
                                                                     ]
                                                                 ),
@@ -11086,8 +11086,8 @@ obj = PublicationDelivery(
                                                                                 version='001',
                                                                                 ref='nptg:9100WIMBLDN_A5-ES1pl'
                                                                             ),
-                                                                            xoffset=Decimal('1'),
-                                                                            yoffset=Decimal('20')
+                                                                            xoffset=Decimal(1),
+                                                                            yoffset=Decimal(20)
                                                                         ),
                                                                     ]
                                                                 )
@@ -11102,7 +11102,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Stair case 1'
                                                                 ),
-                                                                width=Decimal('2'),
+                                                                width=Decimal(2),
                                                                 number_of_steps=26,
                                                                 step_height=Decimal('0.25'),
                                                                 handrail_type=HandrailEnumeration.ONE_SIDE,
@@ -11173,7 +11173,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From Upper Concourse Corridor to district  Line concourse by lift 1'
                                                     ),
-                                                    distance=Decimal('0'),
+                                                    distance=Decimal(0),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PlaceRefStructure(
                                                             value='',
@@ -11273,7 +11273,7 @@ obj = PublicationDelivery(
                                                                     value='Lift to DL Concourse'
                                                                 ),
                                                                 width=Decimal('1.5'),
-                                                                wheelchair_turning_circle=Decimal('1'),
+                                                                wheelchair_turning_circle=Decimal(1),
                                                                 through_loader=False,
                                                                 automatic=True
                                                             ),
@@ -11415,7 +11415,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From District  Line concourse  Lift Entrance 1 to entrance to platform 1 and  2'
                                                     ),
-                                                    distance=Decimal('34'),
+                                                    distance=Decimal(34),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=AccessSpaceRefStructure(
                                                             value='',
@@ -11463,7 +11463,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='From District  Line concourse  Lift Entrance 1 to entrance to platform 3 and 4'
                                                     ),
-                                                    distance=Decimal('34'),
+                                                    distance=Decimal(34),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=AccessSpaceRefStructure(
                                                             value='',
@@ -11659,8 +11659,8 @@ obj = PublicationDelivery(
                                                         value='Landing on Stairs 1 on way to DL '
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -13516,8 +13516,8 @@ obj = PublicationDelivery(
                                                         value='Branch in way to Stop D and Stop P'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -13534,8 +13534,8 @@ obj = PublicationDelivery(
                                                         value='Branch on way from main entrance to Stop P'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -13552,8 +13552,8 @@ obj = PublicationDelivery(
                                                         value='Branch on way from  Stop P  to Stop L '
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -13570,8 +13570,8 @@ obj = PublicationDelivery(
                                                         value='Branch on way from Stop D and Stop L to centre Court '
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -13588,8 +13588,8 @@ obj = PublicationDelivery(
                                                         value='Branch on way to Stop L from Centre Court'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -14804,8 +14804,8 @@ obj = PublicationDelivery(
                                                         value='first Branch on way from main entrance  to Alexandra Road 1'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -14823,8 +14823,8 @@ obj = PublicationDelivery(
                                                         value='second Branch on way to Alexandra Road 1'
                                                     ),
                                                     location=LocationStructure2(
-                                                        longitude=Decimal('-180'),
-                                                        latitude=Decimal('-90')
+                                                        longitude=Decimal(-180),
+                                                        latitude=Decimal(-90)
                                                     ),
                                                     parent_zone_ref=ZoneRefStructure(
                                                         value='',
@@ -15004,8 +15004,8 @@ obj = PublicationDelivery(
                                         ),
                                         centroid=SimplePointVersionStructure(
                                             location=LocationStructure2(
-                                                longitude=Decimal('-180'),
-                                                latitude=Decimal('-90')
+                                                longitude=Decimal(-180),
+                                                latitude=Decimal(-90)
                                             )
                                         ),
                                         public_use=PublicUseEnumeration.ALL,
@@ -15020,7 +15020,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Link from parking to foreCourt'
                                                     ),
-                                                    distance=Decimal('10'),
+                                                    distance=Decimal(10),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=PlaceRefStructure(
                                                             value='',
@@ -15057,9 +15057,9 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Ramo from carpark'
                                                                 ),
-                                                                width=Decimal('2'),
+                                                                width=Decimal(2),
                                                                 direction_of_use=DirectionOfUseEnumeration.BOTH,
-                                                                length=Decimal('40'),
+                                                                length=Decimal(40),
                                                                 gradient_type=GradientEnumeration.GENTLE,
                                                                 handrail_type=HandrailEnumeration.NONE
                                                             ),

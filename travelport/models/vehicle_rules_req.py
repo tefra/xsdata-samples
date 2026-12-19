@@ -26,7 +26,7 @@ class VehicleRulesReq(BaseSearchReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    vehicle_reservation_locator_code: None | str = field(
+    vehicle_reservation_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "VehicleReservationLocatorCode",
@@ -35,7 +35,7 @@ class VehicleRulesReq(BaseSearchReq1):
             "max_length": 8,
         },
     )
-    vehicle_rules_lookup: None | VehicleRulesReq.VehicleRulesLookup = field(
+    vehicle_rules_lookup: VehicleRulesReq.VehicleRulesLookup | None = field(
         default=None,
         metadata={
             "name": "VehicleRulesLookup",

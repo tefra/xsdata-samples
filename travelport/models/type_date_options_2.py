@@ -16,7 +16,7 @@ class TypeDateOptions2:
     class Meta:
         name = "typeDateOptions"
 
-    day: None | str = field(
+    day: str | None = field(
         default=None,
         metadata={
             "name": "Day",
@@ -25,7 +25,7 @@ class TypeDateOptions2:
             "max_length": 2,
         },
     )
-    month: None | str = field(
+    month: str | None = field(
         default=None,
         metadata={
             "name": "Month",
@@ -34,7 +34,7 @@ class TypeDateOptions2:
             "max_length": 2,
         },
     )
-    year: None | str = field(
+    year: str | None = field(
         default=None,
         metadata={
             "name": "Year",

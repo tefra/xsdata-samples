@@ -47,14 +47,14 @@ class ServiceData5:
         name = "ServiceData"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    seat_attributes: None | SeatAttributes5 = field(
+    seat_attributes: SeatAttributes5 | None = field(
         default=None,
         metadata={
             "name": "SeatAttributes",
             "type": "Element",
         },
     )
-    cabin_class: None | CabinClass5 = field(
+    cabin_class: CabinClass5 | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
@@ -69,21 +69,21 @@ class ServiceData5:
             "max_occurs": 999,
         },
     )
-    data: None | str = field(
+    data: str | None = field(
         default=None,
         metadata={
             "name": "Data",
             "type": "Attribute",
         },
     )
-    air_segment_ref: None | str = field(
+    air_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirSegmentRef",
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
@@ -97,7 +97,7 @@ class ServiceData5:
             "type": "Attribute",
         },
     )
-    traveler_type: None | str = field(
+    traveler_type: str | None = field(
         default=None,
         metadata={
             "name": "TravelerType",
@@ -106,14 +106,14 @@ class ServiceData5:
             "max_length": 5,
         },
     )
-    emdsummary_ref: None | str = field(
+    emdsummary_ref: str | None = field(
         default=None,
         metadata={
             "name": "EMDSummaryRef",
             "type": "Attribute",
         },
     )
-    emdcoupon_ref: None | str = field(
+    emdcoupon_ref: str | None = field(
         default=None,
         metadata={
             "name": "EMDCouponRef",

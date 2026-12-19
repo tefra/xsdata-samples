@@ -45,7 +45,7 @@ class AirFareRulesReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    air_reservation_selector: None | AirFareRulesReq.AirReservationSelector = (
+    air_reservation_selector: AirFareRulesReq.AirReservationSelector | None = (
         field(
             default=None,
             metadata={
@@ -54,7 +54,7 @@ class AirFareRulesReq(BaseReq1):
             },
         )
     )
-    fare_rule_lookup: None | FareRuleLookup = field(
+    fare_rule_lookup: FareRuleLookup | None = field(
         default=None,
         metadata={
             "name": "FareRuleLookup",
@@ -69,14 +69,14 @@ class AirFareRulesReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    air_fare_display_rule_key: None | AirFareDisplayRuleKey = field(
+    air_fare_display_rule_key: AirFareDisplayRuleKey | None = field(
         default=None,
         metadata={
             "name": "AirFareDisplayRuleKey",
             "type": "Element",
         },
     )
-    air_fare_rules_modifier: None | AirFareRulesModifier = field(
+    air_fare_rules_modifier: AirFareRulesModifier | None = field(
         default=None,
         metadata={
             "name": "AirFareRulesModifier",
@@ -122,7 +122,7 @@ class AirFareRulesReq(BaseReq1):
                 "max_occurs": 35,
             },
         )
-        fare_info_ref: None | str = field(
+        fare_info_ref: str | None = field(
             default=None,
             metadata={
                 "name": "FareInfoRef",

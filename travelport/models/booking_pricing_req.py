@@ -18,14 +18,14 @@ class BookingPricingReq(BookingBaseReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    add_pricing: None | AddPricing = field(
+    add_pricing: AddPricing | None = field(
         default=None,
         metadata={
             "name": "AddPricing",
             "type": "Element",
         },
     )
-    delete_pricing: None | DeletePricing = field(
+    delete_pricing: DeletePricing | None = field(
         default=None,
         metadata={
             "name": "DeletePricing",

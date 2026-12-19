@@ -13,7 +13,7 @@ class OtherOrganisationVersionStructure(OrganisationVersionStructure):
     class Meta:
         name = "OtherOrganisation_VersionStructure"
 
-    address: None | PostalAddressVersionStructure = field(
+    address: PostalAddressVersionStructure | None = field(
         default=None,
         metadata={
             "name": "Address",

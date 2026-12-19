@@ -40,7 +40,7 @@ class OpenlrPathAttributes:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    openlr_path_attributes_extension: None | ExtensionType = field(
+    openlr_path_attributes_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "openlrPathAttributesExtension",

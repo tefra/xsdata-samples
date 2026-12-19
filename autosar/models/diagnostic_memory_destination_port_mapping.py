@@ -107,7 +107,7 @@ class DiagnosticMemoryDestinationPortMapping:
         }
     )
     short_name_fragments: (
-        None | DiagnosticMemoryDestinationPortMapping.ShortNameFragments
+        DiagnosticMemoryDestinationPortMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -116,7 +116,7 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -124,7 +124,7 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -132,7 +132,7 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -140,7 +140,7 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -148,7 +148,7 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -156,7 +156,7 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticMemoryDestinationPortMapping.Annotations = (
+    annotations: DiagnosticMemoryDestinationPortMapping.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -166,7 +166,7 @@ class DiagnosticMemoryDestinationPortMapping:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -175,7 +175,7 @@ class DiagnosticMemoryDestinationPortMapping:
         },
     )
     memory_destination_ref: (
-        None | DiagnosticMemoryDestinationPortMapping.MemoryDestinationRef
+        DiagnosticMemoryDestinationPortMapping.MemoryDestinationRef | None
     ) = field(
         default=None,
         metadata={
@@ -184,7 +184,7 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: None | DiagnosticMemoryDestinationPortMapping.ProcessRef = (
+    process_ref: DiagnosticMemoryDestinationPortMapping.ProcessRef | None = (
         field(
             default=None,
             metadata={
@@ -195,7 +195,7 @@ class DiagnosticMemoryDestinationPortMapping:
         )
     )
     swc_service_dependency_in_executable_iref: (
-        None | SwcServiceDependencyInExecutableInstanceRef
+        SwcServiceDependencyInExecutableInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -204,14 +204,14 @@ class DiagnosticMemoryDestinationPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -219,7 +219,7 @@ class DiagnosticMemoryDestinationPortMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

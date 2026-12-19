@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceCapabilitiesRequestStructure(AbstractServiceRequestStructure):
-    participant_permissions: None | bool = field(
+    participant_permissions: bool | None = field(
         default=None,
         metadata={
             "name": "ParticipantPermissions",
@@ -19,7 +19,7 @@ class ServiceCapabilitiesRequestStructure(AbstractServiceRequestStructure):
             "empty_value": "false",
         },
     )
-    extensions: None | Extensions1 = field(
+    extensions: Extensions1 | None = field(
         default=None,
         metadata={
             "name": "Extensions",

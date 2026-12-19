@@ -16,14 +16,14 @@ class FareRestrictionSaleDate:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    end_date: None | XmlDate = field(
+    end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EndDate",

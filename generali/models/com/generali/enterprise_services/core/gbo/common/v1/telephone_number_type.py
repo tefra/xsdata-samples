@@ -45,7 +45,7 @@ class TelephoneNumberType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    country_code_text: None | TelephoneNumberCountryCodeType = field(
+    country_code_text: TelephoneNumberCountryCodeType | None = field(
         default=None,
         metadata={
             "name": "CountryCodeText",
@@ -53,7 +53,7 @@ class TelephoneNumberType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    identification_code_text: None | TelephoneNumberIdentificationCodeType = (
+    identification_code_text: TelephoneNumberIdentificationCodeType | None = (
         field(
             default=None,
             metadata={
@@ -63,7 +63,7 @@ class TelephoneNumberType:
             },
         )
     )
-    subscriber_number_text: None | TelephoneNumberSubscriberNumberType = field(
+    subscriber_number_text: TelephoneNumberSubscriberNumberType | None = field(
         default=None,
         metadata={
             "name": "SubscriberNumberText",

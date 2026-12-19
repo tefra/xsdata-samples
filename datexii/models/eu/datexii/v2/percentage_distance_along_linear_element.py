@@ -32,7 +32,7 @@ class PercentageDistanceAlongLinearElement(DistanceAlongLinearElement):
         }
     )
     percentage_distance_along_linear_element_extension: (
-        None | ExtensionType
+        ExtensionType | None
     ) = field(
         default=None,
         metadata={

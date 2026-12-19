@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PresentationStructure:
-    colour: None | bytes = field(
+    colour: bytes | None = field(
         default=None,
         metadata={
             "name": "Colour",
@@ -19,7 +19,7 @@ class PresentationStructure:
             "format": "base16",
         },
     )
-    colour_name: None | str = field(
+    colour_name: str | None = field(
         default=None,
         metadata={
             "name": "ColourName",
@@ -27,7 +27,7 @@ class PresentationStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    colour_system: None | str = field(
+    colour_system: str | None = field(
         default=None,
         metadata={
             "name": "ColourSystem",
@@ -35,7 +35,7 @@ class PresentationStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    background_colour: None | bytes = field(
+    background_colour: bytes | None = field(
         default=None,
         metadata={
             "name": "BackgroundColour",
@@ -45,7 +45,7 @@ class PresentationStructure:
             "format": "base16",
         },
     )
-    background_colour_name: None | str = field(
+    background_colour_name: str | None = field(
         default=None,
         metadata={
             "name": "BackgroundColourName",
@@ -53,7 +53,7 @@ class PresentationStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    text_colour: None | bytes = field(
+    text_colour: bytes | None = field(
         default=None,
         metadata={
             "name": "TextColour",
@@ -63,7 +63,7 @@ class PresentationStructure:
             "format": "base16",
         },
     )
-    text_colour_name: None | str = field(
+    text_colour_name: str | None = field(
         default=None,
         metadata={
             "name": "TextColourName",
@@ -71,7 +71,7 @@ class PresentationStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    text_font: None | str = field(
+    text_font: str | None = field(
         default=None,
         metadata={
             "name": "TextFont",
@@ -79,7 +79,7 @@ class PresentationStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    text_font_name: None | str = field(
+    text_font_name: str | None = field(
         default=None,
         metadata={
             "name": "TextFontName",
@@ -87,7 +87,7 @@ class PresentationStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    text_language: None | str = field(
+    text_language: str | None = field(
         default=None,
         metadata={
             "name": "TextLanguage",
@@ -95,7 +95,7 @@ class PresentationStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    info_links: None | InfoLinksRelStructure = field(
+    info_links: InfoLinksRelStructure | None = field(
         default=None,
         metadata={
             "name": "infoLinks",

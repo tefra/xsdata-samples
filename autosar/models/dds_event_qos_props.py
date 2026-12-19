@@ -36,7 +36,7 @@ class DdsEventQosProps:
     class Meta:
         name = "DDS-EVENT-QOS-PROPS"
 
-    qos_profile: None | String = field(
+    qos_profile: String | None = field(
         default=None,
         metadata={
             "name": "QOS-PROFILE",
@@ -44,7 +44,7 @@ class DdsEventQosProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | DdsEventQosProps.EventRef = field(
+    event_ref: DdsEventQosProps.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -52,14 +52,14 @@ class DdsEventQosProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

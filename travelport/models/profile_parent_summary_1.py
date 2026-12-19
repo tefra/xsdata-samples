@@ -39,7 +39,7 @@ class ProfileParentSummary1:
         name = "ProfileParentSummary"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_parent_summary: None | ProfileParentSummary1 = field(
+    profile_parent_summary: ProfileParentSummary1 | None = field(
         default=None,
         metadata={
             "name": "ProfileParentSummary",
@@ -58,7 +58,7 @@ class ProfileParentSummary1:
             "type": "Attribute",
         }
     )
-    provisioning_code: None | str = field(
+    provisioning_code: str | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
@@ -88,7 +88,7 @@ class ProfileParentSummary1:
             "type": "Attribute",
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

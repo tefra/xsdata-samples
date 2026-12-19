@@ -23,7 +23,7 @@ class TypeSearchPhone2:
     class Meta:
         name = "typeSearchPhone"
 
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
@@ -31,7 +31,7 @@ class TypeSearchPhone2:
             "max_length": 5,
         },
     )
-    area_code: None | str = field(
+    area_code: str | None = field(
         default=None,
         metadata={
             "name": "AreaCode",
@@ -39,7 +39,7 @@ class TypeSearchPhone2:
             "max_length": 10,
         },
     )
-    local_number: None | str = field(
+    local_number: str | None = field(
         default=None,
         metadata={
             "name": "LocalNumber",

@@ -42,7 +42,7 @@ class TypeVehicleCharge:
     class Meta:
         name = "typeVehicleCharge"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -50,7 +50,7 @@ class TypeVehicleCharge:
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    percentage: None | str = field(
+    percentage: str | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -65,28 +65,28 @@ class TypeVehicleCharge:
             "type": "Attribute",
         }
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
             "type": "Attribute",
         },
     )
-    type_value: None | TypeVehicleChargeType = field(
+    type_value: TypeVehicleChargeType | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    included_in_rate: None | TypeVehicleChargeIncludedInRate = field(
+    included_in_rate: TypeVehicleChargeIncludedInRate | None = field(
         default=None,
         metadata={
             "name": "IncludedInRate",

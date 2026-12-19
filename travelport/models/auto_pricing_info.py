@@ -60,7 +60,7 @@ class AutoPricingInfo:
             "max_occurs": 100,
         },
     )
-    air_pricing_modifiers: None | AirPricingModifiers = field(
+    air_pricing_modifiers: AirPricingModifiers | None = field(
         default=None,
         metadata={
             "name": "AirPricingModifiers",
@@ -81,7 +81,7 @@ class AutoPricingInfo:
             "type": "Attribute",
         }
     )
-    pricing_type: None | str = field(
+    pricing_type: str | None = field(
         default=None,
         metadata={
             "name": "PricingType",
@@ -89,7 +89,7 @@ class AutoPricingInfo:
             "max_length": 25,
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",
@@ -97,14 +97,14 @@ class AutoPricingInfo:
             "length": 2,
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

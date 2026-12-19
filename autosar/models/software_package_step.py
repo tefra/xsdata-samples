@@ -102,7 +102,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SoftwarePackageStep.ShortNameFragments = (
+    short_name_fragments: SoftwarePackageStep.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -112,7 +112,7 @@ class SoftwarePackageStep:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SoftwarePackageStep.Annotations = field(
+    annotations: SoftwarePackageStep.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -160,7 +160,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    activation_switch: None | Boolean = field(
+    activation_switch: Boolean | None = field(
         default=None,
         metadata={
             "name": "ACTIVATION-SWITCH",
@@ -168,7 +168,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pre_activate_refs: None | SoftwarePackageStep.PreActivateRefs = field(
+    pre_activate_refs: SoftwarePackageStep.PreActivateRefs | None = field(
         default=None,
         metadata={
             "name": "PRE-ACTIVATE-REFS",
@@ -176,7 +176,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: None | SoftwarePackageStep.ProcessRef = field(
+    process_ref: SoftwarePackageStep.ProcessRef | None = field(
         default=None,
         metadata={
             "name": "PROCESS-REF",
@@ -184,7 +184,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transfers: None | SoftwarePackageStep.Transfers = field(
+    transfers: SoftwarePackageStep.Transfers | None = field(
         default=None,
         metadata={
             "name": "TRANSFERS",
@@ -192,7 +192,7 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    verify_refs: None | SoftwarePackageStep.VerifyRefs = field(
+    verify_refs: SoftwarePackageStep.VerifyRefs | None = field(
         default=None,
         metadata={
             "name": "VERIFY-REFS",
@@ -200,14 +200,14 @@ class SoftwarePackageStep:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -215,7 +215,7 @@ class SoftwarePackageStep:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

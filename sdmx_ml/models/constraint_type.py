@@ -20,7 +20,7 @@ class ConstraintType(ConstraintBaseType):
         attached to.
     """
 
-    constraint_attachment: None | ConstraintAttachmentType = field(
+    constraint_attachment: ConstraintAttachmentType | None = field(
         default=None,
         metadata={
             "name": "ConstraintAttachment",

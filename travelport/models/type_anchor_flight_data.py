@@ -39,7 +39,7 @@ class TypeAnchorFlightData:
             "max_length": 5,
         }
     )
-    connection_indicator: None | bool = field(
+    connection_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "ConnectionIndicator",

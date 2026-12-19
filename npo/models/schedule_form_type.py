@@ -12,14 +12,14 @@ class ScheduleFormType:
     class Meta:
         name = "scheduleFormType"
 
-    searches: None | MediaSearchType = field(
+    searches: MediaSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    highlight: None | bool = field(
+    highlight: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

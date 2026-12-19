@@ -32,7 +32,7 @@ class NmPduRefConditional:
     class Meta:
         name = "NM-PDU-REF-CONDITIONAL"
 
-    nm_pdu_ref: None | NmPduRefConditional.NmPduRef = field(
+    nm_pdu_ref: NmPduRefConditional.NmPduRef | None = field(
         default=None,
         metadata={
             "name": "NM-PDU-REF",
@@ -40,7 +40,7 @@ class NmPduRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -48,14 +48,14 @@ class NmPduRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

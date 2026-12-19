@@ -142,7 +142,7 @@ class SocketConnection:
     class Meta:
         name = "SOCKET-CONNECTION"
 
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -150,7 +150,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -158,7 +158,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -166,7 +166,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -175,7 +175,7 @@ class SocketConnection:
         },
     )
     allowed_i_pv_6_ext_headers_ref: (
-        None | SocketConnection.AllowedIPv6ExtHeadersRef
+        SocketConnection.AllowedIPv6ExtHeadersRef | None
     ) = field(
         default=None,
         metadata={
@@ -184,7 +184,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    allowed_tcp_options_ref: None | SocketConnection.AllowedTcpOptionsRef = (
+    allowed_tcp_options_ref: SocketConnection.AllowedTcpOptionsRef | None = (
         field(
             default=None,
             metadata={
@@ -194,7 +194,7 @@ class SocketConnection:
             },
         )
     )
-    autosar_connector: None | SoAdConnectorType = field(
+    autosar_connector: SoAdConnectorType | None = field(
         default=None,
         metadata={
             "name": "AUTOSAR-CONNECTOR",
@@ -202,7 +202,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    client_ip_addr_from_connection_request: None | Boolean = field(
+    client_ip_addr_from_connection_request: Boolean | None = field(
         default=None,
         metadata={
             "name": "CLIENT-IP-ADDR-FROM-CONNECTION-REQUEST",
@@ -210,7 +210,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    client_port_from_connection_request: None | Boolean = field(
+    client_port_from_connection_request: Boolean | None = field(
         default=None,
         metadata={
             "name": "CLIENT-PORT-FROM-CONNECTION-REQUEST",
@@ -218,7 +218,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    client_port_ref: None | SocketConnection.ClientPortRef = field(
+    client_port_ref: SocketConnection.ClientPortRef | None = field(
         default=None,
         metadata={
             "name": "CLIENT-PORT-REF",
@@ -226,7 +226,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    do_ip_source_address_ref: None | SocketConnection.DoIpSourceAddressRef = (
+    do_ip_source_address_ref: SocketConnection.DoIpSourceAddressRef | None = (
         field(
             default=None,
             metadata={
@@ -236,7 +236,7 @@ class SocketConnection:
             },
         )
     )
-    do_ip_target_address_ref: None | SocketConnection.DoIpTargetAddressRef = (
+    do_ip_target_address_ref: SocketConnection.DoIpTargetAddressRef | None = (
         field(
             default=None,
             metadata={
@@ -246,7 +246,7 @@ class SocketConnection:
             },
         )
     )
-    ident: None | TpConnectionIdent = field(
+    ident: TpConnectionIdent | None = field(
         default=None,
         metadata={
             "name": "IDENT",
@@ -254,7 +254,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_port_ref: None | SocketConnection.LocalPortRef = field(
+    local_port_ref: SocketConnection.LocalPortRef | None = field(
         default=None,
         metadata={
             "name": "LOCAL-PORT-REF",
@@ -262,7 +262,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    n_pdu_ref: None | SocketConnection.NPduRef = field(
+    n_pdu_ref: SocketConnection.NPduRef | None = field(
         default=None,
         metadata={
             "name": "N-PDU-REF",
@@ -270,7 +270,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdus: None | SocketConnection.Pdus = field(
+    pdus: SocketConnection.Pdus | None = field(
         default=None,
         metadata={
             "name": "PDUS",
@@ -278,7 +278,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_max_buffer_size: None | PositiveInteger = field(
+    pdu_collection_max_buffer_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-MAX-BUFFER-SIZE",
@@ -286,7 +286,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_timeout: None | TimeValue = field(
+    pdu_collection_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-TIMEOUT",
@@ -294,7 +294,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_port_ref: None | SocketConnection.RemotePortRef = field(
+    remote_port_ref: SocketConnection.RemotePortRef | None = field(
         default=None,
         metadata={
             "name": "REMOTE-PORT-REF",
@@ -303,7 +303,7 @@ class SocketConnection:
         },
     )
     runtime_ip_address_configuration: (
-        None | RuntimeAddressConfigurationEnum
+        RuntimeAddressConfigurationEnum | None
     ) = field(
         default=None,
         metadata={
@@ -312,7 +312,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    runtime_port_configuration: None | RuntimeAddressConfigurationEnum = field(
+    runtime_port_configuration: RuntimeAddressConfigurationEnum | None = field(
         default=None,
         metadata={
             "name": "RUNTIME-PORT-CONFIGURATION",
@@ -320,7 +320,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -328,7 +328,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    socket_protocol: None | SoAdProtocolType = field(
+    socket_protocol: SoAdProtocolType | None = field(
         default=None,
         metadata={
             "name": "SOCKET-PROTOCOL",
@@ -336,7 +336,7 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -344,14 +344,14 @@ class SocketConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

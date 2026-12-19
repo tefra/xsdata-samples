@@ -116,7 +116,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         }
     )
-    third_party_information: None | ThirdPartyInformation1 = field(
+    third_party_information: ThirdPartyInformation1 | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyInformation",
@@ -131,7 +131,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         }
     )
-    guarantee: None | Guarantee1 = field(
+    guarantee: Guarantee1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -139,7 +139,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    hotel_special_request: None | HotelSpecialRequest = field(
+    hotel_special_request: HotelSpecialRequest | None = field(
         default=None,
         metadata={
             "name": "HotelSpecialRequest",
@@ -147,7 +147,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",
@@ -155,7 +155,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    promotion_code: None | PromotionCode = field(
+    promotion_code: PromotionCode | None = field(
         default=None,
         metadata={
             "name": "PromotionCode",
@@ -163,7 +163,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    booking_source: None | BookingSource1 = field(
+    booking_source: BookingSource1 | None = field(
         default=None,
         metadata={
             "name": "BookingSource",
@@ -180,7 +180,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_occurs": 4,
         },
     )
-    guest_information: None | GuestInformation = field(
+    guest_information: GuestInformation | None = field(
         default=None,
         metadata={
             "name": "GuestInformation",
@@ -197,7 +197,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_occurs": 9999,
         },
     )
-    reservation_name: None | ReservationName1 = field(
+    reservation_name: ReservationName1 | None = field(
         default=None,
         metadata={
             "name": "ReservationName",
@@ -205,7 +205,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    action_status: None | ActionStatus1 = field(
+    action_status: ActionStatus1 | None = field(
         default=None,
         metadata={
             "name": "ActionStatus",
@@ -213,7 +213,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    host_token: None | HostToken1 = field(
+    host_token: HostToken1 | None = field(
         default=None,
         metadata={
             "name": "HostToken",
@@ -230,7 +230,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_occurs": 9999,
         },
     )
-    hotel_commission: None | HotelCommission = field(
+    hotel_commission: HotelCommission | None = field(
         default=None,
         metadata={
             "name": "HotelCommission",
@@ -252,7 +252,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "type": "Attribute",
         },
     )
-    status_code: None | str = field(
+    status_code: str | None = field(
         default=None,
         metadata={
             "name": "StatusCode",
@@ -261,7 +261,7 @@ class HotelCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "white_space": "collapse",
         },
     )
-    booking_confirmation: None | str = field(
+    booking_confirmation: str | None = field(
         default=None,
         metadata={
             "name": "BookingConfirmation",

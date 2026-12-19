@@ -93,7 +93,7 @@ class GroupOfParkingSpaces1(ParkingSpaceBasics):
             "max_length": 1024,
         },
     )
-    minimum_parking_space_dimension: None | Dimension = field(
+    minimum_parking_space_dimension: Dimension | None = field(
         default=None,
         metadata={
             "name": "minimumParkingSpaceDimension",
@@ -101,7 +101,7 @@ class GroupOfParkingSpaces1(ParkingSpaceBasics):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    dimension_of_group: None | Dimension = field(
+    dimension_of_group: Dimension | None = field(
         default=None,
         metadata={
             "name": "dimensionOfGroup",
@@ -109,7 +109,7 @@ class GroupOfParkingSpaces1(ParkingSpaceBasics):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    maximum_parking_space_dimension: None | Dimension = field(
+    maximum_parking_space_dimension: Dimension | None = field(
         default=None,
         metadata={
             "name": "maximumParkingSpaceDimension",
@@ -127,7 +127,7 @@ class GroupOfParkingSpaces1(ParkingSpaceBasics):
             },
         )
     )
-    group_of_locations: None | GroupOfLocations = field(
+    group_of_locations: GroupOfLocations | None = field(
         default=None,
         metadata={
             "name": "groupOfLocations",
@@ -135,7 +135,7 @@ class GroupOfParkingSpaces1(ParkingSpaceBasics):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    group_of_parking_spaces_extension: None | ExtensionType = field(
+    group_of_parking_spaces_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "groupOfParkingSpacesExtension",

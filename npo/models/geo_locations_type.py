@@ -21,7 +21,7 @@ class GeoLocationsType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    owner: None | OwnerTypeEnum = field(
+    owner: OwnerTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",

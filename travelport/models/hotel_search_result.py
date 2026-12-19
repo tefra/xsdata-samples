@@ -81,7 +81,7 @@ class HotelSearchResult:
             "max_occurs": 999,
         },
     )
-    media_item: None | MediaItem1 = field(
+    media_item: MediaItem1 | None = field(
         default=None,
         metadata={
             "name": "MediaItem",
@@ -89,14 +89,14 @@ class HotelSearchResult:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    hotel_type: None | HotelType = field(
+    hotel_type: HotelType | None = field(
         default=None,
         metadata={
             "name": "HotelType",
             "type": "Element",
         },
     )
-    property_description: None | PropertyDescription = field(
+    property_description: PropertyDescription | None = field(
         default=None,
         metadata={
             "name": "PropertyDescription",
@@ -113,7 +113,7 @@ class HotelSearchResult:
             Indicates the supplier of the rate.
         """
 
-        rate_supplier: None | str = field(
+        rate_supplier: str | None = field(
             default=None,
             metadata={
                 "name": "RateSupplier",

@@ -24,7 +24,7 @@ class TypeExternalIdentifierHistory2(TypeKeyElement2):
     class Meta:
         name = "typeExternalIdentifierHistory"
 
-    ext_id: None | str = field(
+    ext_id: str | None = field(
         default=None,
         metadata={
             "name": "ExtID",
@@ -33,7 +33,7 @@ class TypeExternalIdentifierHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",

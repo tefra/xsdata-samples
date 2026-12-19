@@ -96,35 +96,35 @@ class OtaAirLowFareSearchRs:
         name = "OTA_AirLowFareSearchRS"
         namespace = "http://www.opentravel.org/OTA/2003/05"
 
-    errors: None | ErrorsType = field(
+    errors: ErrorsType | None = field(
         default=None,
         metadata={
             "name": "Errors",
             "type": "Element",
         },
     )
-    success: None | SuccessType = field(
+    success: SuccessType | None = field(
         default=None,
         metadata={
             "name": "Success",
             "type": "Element",
         },
     )
-    warnings: None | WarningsType = field(
+    warnings: WarningsType | None = field(
         default=None,
         metadata={
             "name": "Warnings",
             "type": "Element",
         },
     )
-    priced_itineraries: None | OtaAirLowFareSearchRs.PricedItineraries = field(
+    priced_itineraries: OtaAirLowFareSearchRs.PricedItineraries | None = field(
         default=None,
         metadata={
             "name": "PricedItineraries",
             "type": "Element",
         },
     )
-    one_way_itineraries: None | OtaAirLowFareSearchRs.OneWayItineraries = (
+    one_way_itineraries: OtaAirLowFareSearchRs.OneWayItineraries | None = (
         field(
             default=None,
             metadata={
@@ -133,7 +133,7 @@ class OtaAirLowFareSearchRs:
             },
         )
     )
-    departed_itineraries: None | OtaAirLowFareSearchRs.DepartedItineraries = (
+    departed_itineraries: OtaAirLowFareSearchRs.DepartedItineraries | None = (
         field(
             default=None,
             metadata={
@@ -142,7 +142,7 @@ class OtaAirLowFareSearchRs:
             },
         )
     )
-    sold_out_itineraries: None | OtaAirLowFareSearchRs.SoldOutItineraries = (
+    sold_out_itineraries: OtaAirLowFareSearchRs.SoldOutItineraries | None = (
         field(
             default=None,
             metadata={
@@ -152,7 +152,7 @@ class OtaAirLowFareSearchRs:
         )
     )
     available_itineraries: (
-        None | OtaAirLowFareSearchRs.AvailableItineraries
+        OtaAirLowFareSearchRs.AvailableItineraries | None
     ) = field(
         default=None,
         metadata={
@@ -160,14 +160,14 @@ class OtaAirLowFareSearchRs:
             "type": "Element",
         },
     )
-    tpa_extensions: None | OtaAirLowFareSearchRs.TpaExtensions = field(
+    tpa_extensions: OtaAirLowFareSearchRs.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
             "type": "Element",
         },
     )
-    echo_token: None | str = field(
+    echo_token: str | None = field(
         default=None,
         metadata={
             "name": "EchoToken",
@@ -176,7 +176,7 @@ class OtaAirLowFareSearchRs:
             "max_length": 64,
         },
     )
-    time_stamp: None | str = field(
+    time_stamp: str | None = field(
         default=None,
         metadata={
             "name": "TimeStamp",
@@ -196,7 +196,7 @@ class OtaAirLowFareSearchRs:
             "type": "Attribute",
         }
     )
-    transaction_identifier: None | str = field(
+    transaction_identifier: str | None = field(
         default=None,
         metadata={
             "name": "TransactionIdentifier",
@@ -205,7 +205,7 @@ class OtaAirLowFareSearchRs:
             "max_length": 32,
         },
     )
-    sequence_nmbr: None | int | bool = field(
+    sequence_nmbr: int | bool | None = field(
         default=None,
         metadata={
             "name": "SequenceNmbr",
@@ -213,7 +213,7 @@ class OtaAirLowFareSearchRs:
         },
     )
     transaction_status_code: (
-        None | OtaAirLowFareSearchRsTransactionStatusCode
+        OtaAirLowFareSearchRsTransactionStatusCode | None
     ) = field(
         default=None,
         metadata={
@@ -221,56 +221,56 @@ class OtaAirLowFareSearchRs:
             "type": "Attribute",
         },
     )
-    primary_lang_id: None | str = field(
+    primary_lang_id: str | None = field(
         default=None,
         metadata={
             "name": "PrimaryLangID",
             "type": "Attribute",
         },
     )
-    alt_lang_id: None | str = field(
+    alt_lang_id: str | None = field(
         default=None,
         metadata={
             "name": "AltLangID",
             "type": "Attribute",
         },
     )
-    priced_itin_count: None | int = field(
+    priced_itin_count: int | None = field(
         default=None,
         metadata={
             "name": "PricedItinCount",
             "type": "Attribute",
         },
     )
-    branded_one_way_itin_count: None | int = field(
+    branded_one_way_itin_count: int | None = field(
         default=None,
         metadata={
             "name": "BrandedOneWayItinCount",
             "type": "Attribute",
         },
     )
-    simple_one_way_itin_count: None | int = field(
+    simple_one_way_itin_count: int | None = field(
         default=None,
         metadata={
             "name": "SimpleOneWayItinCount",
             "type": "Attribute",
         },
     )
-    departed_itin_count: None | int = field(
+    departed_itin_count: int | None = field(
         default=None,
         metadata={
             "name": "DepartedItinCount",
             "type": "Attribute",
         },
     )
-    sold_out_itin_count: None | int = field(
+    sold_out_itin_count: int | None = field(
         default=None,
         metadata={
             "name": "SoldOutItinCount",
             "type": "Attribute",
         },
     )
-    available_itin_count: None | int = field(
+    available_itin_count: int | None = field(
         default=None,
         metadata={
             "name": "AvailableItinCount",
@@ -288,7 +288,7 @@ class OtaAirLowFareSearchRs:
         """
 
         tpa_extensions: (
-            None | OtaAirLowFareSearchRs.PricedItineraries.TpaExtensions
+            OtaAirLowFareSearchRs.PricedItineraries.TpaExtensions | None
         ) = field(
             default=None,
             metadata={
@@ -362,8 +362,8 @@ class OtaAirLowFareSearchRs:
             """
 
             tpa_extensions: (
-                None
-                | OtaAirLowFareSearchRs.OneWayItineraries.BrandedOneWayItineraries.TpaExtensions
+                OtaAirLowFareSearchRs.OneWayItineraries.BrandedOneWayItineraries.TpaExtensions
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -412,8 +412,8 @@ class OtaAirLowFareSearchRs:
             """
 
             tpa_extensions: (
-                None
-                | OtaAirLowFareSearchRs.OneWayItineraries.SimpleOneWayItineraries.TpaExtensions
+                OtaAirLowFareSearchRs.OneWayItineraries.SimpleOneWayItineraries.TpaExtensions
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -462,7 +462,7 @@ class OtaAirLowFareSearchRs:
         """
 
         priced_itineraries: (
-            None | OtaAirLowFareSearchRs.DepartedItineraries.PricedItineraries
+            OtaAirLowFareSearchRs.DepartedItineraries.PricedItineraries | None
         ) = field(
             default=None,
             metadata={
@@ -471,7 +471,7 @@ class OtaAirLowFareSearchRs:
             },
         )
         one_way_itineraries: (
-            None | OtaAirLowFareSearchRs.DepartedItineraries.OneWayItineraries
+            OtaAirLowFareSearchRs.DepartedItineraries.OneWayItineraries | None
         ) = field(
             default=None,
             metadata={
@@ -491,8 +491,8 @@ class OtaAirLowFareSearchRs:
             """
 
             tpa_extensions: (
-                None
-                | OtaAirLowFareSearchRs.DepartedItineraries.PricedItineraries.TpaExtensions
+                OtaAirLowFareSearchRs.DepartedItineraries.PricedItineraries.TpaExtensions
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -567,8 +567,8 @@ class OtaAirLowFareSearchRs:
                 """
 
                 tpa_extensions: (
-                    None
-                    | OtaAirLowFareSearchRs.DepartedItineraries.OneWayItineraries.BrandedOneWayItineraries.TpaExtensions
+                    OtaAirLowFareSearchRs.DepartedItineraries.OneWayItineraries.BrandedOneWayItineraries.TpaExtensions
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -620,8 +620,8 @@ class OtaAirLowFareSearchRs:
                 """
 
                 tpa_extensions: (
-                    None
-                    | OtaAirLowFareSearchRs.DepartedItineraries.OneWayItineraries.SimpleOneWayItineraries.TpaExtensions
+                    OtaAirLowFareSearchRs.DepartedItineraries.OneWayItineraries.SimpleOneWayItineraries.TpaExtensions
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -672,7 +672,7 @@ class OtaAirLowFareSearchRs:
         """
 
         priced_itineraries: (
-            None | OtaAirLowFareSearchRs.SoldOutItineraries.PricedItineraries
+            OtaAirLowFareSearchRs.SoldOutItineraries.PricedItineraries | None
         ) = field(
             default=None,
             metadata={
@@ -681,7 +681,7 @@ class OtaAirLowFareSearchRs:
             },
         )
         one_way_itineraries: (
-            None | OtaAirLowFareSearchRs.SoldOutItineraries.OneWayItineraries
+            OtaAirLowFareSearchRs.SoldOutItineraries.OneWayItineraries | None
         ) = field(
             default=None,
             metadata={
@@ -701,8 +701,8 @@ class OtaAirLowFareSearchRs:
             """
 
             tpa_extensions: (
-                None
-                | OtaAirLowFareSearchRs.SoldOutItineraries.PricedItineraries.TpaExtensions
+                OtaAirLowFareSearchRs.SoldOutItineraries.PricedItineraries.TpaExtensions
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -777,8 +777,8 @@ class OtaAirLowFareSearchRs:
                 """
 
                 tpa_extensions: (
-                    None
-                    | OtaAirLowFareSearchRs.SoldOutItineraries.OneWayItineraries.BrandedOneWayItineraries.TpaExtensions
+                    OtaAirLowFareSearchRs.SoldOutItineraries.OneWayItineraries.BrandedOneWayItineraries.TpaExtensions
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -830,8 +830,8 @@ class OtaAirLowFareSearchRs:
                 """
 
                 tpa_extensions: (
-                    None
-                    | OtaAirLowFareSearchRs.SoldOutItineraries.OneWayItineraries.SimpleOneWayItineraries.TpaExtensions
+                    OtaAirLowFareSearchRs.SoldOutItineraries.OneWayItineraries.SimpleOneWayItineraries.TpaExtensions
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -882,7 +882,7 @@ class OtaAirLowFareSearchRs:
         """
 
         priced_itineraries: (
-            None | OtaAirLowFareSearchRs.AvailableItineraries.PricedItineraries
+            OtaAirLowFareSearchRs.AvailableItineraries.PricedItineraries | None
         ) = field(
             default=None,
             metadata={
@@ -891,7 +891,7 @@ class OtaAirLowFareSearchRs:
             },
         )
         one_way_itineraries: (
-            None | OtaAirLowFareSearchRs.AvailableItineraries.OneWayItineraries
+            OtaAirLowFareSearchRs.AvailableItineraries.OneWayItineraries | None
         ) = field(
             default=None,
             metadata={
@@ -911,8 +911,8 @@ class OtaAirLowFareSearchRs:
             """
 
             tpa_extensions: (
-                None
-                | OtaAirLowFareSearchRs.AvailableItineraries.PricedItineraries.TpaExtensions
+                OtaAirLowFareSearchRs.AvailableItineraries.PricedItineraries.TpaExtensions
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -987,8 +987,8 @@ class OtaAirLowFareSearchRs:
                 """
 
                 tpa_extensions: (
-                    None
-                    | OtaAirLowFareSearchRs.AvailableItineraries.OneWayItineraries.BrandedOneWayItineraries.TpaExtensions
+                    OtaAirLowFareSearchRs.AvailableItineraries.OneWayItineraries.BrandedOneWayItineraries.TpaExtensions
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -1040,8 +1040,8 @@ class OtaAirLowFareSearchRs:
                 """
 
                 tpa_extensions: (
-                    None
-                    | OtaAirLowFareSearchRs.AvailableItineraries.OneWayItineraries.SimpleOneWayItineraries.TpaExtensions
+                    OtaAirLowFareSearchRs.AvailableItineraries.OneWayItineraries.SimpleOneWayItineraries.TpaExtensions
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -1085,7 +1085,7 @@ class OtaAirLowFareSearchRs:
     @dataclass(kw_only=True)
     class TpaExtensions:
         airline_order_list: (
-            None | OtaAirLowFareSearchRs.TpaExtensions.AirlineOrderList
+            OtaAirLowFareSearchRs.TpaExtensions.AirlineOrderList | None
         ) = field(
             default=None,
             metadata={

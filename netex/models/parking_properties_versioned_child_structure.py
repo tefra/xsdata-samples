@@ -25,7 +25,7 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "ParkingProperties_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -33,7 +33,7 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_ref: None | ParkingRef = field(
+    parking_ref: ParkingRef | None = field(
         default=None,
         metadata={
             "name": "ParkingRef",
@@ -59,7 +59,7 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
             "tokens": True,
         },
     )
-    vehicle_types: None | TransportTypeRefsRelStructure = field(
+    vehicle_types: TransportTypeRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleTypes",
@@ -76,7 +76,7 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
             "tokens": True,
         },
     )
-    maximum_stay: None | XmlDuration = field(
+    maximum_stay: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumStay",
@@ -84,7 +84,7 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    secure_parking: None | bool = field(
+    secure_parking: bool | None = field(
         default=None,
         metadata={
             "name": "SecureParking",
@@ -92,7 +92,7 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    bay_geometry: None | BayGeometryEnumeration = field(
+    bay_geometry: BayGeometryEnumeration | None = field(
         default=None,
         metadata={
             "name": "BayGeometry",
@@ -100,7 +100,7 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_visibility: None | ParkingVisibilityEnumeration = field(
+    parking_visibility: ParkingVisibilityEnumeration | None = field(
         default=None,
         metadata={
             "name": "ParkingVisibility",
@@ -108,14 +108,14 @@ class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    areas: None | ParkingAreaRefsRelStructure = field(
+    areas: ParkingAreaRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    spaces: None | ParkingCapacitiesRelStructure = field(
+    spaces: ParkingCapacitiesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

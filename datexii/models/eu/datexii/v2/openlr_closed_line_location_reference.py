@@ -43,7 +43,7 @@ class OpenlrClosedLineLocationReference(OpenlrAreaLocationReference):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    openlr_closed_line_location_reference_extension: None | ExtensionType = (
+    openlr_closed_line_location_reference_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

@@ -26,7 +26,7 @@ class FromVtlMappingType:
         Unpivot for multi-meausre VTL data structures.
     """
 
-    from_vtl_super_space: None | SpaceKeyType = field(
+    from_vtl_super_space: SpaceKeyType | None = field(
         default=None,
         metadata={
             "name": "FromVtlSuperSpace",
@@ -34,7 +34,7 @@ class FromVtlMappingType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    method: None | StandardFromVtlMappingMethodType | str = field(
+    method: StandardFromVtlMappingMethodType | str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

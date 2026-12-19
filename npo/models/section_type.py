@@ -11,7 +11,7 @@ class SectionType:
         name = "sectionType"
 
     value: str = field()
-    path: None | str = field(
+    path: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

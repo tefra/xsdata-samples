@@ -105,7 +105,7 @@ class TypeHistorySubElement2:
     class Meta:
         name = "typeHistorySubElement"
 
-    account_info: None | TypeAccountInfoHistory2 = field(
+    account_info: TypeAccountInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "AccountInfo",
@@ -113,7 +113,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    traveler_info: None | TypeTravelerInfoHistory2 = field(
+    traveler_info: TypeTravelerInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "TravelerInfo",
@@ -121,7 +121,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    travel_document: None | TypeTravelDocumentHistory2 = field(
+    travel_document: TypeTravelDocumentHistory2 | None = field(
         default=None,
         metadata={
             "name": "TravelDocument",
@@ -129,7 +129,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    accounting_reference: None | TypeAccountingReferenceHistory2 = field(
+    accounting_reference: TypeAccountingReferenceHistory2 | None = field(
         default=None,
         metadata={
             "name": "AccountingReference",
@@ -137,7 +137,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    policy_reference: None | TypePolicyReferenceHistory2 = field(
+    policy_reference: TypePolicyReferenceHistory2 | None = field(
         default=None,
         metadata={
             "name": "PolicyReference",
@@ -145,7 +145,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    commission_reference: None | TypeCommissionReferenceHistory2 = field(
+    commission_reference: TypeCommissionReferenceHistory2 | None = field(
         default=None,
         metadata={
             "name": "CommissionReference",
@@ -153,7 +153,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    loyalty_program_enrollment: None | TypeLoyaltyProgramEnrollmentHistory2 = (
+    loyalty_program_enrollment: TypeLoyaltyProgramEnrollmentHistory2 | None = (
         field(
             default=None,
             metadata={
@@ -163,7 +163,7 @@ class TypeHistorySubElement2:
             },
         )
     )
-    contract: None | TypeContractHistory2 = field(
+    contract: TypeContractHistory2 | None = field(
         default=None,
         metadata={
             "name": "Contract",
@@ -171,7 +171,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    commission: None | TypeCommissionHistory2 = field(
+    commission: TypeCommissionHistory2 | None = field(
         default=None,
         metadata={
             "name": "Commission",
@@ -179,7 +179,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    service_fee: None | TypeServiceFeeHistory2 = field(
+    service_fee: TypeServiceFeeHistory2 | None = field(
         default=None,
         metadata={
             "name": "ServiceFee",
@@ -187,7 +187,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    alternate_contact: None | TypeAlternateContactHistory2 = field(
+    alternate_contact: TypeAlternateContactHistory2 | None = field(
         default=None,
         metadata={
             "name": "AlternateContact",
@@ -196,7 +196,7 @@ class TypeHistorySubElement2:
         },
     )
     alternate_contact_address: (
-        None | TypeHistorySubElement2.AlternateContactAddress
+        TypeHistorySubElement2.AlternateContactAddress | None
     ) = field(
         default=None,
         metadata={
@@ -206,7 +206,7 @@ class TypeHistorySubElement2:
         },
     )
     alternate_contact_phone: (
-        None | TypeHistorySubElement2.AlternateContactPhone
+        TypeHistorySubElement2.AlternateContactPhone | None
     ) = field(
         default=None,
         metadata={
@@ -216,7 +216,7 @@ class TypeHistorySubElement2:
         },
     )
     alternate_contact_electronic_address: (
-        None | TypeHistorySubElement2.AlternateContactElectronicAddress
+        TypeHistorySubElement2.AlternateContactElectronicAddress | None
     ) = field(
         default=None,
         metadata={
@@ -225,7 +225,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    form_of_payment: None | TypeFormOfPaymentHistory2 = field(
+    form_of_payment: TypeFormOfPaymentHistory2 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -233,7 +233,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    remark: None | TypeRemarkHistory2 = field(
+    remark: TypeRemarkHistory2 | None = field(
         default=None,
         metadata={
             "name": "Remark",
@@ -241,7 +241,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    address: None | TypeAddressHistory2 = field(
+    address: TypeAddressHistory2 | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -249,7 +249,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    phone: None | TypePhoneHistory2 = field(
+    phone: TypePhoneHistory2 | None = field(
         default=None,
         metadata={
             "name": "Phone",
@@ -257,7 +257,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    electronic_address: None | TypeElectronicAddressHistory2 = field(
+    electronic_address: TypeElectronicAddressHistory2 | None = field(
         default=None,
         metadata={
             "name": "ElectronicAddress",
@@ -265,7 +265,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    traveler_identity_information: None | TravelerIdentityInformation2 = field(
+    traveler_identity_information: TravelerIdentityInformation2 | None = field(
         default=None,
         metadata={
             "name": "TravelerIdentityInformation",
@@ -273,7 +273,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    external_identifier: None | TypeExternalIdentifierHistory2 = field(
+    external_identifier: TypeExternalIdentifierHistory2 | None = field(
         default=None,
         metadata={
             "name": "ExternalIdentifier",
@@ -281,7 +281,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    air_preference: None | TypeAirPreferenceHistory2 = field(
+    air_preference: TypeAirPreferenceHistory2 | None = field(
         default=None,
         metadata={
             "name": "AirPreference",
@@ -289,7 +289,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    vehicle_preference: None | TypeVehiclePreferenceHistory2 = field(
+    vehicle_preference: TypeVehiclePreferenceHistory2 | None = field(
         default=None,
         metadata={
             "name": "VehiclePreference",
@@ -297,7 +297,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    hotel_preference: None | TypeHotelPreferenceHistory2 = field(
+    hotel_preference: TypeHotelPreferenceHistory2 | None = field(
         default=None,
         metadata={
             "name": "HotelPreference",
@@ -305,7 +305,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    rail_preference: None | TypeRailPreferenceHistory2 = field(
+    rail_preference: TypeRailPreferenceHistory2 | None = field(
         default=None,
         metadata={
             "name": "RailPreference",
@@ -313,7 +313,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    profile_parent_history: None | TypeProfileParentHistory2 = field(
+    profile_parent_history: TypeProfileParentHistory2 | None = field(
         default=None,
         metadata={
             "name": "ProfileParentHistory",
@@ -321,7 +321,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    field_data: None | TypeFieldDataHistory2 = field(
+    field_data: TypeFieldDataHistory2 | None = field(
         default=None,
         metadata={
             "name": "FieldData",
@@ -329,7 +329,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    field_group_data: None | TypeFieldGroupDataHistory2 = field(
+    field_group_data: TypeFieldGroupDataHistory2 | None = field(
         default=None,
         metadata={
             "name": "FieldGroupData",
@@ -337,7 +337,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    advisory: None | TypeAdvisoryHistory2 = field(
+    advisory: TypeAdvisoryHistory2 | None = field(
         default=None,
         metadata={
             "name": "Advisory",
@@ -345,7 +345,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    agency_group_info: None | TypeAgencyGroupInfoHistory2 = field(
+    agency_group_info: TypeAgencyGroupInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "AgencyGroupInfo",
@@ -353,7 +353,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    agency_info: None | TypeAgencyInfoHistory2 = field(
+    agency_info: TypeAgencyInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "AgencyInfo",
@@ -361,7 +361,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    branch_group_info: None | TypeBranchGroupInfoHistory2 = field(
+    branch_group_info: TypeBranchGroupInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "BranchGroupInfo",
@@ -369,7 +369,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    branch_info: None | TypeBranchInfoHistory2 = field(
+    branch_info: TypeBranchInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "BranchInfo",
@@ -377,7 +377,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    agent_info: None | TypeAgentInfoHistory2 = field(
+    agent_info: TypeAgentInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "AgentInfo",
@@ -385,7 +385,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    traveler_group_info: None | TypeTravelerGroupInfoHistory2 = field(
+    traveler_group_info: TypeTravelerGroupInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "TravelerGroupInfo",
@@ -393,7 +393,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    profile_status: None | TypeProfileStatusHistory2 = field(
+    profile_status: TypeProfileStatusHistory2 | None = field(
         default=None,
         metadata={
             "name": "ProfileStatus",
@@ -401,7 +401,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    profile_link: None | TypeProfileLinkHistory2 = field(
+    profile_link: TypeProfileLinkHistory2 | None = field(
         default=None,
         metadata={
             "name": "ProfileLink",
@@ -409,7 +409,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    provider_info: None | TypeProviderInfoHistory2 = field(
+    provider_info: TypeProviderInfoHistory2 | None = field(
         default=None,
         metadata={
             "name": "ProviderInfo",
@@ -417,7 +417,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    other_preference: None | TypeOtherPreferenceHistory2 = field(
+    other_preference: TypeOtherPreferenceHistory2 | None = field(
         default=None,
         metadata={
             "name": "OtherPreference",
@@ -425,7 +425,7 @@ class TypeHistorySubElement2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    proprietary_data: None | TypeProprietaryDataHistory2 = field(
+    proprietary_data: TypeProprietaryDataHistory2 | None = field(
         default=None,
         metadata={
             "name": "ProprietaryData",
@@ -444,7 +444,7 @@ class TypeHistorySubElement2:
             this element.
         """
 
-        alternate_contact_ref: None | str = field(
+        alternate_contact_ref: str | None = field(
             default=None,
             metadata={
                 "name": "AlternateContactRef",
@@ -462,7 +462,7 @@ class TypeHistorySubElement2:
             this element.
         """
 
-        alternate_contact_ref: None | str = field(
+        alternate_contact_ref: str | None = field(
             default=None,
             metadata={
                 "name": "AlternateContactRef",
@@ -480,7 +480,7 @@ class TypeHistorySubElement2:
             this element.
         """
 
-        alternate_contact_ref: None | str = field(
+        alternate_contact_ref: str | None = field(
             default=None,
             metadata={
                 "name": "AlternateContactRef",

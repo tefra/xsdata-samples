@@ -55,7 +55,7 @@ class LocationInfo:
             "max_occurs": 999,
         },
     )
-    shuttle_info: None | str = field(
+    shuttle_info: str | None = field(
         default=None,
         metadata={
             "name": "ShuttleInfo",
@@ -68,14 +68,14 @@ class LocationInfo:
             "type": "Attribute",
         }
     )
-    counter_location: None | str = field(
+    counter_location: str | None = field(
         default=None,
         metadata={
             "name": "CounterLocation",
             "type": "Attribute",
         },
     )
-    preferred_option: None | bool = field(
+    preferred_option: bool | None = field(
         default=None,
         metadata={
             "name": "PreferredOption",

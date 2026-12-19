@@ -140,7 +140,7 @@ class TEvento:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             }
         )
-        cnpj: None | str = field(
+        cnpj: str | None = field(
             default=None,
             metadata={
                 "name": "CNPJ",
@@ -151,7 +151,7 @@ class TEvento:
                 "pattern": r"[0-9]{0}|[0-9A-Z]{12}[0-9]{2}",
             },
         )
-        cpf: None | str = field(
+        cpf: str | None = field(
             default=None,
             metadata={
                 "name": "CPF",
@@ -258,7 +258,7 @@ class TProtNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    signature: None | Signature = field(
+    signature: Signature | None = field(
         default=None,
         metadata={
             "name": "Signature",
@@ -334,7 +334,7 @@ class TProtNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             }
         )
-        n_prot: None | str = field(
+        n_prot: str | None = field(
             default=None,
             metadata={
                 "name": "nProt",
@@ -345,7 +345,7 @@ class TProtNFe:
                 "pattern": r"[0-9]{15}|[0-9]{17}",
             },
         )
-        dig_val: None | bytes = field(
+        dig_val: bytes | None = field(
             default=None,
             metadata={
                 "name": "digVal",
@@ -375,7 +375,7 @@ class TProtNFe:
                 "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
             }
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "name": "Id",
@@ -402,7 +402,7 @@ class TRetCancNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    signature: None | Signature = field(
+    signature: Signature | None = field(
         default=None,
         metadata={
             "name": "Signature",
@@ -487,7 +487,7 @@ class TRetCancNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             }
         )
-        ch_nfe: None | str = field(
+        ch_nfe: str | None = field(
             default=None,
             metadata={
                 "name": "chNFe",
@@ -498,7 +498,7 @@ class TRetCancNFe:
                 "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
             },
         )
-        dh_recbto: None | XmlDateTime = field(
+        dh_recbto: XmlDateTime | None = field(
             default=None,
             metadata={
                 "name": "dhRecbto",
@@ -506,7 +506,7 @@ class TRetCancNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        n_prot: None | str = field(
+        n_prot: str | None = field(
             default=None,
             metadata={
                 "name": "nProt",
@@ -517,7 +517,7 @@ class TRetCancNFe:
                 "pattern": r"[0-9]{15}|[0-9]{17}",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "name": "Id",
@@ -539,7 +539,7 @@ class TRetEvento:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    signature: None | Signature = field(
+    signature: Signature | None = field(
         default=None,
         metadata={
             "name": "Signature",
@@ -626,7 +626,7 @@ class TRetEvento:
                 "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
             }
         )
-        ch_nfe: None | str = field(
+        ch_nfe: str | None = field(
             default=None,
             metadata={
                 "name": "chNFe",
@@ -637,7 +637,7 @@ class TRetEvento:
                 "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
             },
         )
-        tp_evento: None | str = field(
+        tp_evento: str | None = field(
             default=None,
             metadata={
                 "name": "tpEvento",
@@ -647,7 +647,7 @@ class TRetEvento:
                 "pattern": r"[0-9]{6}",
             },
         )
-        x_evento: None | str = field(
+        x_evento: str | None = field(
             default=None,
             metadata={
                 "name": "xEvento",
@@ -659,7 +659,7 @@ class TRetEvento:
                 "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
             },
         )
-        n_seq_evento: None | str = field(
+        n_seq_evento: str | None = field(
             default=None,
             metadata={
                 "name": "nSeqEvento",
@@ -669,7 +669,7 @@ class TRetEvento:
                 "pattern": r"[1-9][0-9]{0,1}",
             },
         )
-        cnpjdest: None | str = field(
+        cnpjdest: str | None = field(
             default=None,
             metadata={
                 "name": "CNPJDest",
@@ -680,7 +680,7 @@ class TRetEvento:
                 "pattern": r"[0-9]{0}|[0-9A-Z]{12}[0-9]{2}",
             },
         )
-        cpfdest: None | str = field(
+        cpfdest: str | None = field(
             default=None,
             metadata={
                 "name": "CPFDest",
@@ -691,7 +691,7 @@ class TRetEvento:
                 "pattern": r"[0-9]{11}",
             },
         )
-        email_dest: None | str = field(
+        email_dest: str | None = field(
             default=None,
             metadata={
                 "name": "emailDest",
@@ -712,7 +712,7 @@ class TRetEvento:
                 "pattern": r"(((20(([02468][048])|([13579][26]))-02-29))|(20[0-9][0-9])-((((0[1-9])|(1[0-2]))-((0[1-9])|(1\d)|(2[0-8])))|((((0[13578])|(1[02]))-31)|(((0[1,3-9])|(1[0-2]))-(29|30)))))T(20|21|22|23|[0-1]\d):[0-5]\d:[0-5]\d([\-,\+](0[0-9]|10|11):00|([\+](12):00))",
             }
         )
-        n_prot: None | str = field(
+        n_prot: str | None = field(
             default=None,
             metadata={
                 "name": "nProt",
@@ -723,7 +723,7 @@ class TRetEvento:
                 "pattern": r"[0-9]{15}|[0-9]{17}",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "name": "Id",
@@ -847,7 +847,7 @@ class TRetConsSitNFe:
             "pattern": r"[0-9]{6}[0-9A-Z]{12}[0-9]{26}",
         }
     )
-    prot_nfe: None | TProtNFe = field(
+    prot_nfe: TProtNFe | None = field(
         default=None,
         metadata={
             "name": "protNFe",
@@ -855,7 +855,7 @@ class TRetConsSitNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    ret_canc_nfe: None | TRetCancNFe = field(
+    ret_canc_nfe: TRetCancNFe | None = field(
         default=None,
         metadata={
             "name": "retCancNFe",

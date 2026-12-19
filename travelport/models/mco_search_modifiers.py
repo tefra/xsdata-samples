@@ -33,14 +33,14 @@ class McoSearchModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    type_value: None | TypeMcotype = field(
+    type_value: TypeMcotype | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    status: None | TypeMcostatus = field(
+    status: TypeMcostatus | None = field(
         default=None,
         metadata={
             "name": "Status",

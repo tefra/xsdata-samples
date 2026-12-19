@@ -17,7 +17,7 @@ class SeriesConstraintPriceVersionedChildStructure(
     class Meta:
         name = "SeriesConstraintPrice_VersionedChildStructure"
 
-    series_constraint_ref: None | SeriesConstraintRef = field(
+    series_constraint_ref: SeriesConstraintRef | None = field(
         default=None,
         metadata={
             "name": "SeriesConstraintRef",

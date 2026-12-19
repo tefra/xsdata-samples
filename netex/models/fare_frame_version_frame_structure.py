@@ -105,7 +105,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "FareFrame_VersionFrameStructure"
 
-    mode: None | AllVehicleModesOfTransportEnumeration = field(
+    mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "Mode",
@@ -113,7 +113,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_organisation_ref: None | AuthorityRef | OperatorRef = field(
+    transport_organisation_ref: AuthorityRef | OperatorRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -131,7 +131,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             ),
         },
     )
-    pricing_parameter_set: None | PricingParameterSet = field(
+    pricing_parameter_set: PricingParameterSet | None = field(
         default=None,
         metadata={
             "name": "PricingParameterSet",
@@ -139,14 +139,14 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notices: None | NoticesInFrameRelStructure = field(
+    notices: NoticesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsInFrameRelStructure = field(
+    notice_assignments: NoticeAssignmentsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -154,7 +154,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    border_points: None | BorderPointsInFrameRelStructure = field(
+    border_points: BorderPointsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "borderPoints",
@@ -163,7 +163,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     fare_scheduled_stop_points: (
-        None | FareScheduledStopPointsInFrameRelStructure
+        FareScheduledStopPointsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -172,7 +172,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_zones: None | FareZonesInFrameRelStructure = field(
+    fare_zones: FareZonesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareZones",
@@ -180,7 +180,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_sections: None | FareSectionsInFrameRelStructure = field(
+    fare_sections: FareSectionsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareSections",
@@ -188,7 +188,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    series_constraints: None | FareSeriesInFrameRelStructure = field(
+    series_constraints: FareSeriesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "seriesConstraints",
@@ -196,7 +196,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    geographical_units: None | GeographicalUnitsRelStructure = field(
+    geographical_units: GeographicalUnitsRelStructure | None = field(
         default=None,
         metadata={
             "name": "geographicalUnits",
@@ -204,7 +204,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    geographical_intervals: None | GeographicalIntervalsRelStructure = field(
+    geographical_intervals: GeographicalIntervalsRelStructure | None = field(
         default=None,
         metadata={
             "name": "geographicalIntervals",
@@ -213,7 +213,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     geographical_structure_factors: (
-        None | GeographicalStructureFactorsRelStructure
+        GeographicalStructureFactorsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -222,7 +222,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_units: None | TimeUnitsRelStructure = field(
+    time_units: TimeUnitsRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeUnits",
@@ -230,7 +230,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_intervals: None | TimeIntervalsRelStructure = field(
+    time_intervals: TimeIntervalsRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeIntervals",
@@ -238,7 +238,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_structure_factors: None | TimeStructureFactorsRelStructure = field(
+    time_structure_factors: TimeStructureFactorsRelStructure | None = field(
         default=None,
         metadata={
             "name": "timeStructureFactors",
@@ -246,7 +246,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    quality_structure_factors: None | QualityStructureFactorsRelStructure = (
+    quality_structure_factors: QualityStructureFactorsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -256,7 +256,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    distance_matrix_elements: None | DistanceMatrixElementsRelStructure = (
+    distance_matrix_elements: DistanceMatrixElementsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -267,7 +267,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         )
     )
     groups_of_distance_matrix_elements: (
-        None | GroupsOfDistanceMatrixElementsRelStructure
+        GroupsOfDistanceMatrixElementsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -277,7 +277,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     fare_structure_elements: (
-        None | FareStructureElementsInFrameRelStructure
+        FareStructureElementsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -286,14 +286,14 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tariffs: None | TariffsInFrameRelStructure = field(
+    tariffs: TariffsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    validable_elements: None | ValidableElementsInFrameRelStructure = field(
+    validable_elements: ValidableElementsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "validableElements",
@@ -301,7 +301,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    controllable_elements: None | ControllableElementsInFrameRelStructure = (
+    controllable_elements: ControllableElementsInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -311,7 +311,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    usage_parameters: None | UsageParametersInFrameRelStructure = field(
+    usage_parameters: UsageParametersInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "usageParameters",
@@ -320,7 +320,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     access_right_parameter_assignments: (
-        None | AccessRightParameterAssignmentsInFrameRelStructure
+        AccessRightParameterAssignmentsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -329,7 +329,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_products: None | FareProductsInFrameRelStructure = field(
+    fare_products: FareProductsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareProducts",
@@ -337,7 +337,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    price_groups: None | FarePricesInFrameRelStructure = field(
+    price_groups: FarePricesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "priceGroups",
@@ -345,7 +345,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_tables: None | FareTablesInFrameRelStructure = field(
+    fare_tables: FareTablesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareTables",
@@ -353,7 +353,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distribution_channels: None | DistributionChannelsInFrameRelStructure = (
+    distribution_channels: DistributionChannelsInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -364,7 +364,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         )
     )
     groups_of_distribution_channels: (
-        None | GroupsOfDistributionChannelsInFrameRelStructure
+        GroupsOfDistributionChannelsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -373,7 +373,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fulfilment_methods: None | FulfilmentMethodsInFrameRelStructure = field(
+    fulfilment_methods: FulfilmentMethodsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "fulfilmentMethods",
@@ -382,7 +382,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     types_of_travel_documents: (
-        None | TypesOfTravelDocumentInFrameRelStructure
+        TypesOfTravelDocumentInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -391,7 +391,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sales_offer_packages: None | SalesOfferPackagesInFrameRelStructure = field(
+    sales_offer_packages: SalesOfferPackagesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "salesOfferPackages",
@@ -400,7 +400,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     sales_offer_package_elements: (
-        None | SalesOfferPackageElementsInFrameRelStructure
+        SalesOfferPackageElementsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -410,7 +410,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     sales_offer_package_substitutions: (
-        None | SalesOfferPackageSubstitutionsInFrameRelStructure
+        SalesOfferPackageSubstitutionsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -420,7 +420,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     groups_of_sales_offer_packages: (
-        None | GroupsOfSalesOfferPackagesInFrameRelStructure
+        GroupsOfSalesOfferPackagesInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -430,7 +430,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     distribution_assignments: (
-        None | DistributionAssignmentsInFrameRelStructure
+        DistributionAssignmentsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -439,7 +439,7 @@ class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parking_tariffs: None | ParkingTariffsInFrameRelStructure = field(
+    parking_tariffs: ParkingTariffsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "parkingTariffs",

@@ -23,7 +23,7 @@ class AddrSpaceRefType:
     class Meta:
         name = "addrSpaceRefType"
 
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -37,7 +37,7 @@ class AddrSpaceRefType:
             "type": "Attribute",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

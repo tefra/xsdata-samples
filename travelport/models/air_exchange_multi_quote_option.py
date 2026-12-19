@@ -26,7 +26,7 @@ class AirExchangeMultiQuoteOption:
             "max_occurs": 999,
         },
     )
-    air_exchange_bundle_total: None | AirExchangeBundleTotal = field(
+    air_exchange_bundle_total: AirExchangeBundleTotal | None = field(
         default=None,
         metadata={
             "name": "AirExchangeBundleTotal",

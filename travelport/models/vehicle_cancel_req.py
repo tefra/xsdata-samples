@@ -23,7 +23,7 @@ class VehicleCancelReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    vehicle_date_location: None | VehicleDateLocation = field(
+    vehicle_date_location: VehicleDateLocation | None = field(
         default=None,
         metadata={
             "name": "VehicleDateLocation",
@@ -31,7 +31,7 @@ class VehicleCancelReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    vehicle: None | Vehicle = field(
+    vehicle: Vehicle | None = field(
         default=None,
         metadata={
             "name": "Vehicle",
@@ -39,7 +39,7 @@ class VehicleCancelReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    file_finishing_info: None | FileFinishingInfo1 = field(
+    file_finishing_info: FileFinishingInfo1 | None = field(
         default=None,
         metadata={
             "name": "FileFinishingInfo",
@@ -47,14 +47,14 @@ class VehicleCancelReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
             "type": "Attribute",
         },
     )
-    supplier_locator_code: None | str = field(
+    supplier_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierLocatorCode",

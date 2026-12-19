@@ -43,63 +43,63 @@ class AppliedProfile6:
         name = "AppliedProfile"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    traveler_id: None | str = field(
+    traveler_id: str | None = field(
         default=None,
         metadata={
             "name": "TravelerID",
             "type": "Attribute",
         },
     )
-    traveler_name: None | str = field(
+    traveler_name: str | None = field(
         default=None,
         metadata={
             "name": "TravelerName",
             "type": "Attribute",
         },
     )
-    account_id: None | str = field(
+    account_id: str | None = field(
         default=None,
         metadata={
             "name": "AccountID",
             "type": "Attribute",
         },
     )
-    account_name: None | str = field(
+    account_name: str | None = field(
         default=None,
         metadata={
             "name": "AccountName",
             "type": "Attribute",
         },
     )
-    immediate_parent_id: None | str = field(
+    immediate_parent_id: str | None = field(
         default=None,
         metadata={
             "name": "ImmediateParentID",
             "type": "Attribute",
         },
     )
-    immediate_parent_name: None | str = field(
+    immediate_parent_name: str | None = field(
         default=None,
         metadata={
             "name": "ImmediateParentName",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus7 = field(
+    el_stat: TypeElementStatus7 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

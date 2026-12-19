@@ -63,7 +63,7 @@ class AddHotelSegment:
             "max_occurs": 4,
         },
     )
-    guest_information: None | GuestInformation = field(
+    guest_information: GuestInformation | None = field(
         default=None,
         metadata={
             "name": "GuestInformation",
@@ -71,7 +71,7 @@ class AddHotelSegment:
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    promotion_code: None | PromotionCode = field(
+    promotion_code: PromotionCode | None = field(
         default=None,
         metadata={
             "name": "PromotionCode",
@@ -79,7 +79,7 @@ class AddHotelSegment:
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    guarantee: None | Guarantee1 = field(
+    guarantee: Guarantee1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",

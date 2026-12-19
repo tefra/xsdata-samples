@@ -31,7 +31,7 @@ class Extended:
             "required": True,
         },
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -39,7 +39,7 @@ class Extended:
             "min_length": 1,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

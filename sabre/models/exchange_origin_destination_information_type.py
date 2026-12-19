@@ -76,8 +76,8 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     sister_destination_mileage: (
-        None
-        | ExchangeOriginDestinationInformationType.SisterDestinationMileage
+        ExchangeOriginDestinationInformationType.SisterDestinationMileage
+        | None
     ) = field(
         default=None,
         metadata={
@@ -95,7 +95,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     sister_origin_mileage: (
-        None | ExchangeOriginDestinationInformationType.SisterOriginMileage
+        ExchangeOriginDestinationInformationType.SisterOriginMileage | None
     ) = field(
         default=None,
         metadata={
@@ -105,7 +105,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     segment_type: (
-        None | ExchangeOriginDestinationInformationType.SegmentType
+        ExchangeOriginDestinationInformationType.SegmentType | None
     ) = field(
         default=None,
         metadata={
@@ -115,7 +115,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     alternate_time: (
-        None | ExchangeOriginDestinationInformationType.AlternateTime
+        ExchangeOriginDestinationInformationType.AlternateTime | None
     ) = field(
         default=None,
         metadata={
@@ -125,7 +125,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     max_one_way_options: (
-        None | ExchangeOriginDestinationInformationType.MaxOneWayOptions
+        ExchangeOriginDestinationInformationType.MaxOneWayOptions | None
     ) = field(
         default=None,
         metadata={
@@ -135,7 +135,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     num_one_way_options: (
-        None | ExchangeOriginDestinationInformationType.NumOneWayOptions
+        ExchangeOriginDestinationInformationType.NumOneWayOptions | None
     ) = field(
         default=None,
         metadata={
@@ -144,7 +144,7 @@ class ExchangeOriginDestinationInformationType(
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    cabin_pref: None | CabinPrefType = field(
+    cabin_pref: CabinPrefType | None = field(
         default=None,
         metadata={
             "name": "CabinPref",
@@ -153,7 +153,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     connection_time: (
-        None | ExchangeOriginDestinationInformationType.ConnectionTime
+        ExchangeOriginDestinationInformationType.ConnectionTime | None
     ) = field(
         default=None,
         metadata={
@@ -163,7 +163,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     total_travel_time: (
-        None | ExchangeOriginDestinationInformationType.TotalTravelTime
+        ExchangeOriginDestinationInformationType.TotalTravelTime | None
     ) = field(
         default=None,
         metadata={
@@ -187,28 +187,28 @@ class ExchangeOriginDestinationInformationType(
                 range should be processed in the validate path.
         """
 
-        nbr_of_days: None | int = field(
+        nbr_of_days: int | None = field(
             default=None,
             metadata={
                 "name": "NbrOfDays",
                 "type": "Attribute",
             },
         )
-        plus: None | int = field(
+        plus: int | None = field(
             default=None,
             metadata={
                 "name": "Plus",
                 "type": "Attribute",
             },
         )
-        minus: None | int = field(
+        minus: int | None = field(
             default=None,
             metadata={
                 "name": "Minus",
                 "type": "Attribute",
             },
         )
-        validate_value: None | bool = field(
+        validate_value: bool | None = field(
             default=None,
             metadata={
                 "name": "Validate",
@@ -242,7 +242,7 @@ class ExchangeOriginDestinationInformationType(
                 connection.
         """
 
-        code: None | SegmentTypeCode = field(
+        code: SegmentTypeCode | None = field(
             default=None,
             metadata={
                 "name": "Code",
@@ -260,7 +260,7 @@ class ExchangeOriginDestinationInformationType(
             minus: Maximum number of hours before desired time.
         """
 
-        plus_minus: None | int = field(
+        plus_minus: int | None = field(
             default=None,
             metadata={
                 "name": "PlusMinus",
@@ -269,7 +269,7 @@ class ExchangeOriginDestinationInformationType(
                 "max_inclusive": 9,
             },
         )
-        plus: None | int = field(
+        plus: int | None = field(
             default=None,
             metadata={
                 "name": "Plus",
@@ -278,7 +278,7 @@ class ExchangeOriginDestinationInformationType(
                 "max_inclusive": 9,
             },
         )
-        minus: None | int = field(
+        minus: int | None = field(
             default=None,
             metadata={
                 "name": "Minus",
@@ -320,21 +320,21 @@ class ExchangeOriginDestinationInformationType(
                 (default: true)
         """
 
-        min: None | int = field(
+        min: int | None = field(
             default=None,
             metadata={
                 "name": "Min",
                 "type": "Attribute",
             },
         )
-        max: None | int = field(
+        max: int | None = field(
             default=None,
             metadata={
                 "name": "Max",
                 "type": "Attribute",
             },
         )
-        excluded_connection_begin: None | str = field(
+        excluded_connection_begin: str | None = field(
             default=None,
             metadata={
                 "name": "ExcludedConnectionBegin",
@@ -342,7 +342,7 @@ class ExchangeOriginDestinationInformationType(
                 "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
             },
         )
-        excluded_connection_end: None | str = field(
+        excluded_connection_end: str | None = field(
             default=None,
             metadata={
                 "name": "ExcludedConnectionEnd",
@@ -350,7 +350,7 @@ class ExchangeOriginDestinationInformationType(
                 "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
             },
         )
-        enable_excluded_connection: None | bool = field(
+        enable_excluded_connection: bool | None = field(
             default=None,
             metadata={
                 "name": "EnableExcludedConnection",
@@ -360,14 +360,14 @@ class ExchangeOriginDestinationInformationType(
 
     @dataclass(kw_only=True)
     class TotalTravelTime:
-        min: None | int = field(
+        min: int | None = field(
             default=None,
             metadata={
                 "name": "Min",
                 "type": "Attribute",
             },
         )
-        max: None | int = field(
+        max: int | None = field(
             default=None,
             metadata={
                 "name": "Max",

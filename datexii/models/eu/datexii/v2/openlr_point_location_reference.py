@@ -23,7 +23,7 @@ class OpenlrPointLocationReference:
     a geometric location.
     """
 
-    openlr_geo_coordinate: None | OpenlrGeoCoordinate = field(
+    openlr_geo_coordinate: OpenlrGeoCoordinate | None = field(
         default=None,
         metadata={
             "name": "openlrGeoCoordinate",
@@ -31,7 +31,7 @@ class OpenlrPointLocationReference:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    openlr_poi_with_access_point: None | OpenlrPoiWithAccessPoint = field(
+    openlr_poi_with_access_point: OpenlrPoiWithAccessPoint | None = field(
         default=None,
         metadata={
             "name": "openlrPoiWithAccessPoint",
@@ -39,7 +39,7 @@ class OpenlrPointLocationReference:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    openlr_point_along_line: None | OpenlrPointAlongLine = field(
+    openlr_point_along_line: OpenlrPointAlongLine | None = field(
         default=None,
         metadata={
             "name": "openlrPointAlongLine",
@@ -47,7 +47,7 @@ class OpenlrPointLocationReference:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    openlr_point_location_reference_extension: None | ExtensionType = field(
+    openlr_point_location_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "openlrPointLocationReferenceExtension",

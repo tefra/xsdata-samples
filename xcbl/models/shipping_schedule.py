@@ -961,14 +961,14 @@ class PackageDoc:
             "type": "Attribute",
         }
     )
-    document_type_coded_other: None | str = field(
+    document_type_coded_other: str | None = field(
         default=None,
         metadata={
             "name": "DocumentTypeCodedOther",
             "type": "Attribute",
         },
     )
-    document_title: None | DocumentTitle = field(
+    document_title: DocumentTitle | None = field(
         default=None,
         metadata={
             "name": "DocumentTitle",
@@ -985,14 +985,14 @@ class PackageIdentifier:
             "type": "Element",
         }
     )
-    package_identifier_coded_other: None | PackageIdentifierCodedOther = field(
+    package_identifier_coded_other: PackageIdentifierCodedOther | None = field(
         default=None,
         metadata={
             "name": "PackageIdentifierCodedOther",
             "type": "Element",
         },
     )
-    package_identifier_value: None | PackageIdentifierValue = field(
+    package_identifier_value: PackageIdentifierValue | None = field(
         default=None,
         metadata={
             "name": "PackageIdentifierValue",
@@ -1009,14 +1009,14 @@ class PackageMark:
             "type": "Element",
         }
     )
-    package_mark_coded_other: None | PackageMarkCodedOther = field(
+    package_mark_coded_other: PackageMarkCodedOther | None = field(
         default=None,
         metadata={
             "name": "PackageMarkCodedOther",
             "type": "Element",
         },
     )
-    package_mark_value: None | PackageMarkValue = field(
+    package_mark_value: PackageMarkValue | None = field(
         default=None,
         metadata={
             "name": "PackageMarkValue",
@@ -1063,14 +1063,14 @@ class SpecialHandling:
             "type": "Element",
         }
     )
-    special_handling_coded_other: None | SpecialHandlingCodedOther = field(
+    special_handling_coded_other: SpecialHandlingCodedOther | None = field(
         default=None,
         metadata={
             "name": "SpecialHandlingCodedOther",
             "type": "Element",
         },
     )
-    special_handling_note: None | SpecialHandlingNote = field(
+    special_handling_note: SpecialHandlingNote | None = field(
         default=None,
         metadata={
             "name": "SpecialHandlingNote",
@@ -1125,28 +1125,28 @@ class ListOfPackageMark:
 
 @dataclass(kw_only=True)
 class OrderReferences:
-    account_code: None | AccountCode = field(
+    account_code: AccountCode | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
             "type": "Element",
         },
     )
-    contract_references: None | ContractReferences = field(
+    contract_references: ContractReferences | None = field(
         default=None,
         metadata={
             "name": "ContractReferences",
             "type": "Element",
         },
     )
-    quote_reference: None | QuoteReference = field(
+    quote_reference: QuoteReference | None = field(
         default=None,
         metadata={
             "name": "QuoteReference",
             "type": "Element",
         },
     )
-    other_order_references: None | OtherOrderReferences = field(
+    other_order_references: OtherOrderReferences | None = field(
         default=None,
         metadata={
             "name": "OtherOrderReferences",
@@ -1164,7 +1164,7 @@ class PackageCharacteristic:
         }
     )
     package_characteristic_coded_other: (
-        None | PackageCharacteristicCodedOther
+        PackageCharacteristicCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -1190,14 +1190,14 @@ class PackageType:
             "type": "Element",
         }
     )
-    package_type_coded_other: None | PackageTypeCodedOther = field(
+    package_type_coded_other: PackageTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "PackageTypeCodedOther",
             "type": "Element",
         },
     )
-    package_type_description: None | PackageTypeDescription = field(
+    package_type_description: PackageTypeDescription | None = field(
         default=None,
         metadata={
             "name": "PackageTypeDescription",
@@ -1208,7 +1208,7 @@ class PackageType:
 
 @dataclass(kw_only=True)
 class ReturnableContainerInfo:
-    returnable_container_part_number: None | ReturnableContainerPartNumber = (
+    returnable_container_part_number: ReturnableContainerPartNumber | None = (
         field(
             default=None,
             metadata={
@@ -1217,7 +1217,7 @@ class ReturnableContainerInfo:
             },
         )
     )
-    payment_responsibility_coded: None | PaymentResponsibilityCoded = field(
+    payment_responsibility_coded: PaymentResponsibilityCoded | None = field(
         default=None,
         metadata={
             "name": "PaymentResponsibilityCoded",
@@ -1225,7 +1225,7 @@ class ReturnableContainerInfo:
         },
     )
     payment_responsibility_coded_other: (
-        None | PaymentResponsibilityCodedOther
+        PaymentResponsibilityCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -1233,21 +1233,21 @@ class ReturnableContainerInfo:
             "type": "Element",
         },
     )
-    return_load_coded: None | ReturnLoadCoded = field(
+    return_load_coded: ReturnLoadCoded | None = field(
         default=None,
         metadata={
             "name": "ReturnLoadCoded",
             "type": "Element",
         },
     )
-    return_load_coded_other: None | ReturnLoadCodedOther = field(
+    return_load_coded_other: ReturnLoadCodedOther | None = field(
         default=None,
         metadata={
             "name": "ReturnLoadCodedOther",
             "type": "Element",
         },
     )
-    return_note: None | ReturnNote = field(
+    return_note: ReturnNote | None = field(
         default=None,
         metadata={
             "name": "ReturnNote",
@@ -1306,21 +1306,21 @@ class ListOfPackageCharacteristic:
 
 @dataclass(kw_only=True)
 class PackageDescription:
-    list_of_package_identifier: None | ListOfPackageIdentifier = field(
+    list_of_package_identifier: ListOfPackageIdentifier | None = field(
         default=None,
         metadata={
             "name": "ListOfPackageIdentifier",
             "type": "Element",
         },
     )
-    container_counter: None | ContainerCounter = field(
+    container_counter: ContainerCounter | None = field(
         default=None,
         metadata={
             "name": "ContainerCounter",
             "type": "Element",
         },
     )
-    load_order_counter: None | LoadOrderCounter = field(
+    load_order_counter: LoadOrderCounter | None = field(
         default=None,
         metadata={
             "name": "LoadOrderCounter",
@@ -1343,7 +1343,7 @@ class PackageDetail:
             "type": "Element",
         }
     )
-    list_of_package: None | ListOfPackage = field(
+    list_of_package: ListOfPackage | None = field(
         default=None,
         metadata={
             "name": "ListOfPackage",
@@ -1354,14 +1354,14 @@ class PackageDetail:
 
 @dataclass(kw_only=True)
 class AssociatedDocuments:
-    list_of_document_loose: None | ListOfDocumentLoose = field(
+    list_of_document_loose: ListOfDocumentLoose | None = field(
         default=None,
         metadata={
             "name": "ListOfDocumentLoose",
             "type": "Element",
         },
     )
-    list_of_document_attached: None | ListOfDocumentAttached = field(
+    list_of_document_attached: ListOfDocumentAttached | None = field(
         default=None,
         metadata={
             "name": "ListOfDocumentAttached",
@@ -1412,77 +1412,77 @@ class Package:
             "type": "Element",
         }
     )
-    list_of_item_reference: None | ListOfItemReference = field(
+    list_of_item_reference: ListOfItemReference | None = field(
         default=None,
         metadata={
             "name": "ListOfItemReference",
             "type": "Element",
         },
     )
-    list_of_package_mark: None | ListOfPackageMark = field(
+    list_of_package_mark: ListOfPackageMark | None = field(
         default=None,
         metadata={
             "name": "ListOfPackageMark",
             "type": "Element",
         },
     )
-    list_of_package_characteristic: None | ListOfPackageCharacteristic = field(
+    list_of_package_characteristic: ListOfPackageCharacteristic | None = field(
         default=None,
         metadata={
             "name": "ListOfPackageCharacteristic",
             "type": "Element",
         },
     )
-    list_of_dimension: None | ListOfDimension = field(
+    list_of_dimension: ListOfDimension | None = field(
         default=None,
         metadata={
             "name": "ListOfDimension",
             "type": "Element",
         },
     )
-    list_of_package_description: None | ListOfPackageDescription = field(
+    list_of_package_description: ListOfPackageDescription | None = field(
         default=None,
         metadata={
             "name": "ListOfPackageDescription",
             "type": "Element",
         },
     )
-    transport_reference: None | TransportReference = field(
+    transport_reference: TransportReference | None = field(
         default=None,
         metadata={
             "name": "TransportReference",
             "type": "Element",
         },
     )
-    special_handling: None | SpecialHandling = field(
+    special_handling: SpecialHandling | None = field(
         default=None,
         metadata={
             "name": "SpecialHandling",
             "type": "Element",
         },
     )
-    hazardous_packaging: None | HazardousPackaging = field(
+    hazardous_packaging: HazardousPackaging | None = field(
         default=None,
         metadata={
             "name": "HazardousPackaging",
             "type": "Element",
         },
     )
-    associated_documents: None | AssociatedDocuments = field(
+    associated_documents: AssociatedDocuments | None = field(
         default=None,
         metadata={
             "name": "AssociatedDocuments",
             "type": "Element",
         },
     )
-    shipping_instructions: None | ShippingInstructions = field(
+    shipping_instructions: ShippingInstructions | None = field(
         default=None,
         metadata={
             "name": "ShippingInstructions",
             "type": "Element",
         },
     )
-    returnable_container_info: None | ReturnableContainerInfo = field(
+    returnable_container_info: ReturnableContainerInfo | None = field(
         default=None,
         metadata={
             "name": "ReturnableContainerInfo",
@@ -1507,7 +1507,7 @@ class ShippingSchedule:
         }
     )
     list_of_location_grouped_shipping_detail: (
-        None | ListOfLocationGroupedShippingDetail
+        ListOfLocationGroupedShippingDetail | None
     ) = field(
         default=None,
         metadata={
@@ -1516,7 +1516,7 @@ class ShippingSchedule:
         },
     )
     list_of_material_grouped_shipping_detail: (
-        None | ListOfMaterialGroupedShippingDetail
+        ListOfMaterialGroupedShippingDetail | None
     ) = field(
         default=None,
         metadata={
@@ -1524,14 +1524,14 @@ class ShippingSchedule:
             "type": "Element",
         },
     )
-    list_of_package_detail: None | ListOfPackageDetail = field(
+    list_of_package_detail: ListOfPackageDetail | None = field(
         default=None,
         metadata={
             "name": "ListOfPackageDetail",
             "type": "Element",
         },
     )
-    shipping_schedule_summary: None | ShippingScheduleSummary = field(
+    shipping_schedule_summary: ShippingScheduleSummary | None = field(
         default=None,
         metadata={
             "name": "ShippingScheduleSummary",

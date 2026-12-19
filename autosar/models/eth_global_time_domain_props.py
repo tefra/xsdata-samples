@@ -48,7 +48,7 @@ class EthGlobalTimeDomainProps:
     class Meta:
         name = "ETH-GLOBAL-TIME-DOMAIN-PROPS"
 
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -56,7 +56,7 @@ class EthGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    crc_flags: None | EthTSynCrcFlags = field(
+    crc_flags: EthTSynCrcFlags | None = field(
         default=None,
         metadata={
             "name": "CRC-FLAGS",
@@ -64,7 +64,7 @@ class EthGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    destination_physical_address: None | MacAddressString = field(
+    destination_physical_address: MacAddressString | None = field(
         default=None,
         metadata={
             "name": "DESTINATION-PHYSICAL-ADDRESS",
@@ -72,7 +72,7 @@ class EthGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fup_data_id_lists: None | EthGlobalTimeDomainProps.FupDataIdLists = field(
+    fup_data_id_lists: EthGlobalTimeDomainProps.FupDataIdLists | None = field(
         default=None,
         metadata={
             "name": "FUP-DATA-ID-LISTS",
@@ -81,7 +81,7 @@ class EthGlobalTimeDomainProps:
         },
     )
     managed_coupling_ports: (
-        None | EthGlobalTimeDomainProps.ManagedCouplingPorts
+        EthGlobalTimeDomainProps.ManagedCouplingPorts | None
     ) = field(
         default=None,
         metadata={
@@ -90,7 +90,7 @@ class EthGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    message_compliance: None | EthGlobalTimeMessageFormatEnum = field(
+    message_compliance: EthGlobalTimeMessageFormatEnum | None = field(
         default=None,
         metadata={
             "name": "MESSAGE-COMPLIANCE",
@@ -98,7 +98,7 @@ class EthGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vlan_priority: None | PositiveInteger = field(
+    vlan_priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "VLAN-PRIORITY",
@@ -106,14 +106,14 @@ class EthGlobalTimeDomainProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

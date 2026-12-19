@@ -137,7 +137,7 @@ class OtaAirLowFareSearchRq:
             "type": "Element",
         },
     )
-    travel_preferences: None | AirSearchPrefsType = field(
+    travel_preferences: AirSearchPrefsType | None = field(
         default=None,
         metadata={
             "name": "TravelPreferences",
@@ -150,14 +150,14 @@ class OtaAirLowFareSearchRq:
             "type": "Element",
         }
     )
-    tpa_extensions: None | OtaAirLowFareSearchRq.TpaExtensions = field(
+    tpa_extensions: OtaAirLowFareSearchRq.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
             "type": "Element",
         },
     )
-    echo_token: None | str = field(
+    echo_token: str | None = field(
         default=None,
         metadata={
             "name": "EchoToken",
@@ -166,7 +166,7 @@ class OtaAirLowFareSearchRq:
             "max_length": 64,
         },
     )
-    time_stamp: None | str = field(
+    time_stamp: str | None = field(
         default=None,
         metadata={
             "name": "TimeStamp",
@@ -186,7 +186,7 @@ class OtaAirLowFareSearchRq:
             "type": "Attribute",
         }
     )
-    transaction_identifier: None | str = field(
+    transaction_identifier: str | None = field(
         default=None,
         metadata={
             "name": "TransactionIdentifier",
@@ -195,7 +195,7 @@ class OtaAirLowFareSearchRq:
             "max_length": 32,
         },
     )
-    sequence_nmbr: None | int | bool = field(
+    sequence_nmbr: int | bool | None = field(
         default=None,
         metadata={
             "name": "SequenceNmbr",
@@ -203,7 +203,7 @@ class OtaAirLowFareSearchRq:
         },
     )
     transaction_status_code: (
-        None | OtaAirLowFareSearchRqTransactionStatusCode
+        OtaAirLowFareSearchRqTransactionStatusCode | None
     ) = field(
         default=None,
         metadata={
@@ -211,21 +211,21 @@ class OtaAirLowFareSearchRq:
             "type": "Attribute",
         },
     )
-    primary_lang_id: None | str = field(
+    primary_lang_id: str | None = field(
         default=None,
         metadata={
             "name": "PrimaryLangID",
             "type": "Attribute",
         },
     )
-    alt_lang_id: None | str = field(
+    alt_lang_id: str | None = field(
         default=None,
         metadata={
             "name": "AltLangID",
             "type": "Attribute",
         },
     )
-    max_responses: None | int = field(
+    max_responses: int | None = field(
         default=None,
         metadata={
             "name": "MaxResponses",
@@ -246,14 +246,14 @@ class OtaAirLowFareSearchRq:
             "type": "Attribute",
         },
     )
-    response_type: None | str = field(
+    response_type: str | None = field(
         default=None,
         metadata={
             "name": "ResponseType",
             "type": "Attribute",
         },
     )
-    response_version: None | str = field(
+    response_version: str | None = field(
         default=None,
         metadata={
             "name": "ResponseVersion",
@@ -299,14 +299,14 @@ class OtaAirLowFareSearchRq:
             alternate_pcc:
         """
 
-        intelli_sell_transaction: None | TransactionType = field(
+        intelli_sell_transaction: TransactionType | None = field(
             default=None,
             metadata={
                 "name": "IntelliSellTransaction",
                 "type": "Element",
             },
         )
-        diversity_control: None | DiversityControlType = field(
+        diversity_control: DiversityControlType | None = field(
             default=None,
             metadata={
                 "name": "DiversityControl",
@@ -314,7 +314,7 @@ class OtaAirLowFareSearchRq:
             },
         )
         messaging_details: (
-            None | OtaAirLowFareSearchRq.TpaExtensions.MessagingDetails
+            OtaAirLowFareSearchRq.TpaExtensions.MessagingDetails | None
         ) = field(
             default=None,
             metadata={
@@ -332,7 +332,7 @@ class OtaAirLowFareSearchRq:
             },
         )
         alternate_airport_mileage: (
-            None | OtaAirLowFareSearchRq.TpaExtensions.AlternateAirportMileage
+            OtaAirLowFareSearchRq.TpaExtensions.AlternateAirportMileage | None
         ) = field(
             default=None,
             metadata={
@@ -340,21 +340,21 @@ class OtaAirLowFareSearchRq:
                 "type": "Element",
             },
         )
-        award_shopping: None | AwardShoppingType = field(
+        award_shopping: AwardShoppingType | None = field(
             default=None,
             metadata={
                 "name": "AwardShopping",
                 "type": "Element",
             },
         )
-        billing: None | BillingInformationType = field(
+        billing: BillingInformationType | None = field(
             default=None,
             metadata={
                 "name": "Billing",
                 "type": "Element",
             },
         )
-        exchange_settings: None | ExchangeSettingsType = field(
+        exchange_settings: ExchangeSettingsType | None = field(
             default=None,
             metadata={
                 "name": "ExchangeSettings",
@@ -368,7 +368,7 @@ class OtaAirLowFareSearchRq:
                 "type": "Element",
             },
         )
-        split_taxes: None | OtaAirLowFareSearchRq.TpaExtensions.SplitTaxes = (
+        split_taxes: OtaAirLowFareSearchRq.TpaExtensions.SplitTaxes | None = (
             field(
                 default=None,
                 metadata={
@@ -378,7 +378,7 @@ class OtaAirLowFareSearchRq:
             )
         )
         alternate_dates_processing: (
-            None | OtaAirLowFareSearchRq.TpaExtensions.AlternateDatesProcessing
+            OtaAirLowFareSearchRq.TpaExtensions.AlternateDatesProcessing | None
         ) = field(
             default=None,
             metadata={
@@ -387,7 +387,7 @@ class OtaAirLowFareSearchRq:
             },
         )
         itinerary_cache: (
-            None | OtaAirLowFareSearchRq.TpaExtensions.ItineraryCache
+            OtaAirLowFareSearchRq.TpaExtensions.ItineraryCache | None
         ) = field(
             default=None,
             metadata={
@@ -396,7 +396,7 @@ class OtaAirLowFareSearchRq:
             },
         )
         multi_ticket: (
-            None | OtaAirLowFareSearchRq.TpaExtensions.MultiTicket
+            OtaAirLowFareSearchRq.TpaExtensions.MultiTicket | None
         ) = field(
             default=None,
             metadata={
@@ -404,7 +404,7 @@ class OtaAirLowFareSearchRq:
                 "type": "Element",
             },
         )
-        partitions: None | OtaAirLowFareSearchRq.TpaExtensions.Partitions = (
+        partitions: OtaAirLowFareSearchRq.TpaExtensions.Partitions | None = (
             field(
                 default=None,
                 metadata={
@@ -414,7 +414,7 @@ class OtaAirLowFareSearchRq:
             )
         )
         reservation_data: (
-            None | OtaAirLowFareSearchRq.TpaExtensions.ReservationData
+            OtaAirLowFareSearchRq.TpaExtensions.ReservationData | None
         ) = field(
             default=None,
             metadata={
@@ -435,8 +435,8 @@ class OtaAirLowFareSearchRq:
         @dataclass(kw_only=True)
         class MessagingDetails:
             mdrsubset: (
-                None
-                | OtaAirLowFareSearchRq.TpaExtensions.MessagingDetails.Mdrsubset
+                OtaAirLowFareSearchRq.TpaExtensions.MessagingDetails.Mdrsubset
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -447,7 +447,7 @@ class OtaAirLowFareSearchRq:
 
             @dataclass(kw_only=True)
             class Mdrsubset:
-                code: None | str = field(
+                code: str | None = field(
                     default=None,
                     metadata={
                         "name": "Code",
@@ -457,14 +457,14 @@ class OtaAirLowFareSearchRq:
 
         @dataclass(kw_only=True)
         class SplitTaxes:
-            by_leg: None | bool = field(
+            by_leg: bool | None = field(
                 default=None,
                 metadata={
                     "name": "ByLeg",
                     "type": "Attribute",
                 },
             )
-            by_fare_component: None | bool = field(
+            by_fare_component: bool | None = field(
                 default=None,
                 metadata={
                     "name": "ByFareComponent",
@@ -474,7 +474,7 @@ class OtaAirLowFareSearchRq:
 
         @dataclass(kw_only=True)
         class AlternateDatesProcessing:
-            calendar_mode: None | bool = field(
+            calendar_mode: bool | None = field(
                 default=None,
                 metadata={
                     "name": "CalendarMode",
@@ -491,14 +491,14 @@ class OtaAirLowFareSearchRq:
 
         @dataclass(kw_only=True)
         class ItineraryCache:
-            public_time_to_live: None | int = field(
+            public_time_to_live: int | None = field(
                 default=None,
                 metadata={
                     "name": "PublicTimeToLive",
                     "type": "Attribute",
                 },
             )
-            remove_previous_on_update: None | bool = field(
+            remove_previous_on_update: bool | None = field(
                 default=None,
                 metadata={
                     "name": "RemovePreviousOnUpdate",
@@ -517,7 +517,7 @@ class OtaAirLowFareSearchRq:
                     solution
             """
 
-            display_policy: None | MultiTicketDisplayPolicy = field(
+            display_policy: MultiTicketDisplayPolicy | None = field(
                 default=None,
                 metadata={
                     "name": "DisplayPolicy",
@@ -549,7 +549,7 @@ class OtaAirLowFareSearchRq:
                 dknumber: DK number
             """
 
-            dknumber: None | str = field(
+            dknumber: str | None = field(
                 default=None,
                 metadata={
                     "name": "DKNumber",
@@ -567,8 +567,8 @@ class OtaAirLowFareSearchRq:
             """
 
             travel_preferences: (
-                None
-                | OtaAirLowFareSearchRq.TpaExtensions.AlternatePcc.TravelPreferences
+                OtaAirLowFareSearchRq.TpaExtensions.AlternatePcc.TravelPreferences
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -597,8 +597,8 @@ class OtaAirLowFareSearchRq:
                     },
                 )
                 tpa_extensions: (
-                    None
-                    | OtaAirLowFareSearchRq.TpaExtensions.AlternatePcc.TravelPreferences.TpaExtensions
+                    OtaAirLowFareSearchRq.TpaExtensions.AlternatePcc.TravelPreferences.TpaExtensions
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -685,7 +685,7 @@ class OtaAirLowFareSearchRq:
 
             @dataclass(kw_only=True)
             class SpecifiedLocation:
-                location_code: None | str = field(
+                location_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "LocationCode",
@@ -696,7 +696,7 @@ class OtaAirLowFareSearchRq:
 
             @dataclass(kw_only=True)
             class AlternateLocation:
-                location_code: None | str = field(
+                location_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "LocationCode",
@@ -738,8 +738,8 @@ class OtaAirLowFareSearchRq:
         """
 
         tpa_extensions: (
-            None
-            | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions
+            OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions
+            | None
         ) = field(
             default=None,
             metadata={
@@ -747,7 +747,7 @@ class OtaAirLowFareSearchRq:
                 "type": "Element",
             },
         )
-        rph: None | str = field(
+        rph: str | None = field(
             default=None,
             metadata={
                 "name": "RPH",
@@ -841,8 +841,8 @@ class OtaAirLowFareSearchRq:
                 },
             )
             sister_destination_mileage: (
-                None
-                | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.SisterDestinationMileage
+                OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.SisterDestinationMileage
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -858,8 +858,8 @@ class OtaAirLowFareSearchRq:
                 },
             )
             sister_origin_mileage: (
-                None
-                | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.SisterOriginMileage
+                OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.SisterOriginMileage
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -868,8 +868,8 @@ class OtaAirLowFareSearchRq:
                 },
             )
             segment_type: (
-                None
-                | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.SegmentType
+                OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.SegmentType
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -878,8 +878,8 @@ class OtaAirLowFareSearchRq:
                 },
             )
             alternate_time: (
-                None
-                | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.AlternateTime
+                OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.AlternateTime
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -888,8 +888,8 @@ class OtaAirLowFareSearchRq:
                 },
             )
             max_one_way_options: (
-                None
-                | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.MaxOneWayOptions
+                OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.MaxOneWayOptions
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -898,8 +898,8 @@ class OtaAirLowFareSearchRq:
                 },
             )
             num_one_way_options: (
-                None
-                | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.NumOneWayOptions
+                OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.NumOneWayOptions
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -907,7 +907,7 @@ class OtaAirLowFareSearchRq:
                     "type": "Element",
                 },
             )
-            cabin_pref: None | CabinPrefType = field(
+            cabin_pref: CabinPrefType | None = field(
                 default=None,
                 metadata={
                     "name": "CabinPref",
@@ -915,8 +915,8 @@ class OtaAirLowFareSearchRq:
                 },
             )
             connection_time: (
-                None
-                | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.ConnectionTime
+                OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.ConnectionTime
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -925,8 +925,8 @@ class OtaAirLowFareSearchRq:
                 },
             )
             total_travel_time: (
-                None
-                | OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.TotalTravelTime
+                OtaAirLowFareSearchRq.OriginDestinationInformation.TpaExtensions.TotalTravelTime
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -948,7 +948,7 @@ class OtaAirLowFareSearchRq:
                     "type": "Element",
                 },
             )
-            departure_days: None | DepartureDaysType = field(
+            departure_days: DepartureDaysType | None = field(
                 default=None,
                 metadata={
                     "name": "DepartureDays",
@@ -971,28 +971,28 @@ class OtaAirLowFareSearchRq:
                         validate path.
                 """
 
-                nbr_of_days: None | int = field(
+                nbr_of_days: int | None = field(
                     default=None,
                     metadata={
                         "name": "NbrOfDays",
                         "type": "Attribute",
                     },
                 )
-                plus: None | int = field(
+                plus: int | None = field(
                     default=None,
                     metadata={
                         "name": "Plus",
                         "type": "Attribute",
                     },
                 )
-                minus: None | int = field(
+                minus: int | None = field(
                     default=None,
                     metadata={
                         "name": "Minus",
                         "type": "Attribute",
                     },
                 )
-                validate_value: None | bool = field(
+                validate_value: bool | None = field(
                     default=None,
                     metadata={
                         "name": "Validate",
@@ -1026,7 +1026,7 @@ class OtaAirLowFareSearchRq:
                         for connection.
                 """
 
-                code: None | SegmentTypeCode = field(
+                code: SegmentTypeCode | None = field(
                     default=None,
                     metadata={
                         "name": "Code",
@@ -1044,7 +1044,7 @@ class OtaAirLowFareSearchRq:
                     minus: Maximum number of hours before desired time.
                 """
 
-                plus_minus: None | int = field(
+                plus_minus: int | None = field(
                     default=None,
                     metadata={
                         "name": "PlusMinus",
@@ -1053,7 +1053,7 @@ class OtaAirLowFareSearchRq:
                         "max_inclusive": 9,
                     },
                 )
-                plus: None | int = field(
+                plus: int | None = field(
                     default=None,
                     metadata={
                         "name": "Plus",
@@ -1062,7 +1062,7 @@ class OtaAirLowFareSearchRq:
                         "max_inclusive": 9,
                     },
                 )
-                minus: None | int = field(
+                minus: int | None = field(
                     default=None,
                     metadata={
                         "name": "Minus",
@@ -1104,21 +1104,21 @@ class OtaAirLowFareSearchRq:
                         connection time (default: true)
                 """
 
-                min: None | int = field(
+                min: int | None = field(
                     default=None,
                     metadata={
                         "name": "Min",
                         "type": "Attribute",
                     },
                 )
-                max: None | int = field(
+                max: int | None = field(
                     default=None,
                     metadata={
                         "name": "Max",
                         "type": "Attribute",
                     },
                 )
-                excluded_connection_begin: None | str = field(
+                excluded_connection_begin: str | None = field(
                     default=None,
                     metadata={
                         "name": "ExcludedConnectionBegin",
@@ -1126,7 +1126,7 @@ class OtaAirLowFareSearchRq:
                         "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
                     },
                 )
-                excluded_connection_end: None | str = field(
+                excluded_connection_end: str | None = field(
                     default=None,
                     metadata={
                         "name": "ExcludedConnectionEnd",
@@ -1134,7 +1134,7 @@ class OtaAirLowFareSearchRq:
                         "pattern": r"([0-1][0-9]|2[0-3])[0-5][0-9]",
                     },
                 )
-                enable_excluded_connection: None | bool = field(
+                enable_excluded_connection: bool | None = field(
                     default=None,
                     metadata={
                         "name": "EnableExcludedConnection",
@@ -1144,14 +1144,14 @@ class OtaAirLowFareSearchRq:
 
             @dataclass(kw_only=True)
             class TotalTravelTime:
-                min: None | int = field(
+                min: int | None = field(
                     default=None,
                     metadata={
                         "name": "Min",
                         "type": "Attribute",
                     },
                 )
-                max: None | int = field(
+                max: int | None = field(
                     default=None,
                     metadata={
                         "name": "Max",
@@ -1179,7 +1179,7 @@ class OtaAirLowFareSearchRq:
         """
 
         departure_date_time: (
-            None | OtaAirLowFareSearchRq.Leg.DepartureDateTime
+            OtaAirLowFareSearchRq.Leg.DepartureDateTime | None
         ) = field(
             default=None,
             metadata={
@@ -1187,7 +1187,7 @@ class OtaAirLowFareSearchRq:
                 "type": "Element",
             },
         )
-        arrival_date_time: None | GlobalDateTimeType = field(
+        arrival_date_time: GlobalDateTimeType | None = field(
             default=None,
             metadata={
                 "name": "ArrivalDateTime",
@@ -1206,21 +1206,21 @@ class OtaAirLowFareSearchRq:
                 "type": "Element",
             }
         )
-        connection_locations: None | ConnectionType = field(
+        connection_locations: ConnectionType | None = field(
             default=None,
             metadata={
                 "name": "ConnectionLocations",
                 "type": "Element",
             },
         )
-        carriers: None | OtaAirLowFareSearchRq.Leg.Carriers = field(
+        carriers: OtaAirLowFareSearchRq.Leg.Carriers | None = field(
             default=None,
             metadata={
                 "name": "Carriers",
                 "type": "Element",
             },
         )
-        cabin: None | OtaAirLowFareSearchRq.Leg.Cabin = field(
+        cabin: OtaAirLowFareSearchRq.Leg.Cabin | None = field(
             default=None,
             metadata={
                 "name": "Cabin",
@@ -1234,7 +1234,7 @@ class OtaAirLowFareSearchRq:
                 "pattern": r"[0-9]{1,8}",
             }
         )
-        max_options: None | int = field(
+        max_options: int | None = field(
             default=None,
             metadata={
                 "name": "MaxOptions",
@@ -1262,7 +1262,7 @@ class OtaAirLowFareSearchRq:
                     airports_group: Name of the airports group
                 """
 
-                airport_code: None | str = field(
+                airport_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "AirportCode",
@@ -1271,7 +1271,7 @@ class OtaAirLowFareSearchRq:
                         "max_length": 8,
                     },
                 )
-                airports_group: None | str = field(
+                airports_group: str | None = field(
                     default=None,
                     metadata={
                         "name": "AirportsGroup",
@@ -1301,7 +1301,7 @@ class OtaAirLowFareSearchRq:
                     airports_group: Name of the airports group
                 """
 
-                airport_code: None | str = field(
+                airport_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "AirportCode",
@@ -1310,7 +1310,7 @@ class OtaAirLowFareSearchRq:
                         "max_length": 8,
                     },
                 )
-                airports_group: None | str = field(
+                airports_group: str | None = field(
                     default=None,
                     metadata={
                         "name": "AirportsGroup",
@@ -1375,7 +1375,7 @@ class OtaAirLowFareSearchRq:
                     "type": "Attribute",
                 },
             )
-            type_value: None | CabinType = field(
+            type_value: CabinType | None = field(
                 default=None,
                 metadata={
                     "name": "Type",
@@ -1396,7 +1396,7 @@ class OtaAirLowFareSearchRq:
                     returned in ISell response.
             """
 
-            week_days: None | str = field(
+            week_days: str | None = field(
                 default=None,
                 metadata={
                     "name": "WeekDays",

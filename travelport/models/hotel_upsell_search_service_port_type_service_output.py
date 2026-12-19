@@ -23,7 +23,7 @@ class HotelUpsellSearchServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        hotel_upsell_details_rsp: None | HotelUpsellDetailsRsp = field(
+        hotel_upsell_details_rsp: HotelUpsellDetailsRsp | None = field(
             default=None,
             metadata={
                 "name": "HotelUpsellDetailsRsp",
@@ -32,7 +32,7 @@ class HotelUpsellSearchServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | HotelUpsellSearchServicePortTypeServiceOutput.Body.Fault
+            HotelUpsellSearchServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class HotelUpsellSearchServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class HotelUpsellSearchServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | HotelUpsellSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                HotelUpsellSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class HotelUpsellSearchServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

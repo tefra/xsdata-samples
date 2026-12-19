@@ -36,7 +36,7 @@ class GrossWeightCharacteristic:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    gross_weight_characteristic_extension: None | ExtensionType = field(
+    gross_weight_characteristic_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "grossWeightCharacteristicExtension",

@@ -10,7 +10,7 @@ class AudioAttributesType:
     class Meta:
         name = "audioAttributesType"
 
-    number_of_channels: None | int = field(
+    number_of_channels: int | None = field(
         default=None,
         metadata={
             "name": "numberOfChannels",
@@ -18,7 +18,7 @@ class AudioAttributesType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    audio_coding: None | str = field(
+    audio_coding: str | None = field(
         default=None,
         metadata={
             "name": "audioCoding",
@@ -26,7 +26,7 @@ class AudioAttributesType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Element",

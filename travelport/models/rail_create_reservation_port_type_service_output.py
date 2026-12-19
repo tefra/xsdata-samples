@@ -25,7 +25,7 @@ class RailCreateReservationPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        rail_create_reservation_rsp: None | RailCreateReservationRsp = field(
+        rail_create_reservation_rsp: RailCreateReservationRsp | None = field(
             default=None,
             metadata={
                 "name": "RailCreateReservationRsp",
@@ -33,7 +33,7 @@ class RailCreateReservationPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/universal_v52_0",
             },
         )
-        fault: None | RailCreateReservationPortTypeServiceOutput.Body.Fault = (
+        fault: RailCreateReservationPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -57,7 +57,7 @@ class RailCreateReservationPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class RailCreateReservationPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | RailCreateReservationPortTypeServiceOutput.Body.Fault.Detail
+                RailCreateReservationPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class RailCreateReservationPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

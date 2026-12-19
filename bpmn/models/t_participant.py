@@ -30,7 +30,7 @@ class TParticipant(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    participant_multiplicity: None | ParticipantMultiplicity = field(
+    participant_multiplicity: ParticipantMultiplicity | None = field(
         default=None,
         metadata={
             "name": "participantMultiplicity",
@@ -38,13 +38,13 @@ class TParticipant(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    process_ref: None | QName = field(
+    process_ref: QName | None = field(
         default=None,
         metadata={
             "name": "processRef",

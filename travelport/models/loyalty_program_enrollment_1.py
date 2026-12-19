@@ -58,7 +58,7 @@ class LoyaltyProgramEnrollment1(TypeKeyTaggedElement1):
             "max_length": 255,
         }
     )
-    program_name: None | str = field(
+    program_name: str | None = field(
         default=None,
         metadata={
             "name": "ProgramName",
@@ -67,7 +67,7 @@ class LoyaltyProgramEnrollment1(TypeKeyTaggedElement1):
             "max_length": 128,
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -76,7 +76,7 @@ class LoyaltyProgramEnrollment1(TypeKeyTaggedElement1):
             "max_length": 128,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

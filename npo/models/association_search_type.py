@@ -13,21 +13,21 @@ class AssociationSearchType:
     class Meta:
         name = "associationSearchType"
 
-    urls: None | TextMatcherListType = field(
+    urls: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    types: None | TextMatcherListType = field(
+    types: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

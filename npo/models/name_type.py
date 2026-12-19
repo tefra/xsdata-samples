@@ -13,7 +13,7 @@ class NameType:
     class Meta:
         name = "nameType"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -33,14 +33,14 @@ class NameType:
             "type": "Attribute",
         }
     )
-    gtaa_uri: None | str = field(
+    gtaa_uri: str | None = field(
         default=None,
         metadata={
             "name": "gtaaUri",
             "type": "Attribute",
         },
     )
-    gtaa_status: None | GtaaStatusType = field(
+    gtaa_status: GtaaStatusType | None = field(
         default=None,
         metadata={
             "name": "gtaaStatus",

@@ -39,7 +39,7 @@ class TypeRentalPeriod:
             "type": "Attribute",
         }
     )
-    requirement_passed: None | bool = field(
+    requirement_passed: bool | None = field(
         default=None,
         metadata={
             "name": "RequirementPassed",

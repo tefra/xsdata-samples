@@ -47,7 +47,7 @@ class GenericParameterAssignmentVersionStructure(
     class Meta:
         name = "GenericParameterAssignment_VersionStructure"
 
-    includes_grouping_type: None | LogicalOperationEnumeration = field(
+    includes_grouping_type: LogicalOperationEnumeration | None = field(
         default=None,
         metadata={
             "name": "IncludesGroupingType",
@@ -56,7 +56,7 @@ class GenericParameterAssignmentVersionStructure(
             "empty_value": "OR",
         },
     )
-    includes: None | GenericParameterAssignmentsRelStructure = field(
+    includes: GenericParameterAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

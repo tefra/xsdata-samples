@@ -205,848 +205,848 @@ class LambdaType:
             "type": "Element",
         },
     )
-    apply: None | Apply = field(
+    apply: Apply | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    bind: None | Bind = field(
+    bind: Bind | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    ci: None | Ci = field(
+    ci: Ci | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    cn: None | Cn = field(
+    cn: Cn | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    csymbol: None | Csymbol = field(
+    csymbol: Csymbol | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    cbytes: None | Cbytes = field(
+    cbytes: Cbytes | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    cerror: None | Cerror = field(
+    cerror: Cerror | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    cs: None | Cs = field(
+    cs: Cs | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    share: None | Share = field(
+    share: Share | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    piecewise: None | Piecewise = field(
+    piecewise: Piecewise | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    declare: None | Declare = field(
+    declare: Declare | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    fn: None | Fn = field(
+    fn: Fn | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    reln: None | Reln = field(
+    reln: Reln | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    interval: None | Interval = field(
+    interval: Interval | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    moment: None | Moment = field(
+    moment: Moment | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    log: None | Log = field(
+    log: Log | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    ln: None | Ln = field(
+    ln: Ln | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    image: None | Image = field(
+    image: Image | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    codomain: None | Codomain = field(
+    codomain: Codomain | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    domain: None | Domain = field(
+    domain: Domain | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    ident: None | Ident = field(
+    ident: Ident | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    inverse: None | Inverse = field(
+    inverse: Inverse | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lambda_value: None | Lambda = field(
+    lambda_value: Lambda | None = field(
         default=None,
         metadata={
             "name": "lambda",
             "type": "Element",
         },
     )
-    compose: None | Compose = field(
+    compose: Compose | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    quotient: None | Quotient = field(
+    quotient: Quotient | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    divide: None | Divide = field(
+    divide: Divide | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    minus: None | Minus = field(
+    minus: Minus | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    power: None | Power = field(
+    power: Power | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    rem: None | Rem = field(
+    rem: Rem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    root: None | Root = field(
+    root: Root | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    factorial: None | Factorial = field(
+    factorial: Factorial | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    abs: None | Abs = field(
+    abs: Abs | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    conjugate: None | Conjugate = field(
+    conjugate: Conjugate | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arg: None | Arg = field(
+    arg: Arg | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    real: None | Real = field(
+    real: Real | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    imaginary: None | Imaginary = field(
+    imaginary: Imaginary | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    floor: None | Floor = field(
+    floor: Floor | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    ceiling: None | Ceiling = field(
+    ceiling: Ceiling | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    exp: None | Exp = field(
+    exp: Exp | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    min: None | Min = field(
+    min: Min | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    max: None | Max = field(
+    max: Max | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lcm: None | Lcm = field(
+    lcm: Lcm | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    gcd: None | Gcd = field(
+    gcd: Gcd | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    times: None | Times = field(
+    times: Times | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    plus: None | Plus = field(
+    plus: Plus | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    xor: None | Xor = field(
+    xor: Xor | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    or_value: None | Or = field(
+    or_value: Or | None = field(
         default=None,
         metadata={
             "name": "or",
             "type": "Element",
         },
     )
-    and_value: None | And = field(
+    and_value: And | None = field(
         default=None,
         metadata={
             "name": "and",
             "type": "Element",
         },
     )
-    not_value: None | Not = field(
+    not_value: Not | None = field(
         default=None,
         metadata={
             "name": "not",
             "type": "Element",
         },
     )
-    equivalent: None | Equivalent = field(
+    equivalent: Equivalent | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    implies: None | Implies = field(
+    implies: Implies | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    exists: None | Exists = field(
+    exists: Exists | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    forall: None | Forall = field(
+    forall: Forall | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    leq: None | Leq = field(
+    leq: Leq | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    geq: None | Geq = field(
+    geq: Geq | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lt: None | Lt = field(
+    lt: Lt | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    gt: None | Gt = field(
+    gt: Gt | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    eq: None | Eq = field(
+    eq: Eq | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    tendsto: None | Tendsto = field(
+    tendsto: Tendsto | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    factorof: None | Factorof = field(
+    factorof: Factorof | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    approx: None | Approx = field(
+    approx: Approx | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    neq: None | Neq = field(
+    neq: Neq | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    int_value: None | Int = field(
+    int_value: Int | None = field(
         default=None,
         metadata={
             "name": "int",
             "type": "Element",
         },
     )
-    diff: None | Diff = field(
+    diff: Diff | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    partialdiff: None | Partialdiff = field(
+    partialdiff: Partialdiff | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    laplacian: None | Laplacian = field(
+    laplacian: Laplacian | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    curl: None | Curl = field(
+    curl: Curl | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    grad: None | Grad = field(
+    grad: Grad | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    divergence: None | Divergence = field(
+    divergence: Divergence | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    list_value: None | List = field(
+    list_value: List | None = field(
         default=None,
         metadata={
             "name": "list",
             "type": "Element",
         },
     )
-    set: None | Set = field(
+    set: Set | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    cartesianproduct: None | Cartesianproduct = field(
+    cartesianproduct: Cartesianproduct | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    intersect: None | Intersect = field(
+    intersect: Intersect | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    union: None | UnionType = field(
+    union: UnionType | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    setdiff: None | Setdiff = field(
+    setdiff: Setdiff | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    notprsubset: None | Notprsubset = field(
+    notprsubset: Notprsubset | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    notsubset: None | Notsubset = field(
+    notsubset: Notsubset | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    notin: None | Notin = field(
+    notin: Notin | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    in_value: None | In = field(
+    in_value: In | None = field(
         default=None,
         metadata={
             "name": "in",
             "type": "Element",
         },
     )
-    prsubset: None | Prsubset = field(
+    prsubset: Prsubset | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    subset: None | Subset = field(
+    subset: Subset | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    card: None | Card = field(
+    card: Card | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    sum: None | Sum = field(
+    sum: Sum | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    product: None | Product = field(
+    product: Product | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    limit: None | Limit = field(
+    limit: Limit | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arctanh: None | Arctanh = field(
+    arctanh: Arctanh | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arcsinh: None | Arcsinh = field(
+    arcsinh: Arcsinh | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arcsech: None | Arcsech = field(
+    arcsech: Arcsech | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arcsec: None | Arcsec = field(
+    arcsec: Arcsec | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arccsch: None | Arccsch = field(
+    arccsch: Arccsch | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arccsc: None | Arccsc = field(
+    arccsc: Arccsc | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arccoth: None | Arccoth = field(
+    arccoth: Arccoth | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arccot: None | Arccot = field(
+    arccot: Arccot | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arccosh: None | Arccosh = field(
+    arccosh: Arccosh | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arctan: None | Arctan = field(
+    arctan: Arctan | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arccos: None | Arccos = field(
+    arccos: Arccos | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arcsin: None | Arcsin = field(
+    arcsin: Arcsin | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    coth: None | Coth = field(
+    coth: Coth | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    csch: None | Csch = field(
+    csch: Csch | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    sech: None | Sech = field(
+    sech: Sech | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    tanh: None | Tanh = field(
+    tanh: Tanh | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    cosh: None | Cosh = field(
+    cosh: Cosh | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    sinh: None | Sinh = field(
+    sinh: Sinh | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    cot: None | Cot = field(
+    cot: Cot | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    csc: None | Csc = field(
+    csc: Csc | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    sec: None | Sec = field(
+    sec: Sec | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    tan: None | Tan = field(
+    tan: Tan | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    cos: None | Cos = field(
+    cos: Cos | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    sin: None | Sin = field(
+    sin: Sin | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    mode: None | Mode = field(
+    mode: Mode | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    median: None | Median = field(
+    median: Median | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    variance: None | Variance = field(
+    variance: Variance | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    sdev: None | Sdev = field(
+    sdev: Sdev | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    mean: None | Mean = field(
+    mean: Mean | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    matrixrow: None | Matrixrow = field(
+    matrixrow: Matrixrow | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    matrix: None | Matrix = field(
+    matrix: Matrix | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vector: None | Vector = field(
+    vector: Vector | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    transpose: None | Transpose = field(
+    transpose: Transpose | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    determinant: None | Determinant = field(
+    determinant: Determinant | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    selector: None | Selector = field(
+    selector: Selector | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    outerproduct: None | Outerproduct = field(
+    outerproduct: Outerproduct | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    scalarproduct: None | Scalarproduct = field(
+    scalarproduct: Scalarproduct | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vectorproduct: None | Vectorproduct = field(
+    vectorproduct: Vectorproduct | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    emptyset: None | Emptyset = field(
+    emptyset: Emptyset | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    primes: None | Primes = field(
+    primes: Primes | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    complexes: None | Complexes = field(
+    complexes: Complexes | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    naturalnumbers: None | Naturalnumbers = field(
+    naturalnumbers: Naturalnumbers | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    rationals: None | Rationals = field(
+    rationals: Rationals | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    reals: None | Reals = field(
+    reals: Reals | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    integers: None | Integers = field(
+    integers: Integers | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    infinity: None | Infinity = field(
+    infinity: Infinity | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    eulergamma: None | Eulergamma = field(
+    eulergamma: Eulergamma | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    pi: None | Pi = field(
+    pi: Pi | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    false: None | FalseType = field(
+    false: FalseType | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    true: None | TrueType = field(
+    true: TrueType | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    notanumber: None | Notanumber = field(
+    notanumber: Notanumber | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    imaginaryi: None | Imaginaryi = field(
+    imaginaryi: Imaginaryi | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    exponentiale: None | Exponentiale = field(
+    exponentiale: Exponentiale | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    xref: None | object = field(
+    xref: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1060,19 +1060,19 @@ class LambdaType:
             "tokens": True,
         },
     )
-    style: None | str = field(
+    style: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    href: None | str = field(
+    href: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    other: None | object = field(
+    other: object | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1085,13 +1085,13 @@ class LambdaType:
             "namespace": "##other",
         },
     )
-    encoding: None | str = field(
+    encoding: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    definition_url: None | str = field(
+    definition_url: str | None = field(
         default=None,
         metadata={
             "name": "definitionURL",

@@ -20,7 +20,7 @@ class TypeProfileInfo2:
     class Meta:
         name = "typeProfileInfo"
 
-    additional_identifier: None | str = field(
+    additional_identifier: str | None = field(
         default=None,
         metadata={
             "name": "AdditionalIdentifier",
@@ -29,7 +29,7 @@ class TypeProfileInfo2:
             "max_length": 255,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

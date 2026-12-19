@@ -35,7 +35,7 @@ class BaseGbmeventType(BaseGbmtype):
             "type": "Attribute",
         }
     )
-    business_event_code: None | str = field(
+    business_event_code: str | None = field(
         default=None,
         metadata={
             "name": "businessEventCode",

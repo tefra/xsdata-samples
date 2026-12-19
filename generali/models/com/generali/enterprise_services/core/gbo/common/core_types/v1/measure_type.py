@@ -46,14 +46,14 @@ class MeasureType:
     """
 
     value: Decimal = field()
-    unit_code: None | str = field(
+    unit_code: str | None = field(
         default=None,
         metadata={
             "name": "unitCode",
             "type": "Attribute",
         },
     )
-    unit_code_list_version_id: None | str = field(
+    unit_code_list_version_id: str | None = field(
         default=None,
         metadata={
             "name": "unitCodeListVersionID",

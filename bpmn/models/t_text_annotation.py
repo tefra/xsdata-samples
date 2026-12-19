@@ -13,7 +13,7 @@ class TTextAnnotation(TArtifact):
     class Meta:
         name = "tTextAnnotation"
 
-    text: None | Text = field(
+    text: Text | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -14,14 +14,14 @@ class DurationFacetResultItemType(RangeFacetResultItem):
     class Meta:
         name = "durationFacetResultItemType"
 
-    begin: None | XmlDuration = field(
+    begin: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    end: None | XmlDuration = field(
+    end: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",

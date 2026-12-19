@@ -30,7 +30,7 @@ class ExchangedCoupon2:
             "length": 13,
         }
     )
-    coupon_number: None | str = field(
+    coupon_number: str | None = field(
         default=None,
         metadata={
             "name": "CouponNumber",

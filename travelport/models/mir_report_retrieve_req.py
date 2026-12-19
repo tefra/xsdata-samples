@@ -33,7 +33,7 @@ class MirReportRetrieveReq(BaseReq1):
             "max_length": 8,
         }
     )
-    report_format: None | MirReportRetrieveReqReportFormat = field(
+    report_format: MirReportRetrieveReqReportFormat | None = field(
         default=None,
         metadata={
             "name": "ReportFormat",

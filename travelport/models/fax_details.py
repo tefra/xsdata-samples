@@ -43,7 +43,7 @@ class FaxDetails:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         }
     )
-    term_conditions: None | TermConditions = field(
+    term_conditions: TermConditions | None = field(
         default=None,
         metadata={
             "name": "TermConditions",
@@ -59,35 +59,35 @@ class FaxDetails:
             "max_occurs": 999,
         },
     )
-    include_cover_sheet: None | bool = field(
+    include_cover_sheet: bool | None = field(
         default=None,
         metadata={
             "name": "IncludeCoverSheet",
             "type": "Attribute",
         },
     )
-    to: None | str = field(
+    to: str | None = field(
         default=None,
         metadata={
             "name": "To",
             "type": "Attribute",
         },
     )
-    from_value: None | str = field(
+    from_value: str | None = field(
         default=None,
         metadata={
             "name": "From",
             "type": "Attribute",
         },
     )
-    dept_billing_code: None | str = field(
+    dept_billing_code: str | None = field(
         default=None,
         metadata={
             "name": "DeptBillingCode",
             "type": "Attribute",
         },
     )
-    invoice_number: None | str = field(
+    invoice_number: str | None = field(
         default=None,
         metadata={
             "name": "InvoiceNumber",

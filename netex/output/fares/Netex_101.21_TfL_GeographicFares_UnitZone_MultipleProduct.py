@@ -4319,54 +4319,54 @@ obj = PublicationDelivery(
                                             name=MultilingualString(
                                                 value='Return twice  single'
                                             ),
-                                            factor=Decimal('2')
+                                            factor=Decimal(2)
                                         ),
                                         DiscountingRule(
                                             id='tfl:100%',
                                             version='any',
-                                            discount_as_percentage=Decimal('100')
+                                            discount_as_percentage=Decimal(100)
                                         ),
                                         DiscountingRule(
                                             id='tfl:50%',
                                             version='any',
-                                            discount_as_percentage=Decimal('50')
+                                            discount_as_percentage=Decimal(50)
                                         ),
                                         DiscountingRule(
                                             id='tfl:34%',
                                             version='any',
-                                            discount_as_percentage=Decimal('34')
+                                            discount_as_percentage=Decimal(34)
                                         ),
                                         DiscountingRule(
                                             id='tfl:30%',
                                             version='any',
-                                            discount_as_percentage=Decimal('30')
+                                            discount_as_percentage=Decimal(30)
                                         ),
                                         DiscountingRule(
                                             id='tfl:10%',
                                             version='any',
-                                            discount_as_percentage=Decimal('10')
+                                            discount_as_percentage=Decimal(10)
                                         ),
                                         DiscountingRule(
                                             id='tfl:0%',
                                             version='any',
-                                            discount_as_percentage=Decimal('0')
+                                            discount_as_percentage=Decimal(0)
                                         ),
                                         DiscountingRule(
                                             id='tfl:20p',
                                             version='any',
-                                            discount_as_value=Decimal('20')
+                                            discount_as_value=Decimal(20)
                                         ),
                                         LimitingRule(
                                             id='tfl:5-50',
                                             version='any',
-                                            minimum_price=Decimal('5'),
-                                            maximum_price=Decimal('50')
+                                            minimum_price=Decimal(5),
+                                            maximum_price=Decimal(50)
                                         ),
                                         LimitingRule(
                                             id='tfl:20-40',
                                             version='any',
-                                            minimum_price=Decimal('20'),
-                                            maximum_price=Decimal('40')
+                                            minimum_price=Decimal(20),
+                                            maximum_price=Decimal(40)
                                         ),
                                         LimitingRule(
                                             id='tfl:max-4.40',
@@ -4426,7 +4426,7 @@ obj = PublicationDelivery(
                                         LimitingRule(
                                             id='tfl:5+',
                                             version='any',
-                                            discount_as_percentage=Decimal('50'),
+                                            discount_as_percentage=Decimal(50),
                                             minimum_price_as_multiple=5
                                         ),
                                     ]
@@ -4440,7 +4440,7 @@ obj = PublicationDelivery(
                                                 value='Oyster Top ups must be in in £5 Multiples'
                                             ),
                                             rounding_method=RoundingMethodEnumeration.UP,
-                                            rounding_modulus=Decimal('5')
+                                            rounding_modulus=Decimal(5)
                                         ),
                                         Rounding(
                                             id='tfl:Top_Up_in_20_Pound_steps',
@@ -4449,7 +4449,7 @@ obj = PublicationDelivery(
                                                 value='Oyster AUTO Top ups must be in in £20 Multiples'
                                             ),
                                             rounding_method=RoundingMethodEnumeration.UP,
-                                            rounding_modulus=Decimal('20')
+                                            rounding_modulus=Decimal(20)
                                         ),
                                     ]
                                 ),
@@ -4510,8 +4510,8 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Maximum Travel Times -  2-3 Travel between'
                                         ),
-                                        start_geographical_value=Decimal('2'),
-                                        end_geographical_value=Decimal('3'),
+                                        start_geographical_value=Decimal(2),
+                                        end_geographical_value=Decimal(3),
                                         number_of_units=2,
                                         interval_type=IntervalTypeEnumeration.TARIFF_ZONE,
                                         geographical_unit_ref=GeographicalUnitRef(
@@ -4526,8 +4526,8 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Maximum Travel Times - Zone 1-2 Travel between'
                                         ),
-                                        start_geographical_value=Decimal('1'),
-                                        end_geographical_value=Decimal('2'),
+                                        start_geographical_value=Decimal(1),
+                                        end_geographical_value=Decimal(2),
                                         number_of_units=2,
                                         interval_type=IntervalTypeEnumeration.TARIFF_ZONE,
                                         geographical_unit_ref=GeographicalUnitRef(
@@ -4542,8 +4542,8 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Maximum Travel Times - Zone 1-3 Travel between'
                                         ),
-                                        start_geographical_value=Decimal('1'),
-                                        end_geographical_value=Decimal('3'),
+                                        start_geographical_value=Decimal(1),
+                                        end_geographical_value=Decimal(3),
                                         number_of_units=3,
                                         interval_type=IntervalTypeEnumeration.TARIFF_ZONE,
                                         geographical_unit_ref=GeographicalUnitRef(
@@ -4558,8 +4558,8 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Maximum Travel Times - Zone 1-4 Travel between'
                                         ),
-                                        start_geographical_value=Decimal('1'),
-                                        end_geographical_value=Decimal('4'),
+                                        start_geographical_value=Decimal(1),
+                                        end_geographical_value=Decimal(4),
                                         number_of_units=4,
                                         interval_type=IntervalTypeEnumeration.TARIFF_ZONE,
                                         geographical_unit_ref=GeographicalUnitRef(
@@ -6985,7 +6985,7 @@ obj = PublicationDelivery(
                                                             FareProductPrice(
                                                                 id='tfl:child_11to15@TravelCard_on_Oyster',
                                                                 version='any',
-                                                                amount=Decimal('2'),
+                                                                amount=Decimal(2),
                                                                 preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref=PreassignedFareProductRef(
                                                                     value='',
                                                                     version='any',
@@ -24479,7 +24479,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Price for Zone 1 only'
                                                                 ),
-                                                                amount=Decimal('1216'),
+                                                                amount=Decimal(1216),
                                                                 fare_structure_element_ref=FareStructureElementRef(
                                                                     value='',
                                                                     version='any',
@@ -24492,7 +24492,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Price for Zones 1-2'
                                                                 ),
-                                                                amount=Decimal('1216'),
+                                                                amount=Decimal(1216),
                                                                 fare_structure_element_ref=FareStructureElementRef(
                                                                     value='',
                                                                     version='any',
@@ -24505,7 +24505,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Zone 2*'
                                                                 ),
-                                                                amount=Decimal('1216'),
+                                                                amount=Decimal(1216),
                                                                 fare_structure_element_ref=FareStructureElementRef(
                                                                     value='',
                                                                     version='any',
@@ -24518,7 +24518,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Price for Zones 1-3'
                                                                 ),
-                                                                amount=Decimal('1424'),
+                                                                amount=Decimal(1424),
                                                                 fare_structure_element_ref=FareStructureElementRef(
                                                                     value='',
                                                                     version='any',
@@ -30696,7 +30696,7 @@ obj = PublicationDelivery(
                                                                 name=MultilingualString(
                                                                     value='Cost of Card - Three years.'
                                                                 ),
-                                                                amount=Decimal('5400'),
+                                                                amount=Decimal(5400),
                                                                 time_interval_ref=TimeIntervalRef(
                                                                     value='',
                                                                     version='any',
@@ -36181,7 +36181,7 @@ obj = PublicationDelivery(
                                                     id='ea:Multi_journey_Boarding_Pass',
                                                     version='any',
                                                     amount=Decimal('16.00'),
-                                                    units=Decimal('10')
+                                                    units=Decimal(10)
                                                 ),
                                             ]
                                         ),
@@ -36336,7 +36336,7 @@ obj = PublicationDelivery(
                                         first_name='Boris',
                                         title='Mr',
                                         gender=GenderEnumeration.MALE,
-                                        height=Decimal('180'),
+                                        height=Decimal(180),
                                         customer_eligibilities=CustomerEligibilitiesRelStructure(
                                             customer_eligibility=[
                                                 UserProfileEligibility(
@@ -36372,7 +36372,7 @@ obj = PublicationDelivery(
                                         first_name='Ken',
                                         title='Mr',
                                         gender=GenderEnumeration.MALE,
-                                        height=Decimal('150'),
+                                        height=Decimal(150),
                                         customer_eligibilities=CustomerEligibilitiesRelStructure(
                                             customer_eligibility=[
                                                 UserProfileEligibility(
@@ -36568,7 +36568,7 @@ obj = PublicationDelivery(
                                                         ref='tfl:purchase'
                                                     ),
                                                     amount=Decimal('4.50'),
-                                                    units=Decimal('4'),
+                                                    units=Decimal(4),
                                                     specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                         specific_parameter_assignment=[
                                                             SpecificParameterAssignment(
@@ -36653,7 +36653,7 @@ obj = PublicationDelivery(
                                                         ref='xpl:Anon002@trans001@purchase_ticket@Group_day_ticket'
                                                     ),
                                                     amount=Decimal('1.70'),
-                                                    units=Decimal('10'),
+                                                    units=Decimal(10),
                                                     specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                         specific_parameter_assignment=[
                                                             SpecificParameterAssignment(
@@ -37032,7 +37032,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='xpl:Oyster-12345@trans002@Oyster_Top_Up'
                                                     ),
-                                                    amount=Decimal('10'),
+                                                    amount=Decimal(10),
                                                     specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                         specific_parameter_assignment=[
                                                             SpecificParameterAssignment(
@@ -37499,7 +37499,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='xpl:Oyster-12345@trans007@Oyster_Auto_Top_Up@signup'
                                                     ),
-                                                    amount=Decimal('0'),
+                                                    amount=Decimal(0),
                                                     specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                         specific_parameter_assignment=[
                                                             SpecificParameterAssignment(
@@ -37556,7 +37556,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='xpl:Oyster-12345@trans007@Oyster_Auto_Top_Up@signup'
                                                     ),
-                                                    amount=Decimal('10'),
+                                                    amount=Decimal(10),
                                                     specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                         specific_parameter_assignment=[
                                                             SpecificParameterAssignment(
@@ -37632,7 +37632,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='xpl:Oyster-12345@trans008@Oyster_Auto_Top_Up@activate'
                                                     ),
-                                                    amount=Decimal('0'),
+                                                    amount=Decimal(0),
                                                     specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                         specific_parameter_assignment=[
                                                             SpecificParameterAssignment(
@@ -37689,7 +37689,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='xpl:Oyster-12345@trans008@Oyster_Auto_Top_Up@activate'
                                                     ),
-                                                    amount=Decimal('10'),
+                                                    amount=Decimal(10),
                                                     specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                         specific_parameter_assignment=[
                                                             SpecificParameterAssignment(
@@ -37834,7 +37834,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='xpl:Oyster-122222@trans001@purchase_new_card'
                                                     ),
-                                                    amount=Decimal('20'),
+                                                    amount=Decimal(20),
                                                     specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
                                                         specific_parameter_assignment=[
                                                             SpecificParameterAssignment(

@@ -50,7 +50,7 @@ class EthernetPriorityRegeneration:
         }
     )
     short_name_fragments: (
-        None | EthernetPriorityRegeneration.ShortNameFragments
+        EthernetPriorityRegeneration.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -59,7 +59,7 @@ class EthernetPriorityRegeneration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ingress_priority: None | PositiveInteger = field(
+    ingress_priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "INGRESS-PRIORITY",
@@ -67,7 +67,7 @@ class EthernetPriorityRegeneration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    regenerated_priority: None | PositiveInteger = field(
+    regenerated_priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "REGENERATED-PRIORITY",
@@ -75,14 +75,14 @@ class EthernetPriorityRegeneration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

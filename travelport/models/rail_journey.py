@@ -149,7 +149,7 @@ class RailJourney:
             "type": "Attribute",
         }
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -158,7 +158,7 @@ class RailJourney:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -173,28 +173,28 @@ class RailJourney:
             "type": "Attribute",
         }
     )
-    arrival_time: None | str = field(
+    arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
             "type": "Attribute",
         },
     )
-    origin_station_name: None | str = field(
+    origin_station_name: str | None = field(
         default=None,
         metadata={
             "name": "OriginStationName",
             "type": "Attribute",
         },
     )
-    destination_station_name: None | str = field(
+    destination_station_name: str | None = field(
         default=None,
         metadata={
             "name": "DestinationStationName",
             "type": "Attribute",
         },
     )
-    rail_loc_origin: None | str = field(
+    rail_loc_origin: str | None = field(
         default=None,
         metadata={
             "name": "RailLocOrigin",
@@ -204,7 +204,7 @@ class RailJourney:
             "white_space": "collapse",
         },
     )
-    rail_loc_destination: None | str = field(
+    rail_loc_destination: str | None = field(
         default=None,
         metadata={
             "name": "RailLocDestination",
@@ -214,7 +214,7 @@ class RailJourney:
             "white_space": "collapse",
         },
     )
-    route_description: None | str = field(
+    route_description: str | None = field(
         default=None,
         metadata={
             "name": "RouteDescription",
@@ -222,91 +222,91 @@ class RailJourney:
             "max_length": 255,
         },
     )
-    journey_direction: None | TypeJourneyDirection = field(
+    journey_direction: TypeJourneyDirection | None = field(
         default=None,
         metadata={
             "name": "JourneyDirection",
             "type": "Attribute",
         },
     )
-    journey_duration: None | int = field(
+    journey_duration: int | None = field(
         default=None,
         metadata={
             "name": "JourneyDuration",
             "type": "Attribute",
         },
     )
-    total_price: None | str = field(
+    total_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalPrice",
             "type": "Attribute",
         },
     )
-    base_price: None | str = field(
+    base_price: str | None = field(
         default=None,
         metadata={
             "name": "BasePrice",
             "type": "Attribute",
         },
     )
-    approximate_total_price: None | str = field(
+    approximate_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotalPrice",
             "type": "Attribute",
         },
     )
-    approximate_base_price: None | str = field(
+    approximate_base_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBasePrice",
             "type": "Attribute",
         },
     )
-    equivalent_base_price: None | str = field(
+    equivalent_base_price: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentBasePrice",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    fees: None | str = field(
+    fees: str | None = field(
         default=None,
         metadata={
             "name": "Fees",
             "type": "Attribute",
         },
     )
-    services: None | str = field(
+    services: str | None = field(
         default=None,
         metadata={
             "name": "Services",
             "type": "Attribute",
         },
     )
-    approximate_taxes: None | str = field(
+    approximate_taxes: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTaxes",
             "type": "Attribute",
         },
     )
-    approximate_fees: None | str = field(
+    approximate_fees: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateFees",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -315,7 +315,7 @@ class RailJourney:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -324,35 +324,35 @@ class RailJourney:
             "max_length": 5,
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    passive_provider_reservation_info_ref: None | str = field(
+    passive_provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "PassiveProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    travel_order: None | int = field(
+    travel_order: int | None = field(
         default=None,
         metadata={
             "name": "TravelOrder",
             "type": "Attribute",
         },
     )
-    route_reference: None | str = field(
+    route_reference: str | None = field(
         default=None,
         metadata={
             "name": "RouteReference",
@@ -361,21 +361,21 @@ class RailJourney:
             "max_length": 255,
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    operation: None | str = field(
+    operation: str | None = field(
         default=None,
         metadata={
             "name": "Operation",

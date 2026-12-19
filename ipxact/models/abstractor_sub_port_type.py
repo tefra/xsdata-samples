@@ -51,7 +51,7 @@ class AbstractorSubPortType:
             "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -59,7 +59,7 @@ class AbstractorSubPortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
@@ -67,42 +67,42 @@ class AbstractorSubPortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    wire: None | AbstractorPortWireType = field(
+    wire: AbstractorPortWireType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    structured: None | AbstractorPortStructuredType = field(
+    structured: AbstractorPortStructuredType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    arrays: None | Arrays = field(
+    arrays: Arrays | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    access: None | PortAccessType1 = field(
+    access: PortAccessType1 | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -110,14 +110,14 @@ class AbstractorSubPortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    is_io: None | bool = field(
+    is_io: bool | None = field(
         default=None,
         metadata={
             "name": "isIO",
@@ -143,28 +143,28 @@ class AbstractorPortStructuredType:
     class Meta:
         name = "abstractorPortStructuredType"
 
-    struct: None | AbstractorPortStructuredType.Struct = field(
+    struct: AbstractorPortStructuredType.Struct | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    union: None | AbstractorPortStructuredType.UnionType = field(
+    union: AbstractorPortStructuredType.UnionType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    interface: None | AbstractorPortStructuredType.Interface = field(
+    interface: AbstractorPortStructuredType.Interface | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vectors: None | ExtendedVectorsType = field(
+    vectors: ExtendedVectorsType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -215,7 +215,7 @@ class AbstractorPortStructuredType:
             model.
         """
 
-        direction: None | ComponentPortDirectionType = field(
+        direction: ComponentPortDirectionType | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -233,7 +233,7 @@ class AbstractorPortStructuredType:
             model.
         """
 
-        direction: None | ComponentPortDirectionType = field(
+        direction: ComponentPortDirectionType | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -242,7 +242,7 @@ class AbstractorPortStructuredType:
 
     @dataclass(kw_only=True)
     class Interface:
-        phantom: None | bool = field(
+        phantom: bool | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

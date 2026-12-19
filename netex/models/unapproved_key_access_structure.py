@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnapprovedKeyAccessStructure(ErrorCodeStructure):
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

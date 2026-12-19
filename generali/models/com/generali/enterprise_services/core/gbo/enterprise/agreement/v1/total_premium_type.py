@@ -32,7 +32,7 @@ class TotalPremiumType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    ppwbasis: None | WarrantyEnum = field(
+    ppwbasis: WarrantyEnum | None = field(
         default=None,
         metadata={
             "name": "PPWBasis",
@@ -40,7 +40,7 @@ class TotalPremiumType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    instalment_plans: None | InstalmentPlansType = field(
+    instalment_plans: InstalmentPlansType | None = field(
         default=None,
         metadata={
             "name": "InstalmentPlans",
@@ -55,7 +55,7 @@ class TotalPremiumType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    premiums: None | TotalPremiumTypePremiums = field(
+    premiums: TotalPremiumTypePremiums | None = field(
         default=None,
         metadata={
             "name": "Premiums",

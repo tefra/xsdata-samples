@@ -154,7 +154,7 @@ class ParameterSwComponentType:
         }
     )
     short_name_fragments: (
-        None | ParameterSwComponentType.ShortNameFragments
+        ParameterSwComponentType.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -163,7 +163,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -171,7 +171,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -179,7 +179,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -187,7 +187,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -195,7 +195,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -203,7 +203,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ParameterSwComponentType.Annotations = field(
+    annotations: ParameterSwComponentType.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -211,7 +211,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -219,7 +219,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | ParameterSwComponentType.BlueprintPolicys = (
+    blueprint_policys: ParameterSwComponentType.BlueprintPolicys | None = (
         field(
             default=None,
             metadata={
@@ -229,7 +229,7 @@ class ParameterSwComponentType:
             },
         )
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -238,7 +238,7 @@ class ParameterSwComponentType:
         },
     )
     sw_component_documentations: (
-        None | ParameterSwComponentType.SwComponentDocumentations
+        ParameterSwComponentType.SwComponentDocumentations | None
     ) = field(
         default=None,
         metadata={
@@ -247,7 +247,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    consistency_needss: None | ParameterSwComponentType.ConsistencyNeedss = (
+    consistency_needss: ParameterSwComponentType.ConsistencyNeedss | None = (
         field(
             default=None,
             metadata={
@@ -257,7 +257,7 @@ class ParameterSwComponentType:
             },
         )
     )
-    ports: None | ParameterSwComponentType.Ports = field(
+    ports: ParameterSwComponentType.Ports | None = field(
         default=None,
         metadata={
             "name": "PORTS",
@@ -265,7 +265,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_groups: None | ParameterSwComponentType.PortGroups = field(
+    port_groups: ParameterSwComponentType.PortGroups | None = field(
         default=None,
         metadata={
             "name": "PORT-GROUPS",
@@ -273,7 +273,7 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unit_group_refs: None | ParameterSwComponentType.UnitGroupRefs = field(
+    unit_group_refs: ParameterSwComponentType.UnitGroupRefs | None = field(
         default=None,
         metadata={
             "name": "UNIT-GROUP-REFS",
@@ -282,7 +282,7 @@ class ParameterSwComponentType:
         },
     )
     constant_mapping_refs: (
-        None | ParameterSwComponentType.ConstantMappingRefs
+        ParameterSwComponentType.ConstantMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -292,7 +292,7 @@ class ParameterSwComponentType:
         },
     )
     data_type_mapping_refs: (
-        None | ParameterSwComponentType.DataTypeMappingRefs
+        ParameterSwComponentType.DataTypeMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -302,7 +302,7 @@ class ParameterSwComponentType:
         },
     )
     instantiation_data_def_propss: (
-        None | ParameterSwComponentType.InstantiationDataDefPropss
+        ParameterSwComponentType.InstantiationDataDefPropss | None
     ) = field(
         default=None,
         metadata={
@@ -311,14 +311,14 @@ class ParameterSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -326,7 +326,7 @@ class ParameterSwComponentType:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

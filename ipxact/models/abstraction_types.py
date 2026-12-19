@@ -64,14 +64,14 @@ class AbstractionTypes:
                 "type": "Element",
             }
         )
-        port_maps: None | AbstractionTypes.AbstractionType.PortMaps = field(
+        port_maps: AbstractionTypes.AbstractionType.PortMaps | None = field(
             default=None,
             metadata={
                 "name": "portMaps",
                 "type": "Element",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -123,8 +123,8 @@ class AbstractionTypes:
                     }
                 )
                 physical_port: (
-                    None
-                    | AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort
+                    AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -132,14 +132,14 @@ class AbstractionTypes:
                         "type": "Element",
                     },
                 )
-                logical_tie_off: None | UnsignedBitVectorExpression = field(
+                logical_tie_off: UnsignedBitVectorExpression | None = field(
                     default=None,
                     metadata={
                         "name": "logicalTieOff",
                         "type": "Element",
                     },
                 )
-                is_informative: None | bool = field(
+                is_informative: bool | None = field(
                     default=None,
                     metadata={
                         "name": "isInformative",
@@ -147,14 +147,14 @@ class AbstractionTypes:
                         "empty_value": "false",
                     },
                 )
-                vendor_extensions: None | VendorExtensions = field(
+                vendor_extensions: VendorExtensions | None = field(
                     default=None,
                     metadata={
                         "name": "vendorExtensions",
                         "type": "Element",
                     },
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",
@@ -182,13 +182,13 @@ class AbstractionTypes:
                             "type": "Element",
                         }
                     )
-                    range: None | Range = field(
+                    range: Range | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    id: None | str = field(
+                    id: str | None = field(
                         default=None,
                         metadata={
                             "type": "Attribute",
@@ -213,7 +213,7 @@ class AbstractionTypes:
                             "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
                         }
                     )
-                    part_select: None | PartSelect = field(
+                    part_select: PartSelect | None = field(
                         default=None,
                         metadata={
                             "name": "partSelect",
@@ -229,7 +229,7 @@ class AbstractionTypes:
                             "type": "Element",
                         },
                     )
-                    id: None | str = field(
+                    id: str | None = field(
                         default=None,
                         metadata={
                             "type": "Attribute",
@@ -253,14 +253,14 @@ class AbstractionTypes:
                                 "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
                             }
                         )
-                        part_select: None | PartSelect = field(
+                        part_select: PartSelect | None = field(
                             default=None,
                             metadata={
                                 "name": "partSelect",
                                 "type": "Element",
                             },
                         )
-                        id: None | str = field(
+                        id: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Attribute",

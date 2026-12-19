@@ -584,7 +584,7 @@ class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "SchematicMapMember_VersionedChildStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -593,8 +593,7 @@ class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
         },
     )
     choice: (
-        None
-        | TripLegRef
+        TripLegRef
         | IndividualPassengerInfoRef
         | VehiclePoolingDriverInfoRef
         | IndividualTravellerRef
@@ -1114,6 +1113,7 @@ class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
         | DataSourceRef
         | VersionRef
         | VersionOfObjectRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -3722,7 +3722,7 @@ class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    hide: None | bool = field(
+    hide: bool | None = field(
         default=None,
         metadata={
             "name": "Hide",
@@ -3730,7 +3730,7 @@ class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    display_as_icon: None | bool = field(
+    display_as_icon: bool | None = field(
         default=None,
         metadata={
             "name": "DisplayAsIcon",
@@ -3738,7 +3738,7 @@ class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    info_link: None | InfoLink = field(
+    info_link: InfoLink | None = field(
         default=None,
         metadata={
             "name": "InfoLink",
@@ -3746,14 +3746,14 @@ class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    x: None | float = field(
+    x: float | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    y: None | float = field(
+    y: float | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3761,13 +3761,13 @@ class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
         },
     )
     projection: (
-        None
-        | TopographicProjection
+        TopographicProjection
         | ZoneProjection
         | ComplexFeatureProjection
         | LinkSequenceProjection
         | LinkProjection
         | PointProjection
+        | None
     ) = field(
         default=None,
         metadata={

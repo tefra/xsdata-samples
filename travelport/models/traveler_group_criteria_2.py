@@ -24,7 +24,7 @@ class TravelerGroupCriteria2(TypeAccountTypeProfileSearchCriteria2):
         name = "TravelerGroupCriteria"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",

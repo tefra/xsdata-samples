@@ -41,7 +41,7 @@ class InvoiceData5:
             "max_occurs": 9,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -54,7 +54,7 @@ class InvoiceData5:
             "type": "Attribute",
         }
     )
-    issue_date: None | XmlDateTime = field(
+    issue_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "IssueDate",

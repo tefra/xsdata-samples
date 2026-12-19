@@ -25,7 +25,7 @@ class LocationType:
             "namespace": "urn:vpro:media:2009",
         }
     )
-    av_attributes: None | AvAttributesType = field(
+    av_attributes: AvAttributesType | None = field(
         default=None,
         metadata={
             "name": "avAttributes",
@@ -33,35 +33,35 @@ class LocationType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    subtitles: None | str = field(
+    subtitles: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    offset: None | XmlDuration = field(
+    offset: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    duration: None | XmlDuration = field(
+    duration: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    type_value: None | LocationTypeEnum = field(
+    type_value: LocationTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    platform: None | PlatformTypeEnum = field(
+    platform: PlatformTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -72,48 +72,48 @@ class LocationType:
             "type": "Attribute",
         }
     )
-    urn: None | str = field(
+    urn: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publish_start: None | XmlDateTime = field(
+    publish_start: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStart",
             "type": "Attribute",
         },
     )
-    publish_stop: None | XmlDateTime = field(
+    publish_stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStop",
             "type": "Attribute",
         },
     )
-    publish_date: None | XmlDateTime = field(
+    publish_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishDate",
             "type": "Attribute",
         },
     )
-    creation_date: None | XmlDateTime = field(
+    creation_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "creationDate",
             "type": "Attribute",
         },
     )
-    last_modified: None | XmlDateTime = field(
+    last_modified: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "lastModified",
             "type": "Attribute",
         },
     )
-    workflow: None | WorkflowEnumType = field(
+    workflow: WorkflowEnumType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

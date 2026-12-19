@@ -17,7 +17,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "TrainInCompoundTrain_VersionedChildStructure"
 
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -25,7 +25,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    compound_train_ref: None | CompoundTrainRef = field(
+    compound_train_ref: CompoundTrainRef | None = field(
         default=None,
         metadata={
             "name": "CompoundTrainRef",
@@ -33,7 +33,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_ref_or_train: None | TrainRef | Train = field(
+    train_ref_or_train: TrainRef | Train | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -51,7 +51,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -59,7 +59,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operational_orientation: None | VehicleOrientationEnumeration = field(
+    operational_orientation: VehicleOrientationEnumeration | None = field(
         default=None,
         metadata={
             "name": "OperationalOrientation",
@@ -68,7 +68,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
             "empty_value": "forwards",
         },
     )
-    reversed_orientation: None | bool = field(
+    reversed_orientation: bool | None = field(
         default=None,
         metadata={
             "name": "ReversedOrientation",
@@ -77,7 +77,7 @@ class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
             "empty_value": "false",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

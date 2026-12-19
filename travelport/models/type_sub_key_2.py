@@ -39,7 +39,7 @@ class TypeSubKey2:
             "max_length": 10,
         }
     )
-    description: None | object = field(
+    description: object | None = field(
         default=None,
         metadata={
             "name": "Description",

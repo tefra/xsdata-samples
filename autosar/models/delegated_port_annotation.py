@@ -39,7 +39,7 @@ class DelegatedPortAnnotation:
     class Meta:
         name = "DELEGATED-PORT-ANNOTATION"
 
-    label: None | MultilanguageLongName = field(
+    label: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LABEL",
@@ -47,7 +47,7 @@ class DelegatedPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_origin: None | String = field(
+    annotation_origin: String | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-ORIGIN",
@@ -55,7 +55,7 @@ class DelegatedPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_text: None | DocumentationBlock = field(
+    annotation_text: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-TEXT",
@@ -63,7 +63,7 @@ class DelegatedPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    signal_fan: None | SignalFanEnum = field(
+    signal_fan: SignalFanEnum | None = field(
         default=None,
         metadata={
             "name": "SIGNAL-FAN",
@@ -71,14 +71,14 @@ class DelegatedPortAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

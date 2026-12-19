@@ -37,14 +37,14 @@ class TypeStringRestriction2:
             "white_space": "collapse",
         },
     )
-    min_length: None | int = field(
+    min_length: int | None = field(
         default=None,
         metadata={
             "name": "MinLength",
             "type": "Attribute",
         },
     )
-    max_length: None | int = field(
+    max_length: int | None = field(
         default=None,
         metadata={
             "name": "MaxLength",

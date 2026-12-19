@@ -22,7 +22,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PerilStructureType(BaseIdentifiedComponentType):
-    limits: None | LimitsType = field(
+    limits: LimitsType | None = field(
         default=None,
         metadata={
             "name": "Limits",
@@ -30,7 +30,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductibles: None | DeductiblesType = field(
+    deductibles: DeductiblesType | None = field(
         default=None,
         metadata={
             "name": "Deductibles",
@@ -45,7 +45,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    worldwide_flag: None | str = field(
+    worldwide_flag: str | None = field(
         default=None,
         metadata={
             "name": "WorldwideFlag",
@@ -53,7 +53,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    state_region_code: None | str = field(
+    state_region_code: str | None = field(
         default=None,
         metadata={
             "name": "StateRegionCode",
@@ -61,7 +61,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    state_region_name: None | str = field(
+    state_region_name: str | None = field(
         default=None,
         metadata={
             "name": "StateRegionName",
@@ -69,7 +69,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    country_of_peril_code: None | str = field(
+    country_of_peril_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryOfPerilCode",
@@ -78,7 +78,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "pattern": r"[A-Z][A-Z]",
         },
     )
-    country_of_peril_name: None | str = field(
+    country_of_peril_name: str | None = field(
         default=None,
         metadata={
             "name": "CountryOfPerilName",
@@ -86,7 +86,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    zip_code_of_peril: None | str = field(
+    zip_code_of_peril: str | None = field(
         default=None,
         metadata={
             "name": "ZipCodeOfPeril",
@@ -94,7 +94,7 @@ class PerilStructureType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    included: None | bool = field(
+    included: bool | None = field(
         default=None,
         metadata={
             "name": "Included",

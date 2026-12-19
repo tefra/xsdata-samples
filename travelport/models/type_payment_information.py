@@ -28,7 +28,7 @@ class TypePaymentInformation:
     class Meta:
         name = "typePaymentInformation"
 
-    voucher: None | TypeVoucherInformation1 = field(
+    voucher: TypeVoucherInformation1 | None = field(
         default=None,
         metadata={
             "name": "Voucher",
@@ -36,21 +36,21 @@ class TypePaymentInformation:
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    billing_number: None | str = field(
+    billing_number: str | None = field(
         default=None,
         metadata={
             "name": "BillingNumber",
             "type": "Attribute",
         },
     )
-    billing_reference_number: None | str = field(
+    billing_reference_number: str | None = field(
         default=None,
         metadata={
             "name": "BillingReferenceNumber",
             "type": "Attribute",
         },
     )
-    pre_payment: None | str = field(
+    pre_payment: str | None = field(
         default=None,
         metadata={
             "name": "PrePayment",

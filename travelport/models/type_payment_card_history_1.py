@@ -38,7 +38,7 @@ class TypePaymentCardHistory1:
     class Meta:
         name = "typePaymentCardHistory"
 
-    phone_number_history: None | PhoneNumberHistory1 = field(
+    phone_number_history: PhoneNumberHistory1 | None = field(
         default=None,
         metadata={
             "name": "PhoneNumberHistory",
@@ -46,7 +46,7 @@ class TypePaymentCardHistory1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    billing_address: None | TypeStructuredAddress2 = field(
+    billing_address: TypeStructuredAddress2 | None = field(
         default=None,
         metadata={
             "name": "BillingAddress",
@@ -54,7 +54,7 @@ class TypePaymentCardHistory1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -63,7 +63,7 @@ class TypePaymentCardHistory1:
             "max_length": 2,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -72,14 +72,14 @@ class TypePaymentCardHistory1:
             "max_length": 128,
         },
     )
-    exp_date: None | XmlPeriod = field(
+    exp_date: XmlPeriod | None = field(
         default=None,
         metadata={
             "name": "ExpDate",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -87,7 +87,7 @@ class TypePaymentCardHistory1:
             "max_length": 128,
         },
     )
-    cvv: None | str = field(
+    cvv: str | None = field(
         default=None,
         metadata={
             "name": "CVV",
@@ -95,7 +95,7 @@ class TypePaymentCardHistory1:
             "max_length": 4,
         },
     )
-    approval_code: None | str = field(
+    approval_code: str | None = field(
         default=None,
         metadata={
             "name": "ApprovalCode",

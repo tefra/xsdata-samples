@@ -23,7 +23,7 @@ class AirTicketingPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_ticketing_rsp: None | AirTicketingRsp = field(
+        air_ticketing_rsp: AirTicketingRsp | None = field(
             default=None,
             metadata={
                 "name": "AirTicketingRsp",
@@ -31,7 +31,7 @@ class AirTicketingPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirTicketingPortTypeServiceOutput.Body.Fault = field(
+        fault: AirTicketingPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class AirTicketingPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class AirTicketingPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirTicketingPortTypeServiceOutput.Body.Fault.Detail
+                AirTicketingPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class AirTicketingPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

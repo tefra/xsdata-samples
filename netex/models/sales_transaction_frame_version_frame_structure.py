@@ -45,7 +45,7 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "SalesTransactionFrame_VersionFrameStructure"
 
-    retail_consortiums: None | RetailConsortiumsInFrameRelStructure = field(
+    retail_consortiums: RetailConsortiumsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "retailConsortiums",
@@ -53,7 +53,7 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    retail_devices: None | RetailDevicesInFrameRelStructure = field(
+    retail_devices: RetailDevicesInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "retailDevices",
@@ -61,14 +61,14 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customers: None | CustomersInFrameRelStructure = field(
+    customers: CustomersInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_accounts: None | CustomerAccountsInFrameRelStructure = field(
+    customer_accounts: CustomerAccountsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "customerAccounts",
@@ -76,7 +76,7 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_contracts: None | FareContractsInFrameRelStructure = field(
+    fare_contracts: FareContractsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareContracts",
@@ -84,7 +84,7 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    medium_access_devices: None | MediumAccessDevicesInFrameRelStructure = (
+    medium_access_devices: MediumAccessDevicesInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -94,21 +94,21 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    blacklists: None | BlacklistsInFrameRelStructure = field(
+    blacklists: BlacklistsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    whitelists: None | WhitelistsInFrameRelStructure = field(
+    whitelists: WhitelistsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    travel_specifications: None | TravelSpecificationsInFrameRelStructure = (
+    travel_specifications: TravelSpecificationsInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -118,7 +118,7 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    sales_transactions: None | SalesTransactionsInFrameRelStructure = field(
+    sales_transactions: SalesTransactionsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "salesTransactions",
@@ -127,7 +127,7 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     types_of_travel_documents: (
-        None | TypesOfTravelDocumentInFrameRelStructure
+        TypesOfTravelDocumentInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -136,7 +136,7 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    travel_documents: None | TravelDocumentsInFrameRelStructure = field(
+    travel_documents: TravelDocumentsInFrameRelStructure | None = field(
         default=None,
         metadata={
             "name": "travelDocuments",
@@ -145,7 +145,7 @@ class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     customer_purchase_packages: (
-        None | CustomerPurchasePackagesInFrameRelStructure
+        CustomerPurchasePackagesInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={

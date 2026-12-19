@@ -30,7 +30,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "CustomerAccount_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -38,7 +38,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -46,7 +46,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_date: None | XmlDateTime = field(
+    start_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -54,7 +54,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDateTime = field(
+    end_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -62,7 +62,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_ref: None | CustomerRef = field(
+    customer_ref: CustomerRef | None = field(
         default=None,
         metadata={
             "name": "CustomerRef",
@@ -70,7 +70,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_customer_account_ref: None | TypeOfCustomerAccountRef = field(
+    type_of_customer_account_ref: TypeOfCustomerAccountRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfCustomerAccountRef",
@@ -78,7 +78,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_account_status_ref: None | CustomerAccountStatusRef = field(
+    customer_account_status_ref: CustomerAccountStatusRef | None = field(
         default=None,
         metadata={
             "name": "CustomerAccountStatusRef",
@@ -86,7 +86,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_account_status_type: None | AccountStatusTypeEnumeration = field(
+    customer_account_status_type: AccountStatusTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "CustomerAccountStatusType",
@@ -94,7 +94,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_contracts: None | FareContractsRelStructure = field(
+    fare_contracts: FareContractsRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareContracts",
@@ -103,7 +103,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
         },
     )
     customer_purchase_packages: (
-        None | CustomerPurchasePackageRefsRelStructure
+        CustomerPurchasePackageRefsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -112,7 +112,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_payment_means_ref: None | CustomerPaymentMeansRef = field(
+    customer_payment_means_ref: CustomerPaymentMeansRef | None = field(
         default=None,
         metadata={
             "name": "CustomerPaymentMeansRef",
@@ -120,7 +120,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    payment_means: None | CustomerPaymentMeansRelStructure = field(
+    payment_means: CustomerPaymentMeansRelStructure | None = field(
         default=None,
         metadata={
             "name": "paymentMeans",
@@ -128,7 +128,7 @@ class CustomerAccountVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    medium_access_devices: None | MediumAccessDeviceRefsRelStructure = field(
+    medium_access_devices: MediumAccessDeviceRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "mediumAccessDevices",

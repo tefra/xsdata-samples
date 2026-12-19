@@ -17,7 +17,7 @@ class DriverTripTimeVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "DriverTripTime_VersionStructure"
 
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -25,7 +25,7 @@ class DriverTripTimeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    driver_trip_ref: None | DriverTripRef = field(
+    driver_trip_ref: DriverTripRef | None = field(
         default=None,
         metadata={
             "name": "DriverTripRef",
@@ -33,7 +33,7 @@ class DriverTripTimeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    duration: None | XmlDuration = field(
+    duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "Duration",
@@ -41,7 +41,7 @@ class DriverTripTimeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: None | AllModesEnumeration = field(
+    transport_mode: AllModesEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",

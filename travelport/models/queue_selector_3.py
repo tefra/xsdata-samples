@@ -27,21 +27,21 @@ class QueueSelector3:
         name = "QueueSelector"
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
-    queue: None | str = field(
+    queue: str | None = field(
         default=None,
         metadata={
             "name": "Queue",
             "type": "Attribute",
         },
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Attribute",
         },
     )
-    date_range: None | str = field(
+    date_range: str | None = field(
         default=None,
         metadata={
             "name": "DateRange",

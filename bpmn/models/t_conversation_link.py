@@ -13,7 +13,7 @@ class TConversationLink(TBaseElement):
     class Meta:
         name = "tConversationLink"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

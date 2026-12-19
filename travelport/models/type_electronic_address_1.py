@@ -42,7 +42,7 @@ class TypeElectronicAddress1(TypeTckeyElement):
             "max_length": 128,
         }
     )
-    format: None | TypeEmailFormat1 = field(
+    format: TypeEmailFormat1 | None = field(
         default=None,
         metadata={
             "name": "Format",

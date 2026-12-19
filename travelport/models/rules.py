@@ -17,7 +17,7 @@ class Rules:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    rules_text: None | str = field(
+    rules_text: str | None = field(
         default=None,
         metadata={
             "name": "RulesText",

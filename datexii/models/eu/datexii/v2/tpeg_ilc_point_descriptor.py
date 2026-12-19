@@ -34,7 +34,7 @@ class TpegIlcPointDescriptor(TpegPointDescriptor):
             }
         )
     )
-    tpeg_ilc_point_descriptor_extension: None | ExtensionType = field(
+    tpeg_ilc_point_descriptor_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "tpegIlcPointDescriptorExtension",

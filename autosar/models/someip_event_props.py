@@ -36,7 +36,7 @@ class SomeipEventProps:
     class Meta:
         name = "SOMEIP-EVENT-PROPS"
 
-    collection_props: None | SomeipCollectionProps = field(
+    collection_props: SomeipCollectionProps | None = field(
         default=None,
         metadata={
             "name": "COLLECTION-PROPS",
@@ -44,7 +44,7 @@ class SomeipEventProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | SomeipEventProps.EventRef = field(
+    event_ref: SomeipEventProps.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -52,14 +52,14 @@ class SomeipEventProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

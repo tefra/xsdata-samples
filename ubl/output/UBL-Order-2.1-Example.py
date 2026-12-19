@@ -619,7 +619,7 @@ obj = Order(
                 ),
             ],
             amount=Amount(
-                value=Decimal('100'),
+                value=Decimal(100),
                 currency_id='SEK'
             )
         ),
@@ -633,7 +633,7 @@ obj = Order(
                 ),
             ],
             amount=Amount(
-                value=Decimal('100'),
+                value=Decimal(100),
                 currency_id='SEK'
             )
         ),
@@ -641,26 +641,26 @@ obj = Order(
     tax_total=[
         TaxTotal(
             tax_amount=TaxAmount(
-                value=Decimal('100'),
+                value=Decimal(100),
                 currency_id='SEK'
             )
         ),
     ],
     anticipated_monetary_total=AnticipatedMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
-            value=Decimal('6225'),
+            value=Decimal(6225),
             currency_id='SEK'
         ),
         allowance_total_amount=AllowanceTotalAmount(
-            value=Decimal('100'),
+            value=Decimal(100),
             currency_id='SEK'
         ),
         charge_total_amount=ChargeTotalAmount(
-            value=Decimal('100'),
+            value=Decimal(100),
             currency_id='SEK'
         ),
         payable_amount=PayableAmount(
-            value=Decimal('6225'),
+            value=Decimal(6225),
             currency_id='SEK'
         )
     ),
@@ -676,15 +676,15 @@ obj = Order(
                     value='1'
                 ),
                 quantity=Quantity(
-                    value=Decimal('120'),
+                    value=Decimal(120),
                     unit_code='LTR'
                 ),
                 line_extension_amount=LineExtensionAmount(
-                    value=Decimal('6000'),
+                    value=Decimal(6000),
                     currency_id='SEK'
                 ),
                 total_tax_amount=TotalTaxAmount(
-                    value=Decimal('10'),
+                    value=Decimal(10),
                     currency_id='SEK'
                 ),
                 partial_delivery_indicator=PartialDeliveryIndicator(
@@ -725,11 +725,11 @@ obj = Order(
                 ),
                 price=Price(
                     price_amount=PriceAmount(
-                        value=Decimal('50'),
+                        value=Decimal(50),
                         currency_id='SEK'
                     ),
                     base_quantity=BaseQuantity(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         unit_code='LTR'
                     )
                 ),
@@ -786,15 +786,15 @@ obj = Order(
                     value='2'
                 ),
                 quantity=Quantity(
-                    value=Decimal('15'),
+                    value=Decimal(15),
                     unit_code='C62'
                 ),
                 line_extension_amount=LineExtensionAmount(
-                    value=Decimal('225'),
+                    value=Decimal(225),
                     currency_id='SEK'
                 ),
                 total_tax_amount=TotalTaxAmount(
-                    value=Decimal('10'),
+                    value=Decimal(10),
                     currency_id='SEK'
                 ),
                 partial_delivery_indicator=PartialDeliveryIndicator(
@@ -835,11 +835,11 @@ obj = Order(
                 ),
                 price=Price(
                     price_amount=PriceAmount(
-                        value=Decimal('15'),
+                        value=Decimal(15),
                         currency_id='SEK'
                     ),
                     base_quantity=BaseQuantity(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         unit_code='C62'
                     )
                 ),

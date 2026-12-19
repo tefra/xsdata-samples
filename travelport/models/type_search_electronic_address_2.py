@@ -26,14 +26,14 @@ class TypeSearchElectronicAddress2:
     class Meta:
         name = "typeSearchElectronicAddress"
 
-    address: None | str = field(
+    address: str | None = field(
         default=None,
         metadata={
             "name": "Address",
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -42,7 +42,7 @@ class TypeSearchElectronicAddress2:
             "max_length": 128,
         },
     )
-    purpose: None | TypeContactPurpose2 = field(
+    purpose: TypeContactPurpose2 | None = field(
         default=None,
         metadata={
             "name": "Purpose",

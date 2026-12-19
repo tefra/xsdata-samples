@@ -84,7 +84,7 @@ class AbstractorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -92,7 +92,7 @@ class AbstractorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
@@ -100,7 +100,7 @@ class AbstractorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -128,14 +128,14 @@ class AbstractorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    model: None | AbstractorModelType = field(
+    model: AbstractorModelType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    abstractor_generators: None | AbstractorGenerators = field(
+    abstractor_generators: AbstractorGenerators | None = field(
         default=None,
         metadata={
             "name": "abstractorGenerators",
@@ -143,14 +143,14 @@ class AbstractorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    choices: None | Choices = field(
+    choices: Choices | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    file_sets: None | FileSets = field(
+    file_sets: FileSets | None = field(
         default=None,
         metadata={
             "name": "fileSets",
@@ -158,21 +158,21 @@ class AbstractorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    assertions: None | Assertions = field(
+    assertions: Assertions | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -180,7 +180,7 @@ class AbstractorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -197,7 +197,7 @@ class AbstractorType:
         """
 
         value: AbstractorModeType = field()
-        group: None | str = field(
+        group: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

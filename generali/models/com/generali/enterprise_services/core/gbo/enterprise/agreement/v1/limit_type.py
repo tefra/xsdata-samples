@@ -41,7 +41,7 @@ class LimitType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    maximum: None | AmountType = field(
+    maximum: AmountType | None = field(
         default=None,
         metadata={
             "name": "Maximum",
@@ -49,7 +49,7 @@ class LimitType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    minimum: None | AmountType = field(
+    minimum: AmountType | None = field(
         default=None,
         metadata={
             "name": "Minimum",
@@ -64,7 +64,7 @@ class LimitType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    time_specification: None | NumericType = field(
+    time_specification: NumericType | None = field(
         default=None,
         metadata={
             "name": "TimeSpecification",
@@ -72,7 +72,7 @@ class LimitType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    restricted_to_geography: None | LimitTypeRestrictedToGeography = field(
+    restricted_to_geography: LimitTypeRestrictedToGeography | None = field(
         default=None,
         metadata={
             "name": "RestrictedToGeography",
@@ -94,7 +94,7 @@ class LimitType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    indemnity: None | IndemnityType = field(
+    indemnity: IndemnityType | None = field(
         default=None,
         metadata={
             "name": "Indemnity",

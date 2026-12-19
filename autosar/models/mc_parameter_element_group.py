@@ -40,7 +40,7 @@ class McParameterElementGroup:
     class Meta:
         name = "MC-PARAMETER-ELEMENT-GROUP"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -48,7 +48,7 @@ class McParameterElementGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ram_location_ref: None | McParameterElementGroup.RamLocationRef = field(
+    ram_location_ref: McParameterElementGroup.RamLocationRef | None = field(
         default=None,
         metadata={
             "name": "RAM-LOCATION-REF",
@@ -56,7 +56,7 @@ class McParameterElementGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rom_location_ref: None | McParameterElementGroup.RomLocationRef = field(
+    rom_location_ref: McParameterElementGroup.RomLocationRef | None = field(
         default=None,
         metadata={
             "name": "ROM-LOCATION-REF",
@@ -64,14 +64,14 @@ class McParameterElementGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

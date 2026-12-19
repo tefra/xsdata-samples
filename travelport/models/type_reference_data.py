@@ -33,7 +33,7 @@ class TypeReferenceData:
             "max_length": 128,
         }
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -42,7 +42,7 @@ class TypeReferenceData:
             "max_length": 128,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -51,7 +51,7 @@ class TypeReferenceData:
             "max_length": 255,
         },
     )
-    deprecated_date: None | XmlDate = field(
+    deprecated_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DeprecatedDate",

@@ -38,21 +38,21 @@ class TypeCreditCardTypeHistory2(TypePaymentCardHistory2):
     class Meta:
         name = "typeCreditCardTypeHistory"
 
-    extended_payment: None | str = field(
+    extended_payment: str | None = field(
         default=None,
         metadata={
             "name": "ExtendedPayment",
             "type": "Attribute",
         },
     )
-    customer_reference: None | str = field(
+    customer_reference: str | None = field(
         default=None,
         metadata={
             "name": "CustomerReference",
             "type": "Attribute",
         },
     )
-    acceptance_override: None | bool = field(
+    acceptance_override: bool | None = field(
         default=None,
         metadata={
             "name": "AcceptanceOverride",
@@ -66,14 +66,14 @@ class TypeCreditCardTypeHistory2(TypePaymentCardHistory2):
             "type": "Attribute",
         },
     )
-    bank_name: None | str = field(
+    bank_name: str | None = field(
         default=None,
         metadata={
             "name": "BankName",
             "type": "Attribute",
         },
     )
-    bank_country_code: None | str = field(
+    bank_country_code: str | None = field(
         default=None,
         metadata={
             "name": "BankCountryCode",
@@ -81,14 +81,14 @@ class TypeCreditCardTypeHistory2(TypePaymentCardHistory2):
             "length": 2,
         },
     )
-    extract_indicator: None | bool = field(
+    extract_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "ExtractIndicator",
             "type": "Attribute",
         },
     )
-    active: None | bool = field(
+    active: bool | None = field(
         default=None,
         metadata={
             "name": "Active",

@@ -40,14 +40,14 @@ class ModuleParameterArrays:
                 "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
             }
         )
-        array_id: None | str = field(
+        array_id: str | None = field(
             default=None,
             metadata={
                 "name": "arrayId",
                 "type": "Attribute",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

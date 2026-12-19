@@ -46,7 +46,7 @@ class IpIamAuthenticConnectionProps:
     class Meta:
         name = "IP-IAM-AUTHENTIC-CONNECTION-PROPS"
 
-    ip_protocol: None | IpTransportProtocolEnum = field(
+    ip_protocol: IpTransportProtocolEnum | None = field(
         default=None,
         metadata={
             "name": "IP-PROTOCOL",
@@ -55,7 +55,7 @@ class IpIamAuthenticConnectionProps:
         },
     )
     local_network_endpoint_ref: (
-        None | IpIamAuthenticConnectionProps.LocalNetworkEndpointRef
+        IpIamAuthenticConnectionProps.LocalNetworkEndpointRef | None
     ) = field(
         default=None,
         metadata={
@@ -64,7 +64,7 @@ class IpIamAuthenticConnectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_port_range_end: None | PositiveInteger = field(
+    local_port_range_end: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOCAL-PORT-RANGE-END",
@@ -72,7 +72,7 @@ class IpIamAuthenticConnectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    local_port_range_start: None | PositiveInteger = field(
+    local_port_range_start: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOCAL-PORT-RANGE-START",
@@ -81,7 +81,7 @@ class IpIamAuthenticConnectionProps:
         },
     )
     remote_network_endpoint_ref: (
-        None | IpIamAuthenticConnectionProps.RemoteNetworkEndpointRef
+        IpIamAuthenticConnectionProps.RemoteNetworkEndpointRef | None
     ) = field(
         default=None,
         metadata={
@@ -90,7 +90,7 @@ class IpIamAuthenticConnectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_port_range_end: None | PositiveInteger = field(
+    remote_port_range_end: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "REMOTE-PORT-RANGE-END",
@@ -98,7 +98,7 @@ class IpIamAuthenticConnectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    remote_port_range_start: None | PositiveInteger = field(
+    remote_port_range_start: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "REMOTE-PORT-RANGE-START",
@@ -106,14 +106,14 @@ class IpIamAuthenticConnectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

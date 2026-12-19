@@ -24,7 +24,7 @@ class FlexibleStopAssignmentVersionStructure(StopAssignmentVersionStructure):
         }
     )
     flexible_quay_ref: (
-        None | HailAndRideAreaRef | FlexibleAreaRef | FlexibleQuayRef
+        HailAndRideAreaRef | FlexibleAreaRef | FlexibleQuayRef | None
     ) = field(
         default=None,
         metadata={

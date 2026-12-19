@@ -62,7 +62,7 @@ class RailTicketInfo:
             "max_length": 19,
         }
     )
-    issue_location: None | str = field(
+    issue_location: str | None = field(
         default=None,
         metadata={
             "name": "IssueLocation",
@@ -71,7 +71,7 @@ class RailTicketInfo:
             "max_length": 128,
         },
     )
-    ticket_status: None | str = field(
+    ticket_status: str | None = field(
         default=None,
         metadata={
             "name": "TicketStatus",
@@ -80,7 +80,7 @@ class RailTicketInfo:
             "max_length": 255,
         },
     )
-    ticket_form_type: None | str = field(
+    ticket_form_type: str | None = field(
         default=None,
         metadata={
             "name": "TicketFormType",
@@ -89,7 +89,7 @@ class RailTicketInfo:
             "max_length": 255,
         },
     )
-    traffic_type: None | str = field(
+    traffic_type: str | None = field(
         default=None,
         metadata={
             "name": "TrafficType",
@@ -98,14 +98,14 @@ class RailTicketInfo:
             "max_length": 255,
         },
     )
-    issued_date: None | XmlDateTime = field(
+    issued_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "IssuedDate",
             "type": "Attribute",
         },
     )
-    ticket_type: None | str = field(
+    ticket_type: str | None = field(
         default=None,
         metadata={
             "name": "TicketType",
@@ -114,7 +114,7 @@ class RailTicketInfo:
             "max_length": 255,
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

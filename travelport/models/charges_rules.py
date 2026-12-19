@@ -35,14 +35,14 @@ class ChargesRules:
 
     @dataclass(kw_only=True)
     class VoluntaryChanges:
-        penalty: None | Penalty2 = field(
+        penalty: Penalty2 | None = field(
             default=None,
             metadata={
                 "name": "Penalty",
                 "type": "Element",
             },
         )
-        vol_change_ind: None | bool = field(
+        vol_change_ind: bool | None = field(
             default=None,
             metadata={
                 "name": "VolChangeInd",
@@ -52,14 +52,14 @@ class ChargesRules:
 
     @dataclass(kw_only=True)
     class VoluntaryRefunds:
-        penalty: None | Penalty2 = field(
+        penalty: Penalty2 | None = field(
             default=None,
             metadata={
                 "name": "Penalty",
                 "type": "Element",
             },
         )
-        vol_change_ind: None | bool = field(
+        vol_change_ind: bool | None = field(
             default=None,
             metadata={
                 "name": "VolChangeInd",

@@ -15,14 +15,14 @@ class MediaFormType:
     class Meta:
         name = "mediaFormType"
 
-    searches: None | MediaSearchType = field(
+    searches: MediaSearchType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    sort_fields: None | MediaFormType.SortFields = field(
+    sort_fields: MediaFormType.SortFields | None = field(
         default=None,
         metadata={
             "name": "sortFields",
@@ -30,14 +30,14 @@ class MediaFormType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    facets: None | MediaFacetsType = field(
+    facets: MediaFacetsType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    highlight: None | bool = field(
+    highlight: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

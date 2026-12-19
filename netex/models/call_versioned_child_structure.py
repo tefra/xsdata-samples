@@ -43,7 +43,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "Call_VersionedChildStructure"
 
-    visit_number: None | int = field(
+    visit_number: int | None = field(
         default=None,
         metadata={
             "name": "VisitNumber",
@@ -53,10 +53,10 @@ class CallVersionedChildStructure(VersionedChildStructure):
         },
     )
     fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point_view: (
-        None
-        | FareScheduledStopPointRef
+        FareScheduledStopPointRef
         | ScheduledStopPointRef
         | ScheduledStopPointView
+        | None
     ) = field(
         default=None,
         metadata={
@@ -80,7 +80,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    onward_timing_link_view: None | OnwardTimingLinkView = field(
+    onward_timing_link_view: OnwardTimingLinkView | None = field(
         default=None,
         metadata={
             "name": "OnwardTimingLinkView",
@@ -89,7 +89,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
         },
     )
     onward_service_link_ref_or_onward_service_link_view: (
-        None | ServiceLinkRefStructure | OnwardServiceLinkView
+        ServiceLinkRefStructure | OnwardServiceLinkView | None
     ) = field(
         default=None,
         metadata={
@@ -108,7 +108,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    timing_point_status: None | TimingPointStatusEnumeration = field(
+    timing_point_status: TimingPointStatusEnumeration | None = field(
         default=None,
         metadata={
             "name": "TimingPointStatus",
@@ -117,7 +117,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
         },
     )
     service_journey_ref: (
-        None | TemplateServiceJourneyRef | ServiceJourneyRef
+        TemplateServiceJourneyRef | ServiceJourneyRef | None
     ) = field(
         default=None,
         metadata={
@@ -136,7 +136,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    point_in_journey_pattern_ref: None | PointInJourneyPatternRefStructure = (
+    point_in_journey_pattern_ref: PointInJourneyPatternRefStructure | None = (
         field(
             default=None,
             metadata={
@@ -146,7 +146,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             },
         )
     )
-    arrival: None | ArrivalStructure = field(
+    arrival: ArrivalStructure | None = field(
         default=None,
         metadata={
             "name": "Arrival",
@@ -154,7 +154,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure: None | DepartureStructure = field(
+    departure: DepartureStructure | None = field(
         default=None,
         metadata={
             "name": "Departure",
@@ -162,7 +162,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    frequency: None | FrequencyStructure = field(
+    frequency: FrequencyStructure | None = field(
         default=None,
         metadata={
             "name": "Frequency",
@@ -171,7 +171,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
         },
     )
     destination_display_ref_or_destination_display_view: (
-        None | DestinationDisplayRef | DestinationDisplayView
+        DestinationDisplayRef | DestinationDisplayView | None
     ) = field(
         default=None,
         metadata={
@@ -190,14 +190,14 @@ class CallVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    vias: None | ViasRelStructure = field(
+    vias: ViasRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_point_properties: None | FlexiblePointProperties = field(
+    flexible_point_properties: FlexiblePointProperties | None = field(
         default=None,
         metadata={
             "name": "FlexiblePointProperties",
@@ -205,7 +205,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_destination_display: None | bool = field(
+    change_of_destination_display: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfDestinationDisplay",
@@ -213,7 +213,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_service_requirements: None | bool = field(
+    change_of_service_requirements: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfServiceRequirements",
@@ -221,7 +221,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -229,7 +229,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    request_stop: None | bool = field(
+    request_stop: bool | None = field(
         default=None,
         metadata={
             "name": "RequestStop",
@@ -238,7 +238,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "empty_value": "false",
         },
     )
-    request_method: None | RequestMethodTypeEnumeration = field(
+    request_method: RequestMethodTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "RequestMethod",
@@ -247,7 +247,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "empty_value": "noneRequired",
         },
     )
-    stop_use: None | StopUseEnumeration = field(
+    stop_use: StopUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "StopUse",
@@ -255,7 +255,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_arrangements: None | BookingArrangementsStructure = field(
+    booking_arrangements: BookingArrangementsStructure | None = field(
         default=None,
         metadata={
             "name": "BookingArrangements",
@@ -263,7 +263,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    print: None | bool = field(
+    print: bool | None = field(
         default=None,
         metadata={
             "name": "Print",
@@ -272,7 +272,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "empty_value": "true",
         },
     )
-    dynamic: None | DynamicAdvertisementEnumeration = field(
+    dynamic: DynamicAdvertisementEnumeration | None = field(
         default=None,
         metadata={
             "name": "Dynamic",
@@ -282,9 +282,9 @@ class CallVersionedChildStructure(VersionedChildStructure):
         },
     )
     passenger_carrying_requirement_ref_or_passenger_carrying_requirements_view: (
-        None
-        | PassengerCarryingRequirementRef
+        PassengerCarryingRequirementRef
         | PassengerCarryingRequirementsView
+        | None
     ) = field(
         default=None,
         metadata={
@@ -303,7 +303,7 @@ class CallVersionedChildStructure(VersionedChildStructure):
             ),
         },
     )
-    train_size: None | TrainSize = field(
+    train_size: TrainSize | None = field(
         default=None,
         metadata={
             "name": "TrainSize",
@@ -311,14 +311,14 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    equipments: None | VehicleEquipmentsRelStructure = field(
+    equipments: VehicleEquipmentsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    note: None | MultilingualString = field(
+    note: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Note",
@@ -326,13 +326,13 @@ class CallVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    constrained: None | bool = field(
+    constrained: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",

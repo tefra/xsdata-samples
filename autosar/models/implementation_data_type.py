@@ -131,7 +131,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ImplementationDataType.ShortNameFragments = (
+    short_name_fragments: ImplementationDataType.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -141,7 +141,7 @@ class ImplementationDataType:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -149,7 +149,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -157,7 +157,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -165,7 +165,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -173,7 +173,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -181,7 +181,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ImplementationDataType.Annotations = field(
+    annotations: ImplementationDataType.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -189,7 +189,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | ImplementationDataType.BlueprintPolicys = field(
+    blueprint_policys: ImplementationDataType.BlueprintPolicys | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-POLICYS",
@@ -197,7 +197,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -205,7 +205,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -213,7 +213,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_def_props: None | SwDataDefProps = field(
+    sw_data_def_props: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEF-PROPS",
@@ -221,7 +221,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dynamic_array_size_profile: None | String = field(
+    dynamic_array_size_profile: String | None = field(
         default=None,
         metadata={
             "name": "DYNAMIC-ARRAY-SIZE-PROFILE",
@@ -229,7 +229,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_struct_with_optional_element: None | Boolean = field(
+    is_struct_with_optional_element: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-STRUCT-WITH-OPTIONAL-ELEMENT",
@@ -237,7 +237,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_elements: None | ImplementationDataType.SubElements = field(
+    sub_elements: ImplementationDataType.SubElements | None = field(
         default=None,
         metadata={
             "name": "SUB-ELEMENTS",
@@ -245,7 +245,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol_props: None | SymbolProps = field(
+    symbol_props: SymbolProps | None = field(
         default=None,
         metadata={
             "name": "SYMBOL-PROPS",
@@ -253,7 +253,7 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_emitter: None | NmtokenString = field(
+    type_emitter: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "TYPE-EMITTER",
@@ -261,14 +261,14 @@ class ImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -276,7 +276,7 @@ class ImplementationDataType:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

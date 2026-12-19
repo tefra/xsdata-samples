@@ -39,7 +39,7 @@ class DiagnosticControlEnableMaskBit:
     class Meta:
         name = "DIAGNOSTIC-CONTROL-ENABLE-MASK-BIT"
 
-    bit_number: None | PositiveInteger = field(
+    bit_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "BIT-NUMBER",
@@ -48,7 +48,7 @@ class DiagnosticControlEnableMaskBit:
         },
     )
     controlled_data_element_refs: (
-        None | DiagnosticControlEnableMaskBit.ControlledDataElementRefs
+        DiagnosticControlEnableMaskBit.ControlledDataElementRefs | None
     ) = field(
         default=None,
         metadata={
@@ -57,14 +57,14 @@ class DiagnosticControlEnableMaskBit:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

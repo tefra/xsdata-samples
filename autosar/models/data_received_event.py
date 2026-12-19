@@ -108,7 +108,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DataReceivedEvent.ShortNameFragments = field(
+    short_name_fragments: DataReceivedEvent.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -116,7 +116,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -124,7 +124,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -132,7 +132,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -140,7 +140,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -148,7 +148,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -156,7 +156,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DataReceivedEvent.Annotations = field(
+    annotations: DataReceivedEvent.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -165,7 +165,7 @@ class DataReceivedEvent:
         },
     )
     activation_reason_representation_ref: (
-        None | DataReceivedEvent.ActivationReasonRepresentationRef
+        DataReceivedEvent.ActivationReasonRepresentationRef | None
     ) = field(
         default=None,
         metadata={
@@ -174,7 +174,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    disabled_mode_irefs: None | DataReceivedEvent.DisabledModeIrefs = field(
+    disabled_mode_irefs: DataReceivedEvent.DisabledModeIrefs | None = field(
         default=None,
         metadata={
             "name": "DISABLED-MODE-IREFS",
@@ -182,7 +182,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    start_on_event_ref: None | DataReceivedEvent.StartOnEventRef = field(
+    start_on_event_ref: DataReceivedEvent.StartOnEventRef | None = field(
         default=None,
         metadata={
             "name": "START-ON-EVENT-REF",
@@ -190,7 +190,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -198,7 +198,7 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_iref: None | RVariableInAtomicSwcInstanceRef = field(
+    data_iref: RVariableInAtomicSwcInstanceRef | None = field(
         default=None,
         metadata={
             "name": "DATA-IREF",
@@ -206,14 +206,14 @@ class DataReceivedEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -221,7 +221,7 @@ class DataReceivedEvent:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

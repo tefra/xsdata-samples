@@ -103,7 +103,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | NetworkEndpoint.ShortNameFragments = field(
+    short_name_fragments: NetworkEndpoint.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -111,7 +111,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -119,7 +119,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -127,7 +127,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -135,7 +135,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -143,7 +143,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -151,7 +151,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | NetworkEndpoint.Annotations = field(
+    annotations: NetworkEndpoint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -159,7 +159,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fully_qualified_domain_name: None | String = field(
+    fully_qualified_domain_name: String | None = field(
         default=None,
         metadata={
             "name": "FULLY-QUALIFIED-DOMAIN-NAME",
@@ -167,7 +167,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    infrastructure_services: None | InfrastructureServices = field(
+    infrastructure_services: InfrastructureServices | None = field(
         default=None,
         metadata={
             "name": "INFRASTRUCTURE-SERVICES",
@@ -175,7 +175,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ip_sec_config: None | IpSecConfig = field(
+    ip_sec_config: IpSecConfig | None = field(
         default=None,
         metadata={
             "name": "IP-SEC-CONFIG",
@@ -184,7 +184,7 @@ class NetworkEndpoint:
         },
     )
     network_endpoint_addresses: (
-        None | NetworkEndpoint.NetworkEndpointAddresses
+        NetworkEndpoint.NetworkEndpointAddresses | None
     ) = field(
         default=None,
         metadata={
@@ -193,7 +193,7 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    priority: None | PositiveInteger = field(
+    priority: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "PRIORITY",
@@ -201,14 +201,14 @@ class NetworkEndpoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -216,7 +216,7 @@ class NetworkEndpoint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

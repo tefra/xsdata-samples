@@ -21,7 +21,7 @@ class TimingPatternVersionStructure(LinkSequenceVersionStructure):
     class Meta:
         name = "TimingPattern_VersionStructure"
 
-    route_ref: None | RouteRefStructure = field(
+    route_ref: RouteRefStructure | None = field(
         default=None,
         metadata={
             "name": "RouteRef",
@@ -29,7 +29,7 @@ class TimingPatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_type: None | DirectionType = field(
+    direction_type: DirectionType | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -38,7 +38,7 @@ class TimingPatternVersionStructure(LinkSequenceVersionStructure):
         },
     )
     time_demand_type_ref_or_timeband_ref: (
-        None | TimeDemandTypeRef | TimebandRef
+        TimeDemandTypeRef | TimebandRef | None
     ) = field(
         default=None,
         metadata={
@@ -57,7 +57,7 @@ class TimingPatternVersionStructure(LinkSequenceVersionStructure):
             ),
         },
     )
-    points_in_sequence: None | TimingPointsInJourneyPatternRelStructure = (
+    points_in_sequence: TimingPointsInJourneyPatternRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -67,14 +67,14 @@ class TimingPatternVersionStructure(LinkSequenceVersionStructure):
             },
         )
     )
-    points: None | TimingPointsRelStructure = field(
+    points: TimingPointsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    links: None | TimingLinksRelStructure = field(
+    links: TimingLinksRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

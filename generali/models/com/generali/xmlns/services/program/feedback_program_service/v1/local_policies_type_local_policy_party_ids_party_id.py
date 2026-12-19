@@ -20,7 +20,7 @@ class LocalPoliciesTypeLocalPolicyPartyIdsPartyId:
         global_type = False
 
     value: str = field()
-    party_type: None | str = field(
+    party_type: str | None = field(
         default=None,
         metadata={
             "name": "PartyType",

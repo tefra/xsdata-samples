@@ -24,7 +24,7 @@ class ServiceAccessCodeVersionStructure(TravelDocumentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    expiry_date: None | XmlDateTime = field(
+    expiry_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "ExpiryDate",
@@ -33,7 +33,7 @@ class ServiceAccessCodeVersionStructure(TravelDocumentVersionStructure):
         },
     )
     vehicle_access_credentials_assignment_ref: (
-        None | VehicleAccessCredentialsAssignmentRef
+        VehicleAccessCredentialsAssignmentRef | None
     ) = field(
         default=None,
         metadata={

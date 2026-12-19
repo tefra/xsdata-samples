@@ -41,7 +41,7 @@ class ModeInBswInstanceRef:
         name = "MODE-IN-BSW-INSTANCE-REF"
 
     context_bsw_implementation_ref: (
-        None | ModeInBswInstanceRef.ContextBswImplementationRef
+        ModeInBswInstanceRef.ContextBswImplementationRef | None
     ) = field(
         default=None,
         metadata={
@@ -51,7 +51,7 @@ class ModeInBswInstanceRef:
         },
     )
     context_mode_declaration_group_prototype_ref: (
-        None | ModeInBswInstanceRef.ContextModeDeclarationGroupPrototypeRef
+        ModeInBswInstanceRef.ContextModeDeclarationGroupPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -61,7 +61,7 @@ class ModeInBswInstanceRef:
         },
     )
     target_mode_declaration_ref: (
-        None | ModeInBswInstanceRef.TargetModeDeclarationRef
+        ModeInBswInstanceRef.TargetModeDeclarationRef | None
     ) = field(
         default=None,
         metadata={
@@ -70,14 +70,14 @@ class ModeInBswInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -19,7 +19,7 @@ class SalesOfferPackagePriceVersionedChildStructure(
         name = "SalesOfferPackagePrice_VersionedChildStructure"
 
     sales_offer_package_ref_or_sales_offer_package_element_ref: (
-        None | SalesOfferPackageRef | SalesOfferPackageElementRef
+        SalesOfferPackageRef | SalesOfferPackageElementRef | None
     ) = field(
         default=None,
         metadata={

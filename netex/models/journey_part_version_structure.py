@@ -29,7 +29,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "JourneyPart_VersionStructure"
 
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -37,7 +37,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parent_journey_ref: None | VehicleJourneyRefStructure = field(
+    parent_journey_ref: VehicleJourneyRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentJourneyRef",
@@ -45,7 +45,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    main_part_ref: None | JourneyPartRefStructure = field(
+    main_part_ref: JourneyPartRefStructure | None = field(
         default=None,
         metadata={
             "name": "MainPartRef",
@@ -53,7 +53,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_part_couple_ref: None | JourneyPartCoupleRef = field(
+    journey_part_couple_ref: JourneyPartCoupleRef | None = field(
         default=None,
         metadata={
             "name": "JourneyPartCoupleRef",
@@ -61,7 +61,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_number_ref: None | TrainNumberRef = field(
+    train_number_ref: TrainNumberRef | None = field(
         default=None,
         metadata={
             "name": "TrainNumberRef",
@@ -69,7 +69,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    block_part_ref: None | TrainBlockPartRef | BlockPartRef = field(
+    block_part_ref: TrainBlockPartRef | BlockPartRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -87,7 +87,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    from_stop_point_ref: None | ScheduledStopPointRefStructure = field(
+    from_stop_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "FromStopPointRef",
@@ -95,7 +95,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_stop_point_ref: None | ScheduledStopPointRefStructure = field(
+    to_stop_point_ref: ScheduledStopPointRefStructure | None = field(
         default=None,
         metadata={
             "name": "ToStopPointRef",
@@ -110,7 +110,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    start_time_day_offset: None | int = field(
+    start_time_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "StartTimeDayOffset",
@@ -126,7 +126,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    end_time_day_offset: None | int = field(
+    end_time_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "EndTimeDayOffset",
@@ -135,7 +135,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "empty_value": "0",
         },
     )
-    vehicle_orientation: None | bool = field(
+    vehicle_orientation: bool | None = field(
         default=None,
         metadata={
             "name": "VehicleOrientation",
@@ -144,7 +144,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    purpose_of_journey_partition_ref: None | PurposeOfJourneyPartitionRef = (
+    purpose_of_journey_partition_ref: PurposeOfJourneyPartitionRef | None = (
         field(
             default=None,
             metadata={
@@ -154,14 +154,14 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             },
         )
     )
-    facilities: None | ServiceFacilitySetsRelStructure = field(
+    facilities: ServiceFacilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_part_positions: None | JourneyPartPositionsRelStructure = field(
+    journey_part_positions: JourneyPartPositionsRelStructure | None = field(
         default=None,
         metadata={
             "name": "journeyPartPositions",
@@ -169,7 +169,7 @@ class JourneyPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

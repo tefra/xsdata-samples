@@ -33,28 +33,28 @@ class FareRestrictionDate:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    direction: None | TypeFareDirectionality = field(
+    direction: TypeFareDirectionality | None = field(
         default=None,
         metadata={
             "name": "Direction",
             "type": "Attribute",
         },
     )
-    start_date: None | str = field(
+    start_date: str | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    end_date: None | str = field(
+    end_date: str | None = field(
         default=None,
         metadata={
             "name": "EndDate",
             "type": "Attribute",
         },
     )
-    end_date_indicator: None | FareRestrictionDateEndDateIndicator = field(
+    end_date_indicator: FareRestrictionDateEndDateIndicator | None = field(
         default=None,
         metadata={
             "name": "EndDateIndicator",

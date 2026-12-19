@@ -23,7 +23,7 @@ class SpeedValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    speed_value_extension: None | ExtensionType = field(
+    speed_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "speedValueExtension",

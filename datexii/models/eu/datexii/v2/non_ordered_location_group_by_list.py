@@ -31,7 +31,7 @@ class NonOrderedLocationGroupByList(NonOrderedLocations):
             "min_occurs": 2,
         },
     )
-    non_ordered_location_group_by_list_extension: None | ExtensionType = field(
+    non_ordered_location_group_by_list_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "nonOrderedLocationGroupByListExtension",

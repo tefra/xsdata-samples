@@ -21,7 +21,7 @@ class Error:
             "namespace": "",
         }
     )
-    message: None | str = field(
+    message: str | None = field(
         default=None,
         metadata={
             "name": "Message",
@@ -30,7 +30,7 @@ class Error:
             "nillable": True,
         },
     )
-    payload: None | str = field(
+    payload: str | None = field(
         default=None,
         metadata={
             "name": "Payload",

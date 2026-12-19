@@ -34,7 +34,7 @@ class CompetingInterestStatement:
         name = "competing_interest_statement"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    language: None | CompetingInterestStatementLanguage = field(
+    language: CompetingInterestStatementLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

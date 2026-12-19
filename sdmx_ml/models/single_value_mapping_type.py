@@ -34,7 +34,7 @@ class SingleValueMappingType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         }
     )
-    target_value: None | str = field(
+    target_value: str | None = field(
         default=None,
         metadata={
             "name": "TargetValue",
@@ -42,14 +42,14 @@ class SingleValueMappingType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    valid_from: None | XmlDate = field(
+    valid_from: XmlDate | None = field(
         default=None,
         metadata={
             "name": "validFrom",
             "type": "Attribute",
         },
     )
-    valid_to: None | XmlDate = field(
+    valid_to: XmlDate | None = field(
         default=None,
         metadata={
             "name": "validTo",

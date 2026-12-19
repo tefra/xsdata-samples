@@ -61,7 +61,7 @@ class EndToEndTransformationISignalPropsConditional:
     class Meta:
         name = "END-TO-END-TRANSFORMATION-I-SIGNAL-PROPS-CONDITIONAL"
 
-    cs_error_reaction: None | CsTransformerErrorReactionEnum = field(
+    cs_error_reaction: CsTransformerErrorReactionEnum | None = field(
         default=None,
         metadata={
             "name": "CS-ERROR-REACTION",
@@ -70,8 +70,8 @@ class EndToEndTransformationISignalPropsConditional:
         },
     )
     data_prototype_transformation_propss: (
-        None
-        | EndToEndTransformationISignalPropsConditional.DataPrototypeTransformationPropss
+        EndToEndTransformationISignalPropsConditional.DataPrototypeTransformationPropss
+        | None
     ) = field(
         default=None,
         metadata={
@@ -81,7 +81,7 @@ class EndToEndTransformationISignalPropsConditional:
         },
     )
     transformer_ref: (
-        None | EndToEndTransformationISignalPropsConditional.TransformerRef
+        EndToEndTransformationISignalPropsConditional.TransformerRef | None
     ) = field(
         default=None,
         metadata={
@@ -90,7 +90,7 @@ class EndToEndTransformationISignalPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_ids: None | EndToEndTransformationISignalPropsConditional.DataIds = (
+    data_ids: EndToEndTransformationISignalPropsConditional.DataIds | None = (
         field(
             default=None,
             metadata={
@@ -100,7 +100,7 @@ class EndToEndTransformationISignalPropsConditional:
             },
         )
     )
-    data_length: None | PositiveInteger = field(
+    data_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DATA-LENGTH",
@@ -108,7 +108,7 @@ class EndToEndTransformationISignalPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_data_length: None | PositiveInteger = field(
+    max_data_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-DATA-LENGTH",
@@ -116,7 +116,7 @@ class EndToEndTransformationISignalPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_data_length: None | PositiveInteger = field(
+    min_data_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN-DATA-LENGTH",
@@ -124,7 +124,7 @@ class EndToEndTransformationISignalPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_id: None | PositiveInteger = field(
+    source_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SOURCE-ID",
@@ -132,7 +132,7 @@ class EndToEndTransformationISignalPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -140,14 +140,14 @@ class EndToEndTransformationISignalPropsConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -51,7 +51,7 @@ class AirRetrieveDocumentReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    air_reservation_locator_code: None | AirReservationLocatorCode = field(
+    air_reservation_locator_code: AirReservationLocatorCode | None = field(
         default=None,
         metadata={
             "name": "AirReservationLocatorCode",
@@ -75,28 +75,28 @@ class AirRetrieveDocumentReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    return_restrictions: None | bool = field(
+    return_restrictions: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnRestrictions",
             "type": "Attribute",
         },
     )
-    return_pricing: None | bool = field(
+    return_pricing: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnPricing",
             "type": "Attribute",
         },
     )
-    retrieve_mco: None | bool = field(
+    retrieve_mco: bool | None = field(
         default=None,
         metadata={
             "name": "RetrieveMCO",
             "type": "Attribute",
         },
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
@@ -105,7 +105,7 @@ class AirRetrieveDocumentReq(BaseReq1):
             "max_length": 8,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -114,7 +114,7 @@ class AirRetrieveDocumentReq(BaseReq1):
             "max_length": 5,
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",

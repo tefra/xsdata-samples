@@ -40,7 +40,7 @@ class DiagnosticComControlSubNodeChannel:
         name = "DIAGNOSTIC-COM-CONTROL-SUB-NODE-CHANNEL"
 
     sub_node_channel_ref: (
-        None | DiagnosticComControlSubNodeChannel.SubNodeChannelRef
+        DiagnosticComControlSubNodeChannel.SubNodeChannelRef | None
     ) = field(
         default=None,
         metadata={
@@ -49,7 +49,7 @@ class DiagnosticComControlSubNodeChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_node_number: None | PositiveInteger = field(
+    sub_node_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SUB-NODE-NUMBER",
@@ -57,14 +57,14 @@ class DiagnosticComControlSubNodeChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

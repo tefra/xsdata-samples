@@ -32,7 +32,7 @@ class CanNmEcu:
     class Meta:
         name = "CAN-NM-ECU"
 
-    nm_repeat_msg_indication_enabled: None | Boolean = field(
+    nm_repeat_msg_indication_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-REPEAT-MSG-INDICATION-ENABLED",
@@ -40,14 +40,14 @@ class CanNmEcu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

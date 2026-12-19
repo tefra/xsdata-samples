@@ -31,7 +31,7 @@ class FareRuleShort:
             "type": "Attribute",
         }
     )
-    table_number: None | str = field(
+    table_number: str | None = field(
         default=None,
         metadata={
             "name": "TableNumber",

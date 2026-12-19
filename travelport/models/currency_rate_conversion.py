@@ -32,14 +32,14 @@ class CurrencyRateConversion:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    rate_conversion: None | float = field(
+    rate_conversion: float | None = field(
         default=None,
         metadata={
             "name": "RateConversion",
             "type": "Attribute",
         },
     )
-    source_currency_code: None | str = field(
+    source_currency_code: str | None = field(
         default=None,
         metadata={
             "name": "SourceCurrencyCode",
@@ -47,7 +47,7 @@ class CurrencyRateConversion:
             "length": 3,
         },
     )
-    requested_currency_code: None | str = field(
+    requested_currency_code: str | None = field(
         default=None,
         metadata={
             "name": "RequestedCurrencyCode",
@@ -55,7 +55,7 @@ class CurrencyRateConversion:
             "length": 3,
         },
     )
-    decimal_places: None | int = field(
+    decimal_places: int | None = field(
         default=None,
         metadata={
             "name": "DecimalPlaces",

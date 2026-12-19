@@ -27,7 +27,7 @@ class PredefinedItinerary(PredefinedLocationContainer):
     :ivar version:
     """
 
-    predefined_itinerary_name: None | MultilingualString = field(
+    predefined_itinerary_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "predefinedItineraryName",
@@ -45,7 +45,7 @@ class PredefinedItinerary(PredefinedLocationContainer):
             },
         )
     )
-    predefined_itinerary_extension: None | ExtensionType = field(
+    predefined_itinerary_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "predefinedItineraryExtension",

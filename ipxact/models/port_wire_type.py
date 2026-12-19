@@ -54,21 +54,21 @@ class PortWireType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    qualifier: None | QualifierType = field(
+    qualifier: QualifierType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vectors: None | ExtendedVectorsType = field(
+    vectors: ExtendedVectorsType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    wire_type_defs: None | WireTypeDefs = field(
+    wire_type_defs: WireTypeDefs | None = field(
         default=None,
         metadata={
             "name": "wireTypeDefs",
@@ -76,7 +76,7 @@ class PortWireType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    domain_type_defs: None | DomainTypeDefs = field(
+    domain_type_defs: DomainTypeDefs | None = field(
         default=None,
         metadata={
             "name": "domainTypeDefs",
@@ -84,7 +84,7 @@ class PortWireType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    signal_type_defs: None | SignalTypeDefs = field(
+    signal_type_defs: SignalTypeDefs | None = field(
         default=None,
         metadata={
             "name": "signalTypeDefs",
@@ -92,14 +92,14 @@ class PortWireType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    drivers: None | Drivers = field(
+    drivers: Drivers | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    constraint_sets: None | ConstraintSets = field(
+    constraint_sets: ConstraintSets | None = field(
         default=None,
         metadata={
             "name": "constraintSets",
@@ -107,7 +107,7 @@ class PortWireType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    power_constraints: None | PortWireType.PowerConstraints = field(
+    power_constraints: PortWireType.PowerConstraints | None = field(
         default=None,
         metadata={
             "name": "powerConstraints",

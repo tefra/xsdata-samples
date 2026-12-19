@@ -35,7 +35,7 @@ class ProfileCreateHierarchyLevelReq(BaseReq5):
     class Meta:
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    parent_hierarchy_level_id: None | int = field(
+    parent_hierarchy_level_id: int | None = field(
         default=None,
         metadata={
             "name": "ParentHierarchyLevelID",
@@ -56,7 +56,7 @@ class ProfileCreateHierarchyLevelReq(BaseReq5):
             "max_length": 64,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

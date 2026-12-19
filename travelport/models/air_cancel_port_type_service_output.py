@@ -23,7 +23,7 @@ class AirCancelPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_cancel_rsp: None | AirCancelRsp = field(
+        air_cancel_rsp: AirCancelRsp | None = field(
             default=None,
             metadata={
                 "name": "AirCancelRsp",
@@ -31,7 +31,7 @@ class AirCancelPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/universal_v52_0",
             },
         )
-        fault: None | AirCancelPortTypeServiceOutput.Body.Fault = field(
+        fault: AirCancelPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,14 +53,14 @@ class AirCancelPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "",
                 },
             )
-            detail: None | AirCancelPortTypeServiceOutput.Body.Fault.Detail = (
+            detail: AirCancelPortTypeServiceOutput.Body.Fault.Detail | None = (
                 field(
                     default=None,
                     metadata={
@@ -72,7 +72,7 @@ class AirCancelPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

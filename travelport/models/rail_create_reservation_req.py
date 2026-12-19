@@ -49,7 +49,7 @@ class RailCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/rail_v52_0",
         }
     )
-    payment: None | Payment1 = field(
+    payment: Payment1 | None = field(
         default=None,
         metadata={
             "name": "Payment",
@@ -57,7 +57,7 @@ class RailCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    rail_fare_note_list: None | RailFareNoteList = field(
+    rail_fare_note_list: RailFareNoteList | None = field(
         default=None,
         metadata={
             "name": "RailFareNoteList",
@@ -65,7 +65,7 @@ class RailCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/rail_v52_0",
         },
     )
-    host_token_list: None | HostTokenList1 = field(
+    host_token_list: HostTokenList1 | None = field(
         default=None,
         metadata={
             "name": "HostTokenList",

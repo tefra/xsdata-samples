@@ -24,21 +24,21 @@ class SupplierRate(TypeVehicleRates):
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    discount_amount: None | str = field(
+    discount_amount: str | None = field(
         default=None,
         metadata={
             "name": "DiscountAmount",
             "type": "Attribute",
         },
     )
-    mandatory_charge_total: None | str = field(
+    mandatory_charge_total: str | None = field(
         default=None,
         metadata={
             "name": "MandatoryChargeTotal",
             "type": "Attribute",
         },
     )
-    approximate_total: None | str = field(
+    approximate_total: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotal",

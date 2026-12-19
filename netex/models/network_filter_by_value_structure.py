@@ -63,7 +63,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkFilterByValueStructure(ObjectFilterByValueStructure):
-    network_ref: None | NetworkRef = field(
+    network_ref: NetworkRef | None = field(
         default=None,
         metadata={
             "name": "NetworkRef",
@@ -71,7 +71,7 @@ class NetworkFilterByValueStructure(ObjectFilterByValueStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    places: None | NetworkFilterByValueStructure.Places = field(
+    places: NetworkFilterByValueStructure.Places | None = field(
         default=None,
         metadata={
             "type": "Element",

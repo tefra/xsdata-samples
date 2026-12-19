@@ -90,14 +90,14 @@ class BranchGroupInfo1(TypeProfileInfo1):
             "max_length": 25,
         }
     )
-    profile_sync_to: None | bool = field(
+    profile_sync_to: bool | None = field(
         default=None,
         metadata={
             "name": "ProfileSyncTo",
             "type": "Attribute",
         },
     )
-    profile_sync_from: None | bool = field(
+    profile_sync_from: bool | None = field(
         default=None,
         metadata={
             "name": "ProfileSyncFrom",

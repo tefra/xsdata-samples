@@ -105,7 +105,7 @@ class TCredPres:
             "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
         }
     )
-    v_cred_pres: None | str = field(
+    v_cred_pres: str | None = field(
         default=None,
         metadata={
             "name": "vCredPres",
@@ -115,7 +115,7 @@ class TCredPres:
             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
         },
     )
-    v_cred_pres_cond_sus: None | str = field(
+    v_cred_pres_cond_sus: str | None = field(
         default=None,
         metadata={
             "name": "vCredPresCondSus",
@@ -138,7 +138,7 @@ class TDevTrib:
         na própria Nota Fiscal / Fatura)
     """
 
-    p_dev_trib: None | str = field(
+    p_dev_trib: str | None = field(
         default=None,
         metadata={
             "name": "pDevTrib",
@@ -254,7 +254,7 @@ class TIBSCBSMonoTot:
             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
         }
     )
-    g_ibs: None | TIBSCBSMonoTot.GIBS = field(
+    g_ibs: TIBSCBSMonoTot.GIBS | None = field(
         default=None,
         metadata={
             "name": "gIBS",
@@ -262,7 +262,7 @@ class TIBSCBSMonoTot:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_cbs: None | TIBSCBSMonoTot.GCBS = field(
+    g_cbs: TIBSCBSMonoTot.GCBS | None = field(
         default=None,
         metadata={
             "name": "gCBS",
@@ -270,7 +270,7 @@ class TIBSCBSMonoTot:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_mono: None | TIBSCBSMonoTot.GMono = field(
+    g_mono: TIBSCBSMonoTot.GMono | None = field(
         default=None,
         metadata={
             "name": "gMono",
@@ -278,7 +278,7 @@ class TIBSCBSMonoTot:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_estorno_cred: None | TIBSCBSMonoTot.GEstornoCred = field(
+    g_estorno_cred: TIBSCBSMonoTot.GEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -286,7 +286,7 @@ class TIBSCBSMonoTot:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_trib_sn: None | TIBSCBSMonoTot.GTribSN = field(
+    g_trib_sn: TIBSCBSMonoTot.GTribSN | None = field(
         default=None,
         metadata={
             "name": "gTribSN",
@@ -636,7 +636,7 @@ class TIBSCBSTot:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    g_estorno_cred: None | TIBSCBSTot.GEstornoCred = field(
+    g_estorno_cred: TIBSCBSTot.GEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -846,7 +846,7 @@ class TIS:
             "pattern": r"\d{6}",
         }
     )
-    v_bcis: None | str = field(
+    v_bcis: str | None = field(
         default=None,
         metadata={
             "name": "vBCIS",
@@ -856,7 +856,7 @@ class TIS:
             "pattern": r"0|0\.[0-9]{2}|[1-9]{1}[0-9]{0,12}(\.[0-9]{2})?",
         },
     )
-    p_is: None | str = field(
+    p_is: str | None = field(
         default=None,
         metadata={
             "name": "pIS",
@@ -866,7 +866,7 @@ class TIS:
             "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
         },
     )
-    ad_rem_is: None | str = field(
+    ad_rem_is: str | None = field(
         default=None,
         metadata={
             "name": "adRemIS",
@@ -876,7 +876,7 @@ class TIS:
             "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
         },
     )
-    u_trib: None | str = field(
+    u_trib: str | None = field(
         default=None,
         metadata={
             "name": "uTrib",
@@ -888,7 +888,7 @@ class TIS:
             "pattern": r"[!-ÿ]{1}[ -ÿ]{0,}[!-ÿ]{1}|[!-ÿ]{1}",
         },
     )
-    q_trib: None | str = field(
+    q_trib: str | None = field(
         default=None,
         metadata={
             "name": "qTrib",
@@ -898,7 +898,7 @@ class TIS:
             "pattern": r"0\.[1-9]{1}[0-9]{3}|0\.[0-9]{3}[1-9]{1}|0\.[0-9]{2}[1-9]{1}[0-9]{1}|0\.[0-9]{1}[1-9]{1}[0-9]{2}|[1-9]{1}[0-9]{0,10}(\.[0-9]{4})?",
         },
     )
-    v_is: None | str = field(
+    v_is: str | None = field(
         default=None,
         metadata={
             "name": "vIS",
@@ -955,7 +955,7 @@ class TMonofasia:
     :ivar v_tot_cbsmono_item: Total da CBS Monofásica.
     """
 
-    g_ibsmono_ad_rem: None | TMonofasia.GIBSMonoAdRem = field(
+    g_ibsmono_ad_rem: TMonofasia.GIBSMonoAdRem | None = field(
         default=None,
         metadata={
             "name": "gIBSMonoAdRem",
@@ -963,7 +963,7 @@ class TMonofasia:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibsmono_ad_valorem: None | TMonofasia.GIBSMonoAdValorem = field(
+    g_ibsmono_ad_valorem: TMonofasia.GIBSMonoAdValorem | None = field(
         default=None,
         metadata={
             "name": "gIBSMonoAdValorem",
@@ -971,7 +971,7 @@ class TMonofasia:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_cbsmono_ad_rem: None | TMonofasia.GCBSMonoAdRem = field(
+    g_cbsmono_ad_rem: TMonofasia.GCBSMonoAdRem | None = field(
         default=None,
         metadata={
             "name": "gCBSMonoAdRem",
@@ -979,7 +979,7 @@ class TMonofasia:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_cbsmono_ad_valorem: None | TMonofasia.GCBSMonoAdValorem = field(
+    g_cbsmono_ad_valorem: TMonofasia.GCBSMonoAdValorem | None = field(
         default=None,
         metadata={
             "name": "gCBSMonoAdValorem",
@@ -1020,7 +1020,7 @@ class TMonofasia:
             obrigatório
         """
 
-        g_mono_padrao: None | TMonofasia.GIBSMonoAdRem.GMonoPadrao = field(
+        g_mono_padrao: TMonofasia.GIBSMonoAdRem.GMonoPadrao | None = field(
             default=None,
             metadata={
                 "name": "gMonoPadrao",
@@ -1028,7 +1028,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_mono_reten: None | TMonofasia.GIBSMonoAdRem.GMonoReten = field(
+        g_mono_reten: TMonofasia.GIBSMonoAdRem.GMonoReten | None = field(
             default=None,
             metadata={
                 "name": "gMonoReten",
@@ -1036,7 +1036,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_mono_ret: None | TMonofasia.GIBSMonoAdRem.GMonoRet = field(
+        g_mono_ret: TMonofasia.GIBSMonoAdRem.GMonoRet | None = field(
             default=None,
             metadata={
                 "name": "gMonoRet",
@@ -1044,7 +1044,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        gp_bio_diferenca: None | TMonofasia.GIBSMonoAdRem.GpBioDiferenca = (
+        gp_bio_diferenca: TMonofasia.GIBSMonoAdRem.GpBioDiferenca | None = (
             field(
                 default=None,
                 metadata={
@@ -1188,7 +1188,7 @@ class TMonofasia:
             obrigatório
         """
 
-        g_mono_padrao: None | TMonofasia.GIBSMonoAdValorem.GMonoPadrao = field(
+        g_mono_padrao: TMonofasia.GIBSMonoAdValorem.GMonoPadrao | None = field(
             default=None,
             metadata={
                 "name": "gMonoPadrao",
@@ -1196,7 +1196,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_mono_reten: None | TMonofasia.GIBSMonoAdValorem.GMonoReten = field(
+        g_mono_reten: TMonofasia.GIBSMonoAdValorem.GMonoReten | None = field(
             default=None,
             metadata={
                 "name": "gMonoReten",
@@ -1204,7 +1204,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_mono_ret: None | TMonofasia.GIBSMonoAdValorem.GMonoRet = field(
+        g_mono_ret: TMonofasia.GIBSMonoAdValorem.GMonoRet | None = field(
             default=None,
             metadata={
                 "name": "gMonoRet",
@@ -1213,7 +1213,7 @@ class TMonofasia:
             },
         )
         gp_bio_diferenca: (
-            None | TMonofasia.GIBSMonoAdValorem.GpBioDiferenca
+            TMonofasia.GIBSMonoAdValorem.GpBioDiferenca | None
         ) = field(
             default=None,
             metadata={
@@ -1379,7 +1379,7 @@ class TMonofasia:
             obrigatório
         """
 
-        g_mono_padrao: None | TMonofasia.GCBSMonoAdRem.GMonoPadrao = field(
+        g_mono_padrao: TMonofasia.GCBSMonoAdRem.GMonoPadrao | None = field(
             default=None,
             metadata={
                 "name": "gMonoPadrao",
@@ -1387,7 +1387,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_mono_reten: None | TMonofasia.GCBSMonoAdRem.GMonoReten = field(
+        g_mono_reten: TMonofasia.GCBSMonoAdRem.GMonoReten | None = field(
             default=None,
             metadata={
                 "name": "gMonoReten",
@@ -1395,7 +1395,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_mono_ret: None | TMonofasia.GCBSMonoAdRem.GMonoRet = field(
+        g_mono_ret: TMonofasia.GCBSMonoAdRem.GMonoRet | None = field(
             default=None,
             metadata={
                 "name": "gMonoRet",
@@ -1403,7 +1403,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        gp_bio_diferenca: None | TMonofasia.GCBSMonoAdRem.GpBioDiferenca = (
+        gp_bio_diferenca: TMonofasia.GCBSMonoAdRem.GpBioDiferenca | None = (
             field(
                 default=None,
                 metadata={
@@ -1547,7 +1547,7 @@ class TMonofasia:
             obrigatório
         """
 
-        g_mono_padrao: None | TMonofasia.GCBSMonoAdValorem.GMonoPadrao = field(
+        g_mono_padrao: TMonofasia.GCBSMonoAdValorem.GMonoPadrao | None = field(
             default=None,
             metadata={
                 "name": "gMonoPadrao",
@@ -1555,7 +1555,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_mono_reten: None | TMonofasia.GCBSMonoAdValorem.GMonoReten = field(
+        g_mono_reten: TMonofasia.GCBSMonoAdValorem.GMonoReten | None = field(
             default=None,
             metadata={
                 "name": "gMonoReten",
@@ -1563,7 +1563,7 @@ class TMonofasia:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_mono_ret: None | TMonofasia.GCBSMonoAdValorem.GMonoRet = field(
+        g_mono_ret: TMonofasia.GCBSMonoAdValorem.GMonoRet | None = field(
             default=None,
             metadata={
                 "name": "gMonoRet",
@@ -1572,7 +1572,7 @@ class TMonofasia:
             },
         )
         gp_bio_diferenca: (
-            None | TMonofasia.GCBSMonoAdValorem.GpBioDiferenca
+            TMonofasia.GCBSMonoAdValorem.GpBioDiferenca | None
         ) = field(
             default=None,
             metadata={
@@ -2066,7 +2066,7 @@ class TTribSN:
         para o Simples Nacional
     """
 
-    g_ibssn: None | TTribSN.GIBSSN = field(
+    g_ibssn: TTribSN.GIBSSN | None = field(
         default=None,
         metadata={
             "name": "gIBSSN",
@@ -2163,7 +2163,7 @@ class TALCZFMCBSNFe:
             "white_space": "preserve",
         }
     )
-    n_proc_suframa: None | str = field(
+    n_proc_suframa: str | None = field(
         default=None,
         metadata={
             "name": "nProcSuframa",
@@ -2252,7 +2252,7 @@ class TCIBS:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    g_trib_regular: None | TTribRegular = field(
+    g_trib_regular: TTribRegular | None = field(
         default=None,
         metadata={
             "name": "gTribRegular",
@@ -2260,7 +2260,7 @@ class TCIBS:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_trib_compra_gov: None | TTribCompraGov = field(
+    g_trib_compra_gov: TTribCompraGov | None = field(
         default=None,
         metadata={
             "name": "gTribCompraGov",
@@ -2295,7 +2295,7 @@ class TCIBS:
                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
             }
         )
-        g_dif: None | TDif = field(
+        g_dif: TDif | None = field(
             default=None,
             metadata={
                 "name": "gDif",
@@ -2303,7 +2303,7 @@ class TCIBS:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_dev_trib: None | TDevTrib = field(
+        g_dev_trib: TDevTrib | None = field(
             default=None,
             metadata={
                 "name": "gDevTrib",
@@ -2311,7 +2311,7 @@ class TCIBS:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_red: None | TRed = field(
+        g_red: TRed | None = field(
             default=None,
             metadata={
                 "name": "gRed",
@@ -2319,7 +2319,7 @@ class TCIBS:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_alczfmcbs: None | TALCZFMCBS = field(
+        g_alczfmcbs: TALCZFMCBS | None = field(
             default=None,
             metadata={
                 "name": "gALCZFMCBS",
@@ -2357,7 +2357,7 @@ class TCIBS:
                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
             }
         )
-        g_dif: None | TDif = field(
+        g_dif: TDif | None = field(
             default=None,
             metadata={
                 "name": "gDif",
@@ -2365,7 +2365,7 @@ class TCIBS:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_dev_trib: None | TDevTrib = field(
+        g_dev_trib: TDevTrib | None = field(
             default=None,
             metadata={
                 "name": "gDevTrib",
@@ -2373,7 +2373,7 @@ class TCIBS:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_red: None | TRed = field(
+        g_red: TRed | None = field(
             default=None,
             metadata={
                 "name": "gRed",
@@ -2410,7 +2410,7 @@ class TCIBS:
                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
             }
         )
-        g_dif: None | TDif = field(
+        g_dif: TDif | None = field(
             default=None,
             metadata={
                 "name": "gDif",
@@ -2418,7 +2418,7 @@ class TCIBS:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_dev_trib: None | TDevTrib = field(
+        g_dev_trib: TDevTrib | None = field(
             default=None,
             metadata={
                 "name": "gDevTrib",
@@ -2426,7 +2426,7 @@ class TCIBS:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_red: None | TRed = field(
+        g_red: TRed | None = field(
             default=None,
             metadata={
                 "name": "gRed",
@@ -2643,7 +2643,7 @@ class TCredPresOper:
             "pattern": r"\d{2}",
         }
     )
-    g_ibscred_pres: None | TCredPres = field(
+    g_ibscred_pres: TCredPres | None = field(
         default=None,
         metadata={
             "name": "gIBSCredPres",
@@ -2651,7 +2651,7 @@ class TCredPresOper:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_cbscred_pres: None | TCredPres = field(
+    g_cbscred_pres: TCredPres | None = field(
         default=None,
         metadata={
             "name": "gCBSCredPres",
@@ -2721,7 +2721,7 @@ class TCIBSNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         }
     )
-    g_trib_regular: None | TTribRegular = field(
+    g_trib_regular: TTribRegular | None = field(
         default=None,
         metadata={
             "name": "gTribRegular",
@@ -2729,7 +2729,7 @@ class TCIBSNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_trib_compra_gov: None | TTribCompraGov = field(
+    g_trib_compra_gov: TTribCompraGov | None = field(
         default=None,
         metadata={
             "name": "gTribCompraGov",
@@ -2764,7 +2764,7 @@ class TCIBSNFe:
                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
             }
         )
-        g_dif: None | TDif = field(
+        g_dif: TDif | None = field(
             default=None,
             metadata={
                 "name": "gDif",
@@ -2772,7 +2772,7 @@ class TCIBSNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_dev_trib: None | TDevTrib = field(
+        g_dev_trib: TDevTrib | None = field(
             default=None,
             metadata={
                 "name": "gDevTrib",
@@ -2780,7 +2780,7 @@ class TCIBSNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_red: None | TRed = field(
+        g_red: TRed | None = field(
             default=None,
             metadata={
                 "name": "gRed",
@@ -2788,7 +2788,7 @@ class TCIBSNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_alczfmcbs: None | TALCZFMCBSNFe = field(
+        g_alczfmcbs: TALCZFMCBSNFe | None = field(
             default=None,
             metadata={
                 "name": "gALCZFMCBS",
@@ -2826,7 +2826,7 @@ class TCIBSNFe:
                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
             }
         )
-        g_dif: None | TDif = field(
+        g_dif: TDif | None = field(
             default=None,
             metadata={
                 "name": "gDif",
@@ -2834,7 +2834,7 @@ class TCIBSNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_dev_trib: None | TDevTrib = field(
+        g_dev_trib: TDevTrib | None = field(
             default=None,
             metadata={
                 "name": "gDevTrib",
@@ -2842,7 +2842,7 @@ class TCIBSNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_red: None | TRed = field(
+        g_red: TRed | None = field(
             default=None,
             metadata={
                 "name": "gRed",
@@ -2879,7 +2879,7 @@ class TCIBSNFe:
                 "pattern": r"0|0\.[0-9]{2,4}|[1-9]{1}[0-9]{0,2}(\.[0-9]{2,4})?",
             }
         )
-        g_dif: None | TDif = field(
+        g_dif: TDif | None = field(
             default=None,
             metadata={
                 "name": "gDif",
@@ -2887,7 +2887,7 @@ class TCIBSNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_dev_trib: None | TDevTrib = field(
+        g_dev_trib: TDevTrib | None = field(
             default=None,
             metadata={
                 "name": "gDevTrib",
@@ -2895,7 +2895,7 @@ class TCIBSNFe:
                 "namespace": "http://www.portalfiscal.inf.br/nfe",
             },
         )
-        g_red: None | TRed = field(
+        g_red: TRed | None = field(
             default=None,
             metadata={
                 "name": "gRed",
@@ -2944,7 +2944,7 @@ class TTribBPe:
             "pattern": r"\d{6}",
         }
     )
-    ind_doacao: None | TIndDoacao = field(
+    ind_doacao: TIndDoacao | None = field(
         default=None,
         metadata={
             "name": "indDoacao",
@@ -2952,7 +2952,7 @@ class TTribBPe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbs: None | TCIBS = field(
+    g_ibscbs: TCIBS | None = field(
         default=None,
         metadata={
             "name": "gIBSCBS",
@@ -2960,7 +2960,7 @@ class TTribBPe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_estorno_cred: None | TEstornoCred = field(
+    g_estorno_cred: TEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -3000,7 +3000,7 @@ class TTribCTe:
             "pattern": r"\d{6}",
         }
     )
-    ind_doacao: None | TIndDoacao = field(
+    ind_doacao: TIndDoacao | None = field(
         default=None,
         metadata={
             "name": "indDoacao",
@@ -3008,7 +3008,7 @@ class TTribCTe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbs: None | TCIBS = field(
+    g_ibscbs: TCIBS | None = field(
         default=None,
         metadata={
             "name": "gIBSCBS",
@@ -3016,7 +3016,7 @@ class TTribCTe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_estorno_cred: None | TEstornoCred = field(
+    g_estorno_cred: TEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -3056,7 +3056,7 @@ class TTribNF3e:
             "pattern": r"\d{6}",
         }
     )
-    ind_doacao: None | TIndDoacao = field(
+    ind_doacao: TIndDoacao | None = field(
         default=None,
         metadata={
             "name": "indDoacao",
@@ -3064,7 +3064,7 @@ class TTribNF3e:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbs: None | TCIBS = field(
+    g_ibscbs: TCIBS | None = field(
         default=None,
         metadata={
             "name": "gIBSCBS",
@@ -3072,7 +3072,7 @@ class TTribNF3e:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_estorno_cred: None | TEstornoCred = field(
+    g_estorno_cred: TEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -3112,7 +3112,7 @@ class TTribNFAg:
             "pattern": r"\d{6}",
         }
     )
-    ind_doacao: None | TIndDoacao = field(
+    ind_doacao: TIndDoacao | None = field(
         default=None,
         metadata={
             "name": "indDoacao",
@@ -3120,7 +3120,7 @@ class TTribNFAg:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbs: None | TCIBS = field(
+    g_ibscbs: TCIBS | None = field(
         default=None,
         metadata={
             "name": "gIBSCBS",
@@ -3128,7 +3128,7 @@ class TTribNFAg:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_estorno_cred: None | TEstornoCred = field(
+    g_estorno_cred: TEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -3168,7 +3168,7 @@ class TTribNFCom:
             "pattern": r"\d{6}",
         }
     )
-    ind_doacao: None | TIndDoacao = field(
+    ind_doacao: TIndDoacao | None = field(
         default=None,
         metadata={
             "name": "indDoacao",
@@ -3176,7 +3176,7 @@ class TTribNFCom:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbs: None | TCIBS = field(
+    g_ibscbs: TCIBS | None = field(
         default=None,
         metadata={
             "name": "gIBSCBS",
@@ -3184,7 +3184,7 @@ class TTribNFCom:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_estorno_cred: None | TEstornoCred = field(
+    g_estorno_cred: TEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -3224,7 +3224,7 @@ class TTribNFGas:
             "pattern": r"\d{6}",
         }
     )
-    ind_doacao: None | TIndDoacao = field(
+    ind_doacao: TIndDoacao | None = field(
         default=None,
         metadata={
             "name": "indDoacao",
@@ -3232,7 +3232,7 @@ class TTribNFGas:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbs: None | TCIBS = field(
+    g_ibscbs: TCIBS | None = field(
         default=None,
         metadata={
             "name": "gIBSCBS",
@@ -3240,7 +3240,7 @@ class TTribNFGas:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_estorno_cred: None | TEstornoCred = field(
+    g_estorno_cred: TEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -3281,7 +3281,7 @@ class TTribNFCe:
             "pattern": r"\d{6}",
         }
     )
-    ind_doacao: None | TIndDoacao = field(
+    ind_doacao: TIndDoacao | None = field(
         default=None,
         metadata={
             "name": "indDoacao",
@@ -3289,7 +3289,7 @@ class TTribNFCe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbs: None | TCIBSNFe = field(
+    g_ibscbs: TCIBSNFe | None = field(
         default=None,
         metadata={
             "name": "gIBSCBS",
@@ -3297,7 +3297,7 @@ class TTribNFCe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_trib_sn: None | TTribSN = field(
+    g_trib_sn: TTribSN | None = field(
         default=None,
         metadata={
             "name": "gTribSN",
@@ -3348,7 +3348,7 @@ class TTribNFe:
             "pattern": r"\d{6}",
         }
     )
-    ind_doacao: None | TIndDoacao = field(
+    ind_doacao: TIndDoacao | None = field(
         default=None,
         metadata={
             "name": "indDoacao",
@@ -3356,7 +3356,7 @@ class TTribNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbs: None | TCIBSNFe = field(
+    g_ibscbs: TCIBSNFe | None = field(
         default=None,
         metadata={
             "name": "gIBSCBS",
@@ -3364,7 +3364,7 @@ class TTribNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ibscbsmono: None | TMonofasia = field(
+    g_ibscbsmono: TMonofasia | None = field(
         default=None,
         metadata={
             "name": "gIBSCBSMono",
@@ -3372,7 +3372,7 @@ class TTribNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_transf_cred: None | TTransfCred = field(
+    g_transf_cred: TTransfCred | None = field(
         default=None,
         metadata={
             "name": "gTransfCred",
@@ -3380,7 +3380,7 @@ class TTribNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_ajuste_compet: None | TAjusteCompet = field(
+    g_ajuste_compet: TAjusteCompet | None = field(
         default=None,
         metadata={
             "name": "gAjusteCompet",
@@ -3388,7 +3388,7 @@ class TTribNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_trib_sn: None | TTribSN = field(
+    g_trib_sn: TTribSN | None = field(
         default=None,
         metadata={
             "name": "gTribSN",
@@ -3396,7 +3396,7 @@ class TTribNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_estorno_cred: None | TEstornoCred = field(
+    g_estorno_cred: TEstornoCred | None = field(
         default=None,
         metadata={
             "name": "gEstornoCred",
@@ -3404,7 +3404,7 @@ class TTribNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_cred_pres_oper: None | TCredPresOper = field(
+    g_cred_pres_oper: TCredPresOper | None = field(
         default=None,
         metadata={
             "name": "gCredPresOper",
@@ -3412,7 +3412,7 @@ class TTribNFe:
             "namespace": "http://www.portalfiscal.inf.br/nfe",
         },
     )
-    g_cred_pres_ibszfm: None | TCredPresIBSZFM = field(
+    g_cred_pres_ibszfm: TCredPresIBSZFM | None = field(
         default=None,
         metadata={
             "name": "gCredPresIBSZFM",

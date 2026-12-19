@@ -71,7 +71,7 @@ class CalibrationParameterValue:
     class Meta:
         name = "CALIBRATION-PARAMETER-VALUE"
 
-    appl_init_value: None | CalibrationParameterValue.ApplInitValue = field(
+    appl_init_value: CalibrationParameterValue.ApplInitValue | None = field(
         default=None,
         metadata={
             "name": "APPL-INIT-VALUE",
@@ -79,7 +79,7 @@ class CalibrationParameterValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    impl_init_value: None | CalibrationParameterValue.ImplInitValue = field(
+    impl_init_value: CalibrationParameterValue.ImplInitValue | None = field(
         default=None,
         metadata={
             "name": "IMPL-INIT-VALUE",
@@ -88,7 +88,7 @@ class CalibrationParameterValue:
         },
     )
     initialized_parameter_ref: (
-        None | CalibrationParameterValue.InitializedParameterRef
+        CalibrationParameterValue.InitializedParameterRef | None
     ) = field(
         default=None,
         metadata={
@@ -97,7 +97,7 @@ class CalibrationParameterValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -105,14 +105,14 @@ class CalibrationParameterValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -124,7 +124,7 @@ class CalibrationParameterValue:
     @dataclass(kw_only=True)
     class ApplInitValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -134,7 +134,7 @@ class CalibrationParameterValue:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -144,7 +144,7 @@ class CalibrationParameterValue:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -153,7 +153,7 @@ class CalibrationParameterValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -162,7 +162,7 @@ class CalibrationParameterValue:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -171,7 +171,7 @@ class CalibrationParameterValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -180,7 +180,7 @@ class CalibrationParameterValue:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -190,7 +190,7 @@ class CalibrationParameterValue:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -199,7 +199,7 @@ class CalibrationParameterValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -209,7 +209,7 @@ class CalibrationParameterValue:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -217,7 +217,7 @@ class CalibrationParameterValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -227,7 +227,7 @@ class CalibrationParameterValue:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",
@@ -239,7 +239,7 @@ class CalibrationParameterValue:
     @dataclass(kw_only=True)
     class ImplInitValue:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -249,7 +249,7 @@ class CalibrationParameterValue:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -259,7 +259,7 @@ class CalibrationParameterValue:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -268,7 +268,7 @@ class CalibrationParameterValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -277,7 +277,7 @@ class CalibrationParameterValue:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -286,7 +286,7 @@ class CalibrationParameterValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -295,7 +295,7 @@ class CalibrationParameterValue:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -305,7 +305,7 @@ class CalibrationParameterValue:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -314,7 +314,7 @@ class CalibrationParameterValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -324,7 +324,7 @@ class CalibrationParameterValue:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -332,7 +332,7 @@ class CalibrationParameterValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -342,7 +342,7 @@ class CalibrationParameterValue:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",

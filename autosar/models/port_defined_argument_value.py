@@ -55,7 +55,7 @@ class PortDefinedArgumentValue:
     class Meta:
         name = "PORT-DEFINED-ARGUMENT-VALUE"
 
-    value: None | PortDefinedArgumentValue.Value = field(
+    value: PortDefinedArgumentValue.Value | None = field(
         default=None,
         metadata={
             "name": "VALUE",
@@ -63,7 +63,7 @@ class PortDefinedArgumentValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value_type_tref: None | PortDefinedArgumentValue.ValueTypeTref = field(
+    value_type_tref: PortDefinedArgumentValue.ValueTypeTref | None = field(
         default=None,
         metadata={
             "name": "VALUE-TYPE-TREF",
@@ -71,14 +71,14 @@ class PortDefinedArgumentValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -90,7 +90,7 @@ class PortDefinedArgumentValue:
     @dataclass(kw_only=True)
     class Value:
         application_assoc_map_value_specification: (
-            None | ApplicationAssocMapValueSpecification
+            ApplicationAssocMapValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -100,7 +100,7 @@ class PortDefinedArgumentValue:
             },
         )
         application_rule_based_value_specification: (
-            None | ApplicationRuleBasedValueSpecification
+            ApplicationRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -110,7 +110,7 @@ class PortDefinedArgumentValue:
             },
         )
         application_value_specification: (
-            None | ApplicationValueSpecification
+            ApplicationValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -119,7 +119,7 @@ class PortDefinedArgumentValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        array_value_specification: None | ArrayValueSpecification = field(
+        array_value_specification: ArrayValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "ARRAY-VALUE-SPECIFICATION",
@@ -128,7 +128,7 @@ class PortDefinedArgumentValue:
             },
         )
         composite_rule_based_value_specification: (
-            None | CompositeRuleBasedValueSpecification
+            CompositeRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -137,7 +137,7 @@ class PortDefinedArgumentValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        constant_reference: None | ConstantReference = field(
+        constant_reference: ConstantReference | None = field(
             default=None,
             metadata={
                 "name": "CONSTANT-REFERENCE",
@@ -146,7 +146,7 @@ class PortDefinedArgumentValue:
             },
         )
         not_available_value_specification: (
-            None | NotAvailableValueSpecification
+            NotAvailableValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -156,7 +156,7 @@ class PortDefinedArgumentValue:
             },
         )
         numerical_rule_based_value_specification: (
-            None | NumericalRuleBasedValueSpecification
+            NumericalRuleBasedValueSpecification | None
         ) = field(
             default=None,
             metadata={
@@ -165,7 +165,7 @@ class PortDefinedArgumentValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        numerical_value_specification: None | NumericalValueSpecification = (
+        numerical_value_specification: NumericalValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -175,7 +175,7 @@ class PortDefinedArgumentValue:
                 },
             )
         )
-        record_value_specification: None | RecordValueSpecification = field(
+        record_value_specification: RecordValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "RECORD-VALUE-SPECIFICATION",
@@ -183,7 +183,7 @@ class PortDefinedArgumentValue:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        reference_value_specification: None | ReferenceValueSpecification = (
+        reference_value_specification: ReferenceValueSpecification | None = (
             field(
                 default=None,
                 metadata={
@@ -193,7 +193,7 @@ class PortDefinedArgumentValue:
                 },
             )
         )
-        text_value_specification: None | TextValueSpecification = field(
+        text_value_specification: TextValueSpecification | None = field(
             default=None,
             metadata={
                 "name": "TEXT-VALUE-SPECIFICATION",

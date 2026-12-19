@@ -30,42 +30,42 @@ class RailRefundInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    refund_amount: None | str = field(
+    refund_amount: str | None = field(
         default=None,
         metadata={
             "name": "RefundAmount",
             "type": "Attribute",
         },
     )
-    cancellation_fee: None | str = field(
+    cancellation_fee: str | None = field(
         default=None,
         metadata={
             "name": "CancellationFee",
             "type": "Attribute",
         },
     )
-    refund: None | bool = field(
+    refund: bool | None = field(
         default=None,
         metadata={
             "name": "Refund",
             "type": "Attribute",
         },
     )
-    retain: None | bool = field(
+    retain: bool | None = field(
         default=None,
         metadata={
             "name": "Retain",
             "type": "Attribute",
         },
     )
-    retain_amount: None | str = field(
+    retain_amount: str | None = field(
         default=None,
         metadata={
             "name": "RetainAmount",
             "type": "Attribute",
         },
     )
-    net_amount: None | str = field(
+    net_amount: str | None = field(
         default=None,
         metadata={
             "name": "NetAmount",

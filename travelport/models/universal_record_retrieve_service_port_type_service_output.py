@@ -28,7 +28,7 @@ class UniversalRecordRetrieveServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        universal_record_retrieve_rsp: None | UniversalRecordRetrieveRsp = (
+        universal_record_retrieve_rsp: UniversalRecordRetrieveRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -39,8 +39,8 @@ class UniversalRecordRetrieveServicePortTypeServiceOutput:
             )
         )
         fault: (
-            None
-            | UniversalRecordRetrieveServicePortTypeServiceOutput.Body.Fault
+            UniversalRecordRetrieveServicePortTypeServiceOutput.Body.Fault
+            | None
         ) = field(
             default=None,
             metadata={
@@ -63,7 +63,7 @@ class UniversalRecordRetrieveServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -71,8 +71,8 @@ class UniversalRecordRetrieveServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | UniversalRecordRetrieveServicePortTypeServiceOutput.Body.Fault.Detail
+                UniversalRecordRetrieveServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -83,7 +83,7 @@ class UniversalRecordRetrieveServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",
@@ -92,7 +92,7 @@ class UniversalRecordRetrieveServicePortTypeServiceOutput:
                     },
                 )
                 universal_record_error_info: (
-                    None | UniversalRecordErrorInfo
+                    UniversalRecordErrorInfo | None
                 ) = field(
                     default=None,
                     metadata={

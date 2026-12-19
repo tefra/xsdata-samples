@@ -47,7 +47,7 @@ class AlertCMethod4Linear(AlertCLinear):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    alert_cmethod4_linear_extension: None | ExtensionType = field(
+    alert_cmethod4_linear_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "alertCMethod4LinearExtension",

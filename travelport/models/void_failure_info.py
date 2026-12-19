@@ -17,7 +17,7 @@ class VoidFailureInfo:
             "type": "Attribute",
         }
     )
-    code: None | int = field(
+    code: int | None = field(
         default=None,
         metadata={
             "name": "Code",

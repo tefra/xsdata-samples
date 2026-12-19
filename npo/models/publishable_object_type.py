@@ -14,48 +14,48 @@ class PublishableObjectType:
     class Meta:
         name = "publishableObjectType"
 
-    urn: None | str = field(
+    urn: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    publish_start: None | XmlDateTime = field(
+    publish_start: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStart",
             "type": "Attribute",
         },
     )
-    publish_stop: None | XmlDateTime = field(
+    publish_stop: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishStop",
             "type": "Attribute",
         },
     )
-    publish_date: None | XmlDateTime = field(
+    publish_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "publishDate",
             "type": "Attribute",
         },
     )
-    creation_date: None | XmlDateTime = field(
+    creation_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "creationDate",
             "type": "Attribute",
         },
     )
-    last_modified: None | XmlDateTime = field(
+    last_modified: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "lastModified",
             "type": "Attribute",
         },
     )
-    workflow: None | WorkflowEnumType = field(
+    workflow: WorkflowEnumType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

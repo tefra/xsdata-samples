@@ -31,7 +31,7 @@ class ConnectingJourneyDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    departure_time_or_frequency: None | XmlTime | FrequencyStructure = field(
+    departure_time_or_frequency: XmlTime | FrequencyStructure | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -49,7 +49,7 @@ class ConnectingJourneyDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -57,7 +57,7 @@ class ConnectingJourneyDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destination_display_view: None | DestinationDisplayView = field(
+    destination_display_view: DestinationDisplayView | None = field(
         default=None,
         metadata={
             "name": "DestinationDisplayView",
@@ -65,7 +65,7 @@ class ConnectingJourneyDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_type_ref: None | FareDayTypeRef | DayTypeRef = field(
+    day_type_ref: FareDayTypeRef | DayTypeRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -84,11 +84,11 @@ class ConnectingJourneyDerivedViewStructure(DerivedViewStructure):
         },
     )
     journey_pattern_ref: (
-        None
-        | ServiceJourneyPatternRef
+        ServiceJourneyPatternRef
         | ServicePatternRef
         | DeadRunJourneyPatternRef
         | JourneyPatternRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -117,7 +117,7 @@ class ConnectingJourneyDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    connecting_order: None | int = field(
+    connecting_order: int | None = field(
         default=None,
         metadata={
             "name": "ConnectingOrder",
@@ -125,7 +125,7 @@ class ConnectingJourneyDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    connecting_visit_number: None | int = field(
+    connecting_visit_number: int | None = field(
         default=None,
         metadata={
             "name": "ConnectingVisitNumber",

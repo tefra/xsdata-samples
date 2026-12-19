@@ -45,7 +45,7 @@ class AutosarEngineeringObject:
     class Meta:
         name = "AUTOSAR-ENGINEERING-OBJECT"
 
-    short_label: None | NmtokenString = field(
+    short_label: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -53,7 +53,7 @@ class AutosarEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | NmtokenString = field(
+    category: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -61,7 +61,7 @@ class AutosarEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    revision_labels: None | AutosarEngineeringObject.RevisionLabels = field(
+    revision_labels: AutosarEngineeringObject.RevisionLabels | None = field(
         default=None,
         metadata={
             "name": "REVISION-LABELS",
@@ -69,7 +69,7 @@ class AutosarEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    domain: None | NmtokenString = field(
+    domain: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "DOMAIN",
@@ -77,14 +77,14 @@ class AutosarEngineeringObject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

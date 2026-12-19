@@ -18,7 +18,7 @@ class AccountInformation5:
         name = "AccountInformation"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    address: None | TypeStructuredAddress6 = field(
+    address: TypeStructuredAddress6 | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -33,7 +33,7 @@ class AccountInformation5:
             "max_occurs": 999,
         },
     )
-    account_name: None | str = field(
+    account_name: str | None = field(
         default=None,
         metadata={
             "name": "AccountName",

@@ -26,7 +26,7 @@ class VoidDocumentInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    document_number: None | str = field(
+    document_number: str | None = field(
         default=None,
         metadata={
             "name": "DocumentNumber",
@@ -35,7 +35,7 @@ class VoidDocumentInfo:
             "max_length": 13,
         },
     )
-    document_type: None | VoidDocumentInfoDocumentType = field(
+    document_type: VoidDocumentInfoDocumentType | None = field(
         default=None,
         metadata={
             "name": "DocumentType",

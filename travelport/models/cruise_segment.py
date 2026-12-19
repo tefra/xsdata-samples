@@ -41,7 +41,7 @@ class CruiseSegment(Segment1):
             "type": "Element",
         }
     )
-    vendor: None | str = field(
+    vendor: str | None = field(
         default=None,
         metadata={
             "name": "Vendor",
@@ -50,7 +50,7 @@ class CruiseSegment(Segment1):
             "max_length": 3,
         },
     )
-    vendor_name: None | str = field(
+    vendor_name: str | None = field(
         default=None,
         metadata={
             "name": "VendorName",
@@ -75,14 +75,14 @@ class CruiseSegment(Segment1):
             "max_length": 5,
         }
     )
-    departure_time: None | str = field(
+    departure_time: str | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
             "type": "Attribute",
         },
     )
-    arrival_time: None | str = field(
+    arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",

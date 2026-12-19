@@ -124,7 +124,7 @@ class EthernetRawDataStreamMapping:
         }
     )
     short_name_fragments: (
-        None | EthernetRawDataStreamMapping.ShortNameFragments
+        EthernetRawDataStreamMapping.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -133,7 +133,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -141,7 +141,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -149,7 +149,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -157,7 +157,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -165,7 +165,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -173,7 +173,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EthernetRawDataStreamMapping.Annotations = field(
+    annotations: EthernetRawDataStreamMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -181,7 +181,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -189,7 +189,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    deployment_ref: None | EthernetRawDataStreamMapping.DeploymentRef = field(
+    deployment_ref: EthernetRawDataStreamMapping.DeploymentRef | None = field(
         default=None,
         metadata={
             "name": "DEPLOYMENT-REF",
@@ -197,7 +197,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_prototype_iref: None | RPortPrototypeInExecutableInstanceRef = field(
+    port_prototype_iref: RPortPrototypeInExecutableInstanceRef | None = field(
         default=None,
         metadata={
             "name": "PORT-PROTOTYPE-IREF",
@@ -205,7 +205,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: None | EthernetRawDataStreamMapping.ProcessRef = field(
+    process_ref: EthernetRawDataStreamMapping.ProcessRef | None = field(
         default=None,
         metadata={
             "name": "PROCESS-REF",
@@ -214,7 +214,7 @@ class EthernetRawDataStreamMapping:
         },
     )
     communication_connector_ref: (
-        None | EthernetRawDataStreamMapping.CommunicationConnectorRef
+        EthernetRawDataStreamMapping.CommunicationConnectorRef | None
     ) = field(
         default=None,
         metadata={
@@ -223,7 +223,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multicast_udp_port: None | PositiveInteger = field(
+    multicast_udp_port: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MULTICAST-UDP-PORT",
@@ -231,7 +231,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    socket_options: None | EthernetRawDataStreamMapping.SocketOptions = field(
+    socket_options: EthernetRawDataStreamMapping.SocketOptions | None = field(
         default=None,
         metadata={
             "name": "SOCKET-OPTIONS",
@@ -239,7 +239,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_port: None | PositiveInteger = field(
+    tcp_port: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TCP-PORT",
@@ -247,7 +247,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tls_secure_com_props: None | TlsSecureComProps = field(
+    tls_secure_com_props: TlsSecureComProps | None = field(
         default=None,
         metadata={
             "name": "TLS-SECURE-COM-PROPS",
@@ -255,7 +255,7 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    udp_port: None | PositiveInteger = field(
+    udp_port: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UDP-PORT",
@@ -263,14 +263,14 @@ class EthernetRawDataStreamMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -278,7 +278,7 @@ class EthernetRawDataStreamMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

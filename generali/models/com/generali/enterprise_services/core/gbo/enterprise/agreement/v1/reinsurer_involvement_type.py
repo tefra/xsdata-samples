@@ -47,7 +47,7 @@ class ReinsurerInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    policy_identifier: None | Idtype = field(
+    policy_identifier: Idtype | None = field(
         default=None,
         metadata={
             "name": "PolicyIdentifier",
@@ -62,7 +62,7 @@ class ReinsurerInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    parent_sequence_number: None | NumericType = field(
+    parent_sequence_number: NumericType | None = field(
         default=None,
         metadata={
             "name": "ParentSequenceNumber",
@@ -91,7 +91,7 @@ class ReinsurerInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    cover_type: None | CoverTypeEnum = field(
+    cover_type: CoverTypeEnum | None = field(
         default=None,
         metadata={
             "name": "CoverType",
@@ -99,7 +99,7 @@ class ReinsurerInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    local_ceded_share: None | PercentType = field(
+    local_ceded_share: PercentType | None = field(
         default=None,
         metadata={
             "name": "LocalCededShare",
@@ -107,7 +107,7 @@ class ReinsurerInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    ritaxes: None | ValueType = field(
+    ritaxes: ValueType | None = field(
         default=None,
         metadata={
             "name": "RITaxes",
@@ -115,7 +115,7 @@ class ReinsurerInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    ritaxes_apply_to: None | ReinsurerInvolvementTypeRitaxesApplyTo = field(
+    ritaxes_apply_to: ReinsurerInvolvementTypeRitaxesApplyTo | None = field(
         default=None,
         metadata={
             "name": "RITaxesApplyTo",
@@ -123,7 +123,7 @@ class ReinsurerInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    reinsurance_nature: None | ReinsurerInvolvementTypeReinsuranceNature = (
+    reinsurance_nature: ReinsurerInvolvementTypeReinsuranceNature | None = (
         field(
             default=None,
             metadata={
@@ -133,7 +133,7 @@ class ReinsurerInvolvementType(OrganisationInvolvementType):
             },
         )
     )
-    reinsurance_type: None | ReinsurerInvolvementTypeReinsuranceType = field(
+    reinsurance_type: ReinsurerInvolvementTypeReinsuranceType | None = field(
         default=None,
         metadata={
             "name": "ReinsuranceType",

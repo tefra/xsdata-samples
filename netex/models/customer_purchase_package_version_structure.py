@@ -45,7 +45,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
     class Meta:
         name = "CustomerPurchasePackage_VersionStructure"
 
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -53,7 +53,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sales_offer_package_ref: None | SalesOfferPackageRef = field(
+    sales_offer_package_ref: SalesOfferPackageRef | None = field(
         default=None,
         metadata={
             "name": "SalesOfferPackageRef",
@@ -61,7 +61,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_ref: None | CustomerRef = field(
+    customer_ref: CustomerRef | None = field(
         default=None,
         metadata={
             "name": "CustomerRef",
@@ -69,7 +69,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_account_ref: None | CustomerAccountRef = field(
+    customer_account_ref: CustomerAccountRef | None = field(
         default=None,
         metadata={
             "name": "CustomerAccountRef",
@@ -77,7 +77,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_contract_ref: None | FareContractRef = field(
+    fare_contract_ref: FareContractRef | None = field(
         default=None,
         metadata={
             "name": "FareContractRef",
@@ -86,7 +86,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
         },
     )
     customer_purchase_package_status: (
-        None | CustomerPurchasePackageStatusEnumeration
+        CustomerPurchasePackageStatusEnumeration | None
     ) = field(
         default=None,
         metadata={
@@ -96,7 +96,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
         },
     )
     travel_specification_summary_view: (
-        None | TravelSpecificationSummaryView
+        TravelSpecificationSummaryView | None
     ) = field(
         default=None,
         metadata={
@@ -105,7 +105,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    travel_specifications: None | TravelSpecificationsRelStructure = field(
+    travel_specifications: TravelSpecificationsRelStructure | None = field(
         default=None,
         metadata={
             "name": "travelSpecifications",
@@ -114,7 +114,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
         },
     )
     validity_parameter_assignments: (
-        None | CustomerPurchaseParameterAssignmentsRelStructure
+        CustomerPurchaseParameterAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -123,7 +123,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distribution_assignments: None | DistributionAssignmentsRelStructure = (
+    distribution_assignments: DistributionAssignmentsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -134,7 +134,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
         )
     )
     customer_purchase_package_elements: (
-        None | CustomerPurchasePackageElementsRelStructure
+        CustomerPurchasePackageElementsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -143,7 +143,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sales_transaction_ref: None | SalesTransactionRef = field(
+    sales_transaction_ref: SalesTransactionRef | None = field(
         default=None,
         metadata={
             "name": "SalesTransactionRef",
@@ -151,7 +151,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sales_transactions: None | SalesTransactionRefsRelStructure = field(
+    sales_transactions: SalesTransactionRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "salesTransactions",
@@ -159,14 +159,14 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | CustomerPurchasePackagePricesRelStructure = field(
+    prices: CustomerPurchasePackagePricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    travel_documents: None | TravelDocumentsRelStructure = field(
+    travel_documents: TravelDocumentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "travelDocuments",
@@ -175,7 +175,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
         },
     )
     medium_access_device_ref: (
-        None | MobileDeviceRef | EmvCardRef | SmartcardRef
+        MobileDeviceRef | EmvCardRef | SmartcardRef | None
     ) = field(
         default=None,
         metadata={
@@ -199,7 +199,7 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
             ),
         },
     )
-    medium_application_instance_ref: None | MediumApplicationInstanceRef = (
+    medium_application_instance_ref: MediumApplicationInstanceRef | None = (
         field(
             default=None,
             metadata={

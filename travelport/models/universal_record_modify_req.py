@@ -36,7 +36,7 @@ class UniversalRecordModifyReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    continuity_check_override: None | ContinuityCheckOverride1 = field(
+    continuity_check_override: ContinuityCheckOverride1 | None = field(
         default=None,
         metadata={
             "name": "ContinuityCheckOverride",
@@ -59,7 +59,7 @@ class UniversalRecordModifyReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    file_finishing_info: None | FileFinishingInfo1 = field(
+    file_finishing_info: FileFinishingInfo1 | None = field(
         default=None,
         metadata={
             "name": "FileFinishingInfo",
@@ -67,7 +67,7 @@ class UniversalRecordModifyReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    queue_next_modifiers: None | QueueNextModifiers = field(
+    queue_next_modifiers: QueueNextModifiers | None = field(
         default=None,
         metadata={
             "name": "QueueNextModifiers",

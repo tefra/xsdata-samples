@@ -19,7 +19,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class ExpansiveStructureType(StructureType):
-    number: None | NumberType = field(
+    number: NumberType | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -27,7 +27,7 @@ class ExpansiveStructureType(StructureType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    geographic_locations: None | ExpansiveStructureTypeGeographicLocations = (
+    geographic_locations: ExpansiveStructureTypeGeographicLocations | None = (
         field(
             default=None,
             metadata={

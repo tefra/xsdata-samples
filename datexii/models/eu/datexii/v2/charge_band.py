@@ -48,7 +48,7 @@ class ChargeBand:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    maximum_duration: None | float = field(
+    maximum_duration: float | None = field(
         default=None,
         metadata={
             "name": "maximumDuration",
@@ -56,7 +56,7 @@ class ChargeBand:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    charge_band_name: None | MultilingualString = field(
+    charge_band_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "chargeBandName",
@@ -80,7 +80,7 @@ class ChargeBand:
             "min_occurs": 1,
         },
     )
-    applicable_for_period: None | OverallPeriod = field(
+    applicable_for_period: OverallPeriod | None = field(
         default=None,
         metadata={
             "name": "applicableForPeriod",
@@ -104,7 +104,7 @@ class ChargeBand:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    charge_band_extension: None | ExtensionType = field(
+    charge_band_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "chargeBandExtension",

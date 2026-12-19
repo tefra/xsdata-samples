@@ -20,14 +20,14 @@ class Penalty2:
         name = "Penalty"
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    penalty_type: None | str = field(
+    penalty_type: str | None = field(
         default=None,
         metadata={
             "name": "PenaltyType",

@@ -35,14 +35,14 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
     class Meta:
         name = "MobilityService_VersionFrameStructure"
 
-    fleets: None | FleetsRelStructure = field(
+    fleets: FleetsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pools_of_vehicles: None | PoolOfVehiclesRelStructure = field(
+    pools_of_vehicles: PoolOfVehiclesRelStructure | None = field(
         default=None,
         metadata={
             "name": "poolsOfVehicles",
@@ -50,7 +50,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    modes_of_operation: None | ModesOfOperationRelStructure = field(
+    modes_of_operation: ModesOfOperationRelStructure | None = field(
         default=None,
         metadata={
             "name": "modesOfOperation",
@@ -58,7 +58,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    mobility_services: None | MobilityServicesRelStructure = field(
+    mobility_services: MobilityServicesRelStructure | None = field(
         default=None,
         metadata={
             "name": "mobilityServices",
@@ -66,7 +66,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    online_services: None | OnlineServicesRelStructure = field(
+    online_services: OnlineServicesRelStructure | None = field(
         default=None,
         metadata={
             "name": "onlineServices",
@@ -74,7 +74,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_meeting_points: None | VehicleMeetingPointsInFrameRelStructure = (
+    vehicle_meeting_points: VehicleMeetingPointsInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -84,7 +84,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
             },
         )
     )
-    vehicle_meeting_links: None | VehicleMeetingLinksInFrameRelStructure = (
+    vehicle_meeting_links: VehicleMeetingLinksInFrameRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -95,7 +95,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
         )
     )
     vehicle_meeting_point_assignments: (
-        None | VehicleMeetingPointAssignmentsInFrameRelStructure
+        VehicleMeetingPointAssignmentsInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -104,7 +104,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_meeting_places: None | VehicleMeetingPlacesRelStructure = field(
+    vehicle_meeting_places: VehicleMeetingPlacesRelStructure | None = field(
         default=None,
         metadata={
             "name": "vehicleMeetingPlaces",
@@ -113,7 +113,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     vehicle_meeting_place_assignments: (
-        None | VehicleServicePlaceAssignmentsRelStructure
+        VehicleServicePlaceAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -123,7 +123,7 @@ class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
         },
     )
     mobility_service_constraint_zones: (
-        None | MobilityServiceConstraintZonesInFrameRelStructure
+        MobilityServiceConstraintZonesInFrameRelStructure | None
     ) = field(
         default=None,
         metadata={

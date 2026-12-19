@@ -13,7 +13,7 @@ class MemberRefSearchType:
     class Meta:
         name = "memberRefSearchType"
 
-    media_ids: None | TextMatcherListType = field(
+    media_ids: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "mediaIds",
@@ -21,14 +21,14 @@ class MemberRefSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    types: None | TextMatcherListType = field(
+    types: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

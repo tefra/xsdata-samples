@@ -20,7 +20,7 @@ class CustomerId4(TypeRemark4):
         name = "CustomerID"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

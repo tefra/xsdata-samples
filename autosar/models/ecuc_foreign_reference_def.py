@@ -164,7 +164,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | EcucForeignReferenceDef.ShortNameFragments = (
+    short_name_fragments: EcucForeignReferenceDef.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -174,7 +174,7 @@ class EcucForeignReferenceDef:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -182,7 +182,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -190,7 +190,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -198,7 +198,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -206,7 +206,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -214,7 +214,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EcucForeignReferenceDef.Annotations = field(
+    annotations: EcucForeignReferenceDef.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -223,7 +223,7 @@ class EcucForeignReferenceDef:
         },
     )
     related_trace_item_ref: (
-        None | EcucForeignReferenceDef.RelatedTraceItemRef
+        EcucForeignReferenceDef.RelatedTraceItemRef | None
     ) = field(
         default=None,
         metadata={
@@ -233,7 +233,7 @@ class EcucForeignReferenceDef:
         },
     )
     ecuc_validation_conds: (
-        None | EcucForeignReferenceDef.EcucValidationConds
+        EcucForeignReferenceDef.EcucValidationConds | None
     ) = field(
         default=None,
         metadata={
@@ -242,7 +242,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ecuc_cond: None | EcucConditionSpecification = field(
+    ecuc_cond: EcucConditionSpecification | None = field(
         default=None,
         metadata={
             "name": "ECUC-COND",
@@ -250,7 +250,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    lower_multiplicity: None | PositiveIntegerValueVariationPoint = field(
+    lower_multiplicity: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "LOWER-MULTIPLICITY",
@@ -258,7 +258,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_multiplicity: None | PositiveIntegerValueVariationPoint = field(
+    upper_multiplicity: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "UPPER-MULTIPLICITY",
@@ -266,7 +266,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_multiplicity_infinite: None | BooleanValueVariationPoint = field(
+    upper_multiplicity_infinite: BooleanValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "UPPER-MULTIPLICITY-INFINITE",
@@ -274,7 +274,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    scope: None | EcucScopeEnum = field(
+    scope: EcucScopeEnum | None = field(
         default=None,
         metadata={
             "name": "SCOPE",
@@ -282,7 +282,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    configuration_class_affection: None | EcucConfigurationClassAffection = (
+    configuration_class_affection: EcucConfigurationClassAffection | None = (
         field(
             default=None,
             metadata={
@@ -293,7 +293,7 @@ class EcucForeignReferenceDef:
         )
     )
     implementation_config_classes: (
-        None | EcucForeignReferenceDef.ImplementationConfigClasses
+        EcucForeignReferenceDef.ImplementationConfigClasses | None
     ) = field(
         default=None,
         metadata={
@@ -303,7 +303,7 @@ class EcucForeignReferenceDef:
         },
     )
     multiplicity_config_classes: (
-        None | EcucForeignReferenceDef.MultiplicityConfigClasses
+        EcucForeignReferenceDef.MultiplicityConfigClasses | None
     ) = field(
         default=None,
         metadata={
@@ -312,7 +312,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    origin: None | String = field(
+    origin: String | None = field(
         default=None,
         metadata={
             "name": "ORIGIN",
@@ -320,7 +320,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    post_build_variant_multiplicity: None | Boolean = field(
+    post_build_variant_multiplicity: Boolean | None = field(
         default=None,
         metadata={
             "name": "POST-BUILD-VARIANT-MULTIPLICITY",
@@ -328,7 +328,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    post_build_variant_value: None | Boolean = field(
+    post_build_variant_value: Boolean | None = field(
         default=None,
         metadata={
             "name": "POST-BUILD-VARIANT-VALUE",
@@ -336,7 +336,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    requires_index: None | Boolean = field(
+    requires_index: Boolean | None = field(
         default=None,
         metadata={
             "name": "REQUIRES-INDEX",
@@ -344,7 +344,7 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value_config_classes: None | EcucForeignReferenceDef.ValueConfigClasses = (
+    value_config_classes: EcucForeignReferenceDef.ValueConfigClasses | None = (
         field(
             default=None,
             metadata={
@@ -354,7 +354,7 @@ class EcucForeignReferenceDef:
             },
         )
     )
-    destination_type: None | String = field(
+    destination_type: String | None = field(
         default=None,
         metadata={
             "name": "DESTINATION-TYPE",
@@ -362,14 +362,14 @@ class EcucForeignReferenceDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -377,7 +377,7 @@ class EcucForeignReferenceDef:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

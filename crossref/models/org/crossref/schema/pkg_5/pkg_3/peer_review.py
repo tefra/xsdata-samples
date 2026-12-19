@@ -73,7 +73,7 @@ class PeerReview:
         name = "peer_review"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -96,19 +96,19 @@ class PeerReview:
             "max_occurs": 5,
         },
     )
-    competing_interest_statement: None | CompetingInterestStatement = field(
+    competing_interest_statement: CompetingInterestStatement | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    running_number: None | RunningNumber = field(
+    running_number: RunningNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    program: None | AccessIndicatorsProgram = field(
+    program: AccessIndicatorsProgram | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -122,7 +122,7 @@ class PeerReview:
             "namespace": "http://www.crossref.org/relations.xsd",
         }
     )
-    scn_policies: None | ScnPolicies = field(
+    scn_policies: ScnPolicies | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -133,33 +133,33 @@ class PeerReview:
             "type": "Element",
         }
     )
-    stage: None | PeerReviewStage = field(
+    stage: PeerReviewStage | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | PeerReviewType = field(
+    type_value: PeerReviewType | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    recommendation: None | PeerReviewRecommendation = field(
+    recommendation: PeerReviewRecommendation | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    revision_round: None | int = field(
+    revision_round: int | None = field(
         default=None,
         metadata={
             "name": "revision-round",
             "type": "Attribute",
         },
     )
-    language: None | PeerReviewLanguage = field(
+    language: PeerReviewLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

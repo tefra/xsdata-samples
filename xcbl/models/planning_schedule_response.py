@@ -94,133 +94,133 @@ class BasePlanningDetail:
             "type": "Element",
         }
     )
-    line_item_type: None | LineItemType = field(
+    line_item_type: LineItemType | None = field(
         default=None,
         metadata={
             "name": "LineItemType",
             "type": "Element",
         },
     )
-    parent_item_number: None | ParentItemNumber = field(
+    parent_item_number: ParentItemNumber | None = field(
         default=None,
         metadata={
             "name": "ParentItemNumber",
             "type": "Element",
         },
     )
-    item_identifiers: None | ItemIdentifiers = field(
+    item_identifiers: ItemIdentifiers | None = field(
         default=None,
         metadata={
             "name": "ItemIdentifiers",
             "type": "Element",
         },
     )
-    list_of_dimension: None | ListOfDimension = field(
+    list_of_dimension: ListOfDimension | None = field(
         default=None,
         metadata={
             "name": "ListOfDimension",
             "type": "Element",
         },
     )
-    total_quantity: None | TotalQuantity = field(
+    total_quantity: TotalQuantity | None = field(
         default=None,
         metadata={
             "name": "TotalQuantity",
             "type": "Element",
         },
     )
-    max_back_order_quantity: None | MaxBackOrderQuantity = field(
+    max_back_order_quantity: MaxBackOrderQuantity | None = field(
         default=None,
         metadata={
             "name": "MaxBackOrderQuantity",
             "type": "Element",
         },
     )
-    list_of_quantity_coded: None | ListOfQuantityCoded = field(
+    list_of_quantity_coded: ListOfQuantityCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfQuantityCoded",
             "type": "Element",
         },
     )
-    off_catalog_flag: None | OffCatalogFlag = field(
+    off_catalog_flag: OffCatalogFlag | None = field(
         default=None,
         metadata={
             "name": "OffCatalogFlag",
             "type": "Element",
         },
     )
-    catalog_reference: None | CatalogReference = field(
+    catalog_reference: CatalogReference | None = field(
         default=None,
         metadata={
             "name": "CatalogReference",
             "type": "Element",
         },
     )
-    item_contract_references: None | ItemContractReferences = field(
+    item_contract_references: ItemContractReferences | None = field(
         default=None,
         metadata={
             "name": "ItemContractReferences",
             "type": "Element",
         },
     )
-    list_of_item_references: None | ListOfItemReferences = field(
+    list_of_item_references: ListOfItemReferences | None = field(
         default=None,
         metadata={
             "name": "ListOfItemReferences",
             "type": "Element",
         },
     )
-    country_of_origin: None | CountryOfOrigin = field(
+    country_of_origin: CountryOfOrigin | None = field(
         default=None,
         metadata={
             "name": "CountryOfOrigin",
             "type": "Element",
         },
     )
-    country_of_destination: None | CountryOfDestination = field(
+    country_of_destination: CountryOfDestination | None = field(
         default=None,
         metadata={
             "name": "CountryOfDestination",
             "type": "Element",
         },
     )
-    final_recipient: None | FinalRecipient = field(
+    final_recipient: FinalRecipient | None = field(
         default=None,
         metadata={
             "name": "FinalRecipient",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
             "type": "Element",
         },
     )
-    conditions_of_sale: None | ConditionsOfSale = field(
+    conditions_of_sale: ConditionsOfSale | None = field(
         default=None,
         metadata={
             "name": "ConditionsOfSale",
             "type": "Element",
         },
     )
-    hazardous_materials: None | HazardousMaterials = field(
+    hazardous_materials: HazardousMaterials | None = field(
         default=None,
         metadata={
             "name": "HazardousMaterials",
             "type": "Element",
         },
     )
-    record_keeping_year: None | RecordKeepingYear = field(
+    record_keeping_year: RecordKeepingYear | None = field(
         default=None,
         metadata={
             "name": "RecordKeepingYear",
             "type": "Element",
         },
     )
-    item_schedule_reference: None | ItemScheduleReference = field(
+    item_schedule_reference: ItemScheduleReference | None = field(
         default=None,
         metadata={
             "name": "ItemScheduleReference",
@@ -233,28 +233,28 @@ class BasePlanningDetail:
             "type": "Element",
         }
     )
-    forecast_frequency_coded_other: None | ForecastFrequencyCodedOther = field(
+    forecast_frequency_coded_other: ForecastFrequencyCodedOther | None = field(
         default=None,
         metadata={
             "name": "ForecastFrequencyCodedOther",
             "type": "Element",
         },
     )
-    item_quantities: None | ItemQuantities = field(
+    item_quantities: ItemQuantities | None = field(
         default=None,
         metadata={
             "name": "ItemQuantities",
             "type": "Element",
         },
     )
-    item_release_status_coded: None | ItemReleaseStatusCoded = field(
+    item_release_status_coded: ItemReleaseStatusCoded | None = field(
         default=None,
         metadata={
             "name": "ItemReleaseStatusCoded",
             "type": "Element",
         },
     )
-    item_release_status_coded_other: None | ItemReleaseStatusCodedOther = (
+    item_release_status_coded_other: ItemReleaseStatusCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -279,14 +279,14 @@ class PlanningScheduleHeader:
             "type": "Element",
         }
     )
-    schedule_references: None | ScheduleReferences = field(
+    schedule_references: ScheduleReferences | None = field(
         default=None,
         metadata={
             "name": "ScheduleReferences",
             "type": "Element",
         },
     )
-    release_number: None | ReleaseNumber = field(
+    release_number: ReleaseNumber | None = field(
         default=None,
         metadata={
             "name": "ReleaseNumber",
@@ -299,7 +299,7 @@ class PlanningScheduleHeader:
             "type": "Element",
         }
     )
-    requested_response: None | RequestedResponse = field(
+    requested_response: RequestedResponse | None = field(
         default=None,
         metadata={
             "name": "RequestedResponse",
@@ -312,7 +312,7 @@ class PlanningScheduleHeader:
             "type": "Element",
         }
     )
-    schedule_type_coded_other: None | ScheduleTypeCodedOther = field(
+    schedule_type_coded_other: ScheduleTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "ScheduleTypeCodedOther",
@@ -325,14 +325,14 @@ class PlanningScheduleHeader:
             "type": "Element",
         }
     )
-    quantity_qualifier_coded_other: None | QuantityQualifierCodedOther = field(
+    quantity_qualifier_coded_other: QuantityQualifierCodedOther | None = field(
         default=None,
         metadata={
             "name": "QuantityQualifierCodedOther",
             "type": "Element",
         },
     )
-    validity_dates: None | ValidityDates = field(
+    validity_dates: ValidityDates | None = field(
         default=None,
         metadata={
             "name": "ValidityDates",
@@ -351,21 +351,21 @@ class PlanningScheduleHeader:
             "type": "Element",
         }
     )
-    planning_schedule_header_note: None | PlanningScheduleHeaderNote = field(
+    planning_schedule_header_note: PlanningScheduleHeaderNote | None = field(
         default=None,
         metadata={
             "name": "PlanningScheduleHeaderNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -392,7 +392,7 @@ class ScheduleDetail:
             "type": "Element",
         }
     )
-    commitment_level_coded_other: None | CommitmentLevelCodedOther = field(
+    commitment_level_coded_other: CommitmentLevelCodedOther | None = field(
         default=None,
         metadata={
             "name": "CommitmentLevelCodedOther",
@@ -411,14 +411,14 @@ class ScheduleDetail:
             "type": "Element",
         }
     )
-    item_resource_authorization: None | ItemResourceAuthorization = field(
+    item_resource_authorization: ItemResourceAuthorization | None = field(
         default=None,
         metadata={
             "name": "ItemResourceAuthorization",
             "type": "Element",
         },
     )
-    schedule_note: None | ScheduleNote = field(
+    schedule_note: ScheduleNote | None = field(
         default=None,
         metadata={
             "name": "ScheduleNote",
@@ -483,14 +483,14 @@ class LocationPlanningItemDetail:
             "type": "Element",
         }
     )
-    line_item_note: None | LineItemNote = field(
+    line_item_note: LineItemNote | None = field(
         default=None,
         metadata={
             "name": "LineItemNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
@@ -501,14 +501,14 @@ class LocationPlanningItemDetail:
 
 @dataclass(kw_only=True)
 class LocationSchedule:
-    location: None | Location = field(
+    location: Location | None = field(
         default=None,
         metadata={
             "name": "Location",
             "type": "Element",
         },
     )
-    list_of_contact: None | ListOfContact = field(
+    list_of_contact: ListOfContact | None = field(
         default=None,
         metadata={
             "name": "ListOfContact",
@@ -543,7 +543,7 @@ class PlanningScheduleResponseHeader:
             "type": "Element",
         }
     )
-    list_of_reference_coded: None | ListOfReferenceCoded = field(
+    list_of_reference_coded: ListOfReferenceCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfReferenceCoded",
@@ -581,7 +581,7 @@ class PlanningScheduleResponseHeader:
         }
     )
     original_planning_schedule_header: (
-        None | OriginalPlanningScheduleHeader
+        OriginalPlanningScheduleHeader | None
     ) = field(
         default=None,
         metadata={
@@ -589,7 +589,7 @@ class PlanningScheduleResponseHeader:
             "type": "Element",
         },
     )
-    changed_planning_schedule_header: None | ChangedPlanningScheduleHeader = (
+    changed_planning_schedule_header: ChangedPlanningScheduleHeader | None = (
         field(
             default=None,
             metadata={
@@ -599,7 +599,7 @@ class PlanningScheduleResponseHeader:
         )
     )
     planning_schedule_response_header_note: (
-        None | PlanningScheduleResponseHeaderNote
+        PlanningScheduleResponseHeaderNote | None
     ) = field(
         default=None,
         metadata={
@@ -607,14 +607,14 @@ class PlanningScheduleResponseHeader:
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -655,7 +655,7 @@ class LocationGroupedPlanningDetail:
             "type": "Element",
         }
     )
-    list_of_contact: None | ListOfContact = field(
+    list_of_contact: ListOfContact | None = field(
         default=None,
         metadata={
             "name": "ListOfContact",
@@ -686,14 +686,14 @@ class MaterialGroupedPlanningDetail:
             "type": "Element",
         }
     )
-    line_item_note: None | LineItemNote = field(
+    line_item_note: LineItemNote | None = field(
         default=None,
         metadata={
             "name": "LineItemNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
@@ -750,7 +750,7 @@ class LocationGroupedPlanningResponse:
             "type": "Element",
         }
     )
-    detail_response_coded_other: None | DetailResponseCodedOther = field(
+    detail_response_coded_other: DetailResponseCodedOther | None = field(
         default=None,
         metadata={
             "name": "DetailResponseCodedOther",
@@ -758,7 +758,7 @@ class LocationGroupedPlanningResponse:
         },
     )
     original_location_grouped_planning_detail: (
-        None | OriginalLocationGroupedPlanningDetail
+        OriginalLocationGroupedPlanningDetail | None
     ) = field(
         default=None,
         metadata={
@@ -767,7 +767,7 @@ class LocationGroupedPlanningResponse:
         },
     )
     changed_location_grouped_planning_detail: (
-        None | ChangedLocationGroupedPlanningDetail
+        ChangedLocationGroupedPlanningDetail | None
     ) = field(
         default=None,
         metadata={
@@ -775,21 +775,21 @@ class LocationGroupedPlanningResponse:
             "type": "Element",
         },
     )
-    line_item_note: None | LineItemNote = field(
+    line_item_note: LineItemNote | None = field(
         default=None,
         metadata={
             "name": "LineItemNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -806,7 +806,7 @@ class MaterialGroupedPlanningResponse:
             "type": "Element",
         }
     )
-    detail_response_coded_other: None | DetailResponseCodedOther = field(
+    detail_response_coded_other: DetailResponseCodedOther | None = field(
         default=None,
         metadata={
             "name": "DetailResponseCodedOther",
@@ -814,7 +814,7 @@ class MaterialGroupedPlanningResponse:
         },
     )
     original_material_grouped_planning_detail: (
-        None | OriginalMaterialGroupedPlanningDetail
+        OriginalMaterialGroupedPlanningDetail | None
     ) = field(
         default=None,
         metadata={
@@ -823,7 +823,7 @@ class MaterialGroupedPlanningResponse:
         },
     )
     changed_material_grouped_planning_detail: (
-        None | ChangedMaterialGroupedPlanningDetail
+        ChangedMaterialGroupedPlanningDetail | None
     ) = field(
         default=None,
         metadata={
@@ -831,21 +831,21 @@ class MaterialGroupedPlanningResponse:
             "type": "Element",
         },
     )
-    line_item_note: None | LineItemNote = field(
+    line_item_note: LineItemNote | None = field(
         default=None,
         metadata={
             "name": "LineItemNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -891,7 +891,7 @@ class PlanningScheduleResponse:
         }
     )
     list_of_location_grouped_planning_response: (
-        None | ListOfLocationGroupedPlanningResponse
+        ListOfLocationGroupedPlanningResponse | None
     ) = field(
         default=None,
         metadata={
@@ -900,7 +900,7 @@ class PlanningScheduleResponse:
         },
     )
     list_of_material_grouped_planning_response: (
-        None | ListOfMaterialGroupedPlanningResponse
+        ListOfMaterialGroupedPlanningResponse | None
     ) = field(
         default=None,
         metadata={
@@ -909,7 +909,7 @@ class PlanningScheduleResponse:
         },
     )
     planning_schedule_response_summary: (
-        None | PlanningScheduleResponseSummary
+        PlanningScheduleResponseSummary | None
     ) = field(
         default=None,
         metadata={

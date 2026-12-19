@@ -284,7 +284,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswInternalBehavior.ShortNameFragments = (
+    short_name_fragments: BswInternalBehavior.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -294,7 +294,7 @@ class BswInternalBehavior:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -302,7 +302,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -310,7 +310,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -318,7 +318,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -326,7 +326,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -334,7 +334,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BswInternalBehavior.Annotations = field(
+    annotations: BswInternalBehavior.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -342,7 +342,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    constant_memorys: None | BswInternalBehavior.ConstantMemorys = field(
+    constant_memorys: BswInternalBehavior.ConstantMemorys | None = field(
         default=None,
         metadata={
             "name": "CONSTANT-MEMORYS",
@@ -351,7 +351,7 @@ class BswInternalBehavior:
         },
     )
     constant_value_mapping_refs: (
-        None | BswInternalBehavior.ConstantValueMappingRefs
+        BswInternalBehavior.ConstantValueMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -360,7 +360,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_type_mapping_refs: None | BswInternalBehavior.DataTypeMappingRefs = (
+    data_type_mapping_refs: BswInternalBehavior.DataTypeMappingRefs | None = (
         field(
             default=None,
             metadata={
@@ -370,7 +370,7 @@ class BswInternalBehavior:
             },
         )
     )
-    exclusive_areas: None | BswInternalBehavior.ExclusiveAreas = field(
+    exclusive_areas: BswInternalBehavior.ExclusiveAreas | None = field(
         default=None,
         metadata={
             "name": "EXCLUSIVE-AREAS",
@@ -379,7 +379,7 @@ class BswInternalBehavior:
         },
     )
     exclusive_area_nesting_orders: (
-        None | BswInternalBehavior.ExclusiveAreaNestingOrders
+        BswInternalBehavior.ExclusiveAreaNestingOrders | None
     ) = field(
         default=None,
         metadata={
@@ -388,7 +388,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    static_memorys: None | BswInternalBehavior.StaticMemorys = field(
+    static_memorys: BswInternalBehavior.StaticMemorys | None = field(
         default=None,
         metadata={
             "name": "STATIC-MEMORYS",
@@ -397,7 +397,7 @@ class BswInternalBehavior:
         },
     )
     ar_typed_per_instance_memorys: (
-        None | BswInternalBehavior.ArTypedPerInstanceMemorys
+        BswInternalBehavior.ArTypedPerInstanceMemorys | None
     ) = field(
         default=None,
         metadata={
@@ -407,7 +407,7 @@ class BswInternalBehavior:
         },
     )
     bsw_per_instance_memory_policys: (
-        None | BswInternalBehavior.BswPerInstanceMemoryPolicys
+        BswInternalBehavior.BswPerInstanceMemoryPolicys | None
     ) = field(
         default=None,
         metadata={
@@ -416,7 +416,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    client_policys: None | BswInternalBehavior.ClientPolicys = field(
+    client_policys: BswInternalBehavior.ClientPolicys | None = field(
         default=None,
         metadata={
             "name": "CLIENT-POLICYS",
@@ -424,7 +424,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    exclusive_area_policys: None | BswInternalBehavior.ExclusiveAreaPolicys = (
+    exclusive_area_policys: BswInternalBehavior.ExclusiveAreaPolicys | None = (
         field(
             default=None,
             metadata={
@@ -435,7 +435,7 @@ class BswInternalBehavior:
         )
     )
     included_data_type_sets: (
-        None | BswInternalBehavior.IncludedDataTypeSets
+        BswInternalBehavior.IncludedDataTypeSets | None
     ) = field(
         default=None,
         metadata={
@@ -445,7 +445,7 @@ class BswInternalBehavior:
         },
     )
     internal_triggering_point_policys: (
-        None | BswInternalBehavior.InternalTriggeringPointPolicys
+        BswInternalBehavior.InternalTriggeringPointPolicys | None
     ) = field(
         default=None,
         metadata={
@@ -454,7 +454,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    parameter_policys: None | BswInternalBehavior.ParameterPolicys = field(
+    parameter_policys: BswInternalBehavior.ParameterPolicys | None = field(
         default=None,
         metadata={
             "name": "PARAMETER-POLICYS",
@@ -463,7 +463,7 @@ class BswInternalBehavior:
         },
     )
     released_trigger_policys: (
-        None | BswInternalBehavior.ReleasedTriggerPolicys
+        BswInternalBehavior.ReleasedTriggerPolicys | None
     ) = field(
         default=None,
         metadata={
@@ -472,7 +472,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    send_policys: None | BswInternalBehavior.SendPolicys = field(
+    send_policys: BswInternalBehavior.SendPolicys | None = field(
         default=None,
         metadata={
             "name": "SEND-POLICYS",
@@ -480,7 +480,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point_proxys: None | BswInternalBehavior.VariationPointProxys = (
+    variation_point_proxys: BswInternalBehavior.VariationPointProxys | None = (
         field(
             default=None,
             metadata={
@@ -491,7 +491,7 @@ class BswInternalBehavior:
         )
     )
     internal_triggering_points: (
-        None | BswInternalBehavior.InternalTriggeringPoints
+        BswInternalBehavior.InternalTriggeringPoints | None
     ) = field(
         default=None,
         metadata={
@@ -500,7 +500,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    entitys: None | BswInternalBehavior.Entitys = field(
+    entitys: BswInternalBehavior.Entitys | None = field(
         default=None,
         metadata={
             "name": "ENTITYS",
@@ -508,7 +508,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    events: None | BswInternalBehavior.Events = field(
+    events: BswInternalBehavior.Events | None = field(
         default=None,
         metadata={
             "name": "EVENTS",
@@ -517,7 +517,7 @@ class BswInternalBehavior:
         },
     )
     trigger_direct_implementations: (
-        None | BswInternalBehavior.TriggerDirectImplementations
+        BswInternalBehavior.TriggerDirectImplementations | None
     ) = field(
         default=None,
         metadata={
@@ -526,7 +526,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_sender_policys: None | BswInternalBehavior.ModeSenderPolicys = field(
+    mode_sender_policys: BswInternalBehavior.ModeSenderPolicys | None = field(
         default=None,
         metadata={
             "name": "MODE-SENDER-POLICYS",
@@ -534,7 +534,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_receiver_policys: None | BswInternalBehavior.ModeReceiverPolicys = (
+    mode_receiver_policys: BswInternalBehavior.ModeReceiverPolicys | None = (
         field(
             default=None,
             metadata={
@@ -544,7 +544,7 @@ class BswInternalBehavior:
             },
         )
     )
-    service_dependencys: None | BswInternalBehavior.ServiceDependencys = field(
+    service_dependencys: BswInternalBehavior.ServiceDependencys | None = field(
         default=None,
         metadata={
             "name": "SERVICE-DEPENDENCYS",
@@ -553,7 +553,7 @@ class BswInternalBehavior:
         },
     )
     per_instance_parameters: (
-        None | BswInternalBehavior.PerInstanceParameters
+        BswInternalBehavior.PerInstanceParameters | None
     ) = field(
         default=None,
         metadata={
@@ -562,7 +562,7 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    scheduler_name_prefixs: None | BswInternalBehavior.SchedulerNamePrefixs = (
+    scheduler_name_prefixs: BswInternalBehavior.SchedulerNamePrefixs | None = (
         field(
             default=None,
             metadata={
@@ -572,7 +572,7 @@ class BswInternalBehavior:
             },
         )
     )
-    reception_policys: None | BswInternalBehavior.ReceptionPolicys = field(
+    reception_policys: BswInternalBehavior.ReceptionPolicys | None = field(
         default=None,
         metadata={
             "name": "RECEPTION-POLICYS",
@@ -581,7 +581,7 @@ class BswInternalBehavior:
         },
     )
     distinguished_partitions: (
-        None | BswInternalBehavior.DistinguishedPartitions
+        BswInternalBehavior.DistinguishedPartitions | None
     ) = field(
         default=None,
         metadata={
@@ -590,14 +590,14 @@ class BswInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -605,7 +605,7 @@ class BswInternalBehavior:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

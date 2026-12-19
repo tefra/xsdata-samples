@@ -33,7 +33,7 @@ class ItineraryByReference(Itinerary):
             }
         )
     )
-    itinerary_by_reference_extension: None | ExtensionType = field(
+    itinerary_by_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "itineraryByReferenceExtension",

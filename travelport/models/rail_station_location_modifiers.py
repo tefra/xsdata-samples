@@ -30,7 +30,7 @@ class RailStationLocationModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    rail_location: None | RailLocation1 = field(
+    rail_location: RailLocation1 | None = field(
         default=None,
         metadata={
             "name": "RailLocation",
@@ -38,7 +38,7 @@ class RailStationLocationModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
@@ -46,7 +46,7 @@ class RailStationLocationModifiers:
             "length": 2,
         },
     )
-    distributor: None | str = field(
+    distributor: str | None = field(
         default=None,
         metadata={
             "name": "Distributor",
@@ -55,7 +55,7 @@ class RailStationLocationModifiers:
             "max_length": 5,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

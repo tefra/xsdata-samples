@@ -74,7 +74,7 @@ class BookingAirExchangeReq(BookingBaseReq):
             "max_occurs": 99,
         },
     )
-    air_exchange_bundle_total: None | AirExchangeBundleTotal = field(
+    air_exchange_bundle_total: AirExchangeBundleTotal | None = field(
         default=None,
         metadata={
             "name": "AirExchangeBundleTotal",
@@ -100,7 +100,7 @@ class BookingAirExchangeReq(BookingBaseReq):
             "max_occurs": 999,
         },
     )
-    add_svc: None | AddSvc = field(
+    add_svc: AddSvc | None = field(
         default=None,
         metadata={
             "name": "AddSvc",
@@ -108,7 +108,7 @@ class BookingAirExchangeReq(BookingBaseReq):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    override_warnings: None | bool = field(
+    override_warnings: bool | None = field(
         default=None,
         metadata={
             "name": "OverrideWarnings",

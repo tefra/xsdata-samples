@@ -81,7 +81,7 @@ class TargetPassingTimeViewStructure(PassingTimeViewStructure):
             "max_occurs": 5,
         },
     )
-    aimed_headway: None | HeadwayIntervalStructure = field(
+    aimed_headway: HeadwayIntervalStructure | None = field(
         default=None,
         metadata={
             "name": "AimedHeadway",

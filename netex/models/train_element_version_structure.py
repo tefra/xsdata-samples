@@ -23,7 +23,7 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "TrainElement_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -31,7 +31,7 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -39,7 +39,7 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_element_type: None | TrainElementTypeEnumeration = field(
+    train_element_type: TrainElementTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "TrainElementType",
@@ -47,7 +47,7 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_classes: None | FareClasses = field(
+    fare_classes: FareClasses | None = field(
         default=None,
         metadata={
             "name": "FareClasses",
@@ -55,7 +55,7 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    passenger_capacity: None | PassengerCapacityStructure = field(
+    passenger_capacity: PassengerCapacityStructure | None = field(
         default=None,
         metadata={
             "name": "PassengerCapacity",
@@ -63,14 +63,14 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    capacities: None | PassengerCapacitiesRelStructure = field(
+    capacities: PassengerCapacitiesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    length: None | Decimal = field(
+    length: Decimal | None = field(
         default=None,
         metadata={
             "name": "Length",
@@ -78,7 +78,7 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    width: None | Decimal = field(
+    width: Decimal | None = field(
         default=None,
         metadata={
             "name": "Width",
@@ -86,7 +86,7 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_size: None | TrainSize = field(
+    train_size: TrainSize | None = field(
         default=None,
         metadata={
             "name": "TrainSize",
@@ -94,14 +94,14 @@ class TrainElementVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    facilities: None | ServiceFacilitySetsRelStructure = field(
+    facilities: ServiceFacilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    equipments: None | EquipmentsRelStructure = field(
+    equipments: EquipmentsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

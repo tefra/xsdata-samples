@@ -62,7 +62,7 @@ class AvailabilitySearchReq(AirSearchReq):
             "type": "Attribute",
         },
     )
-    channel_id: None | str = field(
+    channel_id: str | None = field(
         default=None,
         metadata={
             "name": "ChannelId",
@@ -71,7 +71,7 @@ class AvailabilitySearchReq(AirSearchReq):
             "max_length": 4,
         },
     )
-    nscc: None | str = field(
+    nscc: str | None = field(
         default=None,
         metadata={
             "name": "NSCC",

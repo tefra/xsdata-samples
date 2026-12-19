@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataObjectDeliveryStructure(AbstractServiceDeliveryStructure):
-    data_object_request: None | DataObjectRequest = field(
+    data_object_request: DataObjectRequest | None = field(
         default=None,
         metadata={
             "name": "DataObjectRequest",
@@ -22,7 +22,7 @@ class DataObjectDeliveryStructure(AbstractServiceDeliveryStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    data_objects: None | DataObjectsRelStructure = field(
+    data_objects: DataObjectsRelStructure | None = field(
         default=None,
         metadata={
             "name": "dataObjects",
@@ -30,7 +30,7 @@ class DataObjectDeliveryStructure(AbstractServiceDeliveryStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    extensions: None | Extensions2 = field(
+    extensions: Extensions2 | None = field(
         default=None,
         metadata={
             "name": "Extensions",

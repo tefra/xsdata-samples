@@ -28,7 +28,7 @@ class RoadsideAssistance(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    roadside_assistance_extension: None | ExtensionType = field(
+    roadside_assistance_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "roadsideAssistanceExtension",

@@ -8,7 +8,7 @@ class Mlg:
     class Meta:
         name = "mlg"
 
-    kod: None | str = field(
+    kod: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

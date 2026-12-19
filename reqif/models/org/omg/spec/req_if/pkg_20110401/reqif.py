@@ -47,7 +47,7 @@ class AttributeValueBoolean:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_boolean_ref: None | str = field(
+        attribute_definition_boolean_ref: str | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-BOOLEAN-REF",
@@ -78,7 +78,7 @@ class AttributeValueDate:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_date_ref: None | str = field(
+        attribute_definition_date_ref: str | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-DATE-REF",
@@ -100,7 +100,7 @@ class AttributeValueEnumeration:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    values: None | AttributeValueEnumeration.Values = field(
+    values: AttributeValueEnumeration.Values | None = field(
         default=None,
         metadata={
             "name": "VALUES",
@@ -111,7 +111,7 @@ class AttributeValueEnumeration:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_enumeration_ref: None | str = field(
+        attribute_definition_enumeration_ref: str | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-ENUMERATION-REF",
@@ -153,7 +153,7 @@ class AttributeValueInteger:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_integer_ref: None | str = field(
+        attribute_definition_integer_ref: str | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-INTEGER-REF",
@@ -184,7 +184,7 @@ class AttributeValueReal:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_real_ref: None | str = field(
+        attribute_definition_real_ref: str | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-REAL-REF",
@@ -215,7 +215,7 @@ class AttributeValueString:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_string_ref: None | str = field(
+        attribute_definition_string_ref: str | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-STRING-REF",
@@ -249,7 +249,7 @@ class ReqIfHeader:
     class Meta:
         name = "REQ-IF-HEADER"
 
-    comment: None | str = field(
+    comment: str | None = field(
         default=None,
         metadata={
             "name": "COMMENT",
@@ -264,7 +264,7 @@ class ReqIfHeader:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    repository_id: None | str = field(
+    repository_id: str | None = field(
         default=None,
         metadata={
             "name": "REPOSITORY-ID",
@@ -329,7 +329,7 @@ class AttributeDefinitionBoolean:
     class Meta:
         name = "ATTRIBUTE-DEFINITION-BOOLEAN"
 
-    alternative_id: None | AttributeDefinitionBoolean.AlternativeId = field(
+    alternative_id: AttributeDefinitionBoolean.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -337,7 +337,7 @@ class AttributeDefinitionBoolean:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    default_value: None | AttributeDefinitionBoolean.DefaultValue = field(
+    default_value: AttributeDefinitionBoolean.DefaultValue | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VALUE",
@@ -352,7 +352,7 @@ class AttributeDefinitionBoolean:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -365,7 +365,7 @@ class AttributeDefinitionBoolean:
             "type": "Attribute",
         }
     )
-    is_editable: None | bool = field(
+    is_editable: bool | None = field(
         default=None,
         metadata={
             "name": "IS-EDITABLE",
@@ -378,7 +378,7 @@ class AttributeDefinitionBoolean:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -388,7 +388,7 @@ class AttributeDefinitionBoolean:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -399,7 +399,7 @@ class AttributeDefinitionBoolean:
 
     @dataclass(kw_only=True)
     class DefaultValue:
-        attribute_value_boolean: None | AttributeValueBoolean = field(
+        attribute_value_boolean: AttributeValueBoolean | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-VALUE-BOOLEAN",
@@ -410,7 +410,7 @@ class AttributeDefinitionBoolean:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_boolean_ref: None | str = field(
+        datatype_definition_boolean_ref: str | None = field(
             default=None,
             metadata={
                 "name": "DATATYPE-DEFINITION-BOOLEAN-REF",
@@ -425,7 +425,7 @@ class AttributeDefinitionDate:
     class Meta:
         name = "ATTRIBUTE-DEFINITION-DATE"
 
-    alternative_id: None | AttributeDefinitionDate.AlternativeId = field(
+    alternative_id: AttributeDefinitionDate.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -433,7 +433,7 @@ class AttributeDefinitionDate:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    default_value: None | AttributeDefinitionDate.DefaultValue = field(
+    default_value: AttributeDefinitionDate.DefaultValue | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VALUE",
@@ -448,7 +448,7 @@ class AttributeDefinitionDate:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -461,7 +461,7 @@ class AttributeDefinitionDate:
             "type": "Attribute",
         }
     )
-    is_editable: None | bool = field(
+    is_editable: bool | None = field(
         default=None,
         metadata={
             "name": "IS-EDITABLE",
@@ -474,7 +474,7 @@ class AttributeDefinitionDate:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -484,7 +484,7 @@ class AttributeDefinitionDate:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -495,7 +495,7 @@ class AttributeDefinitionDate:
 
     @dataclass(kw_only=True)
     class DefaultValue:
-        attribute_value_date: None | AttributeValueDate = field(
+        attribute_value_date: AttributeValueDate | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-VALUE-DATE",
@@ -506,7 +506,7 @@ class AttributeDefinitionDate:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_date_ref: None | str = field(
+        datatype_definition_date_ref: str | None = field(
             default=None,
             metadata={
                 "name": "DATATYPE-DEFINITION-DATE-REF",
@@ -521,7 +521,7 @@ class AttributeDefinitionEnumeration:
     class Meta:
         name = "ATTRIBUTE-DEFINITION-ENUMERATION"
 
-    default_value: None | AttributeDefinitionEnumeration.DefaultValue = field(
+    default_value: AttributeDefinitionEnumeration.DefaultValue | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VALUE",
@@ -529,7 +529,7 @@ class AttributeDefinitionEnumeration:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    alternative_id: None | AttributeDefinitionEnumeration.AlternativeId = (
+    alternative_id: AttributeDefinitionEnumeration.AlternativeId | None = (
         field(
             default=None,
             metadata={
@@ -546,7 +546,7 @@ class AttributeDefinitionEnumeration:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -559,7 +559,7 @@ class AttributeDefinitionEnumeration:
             "type": "Attribute",
         }
     )
-    is_editable: None | bool = field(
+    is_editable: bool | None = field(
         default=None,
         metadata={
             "name": "IS-EDITABLE",
@@ -572,7 +572,7 @@ class AttributeDefinitionEnumeration:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -588,7 +588,7 @@ class AttributeDefinitionEnumeration:
 
     @dataclass(kw_only=True)
     class DefaultValue:
-        attribute_value_enumeration: None | AttributeValueEnumeration = field(
+        attribute_value_enumeration: AttributeValueEnumeration | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-VALUE-ENUMERATION",
@@ -599,7 +599,7 @@ class AttributeDefinitionEnumeration:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -610,7 +610,7 @@ class AttributeDefinitionEnumeration:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_enumeration_ref: None | str = field(
+        datatype_definition_enumeration_ref: str | None = field(
             default=None,
             metadata={
                 "name": "DATATYPE-DEFINITION-ENUMERATION-REF",
@@ -625,7 +625,7 @@ class AttributeDefinitionInteger:
     class Meta:
         name = "ATTRIBUTE-DEFINITION-INTEGER"
 
-    alternative_id: None | AttributeDefinitionInteger.AlternativeId = field(
+    alternative_id: AttributeDefinitionInteger.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -633,7 +633,7 @@ class AttributeDefinitionInteger:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    default_value: None | AttributeDefinitionInteger.DefaultValue = field(
+    default_value: AttributeDefinitionInteger.DefaultValue | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VALUE",
@@ -648,7 +648,7 @@ class AttributeDefinitionInteger:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -661,7 +661,7 @@ class AttributeDefinitionInteger:
             "type": "Attribute",
         }
     )
-    is_editable: None | bool = field(
+    is_editable: bool | None = field(
         default=None,
         metadata={
             "name": "IS-EDITABLE",
@@ -674,7 +674,7 @@ class AttributeDefinitionInteger:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -684,7 +684,7 @@ class AttributeDefinitionInteger:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -695,7 +695,7 @@ class AttributeDefinitionInteger:
 
     @dataclass(kw_only=True)
     class DefaultValue:
-        attribute_value_integer: None | AttributeValueInteger = field(
+        attribute_value_integer: AttributeValueInteger | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-VALUE-INTEGER",
@@ -706,7 +706,7 @@ class AttributeDefinitionInteger:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_integer_ref: None | str = field(
+        datatype_definition_integer_ref: str | None = field(
             default=None,
             metadata={
                 "name": "DATATYPE-DEFINITION-INTEGER-REF",
@@ -721,7 +721,7 @@ class AttributeDefinitionReal:
     class Meta:
         name = "ATTRIBUTE-DEFINITION-REAL"
 
-    alternative_id: None | AttributeDefinitionReal.AlternativeId = field(
+    alternative_id: AttributeDefinitionReal.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -729,7 +729,7 @@ class AttributeDefinitionReal:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    default_value: None | AttributeDefinitionReal.DefaultValue = field(
+    default_value: AttributeDefinitionReal.DefaultValue | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VALUE",
@@ -744,7 +744,7 @@ class AttributeDefinitionReal:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -757,7 +757,7 @@ class AttributeDefinitionReal:
             "type": "Attribute",
         }
     )
-    is_editable: None | bool = field(
+    is_editable: bool | None = field(
         default=None,
         metadata={
             "name": "IS-EDITABLE",
@@ -770,7 +770,7 @@ class AttributeDefinitionReal:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -780,7 +780,7 @@ class AttributeDefinitionReal:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -791,7 +791,7 @@ class AttributeDefinitionReal:
 
     @dataclass(kw_only=True)
     class DefaultValue:
-        attribute_value_real: None | AttributeValueReal = field(
+        attribute_value_real: AttributeValueReal | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-VALUE-REAL",
@@ -802,7 +802,7 @@ class AttributeDefinitionReal:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_real_ref: None | str = field(
+        datatype_definition_real_ref: str | None = field(
             default=None,
             metadata={
                 "name": "DATATYPE-DEFINITION-REAL-REF",
@@ -817,7 +817,7 @@ class AttributeDefinitionString:
     class Meta:
         name = "ATTRIBUTE-DEFINITION-STRING"
 
-    alternative_id: None | AttributeDefinitionString.AlternativeId = field(
+    alternative_id: AttributeDefinitionString.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -825,7 +825,7 @@ class AttributeDefinitionString:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    default_value: None | AttributeDefinitionString.DefaultValue = field(
+    default_value: AttributeDefinitionString.DefaultValue | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VALUE",
@@ -840,7 +840,7 @@ class AttributeDefinitionString:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -853,7 +853,7 @@ class AttributeDefinitionString:
             "type": "Attribute",
         }
     )
-    is_editable: None | bool = field(
+    is_editable: bool | None = field(
         default=None,
         metadata={
             "name": "IS-EDITABLE",
@@ -866,7 +866,7 @@ class AttributeDefinitionString:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -876,7 +876,7 @@ class AttributeDefinitionString:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -887,7 +887,7 @@ class AttributeDefinitionString:
 
     @dataclass(kw_only=True)
     class DefaultValue:
-        attribute_value_string: None | AttributeValueString = field(
+        attribute_value_string: AttributeValueString | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-VALUE-STRING",
@@ -898,7 +898,7 @@ class AttributeDefinitionString:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_string_ref: None | str = field(
+        datatype_definition_string_ref: str | None = field(
             default=None,
             metadata={
                 "name": "DATATYPE-DEFINITION-STRING-REF",
@@ -913,7 +913,7 @@ class DatatypeDefinitionBoolean:
     class Meta:
         name = "DATATYPE-DEFINITION-BOOLEAN"
 
-    alternative_id: None | DatatypeDefinitionBoolean.AlternativeId = field(
+    alternative_id: DatatypeDefinitionBoolean.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -921,7 +921,7 @@ class DatatypeDefinitionBoolean:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -940,7 +940,7 @@ class DatatypeDefinitionBoolean:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -950,7 +950,7 @@ class DatatypeDefinitionBoolean:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -965,7 +965,7 @@ class DatatypeDefinitionDate:
     class Meta:
         name = "DATATYPE-DEFINITION-DATE"
 
-    alternative_id: None | DatatypeDefinitionDate.AlternativeId = field(
+    alternative_id: DatatypeDefinitionDate.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -973,7 +973,7 @@ class DatatypeDefinitionDate:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -992,7 +992,7 @@ class DatatypeDefinitionDate:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1002,7 +1002,7 @@ class DatatypeDefinitionDate:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1017,7 +1017,7 @@ class DatatypeDefinitionInteger:
     class Meta:
         name = "DATATYPE-DEFINITION-INTEGER"
 
-    alternative_id: None | DatatypeDefinitionInteger.AlternativeId = field(
+    alternative_id: DatatypeDefinitionInteger.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1025,7 +1025,7 @@ class DatatypeDefinitionInteger:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1044,7 +1044,7 @@ class DatatypeDefinitionInteger:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1066,7 +1066,7 @@ class DatatypeDefinitionInteger:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1081,7 +1081,7 @@ class DatatypeDefinitionReal:
     class Meta:
         name = "DATATYPE-DEFINITION-REAL"
 
-    alternative_id: None | DatatypeDefinitionReal.AlternativeId = field(
+    alternative_id: DatatypeDefinitionReal.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1095,7 +1095,7 @@ class DatatypeDefinitionReal:
             "type": "Attribute",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1114,7 +1114,7 @@ class DatatypeDefinitionReal:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1136,7 +1136,7 @@ class DatatypeDefinitionReal:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1151,7 +1151,7 @@ class DatatypeDefinitionString:
     class Meta:
         name = "DATATYPE-DEFINITION-STRING"
 
-    alternative_id: None | DatatypeDefinitionString.AlternativeId = field(
+    alternative_id: DatatypeDefinitionString.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1159,7 +1159,7 @@ class DatatypeDefinitionString:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1178,7 +1178,7 @@ class DatatypeDefinitionString:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1194,7 +1194,7 @@ class DatatypeDefinitionString:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1209,7 +1209,7 @@ class DatatypeDefinitionXhtml:
     class Meta:
         name = "DATATYPE-DEFINITION-XHTML"
 
-    alternative_id: None | DatatypeDefinitionXhtml.AlternativeId = field(
+    alternative_id: DatatypeDefinitionXhtml.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1217,7 +1217,7 @@ class DatatypeDefinitionXhtml:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1236,7 +1236,7 @@ class DatatypeDefinitionXhtml:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1246,7 +1246,7 @@ class DatatypeDefinitionXhtml:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1261,7 +1261,7 @@ class EnumValue:
     class Meta:
         name = "ENUM-VALUE"
 
-    alternative_id: None | EnumValue.AlternativeId = field(
+    alternative_id: EnumValue.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1276,7 +1276,7 @@ class EnumValue:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1295,7 +1295,7 @@ class EnumValue:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1305,7 +1305,7 @@ class EnumValue:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1316,7 +1316,7 @@ class EnumValue:
 
     @dataclass(kw_only=True)
     class Properties:
-        embedded_value: None | EmbeddedValue = field(
+        embedded_value: EmbeddedValue | None = field(
             default=None,
             metadata={
                 "name": "EMBEDDED-VALUE",
@@ -1331,7 +1331,7 @@ class RelationGroup:
     class Meta:
         name = "RELATION-GROUP"
 
-    alternative_id: None | RelationGroup.AlternativeId = field(
+    alternative_id: RelationGroup.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1346,7 +1346,7 @@ class RelationGroup:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    spec_relations: None | RelationGroup.SpecRelations = field(
+    spec_relations: RelationGroup.SpecRelations | None = field(
         default=None,
         metadata={
             "name": "SPEC-RELATIONS",
@@ -1368,7 +1368,7 @@ class RelationGroup:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1387,7 +1387,7 @@ class RelationGroup:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1397,7 +1397,7 @@ class RelationGroup:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1408,7 +1408,7 @@ class RelationGroup:
 
     @dataclass(kw_only=True)
     class SourceSpecification:
-        specification_ref: None | str = field(
+        specification_ref: str | None = field(
             default=None,
             metadata={
                 "name": "SPECIFICATION-REF",
@@ -1430,7 +1430,7 @@ class RelationGroup:
 
     @dataclass(kw_only=True)
     class TargetSpecification:
-        specification_ref: None | str = field(
+        specification_ref: str | None = field(
             default=None,
             metadata={
                 "name": "SPECIFICATION-REF",
@@ -1441,7 +1441,7 @@ class RelationGroup:
 
     @dataclass(kw_only=True)
     class Type:
-        relation_group_type_ref: None | str = field(
+        relation_group_type_ref: str | None = field(
             default=None,
             metadata={
                 "name": "RELATION-GROUP-TYPE-REF",
@@ -1456,7 +1456,7 @@ class SpecHierarchy:
     class Meta:
         name = "SPEC-HIERARCHY"
 
-    alternative_id: None | SpecHierarchy.AlternativeId = field(
+    alternative_id: SpecHierarchy.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1464,7 +1464,7 @@ class SpecHierarchy:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    children: None | SpecHierarchy.Children = field(
+    children: SpecHierarchy.Children | None = field(
         default=None,
         metadata={
             "name": "CHILDREN",
@@ -1472,7 +1472,7 @@ class SpecHierarchy:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    editable_atts: None | SpecHierarchy.EditableAtts = field(
+    editable_atts: SpecHierarchy.EditableAtts | None = field(
         default=None,
         metadata={
             "name": "EDITABLE-ATTS",
@@ -1487,7 +1487,7 @@ class SpecHierarchy:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1500,14 +1500,14 @@ class SpecHierarchy:
             "type": "Attribute",
         }
     )
-    is_editable: None | bool = field(
+    is_editable: bool | None = field(
         default=None,
         metadata={
             "name": "IS-EDITABLE",
             "type": "Attribute",
         },
     )
-    is_table_internal: None | bool = field(
+    is_table_internal: bool | None = field(
         default=None,
         metadata={
             "name": "IS-TABLE-INTERNAL",
@@ -1520,7 +1520,7 @@ class SpecHierarchy:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1530,7 +1530,7 @@ class SpecHierarchy:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1611,7 +1611,7 @@ class SpecHierarchy:
 
     @dataclass(kw_only=True)
     class Object:
-        spec_object_ref: None | str = field(
+        spec_object_ref: str | None = field(
             default=None,
             metadata={
                 "name": "SPEC-OBJECT-REF",
@@ -1626,14 +1626,14 @@ class XhtmlContent:
     class Meta:
         name = "XHTML-CONTENT"
 
-    p: None | XhtmlPType = field(
+    p: XhtmlPType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.w3.org/1999/xhtml",
         },
     )
-    div: None | XhtmlDivType = field(
+    div: XhtmlDivType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1654,7 +1654,7 @@ class AttributeValueXhtml:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    the_original_value: None | XhtmlContent = field(
+    the_original_value: XhtmlContent | None = field(
         default=None,
         metadata={
             "name": "THE-ORIGINAL-VALUE",
@@ -1669,7 +1669,7 @@ class AttributeValueXhtml:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    is_simplified: None | bool = field(
+    is_simplified: bool | None = field(
         default=None,
         metadata={
             "name": "IS-SIMPLIFIED",
@@ -1679,7 +1679,7 @@ class AttributeValueXhtml:
 
     @dataclass(kw_only=True)
     class Definition:
-        attribute_definition_xhtml_ref: None | str = field(
+        attribute_definition_xhtml_ref: str | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-DEFINITION-XHTML-REF",
@@ -1694,7 +1694,7 @@ class DatatypeDefinitionEnumeration:
     class Meta:
         name = "DATATYPE-DEFINITION-ENUMERATION"
 
-    alternative_id: None | DatatypeDefinitionEnumeration.AlternativeId = field(
+    alternative_id: DatatypeDefinitionEnumeration.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1702,7 +1702,7 @@ class DatatypeDefinitionEnumeration:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    specified_values: None | DatatypeDefinitionEnumeration.SpecifiedValues = (
+    specified_values: DatatypeDefinitionEnumeration.SpecifiedValues | None = (
         field(
             default=None,
             metadata={
@@ -1712,7 +1712,7 @@ class DatatypeDefinitionEnumeration:
             },
         )
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1731,7 +1731,7 @@ class DatatypeDefinitionEnumeration:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1741,7 +1741,7 @@ class DatatypeDefinitionEnumeration:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1767,7 +1767,7 @@ class AttributeDefinitionXhtml:
     class Meta:
         name = "ATTRIBUTE-DEFINITION-XHTML"
 
-    alternative_id: None | AttributeDefinitionXhtml.AlternativeId = field(
+    alternative_id: AttributeDefinitionXhtml.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1775,7 +1775,7 @@ class AttributeDefinitionXhtml:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    default_value: None | AttributeDefinitionXhtml.DefaultValue = field(
+    default_value: AttributeDefinitionXhtml.DefaultValue | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-VALUE",
@@ -1790,7 +1790,7 @@ class AttributeDefinitionXhtml:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1803,7 +1803,7 @@ class AttributeDefinitionXhtml:
             "type": "Attribute",
         }
     )
-    is_editable: None | bool = field(
+    is_editable: bool | None = field(
         default=None,
         metadata={
             "name": "IS-EDITABLE",
@@ -1816,7 +1816,7 @@ class AttributeDefinitionXhtml:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1826,7 +1826,7 @@ class AttributeDefinitionXhtml:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1837,7 +1837,7 @@ class AttributeDefinitionXhtml:
 
     @dataclass(kw_only=True)
     class DefaultValue:
-        attribute_value_xhtml: None | AttributeValueXhtml = field(
+        attribute_value_xhtml: AttributeValueXhtml | None = field(
             default=None,
             metadata={
                 "name": "ATTRIBUTE-VALUE-XHTML",
@@ -1848,7 +1848,7 @@ class AttributeDefinitionXhtml:
 
     @dataclass(kw_only=True)
     class Type:
-        datatype_definition_xhtml_ref: None | str = field(
+        datatype_definition_xhtml_ref: str | None = field(
             default=None,
             metadata={
                 "name": "DATATYPE-DEFINITION-XHTML-REF",
@@ -1863,7 +1863,7 @@ class SpecObject:
     class Meta:
         name = "SPEC-OBJECT"
 
-    alternative_id: None | SpecObject.AlternativeId = field(
+    alternative_id: SpecObject.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -1871,7 +1871,7 @@ class SpecObject:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    values: None | SpecObject.Values = field(
+    values: SpecObject.Values | None = field(
         default=None,
         metadata={
             "name": "VALUES",
@@ -1886,7 +1886,7 @@ class SpecObject:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -1905,7 +1905,7 @@ class SpecObject:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -1915,7 +1915,7 @@ class SpecObject:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -1985,7 +1985,7 @@ class SpecObject:
 
     @dataclass(kw_only=True)
     class Type:
-        spec_object_type_ref: None | str = field(
+        spec_object_type_ref: str | None = field(
             default=None,
             metadata={
                 "name": "SPEC-OBJECT-TYPE-REF",
@@ -2000,7 +2000,7 @@ class SpecRelation:
     class Meta:
         name = "SPEC-RELATION"
 
-    alternative_id: None | SpecRelation.AlternativeId = field(
+    alternative_id: SpecRelation.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -2008,7 +2008,7 @@ class SpecRelation:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    values: None | SpecRelation.Values = field(
+    values: SpecRelation.Values | None = field(
         default=None,
         metadata={
             "name": "VALUES",
@@ -2037,7 +2037,7 @@ class SpecRelation:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -2056,7 +2056,7 @@ class SpecRelation:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -2066,7 +2066,7 @@ class SpecRelation:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -2136,7 +2136,7 @@ class SpecRelation:
 
     @dataclass(kw_only=True)
     class Source:
-        spec_object_ref: None | str = field(
+        spec_object_ref: str | None = field(
             default=None,
             metadata={
                 "name": "SPEC-OBJECT-REF",
@@ -2147,7 +2147,7 @@ class SpecRelation:
 
     @dataclass(kw_only=True)
     class Target:
-        spec_object_ref: None | str = field(
+        spec_object_ref: str | None = field(
             default=None,
             metadata={
                 "name": "SPEC-OBJECT-REF",
@@ -2158,7 +2158,7 @@ class SpecRelation:
 
     @dataclass(kw_only=True)
     class Type:
-        spec_relation_type_ref: None | str = field(
+        spec_relation_type_ref: str | None = field(
             default=None,
             metadata={
                 "name": "SPEC-RELATION-TYPE-REF",
@@ -2173,7 +2173,7 @@ class Specification:
     class Meta:
         name = "SPECIFICATION"
 
-    alternative_id: None | Specification.AlternativeId = field(
+    alternative_id: Specification.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -2181,7 +2181,7 @@ class Specification:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    values: None | Specification.Values = field(
+    values: Specification.Values | None = field(
         default=None,
         metadata={
             "name": "VALUES",
@@ -2189,7 +2189,7 @@ class Specification:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    children: None | Specification.Children = field(
+    children: Specification.Children | None = field(
         default=None,
         metadata={
             "name": "CHILDREN",
@@ -2204,7 +2204,7 @@ class Specification:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         }
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -2223,7 +2223,7 @@ class Specification:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -2233,7 +2233,7 @@ class Specification:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -2314,7 +2314,7 @@ class Specification:
 
     @dataclass(kw_only=True)
     class Type:
-        specification_type_ref: None | str = field(
+        specification_type_ref: str | None = field(
             default=None,
             metadata={
                 "name": "SPECIFICATION-TYPE-REF",
@@ -2329,7 +2329,7 @@ class RelationGroupType:
     class Meta:
         name = "RELATION-GROUP-TYPE"
 
-    alternative_id: None | RelationGroupType.AlternativeId = field(
+    alternative_id: RelationGroupType.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -2337,7 +2337,7 @@ class RelationGroupType:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    spec_attributes: None | RelationGroupType.SpecAttributes = field(
+    spec_attributes: RelationGroupType.SpecAttributes | None = field(
         default=None,
         metadata={
             "name": "SPEC-ATTRIBUTES",
@@ -2345,7 +2345,7 @@ class RelationGroupType:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -2364,7 +2364,7 @@ class RelationGroupType:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -2374,7 +2374,7 @@ class RelationGroupType:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -2450,7 +2450,7 @@ class SpecObjectType:
     class Meta:
         name = "SPEC-OBJECT-TYPE"
 
-    alternative_id: None | SpecObjectType.AlternativeId = field(
+    alternative_id: SpecObjectType.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -2458,7 +2458,7 @@ class SpecObjectType:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    spec_attributes: None | SpecObjectType.SpecAttributes = field(
+    spec_attributes: SpecObjectType.SpecAttributes | None = field(
         default=None,
         metadata={
             "name": "SPEC-ATTRIBUTES",
@@ -2466,7 +2466,7 @@ class SpecObjectType:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -2485,7 +2485,7 @@ class SpecObjectType:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -2495,7 +2495,7 @@ class SpecObjectType:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -2571,7 +2571,7 @@ class SpecRelationType:
     class Meta:
         name = "SPEC-RELATION-TYPE"
 
-    alternative_id: None | SpecRelationType.AlternativeId = field(
+    alternative_id: SpecRelationType.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -2579,7 +2579,7 @@ class SpecRelationType:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    spec_attributes: None | SpecRelationType.SpecAttributes = field(
+    spec_attributes: SpecRelationType.SpecAttributes | None = field(
         default=None,
         metadata={
             "name": "SPEC-ATTRIBUTES",
@@ -2587,7 +2587,7 @@ class SpecRelationType:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -2606,7 +2606,7 @@ class SpecRelationType:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -2616,7 +2616,7 @@ class SpecRelationType:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -2692,7 +2692,7 @@ class SpecificationType:
     class Meta:
         name = "SPECIFICATION-TYPE"
 
-    alternative_id: None | SpecificationType.AlternativeId = field(
+    alternative_id: SpecificationType.AlternativeId | None = field(
         default=None,
         metadata={
             "name": "ALTERNATIVE-ID",
@@ -2700,7 +2700,7 @@ class SpecificationType:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    spec_attributes: None | SpecificationType.SpecAttributes = field(
+    spec_attributes: SpecificationType.SpecAttributes | None = field(
         default=None,
         metadata={
             "name": "SPEC-ATTRIBUTES",
@@ -2708,7 +2708,7 @@ class SpecificationType:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    desc: None | str = field(
+    desc: str | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -2727,7 +2727,7 @@ class SpecificationType:
             "type": "Attribute",
         }
     )
-    long_name: None | str = field(
+    long_name: str | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -2737,7 +2737,7 @@ class SpecificationType:
 
     @dataclass(kw_only=True)
     class AlternativeId:
-        alternative_id: None | AlternativeId = field(
+        alternative_id: AlternativeId | None = field(
             default=None,
             metadata={
                 "name": "ALTERNATIVE-ID",
@@ -2813,7 +2813,7 @@ class ReqIfContent:
     class Meta:
         name = "REQ-IF-CONTENT"
 
-    datatypes: None | ReqIfContent.Datatypes = field(
+    datatypes: ReqIfContent.Datatypes | None = field(
         default=None,
         metadata={
             "name": "DATATYPES",
@@ -2821,7 +2821,7 @@ class ReqIfContent:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    spec_types: None | ReqIfContent.SpecTypes = field(
+    spec_types: ReqIfContent.SpecTypes | None = field(
         default=None,
         metadata={
             "name": "SPEC-TYPES",
@@ -2829,7 +2829,7 @@ class ReqIfContent:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    spec_objects: None | ReqIfContent.SpecObjects = field(
+    spec_objects: ReqIfContent.SpecObjects | None = field(
         default=None,
         metadata={
             "name": "SPEC-OBJECTS",
@@ -2837,7 +2837,7 @@ class ReqIfContent:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    spec_relations: None | ReqIfContent.SpecRelations = field(
+    spec_relations: ReqIfContent.SpecRelations | None = field(
         default=None,
         metadata={
             "name": "SPEC-RELATIONS",
@@ -2845,7 +2845,7 @@ class ReqIfContent:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    specifications: None | ReqIfContent.Specifications = field(
+    specifications: ReqIfContent.Specifications | None = field(
         default=None,
         metadata={
             "name": "SPECIFICATIONS",
@@ -2853,7 +2853,7 @@ class ReqIfContent:
             "namespace": "http://www.omg.org/spec/ReqIF/20110401/reqif.xsd",
         },
     )
-    spec_relation_groups: None | ReqIfContent.SpecRelationGroups = field(
+    spec_relation_groups: ReqIfContent.SpecRelationGroups | None = field(
         default=None,
         metadata={
             "name": "SPEC-RELATION-GROUPS",
@@ -3021,14 +3021,14 @@ class ReqIf:
             "type": "Element",
         }
     )
-    tool_extensions: None | ReqIf.ToolExtensions = field(
+    tool_extensions: ReqIf.ToolExtensions | None = field(
         default=None,
         metadata={
             "name": "TOOL-EXTENSIONS",
             "type": "Element",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3038,7 +3038,7 @@ class ReqIf:
 
     @dataclass(kw_only=True)
     class TheHeader:
-        req_if_header: None | ReqIfHeader = field(
+        req_if_header: ReqIfHeader | None = field(
             default=None,
             metadata={
                 "name": "REQ-IF-HEADER",
@@ -3048,7 +3048,7 @@ class ReqIf:
 
     @dataclass(kw_only=True)
     class CoreContent:
-        req_if_content: None | ReqIfContent = field(
+        req_if_content: ReqIfContent | None = field(
             default=None,
             metadata={
                 "name": "REQ-IF-CONTENT",

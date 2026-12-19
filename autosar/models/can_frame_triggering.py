@@ -136,7 +136,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | CanFrameTriggering.ShortNameFragments = field(
+    short_name_fragments: CanFrameTriggering.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -144,7 +144,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -152,7 +152,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -160,7 +160,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -168,7 +168,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -176,7 +176,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -184,7 +184,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CanFrameTriggering.Annotations = field(
+    annotations: CanFrameTriggering.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -192,7 +192,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    frame_port_refs: None | CanFrameTriggering.FramePortRefs = field(
+    frame_port_refs: CanFrameTriggering.FramePortRefs | None = field(
         default=None,
         metadata={
             "name": "FRAME-PORT-REFS",
@@ -200,7 +200,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    frame_ref: None | CanFrameTriggering.FrameRef = field(
+    frame_ref: CanFrameTriggering.FrameRef | None = field(
         default=None,
         metadata={
             "name": "FRAME-REF",
@@ -208,7 +208,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_triggerings: None | CanFrameTriggering.PduTriggerings = field(
+    pdu_triggerings: CanFrameTriggering.PduTriggerings | None = field(
         default=None,
         metadata={
             "name": "PDU-TRIGGERINGS",
@@ -216,7 +216,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -225,7 +225,7 @@ class CanFrameTriggering:
         },
     )
     absolutely_scheduled_timings: (
-        None | CanFrameTriggering.AbsolutelyScheduledTimings
+        CanFrameTriggering.AbsolutelyScheduledTimings | None
     ) = field(
         default=None,
         metadata={
@@ -234,7 +234,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    can_addressing_mode: None | CanAddressingModeType = field(
+    can_addressing_mode: CanAddressingModeType | None = field(
         default=None,
         metadata={
             "name": "CAN-ADDRESSING-MODE",
@@ -242,7 +242,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    can_fd_frame_support: None | Boolean = field(
+    can_fd_frame_support: Boolean | None = field(
         default=None,
         metadata={
             "name": "CAN-FD-FRAME-SUPPORT",
@@ -250,7 +250,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    can_frame_rx_behavior: None | CanFrameRxBehaviorEnum = field(
+    can_frame_rx_behavior: CanFrameRxBehaviorEnum | None = field(
         default=None,
         metadata={
             "name": "CAN-FRAME-RX-BEHAVIOR",
@@ -258,7 +258,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    can_frame_tx_behavior: None | CanFrameTxBehaviorEnum = field(
+    can_frame_tx_behavior: CanFrameTxBehaviorEnum | None = field(
         default=None,
         metadata={
             "name": "CAN-FRAME-TX-BEHAVIOR",
@@ -266,7 +266,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    identifier: None | Integer = field(
+    identifier: Integer | None = field(
         default=None,
         metadata={
             "name": "IDENTIFIER",
@@ -274,7 +274,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    j_1939_requestable: None | Boolean = field(
+    j_1939_requestable: Boolean | None = field(
         default=None,
         metadata={
             "name": "J-1939-REQUESTABLE",
@@ -282,7 +282,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rx_identifier_range: None | RxIdentifierRange = field(
+    rx_identifier_range: RxIdentifierRange | None = field(
         default=None,
         metadata={
             "name": "RX-IDENTIFIER-RANGE",
@@ -290,7 +290,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rx_mask: None | PositiveInteger = field(
+    rx_mask: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "RX-MASK",
@@ -298,7 +298,7 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tx_mask: None | PositiveInteger = field(
+    tx_mask: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TX-MASK",
@@ -306,14 +306,14 @@ class CanFrameTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -321,7 +321,7 @@ class CanFrameTriggering:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

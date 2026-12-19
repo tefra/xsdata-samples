@@ -630,7 +630,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ObjectFilterByValueStructure:
-    layer_ref: None | LayerRef = field(
+    layer_ref: LayerRef | None = field(
         default=None,
         metadata={
             "name": "LayerRef",
@@ -638,7 +638,7 @@ class ObjectFilterByValueStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    bounding_box: None | BoundingBoxStructure2 = field(
+    bounding_box: BoundingBoxStructure2 | None = field(
         default=None,
         metadata={
             "name": "BoundingBox",
@@ -646,7 +646,7 @@ class ObjectFilterByValueStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    object_references: None | ObjectFilterByValueStructure.ObjectReferences = (
+    object_references: ObjectFilterByValueStructure.ObjectReferences | None = (
         field(
             default=None,
             metadata={

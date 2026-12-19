@@ -14,7 +14,7 @@ class MediaTitleFacetListType(MediaFacetType):
     class Meta:
         name = "mediaTitleFacetListType"
 
-    sub_search: None | TitleSearchType = field(
+    sub_search: TitleSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",

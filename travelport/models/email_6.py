@@ -45,14 +45,14 @@ class Email6:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -61,7 +61,7 @@ class Email6:
             "max_length": 128,
         },
     )
-    comment: None | str = field(
+    comment: str | None = field(
         default=None,
         metadata={
             "name": "Comment",
@@ -75,14 +75,14 @@ class Email6:
             "type": "Attribute",
         }
     )
-    el_stat: None | TypeElementStatus7 = field(
+    el_stat: TypeElementStatus7 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

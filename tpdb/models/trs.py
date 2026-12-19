@@ -19,26 +19,26 @@ class Trs:
             "type": "Element",
         }
     )
-    signature: None | Signature = field(
+    signature: Signature | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    higher_order_signature: None | HigherOrderSignature = field(
+    higher_order_signature: HigherOrderSignature | None = field(
         default=None,
         metadata={
             "name": "higherOrderSignature",
             "type": "Element",
         },
     )
-    comment: None | Comment = field(
+    comment: Comment | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    conditiontype: None | Conditiontype = field(
+    conditiontype: Conditiontype | None = field(
         default=None,
         metadata={
             "type": "Element",

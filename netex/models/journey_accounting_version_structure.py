@@ -29,7 +29,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
     class Meta:
         name = "JourneyAccounting_VersionStructure"
 
-    accounted_object_ref: None | VersionOfObjectRefStructure = field(
+    accounted_object_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "AccountedObjectRef",
@@ -38,8 +38,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -49,6 +48,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -107,7 +107,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
             ),
         },
     )
-    supply_contract_ref: None | SupplyContractRef = field(
+    supply_contract_ref: SupplyContractRef | None = field(
         default=None,
         metadata={
             "name": "SupplyContractRef",
@@ -115,7 +115,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accounting_code: None | str = field(
+    accounting_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountingCode",
@@ -123,7 +123,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accounting_type: None | JourneyAccountingEnumeration = field(
+    accounting_type: JourneyAccountingEnumeration | None = field(
         default=None,
         metadata={
             "name": "AccountingType",
@@ -141,7 +141,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
             "empty_value": "false",
         },
     )
-    distance: None | Decimal = field(
+    distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -150,7 +150,7 @@ class JourneyAccountingVersionStructure(AssignmentVersionStructure1):
             "empty_value": "1",
         },
     )
-    duration: None | XmlDuration = field(
+    duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "Duration",

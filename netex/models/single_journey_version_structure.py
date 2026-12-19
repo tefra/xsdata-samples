@@ -27,12 +27,12 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
         name = "SingleJourney_VersionStructure"
 
     common_vehicle_service_ref_or_vehicle_pooling_service_ref: (
-        None
-        | VehicleRentalServiceRef
+        VehicleRentalServiceRef
         | VehicleSharingServiceRef
         | ChauffeuredVehicleServiceRef
         | TaxiServiceRef
         | CarPoolingServiceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -66,7 +66,7 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
             ),
         },
     )
-    vehicle_ref: None | VehicleRef = field(
+    vehicle_ref: VehicleRef | None = field(
         default=None,
         metadata={
             "name": "VehicleRef",
@@ -74,7 +74,7 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    single_journey_path_ref: None | SingleJourneyPathRef = field(
+    single_journey_path_ref: SingleJourneyPathRef | None = field(
         default=None,
         metadata={
             "name": "SingleJourneyPathRef",
@@ -82,7 +82,7 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_time: None | XmlTime = field(
+    departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
@@ -90,7 +90,7 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_day_offset: None | int = field(
+    departure_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DepartureDayOffset",
@@ -98,7 +98,7 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operating_day_ref: None | OperatingDayRef = field(
+    operating_day_ref: OperatingDayRef | None = field(
         default=None,
         metadata={
             "name": "OperatingDayRef",
@@ -106,7 +106,7 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    dated_passing_times: None | TargetPassingTimesRelStructure = field(
+    dated_passing_times: TargetPassingTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "datedPassingTimes",
@@ -115,7 +115,7 @@ class SingleJourneyVersionStructure(JourneyVersionStructure):
         },
     )
     meeting_point_assignments: (
-        None | VehicleMeetingPointAssignmentsRelStructure
+        VehicleMeetingPointAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={

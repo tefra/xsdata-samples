@@ -36,7 +36,7 @@ class AlertCLinearByCode(AlertCLinear):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    alert_clinear_by_code_extension: None | ExtensionType = field(
+    alert_clinear_by_code_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "alertCLinearByCodeExtension",

@@ -25,7 +25,7 @@ class TimingLinkInJourneyPatternVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    run_times: None | JourneyRunTimesRelStructure = field(
+    run_times: JourneyRunTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "runTimes",

@@ -14,21 +14,21 @@ class SideTripType:
         end: Side trip end
     """
 
-    number: None | int = field(
+    number: int | None = field(
         default=None,
         metadata={
             "name": "Number",
             "type": "Attribute",
         },
     )
-    start: None | bool = field(
+    start: bool | None = field(
         default=None,
         metadata={
             "name": "Start",
             "type": "Attribute",
         },
     )
-    end: None | bool = field(
+    end: bool | None = field(
         default=None,
         metadata={
             "name": "End",

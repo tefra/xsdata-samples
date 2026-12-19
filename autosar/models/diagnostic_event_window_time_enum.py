@@ -32,14 +32,14 @@ class DiagnosticEventWindowTimeEnum:
         name = "DIAGNOSTIC-EVENT-WINDOW-TIME-ENUM"
 
     value: DiagnosticEventWindowTimeEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -25,7 +25,7 @@ class Characteristic2:
             "type": "Attribute",
         },
     )
-    class_value: None | TypeCoachClassType = field(
+    class_value: TypeCoachClassType | None = field(
         default=None,
         metadata={
             "name": "Class",

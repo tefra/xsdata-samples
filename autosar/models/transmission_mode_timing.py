@@ -39,7 +39,7 @@ class TransmissionModeTiming:
     class Meta:
         name = "TRANSMISSION-MODE-TIMING"
 
-    cyclic_timing: None | CyclicTiming = field(
+    cyclic_timing: CyclicTiming | None = field(
         default=None,
         metadata={
             "name": "CYCLIC-TIMING",
@@ -47,7 +47,7 @@ class TransmissionModeTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_controlled_timing: None | EventControlledTiming = field(
+    event_controlled_timing: EventControlledTiming | None = field(
         default=None,
         metadata={
             "name": "EVENT-CONTROLLED-TIMING",
@@ -55,14 +55,14 @@ class TransmissionModeTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

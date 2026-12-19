@@ -13,20 +13,20 @@ class TResourceParameter(TBaseElement):
     class Meta:
         name = "tResourceParameter"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | QName = field(
+    type_value: QName | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    is_required: None | bool = field(
+    is_required: bool | None = field(
         default=None,
         metadata={
             "name": "isRequired",

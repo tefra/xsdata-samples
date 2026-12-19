@@ -18,7 +18,7 @@ class DeliveryAddress(TypeStructuredAddress1):
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    phone_number: None | PhoneNumber1 = field(
+    phone_number: PhoneNumber1 | None = field(
         default=None,
         metadata={
             "name": "PhoneNumber",

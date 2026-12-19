@@ -620,7 +620,7 @@ obj = PublicationDelivery(
                                             value='Eurostar'
                                         ),
                                         locale=Locale(
-                                            time_zone_offset=Decimal('0'),
+                                            time_zone_offset=Decimal(0),
                                             time_zone='GMT',
                                             languages=LocaleStructure.Languages(
                                                 language_usage=[
@@ -676,7 +676,7 @@ obj = PublicationDelivery(
                                             value='SNCF'
                                         ),
                                         locale=Locale(
-                                            time_zone_offset=Decimal('1'),
+                                            time_zone_offset=Decimal(1),
                                             time_zone='WET',
                                             languages=LocaleStructure.Languages(
                                                 language_usage=[
@@ -710,7 +710,7 @@ obj = PublicationDelivery(
                                             value='Network Rail'
                                         ),
                                         locale=Locale(
-                                            time_zone_offset=Decimal('0'),
+                                            time_zone_offset=Decimal(0),
                                             time_zone='GMT'
                                         ),
                                         contact_details=ContactStructure(
@@ -871,7 +871,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=True,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('0'),
+                                            time_zone_offset=Decimal(0),
                                             time_zone='GMT',
                                             languages=LocaleStructure.Languages(
                                                 language_usage=[
@@ -2055,7 +2055,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=False,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('0'),
+                                            time_zone_offset=Decimal(0),
                                             time_zone='GMT'
                                         ),
                                         public_code='EBD',
@@ -2175,7 +2175,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=True,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('0'),
+                                            time_zone_offset=Decimal(0),
                                             time_zone='GMT'
                                         ),
                                         choice=OrganisationDerivedViewStructure(
@@ -3847,7 +3847,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=False,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET'
                                         ),
                                         other_transport_modes=[
@@ -3868,7 +3868,7 @@ obj = PublicationDelivery(
                                             value='Lille'
                                         ),
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET'
                                         ),
                                         other_transport_modes=[
@@ -3889,7 +3889,7 @@ obj = PublicationDelivery(
                                             value='Lille'
                                         ),
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET'
                                         ),
                                         other_transport_modes=[
@@ -3923,7 +3923,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=False,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET',
                                             languages=LocaleStructure.Languages(
                                                 language_usage=[
@@ -4025,7 +4025,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=True,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET'
                                         ),
                                         levels=LevelsRelStructure(
@@ -4149,7 +4149,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=True,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET',
                                             languages=LocaleStructure.Languages(
                                                 language_usage=[
@@ -4247,7 +4247,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=True,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET'
                                         ),
                                         other_transport_modes=[
@@ -4281,7 +4281,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=True,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET'
                                         ),
                                         other_transport_modes=[
@@ -4349,7 +4349,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=False,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET'
                                         ),
                                         other_transport_modes=[
@@ -4614,7 +4614,7 @@ obj = PublicationDelivery(
                                         ),
                                         at_centre=True,
                                         locale=Locale(
-                                            time_zone_offset=Decimal('-1'),
+                                            time_zone_offset=Decimal(-1),
                                             time_zone='WET'
                                         ),
                                         other_transport_modes=[

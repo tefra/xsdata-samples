@@ -32,7 +32,7 @@ class BusMirrorCanIdRangeMapping:
     class Meta:
         name = "BUS-MIRROR-CAN-ID-RANGE-MAPPING"
 
-    destination_base_id: None | PositiveInteger = field(
+    destination_base_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DESTINATION-BASE-ID",
@@ -40,7 +40,7 @@ class BusMirrorCanIdRangeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_can_id_code: None | PositiveInteger = field(
+    source_can_id_code: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SOURCE-CAN-ID-CODE",
@@ -48,7 +48,7 @@ class BusMirrorCanIdRangeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_can_id_mask: None | PositiveInteger = field(
+    source_can_id_mask: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SOURCE-CAN-ID-MASK",
@@ -56,14 +56,14 @@ class BusMirrorCanIdRangeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

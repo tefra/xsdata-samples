@@ -19,7 +19,7 @@ class AccessRightInProductVersionedChildStructure(
     class Meta:
         name = "AccessRightInProduct_VersionedChildStructure"
 
-    validable_element_ref: None | ValidableElementRef = field(
+    validable_element_ref: ValidableElementRef | None = field(
         default=None,
         metadata={
             "name": "ValidableElementRef",
@@ -28,7 +28,7 @@ class AccessRightInProductVersionedChildStructure(
         },
     )
     preassigned_fare_product_ref: (
-        None | SupplementProductRef | PreassignedFareProductRef
+        SupplementProductRef | PreassignedFareProductRef | None
     ) = field(
         default=None,
         metadata={

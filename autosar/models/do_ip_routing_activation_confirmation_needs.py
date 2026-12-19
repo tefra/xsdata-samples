@@ -112,7 +112,7 @@ class DoIpRoutingActivationConfirmationNeeds:
         }
     )
     short_name_fragments: (
-        None | DoIpRoutingActivationConfirmationNeeds.ShortNameFragments
+        DoIpRoutingActivationConfirmationNeeds.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -121,7 +121,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -129,7 +129,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -137,7 +137,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -145,7 +145,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -153,7 +153,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -161,7 +161,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DoIpRoutingActivationConfirmationNeeds.Annotations = (
+    annotations: DoIpRoutingActivationConfirmationNeeds.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -171,7 +171,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             },
         )
     )
-    data_length_request: None | PositiveInteger = field(
+    data_length_request: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DATA-LENGTH-REQUEST",
@@ -179,7 +179,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_length_response: None | PositiveInteger = field(
+    data_length_response: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DATA-LENGTH-RESPONSE",
@@ -187,7 +187,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    routing_activation_type: None | NmtokenString = field(
+    routing_activation_type: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "ROUTING-ACTIVATION-TYPE",
@@ -195,14 +195,14 @@ class DoIpRoutingActivationConfirmationNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -210,7 +210,7 @@ class DoIpRoutingActivationConfirmationNeeds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

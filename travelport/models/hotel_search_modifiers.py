@@ -80,21 +80,21 @@ class HotelSearchModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    permitted_chains: None | HotelSearchModifiers.PermittedChains = field(
+    permitted_chains: HotelSearchModifiers.PermittedChains | None = field(
         default=None,
         metadata={
             "name": "PermittedChains",
             "type": "Element",
         },
     )
-    prohibited_chains: None | HotelSearchModifiers.ProhibitedChains = field(
+    prohibited_chains: HotelSearchModifiers.ProhibitedChains | None = field(
         default=None,
         metadata={
             "name": "ProhibitedChains",
             "type": "Element",
         },
     )
-    permitted_providers: None | PermittedProviders1 = field(
+    permitted_providers: PermittedProviders1 | None = field(
         default=None,
         metadata={
             "name": "PermittedProviders",
@@ -111,7 +111,7 @@ class HotelSearchModifiers:
             "max_occurs": 4,
         },
     )
-    hotel_name: None | str = field(
+    hotel_name: str | None = field(
         default=None,
         metadata={
             "name": "HotelName",
@@ -143,7 +143,7 @@ class HotelSearchModifiers:
             "max_occurs": 999,
         },
     )
-    search_priority: None | SearchPriority = field(
+    search_priority: SearchPriority | None = field(
         default=None,
         metadata={
             "name": "SearchPriority",
@@ -158,21 +158,21 @@ class HotelSearchModifiers:
             "max_occurs": 4,
         },
     )
-    amenities: None | HotelSearchModifiers.Amenities = field(
+    amenities: HotelSearchModifiers.Amenities | None = field(
         default=None,
         metadata={
             "name": "Amenities",
             "type": "Element",
         },
     )
-    number_of_children: None | NumberOfChildren = field(
+    number_of_children: NumberOfChildren | None = field(
         default=None,
         metadata={
             "name": "NumberOfChildren",
             "type": "Element",
         },
     )
-    hotel_transportation: None | HotelSearchModifiers.HotelTransportation = (
+    hotel_transportation: HotelSearchModifiers.HotelTransportation | None = (
         field(
             default=None,
             metadata={
@@ -181,35 +181,35 @@ class HotelSearchModifiers:
             },
         )
     )
-    booking_guest_information: None | BookingGuestInformation = field(
+    booking_guest_information: BookingGuestInformation | None = field(
         default=None,
         metadata={
             "name": "BookingGuestInformation",
             "type": "Element",
         },
     )
-    number_of_adults: None | int = field(
+    number_of_adults: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfAdults",
             "type": "Attribute",
         },
     )
-    number_of_rooms: None | int = field(
+    number_of_rooms: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfRooms",
             "type": "Attribute",
         },
     )
-    is_relaxed: None | bool = field(
+    is_relaxed: bool | None = field(
         default=None,
         metadata={
             "name": "IsRelaxed",
             "type": "Attribute",
         },
     )
-    preferred_currency: None | str = field(
+    preferred_currency: str | None = field(
         default=None,
         metadata={
             "name": "PreferredCurrency",
@@ -217,14 +217,14 @@ class HotelSearchModifiers:
             "length": 3,
         },
     )
-    available_hotels_only: None | bool = field(
+    available_hotels_only: bool | None = field(
         default=None,
         metadata={
             "name": "AvailableHotelsOnly",
             "type": "Attribute",
         },
     )
-    max_wait: None | int = field(
+    max_wait: int | None = field(
         default=None,
         metadata={
             "name": "MaxWait",
@@ -245,7 +245,7 @@ class HotelSearchModifiers:
             "type": "Attribute",
         },
     )
-    num_of_rate_plans: None | int = field(
+    num_of_rate_plans: int | None = field(
         default=None,
         metadata={
             "name": "NumOfRatePlans",

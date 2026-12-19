@@ -141,63 +141,63 @@ class TicketingModifiers:
             "max_occurs": 999,
         },
     )
-    net_remit: None | TypeTicketModifierAmountType = field(
+    net_remit: TypeTicketModifierAmountType | None = field(
         default=None,
         metadata={
             "name": "NetRemit",
             "type": "Element",
         },
     )
-    net_fare: None | TypeTicketModifierAmountType = field(
+    net_fare: TypeTicketModifierAmountType | None = field(
         default=None,
         metadata={
             "name": "NetFare",
             "type": "Element",
         },
     )
-    actual_selling_fare: None | TypeTicketModifierAmountType = field(
+    actual_selling_fare: TypeTicketModifierAmountType | None = field(
         default=None,
         metadata={
             "name": "ActualSellingFare",
             "type": "Element",
         },
     )
-    invoice_fare: None | TypeTicketModifierAccountingType = field(
+    invoice_fare: TypeTicketModifierAccountingType | None = field(
         default=None,
         metadata={
             "name": "InvoiceFare",
             "type": "Element",
         },
     )
-    corporate_discount: None | TypeTicketModifierAccountingType = field(
+    corporate_discount: TypeTicketModifierAccountingType | None = field(
         default=None,
         metadata={
             "name": "CorporateDiscount",
             "type": "Element",
         },
     )
-    accounting_info: None | TypeTicketModifierAccountingType = field(
+    accounting_info: TypeTicketModifierAccountingType | None = field(
         default=None,
         metadata={
             "name": "AccountingInfo",
             "type": "Element",
         },
     )
-    bulk_ticket: None | TicketingModifiers.BulkTicket = field(
+    bulk_ticket: TicketingModifiers.BulkTicket | None = field(
         default=None,
         metadata={
             "name": "BulkTicket",
             "type": "Element",
         },
     )
-    group_tour: None | TypeBulkTicketModifierType = field(
+    group_tour: TypeBulkTicketModifierType | None = field(
         default=None,
         metadata={
             "name": "GroupTour",
             "type": "Element",
         },
     )
-    commission: None | Commission1 = field(
+    commission: Commission1 | None = field(
         default=None,
         metadata={
             "name": "Commission",
@@ -205,7 +205,7 @@ class TicketingModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    tour_code: None | TourCode = field(
+    tour_code: TourCode | None = field(
         default=None,
         metadata={
             "name": "TourCode",
@@ -220,28 +220,28 @@ class TicketingModifiers:
             "max_occurs": 3,
         },
     )
-    value_modifier: None | TypeTicketModifierValueType = field(
+    value_modifier: TypeTicketModifierValueType | None = field(
         default=None,
         metadata={
             "name": "ValueModifier",
             "type": "Element",
         },
     )
-    document_select: None | DocumentSelect = field(
+    document_select: DocumentSelect | None = field(
         default=None,
         metadata={
             "name": "DocumentSelect",
             "type": "Element",
         },
     )
-    document_options: None | DocumentOptions = field(
+    document_options: DocumentOptions | None = field(
         default=None,
         metadata={
             "name": "DocumentOptions",
             "type": "Element",
         },
     )
-    segment_select: None | SegmentSelect = field(
+    segment_select: SegmentSelect | None = field(
         default=None,
         metadata={
             "name": "SegmentSelect",
@@ -256,7 +256,7 @@ class TicketingModifiers:
             "max_occurs": 999,
         },
     )
-    supplier_locator: None | SupplierLocator1 = field(
+    supplier_locator: SupplierLocator1 | None = field(
         default=None,
         metadata={
             "name": "SupplierLocator",
@@ -264,7 +264,7 @@ class TicketingModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    destination_purpose_code: None | DestinationPurposeCode = field(
+    destination_purpose_code: DestinationPurposeCode | None = field(
         default=None,
         metadata={
             "name": "DestinationPurposeCode",
@@ -279,21 +279,21 @@ class TicketingModifiers:
             "max_occurs": 2,
         },
     )
-    land_charges: None | LandCharges = field(
+    land_charges: LandCharges | None = field(
         default=None,
         metadata={
             "name": "LandCharges",
             "type": "Element",
         },
     )
-    print_blank_form_itinerary: None | PrintBlankFormItinerary = field(
+    print_blank_form_itinerary: PrintBlankFormItinerary | None = field(
         default=None,
         metadata={
             "name": "PrintBlankFormItinerary",
             "type": "Element",
         },
     )
-    exempt_obfee: None | ExemptObfee = field(
+    exempt_obfee: ExemptObfee | None = field(
         default=None,
         metadata={
             "name": "ExemptOBFee",
@@ -307,14 +307,14 @@ class TicketingModifiers:
             "type": "Attribute",
         },
     )
-    document_instruction_number: None | str = field(
+    document_instruction_number: str | None = field(
         default=None,
         metadata={
             "name": "DocumentInstructionNumber",
             "type": "Attribute",
         },
     )
-    reference: None | str = field(
+    reference: str | None = field(
         default=None,
         metadata={
             "name": "Reference",
@@ -323,7 +323,7 @@ class TicketingModifiers:
             "max_length": 30,
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -331,7 +331,7 @@ class TicketingModifiers:
             "max_length": 30,
         },
     )
-    free_text: None | str = field(
+    free_text: str | None = field(
         default=None,
         metadata={
             "name": "FreeText",
@@ -339,21 +339,21 @@ class TicketingModifiers:
             "max_length": 756,
         },
     )
-    name_number: None | str = field(
+    name_number: str | None = field(
         default=None,
         metadata={
             "name": "NameNumber",
             "type": "Attribute",
         },
     )
-    ticket_record: None | str = field(
+    ticket_record: str | None = field(
         default=None,
         metadata={
             "name": "TicketRecord",
             "type": "Attribute",
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",
@@ -361,28 +361,28 @@ class TicketingModifiers:
             "length": 2,
         },
     )
-    exempt_vat: None | bool = field(
+    exempt_vat: bool | None = field(
         default=None,
         metadata={
             "name": "ExemptVAT",
             "type": "Attribute",
         },
     )
-    net_remit_applied: None | bool = field(
+    net_remit_applied: bool | None = field(
         default=None,
         metadata={
             "name": "NetRemitApplied",
             "type": "Attribute",
         },
     )
-    free_ticket: None | bool = field(
+    free_ticket: bool | None = field(
         default=None,
         metadata={
             "name": "FreeTicket",
             "type": "Attribute",
         },
     )
-    currency_override_code: None | str = field(
+    currency_override_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyOverrideCode",
@@ -390,21 +390,21 @@ class TicketingModifiers:
             "length": 1,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
@@ -421,7 +421,7 @@ class TicketingModifiers:
             Indicates bulk ticket being non-refundable
         """
 
-        non_refundable: None | bool = field(
+        non_refundable: bool | None = field(
             default=None,
             metadata={
                 "name": "NonRefundable",

@@ -18,7 +18,7 @@ class PlaceSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    place_ref: None | PlaceRef = field(
+    place_ref: PlaceRef | None = field(
         default=None,
         metadata={
             "name": "PlaceRef",

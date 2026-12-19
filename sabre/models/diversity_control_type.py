@@ -33,7 +33,7 @@ class DiversityControlType:
 
     @dataclass(kw_only=True)
     class LowFareBucket:
-        options: None | str = field(
+        options: str | None = field(
             default=None,
             metadata={
                 "name": "Options",
@@ -41,7 +41,7 @@ class DiversityControlType:
                 "pattern": r"[1-9][0-9]*|0%?|100%|[1-9][0-9]?%",
             },
         )
-        fare_cut_off: None | str = field(
+        fare_cut_off: str | None = field(
             default=None,
             metadata={
                 "name": "FareCutOff",
@@ -52,7 +52,7 @@ class DiversityControlType:
 
     @dataclass(kw_only=True)
     class Dimensions:
-        travel_time: None | DiversityControlType.Dimensions.TravelTime = field(
+        travel_time: DiversityControlType.Dimensions.TravelTime | None = field(
             default=None,
             metadata={
                 "name": "TravelTime",
@@ -60,7 +60,7 @@ class DiversityControlType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        carrier: None | DiversityControlType.Dimensions.Carrier = field(
+        carrier: DiversityControlType.Dimensions.Carrier | None = field(
             default=None,
             metadata={
                 "name": "Carrier",
@@ -69,7 +69,7 @@ class DiversityControlType:
             },
         )
         operating_duplicate: (
-            None | DiversityControlType.Dimensions.OperatingDuplicate
+            DiversityControlType.Dimensions.OperatingDuplicate | None
         ) = field(
             default=None,
             metadata={
@@ -79,7 +79,7 @@ class DiversityControlType:
             },
         )
         inbound_outbound_pairing: (
-            None | DiversityControlType.Dimensions.InboundOutboundPairing
+            DiversityControlType.Dimensions.InboundOutboundPairing | None
         ) = field(
             default=None,
             metadata={
@@ -88,7 +88,7 @@ class DiversityControlType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        time_of_day: None | DiversityControlType.Dimensions.TimeOfDay = field(
+        time_of_day: DiversityControlType.Dimensions.TimeOfDay | None = field(
             default=None,
             metadata={
                 "name": "TimeOfDay",
@@ -96,7 +96,7 @@ class DiversityControlType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        stops_number: None | DiversityControlType.Dimensions.StopsNumber = (
+        stops_number: DiversityControlType.Dimensions.StopsNumber | None = (
             field(
                 default=None,
                 metadata={
@@ -129,7 +129,7 @@ class DiversityControlType:
 
         @dataclass(kw_only=True)
         class Carrier:
-            default: None | DiversityControlType.Dimensions.Carrier.Default = (
+            default: DiversityControlType.Dimensions.Carrier.Default | None = (
                 field(
                     default=None,
                     metadata={
@@ -282,14 +282,14 @@ class DiversityControlType:
                         "max_occurs": 4,
                     },
                 )
-                direction: None | OutboundOrInbound = field(
+                direction: OutboundOrInbound | None = field(
                     default=None,
                     metadata={
                         "name": "Direction",
                         "type": "Attribute",
                     },
                 )
-                leg: None | int = field(
+                leg: int | None = field(
                     default=None,
                     metadata={
                         "name": "Leg",
@@ -327,7 +327,7 @@ class DiversityControlType:
                             "pattern": r"([0-1]?[0-9]|2[0-3]):[0-5][0-9]",
                         }
                     )
-                    options: None | str = field(
+                    options: str | None = field(
                         default=None,
                         metadata={
                             "name": "Options",

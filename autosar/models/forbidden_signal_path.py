@@ -50,7 +50,7 @@ class ForbiddenSignalPath:
     class Meta:
         name = "FORBIDDEN-SIGNAL-PATH"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -58,7 +58,7 @@ class ForbiddenSignalPath:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -66,7 +66,7 @@ class ForbiddenSignalPath:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    operations: None | ForbiddenSignalPath.Operations = field(
+    operations: ForbiddenSignalPath.Operations | None = field(
         default=None,
         metadata={
             "name": "OPERATIONS",
@@ -74,7 +74,7 @@ class ForbiddenSignalPath:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    physical_channel_refs: None | ForbiddenSignalPath.PhysicalChannelRefs = (
+    physical_channel_refs: ForbiddenSignalPath.PhysicalChannelRefs | None = (
         field(
             default=None,
             metadata={
@@ -84,7 +84,7 @@ class ForbiddenSignalPath:
             },
         )
     )
-    signals: None | ForbiddenSignalPath.Signals = field(
+    signals: ForbiddenSignalPath.Signals | None = field(
         default=None,
         metadata={
             "name": "SIGNALS",
@@ -92,14 +92,14 @@ class ForbiddenSignalPath:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

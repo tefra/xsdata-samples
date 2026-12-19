@@ -41,7 +41,7 @@ class Situation:
     :ivar version:
     """
 
-    overall_severity: None | SeverityEnum = field(
+    overall_severity: SeverityEnum | None = field(
         default=None,
         metadata={
             "name": "overallSeverity",
@@ -57,7 +57,7 @@ class Situation:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    situation_version_time: None | XmlDateTime = field(
+    situation_version_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "situationVersionTime",
@@ -81,7 +81,7 @@ class Situation:
             "min_occurs": 1,
         },
     )
-    situation_extension: None | ExtensionType = field(
+    situation_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "situationExtension",

@@ -57,21 +57,21 @@ class RailAvailabilitySearchReq(BaseReq1):
             "max_occurs": 18,
         },
     )
-    rail_search_modifiers: None | RailSearchModifiers = field(
+    rail_search_modifiers: RailSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "RailSearchModifiers",
             "type": "Element",
         },
     )
-    rail_pricing_modifiers: None | RailPricingModifiers = field(
+    rail_pricing_modifiers: RailPricingModifiers | None = field(
         default=None,
         metadata={
             "name": "RailPricingModifiers",
             "type": "Element",
         },
     )
-    host_token_list: None | HostTokenList1 = field(
+    host_token_list: HostTokenList1 | None = field(
         default=None,
         metadata={
             "name": "HostTokenList",
@@ -79,7 +79,7 @@ class RailAvailabilitySearchReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    response_type: None | TypeResponseType = field(
+    response_type: TypeResponseType | None = field(
         default=None,
         metadata={
             "name": "ResponseType",

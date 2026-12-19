@@ -22,7 +22,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class AircraftType(VehicleType):
-    crew_seat_count: None | NumberType = field(
+    crew_seat_count: NumberType | None = field(
         default=None,
         metadata={
             "name": "CrewSeatCount",
@@ -30,7 +30,7 @@ class AircraftType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    pilot_seat_count: None | NumberType = field(
+    pilot_seat_count: NumberType | None = field(
         default=None,
         metadata={
             "name": "PilotSeatCount",
@@ -38,7 +38,7 @@ class AircraftType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    primary_hangar: None | TextType = field(
+    primary_hangar: TextType | None = field(
         default=None,
         metadata={
             "name": "PrimaryHangar",
@@ -46,7 +46,7 @@ class AircraftType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    seat_capacity: None | NumberType = field(
+    seat_capacity: NumberType | None = field(
         default=None,
         metadata={
             "name": "SeatCapacity",
@@ -54,7 +54,7 @@ class AircraftType(VehicleType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    aircarft_type: None | AircraftTypeAircarftType = field(
+    aircarft_type: AircraftTypeAircarftType | None = field(
         default=None,
         metadata={
             "name": "AircarftType",

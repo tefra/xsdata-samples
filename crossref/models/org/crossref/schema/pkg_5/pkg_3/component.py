@@ -40,50 +40,50 @@ class Component:
         name = "component"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    titles: None | Titles = field(
+    titles: Titles | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    publication_date: None | PublicationDate = field(
+    publication_date: PublicationDate | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    format: None | Format = field(
+    format: Format | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    program: None | Program = field(
+    program: Program | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/AccessIndicators.xsd",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi: None | Doi = field(
+    doi: Doi | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -94,20 +94,20 @@ class Component:
             "type": "Attribute",
         }
     )
-    reg_agency: None | str = field(
+    reg_agency: str | None = field(
         default=None,
         metadata={
             "name": "reg-agency",
             "type": "Attribute",
         },
     )
-    language: None | ComponentLanguage = field(
+    language: ComponentLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    component_size: None | int = field(
+    component_size: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

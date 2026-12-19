@@ -53,68 +53,68 @@ class FieldAccessPolicyDefinitions:
                 "type": "Element",
             }
         )
-        display_name: None | DisplayName = field(
+        display_name: DisplayName | None = field(
             default=None,
             metadata={
                 "name": "displayName",
                 "type": "Element",
             },
         )
-        short_description: None | ShortDescription = field(
+        short_description: ShortDescription | None = field(
             default=None,
             metadata={
                 "name": "shortDescription",
                 "type": "Element",
             },
         )
-        description: None | Description = field(
+        description: Description | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        access: None | Access = field(
+        access: Access | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        modified_write_value: None | ModifiedWriteValue = field(
+        modified_write_value: ModifiedWriteValue | None = field(
             default=None,
             metadata={
                 "name": "modifiedWriteValue",
                 "type": "Element",
             },
         )
-        write_value_constraint: None | WriteValueConstraint = field(
+        write_value_constraint: WriteValueConstraint | None = field(
             default=None,
             metadata={
                 "name": "writeValueConstraint",
                 "type": "Element",
             },
         )
-        read_action: None | ReadAction = field(
+        read_action: ReadAction | None = field(
             default=None,
             metadata={
                 "name": "readAction",
                 "type": "Element",
             },
         )
-        read_response: None | ReadResponse = field(
+        read_response: ReadResponse | None = field(
             default=None,
             metadata={
                 "name": "readResponse",
                 "type": "Element",
             },
         )
-        vendor_extensions: None | VendorExtensions = field(
+        vendor_extensions: VendorExtensions | None = field(
             default=None,
             metadata={
                 "name": "vendorExtensions",
                 "type": "Element",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

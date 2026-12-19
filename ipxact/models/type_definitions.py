@@ -62,45 +62,45 @@ class TypeDefinitions:
         name = "typeDefinitions"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    vendor: None | str = field(
+    vendor: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    library: None | str = field(
+    library: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    version: None | str = field(
+    version: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -113,19 +113,19 @@ class TypeDefinitions:
             "type": "Element",
         },
     )
-    modes: None | TypeDefinitions.Modes = field(
+    modes: TypeDefinitions.Modes | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    views: None | TypeDefinitions.Views = field(
+    views: TypeDefinitions.Views | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    field_access_policy_definitions: None | FieldAccessPolicyDefinitions = (
+    field_access_policy_definitions: FieldAccessPolicyDefinitions | None = (
         field(
             default=None,
             metadata={
@@ -134,95 +134,95 @@ class TypeDefinitions:
             },
         )
     )
-    enumeration_definitions: None | EnumerationDefinitions = field(
+    enumeration_definitions: EnumerationDefinitions | None = field(
         default=None,
         metadata={
             "name": "enumerationDefinitions",
             "type": "Element",
         },
     )
-    field_definitions: None | FieldDefinitions = field(
+    field_definitions: FieldDefinitions | None = field(
         default=None,
         metadata={
             "name": "fieldDefinitions",
             "type": "Element",
         },
     )
-    register_definitions: None | RegisterDefinitions = field(
+    register_definitions: RegisterDefinitions | None = field(
         default=None,
         metadata={
             "name": "registerDefinitions",
             "type": "Element",
         },
     )
-    register_file_definitions: None | RegisterFileDefinitions = field(
+    register_file_definitions: RegisterFileDefinitions | None = field(
         default=None,
         metadata={
             "name": "registerFileDefinitions",
             "type": "Element",
         },
     )
-    address_block_definitions: None | AddressBlockDefinitions = field(
+    address_block_definitions: AddressBlockDefinitions | None = field(
         default=None,
         metadata={
             "name": "addressBlockDefinitions",
             "type": "Element",
         },
     )
-    bank_definitions: None | BankDefinitions = field(
+    bank_definitions: BankDefinitions | None = field(
         default=None,
         metadata={
             "name": "bankDefinitions",
             "type": "Element",
         },
     )
-    memory_map_definitions: None | MemoryMapDefinitions = field(
+    memory_map_definitions: MemoryMapDefinitions | None = field(
         default=None,
         metadata={
             "name": "memoryMapDefinitions",
             "type": "Element",
         },
     )
-    memory_remap_definitions: None | MemoryRemapDefinitions = field(
+    memory_remap_definitions: MemoryRemapDefinitions | None = field(
         default=None,
         metadata={
             "name": "memoryRemapDefinitions",
             "type": "Element",
         },
     )
-    reset_types: None | TypeDefinitions.ResetTypes = field(
+    reset_types: TypeDefinitions.ResetTypes | None = field(
         default=None,
         metadata={
             "name": "resetTypes",
             "type": "Element",
         },
     )
-    choices: None | Choices = field(
+    choices: Choices | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    assertions: None | Assertions = field(
+    assertions: Assertions | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -256,34 +256,34 @@ class TypeDefinitions:
                     "type": "Element",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
                     "type": "Element",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
                     "type": "Element",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
                     "type": "Element",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -317,34 +317,34 @@ class TypeDefinitions:
                     "type": "Element",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
                     "type": "Element",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
                     "type": "Element",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
                     "type": "Element",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -383,34 +383,34 @@ class TypeDefinitions:
                     "type": "Element",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
                     "type": "Element",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
                     "type": "Element",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
                     "type": "Element",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

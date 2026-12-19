@@ -31,7 +31,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
     class Meta:
         name = "NavigationPath_VersionStructure"
 
-    from_value: None | PathLinkEndStructure = field(
+    from_value: PathLinkEndStructure | None = field(
         default=None,
         metadata={
             "name": "From",
@@ -39,7 +39,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to: None | PathLinkEndStructure = field(
+    to: PathLinkEndStructure | None = field(
         default=None,
         metadata={
             "name": "To",
@@ -47,7 +47,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accessibility_assessment: None | AccessibilityAssessment = field(
+    accessibility_assessment: AccessibilityAssessment | None = field(
         default=None,
         metadata={
             "name": "AccessibilityAssessment",
@@ -64,14 +64,14 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "tokens": True,
         },
     )
-    summaries: None | AccessSummariesRelStructure = field(
+    summaries: AccessSummariesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transfer_duration: None | TransferDurationStructure = field(
+    transfer_duration: TransferDurationStructure | None = field(
         default=None,
         metadata={
             "name": "TransferDuration",
@@ -79,7 +79,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_use: None | PublicUseEnumeration = field(
+    public_use: PublicUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "PublicUse",
@@ -88,7 +88,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "empty_value": "all",
         },
     )
-    covered: None | CoveredEnumeration = field(
+    covered: CoveredEnumeration | None = field(
         default=None,
         metadata={
             "name": "Covered",
@@ -97,7 +97,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "empty_value": "indoors",
         },
     )
-    gated: None | GatedEnumeration = field(
+    gated: GatedEnumeration | None = field(
         default=None,
         metadata={
             "name": "Gated",
@@ -105,7 +105,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lighting: None | LightingEnumeration = field(
+    lighting: LightingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Lighting",
@@ -114,7 +114,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "empty_value": "wellLit",
         },
     )
-    all_areas_wheelchair_accessible: None | bool = field(
+    all_areas_wheelchair_accessible: bool | None = field(
         default=None,
         metadata={
             "name": "AllAreasWheelchairAccessible",
@@ -123,7 +123,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "empty_value": "true",
         },
     )
-    person_capacity: None | int = field(
+    person_capacity: int | None = field(
         default=None,
         metadata={
             "name": "PersonCapacity",
@@ -131,7 +131,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",
@@ -139,7 +139,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    facilities: None | SiteFacilitySetsRelStructure = field(
+    facilities: SiteFacilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -155,7 +155,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "tokens": True,
         },
     )
-    navigation_type: None | NavigationTypeEnumeration = field(
+    navigation_type: NavigationTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "NavigationType",
@@ -163,7 +163,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    places_in_sequence: None | PlacesInSequenceRelStructure = field(
+    places_in_sequence: PlacesInSequenceRelStructure | None = field(
         default=None,
         metadata={
             "name": "placesInSequence",
@@ -171,7 +171,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_links_in_sequence: None | PathLinksInSequenceRelStructure = field(
+    path_links_in_sequence: PathLinksInSequenceRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathLinksInSequence",
@@ -179,7 +179,7 @@ class NavigationPathVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transfers: None | TransferRefsRelStructure = field(
+    transfers: TransferRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

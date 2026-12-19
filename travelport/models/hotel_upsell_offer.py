@@ -34,7 +34,7 @@ class HotelUpsellOffer:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    corporate_discount_id: None | CorporateDiscountId1 = field(
+    corporate_discount_id: CorporateDiscountId1 | None = field(
         default=None,
         metadata={
             "name": "CorporateDiscountID",
@@ -48,21 +48,21 @@ class HotelUpsellOffer:
             "type": "Attribute",
         }
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

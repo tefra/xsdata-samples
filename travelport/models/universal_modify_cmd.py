@@ -52,105 +52,105 @@ class UniversalModifyCmd:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    vehicle_add: None | VehicleAdd = field(
+    vehicle_add: VehicleAdd | None = field(
         default=None,
         metadata={
             "name": "VehicleAdd",
             "type": "Element",
         },
     )
-    vehicle_delete: None | VehicleDelete = field(
+    vehicle_delete: VehicleDelete | None = field(
         default=None,
         metadata={
             "name": "VehicleDelete",
             "type": "Element",
         },
     )
-    vehicle_update: None | VehicleUpdate = field(
+    vehicle_update: VehicleUpdate | None = field(
         default=None,
         metadata={
             "name": "VehicleUpdate",
             "type": "Element",
         },
     )
-    air_add: None | AirAdd = field(
+    air_add: AirAdd | None = field(
         default=None,
         metadata={
             "name": "AirAdd",
             "type": "Element",
         },
     )
-    air_delete: None | AirDelete = field(
+    air_delete: AirDelete | None = field(
         default=None,
         metadata={
             "name": "AirDelete",
             "type": "Element",
         },
     )
-    air_update: None | AirUpdate = field(
+    air_update: AirUpdate | None = field(
         default=None,
         metadata={
             "name": "AirUpdate",
             "type": "Element",
         },
     )
-    universal_add: None | UniversalAdd = field(
+    universal_add: UniversalAdd | None = field(
         default=None,
         metadata={
             "name": "UniversalAdd",
             "type": "Element",
         },
     )
-    universal_delete: None | UniversalDelete = field(
+    universal_delete: UniversalDelete | None = field(
         default=None,
         metadata={
             "name": "UniversalDelete",
             "type": "Element",
         },
     )
-    universal_update: None | UniversalUpdate = field(
+    universal_update: UniversalUpdate | None = field(
         default=None,
         metadata={
             "name": "UniversalUpdate",
             "type": "Element",
         },
     )
-    hotel_add: None | HotelAdd = field(
+    hotel_add: HotelAdd | None = field(
         default=None,
         metadata={
             "name": "HotelAdd",
             "type": "Element",
         },
     )
-    hotel_update: None | HotelUpdate = field(
+    hotel_update: HotelUpdate | None = field(
         default=None,
         metadata={
             "name": "HotelUpdate",
             "type": "Element",
         },
     )
-    hotel_delete: None | HotelDelete = field(
+    hotel_delete: HotelDelete | None = field(
         default=None,
         metadata={
             "name": "HotelDelete",
             "type": "Element",
         },
     )
-    passive_add: None | PassiveAdd = field(
+    passive_add: PassiveAdd | None = field(
         default=None,
         metadata={
             "name": "PassiveAdd",
             "type": "Element",
         },
     )
-    passive_delete: None | PassiveDelete = field(
+    passive_delete: PassiveDelete | None = field(
         default=None,
         metadata={
             "name": "PassiveDelete",
             "type": "Element",
         },
     )
-    rail_update: None | RailUpdate = field(
+    rail_update: RailUpdate | None = field(
         default=None,
         metadata={
             "name": "RailUpdate",

@@ -10,13 +10,13 @@ class AvailableSubtitleType:
     class Meta:
         name = "availableSubtitleType"
 
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "type",

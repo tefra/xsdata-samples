@@ -24,35 +24,35 @@ class LandCharges:
             "max_occurs": 3,
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "name": "Base",
             "type": "Attribute",
         },
     )
-    total: None | str = field(
+    total: str | None = field(
         default=None,
         metadata={
             "name": "Total",
             "type": "Attribute",
         },
     )
-    miscellaneous: None | str = field(
+    miscellaneous: str | None = field(
         default=None,
         metadata={
             "name": "Miscellaneous",
             "type": "Attribute",
         },
     )
-    pre_paid: None | str = field(
+    pre_paid: str | None = field(
         default=None,
         metadata={
             "name": "PrePaid",
             "type": "Attribute",
         },
     )
-    deposit: None | str = field(
+    deposit: str | None = field(
         default=None,
         metadata={
             "name": "Deposit",

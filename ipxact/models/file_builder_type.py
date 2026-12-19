@@ -36,21 +36,21 @@ class FileBuilderType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    command: None | StringExpression = field(
+    command: StringExpression | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    flags: None | StringExpression = field(
+    flags: StringExpression | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    replace_default_flags: None | UnsignedBitExpression = field(
+    replace_default_flags: UnsignedBitExpression | None = field(
         default=None,
         metadata={
             "name": "replaceDefaultFlags",
@@ -58,7 +58,7 @@ class FileBuilderType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

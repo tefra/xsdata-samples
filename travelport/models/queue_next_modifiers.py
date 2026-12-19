@@ -31,14 +31,14 @@ class QueueNextModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    next_on_queue: None | bool = field(
+    next_on_queue: bool | None = field(
         default=None,
         metadata={
             "name": "NextOnQueue",
             "type": "Attribute",
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
@@ -47,14 +47,14 @@ class QueueNextModifiers:
             "max_length": 8,
         },
     )
-    re_queue_current: None | bool = field(
+    re_queue_current: bool | None = field(
         default=None,
         metadata={
             "name": "ReQueueCurrent",
             "type": "Attribute",
         },
     )
-    queue_session_token: None | str = field(
+    queue_session_token: str | None = field(
         default=None,
         metadata={
             "name": "QueueSessionToken",

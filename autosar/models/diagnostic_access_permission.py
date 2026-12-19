@@ -109,7 +109,7 @@ class DiagnosticAccessPermission:
         }
     )
     short_name_fragments: (
-        None | DiagnosticAccessPermission.ShortNameFragments
+        DiagnosticAccessPermission.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -118,7 +118,7 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -126,7 +126,7 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -134,7 +134,7 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -142,7 +142,7 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -150,7 +150,7 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -158,7 +158,7 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticAccessPermission.Annotations = field(
+    annotations: DiagnosticAccessPermission.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -166,7 +166,7 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -175,7 +175,7 @@ class DiagnosticAccessPermission:
         },
     )
     diagnostic_session_refs: (
-        None | DiagnosticAccessPermission.DiagnosticSessionRefs
+        DiagnosticAccessPermission.DiagnosticSessionRefs | None
     ) = field(
         default=None,
         metadata={
@@ -185,7 +185,7 @@ class DiagnosticAccessPermission:
         },
     )
     environmental_condition_ref: (
-        None | DiagnosticAccessPermission.EnvironmentalConditionRef
+        DiagnosticAccessPermission.EnvironmentalConditionRef | None
     ) = field(
         default=None,
         metadata={
@@ -195,7 +195,7 @@ class DiagnosticAccessPermission:
         },
     )
     security_level_refs: (
-        None | DiagnosticAccessPermission.SecurityLevelRefs
+        DiagnosticAccessPermission.SecurityLevelRefs | None
     ) = field(
         default=None,
         metadata={
@@ -204,14 +204,14 @@ class DiagnosticAccessPermission:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -219,7 +219,7 @@ class DiagnosticAccessPermission:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

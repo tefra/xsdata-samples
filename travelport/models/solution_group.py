@@ -45,7 +45,7 @@ class SolutionGroup:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    permitted_account_codes: None | SolutionGroup.PermittedAccountCodes = (
+    permitted_account_codes: SolutionGroup.PermittedAccountCodes | None = (
         field(
             default=None,
             metadata={
@@ -54,7 +54,7 @@ class SolutionGroup:
             },
         )
     )
-    preferred_account_codes: None | SolutionGroup.PreferredAccountCodes = (
+    preferred_account_codes: SolutionGroup.PreferredAccountCodes | None = (
         field(
             default=None,
             metadata={
@@ -63,7 +63,7 @@ class SolutionGroup:
             },
         )
     )
-    prohibited_account_codes: None | SolutionGroup.ProhibitedAccountCodes = (
+    prohibited_account_codes: SolutionGroup.ProhibitedAccountCodes | None = (
         field(
             default=None,
             metadata={
@@ -72,7 +72,7 @@ class SolutionGroup:
             },
         )
     )
-    permitted_point_of_sales: None | SolutionGroup.PermittedPointOfSales = (
+    permitted_point_of_sales: SolutionGroup.PermittedPointOfSales | None = (
         field(
             default=None,
             metadata={
@@ -81,7 +81,7 @@ class SolutionGroup:
             },
         )
     )
-    prohibited_point_of_sales: None | SolutionGroup.ProhibitedPointOfSales = (
+    prohibited_point_of_sales: SolutionGroup.ProhibitedPointOfSales | None = (
         field(
             default=None,
             metadata={
@@ -90,7 +90,7 @@ class SolutionGroup:
             },
         )
     )
-    count: None | int = field(
+    count: int | None = field(
         default=None,
         metadata={
             "name": "Count",
@@ -103,14 +103,14 @@ class SolutionGroup:
             "type": "Attribute",
         }
     )
-    diversification: None | TypeDiversity = field(
+    diversification: TypeDiversity | None = field(
         default=None,
         metadata={
             "name": "Diversification",
             "type": "Attribute",
         },
     )
-    tag: None | str = field(
+    tag: str | None = field(
         default=None,
         metadata={
             "name": "Tag",

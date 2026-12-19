@@ -23,7 +23,7 @@ class RateModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",
@@ -31,7 +31,7 @@ class RateModifiers:
             "max_length": 10,
         },
     )
-    discount_number: None | str = field(
+    discount_number: str | None = field(
         default=None,
         metadata={
             "name": "DiscountNumber",
@@ -39,7 +39,7 @@ class RateModifiers:
             "max_length": 25,
         },
     )
-    vendor_code: None | str = field(
+    vendor_code: str | None = field(
         default=None,
         metadata={
             "name": "VendorCode",
@@ -48,21 +48,21 @@ class RateModifiers:
             "max_length": 5,
         },
     )
-    promotional_code: None | str = field(
+    promotional_code: str | None = field(
         default=None,
         metadata={
             "name": "PromotionalCode",
             "type": "Attribute",
         },
     )
-    vendor_location_ref: None | str = field(
+    vendor_location_ref: str | None = field(
         default=None,
         metadata={
             "name": "VendorLocationRef",
             "type": "Attribute",
         },
     )
-    tour_code: None | str = field(
+    tour_code: str | None = field(
         default=None,
         metadata={
             "name": "TourCode",

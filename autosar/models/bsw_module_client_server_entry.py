@@ -64,7 +64,7 @@ class BswModuleClientServerEntry:
         }
     )
     short_name_fragments: (
-        None | BswModuleClientServerEntry.ShortNameFragments
+        BswModuleClientServerEntry.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -74,7 +74,7 @@ class BswModuleClientServerEntry:
         },
     )
     encapsulated_entry_ref: (
-        None | BswModuleClientServerEntry.EncapsulatedEntryRef
+        BswModuleClientServerEntry.EncapsulatedEntryRef | None
     ) = field(
         default=None,
         metadata={
@@ -83,7 +83,7 @@ class BswModuleClientServerEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_reentrant: None | Boolean = field(
+    is_reentrant: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-REENTRANT",
@@ -91,7 +91,7 @@ class BswModuleClientServerEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_synchronous: None | Boolean = field(
+    is_synchronous: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-SYNCHRONOUS",
@@ -99,7 +99,7 @@ class BswModuleClientServerEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -107,14 +107,14 @@ class BswModuleClientServerEntry:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

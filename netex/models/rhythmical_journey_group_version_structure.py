@@ -17,7 +17,7 @@ class RhythmicalJourneyGroupVersionStructure(
     class Meta:
         name = "RhythmicalJourneyGroup_VersionStructure"
 
-    timebands: None | TimebandRefsRelStructure = field(
+    timebands: TimebandRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

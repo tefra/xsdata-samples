@@ -40,25 +40,25 @@ class Designators:
         name = "designators"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    std_family_designator: None | StdFamilyDesignator = field(
+    std_family_designator: StdFamilyDesignator | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    std_set_designator: None | StdSetDesignator = field(
+    std_set_designator: StdSetDesignator | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    std_undated_designator: None | StdUndatedDesignator = field(
+    std_undated_designator: StdUndatedDesignator | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    std_as_published: None | StdAsPublished = field(
+    std_as_published: StdAsPublished | None = field(
         default=None,
         metadata={
             "type": "Element",

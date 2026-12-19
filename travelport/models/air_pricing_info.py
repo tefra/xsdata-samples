@@ -200,7 +200,7 @@ class AirPricingInfo:
             "max_occurs": 999,
         },
     )
-    fare_status: None | FareStatus = field(
+    fare_status: FareStatus | None = field(
         default=None,
         metadata={
             "name": "FareStatus",
@@ -231,7 +231,7 @@ class AirPricingInfo:
             "max_occurs": 999,
         },
     )
-    fare_calc: None | FareCalc = field(
+    fare_calc: FareCalc | None = field(
         default=None,
         metadata={
             "name": "FareCalc",
@@ -255,7 +255,7 @@ class AirPricingInfo:
             "max_occurs": 999,
         },
     )
-    waiver_code: None | WaiverCode = field(
+    waiver_code: WaiverCode | None = field(
         default=None,
         metadata={
             "name": "WaiverCode",
@@ -294,7 +294,7 @@ class AirPricingInfo:
             "max_occurs": 999,
         },
     )
-    most_restrictive_penalties: None | TypeMostRestrictivePenalties = field(
+    most_restrictive_penalties: TypeMostRestrictivePenalties | None = field(
         default=None,
         metadata={
             "name": "MostRestrictivePenalties",
@@ -325,7 +325,7 @@ class AirPricingInfo:
             "max_occurs": 999,
         },
     )
-    air_pricing_modifiers: None | AirPricingModifiers = field(
+    air_pricing_modifiers: AirPricingModifiers | None = field(
         default=None,
         metadata={
             "name": "AirPricingModifiers",
@@ -348,28 +348,28 @@ class AirPricingInfo:
             "max_occurs": 999,
         },
     )
-    flight_options_list: None | FlightOptionsList = field(
+    flight_options_list: FlightOptionsList | None = field(
         default=None,
         metadata={
             "name": "FlightOptionsList",
             "type": "Element",
         },
     )
-    baggage_allowances: None | BaggageAllowances = field(
+    baggage_allowances: BaggageAllowances | None = field(
         default=None,
         metadata={
             "name": "BaggageAllowances",
             "type": "Element",
         },
     )
-    fare_rules_filter: None | FareRulesFilter = field(
+    fare_rules_filter: FareRulesFilter | None = field(
         default=None,
         metadata={
             "name": "FareRulesFilter",
             "type": "Element",
         },
     )
-    policy_codes_list: None | PolicyCodesList = field(
+    policy_codes_list: PolicyCodesList | None = field(
         default=None,
         metadata={
             "name": "PolicyCodesList",
@@ -384,7 +384,7 @@ class AirPricingInfo:
             "max_occurs": 99,
         },
     )
-    action_details: None | ActionDetails = field(
+    action_details: ActionDetails | None = field(
         default=None,
         metadata={
             "name": "ActionDetails",
@@ -400,7 +400,7 @@ class AirPricingInfo:
             "max_occurs": 999,
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -409,7 +409,7 @@ class AirPricingInfo:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -424,7 +424,7 @@ class AirPricingInfo:
             "type": "Attribute",
         }
     )
-    command_key: None | str = field(
+    command_key: str | None = field(
         default=None,
         metadata={
             "name": "CommandKey",
@@ -432,77 +432,77 @@ class AirPricingInfo:
             "max_length": 10,
         },
     )
-    total_price: None | str = field(
+    total_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalPrice",
             "type": "Attribute",
         },
     )
-    base_price: None | str = field(
+    base_price: str | None = field(
         default=None,
         metadata={
             "name": "BasePrice",
             "type": "Attribute",
         },
     )
-    approximate_total_price: None | str = field(
+    approximate_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotalPrice",
             "type": "Attribute",
         },
     )
-    approximate_base_price: None | str = field(
+    approximate_base_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBasePrice",
             "type": "Attribute",
         },
     )
-    equivalent_base_price: None | str = field(
+    equivalent_base_price: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentBasePrice",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    fees: None | str = field(
+    fees: str | None = field(
         default=None,
         metadata={
             "name": "Fees",
             "type": "Attribute",
         },
     )
-    services: None | str = field(
+    services: str | None = field(
         default=None,
         metadata={
             "name": "Services",
             "type": "Attribute",
         },
     )
-    approximate_taxes: None | str = field(
+    approximate_taxes: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTaxes",
             "type": "Attribute",
         },
     )
-    approximate_fees: None | str = field(
+    approximate_fees: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateFees",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -511,7 +511,7 @@ class AirPricingInfo:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -520,7 +520,7 @@ class AirPricingInfo:
             "max_length": 5,
         },
     )
-    amount_type: None | str = field(
+    amount_type: str | None = field(
         default=None,
         metadata={
             "name": "AmountType",
@@ -529,42 +529,42 @@ class AirPricingInfo:
             "max_length": 32,
         },
     )
-    includes_vat: None | bool = field(
+    includes_vat: bool | None = field(
         default=None,
         metadata={
             "name": "IncludesVAT",
             "type": "Attribute",
         },
     )
-    exchange_amount: None | str = field(
+    exchange_amount: str | None = field(
         default=None,
         metadata={
             "name": "ExchangeAmount",
             "type": "Attribute",
         },
     )
-    forfeit_amount: None | str = field(
+    forfeit_amount: str | None = field(
         default=None,
         metadata={
             "name": "ForfeitAmount",
             "type": "Attribute",
         },
     )
-    refundable: None | bool = field(
+    refundable: bool | None = field(
         default=None,
         metadata={
             "name": "Refundable",
             "type": "Attribute",
         },
     )
-    exchangeable: None | bool = field(
+    exchangeable: bool | None = field(
         default=None,
         metadata={
             "name": "Exchangeable",
             "type": "Attribute",
         },
     )
-    latest_ticketing_time: None | str = field(
+    latest_ticketing_time: str | None = field(
         default=None,
         metadata={
             "name": "LatestTicketingTime",
@@ -577,21 +577,21 @@ class AirPricingInfo:
             "type": "Attribute",
         }
     )
-    checksum: None | str = field(
+    checksum: str | None = field(
         default=None,
         metadata={
             "name": "Checksum",
             "type": "Attribute",
         },
     )
-    eticketability: None | TypeEticketability = field(
+    eticketability: TypeEticketability | None = field(
         default=None,
         metadata={
             "name": "ETicketability",
             "type": "Attribute",
         },
     )
-    plating_carrier: None | str = field(
+    plating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "PlatingCarrier",
@@ -599,35 +599,35 @@ class AirPricingInfo:
             "length": 2,
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    air_pricing_info_group: None | int = field(
+    air_pricing_info_group: int | None = field(
         default=None,
         metadata={
             "name": "AirPricingInfoGroup",
             "type": "Attribute",
         },
     )
-    total_net_price: None | str = field(
+    total_net_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalNetPrice",
             "type": "Attribute",
         },
     )
-    ticketed: None | bool = field(
+    ticketed: bool | None = field(
         default=None,
         metadata={
             "name": "Ticketed",
             "type": "Attribute",
         },
     )
-    pricing_type: None | str = field(
+    pricing_type: str | None = field(
         default=None,
         metadata={
             "name": "PricingType",
@@ -635,42 +635,42 @@ class AirPricingInfo:
             "max_length": 25,
         },
     )
-    true_last_date_to_ticket: None | str = field(
+    true_last_date_to_ticket: str | None = field(
         default=None,
         metadata={
             "name": "TrueLastDateToTicket",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",
             "type": "Attribute",
         },
     )
-    in_policy: None | bool = field(
+    in_policy: bool | None = field(
         default=None,
         metadata={
             "name": "InPolicy",
             "type": "Attribute",
         },
     )
-    preferred_option: None | bool = field(
+    preferred_option: bool | None = field(
         default=None,
         metadata={
             "name": "PreferredOption",
             "type": "Attribute",
         },
     )
-    fare_calculation_ind: None | str = field(
+    fare_calculation_ind: str | None = field(
         default=None,
         metadata={
             "name": "FareCalculationInd",
@@ -678,7 +678,7 @@ class AirPricingInfo:
             "length": 1,
         },
     )
-    cat35_indicator: None | bool = field(
+    cat35_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "Cat35Indicator",

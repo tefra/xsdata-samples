@@ -43,7 +43,7 @@ class Commission7:
         name = "Commission"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -62,21 +62,21 @@ class Commission7:
             "type": "Attribute",
         }
     )
-    modifier: None | TypeCommissionModifier4 = field(
+    modifier: TypeCommissionModifier4 | None = field(
         default=None,
         metadata={
             "name": "Modifier",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -85,7 +85,7 @@ class Commission7:
             "max_length": 15,
         },
     )
-    percentage: None | str = field(
+    percentage: str | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -93,7 +93,7 @@ class Commission7:
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

@@ -14,7 +14,7 @@ class OverrideDateTimeType(DateTimeType):
         date_time: This date should be of the form YYYY-MM-DDTHH:MM:SS.
     """
 
-    date_time: None | str = field(
+    date_time: str | None = field(
         default=None,
         metadata={
             "name": "DateTime",

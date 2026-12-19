@@ -13,7 +13,7 @@ class BaseReq7(BaseCoreReq7):
     class Meta:
         name = "BaseReq"
 
-    override_pcc: None | OverridePcc7 = field(
+    override_pcc: OverridePcc7 | None = field(
         default=None,
         metadata={
             "name": "OverridePCC",

@@ -46,7 +46,7 @@ class SoftwareClusterDependencyCompareCondition:
     class Meta:
         name = "SOFTWARE-CLUSTER-DEPENDENCY-COMPARE-CONDITION"
 
-    compare_type: None | SoftwareClusterDependencyOperatorEnum = field(
+    compare_type: SoftwareClusterDependencyOperatorEnum | None = field(
         default=None,
         metadata={
             "name": "COMPARE-TYPE",
@@ -54,7 +54,7 @@ class SoftwareClusterDependencyCompareCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    consider_build_number: None | Boolean = field(
+    consider_build_number: Boolean | None = field(
         default=None,
         metadata={
             "name": "CONSIDER-BUILD-NUMBER",
@@ -63,7 +63,7 @@ class SoftwareClusterDependencyCompareCondition:
         },
     )
     software_cluster_ref: (
-        None | SoftwareClusterDependencyCompareCondition.SoftwareClusterRef
+        SoftwareClusterDependencyCompareCondition.SoftwareClusterRef | None
     ) = field(
         default=None,
         metadata={
@@ -72,7 +72,7 @@ class SoftwareClusterDependencyCompareCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    version: None | StrongRevisionLabelString = field(
+    version: StrongRevisionLabelString | None = field(
         default=None,
         metadata={
             "name": "VERSION",
@@ -80,14 +80,14 @@ class SoftwareClusterDependencyCompareCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

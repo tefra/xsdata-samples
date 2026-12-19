@@ -36,7 +36,7 @@ class PredefinedLocationsPublication(PayloadPublication):
             "min_occurs": 1,
         },
     )
-    predefined_locations_publication_extension: None | ExtensionType = field(
+    predefined_locations_publication_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "predefinedLocationsPublicationExtension",

@@ -17,14 +17,14 @@ class DateT:
     class Meta:
         name = "date_t"
 
-    month: None | Month = field(
+    month: Month | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/schema/5.3.1",
         },
     )
-    day: None | Day = field(
+    day: Day | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -25,14 +25,14 @@ class BookingCodeInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    cabin_class: None | str = field(
+    cabin_class: str | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
             "type": "Attribute",
         },
     )
-    booking_counts: None | str = field(
+    booking_counts: str | None = field(
         default=None,
         metadata={
             "name": "BookingCounts",

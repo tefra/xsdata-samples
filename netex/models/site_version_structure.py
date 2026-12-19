@@ -41,7 +41,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
         name = "Site_VersionStructure"
 
     topographic_place_ref_or_topographic_place_view: (
-        None | TopographicPlaceRef | TopographicPlaceView
+        TopographicPlaceRef | TopographicPlaceView | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             ),
         },
     )
-    additional_topographic_places: None | TopographicPlaceRefsRelStructure = (
+    additional_topographic_places: TopographicPlaceRefsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -70,7 +70,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             },
         )
     )
-    site_type: None | SiteTypeEnumeration = field(
+    site_type: SiteTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "SiteType",
@@ -78,7 +78,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    at_centre: None | bool = field(
+    at_centre: bool | None = field(
         default=None,
         metadata={
             "name": "AtCentre",
@@ -86,7 +86,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    locale: None | Locale = field(
+    locale: Locale | None = field(
         default=None,
         metadata={
             "name": "Locale",
@@ -95,8 +95,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
         },
     )
     choice: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -107,6 +106,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
         | OperatorRef
         | OrganisationRef
         | OrganisationDerivedViewStructure
+        | None
     ) = field(
         default=None,
         metadata={
@@ -170,7 +170,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             ),
         },
     )
-    parent_site_ref: None | SiteRefStructure = field(
+    parent_site_ref: SiteRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentSiteRef",
@@ -178,7 +178,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    adjacent_sites: None | SiteRefsRelStructure = field(
+    adjacent_sites: SiteRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "adjacentSites",
@@ -186,7 +186,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    contained_in_place_ref: None | TopographicPlaceRefStructure = field(
+    contained_in_place_ref: TopographicPlaceRefStructure | None = field(
         default=None,
         metadata={
             "name": "ContainedInPlaceRef",
@@ -194,21 +194,21 @@ class SiteVersionStructure(SiteElementVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    levels: None | LevelsRelStructure = field(
+    levels: LevelsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrances: None | SiteEntrancesRelStructure = field(
+    entrances: SiteEntrancesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    equipment_places: None | EquipmentPlacesRelStructure = field(
+    equipment_places: EquipmentPlacesRelStructure | None = field(
         default=None,
         metadata={
             "name": "equipmentPlaces",
@@ -216,7 +216,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    place_equipments: None | PlaceEquipmentsRelStructure = field(
+    place_equipments: PlaceEquipmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "placeEquipments",
@@ -224,7 +224,7 @@ class SiteVersionStructure(SiteElementVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    local_services: None | LocalServicesRelStructure = field(
+    local_services: LocalServicesRelStructure | None = field(
         default=None,
         metadata={
             "name": "localServices",

@@ -50,7 +50,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
     class Meta:
         name = "FareProduct_VersionStructure"
 
-    charging_moment_ref: None | ChargingMomentRef = field(
+    charging_moment_ref: ChargingMomentRef | None = field(
         default=None,
         metadata={
             "name": "ChargingMomentRef",
@@ -58,7 +58,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    charging_moment_type: None | ChargingMomentEnumeration = field(
+    charging_moment_type: ChargingMomentEnumeration | None = field(
         default=None,
         metadata={
             "name": "ChargingMomentType",
@@ -67,7 +67,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
         },
     )
     type_of_fare_product_ref_or_types_of_fare_product: (
-        None | TypeOfFareProductRef | TypeOfFareProductRefsRelStructure
+        TypeOfFareProductRef | TypeOfFareProductRefsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -87,8 +87,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -98,6 +97,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -156,7 +156,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
             ),
         },
     )
-    condition_summary: None | ConditionSummary = field(
+    condition_summary: ConditionSummary | None = field(
         default=None,
         metadata={
             "name": "ConditionSummary",
@@ -165,8 +165,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
         },
     )
     preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref: (
-        None
-        | SupplementProductRef
+        SupplementProductRef
         | PreassignedFareProductRef
         | AmountOfPriceUnitProductRef
         | UsageDiscountRightRef
@@ -174,6 +173,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
         | CappedDiscountRightRef
         | SaleDiscountRightRef
         | FareProductRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -223,10 +223,10 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
         },
     )
     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context: (
-        None
-        | GenericParameterAssignmentsRelStructure
+        GenericParameterAssignmentsRelStructure
         | GenericParameterAssignment
         | GenericParameterAssignmentInContext
+        | None
     ) = field(
         default=None,
         metadata={
@@ -250,7 +250,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
             ),
         },
     )
-    validable_elements: None | ValidableElementsRelStructure = field(
+    validable_elements: ValidableElementsRelStructure | None = field(
         default=None,
         metadata={
             "name": "validableElements",
@@ -258,7 +258,7 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    access_rights_in_product: None | AccessRightsInProductRelStructure = field(
+    access_rights_in_product: AccessRightsInProductRelStructure | None = field(
         default=None,
         metadata={
             "name": "accessRightsInProduct",
@@ -266,14 +266,14 @@ class FareProductVersionStructure(ServiceAccessRightVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    tariffs: None | TariffRefsRelStructure = field(
+    tariffs: TariffRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | FareProductPricesRelStructure = field(
+    prices: FareProductPricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

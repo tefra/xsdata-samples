@@ -48,7 +48,7 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
     class Meta:
         name = "typePaymentDetailsHistory"
 
-    payment_phone: None | PaymentPhone1 = field(
+    payment_phone: PaymentPhone1 | None = field(
         default=None,
         metadata={
             "name": "PaymentPhone",
@@ -56,7 +56,7 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    payment_address: None | PaymentAddress1 = field(
+    payment_address: PaymentAddress1 | None = field(
         default=None,
         metadata={
             "name": "PaymentAddress",
@@ -64,7 +64,7 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    start_date: None | TypeDateOptions1 = field(
+    start_date: TypeDateOptions1 | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -72,7 +72,7 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    expiration_date: None | TypeDateOptions1 = field(
+    expiration_date: TypeDateOptions1 | None = field(
         default=None,
         metadata={
             "name": "ExpirationDate",
@@ -80,28 +80,28 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    type_value: None | TypePaymentType1 = field(
+    type_value: TypePaymentType1 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    issued_to_name: None | str = field(
+    issued_to_name: str | None = field(
         default=None,
         metadata={
             "name": "IssuedToName",
             "type": "Attribute",
         },
     )
-    extended_payment: None | bool = field(
+    extended_payment: bool | None = field(
         default=None,
         metadata={
             "name": "ExtendedPayment",
             "type": "Attribute",
         },
     )
-    payment_supplier: None | str = field(
+    payment_supplier: str | None = field(
         default=None,
         metadata={
             "name": "PaymentSupplier",
@@ -109,7 +109,7 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
             "max_length": 6,
         },
     )
-    account_number: None | str = field(
+    account_number: str | None = field(
         default=None,
         metadata={
             "name": "AccountNumber",
@@ -118,7 +118,7 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
             "max_length": 255,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -127,7 +127,7 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -136,7 +136,7 @@ class TypePaymentDetailsHistory1(TypeKeyElement1):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

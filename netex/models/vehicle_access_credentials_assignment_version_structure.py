@@ -25,12 +25,12 @@ class VehicleAccessCredentialsAssignmentVersionStructure(
         name = "VehicleAccessCredentialsAssignment_VersionStructure"
 
     common_vehicle_service_ref_or_vehicle_pooling_service_ref: (
-        None
-        | VehicleRentalServiceRef
+        VehicleRentalServiceRef
         | VehicleSharingServiceRef
         | ChauffeuredVehicleServiceRef
         | TaxiServiceRef
         | CarPoolingServiceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -64,7 +64,7 @@ class VehicleAccessCredentialsAssignmentVersionStructure(
             ),
         },
     )
-    vehicle_ref: None | VehicleRef = field(
+    vehicle_ref: VehicleRef | None = field(
         default=None,
         metadata={
             "name": "VehicleRef",
@@ -73,7 +73,7 @@ class VehicleAccessCredentialsAssignmentVersionStructure(
         },
     )
     medium_access_device_ref: (
-        None | MobileDeviceRef | EmvCardRef | SmartcardRef
+        MobileDeviceRef | EmvCardRef | SmartcardRef | None
     ) = field(
         default=None,
         metadata={

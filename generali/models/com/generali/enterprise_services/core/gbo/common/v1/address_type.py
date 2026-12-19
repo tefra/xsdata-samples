@@ -18,7 +18,7 @@ class AddressType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    address_line2: None | str = field(
+    address_line2: str | None = field(
         default=None,
         metadata={
             "name": "AddressLine2",
@@ -26,7 +26,7 @@ class AddressType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    state: None | str = field(
+    state: str | None = field(
         default=None,
         metadata={
             "name": "State",
@@ -34,7 +34,7 @@ class AddressType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -42,7 +42,7 @@ class AddressType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    zip_code: None | str = field(
+    zip_code: str | None = field(
         default=None,
         metadata={
             "name": "ZipCode",

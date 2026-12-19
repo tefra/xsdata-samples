@@ -40,7 +40,7 @@ class BswClientPolicy:
     class Meta:
         name = "BSW-CLIENT-POLICY"
 
-    enable_take_address: None | Boolean = field(
+    enable_take_address: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENABLE-TAKE-ADDRESS",
@@ -49,7 +49,7 @@ class BswClientPolicy:
         },
     )
     required_client_server_entry_ref: (
-        None | BswClientPolicy.RequiredClientServerEntryRef
+        BswClientPolicy.RequiredClientServerEntryRef | None
     ) = field(
         default=None,
         metadata={
@@ -58,7 +58,7 @@ class BswClientPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -66,14 +66,14 @@ class BswClientPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

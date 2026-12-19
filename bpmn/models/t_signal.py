@@ -13,13 +13,13 @@ class TSignal(TRootElement):
     class Meta:
         name = "tSignal"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    structure_ref: None | QName = field(
+    structure_ref: QName | None = field(
         default=None,
         metadata={
             "name": "structureRef",

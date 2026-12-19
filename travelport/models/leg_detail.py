@@ -57,14 +57,14 @@ class LegDetail:
             "length": 2,
         }
     )
-    travel_date: None | str = field(
+    travel_date: str | None = field(
         default=None,
         metadata={
             "name": "TravelDate",
             "type": "Attribute",
         },
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",

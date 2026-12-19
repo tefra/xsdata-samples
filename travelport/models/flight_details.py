@@ -64,7 +64,7 @@ class FlightDetails:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    connection: None | Connection = field(
+    connection: Connection | None = field(
         default=None,
         metadata={
             "name": "Connection",
@@ -109,42 +109,42 @@ class FlightDetails:
             "white_space": "collapse",
         }
     )
-    departure_time: None | str = field(
+    departure_time: str | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
             "type": "Attribute",
         },
     )
-    arrival_time: None | str = field(
+    arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",
             "type": "Attribute",
         },
     )
-    flight_time: None | int = field(
+    flight_time: int | None = field(
         default=None,
         metadata={
             "name": "FlightTime",
             "type": "Attribute",
         },
     )
-    travel_time: None | int = field(
+    travel_time: int | None = field(
         default=None,
         metadata={
             "name": "TravelTime",
             "type": "Attribute",
         },
     )
-    distance: None | int = field(
+    distance: int | None = field(
         default=None,
         metadata={
             "name": "Distance",
             "type": "Attribute",
         },
     )
-    equipment: None | str = field(
+    equipment: str | None = field(
         default=None,
         metadata={
             "name": "Equipment",
@@ -152,28 +152,28 @@ class FlightDetails:
             "length": 3,
         },
     )
-    on_time_performance: None | int = field(
+    on_time_performance: int | None = field(
         default=None,
         metadata={
             "name": "OnTimePerformance",
             "type": "Attribute",
         },
     )
-    origin_terminal: None | str = field(
+    origin_terminal: str | None = field(
         default=None,
         metadata={
             "name": "OriginTerminal",
             "type": "Attribute",
         },
     )
-    destination_terminal: None | str = field(
+    destination_terminal: str | None = field(
         default=None,
         metadata={
             "name": "DestinationTerminal",
             "type": "Attribute",
         },
     )
-    ground_time: None | int = field(
+    ground_time: int | None = field(
         default=None,
         metadata={
             "name": "GroundTime",
@@ -187,14 +187,14 @@ class FlightDetails:
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

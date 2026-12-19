@@ -373,7 +373,7 @@ obj = Quotation(
                     value='DELL1052665'
                 ),
                 quantity=Quantity(
-                    value=Decimal('35'),
+                    value=Decimal(35),
                     unit_code='EA'
                 ),
                 line_extension_amount=LineExtensionAmount(
@@ -390,7 +390,7 @@ obj = Quotation(
                         currency_id='DKK'
                     ),
                     base_quantity=BaseQuantity(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         unit_code='EA'
                     )
                 ),
@@ -420,7 +420,7 @@ obj = Quotation(
                     value='DELL2363463'
                 ),
                 quantity=Quantity(
-                    value=Decimal('35'),
+                    value=Decimal(35),
                     unit_code='EA'
                 ),
                 line_extension_amount=LineExtensionAmount(
@@ -437,7 +437,7 @@ obj = Quotation(
                         currency_id='DKK'
                     ),
                     base_quantity=BaseQuantity(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         unit_code='EA'
                     )
                 ),
@@ -467,7 +467,7 @@ obj = Quotation(
                     value='DELL2367452'
                 ),
                 quantity=Quantity(
-                    value=Decimal('35'),
+                    value=Decimal(35),
                     unit_code='EA'
                 ),
                 line_extension_amount=LineExtensionAmount(
@@ -484,7 +484,7 @@ obj = Quotation(
                         currency_id='DKK'
                     ),
                     base_quantity=BaseQuantity(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         unit_code='EA'
                     )
                 ),
@@ -514,7 +514,7 @@ obj = Quotation(
                     value='DELL8436783'
                 ),
                 quantity=Quantity(
-                    value=Decimal('35'),
+                    value=Decimal(35),
                     unit_code='EA'
                 ),
                 line_extension_amount=LineExtensionAmount(
@@ -531,7 +531,7 @@ obj = Quotation(
                         currency_id='DKK'
                     ),
                     base_quantity=BaseQuantity(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         unit_code='EA'
                     )
                 ),

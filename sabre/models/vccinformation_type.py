@@ -37,7 +37,7 @@ class VccinformationType:
             "max_occurs": 24,
         },
     )
-    validating_carrier: None | str = field(
+    validating_carrier: str | None = field(
         default=None,
         metadata={
             "name": "ValidatingCarrier",
@@ -52,7 +52,7 @@ class VccinformationType:
             "fraction_digits": 3,
         }
     )
-    total_amount_including_mark_up: None | Decimal = field(
+    total_amount_including_mark_up: Decimal | None = field(
         default=None,
         metadata={
             "name": "TotalAmountIncludingMarkUp",
@@ -60,7 +60,7 @@ class VccinformationType:
             "fraction_digits": 3,
         },
     )
-    commission_percent: None | Decimal = field(
+    commission_percent: Decimal | None = field(
         default=None,
         metadata={
             "name": "CommissionPercent",

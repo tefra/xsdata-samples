@@ -111,7 +111,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PhysicalDimension.ShortNameFragments = field(
+    short_name_fragments: PhysicalDimension.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -119,7 +119,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -127,7 +127,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -135,7 +135,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -143,7 +143,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -151,7 +151,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -159,7 +159,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PhysicalDimension.Annotations = field(
+    annotations: PhysicalDimension.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -167,7 +167,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -175,7 +175,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length_exp: None | NumericalValue = field(
+    length_exp: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "LENGTH-EXP",
@@ -183,7 +183,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mass_exp: None | NumericalValue = field(
+    mass_exp: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "MASS-EXP",
@@ -191,7 +191,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_exp: None | NumericalValue = field(
+    time_exp: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "TIME-EXP",
@@ -199,7 +199,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    current_exp: None | NumericalValue = field(
+    current_exp: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "CURRENT-EXP",
@@ -207,7 +207,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    temperature_exp: None | NumericalValue = field(
+    temperature_exp: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "TEMPERATURE-EXP",
@@ -215,7 +215,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    molar_amount_exp: None | NumericalValue = field(
+    molar_amount_exp: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "MOLAR-AMOUNT-EXP",
@@ -223,7 +223,7 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    luminous_intensity_exp: None | NumericalValue = field(
+    luminous_intensity_exp: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "LUMINOUS-INTENSITY-EXP",
@@ -231,14 +231,14 @@ class PhysicalDimension:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -246,7 +246,7 @@ class PhysicalDimension:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

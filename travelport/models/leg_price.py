@@ -46,7 +46,7 @@ class LegPrice:
             "type": "Attribute",
         }
     )
-    approximate_total_price: None | str = field(
+    approximate_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotalPrice",

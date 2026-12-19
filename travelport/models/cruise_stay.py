@@ -53,28 +53,28 @@ class CruiseStay:
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    package: None | CruiseStay.Package = field(
+    package: CruiseStay.Package | None = field(
         default=None,
         metadata={
             "name": "Package",
             "type": "Element",
         },
     )
-    cabin_info: None | CabinInfo = field(
+    cabin_info: CabinInfo | None = field(
         default=None,
         metadata={
             "name": "CabinInfo",
             "type": "Element",
         },
     )
-    dining_info: None | CruiseStay.DiningInfo = field(
+    dining_info: CruiseStay.DiningInfo | None = field(
         default=None,
         metadata={
             "name": "DiningInfo",
             "type": "Element",
         },
     )
-    ship_name: None | str = field(
+    ship_name: str | None = field(
         default=None,
         metadata={
             "name": "ShipName",
@@ -83,28 +83,28 @@ class CruiseStay:
             "max_length": 25,
         },
     )
-    duration_of_stay: None | int = field(
+    duration_of_stay: int | None = field(
         default=None,
         metadata={
             "name": "DurationOfStay",
             "type": "Attribute",
         },
     )
-    unit_of_stay: None | str = field(
+    unit_of_stay: str | None = field(
         default=None,
         metadata={
             "name": "UnitOfStay",
             "type": "Attribute",
         },
     )
-    booking_date: None | XmlDate = field(
+    booking_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "BookingDate",
             "type": "Attribute",
         },
     )
-    booking_agent: None | str = field(
+    booking_agent: str | None = field(
         default=None,
         metadata={
             "name": "BookingAgent",
@@ -113,7 +113,7 @@ class CruiseStay:
             "max_length": 12,
         },
     )
-    booking_credit: None | str = field(
+    booking_credit: str | None = field(
         default=None,
         metadata={
             "name": "BookingCredit",
@@ -122,14 +122,14 @@ class CruiseStay:
             "max_length": 10,
         },
     )
-    other_party_conf_nbr: None | int = field(
+    other_party_conf_nbr: int | None = field(
         default=None,
         metadata={
             "name": "OtherPartyConfNbr",
             "type": "Attribute",
         },
     )
-    passenger_origin: None | str = field(
+    passenger_origin: str | None = field(
         default=None,
         metadata={
             "name": "PassengerOrigin",
@@ -138,7 +138,7 @@ class CruiseStay:
             "max_length": 5,
         },
     )
-    confirmation_number: None | str = field(
+    confirmation_number: str | None = field(
         default=None,
         metadata={
             "name": "ConfirmationNumber",
@@ -147,7 +147,7 @@ class CruiseStay:
             "max_length": 16,
         },
     )
-    linked_conf_number: None | str = field(
+    linked_conf_number: str | None = field(
         default=None,
         metadata={
             "name": "LinkedConfNumber",
@@ -156,7 +156,7 @@ class CruiseStay:
             "max_length": 16,
         },
     )
-    cancellation_number: None | str = field(
+    cancellation_number: str | None = field(
         default=None,
         metadata={
             "name": "CancellationNumber",
@@ -165,14 +165,14 @@ class CruiseStay:
             "max_length": 16,
         },
     )
-    cancellation_date: None | XmlDate = field(
+    cancellation_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "CancellationDate",
             "type": "Attribute",
         },
     )
-    cancellation_time: None | XmlTime = field(
+    cancellation_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "CancellationTime",
@@ -195,7 +195,7 @@ class CruiseStay:
             Vendor Package/Tour Identifier
         """
 
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "name": "Name",
@@ -204,7 +204,7 @@ class CruiseStay:
                 "max_length": 30,
             },
         )
-        identifier: None | str = field(
+        identifier: str | None = field(
             default=None,
             metadata={
                 "name": "Identifier",
@@ -212,14 +212,14 @@ class CruiseStay:
                 "max_length": 30,
             },
         )
-        passenger_count: None | int = field(
+        passenger_count: int | None = field(
             default=None,
             metadata={
                 "name": "PassengerCount",
                 "type": "Attribute",
             },
         )
-        package_identifier: None | str = field(
+        package_identifier: str | None = field(
             default=None,
             metadata={
                 "name": "PackageIdentifier",
@@ -243,7 +243,7 @@ class CruiseStay:
             Size of the table in number of persons
         """
 
-        seating: None | str = field(
+        seating: str | None = field(
             default=None,
             metadata={
                 "name": "Seating",
@@ -251,7 +251,7 @@ class CruiseStay:
                 "length": 1,
             },
         )
-        status: None | str = field(
+        status: str | None = field(
             default=None,
             metadata={
                 "name": "Status",
@@ -260,7 +260,7 @@ class CruiseStay:
                 "white_space": "collapse",
             },
         )
-        table_size: None | int = field(
+        table_size: int | None = field(
             default=None,
             metadata={
                 "name": "TableSize",

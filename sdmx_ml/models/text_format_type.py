@@ -103,41 +103,41 @@ class TextFormatType:
             "type": "Attribute",
         },
     )
-    is_sequence: None | bool = field(
+    is_sequence: bool | None = field(
         default=None,
         metadata={
             "name": "isSequence",
             "type": "Attribute",
         },
     )
-    interval: None | Decimal = field(
+    interval: Decimal | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    start_value: None | Decimal = field(
+    start_value: Decimal | None = field(
         default=None,
         metadata={
             "name": "startValue",
             "type": "Attribute",
         },
     )
-    end_value: None | Decimal = field(
+    end_value: Decimal | None = field(
         default=None,
         metadata={
             "name": "endValue",
             "type": "Attribute",
         },
     )
-    time_interval: None | XmlDuration = field(
+    time_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "timeInterval",
             "type": "Attribute",
         },
     )
-    start_time: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    start_time: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "startTime",
@@ -145,7 +145,7 @@ class TextFormatType:
             "pattern": r".{5}A1.*",
         },
     )
-    end_time: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    end_time: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "endTime",
@@ -153,41 +153,41 @@ class TextFormatType:
             "pattern": r".{5}A1.*",
         },
     )
-    min_length: None | int = field(
+    min_length: int | None = field(
         default=None,
         metadata={
             "name": "minLength",
             "type": "Attribute",
         },
     )
-    max_length: None | int = field(
+    max_length: int | None = field(
         default=None,
         metadata={
             "name": "maxLength",
             "type": "Attribute",
         },
     )
-    min_value: None | Decimal = field(
+    min_value: Decimal | None = field(
         default=None,
         metadata={
             "name": "minValue",
             "type": "Attribute",
         },
     )
-    max_value: None | Decimal = field(
+    max_value: Decimal | None = field(
         default=None,
         metadata={
             "name": "maxValue",
             "type": "Attribute",
         },
     )
-    decimals: None | int = field(
+    decimals: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    pattern: None | str = field(
+    pattern: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

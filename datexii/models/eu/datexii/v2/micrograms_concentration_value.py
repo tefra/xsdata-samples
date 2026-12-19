@@ -27,7 +27,7 @@ class MicrogramsConcentrationValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    micrograms_concentration_value_extension: None | ExtensionType = field(
+    micrograms_concentration_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "microgramsConcentrationValueExtension",

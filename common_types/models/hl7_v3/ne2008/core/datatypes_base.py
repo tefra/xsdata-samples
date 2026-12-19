@@ -48,7 +48,7 @@ class AdxpExplicit:
     class Meta:
         name = "ADXP_explicit"
 
-    part_type: None | AddressPartType = field(
+    part_type: AddressPartType | None = field(
         default=None,
         metadata={
             "name": "partType",
@@ -82,7 +82,7 @@ class AnyType:
     class Meta:
         name = "ANY"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -113,7 +113,7 @@ class EnxpExplicit:
     class Meta:
         name = "ENXP_explicit"
 
-    part_type: None | EntityNamePartType = field(
+    part_type: EntityNamePartType | None = field(
         default=None,
         metadata={
             "name": "partType",
@@ -152,14 +152,14 @@ class IvxbTsExplicit:
     class Meta:
         name = "IVXB_TS_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -192,14 +192,14 @@ class SxcmTsExplicit:
     class Meta:
         name = "SXCM_TS_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -230,14 +230,14 @@ class TsExplicit:
     class Meta:
         name = "TS_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -311,7 +311,7 @@ class Bl(AnyType):
     class Meta:
         name = "BL"
 
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -349,21 +349,21 @@ class Ii(AnyType):
     class Meta:
         name = "II"
 
-    root: None | str = field(
+    root: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
         },
     )
-    extension: None | str = field(
+    extension: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "min_length": 1,
         },
     )
-    assigning_authority_name: None | str = field(
+    assigning_authority_name: str | None = field(
         default=None,
         metadata={
             "name": "assigningAuthorityName",
@@ -371,7 +371,7 @@ class Ii(AnyType):
             "min_length": 1,
         },
     )
-    displayable: None | str = field(
+    displayable: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -432,14 +432,14 @@ class TelExplicit:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -469,7 +469,7 @@ class Url(AnyType):
     class Meta:
         name = "URL"
 
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -981,7 +981,7 @@ class AdExplicit:
     class Meta:
         name = "AD_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -995,7 +995,7 @@ class AdExplicit:
             "tokens": True,
         },
     )
-    is_not_ordered: None | str = field(
+    is_not_ordered: str | None = field(
         default=None,
         metadata={
             "name": "isNotOrdered",
@@ -1167,7 +1167,7 @@ class Bn(AnynonNull):
     class Meta:
         name = "BN"
 
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1216,20 +1216,20 @@ class Ed(Bin):
             "pattern": r"[^\s]+",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    compression: None | CompressionAlgorithm = field(
+    compression: CompressionAlgorithm | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    integrity_check: None | bytes = field(
+    integrity_check: bytes | None = field(
         default=None,
         metadata={
             "name": "integrityCheck",
@@ -1261,7 +1261,7 @@ class Int(Qty):
     class Meta:
         name = "INT"
 
-    value: None | int = field(
+    value: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1290,13 +1290,13 @@ class Mo(Qty):
     class Meta:
         name = "MO"
 
-    value: None | Decimal | float = field(
+    value: Decimal | float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1323,7 +1323,7 @@ class Real(Qty):
     class Meta:
         name = "REAL"
 
-    value: None | Decimal | float = field(
+    value: Decimal | float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1369,7 +1369,7 @@ class Ts(Qty):
     class Meta:
         name = "TS"
 
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -1415,7 +1415,7 @@ class ThumbnailExplicit:
     class Meta:
         name = "thumbnail_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1436,20 +1436,20 @@ class ThumbnailExplicit:
             "pattern": r"[^\s]+",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    compression: None | CompressionAlgorithm = field(
+    compression: CompressionAlgorithm | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    integrity_check: None | bytes = field(
+    integrity_check: bytes | None = field(
         default=None,
         metadata={
             "name": "integrityCheck",
@@ -1517,7 +1517,7 @@ class Cd(AnyType):
     class Meta:
         name = "CD"
 
-    original_text: None | Ed = field(
+    original_text: Ed | None = field(
         default=None,
         metadata={
             "name": "originalText",
@@ -1539,14 +1539,14 @@ class Cd(AnyType):
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    code_system: None | str = field(
+    code_system: str | None = field(
         default=None,
         metadata={
             "name": "codeSystem",
@@ -1554,7 +1554,7 @@ class Cd(AnyType):
             "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
         },
     )
-    code_system_name: None | str = field(
+    code_system_name: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemName",
@@ -1562,7 +1562,7 @@ class Cd(AnyType):
             "min_length": 1,
         },
     )
-    code_system_version: None | str = field(
+    code_system_version: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemVersion",
@@ -1570,7 +1570,7 @@ class Cd(AnyType):
             "min_length": 1,
         },
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -1578,7 +1578,7 @@ class Cd(AnyType):
             "min_length": 1,
         },
     )
-    value_set: None | str = field(
+    value_set: str | None = field(
         default=None,
         metadata={
             "name": "valueSet",
@@ -1587,7 +1587,7 @@ class Cd(AnyType):
             "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
         },
     )
-    value_set_version: None | str = field(
+    value_set_version: str | None = field(
         default=None,
         metadata={
             "name": "valueSetVersion",
@@ -1636,7 +1636,7 @@ class EdExplicit:
     class Meta:
         name = "ED_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1657,20 +1657,20 @@ class EdExplicit:
             "pattern": r"[^\s]+",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    compression: None | CompressionAlgorithm = field(
+    compression: CompressionAlgorithm | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    integrity_check: None | bytes = field(
+    integrity_check: bytes | None = field(
         default=None,
         metadata={
             "name": "integrityCheck",
@@ -1788,7 +1788,7 @@ class ScExplicit:
     class Meta:
         name = "SC_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1809,20 +1809,20 @@ class ScExplicit:
             "pattern": r"[^\s]+",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    compression: None | CompressionAlgorithm = field(
+    compression: CompressionAlgorithm | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    integrity_check: None | bytes = field(
+    integrity_check: bytes | None = field(
         default=None,
         metadata={
             "name": "integrityCheck",
@@ -1837,14 +1837,14 @@ class ScExplicit:
             "type": "Attribute",
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    code_system: None | str = field(
+    code_system: str | None = field(
         default=None,
         metadata={
             "name": "codeSystem",
@@ -1852,7 +1852,7 @@ class ScExplicit:
             "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
         },
     )
-    code_system_name: None | str = field(
+    code_system_name: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemName",
@@ -1860,7 +1860,7 @@ class ScExplicit:
             "min_length": 1,
         },
     )
-    code_system_version: None | str = field(
+    code_system_version: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemVersion",
@@ -1868,7 +1868,7 @@ class ScExplicit:
             "min_length": 1,
         },
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -1992,20 +1992,20 @@ class StExplicit:
             "pattern": r"[^\s]+",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    compression: None | CompressionAlgorithm = field(
+    compression: CompressionAlgorithm | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    integrity_check: None | bytes = field(
+    integrity_check: bytes | None = field(
         default=None,
         metadata={
             "name": "integrityCheck",
@@ -2100,7 +2100,7 @@ class Adxp(St):
     class Meta:
         name = "ADXP"
 
-    part_type: None | AddressPartType = field(
+    part_type: AddressPartType | None = field(
         default=None,
         metadata={
             "name": "partType",
@@ -2151,7 +2151,7 @@ class Enxp(St):
     class Meta:
         name = "ENXP"
 
-    part_type: None | EntityNamePartType = field(
+    part_type: EntityNamePartType | None = field(
         default=None,
         metadata={
             "name": "partType",
@@ -2195,7 +2195,7 @@ class PqrExplicit:
     class Meta:
         name = "PQR_explicit"
 
-    original_text: None | EdExplicit = field(
+    original_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "originalText",
@@ -2203,21 +2203,21 @@ class PqrExplicit:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
             "type": "Attribute",
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    code_system: None | str = field(
+    code_system: str | None = field(
         default=None,
         metadata={
             "name": "codeSystem",
@@ -2225,7 +2225,7 @@ class PqrExplicit:
             "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
         },
     )
-    code_system_name: None | str = field(
+    code_system_name: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemName",
@@ -2233,7 +2233,7 @@ class PqrExplicit:
             "min_length": 1,
         },
     )
-    code_system_version: None | str = field(
+    code_system_version: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemVersion",
@@ -2241,7 +2241,7 @@ class PqrExplicit:
             "min_length": 1,
         },
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -2249,7 +2249,7 @@ class PqrExplicit:
             "min_length": 1,
         },
     )
-    value: None | Decimal | float = field(
+    value: Decimal | float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -2279,14 +2279,14 @@ class Sc(St):
     class Meta:
         name = "SC"
 
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    code_system: None | str = field(
+    code_system: str | None = field(
         default=None,
         metadata={
             "name": "codeSystem",
@@ -2294,7 +2294,7 @@ class Sc(St):
             "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
         },
     )
-    code_system_name: None | str = field(
+    code_system_name: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemName",
@@ -2302,7 +2302,7 @@ class Sc(St):
             "min_length": 1,
         },
     )
-    code_system_version: None | str = field(
+    code_system_version: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemVersion",
@@ -2310,7 +2310,7 @@ class Sc(St):
             "min_length": 1,
         },
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -2476,14 +2476,14 @@ class PqExplicit:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
             "type": "Attribute",
         },
     )
-    value: None | Decimal | float = field(
+    value: Decimal | float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3006,7 +3006,7 @@ class Ad(AnyType):
             "tokens": True,
         },
     )
-    is_not_ordered: None | str = field(
+    is_not_ordered: str | None = field(
         default=None,
         metadata={
             "name": "isNotOrdered",
@@ -3213,14 +3213,14 @@ class Cr(AnyType):
     class Meta:
         name = "CR"
 
-    name: None | Cv = field(
+    name: Cv | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: None | Cd = field(
+    value: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3336,42 +3336,42 @@ class IvlTsExplicit:
     class Meta:
         name = "IVL_TS_explicit"
 
-    low: None | IvxbTsExplicit = field(
+    low: IvxbTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    width: None | PqExplicit = field(
+    width: PqExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    high: None | IvxbTsExplicit = field(
+    high: IvxbTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    center: None | TsExplicit = field(
+    center: TsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3400,7 +3400,7 @@ class Pqr(Cv):
     class Meta:
         name = "PQR"
 
-    value: None | Decimal | float = field(
+    value: Decimal | float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3444,7 +3444,7 @@ class CdExplicit(AnyType):
     class Meta:
         name = "CD_explicit"
 
-    original_text: None | EdExplicit = field(
+    original_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "originalText",
@@ -3466,14 +3466,14 @@ class CdExplicit(AnyType):
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"[^\s]+",
         },
     )
-    code_system: None | str = field(
+    code_system: str | None = field(
         default=None,
         metadata={
             "name": "codeSystem",
@@ -3481,7 +3481,7 @@ class CdExplicit(AnyType):
             "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
         },
     )
-    code_system_name: None | str = field(
+    code_system_name: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemName",
@@ -3489,7 +3489,7 @@ class CdExplicit(AnyType):
             "min_length": 1,
         },
     )
-    code_system_version: None | str = field(
+    code_system_version: str | None = field(
         default=None,
         metadata={
             "name": "codeSystemVersion",
@@ -3497,7 +3497,7 @@ class CdExplicit(AnyType):
             "min_length": 1,
         },
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -3505,7 +3505,7 @@ class CdExplicit(AnyType):
             "min_length": 1,
         },
     )
-    value_set: None | str = field(
+    value_set: str | None = field(
         default=None,
         metadata={
             "name": "valueSet",
@@ -3514,7 +3514,7 @@ class CdExplicit(AnyType):
             "pattern": r"[0-2](\.(0|[1-9][0-9]*))*",
         },
     )
-    value_set_version: None | str = field(
+    value_set_version: str | None = field(
         default=None,
         metadata={
             "name": "valueSetVersion",
@@ -3548,7 +3548,7 @@ class EnExplicit:
     class Meta:
         name = "EN_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3627,7 +3627,7 @@ class OnExplicit:
     class Meta:
         name = "ON_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3696,7 +3696,7 @@ class PnExplicit:
     class Meta:
         name = "PN_explicit"
 
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3776,7 +3776,7 @@ class Pq(Qty):
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: None | Decimal | float = field(
+    value: Decimal | float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -3831,28 +3831,28 @@ class IvlTs(SxcmTs):
     class Meta:
         name = "IVL_TS"
 
-    low: None | IvxbTs = field(
+    low: IvxbTs | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    width: None | Pq = field(
+    width: Pq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    high: None | IvxbTs = field(
+    high: IvxbTs | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    center: None | Ts = field(
+    center: Ts | None = field(
         default=None,
         metadata={
             "type": "Element",

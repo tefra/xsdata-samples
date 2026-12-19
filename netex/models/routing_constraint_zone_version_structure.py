@@ -20,7 +20,7 @@ class RoutingConstraintZoneVersionStructure(ZoneVersionStructure):
     class Meta:
         name = "RoutingConstraintZone_VersionStructure"
 
-    zone_use: None | ZoneUseEnumeration = field(
+    zone_use: ZoneUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "ZoneUse",
@@ -28,7 +28,7 @@ class RoutingConstraintZoneVersionStructure(ZoneVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_speed: None | Decimal = field(
+    maximum_speed: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumSpeed",
@@ -36,7 +36,7 @@ class RoutingConstraintZoneVersionStructure(ZoneVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    points_in_pattern: None | PointsInJourneyPatternRelStructure = field(
+    points_in_pattern: PointsInJourneyPatternRelStructure | None = field(
         default=None,
         metadata={
             "name": "pointsInPattern",
@@ -44,14 +44,14 @@ class RoutingConstraintZoneVersionStructure(ZoneVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lines: None | LineRefsRelStructure = field(
+    lines: LineRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    group_of_lines_ref: None | NetworkRef | GroupOfLinesRef = field(
+    group_of_lines_ref: NetworkRef | GroupOfLinesRef | None = field(
         default=None,
         metadata={
             "type": "Elements",

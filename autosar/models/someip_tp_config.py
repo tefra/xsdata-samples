@@ -100,7 +100,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SomeipTpConfig.ShortNameFragments = field(
+    short_name_fragments: SomeipTpConfig.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -108,7 +108,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -116,7 +116,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -124,7 +124,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -132,7 +132,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -140,7 +140,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -148,7 +148,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SomeipTpConfig.Annotations = field(
+    annotations: SomeipTpConfig.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -156,7 +156,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -165,7 +165,7 @@ class SomeipTpConfig:
         },
     )
     communication_cluster_ref: (
-        None | SomeipTpConfig.CommunicationClusterRef
+        SomeipTpConfig.CommunicationClusterRef | None
     ) = field(
         default=None,
         metadata={
@@ -174,7 +174,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_channels: None | SomeipTpConfig.TpChannels = field(
+    tp_channels: SomeipTpConfig.TpChannels | None = field(
         default=None,
         metadata={
             "name": "TP-CHANNELS",
@@ -182,7 +182,7 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_connections: None | SomeipTpConfig.TpConnections = field(
+    tp_connections: SomeipTpConfig.TpConnections | None = field(
         default=None,
         metadata={
             "name": "TP-CONNECTIONS",
@@ -190,14 +190,14 @@ class SomeipTpConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -205,7 +205,7 @@ class SomeipTpConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

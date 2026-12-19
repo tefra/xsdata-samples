@@ -18,7 +18,7 @@ class ExchangeAirSearchPrefsType:
             of interline ticketing aggrement.
     """
 
-    tpa_extensions: None | ExchangeTravelPreferencesTpaExtensionsType = field(
+    tpa_extensions: ExchangeTravelPreferencesTpaExtensionsType | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",

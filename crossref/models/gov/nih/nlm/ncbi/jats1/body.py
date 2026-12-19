@@ -284,27 +284,27 @@ class Body:
             "type": "Element",
         },
     )
-    sig_block: None | SigBlock = field(
+    sig_block: SigBlock | None = field(
         default=None,
         metadata={
             "name": "sig-block",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

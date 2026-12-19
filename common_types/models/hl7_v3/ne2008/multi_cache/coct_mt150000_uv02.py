@@ -40,7 +40,7 @@ class CoctMt150000Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -63,7 +63,7 @@ class CoctMt150000Uv02Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    as_located_entity: None | CoctMt070000Uv01LocatedEntity = field(
+    as_located_entity: CoctMt070000Uv01LocatedEntity | None = field(
         default=None,
         metadata={
             "name": "asLocatedEntity",
@@ -72,7 +72,7 @@ class CoctMt150000Uv02Person:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -112,7 +112,7 @@ class CoctMt150000Uv02ContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -135,7 +135,7 @@ class CoctMt150000Uv02ContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -156,7 +156,7 @@ class CoctMt150000Uv02ContactParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    contact_person: None | CoctMt150000Uv02Person = field(
+    contact_person: CoctMt150000Uv02Person | None = field(
         default=None,
         metadata={
             "name": "contactPerson",
@@ -165,7 +165,7 @@ class CoctMt150000Uv02ContactParty:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -193,7 +193,7 @@ class CoctMt150000Uv02Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -217,7 +217,7 @@ class CoctMt150000Uv02Organization:
             "min_occurs": 1,
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -231,14 +231,14 @@ class CoctMt150000Uv02Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -260,7 +260,7 @@ class CoctMt150000Uv02Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    standard_industry_class_code: None | Ce = field(
+    standard_industry_class_code: Ce | None = field(
         default=None,
         metadata={
             "name": "standardIndustryClassCode",
@@ -269,7 +269,7 @@ class CoctMt150000Uv02Organization:
         },
     )
     as_organization_part_of: list[
-        None | CoctMt150000Uv02OrganizationPartOf
+        CoctMt150000Uv02OrganizationPartOf | None
     ] = field(
         default_factory=list,
         metadata={
@@ -279,7 +279,7 @@ class CoctMt150000Uv02Organization:
             "nillable": True,
         },
     )
-    contact_party: list[None | CoctMt150000Uv02ContactParty] = field(
+    contact_party: list[CoctMt150000Uv02ContactParty | None] = field(
         default_factory=list,
         metadata={
             "name": "contactParty",
@@ -289,7 +289,7 @@ class CoctMt150000Uv02Organization:
         },
     )
     organization_contains: list[
-        None | CoctMt150000Uv02OrganizationContains
+        CoctMt150000Uv02OrganizationContains | None
     ] = field(
         default_factory=list,
         metadata={
@@ -299,7 +299,7 @@ class CoctMt150000Uv02Organization:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -336,7 +336,7 @@ class CoctMt150000Uv02OrganizationContains:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -359,14 +359,14 @@ class CoctMt150000Uv02OrganizationContains:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -374,7 +374,7 @@ class CoctMt150000Uv02OrganizationContains:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTs = field(
+    effective_time: IvlTs | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -382,7 +382,7 @@ class CoctMt150000Uv02OrganizationContains:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    part_organization: None | CoctMt150000Uv02Organization = field(
+    part_organization: CoctMt150000Uv02Organization | None = field(
         default=None,
         metadata={
             "name": "partOrganization",
@@ -391,7 +391,7 @@ class CoctMt150000Uv02OrganizationContains:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -419,7 +419,7 @@ class CoctMt150000Uv02OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -442,14 +442,14 @@ class CoctMt150000Uv02OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -457,7 +457,7 @@ class CoctMt150000Uv02OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -465,7 +465,7 @@ class CoctMt150000Uv02OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    whole_organization: None | CoctMt150000Uv02Organization = field(
+    whole_organization: CoctMt150000Uv02Organization | None = field(
         default=None,
         metadata={
             "name": "wholeOrganization",
@@ -474,7 +474,7 @@ class CoctMt150000Uv02OrganizationPartOf:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

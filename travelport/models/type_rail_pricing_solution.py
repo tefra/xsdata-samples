@@ -97,77 +97,77 @@ class TypeRailPricingSolution:
             "type": "Attribute",
         }
     )
-    offer_id: None | int = field(
+    offer_id: int | None = field(
         default=None,
         metadata={
             "name": "OfferId",
             "type": "Attribute",
         },
     )
-    total_price: None | str = field(
+    total_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalPrice",
             "type": "Attribute",
         },
     )
-    base_price: None | str = field(
+    base_price: str | None = field(
         default=None,
         metadata={
             "name": "BasePrice",
             "type": "Attribute",
         },
     )
-    approximate_total_price: None | str = field(
+    approximate_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotalPrice",
             "type": "Attribute",
         },
     )
-    approximate_base_price: None | str = field(
+    approximate_base_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBasePrice",
             "type": "Attribute",
         },
     )
-    equivalent_base_price: None | str = field(
+    equivalent_base_price: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentBasePrice",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    fees: None | str = field(
+    fees: str | None = field(
         default=None,
         metadata={
             "name": "Fees",
             "type": "Attribute",
         },
     )
-    services: None | str = field(
+    services: str | None = field(
         default=None,
         metadata={
             "name": "Services",
             "type": "Attribute",
         },
     )
-    approximate_taxes: None | str = field(
+    approximate_taxes: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTaxes",
             "type": "Attribute",
         },
     )
-    approximate_fees: None | str = field(
+    approximate_fees: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateFees",
@@ -190,14 +190,14 @@ class TypeRailPricingSolution:
             "max_length": 5,
         }
     )
-    host_token_ref: None | str = field(
+    host_token_ref: str | None = field(
         default=None,
         metadata={
             "name": "HostTokenRef",
             "type": "Attribute",
         },
     )
-    reference: None | str = field(
+    reference: str | None = field(
         default=None,
         metadata={
             "name": "Reference",

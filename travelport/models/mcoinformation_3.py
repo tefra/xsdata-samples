@@ -34,21 +34,21 @@ class Mcoinformation3:
             "max_occurs": 999,
         },
     )
-    mconumber: None | str = field(
+    mconumber: str | None = field(
         default=None,
         metadata={
             "name": "MCONumber",
             "type": "Attribute",
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
             "type": "Attribute",
         },
     )
-    mcotype: None | str = field(
+    mcotype: str | None = field(
         default=None,
         metadata={
             "name": "MCOType",

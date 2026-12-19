@@ -118,7 +118,7 @@ class ServiceInterfaceElementSecureComConfig:
         }
     )
     short_name_fragments: (
-        None | ServiceInterfaceElementSecureComConfig.ShortNameFragments
+        ServiceInterfaceElementSecureComConfig.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -127,7 +127,7 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -167,7 +167,7 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ServiceInterfaceElementSecureComConfig.Annotations = (
+    annotations: ServiceInterfaceElementSecureComConfig.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -177,7 +177,7 @@ class ServiceInterfaceElementSecureComConfig:
             },
         )
     )
-    data_id: None | PositiveInteger = field(
+    data_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DATA-ID",
@@ -185,7 +185,7 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | ServiceInterfaceElementSecureComConfig.EventRef = field(
+    event_ref: ServiceInterfaceElementSecureComConfig.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -194,7 +194,7 @@ class ServiceInterfaceElementSecureComConfig:
         },
     )
     field_notifier_ref: (
-        None | ServiceInterfaceElementSecureComConfig.FieldNotifierRef
+        ServiceInterfaceElementSecureComConfig.FieldNotifierRef | None
     ) = field(
         default=None,
         metadata={
@@ -203,7 +203,7 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freshness_value_id: None | PositiveInteger = field(
+    freshness_value_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FRESHNESS-VALUE-ID",
@@ -212,7 +212,7 @@ class ServiceInterfaceElementSecureComConfig:
         },
     )
     getter_call_ref: (
-        None | ServiceInterfaceElementSecureComConfig.GetterCallRef
+        ServiceInterfaceElementSecureComConfig.GetterCallRef | None
     ) = field(
         default=None,
         metadata={
@@ -222,7 +222,7 @@ class ServiceInterfaceElementSecureComConfig:
         },
     )
     getter_return_ref: (
-        None | ServiceInterfaceElementSecureComConfig.GetterReturnRef
+        ServiceInterfaceElementSecureComConfig.GetterReturnRef | None
     ) = field(
         default=None,
         metadata={
@@ -232,7 +232,7 @@ class ServiceInterfaceElementSecureComConfig:
         },
     )
     method_call_ref: (
-        None | ServiceInterfaceElementSecureComConfig.MethodCallRef
+        ServiceInterfaceElementSecureComConfig.MethodCallRef | None
     ) = field(
         default=None,
         metadata={
@@ -242,7 +242,7 @@ class ServiceInterfaceElementSecureComConfig:
         },
     )
     method_return_ref: (
-        None | ServiceInterfaceElementSecureComConfig.MethodReturnRef
+        ServiceInterfaceElementSecureComConfig.MethodReturnRef | None
     ) = field(
         default=None,
         metadata={
@@ -252,7 +252,7 @@ class ServiceInterfaceElementSecureComConfig:
         },
     )
     setter_call_ref: (
-        None | ServiceInterfaceElementSecureComConfig.SetterCallRef
+        ServiceInterfaceElementSecureComConfig.SetterCallRef | None
     ) = field(
         default=None,
         metadata={
@@ -262,7 +262,7 @@ class ServiceInterfaceElementSecureComConfig:
         },
     )
     setter_return_ref: (
-        None | ServiceInterfaceElementSecureComConfig.SetterReturnRef
+        ServiceInterfaceElementSecureComConfig.SetterReturnRef | None
     ) = field(
         default=None,
         metadata={
@@ -271,14 +271,14 @@ class ServiceInterfaceElementSecureComConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -286,7 +286,7 @@ class ServiceInterfaceElementSecureComConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

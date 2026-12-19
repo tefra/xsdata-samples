@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkFrameSubscriptionPolicyStructure:
-    incremental_updates: None | bool = field(
+    incremental_updates: bool | None = field(
         default=None,
         metadata={
             "name": "IncrementalUpdates",

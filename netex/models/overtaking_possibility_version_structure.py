@@ -20,7 +20,7 @@ class OvertakingPossibilityVersionStructure(
     class Meta:
         name = "OvertakingPossibility_VersionStructure"
 
-    overtaking_width: None | Decimal = field(
+    overtaking_width: Decimal | None = field(
         default=None,
         metadata={
             "name": "OvertakingWidth",
@@ -35,7 +35,7 @@ class OvertakingPossibilityVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    overtaking_at_point_ref: None | PointRefStructure = field(
+    overtaking_at_point_ref: PointRefStructure | None = field(
         default=None,
         metadata={
             "name": "OvertakingAtPointRef",
@@ -43,7 +43,7 @@ class OvertakingPossibilityVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    overtaking_vehicle_type_ref: None | TransportTypeRefStructure = field(
+    overtaking_vehicle_type_ref: TransportTypeRefStructure | None = field(
         default=None,
         metadata={
             "name": "OvertakingVehicleTypeRef",
@@ -51,7 +51,7 @@ class OvertakingPossibilityVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    overtaken_vehicle_type_ref: None | TransportTypeRefStructure = field(
+    overtaken_vehicle_type_ref: TransportTypeRefStructure | None = field(
         default=None,
         metadata={
             "name": "OvertakenVehicleTypeRef",

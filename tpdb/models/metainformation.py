@@ -19,19 +19,19 @@ class Metainformation:
             "type": "Element",
         },
     )
-    author: None | Author = field(
+    author: Author | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    date: None | Date = field(
+    date: Date | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    comment: None | Comment = field(
+    comment: Comment | None = field(
         default=None,
         metadata={
             "type": "Element",

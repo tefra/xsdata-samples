@@ -67,7 +67,7 @@ class VehicleSearchAvailabilityReq(BaseVehicleSearchAvailabilityReq):
             "type": "Attribute",
         },
     )
-    policy_reference: None | str = field(
+    policy_reference: str | None = field(
         default=None,
         metadata={
             "name": "PolicyReference",

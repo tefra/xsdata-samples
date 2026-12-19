@@ -41,35 +41,35 @@ class RailReservationCriteria:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    journey_departure_date: None | TypeDateSpec = field(
+    journey_departure_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "JourneyDepartureDate",
             "type": "Element",
         },
     )
-    journey_arrival_date: None | TypeDateSpec = field(
+    journey_arrival_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "JourneyArrivalDate",
             "type": "Element",
         },
     )
-    segment_departure_date: None | TypeDateSpec = field(
+    segment_departure_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "SegmentDepartureDate",
             "type": "Element",
         },
     )
-    segment_arrival_date: None | TypeDateSpec = field(
+    segment_arrival_date: TypeDateSpec | None = field(
         default=None,
         metadata={
             "name": "SegmentArrivalDate",
             "type": "Element",
         },
     )
-    journey_origin: None | str = field(
+    journey_origin: str | None = field(
         default=None,
         metadata={
             "name": "JourneyOrigin",
@@ -78,7 +78,7 @@ class RailReservationCriteria:
             "white_space": "collapse",
         },
     )
-    journey_destination: None | str = field(
+    journey_destination: str | None = field(
         default=None,
         metadata={
             "name": "JourneyDestination",
@@ -87,7 +87,7 @@ class RailReservationCriteria:
             "white_space": "collapse",
         },
     )
-    journey_rail_loc_origin: None | str = field(
+    journey_rail_loc_origin: str | None = field(
         default=None,
         metadata={
             "name": "JourneyRailLocOrigin",
@@ -97,7 +97,7 @@ class RailReservationCriteria:
             "white_space": "collapse",
         },
     )
-    journey_rail_loc_destination: None | str = field(
+    journey_rail_loc_destination: str | None = field(
         default=None,
         metadata={
             "name": "JourneyRailLocDestination",
@@ -107,14 +107,14 @@ class RailReservationCriteria:
             "white_space": "collapse",
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
             "type": "Attribute",
         },
     )
-    train_number: None | str = field(
+    train_number: str | None = field(
         default=None,
         metadata={
             "name": "TrainNumber",

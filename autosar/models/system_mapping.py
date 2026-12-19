@@ -207,7 +207,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SystemMapping.ShortNameFragments = field(
+    short_name_fragments: SystemMapping.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -215,7 +215,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -223,7 +223,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -231,7 +231,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -239,7 +239,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -247,7 +247,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -255,7 +255,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SystemMapping.Annotations = field(
+    annotations: SystemMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -264,7 +264,7 @@ class SystemMapping:
         },
     )
     application_partition_to_ecu_partition_mappings: (
-        None | SystemMapping.ApplicationPartitionToEcuPartitionMappings
+        SystemMapping.ApplicationPartitionToEcuPartitionMappings | None
     ) = field(
         default=None,
         metadata={
@@ -273,7 +273,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    com_management_mappings: None | SystemMapping.ComManagementMappings = (
+    com_management_mappings: SystemMapping.ComManagementMappings | None = (
         field(
             default=None,
             metadata={
@@ -283,7 +283,7 @@ class SystemMapping:
             },
         )
     )
-    crypto_service_mappings: None | SystemMapping.CryptoServiceMappings = (
+    crypto_service_mappings: SystemMapping.CryptoServiceMappings | None = (
         field(
             default=None,
             metadata={
@@ -293,7 +293,7 @@ class SystemMapping:
             },
         )
     )
-    data_mappings: None | SystemMapping.DataMappings = field(
+    data_mappings: SystemMapping.DataMappings | None = field(
         default=None,
         metadata={
             "name": "DATA-MAPPINGS",
@@ -301,7 +301,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ecu_resource_mappings: None | SystemMapping.EcuResourceMappings = field(
+    ecu_resource_mappings: SystemMapping.EcuResourceMappings | None = field(
         default=None,
         metadata={
             "name": "ECU-RESOURCE-MAPPINGS",
@@ -310,7 +310,7 @@ class SystemMapping:
         },
     )
     j_1939_controller_application_to_j_1939_nm_node_mappings: (
-        None | SystemMapping.J1939ControllerApplicationToJ1939NmNodeMappings
+        SystemMapping.J1939ControllerApplicationToJ1939NmNodeMappings | None
     ) = field(
         default=None,
         metadata={
@@ -319,7 +319,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mapping_constraints: None | SystemMapping.MappingConstraints = field(
+    mapping_constraints: SystemMapping.MappingConstraints | None = field(
         default=None,
         metadata={
             "name": "MAPPING-CONSTRAINTS",
@@ -327,7 +327,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_mappings: None | SystemMapping.PncMappings = field(
+    pnc_mappings: SystemMapping.PncMappings | None = field(
         default=None,
         metadata={
             "name": "PNC-MAPPINGS",
@@ -336,7 +336,7 @@ class SystemMapping:
         },
     )
     port_element_to_com_resource_mappings: (
-        None | SystemMapping.PortElementToComResourceMappings
+        SystemMapping.PortElementToComResourceMappings | None
     ) = field(
         default=None,
         metadata={
@@ -345,7 +345,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_estimations: None | SystemMapping.ResourceEstimations = field(
+    resource_estimations: SystemMapping.ResourceEstimations | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-ESTIMATIONS",
@@ -354,7 +354,7 @@ class SystemMapping:
         },
     )
     resource_to_application_partition_mappings: (
-        None | SystemMapping.ResourceToApplicationPartitionMappings
+        SystemMapping.ResourceToApplicationPartitionMappings | None
     ) = field(
         default=None,
         metadata={
@@ -363,7 +363,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    signal_path_constraints: None | SystemMapping.SignalPathConstraints = (
+    signal_path_constraints: SystemMapping.SignalPathConstraints | None = (
         field(
             default=None,
             metadata={
@@ -374,7 +374,7 @@ class SystemMapping:
         )
     )
     software_cluster_to_resource_mappings: (
-        None | SystemMapping.SoftwareClusterToResourceMappings
+        SystemMapping.SoftwareClusterToResourceMappings | None
     ) = field(
         default=None,
         metadata={
@@ -383,7 +383,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_cluster_mappings: None | SystemMapping.SwClusterMappings = field(
+    sw_cluster_mappings: SystemMapping.SwClusterMappings | None = field(
         default=None,
         metadata={
             "name": "SW-CLUSTER-MAPPINGS",
@@ -391,7 +391,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_impl_mappings: None | SystemMapping.SwImplMappings = field(
+    sw_impl_mappings: SystemMapping.SwImplMappings | None = field(
         default=None,
         metadata={
             "name": "SW-IMPL-MAPPINGS",
@@ -399,7 +399,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_mappings: None | SystemMapping.SwMappings = field(
+    sw_mappings: SystemMapping.SwMappings | None = field(
         default=None,
         metadata={
             "name": "SW-MAPPINGS",
@@ -408,7 +408,7 @@ class SystemMapping:
         },
     )
     swc_to_application_partition_mappings: (
-        None | SystemMapping.SwcToApplicationPartitionMappings
+        SystemMapping.SwcToApplicationPartitionMappings | None
     ) = field(
         default=None,
         metadata={
@@ -417,7 +417,7 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -425,14 +425,14 @@ class SystemMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -440,7 +440,7 @@ class SystemMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

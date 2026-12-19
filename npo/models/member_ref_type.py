@@ -31,7 +31,7 @@ class MemberRefType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    segment_of: None | RecursiveMemberRef = field(
+    segment_of: RecursiveMemberRef | None = field(
         default=None,
         metadata={
             "name": "segmentOf",
@@ -39,7 +39,7 @@ class MemberRefType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    mid_ref: None | str = field(
+    mid_ref: str | None = field(
         default=None,
         metadata={
             "name": "midRef",
@@ -50,7 +50,7 @@ class MemberRefType:
             "doc": "Reference to the MID of the parent of this object.",
         },
     )
-    urn_ref: None | str = field(
+    urn_ref: str | None = field(
         default=None,
         metadata={
             "name": "urnRef",
@@ -62,7 +62,7 @@ class MemberRefType:
             ),
         },
     )
-    crid_ref: None | str = field(
+    crid_ref: str | None = field(
         default=None,
         metadata={
             "name": "cridRef",
@@ -74,14 +74,14 @@ class MemberRefType:
             ),
         },
     )
-    type_value: None | MediaTypeEnum = field(
+    type_value: MediaTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    index: None | int = field(
+    index: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -93,7 +93,7 @@ class MemberRefType:
             "type": "Attribute",
         },
     )
-    added: None | XmlDateTime = field(
+    added: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",

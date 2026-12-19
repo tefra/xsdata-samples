@@ -13,7 +13,7 @@ class SignatureValueType:
             "format": "base64",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -52,7 +52,7 @@ class KeyInfoType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -117,7 +117,7 @@ class ReferenceType:
             "format": "base64",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -131,7 +131,7 @@ class ReferenceType:
             "min_length": 2,
         }
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -175,7 +175,7 @@ class SignedInfoType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -231,7 +231,7 @@ class SignatureType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",

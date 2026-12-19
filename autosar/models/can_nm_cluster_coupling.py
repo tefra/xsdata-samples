@@ -39,7 +39,7 @@ class CanNmClusterCoupling:
     class Meta:
         name = "CAN-NM-CLUSTER-COUPLING"
 
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -47,7 +47,7 @@ class CanNmClusterCoupling:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    coupled_cluster_refs: None | CanNmClusterCoupling.CoupledClusterRefs = (
+    coupled_cluster_refs: CanNmClusterCoupling.CoupledClusterRefs | None = (
         field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class CanNmClusterCoupling:
             },
         )
     )
-    nm_busload_reduction_enabled: None | Boolean = field(
+    nm_busload_reduction_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-BUSLOAD-REDUCTION-ENABLED",
@@ -65,7 +65,7 @@ class CanNmClusterCoupling:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_immediate_restart_enabled: None | Boolean = field(
+    nm_immediate_restart_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-IMMEDIATE-RESTART-ENABLED",
@@ -73,14 +73,14 @@ class CanNmClusterCoupling:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

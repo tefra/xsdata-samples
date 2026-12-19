@@ -27,7 +27,7 @@ class GenericSituationRecord(SituationRecord):
             "max_length": 1024,
         }
     )
-    generic_situation_record_extension: None | ExtensionType = field(
+    generic_situation_record_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "genericSituationRecordExtension",

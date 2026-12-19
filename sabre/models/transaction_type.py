@@ -50,7 +50,7 @@ class TransactionType:
             each itinerary.
     """
 
-    request_type: None | TransactionType.RequestType = field(
+    request_type: TransactionType.RequestType | None = field(
         default=None,
         metadata={
             "name": "RequestType",
@@ -58,7 +58,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    service_tag: None | TransactionType.ServiceTag = field(
+    service_tag: TransactionType.ServiceTag | None = field(
         default=None,
         metadata={
             "name": "ServiceTag",
@@ -66,7 +66,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    purchase_type: None | TransactionType.PurchaseType = field(
+    purchase_type: TransactionType.PurchaseType | None = field(
         default=None,
         metadata={
             "name": "PurchaseType",
@@ -74,7 +74,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    sabre_ath: None | TransactionType.SabreAth = field(
+    sabre_ath: TransactionType.SabreAth | None = field(
         default=None,
         metadata={
             "name": "SabreAth",
@@ -82,7 +82,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    tran_id: None | TransactionType.TranId = field(
+    tran_id: TransactionType.TranId | None = field(
         default=None,
         metadata={
             "name": "TranID",
@@ -90,7 +90,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    client_session_id: None | TransactionType.ClientSessionId = field(
+    client_session_id: TransactionType.ClientSessionId | None = field(
         default=None,
         metadata={
             "name": "ClientSessionID",
@@ -98,7 +98,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    branch: None | TransactionType.Branch = field(
+    branch: TransactionType.Branch | None = field(
         default=None,
         metadata={
             "name": "Branch",
@@ -106,7 +106,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    compress_response: None | TransactionType.CompressResponse = field(
+    compress_response: TransactionType.CompressResponse | None = field(
         default=None,
         metadata={
             "name": "CompressResponse",
@@ -114,7 +114,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    fare_overrides: None | TransactionType.FareOverrides = field(
+    fare_overrides: TransactionType.FareOverrides | None = field(
         default=None,
         metadata={
             "name": "FareOverrides",
@@ -122,7 +122,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    diagnostics: None | TransactionType.Diagnostics = field(
+    diagnostics: TransactionType.Diagnostics | None = field(
         default=None,
         metadata={
             "name": "Diagnostics",
@@ -130,7 +130,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    subagent_data: None | TransactionType.SubagentData = field(
+    subagent_data: TransactionType.SubagentData | None = field(
         default=None,
         metadata={
             "name": "SubagentData",
@@ -138,7 +138,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    response_sorting: None | TransactionType.ResponseSorting = field(
+    response_sorting: TransactionType.ResponseSorting | None = field(
         default=None,
         metadata={
             "name": "ResponseSorting",
@@ -146,7 +146,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    seat_status_sim: None | SeatStatusSimType = field(
+    seat_status_sim: SeatStatusSimType | None = field(
         default=None,
         metadata={
             "name": "SeatStatusSim",
@@ -154,7 +154,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    available_level: None | TransactionType.AvailableLevel = field(
+    available_level: TransactionType.AvailableLevel | None = field(
         default=None,
         metadata={
             "name": "AvailableLevel",
@@ -162,7 +162,7 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    atsetest: None | TransactionType.Atsetest = field(
+    atsetest: TransactionType.Atsetest | None = field(
         default=None,
         metadata={
             "name": "ATSETest",
@@ -170,42 +170,42 @@ class TransactionType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    debug: None | bool = field(
+    debug: bool | None = field(
         default=None,
         metadata={
             "name": "Debug",
             "type": "Attribute",
         },
     )
-    debug_key: None | str = field(
+    debug_key: str | None = field(
         default=None,
         metadata={
             "name": "DebugKey",
             "type": "Attribute",
         },
     )
-    config_set: None | str = field(
+    config_set: str | None = field(
         default=None,
         metadata={
             "name": "ConfigSet",
             "type": "Attribute",
         },
     )
-    disable_cache: None | bool = field(
+    disable_cache: bool | None = field(
         default=None,
         metadata={
             "name": "DisableCache",
             "type": "Attribute",
         },
     )
-    chunk_number: None | str = field(
+    chunk_number: str | None = field(
         default=None,
         metadata={
             "name": "ChunkNumber",
             "type": "Attribute",
         },
     )
-    show_itin_source: None | bool = field(
+    show_itin_source: bool | None = field(
         default=None,
         metadata={
             "name": "ShowItinSource",
@@ -216,7 +216,7 @@ class TransactionType:
     @dataclass(kw_only=True)
     class RequestType:
         value: str = field()
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "name": "Name",
@@ -227,7 +227,7 @@ class TransactionType:
     @dataclass(kw_only=True)
     class ServiceTag:
         value: str = field()
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "name": "Name",
@@ -237,7 +237,7 @@ class TransactionType:
 
     @dataclass(kw_only=True)
     class PurchaseType:
-        name: None | str = field(
+        name: str | None = field(
             default=None,
             metadata={
                 "name": "Name",
@@ -247,21 +247,21 @@ class TransactionType:
 
     @dataclass(kw_only=True)
     class SabreAth:
-        value: None | str = field(
+        value: str | None = field(
             default=None,
             metadata={
                 "name": "Value",
                 "type": "Attribute",
             },
         )
-        binary_sec_token: None | str = field(
+        binary_sec_token: str | None = field(
             default=None,
             metadata={
                 "name": "BinarySecToken",
                 "type": "Attribute",
             },
         )
-        conversation_id: None | str = field(
+        conversation_id: str | None = field(
             default=None,
             metadata={
                 "name": "ConversationID",
@@ -271,7 +271,7 @@ class TransactionType:
 
     @dataclass(kw_only=True)
     class TranId:
-        value: None | str = field(
+        value: str | None = field(
             default=None,
             metadata={
                 "name": "Value",
@@ -281,7 +281,7 @@ class TransactionType:
 
     @dataclass(kw_only=True)
     class ClientSessionId:
-        value: None | str = field(
+        value: str | None = field(
             default=None,
             metadata={
                 "name": "Value",
@@ -356,7 +356,7 @@ class TransactionType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            tpa_extensions: None | str = field(
+            tpa_extensions: str | None = field(
                 default=None,
                 metadata={
                     "name": "TPA_Extensions",
@@ -370,14 +370,14 @@ class TransactionType:
                     "type": "Attribute",
                 }
             )
-            pseudo_city_code: None | str = field(
+            pseudo_city_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "PseudoCityCode",
                     "type": "Attribute",
                 },
             )
-            corporate_id: None | str = field(
+            corporate_id: str | None = field(
                 default=None,
                 metadata={
                     "name": "CorporateID",
@@ -432,7 +432,7 @@ class TransactionType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            tpa_extensions: None | str = field(
+            tpa_extensions: str | None = field(
                 default=None,
                 metadata={
                     "name": "TPA_Extensions",
@@ -440,7 +440,7 @@ class TransactionType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            target: None | str = field(
+            target: str | None = field(
                 default=None,
                 metadata={
                     "name": "Target",
@@ -463,7 +463,7 @@ class TransactionType:
                         "type": "Attribute",
                     }
                 )
-                value: None | str = field(
+                value: str | None = field(
                     default=None,
                     metadata={
                         "name": "Value",
@@ -473,7 +473,7 @@ class TransactionType:
 
     @dataclass(kw_only=True)
     class SubagentData:
-        code: None | str = field(
+        code: str | None = field(
             default=None,
             metadata={
                 "name": "Code",
@@ -483,7 +483,7 @@ class TransactionType:
 
     @dataclass(kw_only=True)
     class ResponseSorting:
-        enable_chronological_sorting: None | bool = field(
+        enable_chronological_sorting: bool | None = field(
             default=None,
             metadata={
                 "name": "EnableChronologicalSorting",
@@ -508,7 +508,7 @@ class TransactionType:
                 ISell sends it in all ShoppingRequests when specified.
         """
 
-        feature: None | str = field(
+        feature: str | None = field(
             default=None,
             metadata={
                 "name": "Feature",

@@ -132,7 +132,7 @@ class FlexrayCommunicationConnector:
         }
     )
     short_name_fragments: (
-        None | FlexrayCommunicationConnector.ShortNameFragments
+        FlexrayCommunicationConnector.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -141,7 +141,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -149,7 +149,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -157,7 +157,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -165,7 +165,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -173,7 +173,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -181,7 +181,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | FlexrayCommunicationConnector.Annotations = field(
+    annotations: FlexrayCommunicationConnector.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -190,7 +190,7 @@ class FlexrayCommunicationConnector:
         },
     )
     comm_controller_ref: (
-        None | FlexrayCommunicationConnector.CommControllerRef
+        FlexrayCommunicationConnector.CommControllerRef | None
     ) = field(
         default=None,
         metadata={
@@ -199,7 +199,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    create_ecu_wakeup_source: None | Boolean = field(
+    create_ecu_wakeup_source: Boolean | None = field(
         default=None,
         metadata={
             "name": "CREATE-ECU-WAKEUP-SOURCE",
@@ -207,7 +207,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dynamic_pnc_to_channel_mapping_enabled: None | Boolean = field(
+    dynamic_pnc_to_channel_mapping_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "DYNAMIC-PNC-TO-CHANNEL-MAPPING-ENABLED",
@@ -216,7 +216,7 @@ class FlexrayCommunicationConnector:
         },
     )
     ecu_comm_port_instances: (
-        None | FlexrayCommunicationConnector.EcuCommPortInstances
+        FlexrayCommunicationConnector.EcuCommPortInstances | None
     ) = field(
         default=None,
         metadata={
@@ -225,7 +225,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_gateway_type: None | PncGatewayTypeEnum = field(
+    pnc_gateway_type: PncGatewayTypeEnum | None = field(
         default=None,
         metadata={
             "name": "PNC-GATEWAY-TYPE",
@@ -233,7 +233,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -241,7 +241,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_ready_sleep_time: None | Float = field(
+    nm_ready_sleep_time: Float | None = field(
         default=None,
         metadata={
             "name": "NM-READY-SLEEP-TIME",
@@ -249,7 +249,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_filter_data_mask: None | PositiveUnlimitedInteger = field(
+    pnc_filter_data_mask: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "PNC-FILTER-DATA-MASK",
@@ -257,7 +257,7 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    wake_up_channel: None | Boolean = field(
+    wake_up_channel: Boolean | None = field(
         default=None,
         metadata={
             "name": "WAKE-UP-CHANNEL",
@@ -265,14 +265,14 @@ class FlexrayCommunicationConnector:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -280,7 +280,7 @@ class FlexrayCommunicationConnector:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

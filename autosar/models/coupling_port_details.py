@@ -55,7 +55,7 @@ class CouplingPortDetails:
         name = "COUPLING-PORT-DETAILS"
 
     coupling_port_structural_elements: (
-        None | CouplingPortDetails.CouplingPortStructuralElements
+        CouplingPortDetails.CouplingPortStructuralElements | None
     ) = field(
         default=None,
         metadata={
@@ -65,7 +65,7 @@ class CouplingPortDetails:
         },
     )
     ethernet_priority_regenerations: (
-        None | CouplingPortDetails.EthernetPriorityRegenerations
+        CouplingPortDetails.EthernetPriorityRegenerations | None
     ) = field(
         default=None,
         metadata={
@@ -75,7 +75,7 @@ class CouplingPortDetails:
         },
     )
     ethernet_traffic_class_assignments: (
-        None | CouplingPortDetails.EthernetTrafficClassAssignments
+        CouplingPortDetails.EthernetTrafficClassAssignments | None
     ) = field(
         default=None,
         metadata={
@@ -84,7 +84,7 @@ class CouplingPortDetails:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_time_props: None | GlobalTimeCouplingPortProps = field(
+    global_time_props: GlobalTimeCouplingPortProps | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-TIME-PROPS",
@@ -93,7 +93,7 @@ class CouplingPortDetails:
         },
     )
     last_egress_scheduler_ref: (
-        None | CouplingPortDetails.LastEgressSchedulerRef
+        CouplingPortDetails.LastEgressSchedulerRef | None
     ) = field(
         default=None,
         metadata={
@@ -102,7 +102,7 @@ class CouplingPortDetails:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    rate_policys: None | CouplingPortDetails.RatePolicys = field(
+    rate_policys: CouplingPortDetails.RatePolicys | None = field(
         default=None,
         metadata={
             "name": "RATE-POLICYS",
@@ -110,14 +110,14 @@ class CouplingPortDetails:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

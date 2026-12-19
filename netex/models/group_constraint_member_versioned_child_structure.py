@@ -15,7 +15,7 @@ class GroupConstraintMemberVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "GroupConstraintMember_VersionedChildStructure"
 
-    purpose_of_grouping_ref: None | PurposeOfGroupingRefStructure = field(
+    purpose_of_grouping_ref: PurposeOfGroupingRefStructure | None = field(
         default=None,
         metadata={
             "name": "PurposeOfGroupingRef",
@@ -30,7 +30,7 @@ class GroupConstraintMemberVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    member_type_of_value_ref: None | TypeOfValueRefStructure = field(
+    member_type_of_value_ref: TypeOfValueRefStructure | None = field(
         default=None,
         metadata={
             "name": "MemberTypeOfValueRef",

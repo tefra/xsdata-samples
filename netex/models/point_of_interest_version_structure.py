@@ -25,7 +25,7 @@ class PointOfInterestVersionStructure(SiteVersionStructure):
     class Meta:
         name = "PointOfInterest_VersionStructure"
 
-    classifications: None | PointOfInterestClassificationsViewsRelStructure = (
+    classifications: PointOfInterestClassificationsViewsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -34,14 +34,14 @@ class PointOfInterestVersionStructure(SiteVersionStructure):
             },
         )
     )
-    spaces: None | PointOfInterestSpacesRelStructure = field(
+    spaces: PointOfInterestSpacesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    near_topographic_places: None | TopographicPlaceRefsRelStructure = field(
+    near_topographic_places: TopographicPlaceRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "nearTopographicPlaces",
@@ -49,7 +49,7 @@ class PointOfInterestVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_links: None | SitePathLinksRelStructure = field(
+    path_links: SitePathLinksRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathLinks",
@@ -57,7 +57,7 @@ class PointOfInterestVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    path_junctions: None | PathJunctionsRelStructure = field(
+    path_junctions: PathJunctionsRelStructure | None = field(
         default=None,
         metadata={
             "name": "pathJunctions",
@@ -65,14 +65,14 @@ class PointOfInterestVersionStructure(SiteVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    accesses: None | AccessesRelStructure = field(
+    accesses: AccessesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    navigation_paths: None | NavigationPathsRelStructure = field(
+    navigation_paths: NavigationPathsRelStructure | None = field(
         default=None,
         metadata={
             "name": "navigationPaths",

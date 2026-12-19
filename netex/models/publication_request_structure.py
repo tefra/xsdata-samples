@@ -27,7 +27,7 @@ class PublicationRequestStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    participant_ref: None | ParticipantRef = field(
+    participant_ref: ParticipantRef | None = field(
         default=None,
         metadata={
             "name": "ParticipantRef",
@@ -35,7 +35,7 @@ class PublicationRequestStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -43,14 +43,14 @@ class PublicationRequestStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    topics: None | PublicationRequestStructure.Topics = field(
+    topics: PublicationRequestStructure.Topics | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    request_policy: None | NetworkFrameRequestPolicyStructure = field(
+    request_policy: NetworkFrameRequestPolicyStructure | None = field(
         default=None,
         metadata={
             "name": "RequestPolicy",
@@ -58,7 +58,7 @@ class PublicationRequestStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    subscription_policy: None | NetworkFrameSubscriptionPolicyStructure = (
+    subscription_policy: NetworkFrameSubscriptionPolicyStructure | None = (
         field(
             default=None,
             metadata={

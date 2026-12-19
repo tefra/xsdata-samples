@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractReferencingItemStructure(AbstractItemStructure):
-    item_ref: None | ItemRefStructure = field(
+    item_ref: ItemRefStructure | None = field(
         default=None,
         metadata={
             "name": "ItemRef",

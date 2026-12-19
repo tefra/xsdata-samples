@@ -33,7 +33,7 @@ class BusMirrorChannel:
     class Meta:
         name = "BUS-MIRROR-CHANNEL"
 
-    bus_mirror_network_id: None | PositiveInteger = field(
+    bus_mirror_network_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "BUS-MIRROR-NETWORK-ID",
@@ -41,7 +41,7 @@ class BusMirrorChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    channels: None | BusMirrorChannel.Channels = field(
+    channels: BusMirrorChannel.Channels | None = field(
         default=None,
         metadata={
             "name": "CHANNELS",
@@ -49,14 +49,14 @@ class BusMirrorChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

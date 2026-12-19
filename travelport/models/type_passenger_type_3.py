@@ -50,7 +50,7 @@ class TypePassengerType3:
     class Meta:
         name = "typePassengerType"
 
-    name: None | Name3 = field(
+    name: Name3 | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -76,7 +76,7 @@ class TypePassengerType3:
             "max_occurs": 9,
         },
     )
-    personal_geography: None | PersonalGeography3 = field(
+    personal_geography: PersonalGeography3 | None = field(
         default=None,
         metadata={
             "name": "PersonalGeography",
@@ -92,21 +92,21 @@ class TypePassengerType3:
             "max_length": 5,
         }
     )
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",
             "type": "Attribute",
         },
     )
-    dob: None | XmlDate = field(
+    dob: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DOB",
             "type": "Attribute",
         },
     )
-    gender: None | str = field(
+    gender: str | None = field(
         default=None,
         metadata={
             "name": "Gender",
@@ -115,14 +115,14 @@ class TypePassengerType3:
             "max_length": 2,
         },
     )
-    price_ptconly: None | bool = field(
+    price_ptconly: bool | None = field(
         default=None,
         metadata={
             "name": "PricePTCOnly",
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
@@ -136,7 +136,7 @@ class TypePassengerType3:
             "type": "Attribute",
         },
     )
-    residency_type: None | TypeResidency3 = field(
+    residency_type: TypeResidency3 | None = field(
         default=None,
         metadata={
             "name": "ResidencyType",

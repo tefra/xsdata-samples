@@ -34,7 +34,7 @@ class POperationInAtomicSwcInstanceRef:
         name = "P-OPERATION-IN-ATOMIC-SWC-INSTANCE-REF"
 
     context_p_port_ref: (
-        None | POperationInAtomicSwcInstanceRef.ContextPPortRef
+        POperationInAtomicSwcInstanceRef.ContextPPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class POperationInAtomicSwcInstanceRef:
         },
     )
     target_provided_operation_ref: (
-        None | POperationInAtomicSwcInstanceRef.TargetProvidedOperationRef
+        POperationInAtomicSwcInstanceRef.TargetProvidedOperationRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,14 +53,14 @@ class POperationInAtomicSwcInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

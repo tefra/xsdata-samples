@@ -30,7 +30,7 @@ class CompuScaleRationalFormula:
     class Meta:
         name = "COMPU-SCALE-RATIONAL-FORMULA"
 
-    compu_rational_coeffs: None | CompuRationalCoeffs = field(
+    compu_rational_coeffs: CompuRationalCoeffs | None = field(
         default=None,
         metadata={
             "name": "COMPU-RATIONAL-COEFFS",
@@ -38,14 +38,14 @@ class CompuScaleRationalFormula:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

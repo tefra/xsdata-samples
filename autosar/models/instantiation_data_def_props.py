@@ -55,7 +55,7 @@ class InstantiationDataDefProps:
     class Meta:
         name = "INSTANTIATION-DATA-DEF-PROPS"
 
-    parameter_instance: None | AutosarParameterRef = field(
+    parameter_instance: AutosarParameterRef | None = field(
         default=None,
         metadata={
             "name": "PARAMETER-INSTANCE",
@@ -63,7 +63,7 @@ class InstantiationDataDefProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_def_props: None | SwDataDefProps = field(
+    sw_data_def_props: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEF-PROPS",
@@ -71,7 +71,7 @@ class InstantiationDataDefProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variable_instance: None | AutosarVariableRef = field(
+    variable_instance: AutosarVariableRef | None = field(
         default=None,
         metadata={
             "name": "VARIABLE-INSTANCE",
@@ -79,7 +79,7 @@ class InstantiationDataDefProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -87,14 +87,14 @@ class InstantiationDataDefProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

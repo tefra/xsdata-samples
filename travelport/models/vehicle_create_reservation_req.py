@@ -91,7 +91,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_occurs": 999,
         },
     )
-    vehicle_date_location: None | VehicleDateLocation = field(
+    vehicle_date_location: VehicleDateLocation | None = field(
         default=None,
         metadata={
             "name": "VehicleDateLocation",
@@ -99,7 +99,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    vehicle: None | Vehicle = field(
+    vehicle: Vehicle | None = field(
         default=None,
         metadata={
             "name": "Vehicle",
@@ -116,7 +116,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_occurs": 6,
         },
     )
-    vehicle_special_request: None | VehicleSpecialRequest = field(
+    vehicle_special_request: VehicleSpecialRequest | None = field(
         default=None,
         metadata={
             "name": "VehicleSpecialRequest",
@@ -124,7 +124,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    payment_information: None | PaymentInformation = field(
+    payment_information: PaymentInformation | None = field(
         default=None,
         metadata={
             "name": "PaymentInformation",
@@ -132,7 +132,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",
@@ -140,7 +140,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    delivery_address: None | DeliveryAddress = field(
+    delivery_address: DeliveryAddress | None = field(
         default=None,
         metadata={
             "name": "DeliveryAddress",
@@ -148,7 +148,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    collection_address: None | CollectionAddress = field(
+    collection_address: CollectionAddress | None = field(
         default=None,
         metadata={
             "name": "CollectionAddress",
@@ -156,7 +156,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    flight_arrival_information: None | FlightArrivalInformation = field(
+    flight_arrival_information: FlightArrivalInformation | None = field(
         default=None,
         metadata={
             "name": "FlightArrivalInformation",
@@ -164,7 +164,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/vehicle_v52_0",
         },
     )
-    guarantee: None | Guarantee1 = field(
+    guarantee: Guarantee1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -181,7 +181,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "max_occurs": 999,
         },
     )
-    booking_source: None | BookingSource1 = field(
+    booking_source: BookingSource1 | None = field(
         default=None,
         metadata={
             "name": "BookingSource",
@@ -189,7 +189,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    reservation_name: None | ReservationName1 = field(
+    reservation_name: ReservationName1 | None = field(
         default=None,
         metadata={
             "name": "ReservationName",
@@ -197,7 +197,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    third_party_information: None | ThirdPartyInformation1 = field(
+    third_party_information: ThirdPartyInformation1 | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyInformation",
@@ -205,7 +205,7 @@ class VehicleCreateReservationReq(BaseCreateWithFormOfPaymentReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    action_status: None | ActionStatus1 = field(
+    action_status: ActionStatus1 | None = field(
         default=None,
         metadata={
             "name": "ActionStatus",

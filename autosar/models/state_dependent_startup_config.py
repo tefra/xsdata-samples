@@ -48,7 +48,7 @@ class StateDependentStartupConfig:
         name = "STATE-DEPENDENT-STARTUP-CONFIG"
 
     execution_dependencys: (
-        None | StateDependentStartupConfig.ExecutionDependencys
+        StateDependentStartupConfig.ExecutionDependencys | None
     ) = field(
         default=None,
         metadata={
@@ -58,7 +58,7 @@ class StateDependentStartupConfig:
         },
     )
     function_group_state_irefs: (
-        None | StateDependentStartupConfig.FunctionGroupStateIrefs
+        StateDependentStartupConfig.FunctionGroupStateIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -67,7 +67,7 @@ class StateDependentStartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_consumption: None | ResourceConsumption = field(
+    resource_consumption: ResourceConsumption | None = field(
         default=None,
         metadata={
             "name": "RESOURCE-CONSUMPTION",
@@ -75,7 +75,7 @@ class StateDependentStartupConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resource_group_ref: None | StateDependentStartupConfig.ResourceGroupRef = (
+    resource_group_ref: StateDependentStartupConfig.ResourceGroupRef | None = (
         field(
             default=None,
             metadata={
@@ -85,7 +85,7 @@ class StateDependentStartupConfig:
             },
         )
     )
-    startup_config_ref: None | StateDependentStartupConfig.StartupConfigRef = (
+    startup_config_ref: StateDependentStartupConfig.StartupConfigRef | None = (
         field(
             default=None,
             metadata={
@@ -95,14 +95,14 @@ class StateDependentStartupConfig:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

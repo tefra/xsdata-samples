@@ -33,7 +33,7 @@ class VehicleDriverNotification:
     class Meta:
         name = "VEHICLE-DRIVER-NOTIFICATION"
 
-    approval_required: None | Boolean = field(
+    approval_required: Boolean | None = field(
         default=None,
         metadata={
             "name": "APPROVAL-REQUIRED",
@@ -41,7 +41,7 @@ class VehicleDriverNotification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    notification_state: None | VehicleDriverNotificationEnum = field(
+    notification_state: VehicleDriverNotificationEnum | None = field(
         default=None,
         metadata={
             "name": "NOTIFICATION-STATE",
@@ -49,14 +49,14 @@ class VehicleDriverNotification:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

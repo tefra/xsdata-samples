@@ -54,7 +54,7 @@ class RailPricingModifiers:
             "type": "Attribute",
         },
     )
-    currency_type: None | str = field(
+    currency_type: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyType",
@@ -62,7 +62,7 @@ class RailPricingModifiers:
             "length": 3,
         },
     )
-    rail_search_type: None | str = field(
+    rail_search_type: str | None = field(
         default=None,
         metadata={
             "name": "RailSearchType",

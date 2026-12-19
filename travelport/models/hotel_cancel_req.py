@@ -21,7 +21,7 @@ class HotelCancelReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    hotel_property: None | HotelProperty = field(
+    hotel_property: HotelProperty | None = field(
         default=None,
         metadata={
             "name": "HotelProperty",
@@ -29,7 +29,7 @@ class HotelCancelReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    hotel_stay: None | HotelStay = field(
+    hotel_stay: HotelStay | None = field(
         default=None,
         metadata={
             "name": "HotelStay",
@@ -37,7 +37,7 @@ class HotelCancelReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    file_finishing_info: None | FileFinishingInfo1 = field(
+    file_finishing_info: FileFinishingInfo1 | None = field(
         default=None,
         metadata={
             "name": "FileFinishingInfo",
@@ -45,14 +45,14 @@ class HotelCancelReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
             "type": "Attribute",
         },
     )
-    supplier_locator_code: None | str = field(
+    supplier_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierLocatorCode",

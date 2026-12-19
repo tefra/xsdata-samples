@@ -19,7 +19,7 @@ class StructuralEventType:
         the one changed object.
     """
 
-    structures: None | Structures = field(
+    structures: Structures | None = field(
         default=None,
         metadata={
             "name": "Structures",

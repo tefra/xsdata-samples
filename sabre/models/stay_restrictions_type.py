@@ -26,7 +26,7 @@ class StayRestrictionsType:
             exist.
     """
 
-    minimum_stay: None | StayRestrictionsType.MinimumStay = field(
+    minimum_stay: StayRestrictionsType.MinimumStay | None = field(
         default=None,
         metadata={
             "name": "MinimumStay",
@@ -34,7 +34,7 @@ class StayRestrictionsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    maximum_stay: None | StayRestrictionsType.MaximumStay = field(
+    maximum_stay: StayRestrictionsType.MaximumStay | None = field(
         default=None,
         metadata={
             "name": "MaximumStay",
@@ -42,7 +42,7 @@ class StayRestrictionsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    stay_restrictions_ind: None | bool = field(
+    stay_restrictions_ind: bool | None = field(
         default=None,
         metadata={
             "name": "StayRestrictionsInd",
@@ -65,14 +65,14 @@ class StayRestrictionsType:
                 requirement.
         """
 
-        return_time_of_day: None | str | XmlTime = field(
+        return_time_of_day: str | XmlTime | None = field(
             default=None,
             metadata={
                 "name": "ReturnTimeOfDay",
                 "type": "Attribute",
             },
         )
-        min_stay: None | int = field(
+        min_stay: int | None = field(
             default=None,
             metadata={
                 "name": "MinStay",
@@ -81,14 +81,14 @@ class StayRestrictionsType:
                 "max_inclusive": 99,
             },
         )
-        stay_unit: None | StayUnitType = field(
+        stay_unit: StayUnitType | None = field(
             default=None,
             metadata={
                 "name": "StayUnit",
                 "type": "Attribute",
             },
         )
-        min_stay_date: None | str | XmlTime = field(
+        min_stay_date: str | XmlTime | None = field(
             default=None,
             metadata={
                 "name": "MinStayDate",
@@ -113,21 +113,21 @@ class StayRestrictionsType:
                 requirement.
         """
 
-        return_type: None | MaximumStayReturnType = field(
+        return_type: MaximumStayReturnType | None = field(
             default=None,
             metadata={
                 "name": "ReturnType",
                 "type": "Attribute",
             },
         )
-        return_time_of_day: None | str | XmlTime = field(
+        return_time_of_day: str | XmlTime | None = field(
             default=None,
             metadata={
                 "name": "ReturnTimeOfDay",
                 "type": "Attribute",
             },
         )
-        max_stay: None | int = field(
+        max_stay: int | None = field(
             default=None,
             metadata={
                 "name": "MaxStay",
@@ -136,14 +136,14 @@ class StayRestrictionsType:
                 "max_inclusive": 99,
             },
         )
-        stay_unit: None | StayUnitType = field(
+        stay_unit: StayUnitType | None = field(
             default=None,
             metadata={
                 "name": "StayUnit",
                 "type": "Attribute",
             },
         )
-        max_stay_date: None | str | XmlTime = field(
+        max_stay_date: str | XmlTime | None = field(
             default=None,
             metadata={
                 "name": "MaxStayDate",

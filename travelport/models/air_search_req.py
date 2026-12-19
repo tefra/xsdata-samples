@@ -20,7 +20,7 @@ class AirSearchReq(BaseSearchReq1):
     Base Request for Air Search.
     """
 
-    point_of_commencement: None | PointOfCommencement1 = field(
+    point_of_commencement: PointOfCommencement1 | None = field(
         default=None,
         metadata={
             "name": "PointOfCommencement",
@@ -46,7 +46,7 @@ class AirSearchReq(BaseSearchReq1):
             "max_occurs": 999,
         },
     )
-    air_search_modifiers: None | AirSearchModifiers = field(
+    air_search_modifiers: AirSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "AirSearchModifiers",
@@ -54,7 +54,7 @@ class AirSearchReq(BaseSearchReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    journey_data: None | JourneyData = field(
+    journey_data: JourneyData | None = field(
         default=None,
         metadata={
             "name": "JourneyData",

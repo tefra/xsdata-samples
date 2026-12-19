@@ -20,14 +20,14 @@ class TSendTask(TTask):
             "type": "Attribute",
         },
     )
-    message_ref: None | QName = field(
+    message_ref: QName | None = field(
         default=None,
         metadata={
             "name": "messageRef",
             "type": "Attribute",
         },
     )
-    operation_ref: None | QName = field(
+    operation_ref: QName | None = field(
         default=None,
         metadata={
             "name": "operationRef",

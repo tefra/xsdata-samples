@@ -38,14 +38,14 @@ class TimingConstraint:
             "max_inclusive": 100.0,
         }
     )
-    clock_edge: None | EdgeValueType = field(
+    clock_edge: EdgeValueType | None = field(
         default=None,
         metadata={
             "name": "clockEdge",
             "type": "Attribute",
         },
     )
-    delay_type: None | DelayValueType = field(
+    delay_type: DelayValueType | None = field(
         default=None,
         metadata={
             "name": "delayType",
@@ -60,7 +60,7 @@ class TimingConstraint:
             "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

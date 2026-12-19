@@ -20,7 +20,7 @@ class CompanyNameType:
     """
 
     value: str = field()
-    company_short_name: None | str = field(
+    company_short_name: str | None = field(
         default=None,
         metadata={
             "name": "CompanyShortName",
@@ -29,14 +29,14 @@ class CompanyNameType:
             "max_length": 64,
         },
     )
-    travel_sector: None | str = field(
+    travel_sector: str | None = field(
         default=None,
         metadata={
             "name": "TravelSector",
             "type": "Attribute",
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",
@@ -45,7 +45,7 @@ class CompanyNameType:
             "max_length": 8,
         },
     )
-    code_context: None | str = field(
+    code_context: str | None = field(
         default=None,
         metadata={
             "name": "CodeContext",

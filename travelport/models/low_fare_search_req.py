@@ -23,7 +23,7 @@ class LowFareSearchReq(BaseLowFareSearchReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    policy_reference: None | str = field(
+    policy_reference: str | None = field(
         default=None,
         metadata={
             "name": "PolicyReference",

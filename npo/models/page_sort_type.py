@@ -14,7 +14,7 @@ class PageSortType:
         name = "pageSortType"
 
     value: PageSortTypeEnum = field()
-    order: None | OrderTypeEnum = field(
+    order: OrderTypeEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",

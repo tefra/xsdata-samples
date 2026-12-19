@@ -326,8 +326,8 @@ obj = PublicationDelivery(
                             centroid=SimplePointVersionStructure(
                                 id='xyz',
                                 location=LocationStructure2(
-                                    longitude=Decimal('-180'),
-                                    latitude=Decimal('-90'),
+                                    longitude=Decimal(-180),
+                                    latitude=Decimal(-90),
                                     id='xyz12',
                                     srs_name='WGS84'
                                 )
@@ -1172,10 +1172,10 @@ obj = PublicationDelivery(
                                         label=MultilingualString(
                                             value='S1'
                                         ),
-                                        maximum_length=Decimal('8'),
-                                        maximum_width=Decimal('3'),
-                                        maximum_height=Decimal('2'),
-                                        maximum_weight=Decimal('15'),
+                                        maximum_length=Decimal(8),
+                                        maximum_width=Decimal(3),
+                                        maximum_height=Decimal(2),
+                                        maximum_weight=Decimal(15),
                                         total_capacity=100,
                                         parking_properties_or_parking_properties=ParkingProperties(
                                             id='mypark:PP01@A01',
@@ -1261,10 +1261,10 @@ obj = PublicationDelivery(
                                         label=MultilingualString(
                                             value='Parking 1'
                                         ),
-                                        maximum_length=Decimal('8'),
-                                        maximum_width=Decimal('3'),
-                                        maximum_height=Decimal('2'),
-                                        maximum_weight=Decimal('10'),
+                                        maximum_length=Decimal(8),
+                                        maximum_width=Decimal(3),
+                                        maximum_height=Decimal(2),
+                                        maximum_weight=Decimal(10),
                                         total_capacity=50,
                                         parking_properties_or_parking_properties=ParkingProperties(
                                             id='mypark:PP01@A02',
@@ -1334,10 +1334,10 @@ obj = PublicationDelivery(
                                         label=MultilingualString(
                                             value='Parking 2'
                                         ),
-                                        maximum_length=Decimal('8'),
-                                        maximum_width=Decimal('3'),
-                                        maximum_height=Decimal('2'),
-                                        maximum_weight=Decimal('10'),
+                                        maximum_length=Decimal(8),
+                                        maximum_width=Decimal(3),
+                                        maximum_height=Decimal(2),
+                                        maximum_weight=Decimal(10),
                                         total_capacity=100,
                                         parking_properties_or_parking_properties=ParkingProperties(
                                             id='mypark:PP01@A03',
@@ -1688,10 +1688,10 @@ obj = PublicationDelivery(
                                             ref='mypark:PS22'
                                         ),
                                         parking_payment_code='ABCD',
-                                        maximum_length=Decimal('8'),
-                                        maximum_width=Decimal('3'),
-                                        maximum_height=Decimal('2'),
-                                        maximum_weight=Decimal('15'),
+                                        maximum_length=Decimal(8),
+                                        maximum_width=Decimal(3),
+                                        maximum_height=Decimal(2),
+                                        maximum_weight=Decimal(15),
                                         total_capacity=100,
                                         parking_properties_or_parking_properties=ParkingProperties(
                                             id='mypark:PS22@01',
@@ -1799,8 +1799,8 @@ obj = PublicationDelivery(
                                         short_name=MultilingualString(
                                             value='S1'
                                         ),
-                                        maximum_length=Decimal('8'),
-                                        maximum_width=Decimal('3'),
+                                        maximum_length=Decimal(8),
+                                        maximum_width=Decimal(3),
                                         total_capacity=30,
                                         parking_properties_or_parking_properties=ParkingProperties(
                                             id='mypark:PB44@01',
@@ -1972,8 +1972,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     parking_vehicle_type=ParkingVehicleEnumeration.PASSENGER_CAR,
-                                                    length=Decimal('8'),
-                                                    width=Decimal('4'),
+                                                    length=Decimal(8),
+                                                    width=Decimal(4),
                                                     recharging_available=False
                                                 ),
                                                 ParkingBay(
@@ -2110,8 +2110,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     parking_vehicle_type=ParkingVehicleEnumeration.PASSENGER_CAR,
-                                                    length=Decimal('8'),
-                                                    width=Decimal('4'),
+                                                    length=Decimal(8),
+                                                    width=Decimal(4),
                                                     recharging_available=False
                                                 ),
                                                 ParkingBay(
@@ -2248,8 +2248,8 @@ obj = PublicationDelivery(
                                                         version_ref='EXTERNAL'
                                                     ),
                                                     parking_vehicle_type=ParkingVehicleEnumeration.PASSENGER_CAR,
-                                                    length=Decimal('8'),
-                                                    width=Decimal('4'),
+                                                    length=Decimal(8),
+                                                    width=Decimal(4),
                                                     recharging_available=True
                                                 ),
                                             ]
@@ -2316,8 +2316,8 @@ obj = PublicationDelivery(
                             centroid=SimplePointVersionStructure(
                                 id='xyz',
                                 location=LocationStructure2(
-                                    longitude=Decimal('-180'),
-                                    latitude=Decimal('-90'),
+                                    longitude=Decimal(-180),
+                                    latitude=Decimal(-90),
                                     id='xyz12',
                                     srs_name='WGS84'
                                 )
@@ -2621,7 +2621,7 @@ obj = PublicationDelivery(
                                     version='any',
                                     ref='mypark:vat@parking'
                                 ),
-                                discount_as_percentage=Decimal('115')
+                                discount_as_percentage=Decimal(115)
                             ),
                         ]
                     )

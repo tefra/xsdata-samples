@@ -38,7 +38,7 @@ class CommunicationControllerMapping:
         name = "COMMUNICATION-CONTROLLER-MAPPING"
 
     communication_controller_ref: (
-        None | CommunicationControllerMapping.CommunicationControllerRef
+        CommunicationControllerMapping.CommunicationControllerRef | None
     ) = field(
         default=None,
         metadata={
@@ -48,7 +48,7 @@ class CommunicationControllerMapping:
         },
     )
     hw_communication_controller_ref: (
-        None | CommunicationControllerMapping.HwCommunicationControllerRef
+        CommunicationControllerMapping.HwCommunicationControllerRef | None
     ) = field(
         default=None,
         metadata={
@@ -57,14 +57,14 @@ class CommunicationControllerMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

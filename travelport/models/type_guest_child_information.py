@@ -19,7 +19,7 @@ class TypeGuestChildInformation:
     class Meta:
         name = "typeGuestChildInformation"
 
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",

@@ -33,7 +33,7 @@ class PayloadPublication:
         publication.
     """
 
-    feed_description: None | MultilingualString = field(
+    feed_description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "feedDescription",
@@ -41,7 +41,7 @@ class PayloadPublication:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    feed_type: None | str = field(
+    feed_type: str | None = field(
         default=None,
         metadata={
             "name": "feedType",
@@ -64,7 +64,7 @@ class PayloadPublication:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    payload_publication_extension: None | ExtensionType = field(
+    payload_publication_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "payloadPublicationExtension",

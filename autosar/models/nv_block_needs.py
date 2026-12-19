@@ -154,7 +154,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | NvBlockNeeds.ShortNameFragments = field(
+    short_name_fragments: NvBlockNeeds.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -162,7 +162,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -170,7 +170,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -178,7 +178,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -186,7 +186,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -194,7 +194,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -202,7 +202,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | NvBlockNeeds.Annotations = field(
+    annotations: NvBlockNeeds.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -210,7 +210,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    calc_ram_block_crc: None | Boolean = field(
+    calc_ram_block_crc: Boolean | None = field(
         default=None,
         metadata={
             "name": "CALC-RAM-BLOCK-CRC",
@@ -218,7 +218,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    check_static_block_id: None | Boolean = field(
+    check_static_block_id: Boolean | None = field(
         default=None,
         metadata={
             "name": "CHECK-STATIC-BLOCK-ID",
@@ -226,7 +226,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cyclic_writing_period: None | TimeValue = field(
+    cyclic_writing_period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "CYCLIC-WRITING-PERIOD",
@@ -234,7 +234,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    n_data_sets: None | PositiveInteger = field(
+    n_data_sets: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "N-DATA-SETS",
@@ -242,7 +242,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    n_rom_blocks: None | PositiveInteger = field(
+    n_rom_blocks: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "N-ROM-BLOCKS",
@@ -250,7 +250,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ram_block_status_control: None | RamBlockStatusControlEnum = field(
+    ram_block_status_control: RamBlockStatusControlEnum | None = field(
         default=None,
         metadata={
             "name": "RAM-BLOCK-STATUS-CONTROL",
@@ -258,7 +258,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    readonly: None | Boolean = field(
+    readonly: Boolean | None = field(
         default=None,
         metadata={
             "name": "READONLY",
@@ -266,7 +266,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reliability: None | NvBlockNeedsReliabilityEnum = field(
+    reliability: NvBlockNeedsReliabilityEnum | None = field(
         default=None,
         metadata={
             "name": "RELIABILITY",
@@ -274,7 +274,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    resistant_to_changed_sw: None | Boolean = field(
+    resistant_to_changed_sw: Boolean | None = field(
         default=None,
         metadata={
             "name": "RESISTANT-TO-CHANGED-SW",
@@ -282,7 +282,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    restore_at_start: None | Boolean = field(
+    restore_at_start: Boolean | None = field(
         default=None,
         metadata={
             "name": "RESTORE-AT-START",
@@ -290,7 +290,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    select_block_for_first_init_all: None | Boolean = field(
+    select_block_for_first_init_all: Boolean | None = field(
         default=None,
         metadata={
             "name": "SELECT-BLOCK-FOR-FIRST-INIT-ALL",
@@ -298,7 +298,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    store_at_shutdown: None | Boolean = field(
+    store_at_shutdown: Boolean | None = field(
         default=None,
         metadata={
             "name": "STORE-AT-SHUTDOWN",
@@ -306,7 +306,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    store_cyclic: None | Boolean = field(
+    store_cyclic: Boolean | None = field(
         default=None,
         metadata={
             "name": "STORE-CYCLIC",
@@ -314,7 +314,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    store_emergency: None | Boolean = field(
+    store_emergency: Boolean | None = field(
         default=None,
         metadata={
             "name": "STORE-EMERGENCY",
@@ -322,7 +322,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    store_immediate: None | Boolean = field(
+    store_immediate: Boolean | None = field(
         default=None,
         metadata={
             "name": "STORE-IMMEDIATE",
@@ -330,7 +330,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    use_auto_validation_at_shut_down: None | Boolean = field(
+    use_auto_validation_at_shut_down: Boolean | None = field(
         default=None,
         metadata={
             "name": "USE-AUTO-VALIDATION-AT-SHUT-DOWN",
@@ -338,7 +338,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    use_crc_comp_mechanism: None | Boolean = field(
+    use_crc_comp_mechanism: Boolean | None = field(
         default=None,
         metadata={
             "name": "USE-CRC-COMP-MECHANISM",
@@ -346,7 +346,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    write_only_once: None | Boolean = field(
+    write_only_once: Boolean | None = field(
         default=None,
         metadata={
             "name": "WRITE-ONLY-ONCE",
@@ -354,7 +354,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    write_verification: None | Boolean = field(
+    write_verification: Boolean | None = field(
         default=None,
         metadata={
             "name": "WRITE-VERIFICATION",
@@ -362,7 +362,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    writing_frequency: None | PositiveInteger = field(
+    writing_frequency: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "WRITING-FREQUENCY",
@@ -370,7 +370,7 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    writing_priority: None | NvBlockNeedsWritingPriorityEnum = field(
+    writing_priority: NvBlockNeedsWritingPriorityEnum | None = field(
         default=None,
         metadata={
             "name": "WRITING-PRIORITY",
@@ -378,14 +378,14 @@ class NvBlockNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -393,7 +393,7 @@ class NvBlockNeeds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -10,13 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class CountryRefStructure:
     value: str = field()
-    ref: None | IanaCountryTldEnumeration = field(
+    ref: IanaCountryTldEnumeration | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    ref_principality: None | str = field(
+    ref_principality: str | None = field(
         default=None,
         metadata={
             "name": "refPrincipality",

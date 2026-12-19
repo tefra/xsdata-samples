@@ -19,7 +19,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
     class Meta:
         name = "PricingRule_VersionedStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -27,7 +27,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -35,7 +35,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    method_name: None | str = field(
+    method_name: str | None = field(
         default=None,
         metadata={
             "name": "MethodName",
@@ -43,7 +43,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_pricing_rule_ref: None | TypeOfPricingRuleRef = field(
+    type_of_pricing_rule_ref: TypeOfPricingRuleRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfPricingRuleRef",
@@ -52,7 +52,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
         },
     )
     discounting_rule_ref_or_pricing_rule_ref: (
-        None | LimitingRuleRef | DiscountingRuleRef | PricingRuleRef
+        LimitingRuleRef | DiscountingRuleRef | PricingRuleRef | None
     ) = field(
         default=None,
         metadata={
@@ -76,7 +76,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
             ),
         },
     )
-    factor: None | Decimal = field(
+    factor: Decimal | None = field(
         default=None,
         metadata={
             "name": "Factor",
@@ -84,7 +84,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -95,7 +95,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
             "pattern": r"[A-Z][A-Z][A-Z]",
         },
     )
-    price_unit_ref: None | PriceUnitRef = field(
+    price_unit_ref: PriceUnitRef | None = field(
         default=None,
         metadata={
             "name": "PriceUnitRef",
@@ -103,7 +103,7 @@ class PricingRuleVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    url: None | str = field(
+    url: str | None = field(
         default=None,
         metadata={
             "type": "Element",

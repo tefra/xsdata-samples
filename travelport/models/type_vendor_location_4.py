@@ -41,14 +41,14 @@ class TypeVendorLocation4:
             "max_length": 5,
         }
     )
-    preferred_option: None | bool = field(
+    preferred_option: bool | None = field(
         default=None,
         metadata={
             "name": "PreferredOption",
             "type": "Attribute",
         },
     )
-    vendor_location_id: None | str = field(
+    vendor_location_id: str | None = field(
         default=None,
         metadata={
             "name": "VendorLocationID",
@@ -57,7 +57,7 @@ class TypeVendorLocation4:
             "white_space": "collapse",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

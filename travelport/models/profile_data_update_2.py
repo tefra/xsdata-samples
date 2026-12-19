@@ -116,56 +116,56 @@ class ProfileDataUpdate2:
         name = "ProfileDataUpdate"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    agency_group_info: None | AgencyGroupInfo2 = field(
+    agency_group_info: AgencyGroupInfo2 | None = field(
         default=None,
         metadata={
             "name": "AgencyGroupInfo",
             "type": "Element",
         },
     )
-    agency_info: None | AgencyInfo6 = field(
+    agency_info: AgencyInfo6 | None = field(
         default=None,
         metadata={
             "name": "AgencyInfo",
             "type": "Element",
         },
     )
-    branch_group_info: None | BranchGroupInfo2 = field(
+    branch_group_info: BranchGroupInfo2 | None = field(
         default=None,
         metadata={
             "name": "BranchGroupInfo",
             "type": "Element",
         },
     )
-    branch_info: None | BranchInfo2 = field(
+    branch_info: BranchInfo2 | None = field(
         default=None,
         metadata={
             "name": "BranchInfo",
             "type": "Element",
         },
     )
-    agent_info: None | AgentInfo2 = field(
+    agent_info: AgentInfo2 | None = field(
         default=None,
         metadata={
             "name": "AgentInfo",
             "type": "Element",
         },
     )
-    account_info: None | AccountInfo2 = field(
+    account_info: AccountInfo2 | None = field(
         default=None,
         metadata={
             "name": "AccountInfo",
             "type": "Element",
         },
     )
-    traveler_group_info: None | TravelerGroupInfo2 = field(
+    traveler_group_info: TravelerGroupInfo2 | None = field(
         default=None,
         metadata={
             "name": "TravelerGroupInfo",
             "type": "Element",
         },
     )
-    traveler_info: None | TravelerInfo2 = field(
+    traveler_info: TravelerInfo2 | None = field(
         default=None,
         metadata={
             "name": "TravelerInfo",
@@ -196,7 +196,7 @@ class ProfileDataUpdate2:
             "max_occurs": 999,
         },
     )
-    traveler_identity_information: None | TravelerIdentityInformation2 = field(
+    traveler_identity_information: TravelerIdentityInformation2 | None = field(
         default=None,
         metadata={
             "name": "TravelerIdentityInformation",

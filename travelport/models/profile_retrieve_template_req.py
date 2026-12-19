@@ -48,7 +48,7 @@ class ProfileRetrieveTemplateReq(BaseReq5):
             "type": "Attribute",
         }
     )
-    version: None | int = field(
+    version: int | None = field(
         default=None,
         metadata={
             "name": "Version",

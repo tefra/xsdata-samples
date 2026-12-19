@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainSizeStructure:
-    number_of_cars: None | int = field(
+    number_of_cars: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfCars",
@@ -17,7 +17,7 @@ class TrainSizeStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_size_type: None | TrainSizeEnumeration = field(
+    train_size_type: TrainSizeEnumeration | None = field(
         default=None,
         metadata={
             "name": "TrainSizeType",

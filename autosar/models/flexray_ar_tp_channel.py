@@ -154,7 +154,7 @@ class FlexrayArTpChannel:
     class Meta:
         name = "FLEXRAY-AR-TP-CHANNEL"
 
-    ack_type: None | FrArTpAckType = field(
+    ack_type: FrArTpAckType | None = field(
         default=None,
         metadata={
             "name": "ACK-TYPE",
@@ -162,7 +162,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cancellation: None | Boolean = field(
+    cancellation: Boolean | None = field(
         default=None,
         metadata={
             "name": "CANCELLATION",
@@ -170,7 +170,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    extended_addressing: None | Boolean = field(
+    extended_addressing: Boolean | None = field(
         default=None,
         metadata={
             "name": "EXTENDED-ADDRESSING",
@@ -178,7 +178,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    flow_control_pdu_ref: None | FlexrayArTpChannel.FlowControlPduRef = field(
+    flow_control_pdu_ref: FlexrayArTpChannel.FlowControlPduRef | None = field(
         default=None,
         metadata={
             "name": "FLOW-CONTROL-PDU-REF",
@@ -186,7 +186,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_ar: None | Integer = field(
+    max_ar: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-AR",
@@ -194,7 +194,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_as: None | Integer = field(
+    max_as: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-AS",
@@ -202,7 +202,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_bs: None | Integer = field(
+    max_bs: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-BS",
@@ -210,7 +210,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_buffer_request: None | Integer = field(
+    max_buffer_request: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-BUFFER-REQUEST",
@@ -218,7 +218,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_fc_wait: None | PositiveInteger = field(
+    max_fc_wait: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-FC-WAIT",
@@ -226,7 +226,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_fr_if: None | Integer = field(
+    max_fr_if: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-FR-IF",
@@ -234,7 +234,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_retries: None | Integer = field(
+    max_retries: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-RETRIES",
@@ -242,7 +242,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_message_length: None | MaximumMessageLengthType = field(
+    maximum_message_length: MaximumMessageLengthType | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-MESSAGE-LENGTH",
@@ -250,7 +250,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_multicast_seperation_time: None | TimeValue = field(
+    minimum_multicast_seperation_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-MULTICAST-SEPERATION-TIME",
@@ -258,7 +258,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_separation_time: None | TimeValue = field(
+    minimum_separation_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-SEPARATION-TIME",
@@ -266,7 +266,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multicast_segmentation: None | Boolean = field(
+    multicast_segmentation: Boolean | None = field(
         default=None,
         metadata={
             "name": "MULTICAST-SEGMENTATION",
@@ -274,7 +274,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    n_pdu_refs: None | FlexrayArTpChannel.NPduRefs = field(
+    n_pdu_refs: FlexrayArTpChannel.NPduRefs | None = field(
         default=None,
         metadata={
             "name": "N-PDU-REFS",
@@ -282,7 +282,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_pools: None | FlexrayArTpChannel.PduPools = field(
+    pdu_pools: FlexrayArTpChannel.PduPools | None = field(
         default=None,
         metadata={
             "name": "PDU-POOLS",
@@ -290,7 +290,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_br: None | TimeValue = field(
+    time_br: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-BR",
@@ -298,7 +298,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_buffer: None | TimeValue = field(
+    time_buffer: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-BUFFER",
@@ -306,7 +306,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_cs: None | TimeValue = field(
+    time_cs: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-CS",
@@ -314,7 +314,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_fr_if: None | TimeValue = field(
+    time_fr_if: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIME-FR-IF",
@@ -322,7 +322,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_ar: None | TimeValue = field(
+    timeout_ar: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-AR",
@@ -330,7 +330,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_as: None | TimeValue = field(
+    timeout_as: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-AS",
@@ -338,7 +338,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_bs: None | TimeValue = field(
+    timeout_bs: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-BS",
@@ -346,7 +346,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timeout_cr: None | TimeValue = field(
+    timeout_cr: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TIMEOUT-CR",
@@ -354,7 +354,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_connections: None | FlexrayArTpChannel.TpConnections = field(
+    tp_connections: FlexrayArTpChannel.TpConnections | None = field(
         default=None,
         metadata={
             "name": "TP-CONNECTIONS",
@@ -362,7 +362,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmit_cancellation: None | Boolean = field(
+    transmit_cancellation: Boolean | None = field(
         default=None,
         metadata={
             "name": "TRANSMIT-CANCELLATION",
@@ -370,7 +370,7 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -378,14 +378,14 @@ class FlexrayArTpChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

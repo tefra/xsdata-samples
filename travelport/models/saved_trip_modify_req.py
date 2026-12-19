@@ -18,7 +18,7 @@ class SavedTripModifyReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    saved_trip: None | SavedTrip = field(
+    saved_trip: SavedTrip | None = field(
         default=None,
         metadata={
             "name": "SavedTrip",

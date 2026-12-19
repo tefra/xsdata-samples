@@ -77,7 +77,7 @@ class DataPrototypeMapping:
         name = "DATA-PROTOTYPE-MAPPING"
 
     first_data_prototype_ref: (
-        None | DataPrototypeMapping.FirstDataPrototypeRef
+        DataPrototypeMapping.FirstDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -87,7 +87,7 @@ class DataPrototypeMapping:
         },
     )
     first_to_second_data_transformation_ref: (
-        None | DataPrototypeMapping.FirstToSecondDataTransformationRef
+        DataPrototypeMapping.FirstToSecondDataTransformationRef | None
     ) = field(
         default=None,
         metadata={
@@ -97,7 +97,7 @@ class DataPrototypeMapping:
         },
     )
     second_data_prototype_ref: (
-        None | DataPrototypeMapping.SecondDataPrototypeRef
+        DataPrototypeMapping.SecondDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -107,7 +107,7 @@ class DataPrototypeMapping:
         },
     )
     second_to_first_data_transformation_ref: (
-        None | DataPrototypeMapping.SecondToFirstDataTransformationRef
+        DataPrototypeMapping.SecondToFirstDataTransformationRef | None
     ) = field(
         default=None,
         metadata={
@@ -116,7 +116,7 @@ class DataPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_element_mappings: None | DataPrototypeMapping.SubElementMappings = (
+    sub_element_mappings: DataPrototypeMapping.SubElementMappings | None = (
         field(
             default=None,
             metadata={
@@ -126,7 +126,7 @@ class DataPrototypeMapping:
             },
         )
     )
-    text_table_mappings: None | DataPrototypeMapping.TextTableMappings = field(
+    text_table_mappings: DataPrototypeMapping.TextTableMappings | None = field(
         default=None,
         metadata={
             "name": "TEXT-TABLE-MAPPINGS",
@@ -134,14 +134,14 @@ class DataPrototypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

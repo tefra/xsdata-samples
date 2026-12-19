@@ -33,49 +33,49 @@ class PrePayAccount:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    credit_summary: None | CreditSummary = field(
+    credit_summary: CreditSummary | None = field(
         default=None,
         metadata={
             "name": "CreditSummary",
             "type": "Element",
         },
     )
-    pre_pay_price_info: None | PrePayPriceInfo = field(
+    pre_pay_price_info: PrePayPriceInfo | None = field(
         default=None,
         metadata={
             "name": "PrePayPriceInfo",
             "type": "Element",
         },
     )
-    program_title: None | str = field(
+    program_title: str | None = field(
         default=None,
         metadata={
             "name": "ProgramTitle",
             "type": "Attribute",
         },
     )
-    certificate_number: None | str = field(
+    certificate_number: str | None = field(
         default=None,
         metadata={
             "name": "CertificateNumber",
             "type": "Attribute",
         },
     )
-    program_name: None | str = field(
+    program_name: str | None = field(
         default=None,
         metadata={
             "name": "ProgramName",
             "type": "Attribute",
         },
     )
-    effective_date: None | XmlDate = field(
+    effective_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
             "type": "Attribute",
         },
     )
-    expire_date: None | XmlDate = field(
+    expire_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpireDate",

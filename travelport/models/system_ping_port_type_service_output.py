@@ -23,7 +23,7 @@ class SystemPingPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        ping_rsp: None | PingRsp = field(
+        ping_rsp: PingRsp | None = field(
             default=None,
             metadata={
                 "name": "PingRsp",
@@ -31,7 +31,7 @@ class SystemPingPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/system_v32_0",
             },
         )
-        fault: None | SystemPingPortTypeServiceOutput.Body.Fault = field(
+        fault: SystemPingPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class SystemPingPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class SystemPingPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | SystemPingPortTypeServiceOutput.Body.Fault.Detail
+                SystemPingPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class SystemPingPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

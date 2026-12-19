@@ -23,7 +23,7 @@ class BookingHotelSegmentPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        booking_hotel_segment_rsp: None | BookingHotelSegmentRsp = field(
+        booking_hotel_segment_rsp: BookingHotelSegmentRsp | None = field(
             default=None,
             metadata={
                 "name": "BookingHotelSegmentRsp",
@@ -31,7 +31,7 @@ class BookingHotelSegmentPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/sharedBooking_v52_0",
             },
         )
-        fault: None | BookingHotelSegmentPortTypeServiceOutput.Body.Fault = (
+        fault: BookingHotelSegmentPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class BookingHotelSegmentPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class BookingHotelSegmentPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | BookingHotelSegmentPortTypeServiceOutput.Body.Fault.Detail
+                BookingHotelSegmentPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class BookingHotelSegmentPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

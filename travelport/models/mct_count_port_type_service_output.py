@@ -23,7 +23,7 @@ class MctCountPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        mct_count_rsp: None | MctCountRsp = field(
+        mct_count_rsp: MctCountRsp | None = field(
             default=None,
             metadata={
                 "name": "MctCountRsp",
@@ -31,7 +31,7 @@ class MctCountPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | MctCountPortTypeServiceOutput.Body.Fault = field(
+        fault: MctCountPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,14 +53,14 @@ class MctCountPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "",
                 },
             )
-            detail: None | MctCountPortTypeServiceOutput.Body.Fault.Detail = (
+            detail: MctCountPortTypeServiceOutput.Body.Fault.Detail | None = (
                 field(
                     default=None,
                     metadata={
@@ -72,7 +72,7 @@ class MctCountPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

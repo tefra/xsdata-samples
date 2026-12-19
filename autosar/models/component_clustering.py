@@ -46,7 +46,7 @@ class ComponentClustering:
     class Meta:
         name = "COMPONENT-CLUSTERING"
 
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -54,7 +54,7 @@ class ComponentClustering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -63,7 +63,7 @@ class ComponentClustering:
         },
     )
     clustered_component_irefs: (
-        None | ComponentClustering.ClusteredComponentIrefs
+        ComponentClustering.ClusteredComponentIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -72,7 +72,7 @@ class ComponentClustering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mapping_scope: None | MappingScopeEnum = field(
+    mapping_scope: MappingScopeEnum | None = field(
         default=None,
         metadata={
             "name": "MAPPING-SCOPE",
@@ -80,14 +80,14 @@ class ComponentClustering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

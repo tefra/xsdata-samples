@@ -43,28 +43,28 @@ class ProfileRetrieveReq1(BaseReq2):
         name = "ProfileRetrieveReq"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    provisioning_code: None | ProfileRetrieveReq1.ProvisioningCode = field(
+    provisioning_code: ProfileRetrieveReq1.ProvisioningCode | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
             "type": "Element",
         },
     )
-    unique_profile_id: None | ProfileRetrieveReq1.UniqueProfileId = field(
+    unique_profile_id: ProfileRetrieveReq1.UniqueProfileId | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
             "type": "Element",
         },
     )
-    profile_data_filter: None | ProfileDataFilter1 = field(
+    profile_data_filter: ProfileDataFilter1 | None = field(
         default=None,
         metadata={
             "name": "ProfileDataFilter",
@@ -131,7 +131,7 @@ class ProfileRetrieveReq1(BaseReq2):
                 "type": "Attribute",
             }
         )
-        agency_code: None | str = field(
+        agency_code: str | None = field(
             default=None,
             metadata={
                 "name": "AgencyCode",

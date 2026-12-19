@@ -18,7 +18,7 @@ class BookingTerminalRsp(BookingBaseRsp):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    command_response: None | CommandResponse = field(
+    command_response: CommandResponse | None = field(
         default=None,
         metadata={
             "name": "CommandResponse",

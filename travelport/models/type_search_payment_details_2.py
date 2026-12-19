@@ -27,7 +27,7 @@ class TypeSearchPaymentDetails2:
     class Meta:
         name = "typeSearchPaymentDetails"
 
-    expiration_date: None | TypeDateOptions2 = field(
+    expiration_date: TypeDateOptions2 | None = field(
         default=None,
         metadata={
             "name": "ExpirationDate",
@@ -41,7 +41,7 @@ class TypeSearchPaymentDetails2:
             "type": "Attribute",
         }
     )
-    payment_supplier: None | str = field(
+    payment_supplier: str | None = field(
         default=None,
         metadata={
             "name": "PaymentSupplier",
@@ -49,7 +49,7 @@ class TypeSearchPaymentDetails2:
             "max_length": 6,
         },
     )
-    account_number: None | str = field(
+    account_number: str | None = field(
         default=None,
         metadata={
             "name": "AccountNumber",

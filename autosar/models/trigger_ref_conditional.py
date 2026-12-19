@@ -32,7 +32,7 @@ class TriggerRefConditional:
     class Meta:
         name = "TRIGGER-REF-CONDITIONAL"
 
-    trigger_ref: None | TriggerRefConditional.TriggerRef = field(
+    trigger_ref: TriggerRefConditional.TriggerRef | None = field(
         default=None,
         metadata={
             "name": "TRIGGER-REF",
@@ -40,7 +40,7 @@ class TriggerRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -48,14 +48,14 @@ class TriggerRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

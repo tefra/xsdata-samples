@@ -16,14 +16,14 @@ class BaggageAllowance:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    number_of_pieces: None | int = field(
+    number_of_pieces: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfPieces",
             "type": "Element",
         },
     )
-    max_weight: None | TypeWeight = field(
+    max_weight: TypeWeight | None = field(
         default=None,
         metadata={
             "name": "MaxWeight",

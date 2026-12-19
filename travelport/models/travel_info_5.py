@@ -22,7 +22,7 @@ class TravelInfo5:
         name = "TravelInfo"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    trip_name: None | str = field(
+    trip_name: str | None = field(
         default=None,
         metadata={
             "name": "TripName",
@@ -30,7 +30,7 @@ class TravelInfo5:
             "max_length": 50,
         },
     )
-    travel_purpose: None | str = field(
+    travel_purpose: str | None = field(
         default=None,
         metadata={
             "name": "TravelPurpose",

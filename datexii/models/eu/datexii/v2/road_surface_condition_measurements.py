@@ -37,7 +37,7 @@ class RoadSurfaceConditionMeasurements:
     :ivar road_surface_condition_measurements_extension:
     """
 
-    road_surface_temperature: None | TemperatureValue = field(
+    road_surface_temperature: TemperatureValue | None = field(
         default=None,
         metadata={
             "name": "roadSurfaceTemperature",
@@ -45,7 +45,7 @@ class RoadSurfaceConditionMeasurements:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    protection_temperature: None | TemperatureValue = field(
+    protection_temperature: TemperatureValue | None = field(
         default=None,
         metadata={
             "name": "protectionTemperature",
@@ -53,7 +53,7 @@ class RoadSurfaceConditionMeasurements:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    de_icing_application_rate: None | ApplicationRateValue = field(
+    de_icing_application_rate: ApplicationRateValue | None = field(
         default=None,
         metadata={
             "name": "deIcingApplicationRate",
@@ -61,7 +61,7 @@ class RoadSurfaceConditionMeasurements:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    de_icing_concentration: None | KilogramsConcentrationValue = field(
+    de_icing_concentration: KilogramsConcentrationValue | None = field(
         default=None,
         metadata={
             "name": "deIcingConcentration",
@@ -69,7 +69,7 @@ class RoadSurfaceConditionMeasurements:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    depth_of_snow: None | FloatingPointMetreDistanceValue = field(
+    depth_of_snow: FloatingPointMetreDistanceValue | None = field(
         default=None,
         metadata={
             "name": "depthOfSnow",
@@ -77,7 +77,7 @@ class RoadSurfaceConditionMeasurements:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    water_film_thickness: None | FloatingPointMetreDistanceValue = field(
+    water_film_thickness: FloatingPointMetreDistanceValue | None = field(
         default=None,
         metadata={
             "name": "waterFilmThickness",
@@ -85,7 +85,7 @@ class RoadSurfaceConditionMeasurements:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    road_surface_condition_measurements_extension: None | ExtensionType = (
+    road_surface_condition_measurements_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

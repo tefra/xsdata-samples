@@ -50,7 +50,7 @@ class NmNetworkHandle:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | NmNetworkHandle.ShortNameFragments = field(
+    short_name_fragments: NmNetworkHandle.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -58,7 +58,7 @@ class NmNetworkHandle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    partial_network_refs: None | NmNetworkHandle.PartialNetworkRefs = field(
+    partial_network_refs: NmNetworkHandle.PartialNetworkRefs | None = field(
         default=None,
         metadata={
             "name": "PARTIAL-NETWORK-REFS",
@@ -66,7 +66,7 @@ class NmNetworkHandle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vlan_refs: None | NmNetworkHandle.VlanRefs = field(
+    vlan_refs: NmNetworkHandle.VlanRefs | None = field(
         default=None,
         metadata={
             "name": "VLAN-REFS",
@@ -74,14 +74,14 @@ class NmNetworkHandle:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

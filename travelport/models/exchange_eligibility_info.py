@@ -33,21 +33,21 @@ class ExchangeEligibilityInfo:
             "max_occurs": 999,
         },
     )
-    eligible_fares: None | str = field(
+    eligible_fares: str | None = field(
         default=None,
         metadata={
             "name": "EligibleFares",
             "type": "Attribute",
         },
     )
-    refundable_fares: None | str = field(
+    refundable_fares: str | None = field(
         default=None,
         metadata={
             "name": "RefundableFares",
             "type": "Attribute",
         },
     )
-    passed_automation_checks: None | bool = field(
+    passed_automation_checks: bool | None = field(
         default=None,
         metadata={
             "name": "PassedAutomationChecks",

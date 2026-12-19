@@ -57,7 +57,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
     class Meta:
         name = "TravelSpecification_VersionStructure"
 
-    sales_transaction_ref: None | SalesTransactionRef = field(
+    sales_transaction_ref: SalesTransactionRef | None = field(
         default=None,
         metadata={
             "name": "SalesTransactionRef",
@@ -66,14 +66,14 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
         },
     )
     fare_request_ref_or_passenger_information_request_ref: (
-        None
-        | RepeatedTripFareRequestRef
+        RepeatedTripFareRequestRef
         | SingleTripFareRequestRef
         | FareRequestRef
         | StopFinderRequestRef
         | StopEventRequestRef
         | ScheduleRequestRef
         | TripPlanRequestRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -118,8 +118,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
         },
     )
     fare_price_ref_or_cell_ref: (
-        None
-        | CustomerPurchasePackagePriceRef
+        CustomerPurchasePackagePriceRef
         | ParkingPriceRef
         | TimeIntervalPriceRef
         | TimeUnitPriceRef
@@ -138,6 +137,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
         | FareProductPriceRef
         | FarePriceRef
         | CellRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -241,7 +241,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             ),
         },
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -249,7 +249,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -260,7 +260,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "pattern": r"[A-Z][A-Z][A-Z]",
         },
     )
-    price_unit_ref: None | PriceUnitRef = field(
+    price_unit_ref: PriceUnitRef | None = field(
         default=None,
         metadata={
             "name": "PriceUnitRef",
@@ -268,7 +268,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    units: None | Decimal = field(
+    units: Decimal | None = field(
         default=None,
         metadata={
             "name": "Units",
@@ -276,7 +276,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rule_step_results: None | PriceRuleStepResultsRelStructure = field(
+    rule_step_results: PriceRuleStepResultsRelStructure | None = field(
         default=None,
         metadata={
             "name": "ruleStepResults",
@@ -284,7 +284,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    payment_method: None | PaymentMethodEnumeration = field(
+    payment_method: PaymentMethodEnumeration | None = field(
         default=None,
         metadata={
             "name": "PaymentMethod",
@@ -292,7 +292,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_payment_method_ref: None | TypeOfPaymentMethodRef = field(
+    type_of_payment_method_ref: TypeOfPaymentMethodRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfPaymentMethodRef",
@@ -300,7 +300,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_of_validity: None | XmlDateTime = field(
+    start_of_validity: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "StartOfValidity",
@@ -308,7 +308,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_of_validity: None | XmlDateTime = field(
+    end_of_validity: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "EndOfValidity",
@@ -317,7 +317,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
         },
     )
     travel_specification_summary_view: (
-        None | TravelSpecificationSummaryView
+        TravelSpecificationSummaryView | None
     ) = field(
         default=None,
         metadata={
@@ -327,7 +327,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
         },
     )
     specific_parameter_assignments: (
-        None | SpecificParameterAssignmentsRelStructure
+        SpecificParameterAssignmentsRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -336,7 +336,7 @@ class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",

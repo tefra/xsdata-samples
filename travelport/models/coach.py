@@ -24,7 +24,7 @@ class Coach:
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    characteristic: None | Characteristic2 = field(
+    characteristic: Characteristic2 | None = field(
         default=None,
         metadata={
             "name": "Characteristic",
@@ -40,7 +40,7 @@ class Coach:
             "max_occurs": 999,
         },
     )
-    coach_number: None | str = field(
+    coach_number: str | None = field(
         default=None,
         metadata={
             "name": "CoachNumber",

@@ -29,7 +29,7 @@ class SpecialEquipment4:
         name = "SpecialEquipment"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -42,14 +42,14 @@ class SpecialEquipment4:
             "type": "Attribute",
         }
     )
-    el_stat: None | TypeElementStatus5 = field(
+    el_stat: TypeElementStatus5 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

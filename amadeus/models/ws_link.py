@@ -52,7 +52,7 @@ class TransactionFlowLinkType:
     :ivar receiver: Description of the server
     """
 
-    consumer: None | ConsumerType = field(
+    consumer: ConsumerType | None = field(
         default=None,
         metadata={
             "name": "Consumer",
@@ -60,7 +60,7 @@ class TransactionFlowLinkType:
             "namespace": "http://wsdl.amadeus.com/2010/06/ws/Link_v1",
         },
     )
-    receiver: None | ReceiverType = field(
+    receiver: ReceiverType | None = field(
         default=None,
         metadata={
             "name": "Receiver",

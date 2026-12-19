@@ -31,7 +31,7 @@ class HotelRulesReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    hotel_reservation_locator_code: None | str = field(
+    hotel_reservation_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "HotelReservationLocatorCode",
@@ -40,7 +40,7 @@ class HotelRulesReq(BaseReq1):
             "max_length": 8,
         },
     )
-    hotel_rules_lookup: None | HotelRulesReq.HotelRulesLookup = field(
+    hotel_rules_lookup: HotelRulesReq.HotelRulesLookup | None = field(
         default=None,
         metadata={
             "name": "HotelRulesLookup",
@@ -78,7 +78,7 @@ class HotelRulesReq(BaseReq1):
                 "type": "Element",
             }
         )
-        hotel_rules_modifiers: None | HotelRulesModifiers = field(
+        hotel_rules_modifiers: HotelRulesModifiers | None = field(
             default=None,
             metadata={
                 "name": "HotelRulesModifiers",
@@ -97,7 +97,7 @@ class HotelRulesReq(BaseReq1):
                 "type": "Attribute",
             }
         )
-        rules_detail_reqd: None | HotelRulesLookupRulesDetailReqd = field(
+        rules_detail_reqd: HotelRulesLookupRulesDetailReqd | None = field(
             default=None,
             metadata={
                 "name": "RulesDetailReqd",

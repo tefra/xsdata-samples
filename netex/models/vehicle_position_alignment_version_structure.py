@@ -15,7 +15,7 @@ class VehiclePositionAlignmentVersionStructure(VersionedChildStructure):
     class Meta:
         name = "VehiclePositionAlignment_VersionStructure"
 
-    vehicle_stopping_position_ref: None | VehicleStoppingPositionRef = field(
+    vehicle_stopping_position_ref: VehicleStoppingPositionRef | None = field(
         default=None,
         metadata={
             "name": "VehicleStoppingPositionRef",
@@ -23,7 +23,7 @@ class VehiclePositionAlignmentVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    boarding_position_ref: None | BoardingPositionRef = field(
+    boarding_position_ref: BoardingPositionRef | None = field(
         default=None,
         metadata={
             "name": "BoardingPositionRef",
@@ -31,7 +31,7 @@ class VehiclePositionAlignmentVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stop_place_entrance_ref: None | StopPlaceEntranceRef = field(
+    stop_place_entrance_ref: StopPlaceEntranceRef | None = field(
         default=None,
         metadata={
             "name": "StopPlaceEntranceRef",
@@ -39,7 +39,7 @@ class VehiclePositionAlignmentVersionStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

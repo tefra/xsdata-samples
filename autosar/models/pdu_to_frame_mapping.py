@@ -130,7 +130,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PduToFrameMapping.ShortNameFragments = field(
+    short_name_fragments: PduToFrameMapping.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -138,7 +138,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -146,7 +146,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -154,7 +154,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -162,7 +162,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -170,7 +170,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -178,7 +178,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PduToFrameMapping.Annotations = field(
+    annotations: PduToFrameMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -186,7 +186,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    packing_byte_order: None | ByteOrderEnum = field(
+    packing_byte_order: ByteOrderEnum | None = field(
         default=None,
         metadata={
             "name": "PACKING-BYTE-ORDER",
@@ -194,7 +194,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_ref: None | PduToFrameMapping.PduRef = field(
+    pdu_ref: PduToFrameMapping.PduRef | None = field(
         default=None,
         metadata={
             "name": "PDU-REF",
@@ -202,7 +202,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    start_position: None | Integer = field(
+    start_position: Integer | None = field(
         default=None,
         metadata={
             "name": "START-POSITION",
@@ -210,7 +210,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    update_indication_bit_position: None | Integer = field(
+    update_indication_bit_position: Integer | None = field(
         default=None,
         metadata={
             "name": "UPDATE-INDICATION-BIT-POSITION",
@@ -218,7 +218,7 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -226,14 +226,14 @@ class PduToFrameMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -241,7 +241,7 @@ class PduToFrameMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

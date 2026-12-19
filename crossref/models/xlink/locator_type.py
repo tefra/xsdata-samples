@@ -37,7 +37,7 @@ class LocatorType:
             "namespace": "http://www.w3.org/1999/xlink",
         }
     )
-    role: None | str = field(
+    role: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -45,14 +45,14 @@ class LocatorType:
             "min_length": 1,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/1999/xlink",
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

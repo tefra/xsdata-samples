@@ -15,7 +15,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
     class Meta:
         name = "CarModelProfile_VersionStructure"
 
-    seats: None | int = field(
+    seats: int | None = field(
         default=None,
         metadata={
             "name": "Seats",
@@ -23,7 +23,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    doors: None | int = field(
+    doors: int | None = field(
         default=None,
         metadata={
             "name": "Doors",
@@ -31,7 +31,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transmission: None | TransmissionEnumeration = field(
+    transmission: TransmissionEnumeration | None = field(
         default=None,
         metadata={
             "name": "Transmission",
@@ -39,7 +39,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    cruise_control: None | bool = field(
+    cruise_control: bool | None = field(
         default=None,
         metadata={
             "name": "CruiseControl",
@@ -47,7 +47,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sat_nav: None | bool = field(
+    sat_nav: bool | None = field(
         default=None,
         metadata={
             "name": "SatNav",
@@ -55,7 +55,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    air_conditioning: None | bool = field(
+    air_conditioning: bool | None = field(
         default=None,
         metadata={
             "name": "AirConditioning",
@@ -63,7 +63,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    convertible: None | bool = field(
+    convertible: bool | None = field(
         default=None,
         metadata={
             "name": "Convertible",
@@ -71,7 +71,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    usb_power_sockets: None | bool = field(
+    usb_power_sockets: bool | None = field(
         default=None,
         metadata={
             "name": "UsbPowerSockets",
@@ -79,7 +79,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    winter_tyres: None | bool = field(
+    winter_tyres: bool | None = field(
         default=None,
         metadata={
             "name": "WinterTyres",
@@ -88,7 +88,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "empty_value": "false",
         },
     )
-    chains: None | bool = field(
+    chains: bool | None = field(
         default=None,
         metadata={
             "name": "Chains",
@@ -97,7 +97,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "empty_value": "false",
         },
     )
-    trailer_hitch: None | bool = field(
+    trailer_hitch: bool | None = field(
         default=None,
         metadata={
             "name": "TrailerHitch",
@@ -106,7 +106,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "empty_value": "false",
         },
     )
-    roof_rack: None | bool = field(
+    roof_rack: bool | None = field(
         default=None,
         metadata={
             "name": "RoofRack",
@@ -115,7 +115,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "empty_value": "false",
         },
     )
-    cycle_rack: None | bool = field(
+    cycle_rack: bool | None = field(
         default=None,
         metadata={
             "name": "CycleRack",
@@ -124,7 +124,7 @@ class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
             "empty_value": "false",
         },
     )
-    ski_rack: None | bool = field(
+    ski_rack: bool | None = field(
         default=None,
         metadata={
             "name": "SkiRack",

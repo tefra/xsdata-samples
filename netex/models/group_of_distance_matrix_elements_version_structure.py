@@ -31,7 +31,7 @@ class GroupOfDistanceMatrixElementsVersionStructure(
     class Meta:
         name = "GroupOfDistanceMatrixElements_VersionStructure"
 
-    use_to_exclude: None | bool = field(
+    use_to_exclude: bool | None = field(
         default=None,
         metadata={
             "name": "UseToExclude",
@@ -40,7 +40,7 @@ class GroupOfDistanceMatrixElementsVersionStructure(
             "empty_value": "false",
         },
     )
-    price_groups: None | PriceGroupsRelStructure = field(
+    price_groups: PriceGroupsRelStructure | None = field(
         default=None,
         metadata={
             "name": "priceGroups",
@@ -48,7 +48,7 @@ class GroupOfDistanceMatrixElementsVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_tables: None | FareTablesRelStructure = field(
+    fare_tables: FareTablesRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareTables",
@@ -56,7 +56,7 @@ class GroupOfDistanceMatrixElementsVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distance: None | Decimal = field(
+    distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -64,7 +64,7 @@ class GroupOfDistanceMatrixElementsVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    structure_factors: None | GeographicalStructureFactorsRelStructure = field(
+    structure_factors: GeographicalStructureFactorsRelStructure | None = field(
         default=None,
         metadata={
             "name": "structureFactors",
@@ -72,7 +72,7 @@ class GroupOfDistanceMatrixElementsVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -80,14 +80,14 @@ class GroupOfDistanceMatrixElementsVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    members: None | DistanceMatrixElementsRelStructure = field(
+    members: DistanceMatrixElementsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | DistanceMatrixElementPricesRelStructure = field(
+    prices: DistanceMatrixElementPricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -53,35 +53,35 @@ class AirRefundInfo:
             "max_occurs": 999,
         },
     )
-    refund_amount: None | str = field(
+    refund_amount: str | None = field(
         default=None,
         metadata={
             "name": "RefundAmount",
             "type": "Attribute",
         },
     )
-    retain_amount: None | str = field(
+    retain_amount: str | None = field(
         default=None,
         metadata={
             "name": "RetainAmount",
             "type": "Attribute",
         },
     )
-    refund_fee: None | str = field(
+    refund_fee: str | None = field(
         default=None,
         metadata={
             "name": "RefundFee",
             "type": "Attribute",
         },
     )
-    refundable_taxes: None | str = field(
+    refundable_taxes: str | None = field(
         default=None,
         metadata={
             "name": "RefundableTaxes",
             "type": "Attribute",
         },
     )
-    filed_currency: None | str = field(
+    filed_currency: str | None = field(
         default=None,
         metadata={
             "name": "FiledCurrency",
@@ -89,28 +89,28 @@ class AirRefundInfo:
             "length": 3,
         },
     )
-    conversion_rate: None | Decimal = field(
+    conversion_rate: Decimal | None = field(
         default=None,
         metadata={
             "name": "ConversionRate",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    original_ticket_total: None | str = field(
+    original_ticket_total: str | None = field(
         default=None,
         metadata={
             "name": "OriginalTicketTotal",
             "type": "Attribute",
         },
     )
-    forfeit_amount: None | str = field(
+    forfeit_amount: str | None = field(
         default=None,
         metadata={
             "name": "ForfeitAmount",

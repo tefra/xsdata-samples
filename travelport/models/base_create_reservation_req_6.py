@@ -142,7 +142,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "max_occurs": 999,
         },
     )
-    postscript: None | Postscript6 = field(
+    postscript: Postscript6 | None = field(
         default=None,
         metadata={
             "name": "Postscript",
@@ -150,7 +150,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    passive_info: None | PassiveInfo6 = field(
+    passive_info: PassiveInfo6 | None = field(
         default=None,
         metadata={
             "name": "PassiveInfo",
@@ -158,7 +158,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    continuity_check_override: None | ContinuityCheckOverride6 = field(
+    continuity_check_override: ContinuityCheckOverride6 | None = field(
         default=None,
         metadata={
             "name": "ContinuityCheckOverride",
@@ -166,7 +166,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    agency_contact_info: None | AgencyContactInfo6 = field(
+    agency_contact_info: AgencyContactInfo6 | None = field(
         default=None,
         metadata={
             "name": "AgencyContactInfo",
@@ -174,7 +174,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    customer_id: None | CustomerId6 = field(
+    customer_id: CustomerId6 | None = field(
         default=None,
         metadata={
             "name": "CustomerID",
@@ -182,7 +182,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    file_finishing_info: None | FileFinishingInfo6 = field(
+    file_finishing_info: FileFinishingInfo6 | None = field(
         default=None,
         metadata={
             "name": "FileFinishingInfo",
@@ -190,7 +190,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    commission_remark: None | CommissionRemark6 = field(
+    commission_remark: CommissionRemark6 | None = field(
         default=None,
         metadata={
             "name": "CommissionRemark",
@@ -198,7 +198,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    consolidator_remark: None | ConsolidatorRemark6 = field(
+    consolidator_remark: ConsolidatorRemark6 | None = field(
         default=None,
         metadata={
             "name": "ConsolidatorRemark",
@@ -224,7 +224,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "max_occurs": 999,
         },
     )
-    email_notification: None | EmailNotification6 = field(
+    email_notification: EmailNotification6 | None = field(
         default=None,
         metadata={
             "name": "EmailNotification",
@@ -232,7 +232,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    queue_place: None | QueuePlace6 = field(
+    queue_place: QueuePlace6 | None = field(
         default=None,
         metadata={
             "name": "QueuePlace",
@@ -240,7 +240,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "namespace": "http://www.travelport.com/schema/common_v38_0",
         },
     )
-    rule_name: None | str = field(
+    rule_name: str | None = field(
         default=None,
         metadata={
             "name": "RuleName",
@@ -248,7 +248,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "max_length": 10,
         },
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
@@ -257,7 +257,7 @@ class BaseCreateReservationReq6(BaseReq7):
             "max_length": 8,
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
@@ -266,21 +266,21 @@ class BaseCreateReservationReq6(BaseReq7):
             "max_length": 8,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
             "type": "Attribute",
         },
     )
-    customer_number: None | str = field(
+    customer_number: str | None = field(
         default=None,
         metadata={
             "name": "CustomerNumber",
             "type": "Attribute",
         },
     )
-    version: None | int = field(
+    version: int | None = field(
         default=None,
         metadata={
             "name": "Version",

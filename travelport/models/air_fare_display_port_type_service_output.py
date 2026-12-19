@@ -23,7 +23,7 @@ class AirFareDisplayPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_fare_display_rsp: None | AirFareDisplayRsp = field(
+        air_fare_display_rsp: AirFareDisplayRsp | None = field(
             default=None,
             metadata={
                 "name": "AirFareDisplayRsp",
@@ -31,7 +31,7 @@ class AirFareDisplayPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirFareDisplayPortTypeServiceOutput.Body.Fault = field(
+        fault: AirFareDisplayPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class AirFareDisplayPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class AirFareDisplayPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirFareDisplayPortTypeServiceOutput.Body.Fault.Detail
+                AirFareDisplayPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class AirFareDisplayPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

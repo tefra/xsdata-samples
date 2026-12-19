@@ -33,7 +33,7 @@ class AutosarDataTypeRefConditional:
         name = "AUTOSAR-DATA-TYPE-REF-CONDITIONAL"
 
     autosar_data_type_ref: (
-        None | AutosarDataTypeRefConditional.AutosarDataTypeRef
+        AutosarDataTypeRefConditional.AutosarDataTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -42,7 +42,7 @@ class AutosarDataTypeRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -50,14 +50,14 @@ class AutosarDataTypeRefConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

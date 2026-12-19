@@ -39,21 +39,21 @@ class CurrencyConversion:
             "length": 3,
         }
     )
-    original_amount: None | float = field(
+    original_amount: float | None = field(
         default=None,
         metadata={
             "name": "OriginalAmount",
             "type": "Attribute",
         },
     )
-    converted_amount: None | float = field(
+    converted_amount: float | None = field(
         default=None,
         metadata={
             "name": "ConvertedAmount",
             "type": "Attribute",
         },
     )
-    bank_selling_rate: None | float = field(
+    bank_selling_rate: float | None = field(
         default=None,
         metadata={
             "name": "BankSellingRate",

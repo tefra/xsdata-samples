@@ -18,7 +18,7 @@ class DepartmentVersionStructure(OrganisationPartVersionStructure):
     class Meta:
         name = "Department_VersionStructure"
 
-    type_of_operation_ref: None | TypeOfOperationRef = field(
+    type_of_operation_ref: TypeOfOperationRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfOperationRef",
@@ -26,7 +26,7 @@ class DepartmentVersionStructure(OrganisationPartVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    units: None | OrganisationalUnitRefsRelStructure = field(
+    units: OrganisationalUnitRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

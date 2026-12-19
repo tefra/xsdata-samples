@@ -15,20 +15,20 @@ class PubDateNotAvailable:
         name = "pub-date-not-available"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

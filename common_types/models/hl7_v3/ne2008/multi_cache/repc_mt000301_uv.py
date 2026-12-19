@@ -93,7 +93,7 @@ class RepcMt000301UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -109,7 +109,7 @@ class RepcMt000301UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    note_text: None | St = field(
+    note_text: St | None = field(
         default=None,
         metadata={
             "name": "noteText",
@@ -117,14 +117,14 @@ class RepcMt000301UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | TsExplicit = field(
+    time: TsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_code: None | Ce = field(
+    signature_code: Ce | None = field(
         default=None,
         metadata={
             "name": "signatureCode",
@@ -132,7 +132,7 @@ class RepcMt000301UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_text: None | EdExplicit = field(
+    signature_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "signatureText",
@@ -140,7 +140,7 @@ class RepcMt000301UvAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient1: None | CoctMt050000Uv01Patient = field(
+    patient1: CoctMt050000Uv01Patient | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -148,7 +148,7 @@ class RepcMt000301UvAuthor:
             "nillable": True,
         },
     )
-    employee: None | CoctMt910000UvEmployee = field(
+    employee: CoctMt910000UvEmployee | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -156,7 +156,7 @@ class RepcMt000301UvAuthor:
             "nillable": True,
         },
     )
-    student: None | CoctMt910000UvStudent = field(
+    student: CoctMt910000UvStudent | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -164,7 +164,7 @@ class RepcMt000301UvAuthor:
             "nillable": True,
         },
     )
-    personal_relationship: None | CoctMt910000UvPersonalRelationship = field(
+    personal_relationship: CoctMt910000UvPersonalRelationship | None = field(
         default=None,
         metadata={
             "name": "personalRelationship",
@@ -173,7 +173,7 @@ class RepcMt000301UvAuthor:
             "nillable": True,
         },
     )
-    care_giver: None | CoctMt910000UvCareGiver = field(
+    care_giver: CoctMt910000UvCareGiver | None = field(
         default=None,
         metadata={
             "name": "careGiver",
@@ -182,7 +182,7 @@ class RepcMt000301UvAuthor:
             "nillable": True,
         },
     )
-    responsible_party: None | CoctMt040200Uv01ResponsibleParty = field(
+    responsible_party: CoctMt040200Uv01ResponsibleParty | None = field(
         default=None,
         metadata={
             "name": "responsibleParty",
@@ -191,7 +191,7 @@ class RepcMt000301UvAuthor:
             "nillable": True,
         },
     )
-    assigned_person: None | CoctMt090102Uv02AssignedPerson = field(
+    assigned_person: CoctMt090102Uv02AssignedPerson | None = field(
         default=None,
         metadata={
             "name": "assignedPerson",
@@ -200,7 +200,7 @@ class RepcMt000301UvAuthor:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -237,7 +237,7 @@ class RepcMt000301UvComponent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -253,7 +253,7 @@ class RepcMt000301UvComponent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    condition_event: None | RepcMt000301UvConditionEvent = field(
+    condition_event: RepcMt000301UvConditionEvent | None = field(
         metadata={
             "name": "conditionEvent",
             "type": "Element",
@@ -261,7 +261,7 @@ class RepcMt000301UvComponent:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -303,7 +303,7 @@ class RepcMt000301UvDataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -319,14 +319,14 @@ class RepcMt000301UvDataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | TsExplicit = field(
+    time: TsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Cv = field(
+    mode_code: Cv | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -334,7 +334,7 @@ class RepcMt000301UvDataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_code: None | Cv = field(
+    signature_code: Cv | None = field(
         default=None,
         metadata={
             "name": "signatureCode",
@@ -342,7 +342,7 @@ class RepcMt000301UvDataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_text: None | EdExplicit = field(
+    signature_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "signatureText",
@@ -350,7 +350,7 @@ class RepcMt000301UvDataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090102Uv02AssignedPerson = field(
+    assigned_person: CoctMt090102Uv02AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -358,7 +358,7 @@ class RepcMt000301UvDataEnterer:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -395,7 +395,7 @@ class RepcMt000301UvInformant:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -411,14 +411,14 @@ class RepcMt000301UvInformant:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -426,7 +426,7 @@ class RepcMt000301UvInformant:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient1: None | CoctMt050000Uv01Patient = field(
+    patient1: CoctMt050000Uv01Patient | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -434,7 +434,7 @@ class RepcMt000301UvInformant:
             "nillable": True,
         },
     )
-    employee: None | CoctMt910000UvEmployee = field(
+    employee: CoctMt910000UvEmployee | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -442,7 +442,7 @@ class RepcMt000301UvInformant:
             "nillable": True,
         },
     )
-    student: None | CoctMt910000UvStudent = field(
+    student: CoctMt910000UvStudent | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -450,7 +450,7 @@ class RepcMt000301UvInformant:
             "nillable": True,
         },
     )
-    personal_relationship: None | CoctMt910000UvPersonalRelationship = field(
+    personal_relationship: CoctMt910000UvPersonalRelationship | None = field(
         default=None,
         metadata={
             "name": "personalRelationship",
@@ -459,7 +459,7 @@ class RepcMt000301UvInformant:
             "nillable": True,
         },
     )
-    care_giver: None | CoctMt910000UvCareGiver = field(
+    care_giver: CoctMt910000UvCareGiver | None = field(
         default=None,
         metadata={
             "name": "careGiver",
@@ -468,7 +468,7 @@ class RepcMt000301UvInformant:
             "nillable": True,
         },
     )
-    responsible_party: None | CoctMt040200Uv01ResponsibleParty = field(
+    responsible_party: CoctMt040200Uv01ResponsibleParty | None = field(
         default=None,
         metadata={
             "name": "responsibleParty",
@@ -477,7 +477,7 @@ class RepcMt000301UvInformant:
             "nillable": True,
         },
     )
-    assigned_person: None | CoctMt090102Uv02AssignedPerson = field(
+    assigned_person: CoctMt090102Uv02AssignedPerson | None = field(
         default=None,
         metadata={
             "name": "assignedPerson",
@@ -486,7 +486,7 @@ class RepcMt000301UvInformant:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -523,7 +523,7 @@ class RepcMt000301UvOrganization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -567,7 +567,7 @@ class RepcMt000301UvOrganization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -604,7 +604,7 @@ class RepcMt000301UvPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -620,14 +620,14 @@ class RepcMt000301UvPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | TsExplicit = field(
+    time: TsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -635,7 +635,7 @@ class RepcMt000301UvPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient1: None | CoctMt050000Uv01Patient = field(
+    patient1: CoctMt050000Uv01Patient | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -643,7 +643,7 @@ class RepcMt000301UvPerformer:
             "nillable": True,
         },
     )
-    employee: None | CoctMt910000UvEmployee = field(
+    employee: CoctMt910000UvEmployee | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -651,7 +651,7 @@ class RepcMt000301UvPerformer:
             "nillable": True,
         },
     )
-    student: None | CoctMt910000UvStudent = field(
+    student: CoctMt910000UvStudent | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -659,7 +659,7 @@ class RepcMt000301UvPerformer:
             "nillable": True,
         },
     )
-    personal_relationship: None | CoctMt910000UvPersonalRelationship = field(
+    personal_relationship: CoctMt910000UvPersonalRelationship | None = field(
         default=None,
         metadata={
             "name": "personalRelationship",
@@ -668,7 +668,7 @@ class RepcMt000301UvPerformer:
             "nillable": True,
         },
     )
-    care_giver: None | CoctMt910000UvCareGiver = field(
+    care_giver: CoctMt910000UvCareGiver | None = field(
         default=None,
         metadata={
             "name": "careGiver",
@@ -677,7 +677,7 @@ class RepcMt000301UvPerformer:
             "nillable": True,
         },
     )
-    responsible_party: None | CoctMt040200Uv01ResponsibleParty = field(
+    responsible_party: CoctMt040200Uv01ResponsibleParty | None = field(
         default=None,
         metadata={
             "name": "responsibleParty",
@@ -686,7 +686,7 @@ class RepcMt000301UvPerformer:
             "nillable": True,
         },
     )
-    assigned_person: None | CoctMt090102Uv02AssignedPerson = field(
+    assigned_person: CoctMt090102Uv02AssignedPerson | None = field(
         default=None,
         metadata={
             "name": "assignedPerson",
@@ -695,7 +695,7 @@ class RepcMt000301UvPerformer:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -730,7 +730,7 @@ class RepcMt000301UvPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -753,14 +753,14 @@ class RepcMt000301UvPlace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    addr: None | AdExplicit = field(
+    addr: AdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -797,7 +797,7 @@ class RepcMt000301UvRecordTarget:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -813,7 +813,7 @@ class RepcMt000301UvRecordTarget:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient: None | CoctMt050000Uv01Patient = field(
+    patient: CoctMt050000Uv01Patient | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -821,7 +821,7 @@ class RepcMt000301UvRecordTarget:
             "nillable": True,
         },
     )
-    maintained_entity: None | RepcMt000700Uv01MaintainedEntity = field(
+    maintained_entity: RepcMt000700Uv01MaintainedEntity | None = field(
         default=None,
         metadata={
             "name": "maintainedEntity",
@@ -830,7 +830,7 @@ class RepcMt000301UvRecordTarget:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -868,7 +868,7 @@ class RepcMt000301UvResponsibleParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -884,7 +884,7 @@ class RepcMt000301UvResponsibleParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090102Uv02AssignedPerson = field(
+    assigned_person: CoctMt090102Uv02AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -892,7 +892,7 @@ class RepcMt000301UvResponsibleParty:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -923,7 +923,7 @@ class RepcMt000301UvResponsibleParty2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -939,7 +939,7 @@ class RepcMt000301UvResponsibleParty2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090102Uv02AssignedPerson = field(
+    assigned_person: CoctMt090102Uv02AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -947,7 +947,7 @@ class RepcMt000301UvResponsibleParty2:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -963,7 +963,7 @@ class RepcMt000301UvResponsibleParty2:
             "required": True,
         },
     )
-    context_control_code: None | ContextControl = field(
+    context_control_code: ContextControl | None = field(
         default=None,
         metadata={
             "name": "contextControlCode",
@@ -985,7 +985,7 @@ class RepcMt000301UvSeverityObservation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1020,7 +1020,7 @@ class RepcMt000301UvSeverityObservation:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1058,7 +1058,7 @@ class RepcMt000301UvSubject2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1074,7 +1074,7 @@ class RepcMt000301UvSubject2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    awareness_code: None | Ce = field(
+    awareness_code: Ce | None = field(
         default=None,
         metadata={
             "name": "awarenessCode",
@@ -1082,7 +1082,7 @@ class RepcMt000301UvSubject2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient1: None | CoctMt050000Uv01Patient = field(
+    patient1: CoctMt050000Uv01Patient | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1090,7 +1090,7 @@ class RepcMt000301UvSubject2:
             "nillable": True,
         },
     )
-    maintained_entity1: None | RepcMt000700Uv01MaintainedEntity = field(
+    maintained_entity1: RepcMt000700Uv01MaintainedEntity | None = field(
         default=None,
         metadata={
             "name": "maintainedEntity1",
@@ -1099,7 +1099,7 @@ class RepcMt000301UvSubject2:
             "nillable": True,
         },
     )
-    employee: None | CoctMt910000UvEmployee = field(
+    employee: CoctMt910000UvEmployee | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1107,7 +1107,7 @@ class RepcMt000301UvSubject2:
             "nillable": True,
         },
     )
-    student: None | CoctMt910000UvStudent = field(
+    student: CoctMt910000UvStudent | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1115,7 +1115,7 @@ class RepcMt000301UvSubject2:
             "nillable": True,
         },
     )
-    personal_relationship: None | CoctMt910000UvPersonalRelationship = field(
+    personal_relationship: CoctMt910000UvPersonalRelationship | None = field(
         default=None,
         metadata={
             "name": "personalRelationship",
@@ -1124,7 +1124,7 @@ class RepcMt000301UvSubject2:
             "nillable": True,
         },
     )
-    care_giver: None | CoctMt910000UvCareGiver = field(
+    care_giver: CoctMt910000UvCareGiver | None = field(
         default=None,
         metadata={
             "name": "careGiver",
@@ -1133,7 +1133,7 @@ class RepcMt000301UvSubject2:
             "nillable": True,
         },
     )
-    responsible_party: None | CoctMt040200Uv01ResponsibleParty = field(
+    responsible_party: CoctMt040200Uv01ResponsibleParty | None = field(
         default=None,
         metadata={
             "name": "responsibleParty",
@@ -1142,7 +1142,7 @@ class RepcMt000301UvSubject2:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1179,7 +1179,7 @@ class RepcMt000301UvSupport:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1195,7 +1195,7 @@ class RepcMt000301UvSupport:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    act_reference1: None | RepcMt000100Uv01ActReference = field(
+    act_reference1: RepcMt000100Uv01ActReference | None = field(
         default=None,
         metadata={
             "name": "actReference1",
@@ -1203,35 +1203,35 @@ class RepcMt000301UvSupport:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    act: None | RepcMt000100Uv01Act = field(
+    act: RepcMt000100Uv01Act | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    encounter: None | RepcMt000100Uv01Encounter = field(
+    encounter: RepcMt000100Uv01Encounter | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    observation: None | RepcMt000100Uv01Observation = field(
+    observation: RepcMt000100Uv01Observation | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    organizer: None | RepcMt000100Uv01Organizer = field(
+    organizer: RepcMt000100Uv01Organizer | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    procedure: None | RepcMt000100Uv01Procedure = field(
+    procedure: RepcMt000100Uv01Procedure | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1239,7 +1239,7 @@ class RepcMt000301UvSupport:
         },
     )
     substance_administration: (
-        None | RepcMt000100Uv01SubstanceAdministration
+        RepcMt000100Uv01SubstanceAdministration | None
     ) = field(
         default=None,
         metadata={
@@ -1248,14 +1248,14 @@ class RepcMt000301UvSupport:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    supply: None | RepcMt000100Uv01Supply = field(
+    supply: RepcMt000100Uv01Supply | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1301,7 +1301,7 @@ class RepcMt000301UvVerifier:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1317,7 +1317,7 @@ class RepcMt000301UvVerifier:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    note_text: None | EdExplicit = field(
+    note_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "noteText",
@@ -1325,14 +1325,14 @@ class RepcMt000301UvVerifier:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | TsExplicit = field(
+    time: TsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -1340,7 +1340,7 @@ class RepcMt000301UvVerifier:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_code: None | Ce = field(
+    signature_code: Ce | None = field(
         default=None,
         metadata={
             "name": "signatureCode",
@@ -1348,7 +1348,7 @@ class RepcMt000301UvVerifier:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_text: None | EdExplicit = field(
+    signature_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "signatureText",
@@ -1356,7 +1356,7 @@ class RepcMt000301UvVerifier:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090102Uv02AssignedPerson = field(
+    assigned_person: CoctMt090102Uv02AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -1364,7 +1364,7 @@ class RepcMt000301UvVerifier:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1399,7 +1399,7 @@ class RepcMt000301UvAnnotation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1428,7 +1428,7 @@ class RepcMt000301UvAnnotation:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    author: list[None | RepcMt000301UvAuthor] = field(
+    author: list[RepcMt000301UvAuthor | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -1436,7 +1436,7 @@ class RepcMt000301UvAnnotation:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1474,7 +1474,7 @@ class RepcMt000301UvConditionNodeEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1490,14 +1490,14 @@ class RepcMt000301UvConditionNodeEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | Ii = field(
+    id: Ii | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    links: list[None | RepcMt000301UvLinks] = field(
+    links: list[RepcMt000301UvLinks | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -1513,7 +1513,7 @@ class RepcMt000301UvConditionNodeEvent:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1553,7 +1553,7 @@ class RepcMt000301UvControlActEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1569,7 +1569,7 @@ class RepcMt000301UvControlActEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | Ii = field(
+    id: Ii | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1596,7 +1596,7 @@ class RepcMt000301UvControlActEvent:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    reason_code: None | Cv = field(
+    reason_code: Cv | None = field(
         default=None,
         metadata={
             "name": "reasonCode",
@@ -1604,7 +1604,7 @@ class RepcMt000301UvControlActEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    responsible_party: None | RepcMt000301UvResponsibleParty = field(
+    responsible_party: RepcMt000301UvResponsibleParty | None = field(
         default=None,
         metadata={
             "name": "responsibleParty",
@@ -1613,7 +1613,7 @@ class RepcMt000301UvControlActEvent:
             "nillable": True,
         },
     )
-    author: list[None | RepcMt000301UvAuthor] = field(
+    author: list[RepcMt000301UvAuthor | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -1622,7 +1622,7 @@ class RepcMt000301UvControlActEvent:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1660,7 +1660,7 @@ class RepcMt000301UvHealthCareFacility:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1676,21 +1676,21 @@ class RepcMt000301UvHealthCareFacility:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | Ii = field(
+    id: Ii | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    location: None | RepcMt000301UvPlace = field(
+    location: RepcMt000301UvPlace | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1698,7 +1698,7 @@ class RepcMt000301UvHealthCareFacility:
             "nillable": True,
         },
     )
-    service_provider_organization: None | RepcMt000301UvOrganization = field(
+    service_provider_organization: RepcMt000301UvOrganization | None = field(
         default=None,
         metadata={
             "name": "serviceProviderOrganization",
@@ -1707,7 +1707,7 @@ class RepcMt000301UvHealthCareFacility:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1735,7 +1735,7 @@ class RepcMt000301UvSubject1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1751,7 +1751,7 @@ class RepcMt000301UvSubject1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    severity_observation: None | RepcMt000301UvSeverityObservation = field(
+    severity_observation: RepcMt000301UvSeverityObservation | None = field(
         metadata={
             "name": "severityObservation",
             "type": "Element",
@@ -1759,7 +1759,7 @@ class RepcMt000301UvSubject1:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1825,7 +1825,7 @@ class RepcMt000301UvConditionNamed:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1841,7 +1841,7 @@ class RepcMt000301UvConditionNamed:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    condition_node_event: None | RepcMt000301UvConditionNodeEvent = field(
+    condition_node_event: RepcMt000301UvConditionNodeEvent | None = field(
         metadata={
             "name": "conditionNodeEvent",
             "type": "Element",
@@ -1849,7 +1849,7 @@ class RepcMt000301UvConditionNamed:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1886,7 +1886,7 @@ class RepcMt000301UvConditionNamed:
             "pattern": r"[^\s]+",
         },
     )
-    context_control_code: None | ContextControl = field(
+    context_control_code: ContextControl | None = field(
         default=None,
         metadata={
             "name": "contextControlCode",
@@ -1916,7 +1916,7 @@ class RepcMt000301UvLinks:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1932,7 +1932,7 @@ class RepcMt000301UvLinks:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    condition_node_event: None | RepcMt000301UvConditionNodeEvent = field(
+    condition_node_event: RepcMt000301UvConditionNodeEvent | None = field(
         metadata={
             "name": "conditionNodeEvent",
             "type": "Element",
@@ -1940,7 +1940,7 @@ class RepcMt000301UvLinks:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1992,7 +1992,7 @@ class RepcMt000301UvLocation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2008,7 +2008,7 @@ class RepcMt000301UvLocation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    health_care_facility: None | RepcMt000301UvHealthCareFacility = field(
+    health_care_facility: RepcMt000301UvHealthCareFacility | None = field(
         metadata={
             "name": "healthCareFacility",
             "type": "Element",
@@ -2016,7 +2016,7 @@ class RepcMt000301UvLocation:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2029,7 +2029,7 @@ class RepcMt000301UvLocation:
             "type": "Attribute",
         }
     )
-    context_control_code: None | ContextControl = field(
+    context_control_code: ContextControl | None = field(
         default=None,
         metadata={
             "name": "contextControlCode",
@@ -2051,7 +2051,7 @@ class RepcMt000301UvSubject3:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2067,14 +2067,14 @@ class RepcMt000301UvSubject3:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    annotation: None | RepcMt000301UvAnnotation = field(
+    annotation: RepcMt000301UvAnnotation | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2140,7 +2140,7 @@ class RepcMt000301UvSubject5:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2156,7 +2156,7 @@ class RepcMt000301UvSubject5:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    control_act_event: None | RepcMt000301UvControlActEvent = field(
+    control_act_event: RepcMt000301UvControlActEvent | None = field(
         metadata={
             "name": "controlActEvent",
             "type": "Element",
@@ -2164,7 +2164,7 @@ class RepcMt000301UvSubject5:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2230,7 +2230,7 @@ class RepcMt000301UvConditionEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2260,14 +2260,14 @@ class RepcMt000301UvConditionEvent:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -2283,7 +2283,7 @@ class RepcMt000301UvConditionEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    confidentiality_code: None | Cv = field(
+    confidentiality_code: Cv | None = field(
         default=None,
         metadata={
             "name": "confidentialityCode",
@@ -2291,7 +2291,7 @@ class RepcMt000301UvConditionEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    uncertainty_code: None | Cv = field(
+    uncertainty_code: Cv | None = field(
         default=None,
         metadata={
             "name": "uncertaintyCode",
@@ -2299,14 +2299,14 @@ class RepcMt000301UvConditionEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: None | AnyType = field(
+    value: AnyType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | RepcMt000301UvSubject2 = field(
+    subject: RepcMt000301UvSubject2 | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2314,7 +2314,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    record_target: None | RepcMt000301UvRecordTarget = field(
+    record_target: RepcMt000301UvRecordTarget | None = field(
         default=None,
         metadata={
             "name": "recordTarget",
@@ -2323,7 +2323,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    responsible_party: None | RepcMt000301UvResponsibleParty2 = field(
+    responsible_party: RepcMt000301UvResponsibleParty2 | None = field(
         default=None,
         metadata={
             "name": "responsibleParty",
@@ -2332,7 +2332,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    performer: list[None | RepcMt000301UvPerformer] = field(
+    performer: list[RepcMt000301UvPerformer | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2340,7 +2340,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    author: list[None | RepcMt000301UvAuthor] = field(
+    author: list[RepcMt000301UvAuthor | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2348,7 +2348,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    data_enterer: None | RepcMt000301UvDataEnterer = field(
+    data_enterer: RepcMt000301UvDataEnterer | None = field(
         default=None,
         metadata={
             "name": "dataEnterer",
@@ -2357,7 +2357,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    informant: list[None | RepcMt000301UvInformant] = field(
+    informant: list[RepcMt000301UvInformant | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2365,7 +2365,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    verifier: list[None | RepcMt000301UvVerifier] = field(
+    verifier: list[RepcMt000301UvVerifier | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2373,7 +2373,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    location: list[None | RepcMt000301UvLocation] = field(
+    location: list[RepcMt000301UvLocation | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2381,7 +2381,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    replacement_of: None | RepcMt000301UvReplacementOf = field(
+    replacement_of: RepcMt000301UvReplacementOf | None = field(
         default=None,
         metadata={
             "name": "replacementOf",
@@ -2390,7 +2390,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    sequel_to: list[None | RepcMt000301UvSequelTo] = field(
+    sequel_to: list[RepcMt000301UvSequelTo | None] = field(
         default_factory=list,
         metadata={
             "name": "sequelTo",
@@ -2399,7 +2399,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    component: list[None | RepcMt000301UvComponent] = field(
+    component: list[RepcMt000301UvComponent | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2407,7 +2407,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    subject_of1: None | RepcMt000301UvSubject5 = field(
+    subject_of1: RepcMt000301UvSubject5 | None = field(
         default=None,
         metadata={
             "name": "subjectOf1",
@@ -2416,7 +2416,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    subject_of2: None | RepcMt000301UvSubject1 = field(
+    subject_of2: RepcMt000301UvSubject1 | None = field(
         default=None,
         metadata={
             "name": "subjectOf2",
@@ -2425,7 +2425,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    subject_of3: list[None | RepcMt000301UvSubject3] = field(
+    subject_of3: list[RepcMt000301UvSubject3 | None] = field(
         default_factory=list,
         metadata={
             "name": "subjectOf3",
@@ -2434,7 +2434,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    assigned_condition_name: None | RepcMt000301UvConditionNamed = field(
+    assigned_condition_name: RepcMt000301UvConditionNamed | None = field(
         default=None,
         metadata={
             "name": "assignedConditionName",
@@ -2443,7 +2443,7 @@ class RepcMt000301UvConditionEvent:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2466,7 +2466,7 @@ class RepcMt000301UvConditionEvent:
             "type": "Attribute",
         },
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -2489,7 +2489,7 @@ class RepcMt000301UvReplacementOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2505,7 +2505,7 @@ class RepcMt000301UvReplacementOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    condition_event: None | RepcMt000301UvConditionEvent = field(
+    condition_event: RepcMt000301UvConditionEvent | None = field(
         metadata={
             "name": "conditionEvent",
             "type": "Element",
@@ -2513,7 +2513,7 @@ class RepcMt000301UvReplacementOf:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2579,7 +2579,7 @@ class RepcMt000301UvSequelTo:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2595,7 +2595,7 @@ class RepcMt000301UvSequelTo:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    condition_event: None | RepcMt000301UvConditionEvent = field(
+    condition_event: RepcMt000301UvConditionEvent | None = field(
         metadata={
             "name": "conditionEvent",
             "type": "Element",
@@ -2603,7 +2603,7 @@ class RepcMt000301UvSequelTo:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

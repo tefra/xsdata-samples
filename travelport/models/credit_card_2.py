@@ -25,7 +25,7 @@ class CreditCard2(TypeCreditCardType2):
         name = "CreditCard"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    extract_indicator: None | bool = field(
+    extract_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "ExtractIndicator",

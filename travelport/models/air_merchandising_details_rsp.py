@@ -28,7 +28,7 @@ class AirMerchandisingDetailsRsp(BaseRsp1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
@@ -44,7 +44,7 @@ class AirMerchandisingDetailsRsp(BaseRsp1):
         },
     )
     unassociated_booking_code_list: (
-        None | AirMerchandisingDetailsRsp.UnassociatedBookingCodeList
+        AirMerchandisingDetailsRsp.UnassociatedBookingCodeList | None
     ) = field(
         default=None,
         metadata={

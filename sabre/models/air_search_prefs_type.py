@@ -95,7 +95,7 @@ class AirSearchPrefsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    flight_type_pref: None | FlightTypePrefType = field(
+    flight_type_pref: FlightTypePrefType | None = field(
         default=None,
         metadata={
             "name": "FlightTypePref",
@@ -139,7 +139,7 @@ class AirSearchPrefsType:
             "max_occurs": 3,
         },
     )
-    tpa_extensions: None | AirSearchPrefsType.TpaExtensions = field(
+    tpa_extensions: AirSearchPrefsType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -147,7 +147,7 @@ class AirSearchPrefsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    ancillary_fees: None | AirSearchPrefsType.AncillaryFees = field(
+    ancillary_fees: AirSearchPrefsType.AncillaryFees | None = field(
         default=None,
         metadata={
             "name": "AncillaryFees",
@@ -164,7 +164,7 @@ class AirSearchPrefsType:
         },
     )
     spanish_family_discount: (
-        None | AirSearchPrefsType.SpanishFamilyDiscount
+        AirSearchPrefsType.SpanishFamilyDiscount | None
     ) = field(
         default=None,
         metadata={
@@ -173,7 +173,7 @@ class AirSearchPrefsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    interline_brands: None | InterlineBrandsType = field(
+    interline_brands: InterlineBrandsType | None = field(
         default=None,
         metadata={
             "name": "InterlineBrands",
@@ -188,7 +188,7 @@ class AirSearchPrefsType:
             "type": "Attribute",
         },
     )
-    on_time_rate: None | Decimal = field(
+    on_time_rate: Decimal | None = field(
         default=None,
         metadata={
             "name": "OnTimeRate",
@@ -211,7 +211,7 @@ class AirSearchPrefsType:
             "type": "Attribute",
         },
     )
-    max_stops_quantity: None | int = field(
+    max_stops_quantity: int | None = field(
         default=None,
         metadata={
             "name": "MaxStopsQuantity",
@@ -257,7 +257,7 @@ class AirSearchPrefsType:
                 results.
         """
 
-        adv_res_ticketing: None | AdvResTicketingType = field(
+        adv_res_ticketing: AdvResTicketingType | None = field(
             default=None,
             metadata={
                 "name": "AdvResTicketing",
@@ -265,7 +265,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        stay_restrictions: None | StayRestrictionsType = field(
+        stay_restrictions: StayRestrictionsType | None = field(
             default=None,
             metadata={
                 "name": "StayRestrictions",
@@ -273,7 +273,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        voluntary_changes: None | VoluntaryChangesType = field(
+        voluntary_changes: VoluntaryChangesType | None = field(
             default=None,
             metadata={
                 "name": "VoluntaryChanges",
@@ -418,7 +418,7 @@ class AirSearchPrefsType:
             retailer_rules:
         """
 
-        departure_window: None | str = field(
+        departure_window: str | None = field(
             default=None,
             metadata={
                 "name": "DepartureWindow",
@@ -427,7 +427,7 @@ class AirSearchPrefsType:
                 "pattern": r"([0-2][0-9][0-5][0-9]){2}",
             },
         )
-        arrival_window: None | str = field(
+        arrival_window: str | None = field(
             default=None,
             metadata={
                 "name": "ArrivalWindow",
@@ -462,7 +462,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        num_trips: None | NumTripsType = field(
+        num_trips: NumTripsType | None = field(
             default=None,
             metadata={
                 "name": "NumTrips",
@@ -470,7 +470,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        alt_cities_combinations: None | AltCitiesCombinationsType = field(
+        alt_cities_combinations: AltCitiesCombinationsType | None = field(
             default=None,
             metadata={
                 "name": "AltCitiesCombinations",
@@ -479,7 +479,7 @@ class AirSearchPrefsType:
             },
         )
         num_trips_with_routing: (
-            None | AirSearchPrefsType.TpaExtensions.NumTripsWithRouting
+            AirSearchPrefsType.TpaExtensions.NumTripsWithRouting | None
         ) = field(
             default=None,
             metadata={
@@ -489,7 +489,7 @@ class AirSearchPrefsType:
             },
         )
         online_indicator: (
-            None | AirSearchPrefsType.TpaExtensions.OnlineIndicator
+            AirSearchPrefsType.TpaExtensions.OnlineIndicator | None
         ) = field(
             default=None,
             metadata={
@@ -499,7 +499,7 @@ class AirSearchPrefsType:
             },
         )
         interline_indicator: (
-            None | AirSearchPrefsType.TpaExtensions.InterlineIndicator
+            AirSearchPrefsType.TpaExtensions.InterlineIndicator | None
         ) = field(
             default=None,
             metadata={
@@ -508,7 +508,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        trip_type: None | AirSearchPrefsType.TpaExtensions.TripType = field(
+        trip_type: AirSearchPrefsType.TpaExtensions.TripType | None = field(
             default=None,
             metadata={
                 "name": "TripType",
@@ -516,7 +516,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        max_price: None | AirSearchPrefsType.TpaExtensions.MaxPrice = field(
+        max_price: AirSearchPrefsType.TpaExtensions.MaxPrice | None = field(
             default=None,
             metadata={
                 "name": "MaxPrice",
@@ -524,7 +524,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        content_type: None | AirSearchPrefsType.TpaExtensions.ContentType = (
+        content_type: AirSearchPrefsType.TpaExtensions.ContentType | None = (
             field(
                 default=None,
                 metadata={
@@ -535,7 +535,7 @@ class AirSearchPrefsType:
             )
         )
         domestic_layover_time: (
-            None | AirSearchPrefsType.TpaExtensions.DomesticLayoverTime
+            AirSearchPrefsType.TpaExtensions.DomesticLayoverTime | None
         ) = field(
             default=None,
             metadata={
@@ -545,7 +545,7 @@ class AirSearchPrefsType:
             },
         )
         long_connect_time: (
-            None | AirSearchPrefsType.TpaExtensions.LongConnectTime
+            AirSearchPrefsType.TpaExtensions.LongConnectTime | None
         ) = field(
             default=None,
             metadata={
@@ -555,7 +555,7 @@ class AirSearchPrefsType:
             },
         )
         long_connect_points: (
-            None | AirSearchPrefsType.TpaExtensions.LongConnectPoints
+            AirSearchPrefsType.TpaExtensions.LongConnectPoints | None
         ) = field(
             default=None,
             metadata={
@@ -565,7 +565,7 @@ class AirSearchPrefsType:
             },
         )
         air_service_only: (
-            None | AirSearchPrefsType.TpaExtensions.AirServiceOnly
+            AirSearchPrefsType.TpaExtensions.AirServiceOnly | None
         ) = field(
             default=None,
             metadata={
@@ -575,7 +575,7 @@ class AirSearchPrefsType:
             },
         )
         jet_service_only: (
-            None | AirSearchPrefsType.TpaExtensions.JetServiceOnly
+            AirSearchPrefsType.TpaExtensions.JetServiceOnly | None
         ) = field(
             default=None,
             metadata={
@@ -585,7 +585,7 @@ class AirSearchPrefsType:
             },
         )
         same_connection_airport_only: (
-            None | AirSearchPrefsType.TpaExtensions.SameConnectionAirportOnly
+            AirSearchPrefsType.TpaExtensions.SameConnectionAirportOnly | None
         ) = field(
             default=None,
             metadata={
@@ -595,7 +595,7 @@ class AirSearchPrefsType:
             },
         )
         same_origin_airport_only: (
-            None | AirSearchPrefsType.TpaExtensions.SameOriginAirportOnly
+            AirSearchPrefsType.TpaExtensions.SameOriginAirportOnly | None
         ) = field(
             default=None,
             metadata={
@@ -605,7 +605,7 @@ class AirSearchPrefsType:
             },
         )
         same_turnaround_airport_only: (
-            None | AirSearchPrefsType.TpaExtensions.SameTurnaroundAirportOnly
+            AirSearchPrefsType.TpaExtensions.SameTurnaroundAirportOnly | None
         ) = field(
             default=None,
             metadata={
@@ -615,7 +615,7 @@ class AirSearchPrefsType:
             },
         )
         aircraft_type_penalty: (
-            None | AirSearchPrefsType.TpaExtensions.AircraftTypePenalty
+            AirSearchPrefsType.TpaExtensions.AircraftTypePenalty | None
         ) = field(
             default=None,
             metadata={
@@ -625,7 +625,7 @@ class AirSearchPrefsType:
             },
         )
         alternate_airport_penalty: (
-            None | AirSearchPrefsType.TpaExtensions.AlternateAirportPenalty
+            AirSearchPrefsType.TpaExtensions.AlternateAirportPenalty | None
         ) = field(
             default=None,
             metadata={
@@ -635,7 +635,7 @@ class AirSearchPrefsType:
             },
         )
         fare_amount_threshold: (
-            None | AirSearchPrefsType.TpaExtensions.FareAmountThreshold
+            AirSearchPrefsType.TpaExtensions.FareAmountThreshold | None
         ) = field(
             default=None,
             metadata={
@@ -645,7 +645,7 @@ class AirSearchPrefsType:
             },
         )
         num_of_low_fare_sol: (
-            None | AirSearchPrefsType.TpaExtensions.NumOfLowFareSol
+            AirSearchPrefsType.TpaExtensions.NumOfLowFareSol | None
         ) = field(
             default=None,
             metadata={
@@ -655,7 +655,7 @@ class AirSearchPrefsType:
             },
         )
         num_of_must_price_onl_sol: (
-            None | AirSearchPrefsType.TpaExtensions.NumOfMustPriceOnlSol
+            AirSearchPrefsType.TpaExtensions.NumOfMustPriceOnlSol | None
         ) = field(
             default=None,
             metadata={
@@ -665,7 +665,7 @@ class AirSearchPrefsType:
             },
         )
         num_of_must_price_inrl_sol: (
-            None | AirSearchPrefsType.TpaExtensions.NumOfMustPriceInrlSol
+            AirSearchPrefsType.TpaExtensions.NumOfMustPriceInrlSol | None
         ) = field(
             default=None,
             metadata={
@@ -675,7 +675,7 @@ class AirSearchPrefsType:
             },
         )
         num_of_must_price_nstp_onl_sol: (
-            None | AirSearchPrefsType.TpaExtensions.NumOfMustPriceNstpOnlSol
+            AirSearchPrefsType.TpaExtensions.NumOfMustPriceNstpOnlSol | None
         ) = field(
             default=None,
             metadata={
@@ -685,7 +685,7 @@ class AirSearchPrefsType:
             },
         )
         num_of_must_price_nstp_inrl_sol: (
-            None | AirSearchPrefsType.TpaExtensions.NumOfMustPriceNstpInrlSol
+            AirSearchPrefsType.TpaExtensions.NumOfMustPriceNstpInrlSol | None
         ) = field(
             default=None,
             metadata={
@@ -695,7 +695,7 @@ class AirSearchPrefsType:
             },
         )
         num_of_must_price_sstop_onl_sol: (
-            None | AirSearchPrefsType.TpaExtensions.NumOfMustPriceSstopOnlSol
+            AirSearchPrefsType.TpaExtensions.NumOfMustPriceSstopOnlSol | None
         ) = field(
             default=None,
             metadata={
@@ -705,7 +705,7 @@ class AirSearchPrefsType:
             },
         )
         stp_penalty_in_usd: (
-            None | AirSearchPrefsType.TpaExtensions.StpPenaltyInUsd
+            AirSearchPrefsType.TpaExtensions.StpPenaltyInUsd | None
         ) = field(
             default=None,
             metadata={
@@ -715,7 +715,7 @@ class AirSearchPrefsType:
             },
         )
         dur_penalty_in_usd: (
-            None | AirSearchPrefsType.TpaExtensions.DurPenaltyInUsd
+            AirSearchPrefsType.TpaExtensions.DurPenaltyInUsd | None
         ) = field(
             default=None,
             metadata={
@@ -725,7 +725,7 @@ class AirSearchPrefsType:
             },
         )
         dep_penalty_in_usd: (
-            None | AirSearchPrefsType.TpaExtensions.DepPenaltyInUsd
+            AirSearchPrefsType.TpaExtensions.DepPenaltyInUsd | None
         ) = field(
             default=None,
             metadata={
@@ -735,8 +735,8 @@ class AirSearchPrefsType:
             },
         )
         max_allowed_must_price_overage_per_crr: (
-            None
-            | AirSearchPrefsType.TpaExtensions.MaxAllowedMustPriceOveragePerCrr
+            AirSearchPrefsType.TpaExtensions.MaxAllowedMustPriceOveragePerCrr
+            | None
         ) = field(
             default=None,
             metadata={
@@ -746,7 +746,7 @@ class AirSearchPrefsType:
             },
         )
         flt_opt_must_price_reuse_limit: (
-            None | AirSearchPrefsType.TpaExtensions.FltOptMustPriceReuseLimit
+            AirSearchPrefsType.TpaExtensions.FltOptMustPriceReuseLimit | None
         ) = field(
             default=None,
             metadata={
@@ -756,8 +756,8 @@ class AirSearchPrefsType:
             },
         )
         upper_bound_must_price_factor_for_not_non_stp: (
-            None
-            | AirSearchPrefsType.TpaExtensions.UpperBoundMustPriceFactorForNotNonStp
+            AirSearchPrefsType.TpaExtensions.UpperBoundMustPriceFactorForNotNonStp
+            | None
         ) = field(
             default=None,
             metadata={
@@ -767,7 +767,7 @@ class AirSearchPrefsType:
             },
         )
         upper_bound_lfsfactor: (
-            None | AirSearchPrefsType.TpaExtensions.UpperBoundLfsfactor
+            AirSearchPrefsType.TpaExtensions.UpperBoundLfsfactor | None
         ) = field(
             default=None,
             metadata={
@@ -777,8 +777,8 @@ class AirSearchPrefsType:
             },
         )
         num_of_must_price_nstp1_stp_onl_sol: (
-            None
-            | AirSearchPrefsType.TpaExtensions.NumOfMustPriceNstp1StpOnlSol
+            AirSearchPrefsType.TpaExtensions.NumOfMustPriceNstp1StpOnlSol
+            | None
         ) = field(
             default=None,
             metadata={
@@ -788,8 +788,8 @@ class AirSearchPrefsType:
             },
         )
         num_of_must_price_nstp1_stp_inrl_sol: (
-            None
-            | AirSearchPrefsType.TpaExtensions.NumOfMustPriceNstp1StpInrlSol
+            AirSearchPrefsType.TpaExtensions.NumOfMustPriceNstp1StpInrlSol
+            | None
         ) = field(
             default=None,
             metadata={
@@ -799,8 +799,8 @@ class AirSearchPrefsType:
             },
         )
         upper_bound_must_price_factor_for_non_stp: (
-            None
-            | AirSearchPrefsType.TpaExtensions.UpperBoundMustPriceFactorForNonStp
+            AirSearchPrefsType.TpaExtensions.UpperBoundMustPriceFactorForNonStp
+            | None
         ) = field(
             default=None,
             metadata={
@@ -810,8 +810,8 @@ class AirSearchPrefsType:
             },
         )
         max_allowed_lfsoverage_per_crr_percent: (
-            None
-            | AirSearchPrefsType.TpaExtensions.MaxAllowedLfsoveragePerCrrPercent
+            AirSearchPrefsType.TpaExtensions.MaxAllowedLfsoveragePerCrrPercent
+            | None
         ) = field(
             default=None,
             metadata={
@@ -821,8 +821,8 @@ class AirSearchPrefsType:
             },
         )
         target_min_num_of_lfsonl_sol_per_crr: (
-            None
-            | AirSearchPrefsType.TpaExtensions.TargetMinNumOfLfsonlSolPerCrr
+            AirSearchPrefsType.TpaExtensions.TargetMinNumOfLfsonlSolPerCrr
+            | None
         ) = field(
             default=None,
             metadata={
@@ -832,8 +832,8 @@ class AirSearchPrefsType:
             },
         )
         target_min_num_of_lfstot_onl_sol_percent: (
-            None
-            | AirSearchPrefsType.TpaExtensions.TargetMinNumOfLfstotOnlSolPercent
+            AirSearchPrefsType.TpaExtensions.TargetMinNumOfLfstotOnlSolPercent
+            | None
         ) = field(
             default=None,
             metadata={
@@ -843,8 +843,8 @@ class AirSearchPrefsType:
             },
         )
         flt_opt_lfsreuse_limit_for_non_avs: (
-            None
-            | AirSearchPrefsType.TpaExtensions.FltOptLfsreuseLimitForNonAvs
+            AirSearchPrefsType.TpaExtensions.FltOptLfsreuseLimitForNonAvs
+            | None
         ) = field(
             default=None,
             metadata={
@@ -854,7 +854,7 @@ class AirSearchPrefsType:
             },
         )
         flt_opt_lfsreuse_limit_for_avs: (
-            None | AirSearchPrefsType.TpaExtensions.FltOptLfsreuseLimitForAvs
+            AirSearchPrefsType.TpaExtensions.FltOptLfsreuseLimitForAvs | None
         ) = field(
             default=None,
             metadata={
@@ -864,7 +864,7 @@ class AirSearchPrefsType:
             },
         )
         avs_penalty_crrs: (
-            None | AirSearchPrefsType.TpaExtensions.AvsPenaltyCrrs
+            AirSearchPrefsType.TpaExtensions.AvsPenaltyCrrs | None
         ) = field(
             default=None,
             metadata={
@@ -874,7 +874,7 @@ class AirSearchPrefsType:
             },
         )
         max_num_of_non_stp_onl_sol: (
-            None | AirSearchPrefsType.TpaExtensions.MaxNumOfNonStpOnlSol
+            AirSearchPrefsType.TpaExtensions.MaxNumOfNonStpOnlSol | None
         ) = field(
             default=None,
             metadata={
@@ -884,7 +884,7 @@ class AirSearchPrefsType:
             },
         )
         max_num_of_non_stp_inrl_sol: (
-            None | AirSearchPrefsType.TpaExtensions.MaxNumOfNonStpInrlSol
+            AirSearchPrefsType.TpaExtensions.MaxNumOfNonStpInrlSol | None
         ) = field(
             default=None,
             metadata={
@@ -894,7 +894,7 @@ class AirSearchPrefsType:
             },
         )
         max_num_of_single_stp_onl_sol: (
-            None | AirSearchPrefsType.TpaExtensions.MaxNumOfSingleStpOnlSol
+            AirSearchPrefsType.TpaExtensions.MaxNumOfSingleStpOnlSol | None
         ) = field(
             default=None,
             metadata={
@@ -904,7 +904,7 @@ class AirSearchPrefsType:
             },
         )
         max_num_of2_plus_stp_sol: (
-            None | AirSearchPrefsType.TpaExtensions.MaxNumOf2PlusStpSol
+            AirSearchPrefsType.TpaExtensions.MaxNumOf2PlusStpSol | None
         ) = field(
             default=None,
             metadata={
@@ -914,8 +914,8 @@ class AirSearchPrefsType:
             },
         )
         min_allowed_overage_per_crr_percent: (
-            None
-            | AirSearchPrefsType.TpaExtensions.MinAllowedOveragePerCrrPercent
+            AirSearchPrefsType.TpaExtensions.MinAllowedOveragePerCrrPercent
+            | None
         ) = field(
             default=None,
             metadata={
@@ -925,7 +925,7 @@ class AirSearchPrefsType:
             },
         )
         min_allowed_overage_per_crr: (
-            None | AirSearchPrefsType.TpaExtensions.MinAllowedOveragePerCrr
+            AirSearchPrefsType.TpaExtensions.MinAllowedOveragePerCrr | None
         ) = field(
             default=None,
             metadata={
@@ -935,7 +935,7 @@ class AirSearchPrefsType:
             },
         )
         max_rel_fare_lvl_ofx_for_non_stp: (
-            None | AirSearchPrefsType.TpaExtensions.MaxRelFareLvlOfxForNonStp
+            AirSearchPrefsType.TpaExtensions.MaxRelFareLvlOfxForNonStp | None
         ) = field(
             default=None,
             metadata={
@@ -945,7 +945,7 @@ class AirSearchPrefsType:
             },
         )
         max_rel_fare_lvl_ofx_for_cnx: (
-            None | AirSearchPrefsType.TpaExtensions.MaxRelFareLvlOfxForCnx
+            AirSearchPrefsType.TpaExtensions.MaxRelFareLvlOfxForCnx | None
         ) = field(
             default=None,
             metadata={
@@ -955,7 +955,7 @@ class AirSearchPrefsType:
             },
         )
         num_of_must_price2_plus_stp_sol: (
-            None | AirSearchPrefsType.TpaExtensions.NumOfMustPrice2PlusStpSol
+            AirSearchPrefsType.TpaExtensions.NumOfMustPrice2PlusStpSol | None
         ) = field(
             default=None,
             metadata={
@@ -965,7 +965,7 @@ class AirSearchPrefsType:
             },
         )
         itinerary_number_threshold: (
-            None | AirSearchPrefsType.TpaExtensions.ItineraryNumberThreshold
+            AirSearchPrefsType.TpaExtensions.ItineraryNumberThreshold | None
         ) = field(
             default=None,
             metadata={
@@ -974,7 +974,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        xofares: None | XofaresType = field(
+        xofares: XofaresType | None = field(
             default=None,
             metadata={
                 "name": "XOFares",
@@ -983,7 +983,7 @@ class AirSearchPrefsType:
             },
         )
         exempt_all_taxes: (
-            None | AirSearchPrefsType.TpaExtensions.ExemptAllTaxes
+            AirSearchPrefsType.TpaExtensions.ExemptAllTaxes | None
         ) = field(
             default=None,
             metadata={
@@ -993,7 +993,7 @@ class AirSearchPrefsType:
             },
         )
         exempt_all_taxes_and_fees: (
-            None | AirSearchPrefsType.TpaExtensions.ExemptAllTaxesAndFees
+            AirSearchPrefsType.TpaExtensions.ExemptAllTaxesAndFees | None
         ) = field(
             default=None,
             metadata={
@@ -1002,7 +1002,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        taxes: None | AirSearchPrefsType.TpaExtensions.Taxes = field(
+        taxes: AirSearchPrefsType.TpaExtensions.Taxes | None = field(
             default=None,
             metadata={
                 "name": "Taxes",
@@ -1018,7 +1018,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        flight_stops_as_connections: None | FlightStopsAsConnectionsType = (
+        flight_stops_as_connections: FlightStopsAsConnectionsType | None = (
             field(
                 default=None,
                 metadata={
@@ -1029,7 +1029,7 @@ class AirSearchPrefsType:
             )
         )
         ticketing_sum_of_locals: (
-            None | AirSearchPrefsType.TpaExtensions.TicketingSumOfLocals
+            AirSearchPrefsType.TpaExtensions.TicketingSumOfLocals | None
         ) = field(
             default=None,
             metadata={
@@ -1039,7 +1039,7 @@ class AirSearchPrefsType:
             },
         )
         multi_airport_codes: (
-            None | AirSearchPrefsType.TpaExtensions.MultiAirportCodes
+            AirSearchPrefsType.TpaExtensions.MultiAirportCodes | None
         ) = field(
             default=None,
             metadata={
@@ -1048,7 +1048,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        jump_cabin_logic: None | JumpCabinLogicType = field(
+        jump_cabin_logic: JumpCabinLogicType | None = field(
             default=None,
             metadata={
                 "name": "JumpCabinLogic",
@@ -1056,7 +1056,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        keep_same_cabin: None | KeepSameCabinType = field(
+        keep_same_cabin: KeepSameCabinType | None = field(
             default=None,
             metadata={
                 "name": "KeepSameCabin",
@@ -1064,7 +1064,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        governing_carrier_override: None | GoverningCarrierOverrideType = (
+        governing_carrier_override: GoverningCarrierOverrideType | None = (
             field(
                 default=None,
                 metadata={
@@ -1075,7 +1075,7 @@ class AirSearchPrefsType:
             )
         )
         exclude_call_direct_carriers: (
-            None | AirSearchPrefsType.TpaExtensions.ExcludeCallDirectCarriers
+            AirSearchPrefsType.TpaExtensions.ExcludeCallDirectCarriers | None
         ) = field(
             default=None,
             metadata={
@@ -1084,7 +1084,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        validating_carrier: None | ValidatingCarrierType = field(
+        validating_carrier: ValidatingCarrierType | None = field(
             default=None,
             metadata={
                 "name": "ValidatingCarrier",
@@ -1093,7 +1093,7 @@ class AirSearchPrefsType:
             },
         )
         validating_carrier_check: (
-            None | AirSearchPrefsType.TpaExtensions.ValidatingCarrierCheck
+            AirSearchPrefsType.TpaExtensions.ValidatingCarrierCheck | None
         ) = field(
             default=None,
             metadata={
@@ -1102,7 +1102,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        settlement_method: None | str = field(
+        settlement_method: str | None = field(
             default=None,
             metadata={
                 "name": "SettlementMethod",
@@ -1112,7 +1112,7 @@ class AirSearchPrefsType:
             },
         )
         flight_repeat_limit: (
-            None | AirSearchPrefsType.TpaExtensions.FlightRepeatLimit
+            AirSearchPrefsType.TpaExtensions.FlightRepeatLimit | None
         ) = field(
             default=None,
             metadata={
@@ -1121,7 +1121,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        flexible_fares: None | FlexibleFaresType = field(
+        flexible_fares: FlexibleFaresType | None = field(
             default=None,
             metadata={
                 "name": "FlexibleFares",
@@ -1130,7 +1130,7 @@ class AirSearchPrefsType:
             },
         )
         diversity_parameters: (
-            None | AirSearchPrefsType.TpaExtensions.DiversityParameters
+            AirSearchPrefsType.TpaExtensions.DiversityParameters | None
         ) = field(
             default=None,
             metadata={
@@ -1140,7 +1140,7 @@ class AirSearchPrefsType:
             },
         )
         additional_fare_limit: (
-            None | AirSearchPrefsType.TpaExtensions.AdditionalFareLimit
+            AirSearchPrefsType.TpaExtensions.AdditionalFareLimit | None
         ) = field(
             default=None,
             metadata={
@@ -1150,7 +1150,7 @@ class AirSearchPrefsType:
             },
         )
         fare_focus_rules: (
-            None | AirSearchPrefsType.TpaExtensions.FareFocusRules
+            AirSearchPrefsType.TpaExtensions.FareFocusRules | None
         ) = field(
             default=None,
             metadata={
@@ -1160,7 +1160,7 @@ class AirSearchPrefsType:
             },
         )
         selling_levels: (
-            None | AirSearchPrefsType.TpaExtensions.SellingLevels
+            AirSearchPrefsType.TpaExtensions.SellingLevels | None
         ) = field(
             default=None,
             metadata={
@@ -1169,7 +1169,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        budget: None | AirSearchPrefsType.TpaExtensions.Budget = field(
+        budget: AirSearchPrefsType.TpaExtensions.Budget | None = field(
             default=None,
             metadata={
                 "name": "Budget",
@@ -1178,7 +1178,7 @@ class AirSearchPrefsType:
             },
         )
         options_per_date_pair_list: (
-            None | AirSearchPrefsType.TpaExtensions.OptionsPerDatePairList
+            AirSearchPrefsType.TpaExtensions.OptionsPerDatePairList | None
         ) = field(
             default=None,
             metadata={
@@ -1197,7 +1197,7 @@ class AirSearchPrefsType:
                 },
             )
         )
-        retailer_rules: None | RetailerRulesType = field(
+        retailer_rules: RetailerRulesType | None = field(
             default=None,
             metadata={
                 "name": "RetailerRules",
@@ -1213,7 +1213,7 @@ class AirSearchPrefsType:
                 code: Identifies a company by the company code.
             """
 
-            code: None | str = field(
+            code: str | None = field(
                 default=None,
                 metadata={
                     "name": "Code",
@@ -1236,7 +1236,7 @@ class AirSearchPrefsType:
 
         @dataclass(kw_only=True)
         class TripType:
-            value: None | AirTripType = field(
+            value: AirTripType | None = field(
                 default=None,
                 metadata={
                     "name": "Value",
@@ -1246,7 +1246,7 @@ class AirSearchPrefsType:
 
         @dataclass(kw_only=True)
         class MaxPrice:
-            value: None | Decimal = field(
+            value: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "Value",
@@ -1257,7 +1257,7 @@ class AirSearchPrefsType:
 
         @dataclass(kw_only=True)
         class ContentType:
-            type_value: None | ContentTypeType = field(
+            type_value: ContentTypeType | None = field(
                 default=None,
                 metadata={
                     "name": "Type",
@@ -1276,21 +1276,21 @@ class AirSearchPrefsType:
 
         @dataclass(kw_only=True)
         class LongConnectTime:
-            min: None | int = field(
+            min: int | None = field(
                 default=None,
                 metadata={
                     "name": "Min",
                     "type": "Attribute",
                 },
             )
-            max: None | int = field(
+            max: int | None = field(
                 default=None,
                 metadata={
                     "name": "Max",
                     "type": "Attribute",
                 },
             )
-            enable: None | bool = field(
+            enable: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Enable",
@@ -1300,14 +1300,14 @@ class AirSearchPrefsType:
 
         @dataclass(kw_only=True)
         class LongConnectPoints:
-            min: None | int = field(
+            min: int | None = field(
                 default=None,
                 metadata={
                     "name": "Min",
                     "type": "Attribute",
                 },
             )
-            max: None | int = field(
+            max: int | None = field(
                 default=None,
                 metadata={
                     "name": "Max",
@@ -1713,7 +1713,7 @@ class AirSearchPrefsType:
                     bookable by Sabre.
             """
 
-            enabled: None | bool = field(
+            enabled: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Enabled",
@@ -1843,8 +1843,8 @@ class AirSearchPrefsType:
             """
 
             weightings: (
-                None
-                | AirSearchPrefsType.TpaExtensions.DiversityParameters.Weightings
+                AirSearchPrefsType.TpaExtensions.DiversityParameters.Weightings
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1854,8 +1854,8 @@ class AirSearchPrefsType:
                 },
             )
             time_of_day_distribution: (
-                None
-                | AirSearchPrefsType.TpaExtensions.DiversityParameters.TimeOfDayDistribution
+                AirSearchPrefsType.TpaExtensions.DiversityParameters.TimeOfDayDistribution
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1864,7 +1864,7 @@ class AirSearchPrefsType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            inbound_outbound_pairing: None | int = field(
+            inbound_outbound_pairing: int | None = field(
                 default=None,
                 metadata={
                     "name": "InboundOutboundPairing",
@@ -1873,7 +1873,7 @@ class AirSearchPrefsType:
                     "max_inclusive": 1000,
                 },
             )
-            additional_non_stops_number: None | int = field(
+            additional_non_stops_number: int | None = field(
                 default=None,
                 metadata={
                     "name": "AdditionalNonStopsNumber",
@@ -1881,7 +1881,7 @@ class AirSearchPrefsType:
                     "min_inclusive": 1,
                 },
             )
-            additional_non_stops_percentage: None | int = field(
+            additional_non_stops_percentage: int | None = field(
                 default=None,
                 metadata={
                     "name": "AdditionalNonStopsPercentage",
@@ -1988,7 +1988,7 @@ class AirSearchPrefsType:
                 exclude: Exclude fare focus rules.
             """
 
-            exclude: None | bool = field(
+            exclude: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Exclude",
@@ -1999,8 +1999,8 @@ class AirSearchPrefsType:
         @dataclass(kw_only=True)
         class SellingLevels:
             selling_level_rules: (
-                None
-                | AirSearchPrefsType.TpaExtensions.SellingLevels.SellingLevelRules
+                AirSearchPrefsType.TpaExtensions.SellingLevels.SellingLevelRules
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -2010,8 +2010,8 @@ class AirSearchPrefsType:
                 },
             )
             show_fare_amounts: (
-                None
-                | AirSearchPrefsType.TpaExtensions.SellingLevels.ShowFareAmounts
+                AirSearchPrefsType.TpaExtensions.SellingLevels.ShowFareAmounts
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -2045,14 +2045,14 @@ class AirSearchPrefsType:
                         adjusted amount in Fare Calc line
                 """
 
-                original: None | bool = field(
+                original: bool | None = field(
                     default=None,
                     metadata={
                         "name": "Original",
                         "type": "Attribute",
                     },
                 )
-                adjusted: None | bool = field(
+                adjusted: bool | None = field(
                     default=None,
                     metadata={
                         "name": "Adjusted",
@@ -2071,21 +2071,21 @@ class AirSearchPrefsType:
                     options
             """
 
-            minimum_price: None | object = field(
+            minimum_price: object | None = field(
                 default=None,
                 metadata={
                     "name": "MinimumPrice",
                     "type": "Attribute",
                 },
             )
-            maximum_price: None | object = field(
+            maximum_price: object | None = field(
                 default=None,
                 metadata={
                     "name": "MaximumPrice",
                     "type": "Attribute",
                 },
             )
-            relative_price_threshold: None | str = field(
+            relative_price_threshold: str | None = field(
                 default=None,
                 metadata={
                     "name": "RelativePriceThreshold",
@@ -2132,7 +2132,7 @@ class AirSearchPrefsType:
                     not formatted.
             """
 
-            ind: None | bool = field(
+            ind: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Ind",
@@ -2149,7 +2149,7 @@ class AirSearchPrefsType:
                     not formatted.
             """
 
-            ind: None | bool = field(
+            ind: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Ind",
@@ -2216,7 +2216,7 @@ class AirSearchPrefsType:
                 "type": "Attribute",
             }
         )
-        summary: None | bool = field(
+        summary: bool | None = field(
             default=None,
             metadata={
                 "name": "Summary",
@@ -2238,7 +2238,7 @@ class AirSearchPrefsType:
                     "type": "Attribute",
                 }
             )
-            count: None | object = field(
+            count: object | None = field(
                 default=None,
                 metadata={
                     "name": "Count",
@@ -2260,7 +2260,7 @@ class AirSearchPrefsType:
                 "type": "Attribute",
             }
         )
-        airline_code: None | str = field(
+        airline_code: str | None = field(
             default=None,
             metadata={
                 "name": "AirlineCode",

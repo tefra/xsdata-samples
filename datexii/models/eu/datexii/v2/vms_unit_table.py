@@ -23,7 +23,7 @@ class VmsUnitTable:
     :ivar version:
     """
 
-    vms_unit_table_identification: None | str = field(
+    vms_unit_table_identification: str | None = field(
         default=None,
         metadata={
             "name": "vmsUnitTableIdentification",
@@ -41,7 +41,7 @@ class VmsUnitTable:
             "min_occurs": 1,
         },
     )
-    vms_unit_table_extension: None | ExtensionType = field(
+    vms_unit_table_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vmsUnitTableExtension",

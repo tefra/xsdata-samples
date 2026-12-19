@@ -31,14 +31,14 @@ class ExternalPortReference:
             "type": "Element",
         },
     )
-    part_select: None | PartSelect = field(
+    part_select: PartSelect | None = field(
         default=None,
         metadata={
             "name": "partSelect",
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -53,7 +53,7 @@ class ExternalPortReference:
             "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

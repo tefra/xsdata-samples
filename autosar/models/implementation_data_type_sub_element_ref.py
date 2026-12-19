@@ -40,7 +40,7 @@ class ImplementationDataTypeSubElementRef:
     class Meta:
         name = "IMPLEMENTATION-DATA-TYPE-SUB-ELEMENT-REF"
 
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -49,7 +49,7 @@ class ImplementationDataTypeSubElementRef:
         },
     )
     implementation_data_type_element: (
-        None | ArVariableInImplementationDataInstanceRef
+        ArVariableInImplementationDataInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -59,7 +59,7 @@ class ImplementationDataTypeSubElementRef:
         },
     )
     parameter_implementation_data_type_element: (
-        None | ArParameterInImplementationDataInstanceRef
+        ArParameterInImplementationDataInstanceRef | None
     ) = field(
         default=None,
         metadata={
@@ -68,14 +68,14 @@ class ImplementationDataTypeSubElementRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

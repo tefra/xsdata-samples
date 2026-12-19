@@ -47,7 +47,7 @@ class QualifierType:
     class Meta:
         name = "qualifierType"
 
-    is_address: None | bool = field(
+    is_address: bool | None = field(
         default=None,
         metadata={
             "name": "isAddress",
@@ -55,7 +55,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_data: None | bool = field(
+    is_data: bool | None = field(
         default=None,
         metadata={
             "name": "isData",
@@ -63,7 +63,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_clock: None | bool = field(
+    is_clock: bool | None = field(
         default=None,
         metadata={
             "name": "isClock",
@@ -71,7 +71,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_reset: None | QualifierType.IsReset = field(
+    is_reset: QualifierType.IsReset | None = field(
         default=None,
         metadata={
             "name": "isReset",
@@ -79,7 +79,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_valid: None | bool = field(
+    is_valid: bool | None = field(
         default=None,
         metadata={
             "name": "isValid",
@@ -87,7 +87,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_interrupt: None | bool = field(
+    is_interrupt: bool | None = field(
         default=None,
         metadata={
             "name": "isInterrupt",
@@ -95,7 +95,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_clock_en: None | QualifierType.IsClockEn = field(
+    is_clock_en: QualifierType.IsClockEn | None = field(
         default=None,
         metadata={
             "name": "isClockEn",
@@ -103,7 +103,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_power_en: None | QualifierType.IsPowerEn = field(
+    is_power_en: QualifierType.IsPowerEn | None = field(
         default=None,
         metadata={
             "name": "isPowerEn",
@@ -111,7 +111,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_opcode: None | bool = field(
+    is_opcode: bool | None = field(
         default=None,
         metadata={
             "name": "isOpcode",
@@ -119,7 +119,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_protection: None | bool = field(
+    is_protection: bool | None = field(
         default=None,
         metadata={
             "name": "isProtection",
@@ -127,7 +127,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_flow_control: None | QualifierType.IsFlowControl = field(
+    is_flow_control: QualifierType.IsFlowControl | None = field(
         default=None,
         metadata={
             "name": "isFlowControl",
@@ -135,7 +135,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_user: None | QualifierType.IsUser = field(
+    is_user: QualifierType.IsUser | None = field(
         default=None,
         metadata={
             "name": "isUser",
@@ -143,7 +143,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_request: None | bool = field(
+    is_request: bool | None = field(
         default=None,
         metadata={
             "name": "isRequest",
@@ -151,7 +151,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    is_response: None | bool = field(
+    is_response: bool | None = field(
         default=None,
         metadata={
             "name": "isResponse",
@@ -159,7 +159,7 @@ class QualifierType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -175,7 +175,7 @@ class QualifierType:
         """
 
         value: bool = field()
-        level: None | IsResetLevel = field(
+        level: IsResetLevel | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -190,7 +190,7 @@ class QualifierType:
         """
 
         value: bool = field()
-        level: None | IsClockEnLevel = field(
+        level: IsClockEnLevel | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -206,13 +206,13 @@ class QualifierType:
         """
 
         value: bool = field()
-        level: None | IsPowerEnLevel = field(
+        level: IsPowerEnLevel | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
             },
         )
-        power_domain_ref: None | str = field(
+        power_domain_ref: str | None = field(
             default=None,
             metadata={
                 "name": "powerDomainRef",
@@ -229,14 +229,14 @@ class QualifierType:
         """
 
         value: bool = field()
-        flow_type: None | IsFlowControlFlowType = field(
+        flow_type: IsFlowControlFlowType | None = field(
             default=None,
             metadata={
                 "name": "flowType",
                 "type": "Attribute",
             },
         )
-        user: None | str = field(
+        user: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -251,7 +251,7 @@ class QualifierType:
         """
 
         value: bool = field()
-        user: None | str = field(
+        user: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

@@ -41,7 +41,7 @@ class Wire:
         name = "wire"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    qualifier: None | QualifierType = field(
+    qualifier: QualifierType | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -54,28 +54,28 @@ class Wire:
             "type": "Element",
         },
     )
-    on_initiator: None | Wire.OnInitiator = field(
+    on_initiator: Wire.OnInitiator | None = field(
         default=None,
         metadata={
             "name": "onInitiator",
             "type": "Element",
         },
     )
-    on_target: None | Wire.OnTarget = field(
+    on_target: Wire.OnTarget | None = field(
         default=None,
         metadata={
             "name": "onTarget",
             "type": "Element",
         },
     )
-    default_value: None | UnsignedBitVectorExpression = field(
+    default_value: UnsignedBitVectorExpression | None = field(
         default=None,
         metadata={
             "name": "defaultValue",
             "type": "Element",
         },
     )
-    requires_driver: None | RequiresDriver = field(
+    requires_driver: RequiresDriver | None = field(
         default=None,
         metadata={
             "name": "requiresDriver",
@@ -114,33 +114,33 @@ class Wire:
                 "type": "Element",
             }
         )
-        presence: None | Presence = field(
+        presence: Presence | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        width: None | Wire.OnSystem.Width = field(
+        width: Wire.OnSystem.Width | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        direction: None | Direction = field(
+        direction: Direction | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "empty_value": "out",
             },
         )
-        mode_constraints: None | AbstractionDefPortConstraintsType = field(
+        mode_constraints: AbstractionDefPortConstraintsType | None = field(
             default=None,
             metadata={
                 "name": "modeConstraints",
                 "type": "Element",
             },
         )
-        mirrored_mode_constraints: None | AbstractionDefPortConstraintsType = (
+        mirrored_mode_constraints: AbstractionDefPortConstraintsType | None = (
             field(
                 default=None,
                 metadata={
@@ -149,7 +149,7 @@ class Wire:
                 },
             )
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -196,33 +196,33 @@ class Wire:
             mirrored-'mode' bus interface.
         """
 
-        presence: None | Presence = field(
+        presence: Presence | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        width: None | Wire.OnInitiator.Width = field(
+        width: Wire.OnInitiator.Width | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        direction: None | Direction = field(
+        direction: Direction | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "empty_value": "out",
             },
         )
-        mode_constraints: None | AbstractionDefPortConstraintsType = field(
+        mode_constraints: AbstractionDefPortConstraintsType | None = field(
             default=None,
             metadata={
                 "name": "modeConstraints",
                 "type": "Element",
             },
         )
-        mirrored_mode_constraints: None | AbstractionDefPortConstraintsType = (
+        mirrored_mode_constraints: AbstractionDefPortConstraintsType | None = (
             field(
                 default=None,
                 metadata={
@@ -271,33 +271,33 @@ class Wire:
             mirrored-'mode' bus interface.
         """
 
-        presence: None | Presence = field(
+        presence: Presence | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        width: None | Wire.OnTarget.Width = field(
+        width: Wire.OnTarget.Width | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        direction: None | Direction = field(
+        direction: Direction | None = field(
             default=None,
             metadata={
                 "type": "Element",
                 "empty_value": "out",
             },
         )
-        mode_constraints: None | AbstractionDefPortConstraintsType = field(
+        mode_constraints: AbstractionDefPortConstraintsType | None = field(
             default=None,
             metadata={
                 "name": "modeConstraints",
                 "type": "Element",
             },
         )
-        mirrored_mode_constraints: None | AbstractionDefPortConstraintsType = (
+        mirrored_mode_constraints: AbstractionDefPortConstraintsType | None = (
             field(
                 default=None,
                 metadata={

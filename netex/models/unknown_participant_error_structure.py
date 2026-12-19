@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnknownParticipantErrorStructure(ErrorCodeStructure):
-    participant_ref: None | ParticipantRefStructure = field(
+    participant_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParticipantRef",

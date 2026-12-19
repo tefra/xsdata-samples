@@ -36,8 +36,8 @@ class RPortPrototypeInSoftwareClusterDesignInstanceRef:
         name = "R-PORT-PROTOTYPE-IN-SOFTWARE-CLUSTER-DESIGN-INSTANCE-REF"
 
     context_root_sw_cluster_design_component_prototype_ref: (
-        None
-        | RPortPrototypeInSoftwareClusterDesignInstanceRef.ContextRootSwClusterDesignComponentPrototypeRef
+        RPortPrototypeInSoftwareClusterDesignInstanceRef.ContextRootSwClusterDesignComponentPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -57,8 +57,8 @@ class RPortPrototypeInSoftwareClusterDesignInstanceRef:
         },
     )
     target_r_port_prototype_ref: (
-        None
-        | RPortPrototypeInSoftwareClusterDesignInstanceRef.TargetRPortPrototypeRef
+        RPortPrototypeInSoftwareClusterDesignInstanceRef.TargetRPortPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -67,14 +67,14 @@ class RPortPrototypeInSoftwareClusterDesignInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

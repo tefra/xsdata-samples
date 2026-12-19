@@ -40,7 +40,7 @@ class PointAlongLinearElement:
     :ivar point_along_linear_element_extension:
     """
 
-    administrative_area_of_point: None | MultilingualString = field(
+    administrative_area_of_point: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "administrativeAreaOfPoint",
@@ -48,7 +48,7 @@ class PointAlongLinearElement:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    direction_bound_at_point: None | DirectionEnum = field(
+    direction_bound_at_point: DirectionEnum | None = field(
         default=None,
         metadata={
             "name": "directionBoundAtPoint",
@@ -56,7 +56,7 @@ class PointAlongLinearElement:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    direction_relative_at_point: None | LinearReferencingDirectionEnum = field(
+    direction_relative_at_point: LinearReferencingDirectionEnum | None = field(
         default=None,
         metadata={
             "name": "directionRelativeAtPoint",
@@ -64,7 +64,7 @@ class PointAlongLinearElement:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    height_grade_of_point: None | HeightGradeEnum = field(
+    height_grade_of_point: HeightGradeEnum | None = field(
         default=None,
         metadata={
             "name": "heightGradeOfPoint",
@@ -86,7 +86,7 @@ class PointAlongLinearElement:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    point_along_linear_element_extension: None | ExtensionType = field(
+    point_along_linear_element_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "pointAlongLinearElementExtension",

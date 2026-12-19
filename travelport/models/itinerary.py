@@ -27,21 +27,21 @@ class Itinerary:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    type_value: None | TypeItinerary = field(
+    type_value: TypeItinerary | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    option: None | TypeItineraryOption = field(
+    option: TypeItineraryOption | None = field(
         default=None,
         metadata={
             "name": "Option",
             "type": "Attribute",
         },
     )
-    separate_indicator: None | bool = field(
+    separate_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "SeparateIndicator",

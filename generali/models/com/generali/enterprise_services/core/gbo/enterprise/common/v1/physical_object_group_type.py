@@ -22,7 +22,7 @@ class PhysicalObjectGroupType:
             "min_occurs": 1,
         },
     )
-    max_allowed: None | int = field(
+    max_allowed: int | None = field(
         default=None,
         metadata={
             "name": "maxAllowed",

@@ -19,7 +19,7 @@ class AgencyInformation6:
         name = "AgencyInformation"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    address: None | TypeStructuredAddress7 = field(
+    address: TypeStructuredAddress7 | None = field(
         default=None,
         metadata={
             "name": "Address",

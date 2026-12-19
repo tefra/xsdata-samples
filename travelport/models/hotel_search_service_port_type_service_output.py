@@ -25,7 +25,7 @@ class HotelSearchServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        hotel_search_availability_rsp: None | HotelSearchAvailabilityRsp = (
+        hotel_search_availability_rsp: HotelSearchAvailabilityRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -35,7 +35,7 @@ class HotelSearchServicePortTypeServiceOutput:
                 },
             )
         )
-        fault: None | HotelSearchServicePortTypeServiceOutput.Body.Fault = (
+        fault: HotelSearchServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -59,7 +59,7 @@ class HotelSearchServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class HotelSearchServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | HotelSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                HotelSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class HotelSearchServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

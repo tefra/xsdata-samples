@@ -28,21 +28,21 @@ class AgencyCriteria1(TypeProfileSearchCriteria1):
         name = "AgencyCriteria"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    agency_code: None | str = field(
+    agency_code: str | None = field(
         default=None,
         metadata={
             "name": "AgencyCode",
             "type": "Attribute",
         },
     )
-    iata_number: None | str = field(
+    iata_number: str | None = field(
         default=None,
         metadata={
             "name": "IataNumber",

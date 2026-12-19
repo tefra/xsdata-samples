@@ -24,7 +24,7 @@ class CorporateDiscountId4:
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
     value: str = field()
-    negotiated_rate_code: None | bool = field(
+    negotiated_rate_code: bool | None = field(
         default=None,
         metadata={
             "name": "NegotiatedRateCode",

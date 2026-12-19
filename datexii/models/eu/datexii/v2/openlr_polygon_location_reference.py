@@ -27,7 +27,7 @@ class OpenlrPolygonLocationReference(OpenlrAreaLocationReference):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    openlr_polygon_location_reference_extension: None | ExtensionType = field(
+    openlr_polygon_location_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "openlrPolygonLocationReferenceExtension",

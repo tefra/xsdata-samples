@@ -52,7 +52,7 @@ class FlightInfoDetail:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    codeshare_info: None | CodeshareInfo = field(
+    codeshare_info: CodeshareInfo | None = field(
         default=None,
         metadata={
             "name": "CodeshareInfo",
@@ -99,35 +99,35 @@ class FlightInfoDetail:
             "white_space": "collapse",
         }
     )
-    scheduled_departure_time: None | str = field(
+    scheduled_departure_time: str | None = field(
         default=None,
         metadata={
             "name": "ScheduledDepartureTime",
             "type": "Attribute",
         },
     )
-    scheduled_arrival_time: None | str = field(
+    scheduled_arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ScheduledArrivalTime",
             "type": "Attribute",
         },
     )
-    travel_time: None | int = field(
+    travel_time: int | None = field(
         default=None,
         metadata={
             "name": "TravelTime",
             "type": "Attribute",
         },
     )
-    eticketability: None | TypeEticketability = field(
+    eticketability: TypeEticketability | None = field(
         default=None,
         metadata={
             "name": "ETicketability",
             "type": "Attribute",
         },
     )
-    equipment: None | str = field(
+    equipment: str | None = field(
         default=None,
         metadata={
             "name": "Equipment",
@@ -135,14 +135,14 @@ class FlightInfoDetail:
             "length": 3,
         },
     )
-    origin_terminal: None | str = field(
+    origin_terminal: str | None = field(
         default=None,
         metadata={
             "name": "OriginTerminal",
             "type": "Attribute",
         },
     )
-    origin_gate: None | str = field(
+    origin_gate: str | None = field(
         default=None,
         metadata={
             "name": "OriginGate",
@@ -150,14 +150,14 @@ class FlightInfoDetail:
             "max_length": 6,
         },
     )
-    destination_terminal: None | str = field(
+    destination_terminal: str | None = field(
         default=None,
         metadata={
             "name": "DestinationTerminal",
             "type": "Attribute",
         },
     )
-    destination_gate: None | str = field(
+    destination_gate: str | None = field(
         default=None,
         metadata={
             "name": "DestinationGate",

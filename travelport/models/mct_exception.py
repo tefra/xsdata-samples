@@ -32,7 +32,7 @@ class MctException:
             "white_space": "collapse",
         }
     )
-    depart_station: None | str = field(
+    depart_station: str | None = field(
         default=None,
         metadata={
             "name": "DepartStation",
@@ -47,7 +47,7 @@ class MctException:
             "type": "Attribute",
         }
     )
-    arrive_carrier: None | str = field(
+    arrive_carrier: str | None = field(
         default=None,
         metadata={
             "name": "ArriveCarrier",
@@ -55,7 +55,7 @@ class MctException:
             "length": 2,
         },
     )
-    depart_carrier: None | str = field(
+    depart_carrier: str | None = field(
         default=None,
         metadata={
             "name": "DepartCarrier",
@@ -63,49 +63,49 @@ class MctException:
             "length": 2,
         },
     )
-    arrive_flight_range_begin: None | str = field(
+    arrive_flight_range_begin: str | None = field(
         default=None,
         metadata={
             "name": "ArriveFlightRangeBegin",
             "type": "Attribute",
         },
     )
-    arrive_flight_range_end: None | str = field(
+    arrive_flight_range_end: str | None = field(
         default=None,
         metadata={
             "name": "ArriveFlightRangeEnd",
             "type": "Attribute",
         },
     )
-    depart_flight_range_begin: None | str = field(
+    depart_flight_range_begin: str | None = field(
         default=None,
         metadata={
             "name": "DepartFlightRangeBegin",
             "type": "Attribute",
         },
     )
-    depart_flight_range_end: None | str = field(
+    depart_flight_range_end: str | None = field(
         default=None,
         metadata={
             "name": "DepartFlightRangeEnd",
             "type": "Attribute",
         },
     )
-    arrive_equipment: None | str = field(
+    arrive_equipment: str | None = field(
         default=None,
         metadata={
             "name": "ArriveEquipment",
             "type": "Attribute",
         },
     )
-    depart_equipment: None | str = field(
+    depart_equipment: str | None = field(
         default=None,
         metadata={
             "name": "DepartEquipment",
             "type": "Attribute",
         },
     )
-    previous_station: None | str = field(
+    previous_station: str | None = field(
         default=None,
         metadata={
             "name": "PreviousStation",
@@ -114,7 +114,7 @@ class MctException:
             "white_space": "collapse",
         },
     )
-    next_station: None | str = field(
+    next_station: str | None = field(
         default=None,
         metadata={
             "name": "NextStation",
@@ -123,7 +123,7 @@ class MctException:
             "white_space": "collapse",
         },
     )
-    previous_country: None | str = field(
+    previous_country: str | None = field(
         default=None,
         metadata={
             "name": "PreviousCountry",
@@ -131,7 +131,7 @@ class MctException:
             "length": 2,
         },
     )
-    next_country: None | str = field(
+    next_country: str | None = field(
         default=None,
         metadata={
             "name": "NextCountry",
@@ -139,7 +139,7 @@ class MctException:
             "length": 2,
         },
     )
-    previous_state: None | str = field(
+    previous_state: str | None = field(
         default=None,
         metadata={
             "name": "PreviousState",
@@ -147,7 +147,7 @@ class MctException:
             "max_length": 6,
         },
     )
-    next_state: None | str = field(
+    next_state: str | None = field(
         default=None,
         metadata={
             "name": "NextState",
@@ -155,28 +155,28 @@ class MctException:
             "max_length": 6,
         },
     )
-    arrive_terminal: None | str = field(
+    arrive_terminal: str | None = field(
         default=None,
         metadata={
             "name": "ArriveTerminal",
             "type": "Attribute",
         },
     )
-    depart_terminal: None | str = field(
+    depart_terminal: str | None = field(
         default=None,
         metadata={
             "name": "DepartTerminal",
             "type": "Attribute",
         },
     )
-    effective_date: None | XmlDate = field(
+    effective_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
             "type": "Attribute",
         },
     )
-    discontinue_date: None | XmlDate = field(
+    discontinue_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DiscontinueDate",

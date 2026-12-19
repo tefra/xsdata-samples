@@ -35,7 +35,7 @@ class Conference:
         name = "conference"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -46,13 +46,13 @@ class Conference:
             "type": "Element",
         }
     )
-    proceedings_series_metadata: None | ProceedingsSeriesMetadata = field(
+    proceedings_series_metadata: ProceedingsSeriesMetadata | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    proceedings_metadata: None | ProceedingsMetadata = field(
+    proceedings_metadata: ProceedingsMetadata | None = field(
         default=None,
         metadata={
             "type": "Element",

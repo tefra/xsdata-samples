@@ -27,28 +27,28 @@ class Balance:
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    due_date: None | XmlDate = field(
+    due_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DueDate",
             "type": "Attribute",
         },
     )
-    received_date: None | XmlDate = field(
+    received_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ReceivedDate",
             "type": "Attribute",
         },
     )
-    credit_card_due_amount: None | str = field(
+    credit_card_due_amount: str | None = field(
         default=None,
         metadata={
             "name": "CreditCardDueAmount",
             "type": "Attribute",
         },
     )
-    check_due_amount: None | str = field(
+    check_due_amount: str | None = field(
         default=None,
         metadata={
             "name": "CheckDueAmount",

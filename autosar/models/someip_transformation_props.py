@@ -104,7 +104,7 @@ class SomeipTransformationProps:
         }
     )
     short_name_fragments: (
-        None | SomeipTransformationProps.ShortNameFragments
+        SomeipTransformationProps.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -113,7 +113,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -153,7 +153,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SomeipTransformationProps.Annotations = field(
+    annotations: SomeipTransformationProps.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alignment: None | PositiveInteger = field(
+    alignment: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "ALIGNMENT",
@@ -169,7 +169,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_array_length_field: None | PositiveInteger = field(
+    size_of_array_length_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-ARRAY-LENGTH-FIELD",
@@ -177,7 +177,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_string_length_field: None | PositiveInteger = field(
+    size_of_string_length_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-STRING-LENGTH-FIELD",
@@ -185,7 +185,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_struct_length_field: None | PositiveInteger = field(
+    size_of_struct_length_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-STRUCT-LENGTH-FIELD",
@@ -193,7 +193,7 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_union_length_field: None | PositiveInteger = field(
+    size_of_union_length_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-UNION-LENGTH-FIELD",
@@ -201,14 +201,14 @@ class SomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -216,7 +216,7 @@ class SomeipTransformationProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

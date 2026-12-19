@@ -27,7 +27,7 @@ class OccupancyChangeValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    occupancy_change_value_extension: None | ExtensionType = field(
+    occupancy_change_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "occupancyChangeValueExtension",

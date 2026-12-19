@@ -13,7 +13,7 @@ class MemberRefFacetResultItemType(TermFacetResultItemType):
     class Meta:
         name = "memberRefFacetResultItemType"
 
-    type_value: None | MediaTypeEnum = field(
+    type_value: MediaTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",

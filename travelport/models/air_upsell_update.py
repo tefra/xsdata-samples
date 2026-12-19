@@ -13,14 +13,14 @@ class AirUpsellUpdate:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    air_upsell_qualify: None | AirUpsellQualify = field(
+    air_upsell_qualify: AirUpsellQualify | None = field(
         default=None,
         metadata={
             "name": "AirUpsellQualify",
             "type": "Element",
         },
     )
-    air_upsell_offer: None | AirUpsellOffer = field(
+    air_upsell_offer: AirUpsellOffer | None = field(
         default=None,
         metadata={
             "name": "AirUpsellOffer",

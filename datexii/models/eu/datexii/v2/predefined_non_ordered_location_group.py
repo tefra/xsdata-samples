@@ -26,7 +26,7 @@ class PredefinedNonOrderedLocationGroup(PredefinedLocationContainer):
     :ivar version:
     """
 
-    predefined_non_ordered_location_group_name: None | MultilingualString = (
+    predefined_non_ordered_location_group_name: MultilingualString | None = (
         field(
             default=None,
             metadata={
@@ -45,7 +45,7 @@ class PredefinedNonOrderedLocationGroup(PredefinedLocationContainer):
             "min_occurs": 2,
         },
     )
-    predefined_non_ordered_location_group_extension: None | ExtensionType = (
+    predefined_non_ordered_location_group_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

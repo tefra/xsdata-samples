@@ -23,7 +23,7 @@ class ExchangeTravelPreferencesTpaExtensionsType:
         name = "ExchangeTravelPreferencesTPA_ExtensionsType"
 
     exempt_all_taxes: (
-        None | ExchangeTravelPreferencesTpaExtensionsType.ExemptAllTaxes
+        ExchangeTravelPreferencesTpaExtensionsType.ExemptAllTaxes | None
     ) = field(
         default=None,
         metadata={
@@ -33,7 +33,7 @@ class ExchangeTravelPreferencesTpaExtensionsType:
         },
     )
     exempt_all_taxes_and_fees: (
-        None | ExchangeTravelPreferencesTpaExtensionsType.ExemptAllTaxesAndFees
+        ExchangeTravelPreferencesTpaExtensionsType.ExemptAllTaxesAndFees | None
     ) = field(
         default=None,
         metadata={
@@ -42,7 +42,7 @@ class ExchangeTravelPreferencesTpaExtensionsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    taxes: None | ExchangeTravelPreferencesTpaExtensionsType.Taxes = field(
+    taxes: ExchangeTravelPreferencesTpaExtensionsType.Taxes | None = field(
         default=None,
         metadata={
             "name": "Taxes",
@@ -58,7 +58,7 @@ class ExchangeTravelPreferencesTpaExtensionsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    settlement_method: None | str = field(
+    settlement_method: str | None = field(
         default=None,
         metadata={
             "name": "SettlementMethod",

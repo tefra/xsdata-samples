@@ -17,14 +17,14 @@ class VehicleUpsellRule:
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    vehicle_upsell_qualify: None | VehicleUpsellQualify = field(
+    vehicle_upsell_qualify: VehicleUpsellQualify | None = field(
         default=None,
         metadata={
             "name": "VehicleUpsellQualify",
             "type": "Element",
         },
     )
-    vehicle_upsell_offer: None | VehicleUpsellOffer = field(
+    vehicle_upsell_offer: VehicleUpsellOffer | None = field(
         default=None,
         metadata={
             "name": "VehicleUpsellOffer",

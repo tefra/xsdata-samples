@@ -45,27 +45,27 @@ class AdHocConnection:
             "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    tied_value: None | ComplexTiedValueExpression = field(
+    tied_value: ComplexTiedValueExpression | None = field(
         default=None,
         metadata={
             "name": "tiedValue",
@@ -78,14 +78,14 @@ class AdHocConnection:
             "type": "Element",
         }
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -138,14 +138,14 @@ class AdHocConnection:
                     "type": "Element",
                 },
             )
-            part_select: None | PartSelect = field(
+            part_select: PartSelect | None = field(
                 default=None,
                 metadata={
                     "name": "partSelect",
                     "type": "Element",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
@@ -166,7 +166,7 @@ class AdHocConnection:
                     "type": "Attribute",
                 }
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

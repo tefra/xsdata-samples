@@ -87,14 +87,14 @@ class ApplicationIdentification:
             "type": "Element",
         }
     )
-    application_idextension: None | ApplicationIdextension = field(
+    application_idextension: ApplicationIdextension | None = field(
         default=None,
         metadata={
             "name": "ApplicationIDExtension",
             "type": "Element",
         },
     )
-    application_instance: None | ApplicationInstance = field(
+    application_instance: ApplicationInstance | None = field(
         default=None,
         metadata={
             "name": "ApplicationInstance",
@@ -141,7 +141,7 @@ class ItemReference:
             "type": "Element",
         }
     )
-    schedule_line_id: None | ScheduleLineId = field(
+    schedule_line_id: ScheduleLineId | None = field(
         default=None,
         metadata={
             "name": "ScheduleLineID",
@@ -158,14 +158,14 @@ class ApplicationResponseDetail:
             "type": "Element",
         }
     )
-    error_type_coded_other: None | ErrorTypeCodedOther = field(
+    error_type_coded_other: ErrorTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "ErrorTypeCodedOther",
             "type": "Element",
         },
     )
-    item_reference: None | ItemReference = field(
+    item_reference: ItemReference | None = field(
         default=None,
         metadata={
             "name": "ItemReference",
@@ -178,7 +178,7 @@ class ApplicationResponseDetail:
             "type": "Element",
         }
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
@@ -233,7 +233,7 @@ class ApplicationResponseHeader:
             "type": "Element",
         }
     )
-    sending_application: None | SendingApplication = field(
+    sending_application: SendingApplication | None = field(
         default=None,
         metadata={
             "name": "SendingApplication",
@@ -246,7 +246,7 @@ class ApplicationResponseHeader:
             "type": "Element",
         }
     )
-    responding_application: None | RespondingApplication = field(
+    responding_application: RespondingApplication | None = field(
         default=None,
         metadata={
             "name": "RespondingApplication",
@@ -260,7 +260,7 @@ class ApplicationResponseHeader:
         }
     )
     business_document_type_coded_other: (
-        None | BusinessDocumentTypeCodedOther
+        BusinessDocumentTypeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -280,28 +280,28 @@ class ApplicationResponseHeader:
             "type": "Element",
         }
     )
-    document_status_coded_other: None | DocumentStatusCodedOther = field(
+    document_status_coded_other: DocumentStatusCodedOther | None = field(
         default=None,
         metadata={
             "name": "DocumentStatusCodedOther",
             "type": "Element",
         },
     )
-    application_response_note: None | ApplicationResponseNote = field(
+    application_response_note: ApplicationResponseNote | None = field(
         default=None,
         metadata={
             "name": "ApplicationResponseNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
@@ -331,7 +331,7 @@ class ApplicationResponse:
         }
     )
     list_of_application_response_detail: (
-        None | ListOfApplicationResponseDetail
+        ListOfApplicationResponseDetail | None
     ) = field(
         default=None,
         metadata={

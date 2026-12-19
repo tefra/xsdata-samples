@@ -23,14 +23,14 @@ class RelationType1:
             "type": "Attribute",
         }
     )
-    uri_ref: None | str = field(
+    uri_ref: str | None = field(
         default=None,
         metadata={
             "name": "uriRef",
             "type": "Attribute",
         },
     )
-    urn: None | str = field(
+    urn: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

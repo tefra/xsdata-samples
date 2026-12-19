@@ -13,7 +13,7 @@ class AbstractGroupMemberVersionedChildStructure(VersionedChildStructure):
     class Meta:
         name = "AbstractGroupMember_VersionedChildStructure"
 
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -21,7 +21,7 @@ class AbstractGroupMemberVersionedChildStructure(VersionedChildStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -8,7 +8,7 @@ class Url:
     class Meta:
         name = "url"
 
-    ref: None | str = field(
+    ref: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

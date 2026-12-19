@@ -22,7 +22,7 @@ class RouteDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "Route_DerivedViewStructure"
 
-    route_ref: None | RouteRef = field(
+    route_ref: RouteRef | None = field(
         default=None,
         metadata={
             "name": "RouteRef",
@@ -30,7 +30,7 @@ class RouteDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    vehicle_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "VehicleMode",
@@ -38,7 +38,7 @@ class RouteDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -47,7 +47,7 @@ class RouteDerivedViewStructure(DerivedViewStructure):
         },
     )
     flexible_line_ref_or_line_ref_or_line_view: (
-        None | FlexibleLineRef | LineRef | LineView
+        FlexibleLineRef | LineRef | LineView | None
     ) = field(
         default=None,
         metadata={
@@ -71,7 +71,7 @@ class RouteDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    direction_view: None | DirectionView = field(
+    direction_view: DirectionView | None = field(
         default=None,
         metadata={
             "name": "DirectionView",
@@ -79,7 +79,7 @@ class RouteDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    link_sequence_projection_ref: None | LinkSequenceProjectionRef = field(
+    link_sequence_projection_ref: LinkSequenceProjectionRef | None = field(
         default=None,
         metadata={
             "name": "LinkSequenceProjectionRef",

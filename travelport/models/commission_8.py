@@ -58,14 +58,14 @@ class Commission8(TypeKeyElement2):
             "max_length": 6,
         }
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    percentage: None | str = field(
+    percentage: str | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -73,7 +73,7 @@ class Commission8(TypeKeyElement2):
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

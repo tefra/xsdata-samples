@@ -34,7 +34,7 @@ class MeasurementSiteTablePublication(PayloadPublication):
             "min_occurs": 1,
         },
     )
-    measurement_site_table_publication_extension: None | ExtensionType = field(
+    measurement_site_table_publication_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "measurementSiteTablePublicationExtension",

@@ -24,7 +24,7 @@ class RuleInfoType:
             restrictions.
     """
 
-    res_ticketing_rules: None | RuleInfoType.ResTicketingRules = field(
+    res_ticketing_rules: RuleInfoType.ResTicketingRules | None = field(
         default=None,
         metadata={
             "name": "ResTicketingRules",
@@ -32,7 +32,7 @@ class RuleInfoType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    length_of_stay_rules: None | StayRestrictionsType = field(
+    length_of_stay_rules: StayRestrictionsType | None = field(
         default=None,
         metadata={
             "name": "LengthOfStayRules",
@@ -49,7 +49,7 @@ class RuleInfoType:
                 advance reservation or ticketing restrictions.
         """
 
-        adv_res_ticketing: None | AdvResTicketingType = field(
+        adv_res_ticketing: AdvResTicketingType | None = field(
             default=None,
             metadata={
                 "name": "AdvResTicketing",

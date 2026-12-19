@@ -42,7 +42,7 @@ class DataPrototypeInExecutableInstanceRef:
         name = "DATA-PROTOTYPE-IN-EXECUTABLE-INSTANCE-REF"
 
     context_root_component_ref: (
-        None | DataPrototypeInExecutableInstanceRef.ContextRootComponentRef
+        DataPrototypeInExecutableInstanceRef.ContextRootComponentRef | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class DataPrototypeInExecutableInstanceRef:
         },
     )
     context_port_ref: (
-        None | DataPrototypeInExecutableInstanceRef.ContextPortRef
+        DataPrototypeInExecutableInstanceRef.ContextPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -82,7 +82,7 @@ class DataPrototypeInExecutableInstanceRef:
         },
     )
     target_data_prototype_ref: (
-        None | DataPrototypeInExecutableInstanceRef.TargetDataPrototypeRef
+        DataPrototypeInExecutableInstanceRef.TargetDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -91,14 +91,14 @@ class DataPrototypeInExecutableInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -23,7 +23,7 @@ class AirSegmentTicketingModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    air_segment_ref: None | str = field(
+    air_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirSegmentRef",

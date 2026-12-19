@@ -49,7 +49,7 @@ class Choices:
                 "min_occurs": 1,
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -67,19 +67,19 @@ class Choices:
             :ivar id:
             """
 
-            text: None | str = field(
+            text: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
                 },
             )
-            help: None | str = field(
+            help: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

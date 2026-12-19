@@ -23,7 +23,7 @@ class HotelUpsellAdd:
             "type": "Element",
         }
     )
-    hotel_upsell_offer: None | HotelUpsellOffer = field(
+    hotel_upsell_offer: HotelUpsellOffer | None = field(
         default=None,
         metadata={
             "name": "HotelUpsellOffer",

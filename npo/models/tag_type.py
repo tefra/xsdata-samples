@@ -13,7 +13,7 @@ class TagType:
         name = "tagType"
 
     value: str = field()
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

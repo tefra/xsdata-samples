@@ -32,7 +32,7 @@ class HotelDetailsReq(BaseHotelDetailsReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    host_token: None | HostToken1 = field(
+    host_token: HostToken1 | None = field(
         default=None,
         metadata={
             "name": "HostToken",
@@ -40,7 +40,7 @@ class HotelDetailsReq(BaseHotelDetailsReq):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    next_result_reference: None | NextResultReference1 = field(
+    next_result_reference: NextResultReference1 | None = field(
         default=None,
         metadata={
             "name": "NextResultReference",
@@ -62,7 +62,7 @@ class HotelDetailsReq(BaseHotelDetailsReq):
             "type": "Attribute",
         },
     )
-    policy_reference: None | str = field(
+    policy_reference: str | None = field(
         default=None,
         metadata={
             "name": "PolicyReference",

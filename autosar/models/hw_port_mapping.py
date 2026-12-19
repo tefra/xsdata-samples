@@ -40,7 +40,7 @@ class HwPortMapping:
         name = "HW-PORT-MAPPING"
 
     communication_connector_ref: (
-        None | HwPortMapping.CommunicationConnectorRef
+        HwPortMapping.CommunicationConnectorRef | None
     ) = field(
         default=None,
         metadata={
@@ -49,7 +49,7 @@ class HwPortMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_communication_port_ref: None | HwPortMapping.HwCommunicationPortRef = (
+    hw_communication_port_ref: HwPortMapping.HwCommunicationPortRef | None = (
         field(
             default=None,
             metadata={
@@ -59,14 +59,14 @@ class HwPortMapping:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

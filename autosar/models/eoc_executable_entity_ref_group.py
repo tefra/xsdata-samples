@@ -118,7 +118,7 @@ class EocExecutableEntityRefGroup:
         }
     )
     short_name_fragments: (
-        None | EocExecutableEntityRefGroup.ShortNameFragments
+        EocExecutableEntityRefGroup.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -127,7 +127,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -167,7 +167,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EocExecutableEntityRefGroup.Annotations = field(
+    annotations: EocExecutableEntityRefGroup.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -176,7 +176,7 @@ class EocExecutableEntityRefGroup:
         },
     )
     direct_successor_refs: (
-        None | EocExecutableEntityRefGroup.DirectSuccessorRefs
+        EocExecutableEntityRefGroup.DirectSuccessorRefs | None
     ) = field(
         default=None,
         metadata={
@@ -185,7 +185,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    let_interval_refs: None | EocExecutableEntityRefGroup.LetIntervalRefs = (
+    let_interval_refs: EocExecutableEntityRefGroup.LetIntervalRefs | None = (
         field(
             default=None,
             metadata={
@@ -195,7 +195,7 @@ class EocExecutableEntityRefGroup:
             },
         )
     )
-    max_cycles: None | Integer = field(
+    max_cycles: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-CYCLES",
@@ -203,7 +203,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_slots: None | Integer = field(
+    max_slots: Integer | None = field(
         default=None,
         metadata={
             "name": "MAX-SLOTS",
@@ -212,7 +212,7 @@ class EocExecutableEntityRefGroup:
         },
     )
     nested_element_refs: (
-        None | EocExecutableEntityRefGroup.NestedElementRefs
+        EocExecutableEntityRefGroup.NestedElementRefs | None
     ) = field(
         default=None,
         metadata={
@@ -221,7 +221,7 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    successor_refs: None | EocExecutableEntityRefGroup.SuccessorRefs = field(
+    successor_refs: EocExecutableEntityRefGroup.SuccessorRefs | None = field(
         default=None,
         metadata={
             "name": "SUCCESSOR-REFS",
@@ -230,7 +230,7 @@ class EocExecutableEntityRefGroup:
         },
     )
     triggering_event_ref: (
-        None | EocExecutableEntityRefGroup.TriggeringEventRef
+        EocExecutableEntityRefGroup.TriggeringEventRef | None
     ) = field(
         default=None,
         metadata={
@@ -239,14 +239,14 @@ class EocExecutableEntityRefGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -254,7 +254,7 @@ class EocExecutableEntityRefGroup:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -25,7 +25,7 @@ class PcuFlowValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    pcu_flow_value_extension: None | ExtensionType = field(
+    pcu_flow_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "pcuFlowValueExtension",

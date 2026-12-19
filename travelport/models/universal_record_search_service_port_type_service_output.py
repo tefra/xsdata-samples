@@ -25,7 +25,7 @@ class UniversalRecordSearchServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        universal_record_search_rsp: None | UniversalRecordSearchRsp = field(
+        universal_record_search_rsp: UniversalRecordSearchRsp | None = field(
             default=None,
             metadata={
                 "name": "UniversalRecordSearchRsp",
@@ -34,7 +34,7 @@ class UniversalRecordSearchServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | UniversalRecordSearchServicePortTypeServiceOutput.Body.Fault
+            UniversalRecordSearchServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class UniversalRecordSearchServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class UniversalRecordSearchServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | UniversalRecordSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                UniversalRecordSearchServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class UniversalRecordSearchServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

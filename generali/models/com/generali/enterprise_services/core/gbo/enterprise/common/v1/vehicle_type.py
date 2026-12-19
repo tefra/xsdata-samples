@@ -22,7 +22,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class VehicleType(RiskElementType):
-    manufactured_date: None | DateType = field(
+    manufactured_date: DateType | None = field(
         default=None,
         metadata={
             "name": "ManufacturedDate",
@@ -30,7 +30,7 @@ class VehicleType(RiskElementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    manufacturer: None | TextType = field(
+    manufacturer: TextType | None = field(
         default=None,
         metadata={
             "name": "Manufacturer",
@@ -38,7 +38,7 @@ class VehicleType(RiskElementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    model: None | TextType = field(
+    model: TextType | None = field(
         default=None,
         metadata={
             "name": "Model",
@@ -46,7 +46,7 @@ class VehicleType(RiskElementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    vehicle_identifier: None | CodeType = field(
+    vehicle_identifier: CodeType | None = field(
         default=None,
         metadata={
             "name": "VehicleIdentifier",

@@ -19,7 +19,7 @@ class RailExchangeSolution(TypeRailPricingSolution):
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    rail_exchange_info: None | RailExchangeInfo = field(
+    rail_exchange_info: RailExchangeInfo | None = field(
         default=None,
         metadata={
             "name": "RailExchangeInfo",

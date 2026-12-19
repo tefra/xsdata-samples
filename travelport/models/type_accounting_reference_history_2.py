@@ -47,14 +47,14 @@ class TypeAccountingReferenceHistory2(TypeKeyElement2):
             "max_occurs": 999,
         },
     )
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    value: None | str = field(
+    value: str | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -63,14 +63,14 @@ class TypeAccountingReferenceHistory2(TypeKeyElement2):
             "max_length": 255,
         },
     )
-    account_id: None | int = field(
+    account_id: int | None = field(
         default=None,
         metadata={
             "name": "AccountID",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -79,14 +79,14 @@ class TypeAccountingReferenceHistory2(TypeKeyElement2):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",
             "type": "Attribute",
         },
     )
-    active: None | bool = field(
+    active: bool | None = field(
         default=None,
         metadata={
             "name": "Active",

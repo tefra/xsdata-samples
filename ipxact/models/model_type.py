@@ -31,21 +31,21 @@ class ModelType:
     class Meta:
         name = "modelType"
 
-    views: None | ModelType.Views = field(
+    views: ModelType.Views | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    instantiations: None | ModelType.Instantiations = field(
+    instantiations: ModelType.Instantiations | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    ports: None | ModelType.Ports = field(
+    ports: ModelType.Ports | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -98,7 +98,7 @@ class ModelType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
@@ -106,7 +106,7 @@ class ModelType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
@@ -114,7 +114,7 @@ class ModelType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -129,7 +129,7 @@ class ModelType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            component_instantiation_ref: None | str = field(
+            component_instantiation_ref: str | None = field(
                 default=None,
                 metadata={
                     "name": "componentInstantiationRef",
@@ -137,7 +137,7 @@ class ModelType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            design_instantiation_ref: None | str = field(
+            design_instantiation_ref: str | None = field(
                 default=None,
                 metadata={
                     "name": "designInstantiationRef",
@@ -145,7 +145,7 @@ class ModelType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            design_configuration_instantiation_ref: None | str = field(
+            design_configuration_instantiation_ref: str | None = field(
                 default=None,
                 metadata={
                     "name": "designConfigurationInstantiationRef",
@@ -153,7 +153,7 @@ class ModelType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
@@ -161,7 +161,7 @@ class ModelType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -176,7 +176,7 @@ class ModelType:
                         "pattern": r"[a-zA-Z0-9_+\*\.]*:[a-zA-Z0-9_+\*\.]*:[a-zA-Z0-9_+\*\.]*",
                     }
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",

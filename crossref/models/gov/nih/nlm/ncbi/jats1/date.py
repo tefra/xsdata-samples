@@ -21,19 +21,19 @@ class Date:
         name = "date"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    day: None | Day = field(
+    day: Day | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    month: None | Month = field(
+    month: Month | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    season: None | Season = field(
+    season: Season | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -44,53 +44,53 @@ class Date:
             "type": "Element",
         }
     )
-    era: None | Era = field(
+    era: Era | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    calendar: None | str = field(
+    calendar: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    date_type: None | str = field(
+    date_type: str | None = field(
         default=None,
         metadata={
             "name": "date-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    iso_8601_date: None | str = field(
+    iso_8601_date: str | None = field(
         default=None,
         metadata={
             "name": "iso-8601-date",
             "type": "Attribute",
         },
     )
-    publication_format: None | str = field(
+    publication_format: str | None = field(
         default=None,
         metadata={
             "name": "publication-format",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

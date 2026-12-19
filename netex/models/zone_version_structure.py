@@ -18,14 +18,14 @@ class ZoneVersionStructure(GroupOfPointsVersionStructure):
     class Meta:
         name = "Zone_VersionStructure"
 
-    types: None | TypeOfZoneRefsRelStructure = field(
+    types: TypeOfZoneRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    centroid: None | SimplePointVersionStructure = field(
+    centroid: SimplePointVersionStructure | None = field(
         default=None,
         metadata={
             "name": "Centroid",
@@ -33,7 +33,7 @@ class ZoneVersionStructure(GroupOfPointsVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    polygon_or_multi_surface: None | Polygon | MultiSurface = field(
+    polygon_or_multi_surface: Polygon | MultiSurface | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -51,14 +51,14 @@ class ZoneVersionStructure(GroupOfPointsVersionStructure):
             ),
         },
     )
-    projections: None | ProjectionsRelStructure = field(
+    projections: ProjectionsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    parent_zone_ref: None | ZoneRefStructure = field(
+    parent_zone_ref: ZoneRefStructure | None = field(
         default=None,
         metadata={
             "name": "ParentZoneRef",

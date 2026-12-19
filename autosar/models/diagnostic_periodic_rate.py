@@ -35,7 +35,7 @@ class DiagnosticPeriodicRate:
     class Meta:
         name = "DIAGNOSTIC-PERIODIC-RATE"
 
-    period: None | TimeValue = field(
+    period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PERIOD",
@@ -43,7 +43,7 @@ class DiagnosticPeriodicRate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    periodic_rate_category: None | DiagnosticPeriodicRateCategoryEnum = field(
+    periodic_rate_category: DiagnosticPeriodicRateCategoryEnum | None = field(
         default=None,
         metadata={
             "name": "PERIODIC-RATE-CATEGORY",
@@ -51,14 +51,14 @@ class DiagnosticPeriodicRate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

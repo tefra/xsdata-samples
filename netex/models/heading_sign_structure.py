@@ -25,7 +25,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    line_ref: None | FlexibleLineRef | LineRef = field(
+    line_ref: FlexibleLineRef | LineRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -43,7 +43,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             ),
         },
     )
-    line_name: None | MultilingualString = field(
+    line_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "LineName",
@@ -51,7 +51,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -59,7 +59,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_submode: None | TransportSubmode = field(
+    transport_submode: TransportSubmode | None = field(
         default=None,
         metadata={
             "name": "TransportSubmode",
@@ -67,7 +67,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    line_map: None | str = field(
+    line_map: str | None = field(
         default=None,
         metadata={
             "name": "LineMap",
@@ -75,7 +75,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_ref: None | DirectionRef = field(
+    direction_ref: DirectionRef | None = field(
         default=None,
         metadata={
             "name": "DirectionRef",
@@ -83,7 +83,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_name: None | MultilingualString = field(
+    direction_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "DirectionName",
@@ -91,7 +91,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destination_display_ref: None | DestinationDisplayRef = field(
+    destination_display_ref: DestinationDisplayRef | None = field(
         default=None,
         metadata={
             "name": "DestinationDisplayRef",
@@ -99,7 +99,7 @@ class HeadingSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    line_public_code: None | str = field(
+    line_public_code: str | None = field(
         default=None,
         metadata={
             "name": "LinePublicCode",

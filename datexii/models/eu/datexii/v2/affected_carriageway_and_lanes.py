@@ -43,14 +43,14 @@ class AffectedCarriagewayAndLanes:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    footpath: None | bool = field(
+    footpath: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    length_affected: None | float = field(
+    length_affected: float | None = field(
         default=None,
         metadata={
             "name": "lengthAffected",
@@ -58,7 +58,7 @@ class AffectedCarriagewayAndLanes:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    affected_carriageway_and_lanes_extension: None | ExtensionType = field(
+    affected_carriageway_and_lanes_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "affectedCarriagewayAndLanesExtension",

@@ -20,14 +20,14 @@ class AcknowledgementReferenceNumber:
 
 @dataclass(kw_only=True)
 class MessageAcknowledgement:
-    acknowledgement_location: None | AcknowledgementLocation = field(
+    acknowledgement_location: AcknowledgementLocation | None = field(
         default=None,
         metadata={
             "name": "AcknowledgementLocation",
             "type": "Element",
         },
     )
-    acknowledgement_reference_number: None | AcknowledgementReferenceNumber = (
+    acknowledgement_reference_number: AcknowledgementReferenceNumber | None = (
         field(
             default=None,
             metadata={
@@ -36,7 +36,7 @@ class MessageAcknowledgement:
             },
         )
     )
-    acknowledgement_note: None | AcknowledgementNote = field(
+    acknowledgement_note: AcknowledgementNote | None = field(
         default=None,
         metadata={
             "name": "AcknowledgementNote",

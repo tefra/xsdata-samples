@@ -44,7 +44,7 @@ class BswModeReceiverPolicy:
     class Meta:
         name = "BSW-MODE-RECEIVER-POLICY"
 
-    enhanced_mode_api: None | Boolean = field(
+    enhanced_mode_api: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENHANCED-MODE-API",
@@ -53,7 +53,7 @@ class BswModeReceiverPolicy:
         },
     )
     required_mode_group_ref: (
-        None | BswModeReceiverPolicy.RequiredModeGroupRef
+        BswModeReceiverPolicy.RequiredModeGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -62,7 +62,7 @@ class BswModeReceiverPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    supports_asynchronous_mode_switch: None | Boolean = field(
+    supports_asynchronous_mode_switch: Boolean | None = field(
         default=None,
         metadata={
             "name": "SUPPORTS-ASYNCHRONOUS-MODE-SWITCH",
@@ -70,7 +70,7 @@ class BswModeReceiverPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -78,14 +78,14 @@ class BswModeReceiverPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

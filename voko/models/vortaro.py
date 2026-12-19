@@ -13,26 +13,26 @@ class Vortaro:
     class Meta:
         name = "vortaro"
 
-    prologo: None | Prologo = field(
+    prologo: Prologo | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    precipa_parto: None | PrecipaParto = field(
+    precipa_parto: PrecipaParto | None = field(
         default=None,
         metadata={
             "name": "precipa-parto",
             "type": "Element",
         },
     )
-    epilogo: None | Epilogo = field(
+    epilogo: Epilogo | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    art: None | Art = field(
+    art: Art | None = field(
         default=None,
         metadata={
             "type": "Element",

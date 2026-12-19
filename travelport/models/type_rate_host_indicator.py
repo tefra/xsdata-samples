@@ -21,14 +21,14 @@ class TypeRateHostIndicator:
     class Meta:
         name = "typeRateHostIndicator"
 
-    inventory_token: None | str = field(
+    inventory_token: str | None = field(
         default=None,
         metadata={
             "name": "InventoryToken",
             "type": "Attribute",
         },
     )
-    rate_token: None | str = field(
+    rate_token: str | None = field(
         default=None,
         metadata={
             "name": "RateToken",

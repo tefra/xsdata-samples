@@ -31,7 +31,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "OrganisationPart_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -39,7 +39,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -47,7 +47,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -55,7 +55,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: None | PrivateCodeStructure = field(
+    public_code: PrivateCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -63,7 +63,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -71,7 +71,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    contact_details: None | ContactStructure = field(
+    contact_details: ContactStructure | None = field(
         default=None,
         metadata={
             "name": "ContactDetails",
@@ -79,7 +79,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    location: None | LocationStructure2 = field(
+    location: LocationStructure2 | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -88,8 +88,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -99,6 +98,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -157,7 +157,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    type_of_organisation_part_ref: None | TypeOfOrganisationPartRef = field(
+    type_of_organisation_part_ref: TypeOfOrganisationPartRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfOrganisationPartRef",
@@ -165,7 +165,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    administrative_zones: None | AdministrativeZonesRelStructure = field(
+    administrative_zones: AdministrativeZonesRelStructure | None = field(
         default=None,
         metadata={
             "name": "administrativeZones",
@@ -173,7 +173,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    own_responsibility_sets: None | ResponsibilitySetsRelStructure = field(
+    own_responsibility_sets: ResponsibilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "name": "ownResponsibilitySets",
@@ -181,7 +181,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    delegated_responsibility_sets: None | ResponsibilitySetsRelStructure = (
+    delegated_responsibility_sets: ResponsibilitySetsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -191,7 +191,7 @@ class OrganisationPartVersionStructure(DataManagedObjectStructure):
             },
         )
     )
-    delegated_from: None | OrganisationRefsRelStructure = field(
+    delegated_from: OrganisationRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "delegatedFrom",

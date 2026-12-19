@@ -34,7 +34,7 @@ class VmsSupplementaryPictogram:
     """
 
     supplementary_pictogram_description: (
-        None | VmsDatexSupplementalPictogramEnum
+        VmsDatexSupplementalPictogramEnum | None
     ) = field(
         default=None,
         metadata={
@@ -43,7 +43,7 @@ class VmsSupplementaryPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    supplementary_pictogram_code: None | str = field(
+    supplementary_pictogram_code: str | None = field(
         default=None,
         metadata={
             "name": "supplementaryPictogramCode",
@@ -52,7 +52,7 @@ class VmsSupplementaryPictogram:
             "max_length": 1024,
         },
     )
-    supplementary_pictogram_url: None | str = field(
+    supplementary_pictogram_url: str | None = field(
         default=None,
         metadata={
             "name": "supplementaryPictogramUrl",
@@ -61,7 +61,7 @@ class VmsSupplementaryPictogram:
         },
     )
     additional_supplementary_pictogram_description: (
-        None | MultilingualString
+        MultilingualString | None
     ) = field(
         default=None,
         metadata={
@@ -70,7 +70,7 @@ class VmsSupplementaryPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    pictogram_flashing: None | bool = field(
+    pictogram_flashing: bool | None = field(
         default=None,
         metadata={
             "name": "pictogramFlashing",
@@ -78,7 +78,7 @@ class VmsSupplementaryPictogram:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vms_supplementary_pictogram_extension: None | ExtensionType = field(
+    vms_supplementary_pictogram_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vmsSupplementaryPictogramExtension",

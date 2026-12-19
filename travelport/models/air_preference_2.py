@@ -71,7 +71,7 @@ class AirPreference2(TypeBasePreference2):
         name = "AirPreference"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    account_code: None | str = field(
+    account_code: str | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
@@ -79,14 +79,14 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 25,
         },
     )
-    arrival_geo_political_area_type: None | TypeGeoPoliticalAreaType2 = field(
+    arrival_geo_political_area_type: TypeGeoPoliticalAreaType2 | None = field(
         default=None,
         metadata={
             "name": "ArrivalGeoPoliticalAreaType",
             "type": "Attribute",
         },
     )
-    arrival_geo_political_area_code: None | str = field(
+    arrival_geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalGeoPoliticalAreaCode",
@@ -94,14 +94,14 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 6,
         },
     )
-    bench_mark_amount: None | str = field(
+    bench_mark_amount: str | None = field(
         default=None,
         metadata={
             "name": "BenchMarkAmount",
             "type": "Attribute",
         },
     )
-    connection_geo_political_area_type: None | TypeGeoPoliticalAreaType2 = (
+    connection_geo_political_area_type: TypeGeoPoliticalAreaType2 | None = (
         field(
             default=None,
             metadata={
@@ -110,7 +110,7 @@ class AirPreference2(TypeBasePreference2):
             },
         )
     )
-    connection_geo_political_area_code: None | str = field(
+    connection_geo_political_area_code: str | None = field(
         default=None,
         metadata={
             "name": "ConnectionGeoPoliticalAreaCode",
@@ -118,7 +118,7 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 6,
         },
     )
-    contract_code: None | str = field(
+    contract_code: str | None = field(
         default=None,
         metadata={
             "name": "ContractCode",
@@ -126,7 +126,7 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 25,
         },
     )
-    corporate_id: None | str = field(
+    corporate_id: str | None = field(
         default=None,
         metadata={
             "name": "CorporateID",
@@ -134,7 +134,7 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 25,
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -143,28 +143,28 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 10,
         },
     )
-    travel_start_date: None | XmlDate = field(
+    travel_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TravelStartDate",
             "type": "Attribute",
         },
     )
-    travel_end_date: None | XmlDate = field(
+    travel_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TravelEndDate",
             "type": "Attribute",
         },
     )
-    air_fare_type: None | TypeAirFare2 = field(
+    air_fare_type: TypeAirFare2 | None = field(
         default=None,
         metadata={
             "name": "AirFareType",
             "type": "Attribute",
         },
     )
-    cabin_type_misc_travel: None | str = field(
+    cabin_type_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "CabinTypeMiscTravel",
@@ -180,7 +180,7 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 3,
         },
     )
-    starting_flight_number: None | str = field(
+    starting_flight_number: str | None = field(
         default=None,
         metadata={
             "name": "StartingFlightNumber",
@@ -188,7 +188,7 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 5,
         },
     )
-    ending_flight_number: None | str = field(
+    ending_flight_number: str | None = field(
         default=None,
         metadata={
             "name": "EndingFlightNumber",
@@ -203,42 +203,42 @@ class AirPreference2(TypeBasePreference2):
             "type": "Attribute",
         },
     )
-    max_fare_amount: None | str = field(
+    max_fare_amount: str | None = field(
         default=None,
         metadata={
             "name": "MaxFareAmount",
             "type": "Attribute",
         },
     )
-    max_connection_minutes: None | int = field(
+    max_connection_minutes: int | None = field(
         default=None,
         metadata={
             "name": "MaxConnectionMinutes",
             "type": "Attribute",
         },
     )
-    max_employees_per_flight: None | int = field(
+    max_employees_per_flight: int | None = field(
         default=None,
         metadata={
             "name": "MaxEmployeesPerFlight",
             "type": "Attribute",
         },
     )
-    max_domestic_trip_hours: None | int = field(
+    max_domestic_trip_hours: int | None = field(
         default=None,
         metadata={
             "name": "MaxDomesticTripHours",
             "type": "Attribute",
         },
     )
-    max_international_trip_hours: None | int = field(
+    max_international_trip_hours: int | None = field(
         default=None,
         metadata={
             "name": "MaxInternationalTripHours",
             "type": "Attribute",
         },
     )
-    seat_number: None | str = field(
+    seat_number: str | None = field(
         default=None,
         metadata={
             "name": "SeatNumber",
@@ -246,7 +246,7 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 4,
         },
     )
-    seat_type_misc_travel: None | str = field(
+    seat_type_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "SeatTypeMiscTravel",
@@ -262,7 +262,7 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 3,
         },
     )
-    crscode: None | str = field(
+    crscode: str | None = field(
         default=None,
         metadata={
             "name": "CRSCode",
@@ -270,7 +270,7 @@ class AirPreference2(TypeBasePreference2):
             "max_length": 2,
         },
     )
-    ssrcode: None | str = field(
+    ssrcode: str | None = field(
         default=None,
         metadata={
             "name": "SSRCode",

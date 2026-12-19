@@ -21,7 +21,7 @@ class FareFamilyCriteria:
             "length": 2,
         }
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -30,7 +30,7 @@ class FareFamilyCriteria:
             "max_length": 32,
         },
     )
-    fare_basis: None | str = field(
+    fare_basis: str | None = field(
         default=None,
         metadata={
             "name": "FareBasis",

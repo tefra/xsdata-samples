@@ -23,7 +23,7 @@ class MerchandisingAvailabilityDetails:
             "type": "Element",
         }
     )
-    account_code: None | AccountCode1 = field(
+    account_code: AccountCode1 | None = field(
         default=None,
         metadata={
             "name": "AccountCode",

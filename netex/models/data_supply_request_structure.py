@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class DataSupplyRequestStructure(ConsumerRequestEndpointStructure):
-    notification_ref: None | MessageRefStructure = field(
+    notification_ref: MessageRefStructure | None = field(
         default=None,
         metadata={
             "name": "NotificationRef",
@@ -20,7 +20,7 @@ class DataSupplyRequestStructure(ConsumerRequestEndpointStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    all_data: None | bool = field(
+    all_data: bool | None = field(
         default=None,
         metadata={
             "name": "AllData",

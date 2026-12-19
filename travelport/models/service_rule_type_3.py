@@ -42,7 +42,7 @@ class ServiceRuleType3:
     class Meta:
         name = "ServiceRuleType"
 
-    application_rules: None | ServiceRuleType3.ApplicationRules = field(
+    application_rules: ServiceRuleType3.ApplicationRules | None = field(
         default=None,
         metadata={
             "name": "ApplicationRules",
@@ -50,7 +50,7 @@ class ServiceRuleType3:
             "namespace": "http://www.travelport.com/schema/common_v33_0",
         },
     )
-    application_level: None | ServiceRuleType3.ApplicationLevel = field(
+    application_level: ServiceRuleType3.ApplicationLevel | None = field(
         default=None,
         metadata={
             "name": "ApplicationLevel",
@@ -58,7 +58,7 @@ class ServiceRuleType3:
             "namespace": "http://www.travelport.com/schema/common_v33_0",
         },
     )
-    modify_rules: None | ServiceRuleType3.ModifyRules = field(
+    modify_rules: ServiceRuleType3.ModifyRules | None = field(
         default=None,
         metadata={
             "name": "ModifyRules",
@@ -66,7 +66,7 @@ class ServiceRuleType3:
             "namespace": "http://www.travelport.com/schema/common_v33_0",
         },
     )
-    secondary_type_rules: None | ServiceRuleType3.SecondaryTypeRules = field(
+    secondary_type_rules: ServiceRuleType3.SecondaryTypeRules | None = field(
         default=None,
         metadata={
             "name": "SecondaryTypeRules",
@@ -114,35 +114,35 @@ class ServiceRuleType3:
             option
         """
 
-        required_for_all_travelers: None | bool = field(
+        required_for_all_travelers: bool | None = field(
             default=None,
             metadata={
                 "name": "RequiredForAllTravelers",
                 "type": "Attribute",
             },
         )
-        required_for_all_segments: None | bool = field(
+        required_for_all_segments: bool | None = field(
             default=None,
             metadata={
                 "name": "RequiredForAllSegments",
                 "type": "Attribute",
             },
         )
-        required_for_all_segments_in_od: None | bool = field(
+        required_for_all_segments_in_od: bool | None = field(
             default=None,
             metadata={
                 "name": "RequiredForAllSegmentsInOD",
                 "type": "Attribute",
             },
         )
-        unselected_option_required: None | bool = field(
+        unselected_option_required: bool | None = field(
             default=None,
             metadata={
                 "name": "UnselectedOptionRequired",
                 "type": "Attribute",
             },
         )
-        secondary_option_code_required: None | bool = field(
+        secondary_option_code_required: bool | None = field(
             default=None,
             metadata={
                 "name": "SecondaryOptionCodeRequired",
@@ -167,7 +167,7 @@ class ServiceRuleType3:
         """
 
         application_limits: (
-            None | ServiceRuleType3.ApplicationLevel.ApplicationLimits
+            ServiceRuleType3.ApplicationLevel.ApplicationLimits | None
         ) = field(
             default=None,
             metadata={
@@ -193,7 +193,7 @@ class ServiceRuleType3:
                 "tokens": True,
             },
         )
-        provider_defined_applicable_levels: None | str = field(
+        provider_defined_applicable_levels: str | None = field(
             default=None,
             metadata={
                 "name": "ProviderDefinedApplicableLevels",
@@ -256,7 +256,7 @@ class ServiceRuleType3:
                 "tokens": True,
             },
         )
-        provider_defined_modification_type: None | str = field(
+        provider_defined_modification_type: str | None = field(
             default=None,
             metadata={
                 "name": "ProviderDefinedModificationType",
@@ -300,28 +300,28 @@ class ServiceRuleType3:
                     "type": "Attribute",
                 },
             )
-            can_delete: None | bool = field(
+            can_delete: bool | None = field(
                 default=None,
                 metadata={
                     "name": "CanDelete",
                     "type": "Attribute",
                 },
             )
-            can_add: None | bool = field(
+            can_add: bool | None = field(
                 default=None,
                 metadata={
                     "name": "CanAdd",
                     "type": "Attribute",
                 },
             )
-            refundable: None | bool = field(
+            refundable: bool | None = field(
                 default=None,
                 metadata={
                     "name": "Refundable",
                     "type": "Attribute",
                 },
             )
-            provider_defined_modification_type: None | str = field(
+            provider_defined_modification_type: str | None = field(
                 default=None,
                 metadata={
                     "name": "ProviderDefinedModificationType",

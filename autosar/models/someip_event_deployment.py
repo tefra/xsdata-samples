@@ -113,7 +113,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SomeipEventDeployment.ShortNameFragments = (
+    short_name_fragments: SomeipEventDeployment.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -123,7 +123,7 @@ class SomeipEventDeployment:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -131,7 +131,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -139,7 +139,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -147,7 +147,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -155,7 +155,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -163,7 +163,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SomeipEventDeployment.Annotations = field(
+    annotations: SomeipEventDeployment.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -171,7 +171,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | SomeipEventDeployment.EventRef = field(
+    event_ref: SomeipEventDeployment.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -179,7 +179,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_id: None | PositiveInteger = field(
+    event_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "EVENT-ID",
@@ -187,7 +187,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_segment_length: None | PositiveInteger = field(
+    maximum_segment_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-SEGMENT-LENGTH",
@@ -195,7 +195,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    separation_time: None | TimeValue = field(
+    separation_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SEPARATION-TIME",
@@ -203,7 +203,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    serializer: None | SerializationTechnologyEnum = field(
+    serializer: SerializationTechnologyEnum | None = field(
         default=None,
         metadata={
             "name": "SERIALIZER",
@@ -211,7 +211,7 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transport_protocol: None | TransportLayerProtocolEnum = field(
+    transport_protocol: TransportLayerProtocolEnum | None = field(
         default=None,
         metadata={
             "name": "TRANSPORT-PROTOCOL",
@@ -219,14 +219,14 @@ class SomeipEventDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -234,7 +234,7 @@ class SomeipEventDeployment:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

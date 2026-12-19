@@ -25,7 +25,7 @@ class AddHotelPnrElement:
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    guarantee: None | Guarantee1 = field(
+    guarantee: Guarantee1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -33,7 +33,7 @@ class AddHotelPnrElement:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    guest_information: None | GuestInformation = field(
+    guest_information: GuestInformation | None = field(
         default=None,
         metadata={
             "name": "GuestInformation",
@@ -50,7 +50,7 @@ class AddHotelPnrElement:
             "max_occurs": 99,
         },
     )
-    booking_source: None | BookingSource1 = field(
+    booking_source: BookingSource1 | None = field(
         default=None,
         metadata={
             "name": "BookingSource",
@@ -58,7 +58,7 @@ class AddHotelPnrElement:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    hotel_special_request: None | HotelSpecialRequest = field(
+    hotel_special_request: HotelSpecialRequest | None = field(
         default=None,
         metadata={
             "name": "HotelSpecialRequest",
@@ -66,7 +66,7 @@ class AddHotelPnrElement:
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    corporate_discount_id: None | CorporateDiscountId1 = field(
+    corporate_discount_id: CorporateDiscountId1 | None = field(
         default=None,
         metadata={
             "name": "CorporateDiscountID",
@@ -74,7 +74,7 @@ class AddHotelPnrElement:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    reservation_name: None | ReservationName1 = field(
+    reservation_name: ReservationName1 | None = field(
         default=None,
         metadata={
             "name": "ReservationName",
@@ -117,7 +117,7 @@ class AddHotelPnrElement:
             "max_length": 8,
         }
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",

@@ -34,7 +34,7 @@ class Journey:
             "max_occurs": 999,
         },
     )
-    travel_time: None | XmlDuration = field(
+    travel_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "TravelTime",

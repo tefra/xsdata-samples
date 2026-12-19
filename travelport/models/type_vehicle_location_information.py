@@ -43,7 +43,7 @@ class TypeVehicleLocationInformation:
     class Meta:
         name = "typeVehicleLocationInformation"
 
-    address: None | TypeStructuredAddress1 = field(
+    address: TypeStructuredAddress1 | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -69,21 +69,21 @@ class TypeVehicleLocationInformation:
             "max_occurs": 100,
         },
     )
-    location_name: None | str = field(
+    location_name: str | None = field(
         default=None,
         metadata={
             "name": "LocationName",
             "type": "Attribute",
         },
     )
-    counter_location: None | str = field(
+    counter_location: str | None = field(
         default=None,
         metadata={
             "name": "CounterLocation",
             "type": "Attribute",
         },
     )
-    vendor_code: None | str = field(
+    vendor_code: str | None = field(
         default=None,
         metadata={
             "name": "VendorCode",
@@ -92,7 +92,7 @@ class TypeVehicleLocationInformation:
             "max_length": 5,
         },
     )
-    location_code: None | str = field(
+    location_code: str | None = field(
         default=None,
         metadata={
             "name": "LocationCode",
@@ -101,14 +101,14 @@ class TypeVehicleLocationInformation:
             "white_space": "collapse",
         },
     )
-    location_type: None | TypeVehicleLocation = field(
+    location_type: TypeVehicleLocation | None = field(
         default=None,
         metadata={
             "name": "LocationType",
             "type": "Attribute",
         },
     )
-    location_number: None | str = field(
+    location_number: str | None = field(
         default=None,
         metadata={
             "name": "LocationNumber",

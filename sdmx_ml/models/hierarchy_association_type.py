@@ -38,7 +38,7 @@ class HierarchyAssociationType(MaintainableType):
             "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?",
         }
     )
-    context_object: None | str = field(
+    context_object: str | None = field(
         default=None,
         metadata={
             "name": "ContextObject",

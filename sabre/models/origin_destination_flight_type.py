@@ -58,7 +58,7 @@ class OriginDestinationFlightType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    side_trip: None | SideTripType = field(
+    side_trip: SideTripType | None = field(
         default=None,
         metadata={
             "name": "SideTrip",
@@ -66,7 +66,7 @@ class OriginDestinationFlightType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    reservation: None | ReservationType = field(
+    reservation: ReservationType | None = field(
         default=None,
         metadata={
             "name": "Reservation",
@@ -82,7 +82,7 @@ class OriginDestinationFlightType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    booking_date_time: None | str = field(
+    booking_date_time: str | None = field(
         default=None,
         metadata={
             "name": "BookingDateTime",
@@ -91,7 +91,7 @@ class OriginDestinationFlightType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
         },
     )
-    fare: None | FareOptionalDetailsType = field(
+    fare: FareOptionalDetailsType | None = field(
         default=None,
         metadata={
             "name": "Fare",
@@ -127,7 +127,7 @@ class OriginDestinationFlightType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?",
         }
     )
-    marriage_status: None | str = field(
+    marriage_status: str | None = field(
         default=None,
         metadata={
             "name": "MarriageStatus",
@@ -148,7 +148,7 @@ class OriginDestinationFlightType:
             "type": "Attribute",
         },
     )
-    class_of_service: None | str = field(
+    class_of_service: str | None = field(
         default=None,
         metadata={
             "name": "ClassOfService",

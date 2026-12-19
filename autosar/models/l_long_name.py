@@ -43,14 +43,14 @@ class LLongName:
     class Meta:
         name = "L-LONG-NAME"
 
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -64,7 +64,7 @@ class LLongName:
             "type": "Attribute",
         }
     )
-    blueprint_value: None | str = field(
+    blueprint_value: str | None = field(
         default=None,
         metadata={
             "name": "BLUEPRINT-VALUE",

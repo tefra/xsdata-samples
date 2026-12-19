@@ -95,7 +95,7 @@ class ApApplicationErrorDomain:
         }
     )
     short_name_fragments: (
-        None | ApApplicationErrorDomain.ShortNameFragments
+        ApApplicationErrorDomain.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -104,7 +104,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -112,7 +112,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -120,7 +120,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -128,7 +128,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -136,7 +136,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -144,7 +144,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ApApplicationErrorDomain.Annotations = field(
+    annotations: ApApplicationErrorDomain.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -152,7 +152,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -160,7 +160,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    namespaces: None | ApApplicationErrorDomain.Namespaces = field(
+    namespaces: ApApplicationErrorDomain.Namespaces | None = field(
         default=None,
         metadata={
             "name": "NAMESPACES",
@@ -168,7 +168,7 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value: None | PositiveUnlimitedInteger = field(
+    value: PositiveUnlimitedInteger | None = field(
         default=None,
         metadata={
             "name": "VALUE",
@@ -176,14 +176,14 @@ class ApApplicationErrorDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -191,7 +191,7 @@ class ApApplicationErrorDomain:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

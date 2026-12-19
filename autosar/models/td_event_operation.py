@@ -116,7 +116,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TdEventOperation.ShortNameFragments = field(
+    short_name_fragments: TdEventOperation.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -124,7 +124,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -132,7 +132,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -140,7 +140,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -148,7 +148,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -156,7 +156,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -164,7 +164,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TdEventOperation.Annotations = field(
+    annotations: TdEventOperation.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -172,7 +172,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -180,7 +180,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    occurrence_expression: None | TdEventOccurrenceExpression = field(
+    occurrence_expression: TdEventOccurrenceExpression | None = field(
         default=None,
         metadata={
             "name": "OCCURRENCE-EXPRESSION",
@@ -188,7 +188,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    component_iref: None | ComponentInCompositionInstanceRef = field(
+    component_iref: ComponentInCompositionInstanceRef | None = field(
         default=None,
         metadata={
             "name": "COMPONENT-IREF",
@@ -196,7 +196,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_external: None | Boolean = field(
+    is_external: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-EXTERNAL",
@@ -205,7 +205,7 @@ class TdEventOperation:
         },
     )
     port_prototype_blueprint_ref: (
-        None | TdEventOperation.PortPrototypeBlueprintRef
+        TdEventOperation.PortPrototypeBlueprintRef | None
     ) = field(
         default=None,
         metadata={
@@ -214,7 +214,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_ref: None | TdEventOperation.PortRef = field(
+    port_ref: TdEventOperation.PortRef | None = field(
         default=None,
         metadata={
             "name": "PORT-REF",
@@ -222,7 +222,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    operation_ref: None | TdEventOperation.OperationRef = field(
+    operation_ref: TdEventOperation.OperationRef | None = field(
         default=None,
         metadata={
             "name": "OPERATION-REF",
@@ -230,7 +230,7 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    td_event_operation_type: None | TdEventOperationTypeEnum = field(
+    td_event_operation_type: TdEventOperationTypeEnum | None = field(
         default=None,
         metadata={
             "name": "TD-EVENT-OPERATION-TYPE",
@@ -238,14 +238,14 @@ class TdEventOperation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -253,7 +253,7 @@ class TdEventOperation:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

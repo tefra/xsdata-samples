@@ -48,7 +48,7 @@ class CharacteristicValueType(BaseComponentType):
     <description xmlns="">A value of the characteristic.</description>.
     """
 
-    text: None | TextType = field(
+    text: TextType | None = field(
         default=None,
         metadata={
             "name": "Text",
@@ -56,7 +56,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    code: None | CodeType = field(
+    code: CodeType | None = field(
         default=None,
         metadata={
             "name": "Code",
@@ -64,7 +64,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    amount: None | AmountType = field(
+    amount: AmountType | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -72,7 +72,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    quantity: None | QuantityType = field(
+    quantity: QuantityType | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -80,7 +80,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    numeric: None | NumericType = field(
+    numeric: NumericType | None = field(
         default=None,
         metadata={
             "name": "Numeric",
@@ -88,7 +88,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    percent: None | PercentType = field(
+    percent: PercentType | None = field(
         default=None,
         metadata={
             "name": "Percent",
@@ -96,7 +96,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    indicator: None | IndicatorType = field(
+    indicator: IndicatorType | None = field(
         default=None,
         metadata={
             "name": "Indicator",
@@ -104,7 +104,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    duration: None | DurationType = field(
+    duration: DurationType | None = field(
         default=None,
         metadata={
             "name": "Duration",
@@ -112,7 +112,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    time: None | TimeType = field(
+    time: TimeType | None = field(
         default=None,
         metadata={
             "name": "Time",
@@ -120,7 +120,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    date: None | DateType = field(
+    date: DateType | None = field(
         default=None,
         metadata={
             "name": "Date",
@@ -128,7 +128,7 @@ class CharacteristicValueType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    date_time: None | DateTimeType = field(
+    date_time: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "DateTime",

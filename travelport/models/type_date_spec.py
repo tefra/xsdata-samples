@@ -18,7 +18,7 @@ class TypeDateSpec:
     class Meta:
         name = "typeDateSpec"
 
-    date_range: None | TypeDateRange1 = field(
+    date_range: TypeDateRange1 | None = field(
         default=None,
         metadata={
             "name": "DateRange",
@@ -26,7 +26,7 @@ class TypeDateSpec:
             "namespace": "http://www.travelport.com/schema/universal_v52_0",
         },
     )
-    specific_date: None | XmlDate = field(
+    specific_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "SpecificDate",

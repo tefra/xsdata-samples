@@ -34,7 +34,7 @@ class Location(GroupOfLocations):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    location_for_display: None | PointCoordinates = field(
+    location_for_display: PointCoordinates | None = field(
         default=None,
         metadata={
             "name": "locationForDisplay",
@@ -42,7 +42,7 @@ class Location(GroupOfLocations):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    location_extension: None | ExtensionType = field(
+    location_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "locationExtension",

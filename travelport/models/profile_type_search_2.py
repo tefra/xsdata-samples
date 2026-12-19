@@ -25,56 +25,56 @@ class ProfileTypeSearch2:
         name = "ProfileTypeSearch"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    agency_group_criteria: None | AgencyGroupCriteria2 = field(
+    agency_group_criteria: AgencyGroupCriteria2 | None = field(
         default=None,
         metadata={
             "name": "AgencyGroupCriteria",
             "type": "Element",
         },
     )
-    agency_criteria: None | AgencyCriteria2 = field(
+    agency_criteria: AgencyCriteria2 | None = field(
         default=None,
         metadata={
             "name": "AgencyCriteria",
             "type": "Element",
         },
     )
-    branch_criteria: None | BranchCriteria2 = field(
+    branch_criteria: BranchCriteria2 | None = field(
         default=None,
         metadata={
             "name": "BranchCriteria",
             "type": "Element",
         },
     )
-    branch_group_criteria: None | BranchGroupCriteria2 = field(
+    branch_group_criteria: BranchGroupCriteria2 | None = field(
         default=None,
         metadata={
             "name": "BranchGroupCriteria",
             "type": "Element",
         },
     )
-    agent_criteria: None | AgentCriteria2 = field(
+    agent_criteria: AgentCriteria2 | None = field(
         default=None,
         metadata={
             "name": "AgentCriteria",
             "type": "Element",
         },
     )
-    account_criteria: None | AccountCriteria2 = field(
+    account_criteria: AccountCriteria2 | None = field(
         default=None,
         metadata={
             "name": "AccountCriteria",
             "type": "Element",
         },
     )
-    traveler_criteria: None | TravelerCriteria3 = field(
+    traveler_criteria: TravelerCriteria3 | None = field(
         default=None,
         metadata={
             "name": "TravelerCriteria",
             "type": "Element",
         },
     )
-    traveler_group_criteria: None | TravelerGroupCriteria2 = field(
+    traveler_group_criteria: TravelerGroupCriteria2 | None = field(
         default=None,
         metadata={
             "name": "TravelerGroupCriteria",

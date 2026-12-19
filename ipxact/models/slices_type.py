@@ -32,7 +32,7 @@ class SlicesType:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -45,7 +45,7 @@ class HwAttributeValue:
     class Meta:
         name = "HW-ATTRIBUTE-VALUE"
 
-    annotation: None | Annotation = field(
+    annotation: Annotation | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION",
@@ -53,7 +53,7 @@ class HwAttributeValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_attribute_def_ref: None | HwAttributeValue.HwAttributeDefRef = field(
+    hw_attribute_def_ref: HwAttributeValue.HwAttributeDefRef | None = field(
         default=None,
         metadata={
             "name": "HW-ATTRIBUTE-DEF-REF",
@@ -61,7 +61,7 @@ class HwAttributeValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    v: None | NumericalValueVariationPoint = field(
+    v: NumericalValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "V",
@@ -69,7 +69,7 @@ class HwAttributeValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vt: None | VerbatimString = field(
+    vt: VerbatimString | None = field(
         default=None,
         metadata={
             "name": "VT",
@@ -77,7 +77,7 @@ class HwAttributeValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -85,14 +85,14 @@ class HwAttributeValue:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

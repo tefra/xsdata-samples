@@ -21,7 +21,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "ServiceJourneyInterchange_DerivedViewStructure"
 
-    service_journey_interchange_ref: None | ServiceJourneyInterchangeRef = (
+    service_journey_interchange_ref: ServiceJourneyInterchangeRef | None = (
         field(
             default=None,
             metadata={
@@ -31,7 +31,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             },
         )
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -39,7 +39,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    stay_seated: None | bool = field(
+    stay_seated: bool | None = field(
         default=None,
         metadata={
             "name": "StaySeated",
@@ -48,7 +48,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "empty_value": "false",
         },
     )
-    cross_border: None | bool = field(
+    cross_border: bool | None = field(
         default=None,
         metadata={
             "name": "CrossBorder",
@@ -57,7 +57,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "empty_value": "false",
         },
     )
-    planned: None | bool = field(
+    planned: bool | None = field(
         default=None,
         metadata={
             "name": "Planned",
@@ -66,7 +66,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "empty_value": "true",
         },
     )
-    guaranteed: None | bool = field(
+    guaranteed: bool | None = field(
         default=None,
         metadata={
             "name": "Guaranteed",
@@ -75,7 +75,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "empty_value": "false",
         },
     )
-    advertised: None | bool = field(
+    advertised: bool | None = field(
         default=None,
         metadata={
             "name": "Advertised",
@@ -84,7 +84,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "empty_value": "true",
         },
     )
-    controlled: None | bool = field(
+    controlled: bool | None = field(
         default=None,
         metadata={
             "name": "Controlled",
@@ -93,7 +93,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "empty_value": "true",
         },
     )
-    connection_certainty: None | ConnectionCertaintyEnumeration = field(
+    connection_certainty: ConnectionCertaintyEnumeration | None = field(
         default=None,
         metadata={
             "name": "ConnectionCertainty",
@@ -101,7 +101,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -110,7 +110,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
         },
     )
     connecting_journey_ref_or_connecting_journey_view: (
-        None | VehicleJourneyRefStructure | ConnectingJourneyView
+        VehicleJourneyRefStructure | ConnectingJourneyView | None
     ) = field(
         default=None,
         metadata={
@@ -129,7 +129,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    connecting_line_view: None | LineDerivedViewStructure = field(
+    connecting_line_view: LineDerivedViewStructure | None = field(
         default=None,
         metadata={
             "name": "ConnectingLineView",
@@ -137,7 +137,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    standard_wait_time: None | XmlDuration = field(
+    standard_wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "StandardWaitTime",
@@ -145,7 +145,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_wait_time: None | XmlDuration = field(
+    maximum_wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumWaitTime",
@@ -153,7 +153,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_automatic_wait_time: None | XmlDuration = field(
+    maximum_automatic_wait_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumAutomaticWaitTime",
@@ -161,7 +161,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    standard_transfer_time: None | XmlDuration = field(
+    standard_transfer_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "StandardTransferTime",
@@ -169,7 +169,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_transfer_time: None | XmlDuration = field(
+    minimum_transfer_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumTransferTime",
@@ -177,7 +177,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_transfer_time: None | XmlDuration = field(
+    maximum_transfer_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumTransferTime",
@@ -185,7 +185,7 @@ class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    control_centre_notify_threshold: None | XmlDuration = field(
+    control_centre_notify_threshold: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ControlCentreNotifyThreshold",

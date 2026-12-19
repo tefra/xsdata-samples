@@ -27,7 +27,7 @@ class FareMessagesType:
             info: Message text
         """
 
-        airline_code: None | str = field(
+        airline_code: str | None = field(
             default=None,
             metadata={
                 "name": "AirlineCode",
@@ -36,7 +36,7 @@ class FareMessagesType:
                 "max_length": 8,
             },
         )
-        type_value: None | str = field(
+        type_value: str | None = field(
             default=None,
             metadata={
                 "name": "Type",
@@ -44,14 +44,14 @@ class FareMessagesType:
                 "length": 1,
             },
         )
-        fail_code: None | int = field(
+        fail_code: int | None = field(
             default=None,
             metadata={
                 "name": "FailCode",
                 "type": "Attribute",
             },
         )
-        info: None | str = field(
+        info: str | None = field(
             default=None,
             metadata={
                 "name": "Info",

@@ -32,8 +32,8 @@ class ModeInBswModuleDescriptionInstanceRef:
         name = "MODE-IN-BSW-MODULE-DESCRIPTION-INSTANCE-REF"
 
     context_mode_declaration_group_ref: (
-        None
-        | ModeInBswModuleDescriptionInstanceRef.ContextModeDeclarationGroupRef
+        ModeInBswModuleDescriptionInstanceRef.ContextModeDeclarationGroupRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -43,7 +43,7 @@ class ModeInBswModuleDescriptionInstanceRef:
         },
     )
     target_mode_ref: (
-        None | ModeInBswModuleDescriptionInstanceRef.TargetModeRef
+        ModeInBswModuleDescriptionInstanceRef.TargetModeRef | None
     ) = field(
         default=None,
         metadata={
@@ -52,14 +52,14 @@ class ModeInBswModuleDescriptionInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

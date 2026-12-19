@@ -25,7 +25,7 @@ class Payload:
         name = "payload"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -37,13 +37,13 @@ class Payload:
             "type": "Element",
         }
     )
-    extension: None | Payload.Extension = field(
+    extension: Payload.Extension | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",

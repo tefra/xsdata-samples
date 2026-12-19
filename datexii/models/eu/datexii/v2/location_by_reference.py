@@ -30,7 +30,7 @@ class LocationByReference(Location):
             }
         )
     )
-    location_by_reference_extension: None | ExtensionType = field(
+    location_by_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "locationByReferenceExtension",

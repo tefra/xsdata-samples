@@ -574,7 +574,7 @@ obj = Invoice(
                 ),
             ],
             amount=Amount(
-                value=Decimal('100'),
+                value=Decimal(100),
                 currency_id='EUR'
             )
         ),
@@ -588,7 +588,7 @@ obj = Invoice(
                 ),
             ],
             amount=Amount(
-                value=Decimal('100'),
+                value=Decimal(100),
                 currency_id='EUR'
             )
         ),
@@ -616,7 +616,7 @@ obj = Invoice(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('20')
+                            value=Decimal(20)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -629,7 +629,7 @@ obj = Invoice(
                 ),
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
-                        value=Decimal('1'),
+                        value=Decimal(1),
                         currency_id='EUR'
                     ),
                     tax_amount=TaxAmount(
@@ -643,7 +643,7 @@ obj = Invoice(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('10')
+                            value=Decimal(10)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -656,11 +656,11 @@ obj = Invoice(
                 ),
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
-                        value=Decimal('-25'),
+                        value=Decimal(-25),
                         currency_id='EUR'
                     ),
                     tax_amount=TaxAmount(
-                        value=Decimal('0'),
+                        value=Decimal(0),
                         currency_id='EUR'
                     ),
                     tax_category=TaxCategory(
@@ -670,7 +670,7 @@ obj = Invoice(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('0')
+                            value=Decimal(0)
                         ),
                         tax_exemption_reason_code=TaxExemptionReasonCode(
                             value='AAM',
@@ -704,19 +704,19 @@ obj = Invoice(
             currency_id='EUR'
         ),
         tax_inclusive_amount=TaxInclusiveAmount(
-            value=Decimal('1729'),
+            value=Decimal(1729),
             currency_id='EUR'
         ),
         allowance_total_amount=AllowanceTotalAmount(
-            value=Decimal('100'),
+            value=Decimal(100),
             currency_id='EUR'
         ),
         charge_total_amount=ChargeTotalAmount(
-            value=Decimal('100'),
+            value=Decimal(100),
             currency_id='EUR'
         ),
         prepaid_amount=PrepaidAmount(
-            value=Decimal('1000'),
+            value=Decimal(1000),
             currency_id='EUR'
         ),
         payable_rounding_amount=PayableRoundingAmount(
@@ -724,7 +724,7 @@ obj = Invoice(
             currency_id='EUR'
         ),
         payable_amount=PayableAmount(
-            value=Decimal('729'),
+            value=Decimal(729),
             currency_id='EUR'
         )
     ),
@@ -739,11 +739,11 @@ obj = Invoice(
                 ),
             ],
             invoiced_quantity=InvoicedQuantity(
-                value=Decimal('1'),
+                value=Decimal(1),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
-                value=Decimal('1273'),
+                value=Decimal(1273),
                 currency_id='EUR'
             ),
             accounting_cost=AccountingCost(
@@ -767,7 +767,7 @@ obj = Invoice(
                         ),
                     ],
                     amount=Amount(
-                        value=Decimal('12'),
+                        value=Decimal(12),
                         currency_id='EUR'
                     )
                 ),
@@ -781,7 +781,7 @@ obj = Invoice(
                         ),
                     ],
                     amount=Amount(
-                        value=Decimal('10'),
+                        value=Decimal(10),
                         currency_id='EUR'
                     )
                 ),
@@ -840,7 +840,7 @@ obj = Invoice(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('20')
+                            value=Decimal(20)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -864,11 +864,11 @@ obj = Invoice(
             ),
             price=Price(
                 price_amount=PriceAmount(
-                    value=Decimal('1273'),
+                    value=Decimal(1273),
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 ),
                 allowance_charge=[
@@ -885,11 +885,11 @@ obj = Invoice(
                             value=Decimal('0.15')
                         ),
                         amount=Amount(
-                            value=Decimal('225'),
+                            value=Decimal(225),
                             currency_id='EUR'
                         ),
                         base_amount=BaseAmount(
-                            value=Decimal('1500'),
+                            value=Decimal(1500),
                             currency_id='EUR'
                         )
                     ),
@@ -906,7 +906,7 @@ obj = Invoice(
                 ),
             ],
             invoiced_quantity=InvoicedQuantity(
-                value=Decimal('-1'),
+                value=Decimal(-1),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
@@ -968,7 +968,7 @@ obj = Invoice(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('10')
+                            value=Decimal(10)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -986,7 +986,7 @@ obj = Invoice(
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 )
             )
@@ -996,7 +996,7 @@ obj = Invoice(
                 value='3'
             ),
             invoiced_quantity=InvoicedQuantity(
-                value=Decimal('2'),
+                value=Decimal(2),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
@@ -1058,7 +1058,7 @@ obj = Invoice(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('10')
+                            value=Decimal(10)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -1076,7 +1076,7 @@ obj = Invoice(
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 ),
                 allowance_charge=[
@@ -1109,11 +1109,11 @@ obj = Invoice(
                 value='4'
             ),
             invoiced_quantity=InvoicedQuantity(
-                value=Decimal('-1'),
+                value=Decimal(-1),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
-                value=Decimal('-25'),
+                value=Decimal(-25),
                 currency_id='EUR'
             ),
             order_line_reference=[
@@ -1126,7 +1126,7 @@ obj = Invoice(
             tax_total=[
                 TaxTotal(
                     tax_amount=TaxAmount(
-                        value=Decimal('0'),
+                        value=Decimal(0),
                         currency_id='EUR'
                     )
                 ),
@@ -1171,7 +1171,7 @@ obj = Invoice(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('0')
+                            value=Decimal(0)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -1185,11 +1185,11 @@ obj = Invoice(
             ),
             price=Price(
                 price_amount=PriceAmount(
-                    value=Decimal('25'),
+                    value=Decimal(25),
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 )
             )
@@ -1199,7 +1199,7 @@ obj = Invoice(
                 value='5'
             ),
             invoiced_quantity=InvoicedQuantity(
-                value=Decimal('250'),
+                value=Decimal(250),
                 unit_code='C62'
             ),
             line_extension_amount=LineExtensionAmount(
@@ -1264,7 +1264,7 @@ obj = Invoice(
                             scheme_agency_id='6'
                         ),
                         percent=Percent(
-                            value=Decimal('20')
+                            value=Decimal(20)
                         ),
                         tax_scheme=TaxScheme(
                             id=Id(
@@ -1292,7 +1292,7 @@ obj = Invoice(
                     currency_id='EUR'
                 ),
                 base_quantity=BaseQuantity(
-                    value=Decimal('1'),
+                    value=Decimal(1),
                     unit_code='C62'
                 )
             )

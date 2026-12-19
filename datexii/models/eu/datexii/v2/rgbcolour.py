@@ -42,7 +42,7 @@ class RGBColour:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    colour_name: None | MultilingualString = field(
+    colour_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "colourName",
@@ -50,7 +50,7 @@ class RGBColour:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    rgb_colour_extension: None | ExtensionType = field(
+    rgb_colour_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "rgbColourExtension",

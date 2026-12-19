@@ -38,7 +38,7 @@ class QuqiMt021001Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -54,7 +54,7 @@ class QuqiMt021001Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    note_text: None | EdExplicit = field(
+    note_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "noteText",
@@ -62,14 +62,14 @@ class QuqiMt021001Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -77,7 +77,7 @@ class QuqiMt021001Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_code: None | Ce = field(
+    signature_code: Ce | None = field(
         default=None,
         metadata={
             "name": "signatureCode",
@@ -85,7 +85,7 @@ class QuqiMt021001Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_text: None | EdExplicit = field(
+    signature_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "signatureText",
@@ -93,7 +93,7 @@ class QuqiMt021001Uv01AuthorOrPerformer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_device: None | CoctMt090300Uv01AssignedDevice = field(
+    assigned_device: CoctMt090300Uv01AssignedDevice | None = field(
         default=None,
         metadata={
             "name": "assignedDevice",
@@ -102,7 +102,7 @@ class QuqiMt021001Uv01AuthorOrPerformer:
             "nillable": True,
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         default=None,
         metadata={
             "name": "assignedPerson",
@@ -111,7 +111,7 @@ class QuqiMt021001Uv01AuthorOrPerformer:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -146,7 +146,7 @@ class QuqiMt021001Uv01DataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -162,14 +162,14 @@ class QuqiMt021001Uv01DataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -177,7 +177,7 @@ class QuqiMt021001Uv01DataEnterer:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -215,7 +215,7 @@ class QuqiMt021001Uv01InformationRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -231,14 +231,14 @@ class QuqiMt021001Uv01InformationRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -246,7 +246,7 @@ class QuqiMt021001Uv01InformationRecipient:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -281,7 +281,7 @@ class QuqiMt021001Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -297,7 +297,7 @@ class QuqiMt021001Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    note_text: None | EdExplicit = field(
+    note_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "noteText",
@@ -305,14 +305,14 @@ class QuqiMt021001Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -320,7 +320,7 @@ class QuqiMt021001Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_code: None | Ce = field(
+    signature_code: Ce | None = field(
         default=None,
         metadata={
             "name": "signatureCode",
@@ -328,7 +328,7 @@ class QuqiMt021001Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    signature_text: None | EdExplicit = field(
+    signature_text: EdExplicit | None = field(
         default=None,
         metadata={
             "name": "signatureText",
@@ -336,7 +336,7 @@ class QuqiMt021001Uv01Overseer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | CoctMt090100Uv01AssignedPerson = field(
+    assigned_person: CoctMt090100Uv01AssignedPerson | None = field(
         metadata={
             "name": "assignedPerson",
             "type": "Element",
@@ -344,7 +344,7 @@ class QuqiMt021001Uv01Overseer:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -379,7 +379,7 @@ class QuqiMt021001Uv01Reason:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -395,7 +395,7 @@ class QuqiMt021001Uv01Reason:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    detected_issue_event: None | McaiMt900001Uv01DetectedIssueEvent = field(
+    detected_issue_event: McaiMt900001Uv01DetectedIssueEvent | None = field(
         metadata={
             "name": "detectedIssueEvent",
             "type": "Element",
@@ -403,7 +403,7 @@ class QuqiMt021001Uv01Reason:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -416,7 +416,7 @@ class QuqiMt021001Uv01Reason:
             "type": "Attribute",
         }
     )
-    context_conduction_ind: None | str = field(
+    context_conduction_ind: str | None = field(
         default=None,
         metadata={
             "name": "contextConductionInd",

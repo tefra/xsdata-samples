@@ -18,7 +18,7 @@ class OnlineServiceOperatorVersionStructure(OrganisationVersionStructure):
     class Meta:
         name = "OnlineServiceOperator_VersionStructure"
 
-    country_ref: None | CountryRef = field(
+    country_ref: CountryRef | None = field(
         default=None,
         metadata={
             "name": "CountryRef",
@@ -27,10 +27,10 @@ class OnlineServiceOperatorVersionStructure(OrganisationVersionStructure):
         },
     )
     address: (
-        None
-        | PostalAddress
+        PostalAddress
         | RoadAddress
         | OnlineServiceOperatorVersionStructure.Address
+        | None
     ) = field(
         default=None,
         metadata={
@@ -56,7 +56,7 @@ class OnlineServiceOperatorVersionStructure(OrganisationVersionStructure):
             ),
         },
     )
-    services: None | OnlineServiceRefsRelStructure = field(
+    services: OnlineServiceRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -48,7 +48,7 @@ class PerInstanceMemorySize:
     class Meta:
         name = "PER-INSTANCE-MEMORY-SIZE"
 
-    alignment: None | PositiveInteger = field(
+    alignment: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "ALIGNMENT",
@@ -57,7 +57,7 @@ class PerInstanceMemorySize:
         },
     )
     per_instance_memory_ref: (
-        None | PerInstanceMemorySize.PerInstanceMemoryRef
+        PerInstanceMemorySize.PerInstanceMemoryRef | None
     ) = field(
         default=None,
         metadata={
@@ -66,7 +66,7 @@ class PerInstanceMemorySize:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size: None | PositiveIntegerValueVariationPoint = field(
+    size: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "SIZE",
@@ -74,7 +74,7 @@ class PerInstanceMemorySize:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -82,14 +82,14 @@ class PerInstanceMemorySize:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

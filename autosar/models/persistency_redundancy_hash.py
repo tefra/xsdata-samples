@@ -40,7 +40,7 @@ class PersistencyRedundancyHash:
     class Meta:
         name = "PERSISTENCY-REDUNDANCY-HASH"
 
-    scope: None | PersistencyRedundancyHandlingScopeEnum = field(
+    scope: PersistencyRedundancyHandlingScopeEnum | None = field(
         default=None,
         metadata={
             "name": "SCOPE",
@@ -48,7 +48,7 @@ class PersistencyRedundancyHash:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    algorithm_family: None | String = field(
+    algorithm_family: String | None = field(
         default=None,
         metadata={
             "name": "ALGORITHM-FAMILY",
@@ -56,7 +56,7 @@ class PersistencyRedundancyHash:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    length: None | PositiveInteger = field(
+    length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LENGTH",
@@ -64,7 +64,7 @@ class PersistencyRedundancyHash:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    initialization_vector_length: None | PositiveInteger = field(
+    initialization_vector_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "INITIALIZATION-VECTOR-LENGTH",
@@ -72,14 +72,14 @@ class PersistencyRedundancyHash:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

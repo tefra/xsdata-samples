@@ -25,7 +25,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
     class Meta:
         name = "SiteElement_VersionStructure"
 
-    accessibility_assessment: None | AccessibilityAssessment = field(
+    accessibility_assessment: AccessibilityAssessment | None = field(
         default=None,
         metadata={
             "name": "AccessibilityAssessment",
@@ -42,7 +42,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "tokens": True,
         },
     )
-    name_suffix: None | MultilingualString = field(
+    name_suffix: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "NameSuffix",
@@ -50,7 +50,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_names: None | AlternativeNamesRelStructure = field(
+    alternative_names: AlternativeNamesRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeNames",
@@ -58,7 +58,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    cross_road: None | MultilingualString = field(
+    cross_road: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "CrossRoad",
@@ -66,7 +66,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    landmark: None | MultilingualString = field(
+    landmark: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Landmark",
@@ -74,7 +74,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_use: None | PublicUseEnumeration = field(
+    public_use: PublicUseEnumeration | None = field(
         default=None,
         metadata={
             "name": "PublicUse",
@@ -83,7 +83,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "empty_value": "all",
         },
     )
-    covered: None | CoveredEnumeration = field(
+    covered: CoveredEnumeration | None = field(
         default=None,
         metadata={
             "name": "Covered",
@@ -92,7 +92,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "empty_value": "indoors",
         },
     )
-    gated: None | GatedEnumeration = field(
+    gated: GatedEnumeration | None = field(
         default=None,
         metadata={
             "name": "Gated",
@@ -100,7 +100,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    lighting: None | LightingEnumeration = field(
+    lighting: LightingEnumeration | None = field(
         default=None,
         metadata={
             "name": "Lighting",
@@ -109,7 +109,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "empty_value": "wellLit",
         },
     )
-    all_areas_wheelchair_accessible: None | bool = field(
+    all_areas_wheelchair_accessible: bool | None = field(
         default=None,
         metadata={
             "name": "AllAreasWheelchairAccessible",
@@ -118,7 +118,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "empty_value": "true",
         },
     )
-    person_capacity: None | int = field(
+    person_capacity: int | None = field(
         default=None,
         metadata={
             "name": "PersonCapacity",
@@ -126,7 +126,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",
@@ -134,7 +134,7 @@ class SiteElementVersionStructure(AddressablePlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    facilities: None | SiteFacilitySetsRelStructure = field(
+    facilities: SiteFacilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

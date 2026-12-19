@@ -12,32 +12,32 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class VersionOfObjectRefStructure:
     value: str = field()
-    name_of_ref_class: None | str = field(
+    name_of_ref_class: str | None = field(
         default=None,
         metadata={
             "name": "nameOfRefClass",
             "type": "Attribute",
         },
     )
-    created: None | XmlDateTime = field(
+    created: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    changed: None | XmlDateTime = field(
+    changed: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    version: None | str = field(
+    version: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    modification: None | ModificationEnumeration = field(
+    modification: ModificationEnumeration | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -48,7 +48,7 @@ class VersionOfObjectRefStructure:
             "type": "Attribute",
         }
     )
-    version_ref: None | str = field(
+    version_ref: str | None = field(
         default=None,
         metadata={
             "name": "versionRef",

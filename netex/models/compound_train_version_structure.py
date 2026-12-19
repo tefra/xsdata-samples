@@ -15,7 +15,7 @@ class CompoundTrainVersionStructure(VehicleTypeVersionStructure):
     class Meta:
         name = "CompoundTrain_VersionStructure"
 
-    components: None | TrainsInCompoundTrainRelStructure = field(
+    components: TrainsInCompoundTrainRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

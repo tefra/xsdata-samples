@@ -141,7 +141,7 @@ class AdaptiveApplicationSwComponentType:
         }
     )
     short_name_fragments: (
-        None | AdaptiveApplicationSwComponentType.ShortNameFragments
+        AdaptiveApplicationSwComponentType.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -150,7 +150,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -158,7 +158,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -166,7 +166,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -174,7 +174,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -182,7 +182,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -190,7 +190,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | AdaptiveApplicationSwComponentType.Annotations = field(
+    annotations: AdaptiveApplicationSwComponentType.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -198,7 +198,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -207,7 +207,7 @@ class AdaptiveApplicationSwComponentType:
         },
     )
     blueprint_policys: (
-        None | AdaptiveApplicationSwComponentType.BlueprintPolicys
+        AdaptiveApplicationSwComponentType.BlueprintPolicys | None
     ) = field(
         default=None,
         metadata={
@@ -216,7 +216,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -225,7 +225,7 @@ class AdaptiveApplicationSwComponentType:
         },
     )
     sw_component_documentations: (
-        None | AdaptiveApplicationSwComponentType.SwComponentDocumentations
+        AdaptiveApplicationSwComponentType.SwComponentDocumentations | None
     ) = field(
         default=None,
         metadata={
@@ -235,7 +235,7 @@ class AdaptiveApplicationSwComponentType:
         },
     )
     consistency_needss: (
-        None | AdaptiveApplicationSwComponentType.ConsistencyNeedss
+        AdaptiveApplicationSwComponentType.ConsistencyNeedss | None
     ) = field(
         default=None,
         metadata={
@@ -244,7 +244,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ports: None | AdaptiveApplicationSwComponentType.Ports = field(
+    ports: AdaptiveApplicationSwComponentType.Ports | None = field(
         default=None,
         metadata={
             "name": "PORTS",
@@ -252,7 +252,7 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_groups: None | AdaptiveApplicationSwComponentType.PortGroups = field(
+    port_groups: AdaptiveApplicationSwComponentType.PortGroups | None = field(
         default=None,
         metadata={
             "name": "PORT-GROUPS",
@@ -261,7 +261,7 @@ class AdaptiveApplicationSwComponentType:
         },
     )
     unit_group_refs: (
-        None | AdaptiveApplicationSwComponentType.UnitGroupRefs
+        AdaptiveApplicationSwComponentType.UnitGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -271,7 +271,7 @@ class AdaptiveApplicationSwComponentType:
         },
     )
     internal_behaviors: (
-        None | AdaptiveApplicationSwComponentType.InternalBehaviors
+        AdaptiveApplicationSwComponentType.InternalBehaviors | None
     ) = field(
         default=None,
         metadata={
@@ -280,14 +280,14 @@ class AdaptiveApplicationSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -295,7 +295,7 @@ class AdaptiveApplicationSwComponentType:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

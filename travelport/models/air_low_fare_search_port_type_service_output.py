@@ -23,7 +23,7 @@ class AirLowFareSearchPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        low_fare_search_rsp: None | LowFareSearchRsp = field(
+        low_fare_search_rsp: LowFareSearchRsp | None = field(
             default=None,
             metadata={
                 "name": "LowFareSearchRsp",
@@ -31,7 +31,7 @@ class AirLowFareSearchPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirLowFareSearchPortTypeServiceOutput.Body.Fault = field(
+        fault: AirLowFareSearchPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class AirLowFareSearchPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class AirLowFareSearchPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirLowFareSearchPortTypeServiceOutput.Body.Fault.Detail
+                AirLowFareSearchPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class AirLowFareSearchPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

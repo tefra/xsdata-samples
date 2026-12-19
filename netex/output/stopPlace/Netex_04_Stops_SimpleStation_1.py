@@ -915,8 +915,8 @@ obj = PublicationDelivery(
                                                                                 value='',
                                                                                 ref='tbd:bh0023@A1-E2@Sign_01'
                                                                             ),
-                                                                            xoffset=Decimal('10'),
-                                                                            yoffset=Decimal('1')
+                                                                            xoffset=Decimal(10),
+                                                                            yoffset=Decimal(1)
                                                                         ),
                                                                         EquipmentPosition(
                                                                             id='ztb:bh0023@Rail@Q1@Sign_02',
@@ -934,8 +934,8 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='tbd:bh0023@A1-E2@Sign_011'
                                                                             ),
-                                                                            xoffset=Decimal('5'),
-                                                                            yoffset=Decimal('0')
+                                                                            xoffset=Decimal(5),
+                                                                            yoffset=Decimal(0)
                                                                         ),
                                                                     ]
                                                                 ),
@@ -944,8 +944,8 @@ obj = PublicationDelivery(
                                                                         PlaceSign(
                                                                             id='ztb:bh0023@Rail@Q1@Sign_01',
                                                                             version='any',
-                                                                            height=Decimal('1'),
-                                                                            width=Decimal('2'),
+                                                                            height=Decimal(1),
+                                                                            width=Decimal(2),
                                                                             height_from_floor=Decimal('1.5'),
                                                                             place_name=MultilingualString(
                                                                                 value='Reid'
@@ -954,8 +954,8 @@ obj = PublicationDelivery(
                                                                         GeneralSign(
                                                                             id='ztb:bh0023@Rail@Q1@Sign_02',
                                                                             version='any',
-                                                                            height=Decimal('1'),
-                                                                            width=Decimal('2'),
+                                                                            height=Decimal(1),
+                                                                            width=Decimal(2),
                                                                             height_from_floor=Decimal('1.5'),
                                                                             content=MultilingualString(
                                                                                 value='Ausgang'
@@ -1022,8 +1022,8 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='tbd:bh0023@Q2-E2'
                                                                             ),
-                                                                            xoffset=Decimal('10'),
-                                                                            yoffset=Decimal('1')
+                                                                            xoffset=Decimal(10),
+                                                                            yoffset=Decimal(1)
                                                                         ),
                                                                     ]
                                                                 ),
@@ -1032,8 +1032,8 @@ obj = PublicationDelivery(
                                                                         PlaceSign(
                                                                             id='ztb:bh0023@Rail@Q2@Sign1',
                                                                             version='any',
-                                                                            height=Decimal('1'),
-                                                                            width=Decimal('2'),
+                                                                            height=Decimal(1),
+                                                                            width=Decimal(2),
                                                                             height_from_floor=Decimal('1.5'),
                                                                             place_name=MultilingualString(
                                                                                 value='Reid'
@@ -1276,7 +1276,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Main entrance to bus stop to'
                                                     ),
-                                                    distance=Decimal('10'),
+                                                    distance=Decimal(10),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=AccessSpaceRefStructure(
                                                             value='',
@@ -1355,7 +1355,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Tthrough hall to platform1 '
                                                     ),
-                                                    distance=Decimal('5'),
+                                                    distance=Decimal(5),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=AccessSpaceRefStructure(
                                                             value='',
@@ -1456,7 +1456,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Along platform1 to barrow crossing entrance'
                                                     ),
-                                                    distance=Decimal('5'),
+                                                    distance=Decimal(5),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=AccessSpaceRefStructure(
                                                             value='',
@@ -1557,7 +1557,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Crossing over tracks from platform 1 to platform 2'
                                                     ),
-                                                    distance=Decimal('10'),
+                                                    distance=Decimal(10),
                                                     from_value=PathLinkEndStructure(
                                                         place_ref=QuayRefStructure(
                                                             value='',

@@ -12,7 +12,7 @@ class TInclusiveGateway(TGateway):
     class Meta:
         name = "tInclusiveGateway"
 
-    default: None | str = field(
+    default: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

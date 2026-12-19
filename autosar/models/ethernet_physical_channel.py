@@ -124,7 +124,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | EthernetPhysicalChannel.ShortNameFragments = (
+    short_name_fragments: EthernetPhysicalChannel.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -134,7 +134,7 @@ class EthernetPhysicalChannel:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -142,7 +142,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -150,7 +150,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -158,7 +158,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -166,7 +166,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -174,7 +174,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | EthernetPhysicalChannel.Annotations = field(
+    annotations: EthernetPhysicalChannel.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -182,7 +182,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    comm_connectors: None | EthernetPhysicalChannel.CommConnectors = field(
+    comm_connectors: EthernetPhysicalChannel.CommConnectors | None = field(
         default=None,
         metadata={
             "name": "COMM-CONNECTORS",
@@ -190,7 +190,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    frame_triggerings: None | EthernetPhysicalChannel.FrameTriggerings = field(
+    frame_triggerings: EthernetPhysicalChannel.FrameTriggerings | None = field(
         default=None,
         metadata={
             "name": "FRAME-TRIGGERINGS",
@@ -198,7 +198,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_signal_triggerings: None | EthernetPhysicalChannel.ISignalTriggerings = (
+    i_signal_triggerings: EthernetPhysicalChannel.ISignalTriggerings | None = (
         field(
             default=None,
             metadata={
@@ -209,7 +209,7 @@ class EthernetPhysicalChannel:
         )
     )
     managed_physical_channel_refs: (
-        None | EthernetPhysicalChannel.ManagedPhysicalChannelRefs
+        EthernetPhysicalChannel.ManagedPhysicalChannelRefs | None
     ) = field(
         default=None,
         metadata={
@@ -218,7 +218,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_triggerings: None | EthernetPhysicalChannel.PduTriggerings = field(
+    pdu_triggerings: EthernetPhysicalChannel.PduTriggerings | None = field(
         default=None,
         metadata={
             "name": "PDU-TRIGGERINGS",
@@ -226,7 +226,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -234,7 +234,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_endpoints: None | EthernetPhysicalChannel.NetworkEndpoints = field(
+    network_endpoints: EthernetPhysicalChannel.NetworkEndpoints | None = field(
         default=None,
         metadata={
             "name": "NETWORK-ENDPOINTS",
@@ -242,7 +242,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    so_ad_config: None | SoAdConfig = field(
+    so_ad_config: SoAdConfig | None = field(
         default=None,
         metadata={
             "name": "SO-AD-CONFIG",
@@ -250,7 +250,7 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vlan: None | VlanConfig = field(
+    vlan: VlanConfig | None = field(
         default=None,
         metadata={
             "name": "VLAN",
@@ -258,14 +258,14 @@ class EthernetPhysicalChannel:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -273,7 +273,7 @@ class EthernetPhysicalChannel:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

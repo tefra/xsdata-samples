@@ -43,7 +43,7 @@ class TransitionType(TransitionBaseType):
             "min_occurs": 1,
         },
     )
-    local_id: None | str = field(
+    local_id: str | None = field(
         default=None,
         metadata={
             "name": "localID",

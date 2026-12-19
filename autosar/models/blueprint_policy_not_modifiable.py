@@ -31,7 +31,7 @@ class BlueprintPolicyNotModifiable:
     class Meta:
         name = "BLUEPRINT-POLICY-NOT-MODIFIABLE"
 
-    attribute_name: None | String = field(
+    attribute_name: String | None = field(
         default=None,
         metadata={
             "name": "ATTRIBUTE-NAME",
@@ -39,14 +39,14 @@ class BlueprintPolicyNotModifiable:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

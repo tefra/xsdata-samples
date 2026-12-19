@@ -112,7 +112,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -120,7 +120,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
@@ -128,14 +128,14 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    type_definitions: None | ComponentType.TypeDefinitions = field(
+    type_definitions: ComponentType.TypeDefinitions | None = field(
         default=None,
         metadata={
             "name": "typeDefinitions",
@@ -143,7 +143,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    power_domains: None | ComponentType.PowerDomains = field(
+    power_domains: ComponentType.PowerDomains | None = field(
         default=None,
         metadata={
             "name": "powerDomains",
@@ -151,7 +151,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    bus_interfaces: None | BusInterfaces = field(
+    bus_interfaces: BusInterfaces | None = field(
         default=None,
         metadata={
             "name": "busInterfaces",
@@ -159,7 +159,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    indirect_interfaces: None | IndirectInterfaces = field(
+    indirect_interfaces: IndirectInterfaces | None = field(
         default=None,
         metadata={
             "name": "indirectInterfaces",
@@ -167,21 +167,21 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    channels: None | Channels = field(
+    channels: Channels | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    modes: None | ComponentType.Modes = field(
+    modes: ComponentType.Modes | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    address_spaces: None | AddressSpaces = field(
+    address_spaces: AddressSpaces | None = field(
         default=None,
         metadata={
             "name": "addressSpaces",
@@ -189,7 +189,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    memory_maps: None | MemoryMaps = field(
+    memory_maps: MemoryMaps | None = field(
         default=None,
         metadata={
             "name": "memoryMaps",
@@ -197,14 +197,14 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    model: None | Model = field(
+    model: Model | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    component_generators: None | ComponentGenerators = field(
+    component_generators: ComponentGenerators | None = field(
         default=None,
         metadata={
             "name": "componentGenerators",
@@ -212,14 +212,14 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    choices: None | Choices = field(
+    choices: Choices | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    file_sets: None | FileSets = field(
+    file_sets: FileSets | None = field(
         default=None,
         metadata={
             "name": "fileSets",
@@ -227,7 +227,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    clearbox_elements: None | ComponentType.ClearboxElements = field(
+    clearbox_elements: ComponentType.ClearboxElements | None = field(
         default=None,
         metadata={
             "name": "clearboxElements",
@@ -235,14 +235,14 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    cpus: None | ComponentType.Cpus = field(
+    cpus: ComponentType.Cpus | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    other_clock_drivers: None | OtherClocks = field(
+    other_clock_drivers: OtherClocks | None = field(
         default=None,
         metadata={
             "name": "otherClockDrivers",
@@ -250,7 +250,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    reset_types: None | ComponentType.ResetTypes = field(
+    reset_types: ComponentType.ResetTypes | None = field(
         default=None,
         metadata={
             "name": "resetTypes",
@@ -258,21 +258,21 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    assertions: None | Assertions = field(
+    assertions: Assertions | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -280,7 +280,7 @@ class ComponentType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -332,7 +332,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
@@ -340,7 +340,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
@@ -348,14 +348,14 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            always_on: None | AlwaysOn = field(
+            always_on: AlwaysOn | None = field(
                 default=None,
                 metadata={
                     "name": "alwaysOn",
@@ -363,7 +363,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            sub_domain_of: None | str = field(
+            sub_domain_of: str | None = field(
                 default=None,
                 metadata={
                     "name": "subDomainOf",
@@ -371,14 +371,14 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            parameters: None | Parameters = field(
+            parameters: Parameters | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
@@ -386,7 +386,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -425,7 +425,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
@@ -433,7 +433,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
@@ -441,7 +441,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -464,14 +464,14 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            condition: None | UnresolvedUnsignedBitExpression = field(
+            condition: UnresolvedUnsignedBitExpression | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
@@ -479,7 +479,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -506,7 +506,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     }
                 )
-                display_name: None | DisplayName = field(
+                display_name: DisplayName | None = field(
                     default=None,
                     metadata={
                         "name": "displayName",
@@ -514,7 +514,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                short_description: None | ShortDescription = field(
+                short_description: ShortDescription | None = field(
                     default=None,
                     metadata={
                         "name": "shortDescription",
@@ -522,7 +522,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                description: None | Description = field(
+                description: Description | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -544,7 +544,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                part_select: None | PartSelect = field(
+                part_select: PartSelect | None = field(
                     default=None,
                     metadata={
                         "name": "partSelect",
@@ -552,7 +552,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",
@@ -597,7 +597,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     }
                 )
-                display_name: None | DisplayName = field(
+                display_name: DisplayName | None = field(
                     default=None,
                     metadata={
                         "name": "displayName",
@@ -605,7 +605,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                short_description: None | ShortDescription = field(
+                short_description: ShortDescription | None = field(
                     default=None,
                     metadata={
                         "name": "shortDescription",
@@ -613,7 +613,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                description: None | Description = field(
+                description: Description | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -621,7 +621,7 @@ class ComponentType:
                     },
                 )
                 address_space_ref: (
-                    None | ComponentType.Modes.Mode.FieldSlice.AddressSpaceRef
+                    ComponentType.Modes.Mode.FieldSlice.AddressSpaceRef | None
                 ) = field(
                     default=None,
                     metadata={
@@ -631,7 +631,7 @@ class ComponentType:
                     },
                 )
                 memory_map_ref: (
-                    None | ComponentType.Modes.Mode.FieldSlice.MemoryMapRef
+                    ComponentType.Modes.Mode.FieldSlice.MemoryMapRef | None
                 ) = field(
                     default=None,
                     metadata={
@@ -640,7 +640,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                memory_remap_ref: None | MemoryRemapRef = field(
+                memory_remap_ref: MemoryRemapRef | None = field(
                     default=None,
                     metadata={
                         "name": "memoryRemapRef",
@@ -678,7 +678,7 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     }
                 )
-                alternate_register_ref: None | AlternateRegisterRef = field(
+                alternate_register_ref: AlternateRegisterRef | None = field(
                     default=None,
                     metadata={
                         "name": "alternateRegisterRef",
@@ -693,14 +693,14 @@ class ComponentType:
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     }
                 )
-                range: None | Range = field(
+                range: Range | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
                         "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                     },
                 )
-                id: None | str = field(
+                id: str | None = field(
                     default=None,
                     metadata={
                         "type": "Attribute",
@@ -797,7 +797,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
@@ -805,7 +805,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
@@ -813,7 +813,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -832,14 +832,14 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 }
             )
-            regions: None | ComponentType.Cpus.Cpu.Regions = field(
+            regions: ComponentType.Cpus.Cpu.Regions | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            address_unit_bits: None | AddressUnitBits = field(
+            address_unit_bits: AddressUnitBits | None = field(
                 default=None,
                 metadata={
                     "name": "addressUnitBits",
@@ -862,14 +862,14 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 }
             )
-            parameters: None | Parameters = field(
+            parameters: Parameters | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
@@ -877,7 +877,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -923,7 +923,7 @@ class ComponentType:
                             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                         }
                     )
-                    display_name: None | DisplayName = field(
+                    display_name: DisplayName | None = field(
                         default=None,
                         metadata={
                             "name": "displayName",
@@ -931,7 +931,7 @@ class ComponentType:
                             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                         },
                     )
-                    short_description: None | ShortDescription = field(
+                    short_description: ShortDescription | None = field(
                         default=None,
                         metadata={
                             "name": "shortDescription",
@@ -939,7 +939,7 @@ class ComponentType:
                             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                         },
                     )
-                    description: None | Description = field(
+                    description: Description | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -959,7 +959,7 @@ class ComponentType:
                             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                         }
                     )
-                    vendor_extensions: None | VendorExtensions = field(
+                    vendor_extensions: VendorExtensions | None = field(
                         default=None,
                         metadata={
                             "name": "vendorExtensions",
@@ -967,7 +967,7 @@ class ComponentType:
                             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                         },
                     )
-                    id: None | str = field(
+                    id: str | None = field(
                         default=None,
                         metadata={
                             "type": "Attribute",
@@ -1008,7 +1008,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 }
             )
-            display_name: None | DisplayName = field(
+            display_name: DisplayName | None = field(
                 default=None,
                 metadata={
                     "name": "displayName",
@@ -1016,7 +1016,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            short_description: None | ShortDescription = field(
+            short_description: ShortDescription | None = field(
                 default=None,
                 metadata={
                     "name": "shortDescription",
@@ -1024,14 +1024,14 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            description: None | Description = field(
+            description: Description | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            vendor_extensions: None | VendorExtensions = field(
+            vendor_extensions: VendorExtensions | None = field(
                 default=None,
                 metadata={
                     "name": "vendorExtensions",
@@ -1039,7 +1039,7 @@ class ComponentType:
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             )
-            id: None | str = field(
+            id: str | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",

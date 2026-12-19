@@ -55,7 +55,7 @@ class SeriesMetadata:
         name = "series_metadata"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -81,38 +81,38 @@ class SeriesMetadata:
             "max_occurs": 6,
         },
     )
-    coden: None | Coden = field(
+    coden: Coden | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    series_number: None | SeriesNumber = field(
+    series_number: SeriesNumber | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    publisher_item: None | PublisherItem = field(
+    publisher_item: PublisherItem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    crossmark: None | Crossmark = field(
+    crossmark: Crossmark | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    program: None | FundrefProgram = field(
+    program: FundrefProgram | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/fundref.xsd",
         },
     )
-    crossref_org_access_indicators_program: None | AccessIndicatorsProgram = (
+    crossref_org_access_indicators_program: AccessIndicatorsProgram | None = (
         field(
             default=None,
             metadata={
@@ -122,13 +122,13 @@ class SeriesMetadata:
             },
         )
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",

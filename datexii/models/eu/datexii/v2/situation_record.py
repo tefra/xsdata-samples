@@ -77,7 +77,7 @@ class SituationRecord:
     :ivar version:
     """
 
-    situation_record_creation_reference: None | str = field(
+    situation_record_creation_reference: str | None = field(
         default=None,
         metadata={
             "name": "situationRecordCreationReference",
@@ -93,7 +93,7 @@ class SituationRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    situation_record_observation_time: None | XmlDateTime = field(
+    situation_record_observation_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "situationRecordObservationTime",
@@ -108,7 +108,7 @@ class SituationRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    situation_record_first_supplier_version_time: None | XmlDateTime = field(
+    situation_record_first_supplier_version_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "situationRecordFirstSupplierVersionTime",
@@ -116,7 +116,7 @@ class SituationRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    confidentiality_override: None | ConfidentialityValueEnum = field(
+    confidentiality_override: ConfidentialityValueEnum | None = field(
         default=None,
         metadata={
             "name": "confidentialityOverride",
@@ -131,14 +131,14 @@ class SituationRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    severity: None | SeverityEnum = field(
+    severity: SeverityEnum | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    source: None | Source = field(
+    source: Source | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -151,14 +151,14 @@ class SituationRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    impact: None | Impact = field(
+    impact: Impact | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    cause: None | Cause = field(
+    cause: Cause | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -196,14 +196,14 @@ class SituationRecord:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    management: None | Management = field(
+    management: Management | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    situation_record_extension: None | SituationRecordExtensionType = field(
+    situation_record_extension: SituationRecordExtensionType | None = field(
         default=None,
         metadata={
             "name": "situationRecordExtension",

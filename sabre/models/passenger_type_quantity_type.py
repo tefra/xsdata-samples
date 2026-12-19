@@ -27,7 +27,7 @@ class PassengerTypeQuantityType(TravelerCountType):
             solution relates to.
     """
 
-    tpa_extensions: None | PassengerTypeQuantityType.TpaExtensions = field(
+    tpa_extensions: PassengerTypeQuantityType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -42,7 +42,7 @@ class PassengerTypeQuantityType(TravelerCountType):
             "type": "Attribute",
         },
     )
-    index: None | int = field(
+    index: int | None = field(
         default=None,
         metadata={
             "name": "Index",
@@ -64,7 +64,7 @@ class PassengerTypeQuantityType(TravelerCountType):
         """
 
         birth_date: (
-            None | PassengerTypeQuantityType.TpaExtensions.BirthDate
+            PassengerTypeQuantityType.TpaExtensions.BirthDate | None
         ) = field(
             default=None,
             metadata={
@@ -73,7 +73,7 @@ class PassengerTypeQuantityType(TravelerCountType):
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        age: None | PassengerTypeQuantityType.TpaExtensions.Age = field(
+        age: PassengerTypeQuantityType.TpaExtensions.Age | None = field(
             default=None,
             metadata={
                 "name": "Age",
@@ -81,7 +81,7 @@ class PassengerTypeQuantityType(TravelerCountType):
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        state: None | PassengerTypeQuantityType.TpaExtensions.State = field(
+        state: PassengerTypeQuantityType.TpaExtensions.State | None = field(
             default=None,
             metadata={
                 "name": "State",
@@ -90,7 +90,7 @@ class PassengerTypeQuantityType(TravelerCountType):
             },
         )
         total_number: (
-            None | PassengerTypeQuantityType.TpaExtensions.TotalNumber
+            PassengerTypeQuantityType.TpaExtensions.TotalNumber | None
         ) = field(
             default=None,
             metadata={
@@ -100,7 +100,7 @@ class PassengerTypeQuantityType(TravelerCountType):
             },
         )
         voluntary_changes: (
-            None | PassengerTypeQuantityType.TpaExtensions.VoluntaryChanges
+            PassengerTypeQuantityType.TpaExtensions.VoluntaryChanges | None
         ) = field(
             default=None,
             metadata={
@@ -112,7 +112,7 @@ class PassengerTypeQuantityType(TravelerCountType):
 
         @dataclass(kw_only=True)
         class BirthDate:
-            date: None | XmlDate = field(
+            date: XmlDate | None = field(
                 default=None,
                 metadata={
                     "name": "Date",
@@ -170,7 +170,7 @@ class PassengerTypeQuantityType(TravelerCountType):
                     "max_occurs": 2,
                 },
             )
-            match: None | VoluntaryChangesMatch = field(
+            match: VoluntaryChangesMatch | None = field(
                 default=None,
                 metadata={
                     "name": "Match",
@@ -197,28 +197,28 @@ class PassengerTypeQuantityType(TravelerCountType):
                         unit".
                 """
 
-                type_value: None | PenaltyType = field(
+                type_value: PenaltyType | None = field(
                     default=None,
                     metadata={
                         "name": "Type",
                         "type": "Attribute",
                     },
                 )
-                exclude: None | bool = field(
+                exclude: bool | None = field(
                     default=None,
                     metadata={
                         "name": "Exclude",
                         "type": "Attribute",
                     },
                 )
-                application: None | PenaltyApplication = field(
+                application: PenaltyApplication | None = field(
                     default=None,
                     metadata={
                         "name": "Application",
                         "type": "Attribute",
                     },
                 )
-                amount: None | Decimal = field(
+                amount: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "Amount",
@@ -226,7 +226,7 @@ class PassengerTypeQuantityType(TravelerCountType):
                         "fraction_digits": 3,
                     },
                 )
-                currency_code: None | str = field(
+                currency_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "CurrencyCode",
@@ -234,7 +234,7 @@ class PassengerTypeQuantityType(TravelerCountType):
                         "pattern": r"[a-zA-Z]{3}",
                     },
                 )
-                decimal_places: None | int = field(
+                decimal_places: int | None = field(
                     default=None,
                     metadata={
                         "name": "DecimalPlaces",

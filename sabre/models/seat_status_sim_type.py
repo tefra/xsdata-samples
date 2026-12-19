@@ -13,7 +13,7 @@ class SeatStatusSimType:
             "type": "Attribute",
         }
     )
-    command: None | str = field(
+    command: str | None = field(
         default=None,
         metadata={
             "name": "Command",

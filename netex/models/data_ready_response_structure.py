@@ -15,7 +15,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class DataReadyResponseStructure(ConsumerResponseEndpointStructure):
-    status: None | Status = field(
+    status: Status | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -23,7 +23,7 @@ class DataReadyResponseStructure(ConsumerResponseEndpointStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    error_condition: None | DataReadyResponseStructure.ErrorCondition = field(
+    error_condition: DataReadyResponseStructure.ErrorCondition | None = field(
         default=None,
         metadata={
             "name": "ErrorCondition",
@@ -35,7 +35,7 @@ class DataReadyResponseStructure(ConsumerResponseEndpointStructure):
     @dataclass(kw_only=True)
     class ErrorCondition:
         unknown_subscription_error_or_other_error: (
-            None | UnknownSubscriptionError | OtherError
+            UnknownSubscriptionError | OtherError | None
         ) = field(
             default=None,
             metadata={
@@ -54,7 +54,7 @@ class DataReadyResponseStructure(ConsumerResponseEndpointStructure):
                 ),
             },
         )
-        description: None | ErrorDescriptionStructure = field(
+        description: ErrorDescriptionStructure | None = field(
             default=None,
             metadata={
                 "name": "Description",

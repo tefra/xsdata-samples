@@ -51,7 +51,7 @@ class VehicleKeywordReq(BaseSearchReq1):
             "max_occurs": 3,
         },
     )
-    keyword_list: None | bool = field(
+    keyword_list: bool | None = field(
         default=None,
         metadata={
             "name": "KeywordList",

@@ -17,14 +17,14 @@ class CustomizedNameData1:
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
     value: str = field()
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",

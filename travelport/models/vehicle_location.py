@@ -26,7 +26,7 @@ class VehicleLocation:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         }
     )
-    distance: None | Distance1 = field(
+    distance: Distance1 | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -34,7 +34,7 @@ class VehicleLocation:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    coordinate_location: None | CoordinateLocation1 = field(
+    coordinate_location: CoordinateLocation1 | None = field(
         default=None,
         metadata={
             "name": "CoordinateLocation",

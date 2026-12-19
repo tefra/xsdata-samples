@@ -33,7 +33,7 @@ class BusMirrorCanIdToCanIdMapping:
     class Meta:
         name = "BUS-MIRROR-CAN-ID-TO-CAN-ID-MAPPING"
 
-    remapped_can_id: None | PositiveInteger = field(
+    remapped_can_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "REMAPPED-CAN-ID",
@@ -41,7 +41,7 @@ class BusMirrorCanIdToCanIdMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    souce_can_id_ref: None | BusMirrorCanIdToCanIdMapping.SouceCanIdRef = (
+    souce_can_id_ref: BusMirrorCanIdToCanIdMapping.SouceCanIdRef | None = (
         field(
             default=None,
             metadata={
@@ -51,14 +51,14 @@ class BusMirrorCanIdToCanIdMapping:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

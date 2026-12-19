@@ -33,7 +33,7 @@ class NonOrderedLocationGroupByReference(NonOrderedLocations):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    non_ordered_location_group_by_reference_extension: None | ExtensionType = (
+    non_ordered_location_group_by_reference_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

@@ -169,10 +169,10 @@ obj = TransportProgressStatus(
     transport_schedule=[
         TransportSchedule(
             sequence_numeric=SequenceNumeric(
-                value=Decimal('1')
+                value=Decimal(1)
             ),
             reliability_percent=ReliabilityPercent(
-                value=Decimal('80')
+                value=Decimal(80)
             ),
             status_location=StatusLocation(
                 location_type_code=LocationTypeCode(

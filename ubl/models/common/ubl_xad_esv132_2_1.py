@@ -56,7 +56,7 @@ class CrlidentifierType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    number: None | int = field(
+    number: int | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -64,7 +64,7 @@ class CrlidentifierType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -96,14 +96,14 @@ class EncapsulatedPkidataType:
             "format": "base64",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
             "type": "Attribute",
         },
     )
-    encoding: None | str = field(
+    encoding: str | None = field(
         default=None,
         metadata={
             "name": "Encoding",
@@ -120,7 +120,7 @@ class IncludeType:
             "type": "Attribute",
         }
     )
-    referenced_data: None | bool = field(
+    referenced_data: bool | None = field(
         default=None,
         metadata={
             "name": "referencedData",
@@ -154,7 +154,7 @@ class QualifyingPropertiesReferenceType:
             "type": "Attribute",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -168,7 +168,7 @@ class ResponderIdtype:
     class Meta:
         name = "ResponderIDType"
 
-    by_name: None | str = field(
+    by_name: str | None = field(
         default=None,
         metadata={
             "name": "ByName",
@@ -176,7 +176,7 @@ class ResponderIdtype:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    by_key: None | bytes = field(
+    by_key: bytes | None = field(
         default=None,
         metadata={
             "name": "ByKey",
@@ -198,7 +198,7 @@ class Spuri:
 
 @dataclass(frozen=True, kw_only=True)
 class SignatureProductionPlaceType:
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",
@@ -206,7 +206,7 @@ class SignatureProductionPlaceType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    state_or_province: None | str = field(
+    state_or_province: str | None = field(
         default=None,
         metadata={
             "name": "StateOrProvince",
@@ -214,7 +214,7 @@ class SignatureProductionPlaceType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    postal_code: None | str = field(
+    postal_code: str | None = field(
         default=None,
         metadata={
             "name": "PostalCode",
@@ -222,7 +222,7 @@ class SignatureProductionPlaceType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    country_name: None | str = field(
+    country_name: str | None = field(
         default=None,
         metadata={
             "name": "CountryName",
@@ -281,7 +281,7 @@ class CertificateValuesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -367,7 +367,7 @@ class EncapsulatedPkidata(EncapsulatedPkidataType):
 @dataclass(frozen=True, kw_only=True)
 class IdentifierType:
     value: str = field()
-    qualifier: None | QualifierType = field(
+    qualifier: QualifierType | None = field(
         default=None,
         metadata={
             "name": "Qualifier",
@@ -419,7 +419,7 @@ class OcspidentifierType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -492,14 +492,14 @@ class ReferenceInfoType:
             "namespace": "http://www.w3.org/2000/09/xmldsig#",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
             "type": "Attribute",
         },
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -538,7 +538,7 @@ class UnsignedDataObjectPropertiesType:
             "min_occurs": 1,
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -565,7 +565,7 @@ class CrlrefType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    crlidentifier: None | CrlidentifierType = field(
+    crlidentifier: CrlidentifierType | None = field(
         default=None,
         metadata={
             "name": "CRLIdentifier",
@@ -594,7 +594,7 @@ class CertIdtype:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    uri: None | str = field(
+    uri: str | None = field(
         default=None,
         metadata={
             "name": "URI",
@@ -627,7 +627,7 @@ class OcsprefType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    digest_alg_and_value: None | DigestAlgAndValueType = field(
+    digest_alg_and_value: DigestAlgAndValueType | None = field(
         default=None,
         metadata={
             "name": "DigestAlgAndValue",
@@ -646,7 +646,7 @@ class ObjectIdentifierType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -654,7 +654,7 @@ class ObjectIdentifierType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    documentation_references: None | DocumentationReferencesType = field(
+    documentation_references: DocumentationReferencesType | None = field(
         default=None,
         metadata={
             "name": "DocumentationReferences",
@@ -672,7 +672,7 @@ class ReferenceInfo(ReferenceInfoType):
 
 @dataclass(frozen=True, kw_only=True)
 class RevocationValuesType:
-    crlvalues: None | CrlvaluesType = field(
+    crlvalues: CrlvaluesType | None = field(
         default=None,
         metadata={
             "name": "CRLValues",
@@ -680,7 +680,7 @@ class RevocationValuesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    ocspvalues: None | OcspvaluesType = field(
+    ocspvalues: OcspvaluesType | None = field(
         default=None,
         metadata={
             "name": "OCSPValues",
@@ -688,7 +688,7 @@ class RevocationValuesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    other_values: None | OtherCertStatusValuesType = field(
+    other_values: OtherCertStatusValuesType | None = field(
         default=None,
         metadata={
             "name": "OtherValues",
@@ -696,7 +696,7 @@ class RevocationValuesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -710,7 +710,7 @@ class SpuserNoticeType:
     class Meta:
         name = "SPUserNoticeType"
 
-    notice_ref: None | NoticeReferenceType = field(
+    notice_ref: NoticeReferenceType | None = field(
         default=None,
         metadata={
             "name": "NoticeRef",
@@ -718,7 +718,7 @@ class SpuserNoticeType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    explicit_text: None | str = field(
+    explicit_text: str | None = field(
         default=None,
         metadata={
             "name": "ExplicitText",
@@ -730,7 +730,7 @@ class SpuserNoticeType:
 
 @dataclass(frozen=True, kw_only=True)
 class SignerRoleType:
-    claimed_roles: None | ClaimedRolesListType = field(
+    claimed_roles: ClaimedRolesListType | None = field(
         default=None,
         metadata={
             "name": "ClaimedRoles",
@@ -738,7 +738,7 @@ class SignerRoleType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    certified_roles: None | CertifiedRolesListType = field(
+    certified_roles: CertifiedRolesListType | None = field(
         default=None,
         metadata={
             "name": "CertifiedRoles",
@@ -809,7 +809,7 @@ class CommitmentTypeIndicationType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    all_signed_data_objects: None | object = field(
+    all_signed_data_objects: object | None = field(
         default=None,
         metadata={
             "name": "AllSignedDataObjects",
@@ -817,7 +817,7 @@ class CommitmentTypeIndicationType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    commitment_type_qualifiers: None | CommitmentTypeQualifiersListType = (
+    commitment_type_qualifiers: CommitmentTypeQualifiersListType | None = (
         field(
             default=None,
             metadata={
@@ -831,7 +831,7 @@ class CommitmentTypeIndicationType:
 
 @dataclass(frozen=True, kw_only=True)
 class DataObjectFormatType:
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -839,7 +839,7 @@ class DataObjectFormatType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    object_identifier: None | ObjectIdentifierType = field(
+    object_identifier: ObjectIdentifierType | None = field(
         default=None,
         metadata={
             "name": "ObjectIdentifier",
@@ -847,7 +847,7 @@ class DataObjectFormatType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    mime_type: None | str = field(
+    mime_type: str | None = field(
         default=None,
         metadata={
             "name": "MimeType",
@@ -855,7 +855,7 @@ class DataObjectFormatType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    encoding: None | str = field(
+    encoding: str | None = field(
         default=None,
         metadata={
             "name": "Encoding",
@@ -889,7 +889,7 @@ class GenericTimeStampType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    canonicalization_method: None | CanonicalizationMethod = field(
+    canonicalization_method: CanonicalizationMethod | None = field(
         default=None,
         metadata={
             "name": "CanonicalizationMethod",
@@ -913,7 +913,7 @@ class GenericTimeStampType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -966,7 +966,7 @@ class SignaturePolicyIdType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    transforms: None | Transforms = field(
+    transforms: Transforms | None = field(
         default=None,
         metadata={
             "name": "Transforms",
@@ -981,7 +981,7 @@ class SignaturePolicyIdType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    sig_policy_qualifiers: None | SigPolicyQualifiersListType = field(
+    sig_policy_qualifiers: SigPolicyQualifiersListType | None = field(
         default=None,
         metadata={
             "name": "SigPolicyQualifiers",
@@ -1012,7 +1012,7 @@ class CompleteCertificateRefsType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -1023,7 +1023,7 @@ class CompleteCertificateRefsType:
 
 @dataclass(frozen=True, kw_only=True)
 class CompleteRevocationRefsType:
-    crlrefs: None | CrlrefsType = field(
+    crlrefs: CrlrefsType | None = field(
         default=None,
         metadata={
             "name": "CRLRefs",
@@ -1031,7 +1031,7 @@ class CompleteRevocationRefsType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    ocsprefs: None | OcsprefsType = field(
+    ocsprefs: OcsprefsType | None = field(
         default=None,
         metadata={
             "name": "OCSPRefs",
@@ -1039,7 +1039,7 @@ class CompleteRevocationRefsType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    other_refs: None | OtherCertStatusRefsType = field(
+    other_refs: OtherCertStatusRefsType | None = field(
         default=None,
         metadata={
             "name": "OtherRefs",
@@ -1047,7 +1047,7 @@ class CompleteRevocationRefsType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -1084,7 +1084,7 @@ class OtherTimeStampType(GenericTimeStampType):
 
 @dataclass(frozen=True, kw_only=True)
 class SignaturePolicyIdentifierType:
-    signature_policy_id: None | SignaturePolicyIdType = field(
+    signature_policy_id: SignaturePolicyIdType | None = field(
         default=None,
         metadata={
             "name": "SignaturePolicyId",
@@ -1092,7 +1092,7 @@ class SignaturePolicyIdentifierType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    signature_policy_implied: None | object = field(
+    signature_policy_implied: object | None = field(
         default=None,
         metadata={
             "name": "SignaturePolicyImplied",
@@ -1230,7 +1230,7 @@ class SignedDataObjectPropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -1241,7 +1241,7 @@ class SignedDataObjectPropertiesType:
 
 @dataclass(frozen=True, kw_only=True)
 class SignedSignaturePropertiesType:
-    signing_time: None | XmlDateTime = field(
+    signing_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "SigningTime",
@@ -1249,7 +1249,7 @@ class SignedSignaturePropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    signing_certificate: None | CertIdlistType = field(
+    signing_certificate: CertIdlistType | None = field(
         default=None,
         metadata={
             "name": "SigningCertificate",
@@ -1257,7 +1257,7 @@ class SignedSignaturePropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    signature_policy_identifier: None | SignaturePolicyIdentifierType = field(
+    signature_policy_identifier: SignaturePolicyIdentifierType | None = field(
         default=None,
         metadata={
             "name": "SignaturePolicyIdentifier",
@@ -1265,7 +1265,7 @@ class SignedSignaturePropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    signature_production_place: None | SignatureProductionPlaceType = field(
+    signature_production_place: SignatureProductionPlaceType | None = field(
         default=None,
         metadata={
             "name": "SignatureProductionPlace",
@@ -1273,7 +1273,7 @@ class SignedSignaturePropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    signer_role: None | SignerRoleType = field(
+    signer_role: SignerRoleType | None = field(
         default=None,
         metadata={
             "name": "SignerRole",
@@ -1281,7 +1281,7 @@ class SignedSignaturePropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -1405,7 +1405,7 @@ class UnsignedSignaturePropertiesType:
             "namespace": "##other",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -1429,7 +1429,7 @@ class SignedDataObjectProperties(SignedDataObjectPropertiesType):
 
 @dataclass(frozen=True, kw_only=True)
 class SignedPropertiesType:
-    signed_signature_properties: None | SignedSignaturePropertiesType = field(
+    signed_signature_properties: SignedSignaturePropertiesType | None = field(
         default=None,
         metadata={
             "name": "SignedSignatureProperties",
@@ -1437,7 +1437,7 @@ class SignedPropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    signed_data_object_properties: None | SignedDataObjectPropertiesType = (
+    signed_data_object_properties: SignedDataObjectPropertiesType | None = (
         field(
             default=None,
             metadata={
@@ -1447,7 +1447,7 @@ class SignedPropertiesType:
             },
         )
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -1464,7 +1464,7 @@ class SignedSignatureProperties(SignedSignaturePropertiesType):
 
 @dataclass(frozen=True, kw_only=True)
 class UnsignedPropertiesType:
-    unsigned_signature_properties: None | UnsignedSignaturePropertiesType = (
+    unsigned_signature_properties: UnsignedSignaturePropertiesType | None = (
         field(
             default=None,
             metadata={
@@ -1475,7 +1475,7 @@ class UnsignedPropertiesType:
         )
     )
     unsigned_data_object_properties: (
-        None | UnsignedDataObjectPropertiesType
+        UnsignedDataObjectPropertiesType | None
     ) = field(
         default=None,
         metadata={
@@ -1484,7 +1484,7 @@ class UnsignedPropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",
@@ -1501,7 +1501,7 @@ class UnsignedSignatureProperties(UnsignedSignaturePropertiesType):
 
 @dataclass(frozen=True, kw_only=True)
 class QualifyingPropertiesType:
-    signed_properties: None | SignedPropertiesType = field(
+    signed_properties: SignedPropertiesType | None = field(
         default=None,
         metadata={
             "name": "SignedProperties",
@@ -1509,7 +1509,7 @@ class QualifyingPropertiesType:
             "namespace": "http://uri.etsi.org/01903/v1.3.2#",
         },
     )
-    unsigned_properties: None | UnsignedPropertiesType = field(
+    unsigned_properties: UnsignedPropertiesType | None = field(
         default=None,
         metadata={
             "name": "UnsignedProperties",
@@ -1523,7 +1523,7 @@ class QualifyingPropertiesType:
             "type": "Attribute",
         }
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "Id",

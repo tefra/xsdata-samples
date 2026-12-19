@@ -13,7 +13,7 @@ class RegisterRef:
         name = "registerRef"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    indices: None | Indices = field(
+    indices: Indices | None = field(
         default=None,
         metadata={
             "type": "Element",

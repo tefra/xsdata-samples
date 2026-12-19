@@ -49,28 +49,28 @@ class PaymentDetails2(TypeKeyTaggedElement2):
         name = "PaymentDetails"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    payment_phone: None | PaymentPhone2 = field(
+    payment_phone: PaymentPhone2 | None = field(
         default=None,
         metadata={
             "name": "PaymentPhone",
             "type": "Element",
         },
     )
-    payment_address: None | PaymentAddress2 = field(
+    payment_address: PaymentAddress2 | None = field(
         default=None,
         metadata={
             "name": "PaymentAddress",
             "type": "Element",
         },
     )
-    start_date: None | TypeDateOptions2 = field(
+    start_date: TypeDateOptions2 | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Element",
         },
     )
-    expiration_date: None | TypeDateOptions2 = field(
+    expiration_date: TypeDateOptions2 | None = field(
         default=None,
         metadata={
             "name": "ExpirationDate",
@@ -83,7 +83,7 @@ class PaymentDetails2(TypeKeyTaggedElement2):
             "type": "Attribute",
         }
     )
-    issued_to_name: None | str = field(
+    issued_to_name: str | None = field(
         default=None,
         metadata={
             "name": "IssuedToName",
@@ -114,7 +114,7 @@ class PaymentDetails2(TypeKeyTaggedElement2):
             "max_length": 128,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -123,7 +123,7 @@ class PaymentDetails2(TypeKeyTaggedElement2):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -132,7 +132,7 @@ class PaymentDetails2(TypeKeyTaggedElement2):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

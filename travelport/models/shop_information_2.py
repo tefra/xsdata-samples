@@ -42,21 +42,21 @@ class ShopInformation2:
             "max_occurs": 999,
         },
     )
-    cabin_shopped: None | str = field(
+    cabin_shopped: str | None = field(
         default=None,
         metadata={
             "name": "CabinShopped",
             "type": "Attribute",
         },
     )
-    cabin_selected: None | str = field(
+    cabin_selected: str | None = field(
         default=None,
         metadata={
             "name": "CabinSelected",
             "type": "Attribute",
         },
     )
-    lowest_fare_offered: None | str = field(
+    lowest_fare_offered: str | None = field(
         default=None,
         metadata={
             "name": "LowestFareOffered",
@@ -78,7 +78,7 @@ class ShopInformation2:
         class_of_service
         """
 
-        origin: None | str = field(
+        origin: str | None = field(
             default=None,
             metadata={
                 "name": "Origin",
@@ -87,7 +87,7 @@ class ShopInformation2:
                 "white_space": "collapse",
             },
         )
-        destination: None | str = field(
+        destination: str | None = field(
             default=None,
             metadata={
                 "name": "Destination",
@@ -96,14 +96,14 @@ class ShopInformation2:
                 "white_space": "collapse",
             },
         )
-        departure_time: None | str = field(
+        departure_time: str | None = field(
             default=None,
             metadata={
                 "name": "DepartureTime",
                 "type": "Attribute",
             },
         )
-        class_of_service: None | str = field(
+        class_of_service: str | None = field(
             default=None,
             metadata={
                 "name": "ClassOfService",
@@ -132,7 +132,7 @@ class ShopInformation2:
         connection
         """
 
-        origin: None | str = field(
+        origin: str | None = field(
             default=None,
             metadata={
                 "name": "Origin",
@@ -141,7 +141,7 @@ class ShopInformation2:
                 "white_space": "collapse",
             },
         )
-        destination: None | str = field(
+        destination: str | None = field(
             default=None,
             metadata={
                 "name": "Destination",
@@ -150,21 +150,21 @@ class ShopInformation2:
                 "white_space": "collapse",
             },
         )
-        departure_time: None | str = field(
+        departure_time: str | None = field(
             default=None,
             metadata={
                 "name": "DepartureTime",
                 "type": "Attribute",
             },
         )
-        travel_order: None | int = field(
+        travel_order: int | None = field(
             default=None,
             metadata={
                 "name": "TravelOrder",
                 "type": "Attribute",
             },
         )
-        carrier: None | str = field(
+        carrier: str | None = field(
             default=None,
             metadata={
                 "name": "Carrier",
@@ -172,7 +172,7 @@ class ShopInformation2:
                 "length": 2,
             },
         )
-        flight_number: None | str = field(
+        flight_number: str | None = field(
             default=None,
             metadata={
                 "name": "FlightNumber",
@@ -180,7 +180,7 @@ class ShopInformation2:
                 "max_length": 5,
             },
         )
-        class_of_service: None | str = field(
+        class_of_service: str | None = field(
             default=None,
             metadata={
                 "name": "ClassOfService",

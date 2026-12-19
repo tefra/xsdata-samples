@@ -28,7 +28,7 @@ class PublicationDeliveryStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    publication_request: None | PublicationRequestStructure = field(
+    publication_request: PublicationRequestStructure | None = field(
         default=None,
         metadata={
             "name": "PublicationRequest",
@@ -36,7 +36,7 @@ class PublicationDeliveryStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    publication_refresh_interval: None | XmlDuration = field(
+    publication_refresh_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "PublicationRefreshInterval",
@@ -44,7 +44,7 @@ class PublicationDeliveryStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -52,7 +52,7 @@ class PublicationDeliveryStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    data_objects: None | DataObjectsRelStructure = field(
+    data_objects: DataObjectsRelStructure | None = field(
         default=None,
         metadata={
             "name": "dataObjects",

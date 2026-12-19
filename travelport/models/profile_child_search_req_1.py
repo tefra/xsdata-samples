@@ -53,56 +53,56 @@ class ProfileChildSearchReq1(BaseReq2):
         name = "ProfileChildSearchReq"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Element",
         },
     )
-    provisioning_code: None | ProfileChildSearchReq1.ProvisioningCode = field(
+    provisioning_code: ProfileChildSearchReq1.ProvisioningCode | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",
             "type": "Element",
         },
     )
-    unique_profile_id: None | ProfileChildSearchReq1.UniqueProfileId = field(
+    unique_profile_id: ProfileChildSearchReq1.UniqueProfileId | None = field(
         default=None,
         metadata={
             "name": "UniqueProfileID",
             "type": "Element",
         },
     )
-    organization_name: None | str = field(
+    organization_name: str | None = field(
         default=None,
         metadata={
             "name": "OrganizationName",
             "type": "Element",
         },
     )
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
             "type": "Element",
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
             "type": "Element",
         },
     )
-    profile_search_modifiers: None | ProfileSearchModifiers1 = field(
+    profile_search_modifiers: ProfileSearchModifiers1 | None = field(
         default=None,
         metadata={
             "name": "ProfileSearchModifiers",
             "type": "Element",
         },
     )
-    hierarchy_type: None | ProfileChildSearchReqHierarchyType1 = field(
+    hierarchy_type: ProfileChildSearchReqHierarchyType1 | None = field(
         default=None,
         metadata={
             "name": "HierarchyType",
@@ -169,7 +169,7 @@ class ProfileChildSearchReq1(BaseReq2):
                 "type": "Attribute",
             }
         )
-        agency_code: None | str = field(
+        agency_code: str | None = field(
             default=None,
             metadata={
                 "name": "AgencyCode",

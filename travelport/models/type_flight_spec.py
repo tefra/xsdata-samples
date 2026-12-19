@@ -20,7 +20,7 @@ class TypeFlightSpec:
     class Meta:
         name = "typeFlightSpec"
 
-    flight_number_range: None | TypeFlightNumberRange = field(
+    flight_number_range: TypeFlightNumberRange | None = field(
         default=None,
         metadata={
             "name": "FlightNumberRange",
@@ -28,7 +28,7 @@ class TypeFlightSpec:
             "namespace": "http://www.travelport.com/schema/util_v52_0",
         },
     )
-    specific_flight_number: None | TypeSpecificFlightNumber = field(
+    specific_flight_number: TypeSpecificFlightNumber | None = field(
         default=None,
         metadata={
             "name": "SpecificFlightNumber",

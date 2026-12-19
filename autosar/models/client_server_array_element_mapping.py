@@ -59,7 +59,7 @@ class ClientServerArrayElementMapping:
         name = "CLIENT-SERVER-ARRAY-ELEMENT-MAPPING"
 
     complex_type_mapping: (
-        None | ClientServerArrayElementMapping.ComplexTypeMapping
+        ClientServerArrayElementMapping.ComplexTypeMapping | None
     ) = field(
         default=None,
         metadata={
@@ -68,7 +68,7 @@ class ClientServerArrayElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    indexed_array_element: None | IndexedArrayElement = field(
+    indexed_array_element: IndexedArrayElement | None = field(
         default=None,
         metadata={
             "name": "INDEXED-ARRAY-ELEMENT",
@@ -77,7 +77,7 @@ class ClientServerArrayElementMapping:
         },
     )
     system_signal_ref: (
-        None | ClientServerArrayElementMapping.SystemSignalRef
+        ClientServerArrayElementMapping.SystemSignalRef | None
     ) = field(
         default=None,
         metadata={
@@ -86,14 +86,14 @@ class ClientServerArrayElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -105,7 +105,7 @@ class ClientServerArrayElementMapping:
     @dataclass(kw_only=True)
     class ComplexTypeMapping:
         client_server_array_type_mapping: (
-            None | ClientServerArrayTypeMapping
+            ClientServerArrayTypeMapping | None
         ) = field(
             default=None,
             metadata={
@@ -115,7 +115,7 @@ class ClientServerArrayElementMapping:
             },
         )
         client_server_record_type_mapping: (
-            None | ClientServerRecordTypeMapping
+            ClientServerRecordTypeMapping | None
         ) = field(
             default=None,
             metadata={
@@ -162,7 +162,7 @@ class ClientServerArrayTypeMapping:
     class Meta:
         name = "CLIENT-SERVER-ARRAY-TYPE-MAPPING"
 
-    argument_ref: None | ClientServerArrayTypeMapping.ArgumentRef = field(
+    argument_ref: ClientServerArrayTypeMapping.ArgumentRef | None = field(
         default=None,
         metadata={
             "name": "ARGUMENT-REF",
@@ -171,7 +171,7 @@ class ClientServerArrayTypeMapping:
         },
     )
     array_element_mappings: (
-        None | ClientServerArrayTypeMapping.ArrayElementMappings
+        ClientServerArrayTypeMapping.ArrayElementMappings | None
     ) = field(
         default=None,
         metadata={
@@ -180,14 +180,14 @@ class ClientServerArrayTypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -268,7 +268,7 @@ class ClientServerRecordElementMapping:
         name = "CLIENT-SERVER-RECORD-ELEMENT-MAPPING"
 
     application_record_element_ref: (
-        None | ClientServerRecordElementMapping.ApplicationRecordElementRef
+        ClientServerRecordElementMapping.ApplicationRecordElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -278,7 +278,7 @@ class ClientServerRecordElementMapping:
         },
     )
     complex_type_mapping: (
-        None | ClientServerRecordElementMapping.ComplexTypeMapping
+        ClientServerRecordElementMapping.ComplexTypeMapping | None
     ) = field(
         default=None,
         metadata={
@@ -288,7 +288,7 @@ class ClientServerRecordElementMapping:
         },
     )
     implementation_record_element_ref: (
-        None | ClientServerRecordElementMapping.ImplementationRecordElementRef
+        ClientServerRecordElementMapping.ImplementationRecordElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -298,7 +298,7 @@ class ClientServerRecordElementMapping:
         },
     )
     system_signal_ref: (
-        None | ClientServerRecordElementMapping.SystemSignalRef
+        ClientServerRecordElementMapping.SystemSignalRef | None
     ) = field(
         default=None,
         metadata={
@@ -307,14 +307,14 @@ class ClientServerRecordElementMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -335,7 +335,7 @@ class ClientServerRecordElementMapping:
     @dataclass(kw_only=True)
     class ComplexTypeMapping:
         client_server_array_type_mapping: (
-            None | ClientServerArrayTypeMapping
+            ClientServerArrayTypeMapping | None
         ) = field(
             default=None,
             metadata={
@@ -345,7 +345,7 @@ class ClientServerRecordElementMapping:
             },
         )
         client_server_record_type_mapping: (
-            None | ClientServerRecordTypeMapping
+            ClientServerRecordTypeMapping | None
         ) = field(
             default=None,
             metadata={
@@ -401,7 +401,7 @@ class ClientServerRecordTypeMapping:
     class Meta:
         name = "CLIENT-SERVER-RECORD-TYPE-MAPPING"
 
-    argument_ref: None | ClientServerRecordTypeMapping.ArgumentRef = field(
+    argument_ref: ClientServerRecordTypeMapping.ArgumentRef | None = field(
         default=None,
         metadata={
             "name": "ARGUMENT-REF",
@@ -410,7 +410,7 @@ class ClientServerRecordTypeMapping:
         },
     )
     record_element_mappings: (
-        None | ClientServerRecordTypeMapping.RecordElementMappings
+        ClientServerRecordTypeMapping.RecordElementMappings | None
     ) = field(
         default=None,
         metadata={
@@ -419,14 +419,14 @@ class ClientServerRecordTypeMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

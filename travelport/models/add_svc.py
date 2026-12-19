@@ -34,28 +34,28 @@ class AddSvc:
     class Meta:
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    rfic: None | str = field(
+    rfic: str | None = field(
         default=None,
         metadata={
             "name": "RFIC",
             "type": "Attribute",
         },
     )
-    rfisc: None | str = field(
+    rfisc: str | None = field(
         default=None,
         metadata={
             "name": "RFISC",
             "type": "Attribute",
         },
     )
-    svc_description: None | str = field(
+    svc_description: str | None = field(
         default=None,
         metadata={
             "name": "SvcDescription",
             "type": "Attribute",
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -64,7 +64,7 @@ class AddSvc:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -73,7 +73,7 @@ class AddSvc:
             "white_space": "collapse",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",

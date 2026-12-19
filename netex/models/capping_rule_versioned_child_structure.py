@@ -25,7 +25,7 @@ class CappingRuleVersionedChildStructure(PriceableObjectVersionStructure):
     class Meta:
         name = "CappingRule_VersionedChildStructure"
 
-    maximum_distance: None | Decimal = field(
+    maximum_distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumDistance",
@@ -33,7 +33,7 @@ class CappingRuleVersionedChildStructure(PriceableObjectVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    capping_period: None | CappingPeriodEnumeration = field(
+    capping_period: CappingPeriodEnumeration | None = field(
         default=None,
         metadata={
             "name": "CappingPeriod",
@@ -70,7 +70,7 @@ class CappingRuleVersionedChildStructure(PriceableObjectVersionStructure):
             ),
         },
     )
-    validable_element_ref: None | ValidableElementRef = field(
+    validable_element_ref: ValidableElementRef | None = field(
         default=None,
         metadata={
             "name": "ValidableElementRef",
@@ -79,10 +79,10 @@ class CappingRuleVersionedChildStructure(PriceableObjectVersionStructure):
         },
     )
     validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context: (
-        None
-        | GenericParameterAssignmentsRelStructure
+        GenericParameterAssignmentsRelStructure
         | GenericParameterAssignment
         | GenericParameterAssignmentInContext
+        | None
     ) = field(
         default=None,
         metadata={
@@ -106,7 +106,7 @@ class CappingRuleVersionedChildStructure(PriceableObjectVersionStructure):
             ),
         },
     )
-    prices: None | CappingRulePricesRelStructure = field(
+    prices: CappingRulePricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -128,7 +128,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TdEventModeDeclaration.ShortNameFragments = (
+    short_name_fragments: TdEventModeDeclaration.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -138,7 +138,7 @@ class TdEventModeDeclaration:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -146,7 +146,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -154,7 +154,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -162,7 +162,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -170,7 +170,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -178,7 +178,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TdEventModeDeclaration.Annotations = field(
+    annotations: TdEventModeDeclaration.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -186,7 +186,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -194,7 +194,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    occurrence_expression: None | TdEventOccurrenceExpression = field(
+    occurrence_expression: TdEventOccurrenceExpression | None = field(
         default=None,
         metadata={
             "name": "OCCURRENCE-EXPRESSION",
@@ -202,7 +202,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    component_iref: None | ComponentInCompositionInstanceRef = field(
+    component_iref: ComponentInCompositionInstanceRef | None = field(
         default=None,
         metadata={
             "name": "COMPONENT-IREF",
@@ -210,7 +210,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_external: None | Boolean = field(
+    is_external: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-EXTERNAL",
@@ -219,7 +219,7 @@ class TdEventModeDeclaration:
         },
     )
     port_prototype_blueprint_ref: (
-        None | TdEventModeDeclaration.PortPrototypeBlueprintRef
+        TdEventModeDeclaration.PortPrototypeBlueprintRef | None
     ) = field(
         default=None,
         metadata={
@@ -228,7 +228,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_ref: None | TdEventModeDeclaration.PortRef = field(
+    port_ref: TdEventModeDeclaration.PortRef | None = field(
         default=None,
         metadata={
             "name": "PORT-REF",
@@ -237,7 +237,7 @@ class TdEventModeDeclaration:
         },
     )
     entry_mode_declaration_ref: (
-        None | TdEventModeDeclaration.EntryModeDeclarationRef
+        TdEventModeDeclaration.EntryModeDeclarationRef | None
     ) = field(
         default=None,
         metadata={
@@ -247,7 +247,7 @@ class TdEventModeDeclaration:
         },
     )
     exit_mode_declaration_ref: (
-        None | TdEventModeDeclaration.ExitModeDeclarationRef
+        TdEventModeDeclaration.ExitModeDeclarationRef | None
     ) = field(
         default=None,
         metadata={
@@ -256,7 +256,7 @@ class TdEventModeDeclaration:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_declaration_ref: None | TdEventModeDeclaration.ModeDeclarationRef = (
+    mode_declaration_ref: TdEventModeDeclaration.ModeDeclarationRef | None = (
         field(
             default=None,
             metadata={
@@ -266,7 +266,7 @@ class TdEventModeDeclaration:
             },
         )
     )
-    td_event_mode_declaration_type: None | TdEventModeDeclarationTypeEnum = (
+    td_event_mode_declaration_type: TdEventModeDeclarationTypeEnum | None = (
         field(
             default=None,
             metadata={
@@ -276,14 +276,14 @@ class TdEventModeDeclaration:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -291,7 +291,7 @@ class TdEventModeDeclaration:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -49,7 +49,7 @@ class CreateAirlineFeeMcoReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         }
     )
-    form_of_payment: None | FormOfPayment1 = field(
+    form_of_payment: FormOfPayment1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -57,7 +57,7 @@ class CreateAirlineFeeMcoReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    form_of_payment_ref: None | FormOfPaymentRef1 = field(
+    form_of_payment_ref: FormOfPaymentRef1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",
@@ -112,7 +112,7 @@ class CreateAirlineFeeMcoReq(BaseReq1):
             "max_length": 8,
         }
     )
-    ticket_number: None | str = field(
+    ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "TicketNumber",

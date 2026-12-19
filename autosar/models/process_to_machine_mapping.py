@@ -111,7 +111,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ProcessToMachineMapping.ShortNameFragments = (
+    short_name_fragments: ProcessToMachineMapping.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -121,7 +121,7 @@ class ProcessToMachineMapping:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -129,7 +129,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -137,7 +137,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -145,7 +145,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -153,7 +153,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -161,7 +161,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ProcessToMachineMapping.Annotations = field(
+    annotations: ProcessToMachineMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -169,7 +169,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    design_ref: None | ProcessToMachineMapping.DesignRef = field(
+    design_ref: ProcessToMachineMapping.DesignRef | None = field(
         default=None,
         metadata={
             "name": "DESIGN-REF",
@@ -177,7 +177,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    machine_ref: None | ProcessToMachineMapping.MachineRef = field(
+    machine_ref: ProcessToMachineMapping.MachineRef | None = field(
         default=None,
         metadata={
             "name": "MACHINE-REF",
@@ -186,7 +186,7 @@ class ProcessToMachineMapping:
         },
     )
     non_os_module_instantiation_ref: (
-        None | ProcessToMachineMapping.NonOsModuleInstantiationRef
+        ProcessToMachineMapping.NonOsModuleInstantiationRef | None
     ) = field(
         default=None,
         metadata={
@@ -195,7 +195,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    process_ref: None | ProcessToMachineMapping.ProcessRef = field(
+    process_ref: ProcessToMachineMapping.ProcessRef | None = field(
         default=None,
         metadata={
             "name": "PROCESS-REF",
@@ -203,7 +203,7 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    shall_not_run_on_refs: None | ProcessToMachineMapping.ShallNotRunOnRefs = (
+    shall_not_run_on_refs: ProcessToMachineMapping.ShallNotRunOnRefs | None = (
         field(
             default=None,
             metadata={
@@ -213,7 +213,7 @@ class ProcessToMachineMapping:
             },
         )
     )
-    shall_run_on_refs: None | ProcessToMachineMapping.ShallRunOnRefs = field(
+    shall_run_on_refs: ProcessToMachineMapping.ShallRunOnRefs | None = field(
         default=None,
         metadata={
             "name": "SHALL-RUN-ON-REFS",
@@ -221,14 +221,14 @@ class ProcessToMachineMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -236,7 +236,7 @@ class ProcessToMachineMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

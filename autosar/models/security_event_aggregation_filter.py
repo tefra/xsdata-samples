@@ -98,7 +98,7 @@ class SecurityEventAggregationFilter:
         }
     )
     short_name_fragments: (
-        None | SecurityEventAggregationFilter.ShortNameFragments
+        SecurityEventAggregationFilter.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -107,7 +107,7 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -115,7 +115,7 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -123,7 +123,7 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -131,7 +131,7 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -139,7 +139,7 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -147,7 +147,7 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SecurityEventAggregationFilter.Annotations = field(
+    annotations: SecurityEventAggregationFilter.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -155,7 +155,7 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    context_data_source: None | SecurityEventContextDataSourceEnum = field(
+    context_data_source: SecurityEventContextDataSourceEnum | None = field(
         default=None,
         metadata={
             "name": "CONTEXT-DATA-SOURCE",
@@ -163,7 +163,7 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_interval_length: None | TimeValue = field(
+    minimum_interval_length: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-INTERVAL-LENGTH",
@@ -171,14 +171,14 @@ class SecurityEventAggregationFilter:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -186,7 +186,7 @@ class SecurityEventAggregationFilter:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

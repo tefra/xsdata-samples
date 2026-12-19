@@ -81,7 +81,7 @@ class EstimatedPassingTimeViewStructure(PassingTimeViewStructure):
             "max_occurs": 5,
         },
     )
-    expected_headway: None | HeadwayIntervalStructure = field(
+    expected_headway: HeadwayIntervalStructure | None = field(
         default=None,
         metadata={
             "name": "ExpectedHeadway",

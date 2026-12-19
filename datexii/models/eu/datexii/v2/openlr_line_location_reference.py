@@ -41,7 +41,7 @@ class OpenlrLineLocationReference:
             }
         )
     )
-    openlr_offsets: None | OpenlrOffsets = field(
+    openlr_offsets: OpenlrOffsets | None = field(
         default=None,
         metadata={
             "name": "openlrOffsets",
@@ -49,7 +49,7 @@ class OpenlrLineLocationReference:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    openlr_line_location_reference_extension: None | ExtensionType = field(
+    openlr_line_location_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "openlrLineLocationReferenceExtension",

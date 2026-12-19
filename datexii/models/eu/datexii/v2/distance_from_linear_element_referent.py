@@ -43,7 +43,7 @@ class DistanceFromLinearElementReferent(DistanceAlongLinearElement):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    towards_referent: None | Referent = field(
+    towards_referent: Referent | None = field(
         default=None,
         metadata={
             "name": "towardsReferent",
@@ -51,7 +51,7 @@ class DistanceFromLinearElementReferent(DistanceAlongLinearElement):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    distance_from_linear_element_referent_extension: None | ExtensionType = (
+    distance_from_linear_element_referent_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

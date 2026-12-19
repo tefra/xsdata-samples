@@ -19,7 +19,7 @@ class SubdivisionsType:
 
 @dataclass(kw_only=True)
 class SubDivisionType:
-    subdivision_code: None | str = field(
+    subdivision_code: str | None = field(
         default=None,
         metadata={
             "name": "subdivisionCode",
@@ -27,14 +27,14 @@ class SubDivisionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    subdivision_category: None | str = field(
+    subdivision_category: str | None = field(
         default=None,
         metadata={
             "name": "subdivisionCategory",
@@ -42,7 +42,7 @@ class SubDivisionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    subdivisions: None | SubdivisionsType = field(
+    subdivisions: SubdivisionsType | None = field(
         default=None,
         metadata={
             "type": "Element",

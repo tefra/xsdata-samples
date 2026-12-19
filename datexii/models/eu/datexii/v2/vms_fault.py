@@ -27,7 +27,7 @@ class VmsFault(Fault):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    vms_fault_extension: None | ExtensionType = field(
+    vms_fault_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vmsFaultExtension",

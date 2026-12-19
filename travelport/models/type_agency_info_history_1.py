@@ -37,7 +37,7 @@ class TypeAgencyInfoHistory1(TypeProfileInfo1):
     class Meta:
         name = "typeAgencyInfoHistory"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -46,7 +46,7 @@ class TypeAgencyInfoHistory1(TypeProfileInfo1):
             "max_length": 128,
         },
     )
-    iata_number: None | str = field(
+    iata_number: str | None = field(
         default=None,
         metadata={
             "name": "IataNumber",
@@ -55,7 +55,7 @@ class TypeAgencyInfoHistory1(TypeProfileInfo1):
             "max_length": 8,
         },
     )
-    agency_code: None | str = field(
+    agency_code: str | None = field(
         default=None,
         metadata={
             "name": "AgencyCode",
@@ -64,21 +64,21 @@ class TypeAgencyInfoHistory1(TypeProfileInfo1):
             "max_length": 25,
         },
     )
-    uses_template: None | bool = field(
+    uses_template: bool | None = field(
         default=None,
         metadata={
             "name": "UsesTemplate",
             "type": "Attribute",
         },
     )
-    ursync_data: None | TypeAgencyInfoHistoryUrsyncData1 = field(
+    ursync_data: TypeAgencyInfoHistoryUrsyncData1 | None = field(
         default=None,
         metadata={
             "name": "URSyncData",
             "type": "Attribute",
         },
     )
-    ursync_to: None | bool = field(
+    ursync_to: bool | None = field(
         default=None,
         metadata={
             "name": "URSyncTo",

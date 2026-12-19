@@ -161,7 +161,7 @@ class PocdMt000040Component5:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -183,7 +183,7 @@ class PocdMt000040Component5:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -222,7 +222,7 @@ class PocdMt000040Consent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -245,7 +245,7 @@ class PocdMt000040Consent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -259,7 +259,7 @@ class PocdMt000040Consent:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -297,7 +297,7 @@ class PocdMt000040Criterion:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -313,28 +313,28 @@ class PocdMt000040Criterion:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: None | AnyType = field(
+    value: AnyType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -371,7 +371,7 @@ class PocdMt000040CustodianOrganization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -395,28 +395,28 @@ class PocdMt000040CustodianOrganization:
             "min_occurs": 1,
         },
     )
-    name: None | OnExplicit = field(
+    name: OnExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    telecom: None | TelExplicit = field(
+    telecom: TelExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    addr: None | AdExplicit = field(
+    addr: AdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -454,7 +454,7 @@ class PocdMt000040Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -470,14 +470,14 @@ class PocdMt000040Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufacturer_model_name: None | ScExplicit = field(
+    manufacturer_model_name: ScExplicit | None = field(
         default=None,
         metadata={
             "name": "manufacturerModelName",
@@ -485,7 +485,7 @@ class PocdMt000040Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    software_name: None | ScExplicit = field(
+    software_name: ScExplicit | None = field(
         default=None,
         metadata={
             "name": "softwareName",
@@ -493,7 +493,7 @@ class PocdMt000040Device:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -530,7 +530,7 @@ class PocdMt000040Entity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -553,21 +553,21 @@ class PocdMt000040Entity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    desc: None | EdExplicit = field(
+    desc: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -604,7 +604,7 @@ class PocdMt000040ExternalAct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -627,21 +627,21 @@ class PocdMt000040ExternalAct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -678,7 +678,7 @@ class PocdMt000040ExternalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -701,21 +701,21 @@ class PocdMt000040ExternalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    set_id: None | Ii = field(
+    set_id: Ii | None = field(
         default=None,
         metadata={
             "name": "setId",
@@ -723,7 +723,7 @@ class PocdMt000040ExternalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    version_number: None | Int = field(
+    version_number: Int | None = field(
         default=None,
         metadata={
             "name": "versionNumber",
@@ -731,7 +731,7 @@ class PocdMt000040ExternalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -768,7 +768,7 @@ class PocdMt000040ExternalObservation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -791,21 +791,21 @@ class PocdMt000040ExternalObservation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -842,7 +842,7 @@ class PocdMt000040ExternalProcedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -865,21 +865,21 @@ class PocdMt000040ExternalProcedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -917,7 +917,7 @@ class PocdMt000040LabeledDrug:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -933,21 +933,21 @@ class PocdMt000040LabeledDrug:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    name: None | EnExplicit = field(
+    name: EnExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -985,7 +985,7 @@ class PocdMt000040LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1001,7 +1001,7 @@ class PocdMt000040LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -1009,7 +1009,7 @@ class PocdMt000040LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -1017,7 +1017,7 @@ class PocdMt000040LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    proficiency_level_code: None | Ce = field(
+    proficiency_level_code: Ce | None = field(
         default=None,
         metadata={
             "name": "proficiencyLevelCode",
@@ -1025,7 +1025,7 @@ class PocdMt000040LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    preference_ind: None | Bl = field(
+    preference_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "preferenceInd",
@@ -1033,7 +1033,7 @@ class PocdMt000040LanguageCommunication:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1055,7 +1055,7 @@ class PocdMt000040Material:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1071,21 +1071,21 @@ class PocdMt000040Material:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | CeExplicit = field(
+    code: CeExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    name: None | EnExplicit = field(
+    name: EnExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    lot_number_text: None | StExplicit = field(
+    lot_number_text: StExplicit | None = field(
         default=None,
         metadata={
             "name": "lotNumberText",
@@ -1093,7 +1093,7 @@ class PocdMt000040Material:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1131,7 +1131,7 @@ class PocdMt000040NonXmlbody:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1153,7 +1153,7 @@ class PocdMt000040NonXmlbody:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    confidentiality_code: None | Ce = field(
+    confidentiality_code: Ce | None = field(
         default=None,
         metadata={
             "name": "confidentialityCode",
@@ -1161,7 +1161,7 @@ class PocdMt000040NonXmlbody:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -1169,7 +1169,7 @@ class PocdMt000040NonXmlbody:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1207,7 +1207,7 @@ class PocdMt000040ObservationRange:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1223,28 +1223,28 @@ class PocdMt000040ObservationRange:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: None | AnyType = field(
+    value: AnyType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    interpretation_code: None | Ce = field(
+    interpretation_code: Ce | None = field(
         default=None,
         metadata={
             "name": "interpretationCode",
@@ -1252,7 +1252,7 @@ class PocdMt000040ObservationRange:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1289,7 +1289,7 @@ class PocdMt000040Order:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1313,14 +1313,14 @@ class PocdMt000040Order:
             "min_occurs": 1,
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    priority_code: None | Ce = field(
+    priority_code: Ce | None = field(
         default=None,
         metadata={
             "name": "priorityCode",
@@ -1328,7 +1328,7 @@ class PocdMt000040Order:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1365,7 +1365,7 @@ class PocdMt000040Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1409,7 +1409,7 @@ class PocdMt000040Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    standard_industry_class_code: None | Ce = field(
+    standard_industry_class_code: Ce | None = field(
         default=None,
         metadata={
             "name": "standardIndustryClassCode",
@@ -1417,7 +1417,7 @@ class PocdMt000040Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    as_organization_part_of: None | PocdMt000040OrganizationPartOf = field(
+    as_organization_part_of: PocdMt000040OrganizationPartOf | None = field(
         default=None,
         metadata={
             "name": "asOrganizationPartOf",
@@ -1425,7 +1425,7 @@ class PocdMt000040Organization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1463,7 +1463,7 @@ class PocdMt000040ParentDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1487,21 +1487,21 @@ class PocdMt000040ParentDocument:
             "min_occurs": 1,
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    set_id: None | Ii = field(
+    set_id: Ii | None = field(
         default=None,
         metadata={
             "name": "setId",
@@ -1509,7 +1509,7 @@ class PocdMt000040ParentDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    version_number: None | Int = field(
+    version_number: Int | None = field(
         default=None,
         metadata={
             "name": "versionNumber",
@@ -1517,7 +1517,7 @@ class PocdMt000040ParentDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1555,7 +1555,7 @@ class PocdMt000040Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1578,7 +1578,7 @@ class PocdMt000040Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1616,7 +1616,7 @@ class PocdMt000040Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1632,21 +1632,21 @@ class PocdMt000040Place:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    name: None | EnExplicit = field(
+    name: EnExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    addr: None | AdExplicit = field(
+    addr: AdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1684,7 +1684,7 @@ class PocdMt000040PlayingEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1700,7 +1700,7 @@ class PocdMt000040PlayingEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | CeExplicit = field(
+    code: CeExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1721,7 +1721,7 @@ class PocdMt000040PlayingEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birth_time: None | BirthTime = field(
+    birth_time: BirthTime | None = field(
         default=None,
         metadata={
             "name": "birthTime",
@@ -1729,14 +1729,14 @@ class PocdMt000040PlayingEntity:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    desc: None | StExplicit = field(
+    desc: StExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1773,7 +1773,7 @@ class PocdMt000040SubjectPerson:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1803,7 +1803,7 @@ class PocdMt000040SubjectPerson:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    administrative_gender_code: None | Ce = field(
+    administrative_gender_code: Ce | None = field(
         default=None,
         metadata={
             "name": "administrativeGenderCode",
@@ -1811,7 +1811,7 @@ class PocdMt000040SubjectPerson:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birth_time: None | TsExplicit = field(
+    birth_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "birthTime",
@@ -1819,7 +1819,7 @@ class PocdMt000040SubjectPerson:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    deceased_ind: None | DeceasedInd = field(
+    deceased_ind: DeceasedInd | None = field(
         default=None,
         metadata={
             "name": "deceasedInd",
@@ -1827,7 +1827,7 @@ class PocdMt000040SubjectPerson:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    deceased_time: None | DeceasedTime = field(
+    deceased_time: DeceasedTime | None = field(
         default=None,
         metadata={
             "name": "deceasedTime",
@@ -1835,7 +1835,7 @@ class PocdMt000040SubjectPerson:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1873,7 +1873,7 @@ class PocdMt000040AssignedCustodian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1898,7 +1898,7 @@ class PocdMt000040AssignedCustodian:
             }
         )
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -1928,7 +1928,7 @@ class PocdMt000040AssignedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -1952,7 +1952,7 @@ class PocdMt000040AssignedEntity:
             "min_occurs": 1,
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -1973,7 +1973,7 @@ class PocdMt000040AssignedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | PocdMt000040Person = field(
+    assigned_person: PocdMt000040Person | None = field(
         default=None,
         metadata={
             "name": "assignedPerson",
@@ -1981,7 +1981,7 @@ class PocdMt000040AssignedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    represented_organization: None | PocdMt000040Organization = field(
+    represented_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "representedOrganization",
@@ -1989,7 +1989,7 @@ class PocdMt000040AssignedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2019,7 +2019,7 @@ class PocdMt000040AssociatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2042,7 +2042,7 @@ class PocdMt000040AssociatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2063,7 +2063,7 @@ class PocdMt000040AssociatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    associated_person: None | PocdMt000040Person = field(
+    associated_person: PocdMt000040Person | None = field(
         default=None,
         metadata={
             "name": "associatedPerson",
@@ -2071,7 +2071,7 @@ class PocdMt000040AssociatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    scoping_organization: None | PocdMt000040Organization = field(
+    scoping_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "scopingOrganization",
@@ -2079,7 +2079,7 @@ class PocdMt000040AssociatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2108,7 +2108,7 @@ class PocdMt000040Authorization:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2130,7 +2130,7 @@ class PocdMt000040Authorization:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2181,7 +2181,7 @@ class PocdMt000040Birthplace:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2203,7 +2203,7 @@ class PocdMt000040Birthplace:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2250,7 +2250,7 @@ class PocdMt000040Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2273,7 +2273,7 @@ class PocdMt000040Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2294,7 +2294,7 @@ class PocdMt000040Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    guardian_person: None | PocdMt000040Person = field(
+    guardian_person: PocdMt000040Person | None = field(
         default=None,
         metadata={
             "name": "guardianPerson",
@@ -2302,7 +2302,7 @@ class PocdMt000040Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    guardian_organization: None | PocdMt000040Organization = field(
+    guardian_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "guardianOrganization",
@@ -2310,7 +2310,7 @@ class PocdMt000040Guardian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2357,7 +2357,7 @@ class PocdMt000040HealthCareFacility:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2380,21 +2380,21 @@ class PocdMt000040HealthCareFacility:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    location: None | PocdMt000040Place = field(
+    location: PocdMt000040Place | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    service_provider_organization: None | PocdMt000040Organization = field(
+    service_provider_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "serviceProviderOrganization",
@@ -2402,7 +2402,7 @@ class PocdMt000040HealthCareFacility:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2431,7 +2431,7 @@ class PocdMt000040InFulfillmentOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2453,7 +2453,7 @@ class PocdMt000040InFulfillmentOf:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2483,7 +2483,7 @@ class PocdMt000040IntendedRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2520,7 +2520,7 @@ class PocdMt000040IntendedRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    information_recipient: None | PocdMt000040Person = field(
+    information_recipient: PocdMt000040Person | None = field(
         default=None,
         metadata={
             "name": "informationRecipient",
@@ -2528,7 +2528,7 @@ class PocdMt000040IntendedRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    received_organization: None | PocdMt000040Organization = field(
+    received_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "receivedOrganization",
@@ -2536,7 +2536,7 @@ class PocdMt000040IntendedRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2565,7 +2565,7 @@ class PocdMt000040MaintainedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2581,7 +2581,7 @@ class PocdMt000040MaintainedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -2596,7 +2596,7 @@ class PocdMt000040MaintainedEntity:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2643,7 +2643,7 @@ class PocdMt000040ManufacturedProduct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2666,7 +2666,7 @@ class PocdMt000040ManufacturedProduct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufactured_labeled_drug: None | PocdMt000040LabeledDrug = field(
+    manufactured_labeled_drug: PocdMt000040LabeledDrug | None = field(
         default=None,
         metadata={
             "name": "manufacturedLabeledDrug",
@@ -2674,7 +2674,7 @@ class PocdMt000040ManufacturedProduct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufactured_material: None | PocdMt000040Material = field(
+    manufactured_material: PocdMt000040Material | None = field(
         default=None,
         metadata={
             "name": "manufacturedMaterial",
@@ -2682,7 +2682,7 @@ class PocdMt000040ManufacturedProduct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufacturer_organization: None | PocdMt000040Organization = field(
+    manufacturer_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "manufacturerOrganization",
@@ -2690,7 +2690,7 @@ class PocdMt000040ManufacturedProduct:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2720,7 +2720,7 @@ class PocdMt000040OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2743,14 +2743,14 @@ class PocdMt000040OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -2758,7 +2758,7 @@ class PocdMt000040OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -2766,7 +2766,7 @@ class PocdMt000040OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    whole_organization: None | PocdMt000040Organization = field(
+    whole_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "wholeOrganization",
@@ -2774,7 +2774,7 @@ class PocdMt000040OrganizationPartOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2821,7 +2821,7 @@ class PocdMt000040ParticipantRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2844,7 +2844,7 @@ class PocdMt000040ParticipantRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -2865,7 +2865,7 @@ class PocdMt000040ParticipantRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    playing_device: None | PocdMt000040Device = field(
+    playing_device: PocdMt000040Device | None = field(
         default=None,
         metadata={
             "name": "playingDevice",
@@ -2873,7 +2873,7 @@ class PocdMt000040ParticipantRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    playing_entity: None | PocdMt000040PlayingEntity = field(
+    playing_entity: PocdMt000040PlayingEntity | None = field(
         default=None,
         metadata={
             "name": "playingEntity",
@@ -2881,7 +2881,7 @@ class PocdMt000040ParticipantRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    scoping_entity: None | PocdMt000040Entity = field(
+    scoping_entity: PocdMt000040Entity | None = field(
         default=None,
         metadata={
             "name": "scopingEntity",
@@ -2889,7 +2889,7 @@ class PocdMt000040ParticipantRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2926,7 +2926,7 @@ class PocdMt000040Precondition:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -2948,7 +2948,7 @@ class PocdMt000040Precondition:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -2999,7 +2999,7 @@ class PocdMt000040Reference:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3015,7 +3015,7 @@ class PocdMt000040Reference:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    seperatable_ind: None | Bl = field(
+    seperatable_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "seperatableInd",
@@ -3023,7 +3023,7 @@ class PocdMt000040Reference:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    external_act: None | PocdMt000040ExternalAct = field(
+    external_act: PocdMt000040ExternalAct | None = field(
         default=None,
         metadata={
             "name": "externalAct",
@@ -3031,7 +3031,7 @@ class PocdMt000040Reference:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    external_observation: None | PocdMt000040ExternalObservation = field(
+    external_observation: PocdMt000040ExternalObservation | None = field(
         default=None,
         metadata={
             "name": "externalObservation",
@@ -3039,7 +3039,7 @@ class PocdMt000040Reference:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    external_procedure: None | PocdMt000040ExternalProcedure = field(
+    external_procedure: PocdMt000040ExternalProcedure | None = field(
         default=None,
         metadata={
             "name": "externalProcedure",
@@ -3047,7 +3047,7 @@ class PocdMt000040Reference:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    external_document: None | PocdMt000040ExternalDocument = field(
+    external_document: PocdMt000040ExternalDocument | None = field(
         default=None,
         metadata={
             "name": "externalDocument",
@@ -3055,7 +3055,7 @@ class PocdMt000040Reference:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3083,7 +3083,7 @@ class PocdMt000040ReferenceRange:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3106,7 +3106,7 @@ class PocdMt000040ReferenceRange:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3157,7 +3157,7 @@ class PocdMt000040RelatedDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3180,7 +3180,7 @@ class PocdMt000040RelatedDocument:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3208,7 +3208,7 @@ class PocdMt000040RelatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3224,7 +3224,7 @@ class PocdMt000040RelatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3245,7 +3245,7 @@ class PocdMt000040RelatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -3253,7 +3253,7 @@ class PocdMt000040RelatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    related_person: None | PocdMt000040Person = field(
+    related_person: PocdMt000040Person | None = field(
         default=None,
         metadata={
             "name": "relatedPerson",
@@ -3261,7 +3261,7 @@ class PocdMt000040RelatedEntity:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3289,7 +3289,7 @@ class PocdMt000040RelatedSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3305,7 +3305,7 @@ class PocdMt000040RelatedSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3326,14 +3326,14 @@ class PocdMt000040RelatedSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040SubjectPerson = field(
+    subject: PocdMt000040SubjectPerson | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3362,7 +3362,7 @@ class PocdMt000040SpecimenRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3385,7 +3385,7 @@ class PocdMt000040SpecimenRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    specimen_playing_entity: None | PocdMt000040PlayingEntity = field(
+    specimen_playing_entity: PocdMt000040PlayingEntity | None = field(
         default=None,
         metadata={
             "name": "specimenPlayingEntity",
@@ -3393,7 +3393,7 @@ class PocdMt000040SpecimenRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3423,7 +3423,7 @@ class PocdMt000040Authenticator:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3459,7 +3459,7 @@ class PocdMt000040Authenticator:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3489,7 +3489,7 @@ class PocdMt000040AuthoringDevice:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3505,14 +3505,14 @@ class PocdMt000040AuthoringDevice:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    manufacturer_model_name: None | ScExplicit = field(
+    manufacturer_model_name: ScExplicit | None = field(
         default=None,
         metadata={
             "name": "manufacturerModelName",
@@ -3520,7 +3520,7 @@ class PocdMt000040AuthoringDevice:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    software_name: None | ScExplicit = field(
+    software_name: ScExplicit | None = field(
         default=None,
         metadata={
             "name": "softwareName",
@@ -3536,7 +3536,7 @@ class PocdMt000040AuthoringDevice:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3574,7 +3574,7 @@ class PocdMt000040Consumable:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3597,7 +3597,7 @@ class PocdMt000040Consumable:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3627,7 +3627,7 @@ class PocdMt000040Custodian:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3650,7 +3650,7 @@ class PocdMt000040Custodian:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3680,7 +3680,7 @@ class PocdMt000040DataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3696,7 +3696,7 @@ class PocdMt000040DataEnterer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | TsExplicit = field(
+    time: TsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3710,7 +3710,7 @@ class PocdMt000040DataEnterer:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3748,7 +3748,7 @@ class PocdMt000040EncounterParticipant:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3764,7 +3764,7 @@ class PocdMt000040EncounterParticipant:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -3778,7 +3778,7 @@ class PocdMt000040EncounterParticipant:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3806,7 +3806,7 @@ class PocdMt000040Informant12:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3822,7 +3822,7 @@ class PocdMt000040Informant12:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_entity: None | PocdMt000040AssignedEntity = field(
+    assigned_entity: PocdMt000040AssignedEntity | None = field(
         default=None,
         metadata={
             "name": "assignedEntity",
@@ -3830,7 +3830,7 @@ class PocdMt000040Informant12:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    related_entity: None | PocdMt000040RelatedEntity = field(
+    related_entity: PocdMt000040RelatedEntity | None = field(
         default=None,
         metadata={
             "name": "relatedEntity",
@@ -3838,7 +3838,7 @@ class PocdMt000040Informant12:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3876,7 +3876,7 @@ class PocdMt000040InformationRecipient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3899,7 +3899,7 @@ class PocdMt000040InformationRecipient:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -3928,7 +3928,7 @@ class PocdMt000040LegalAuthenticator:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -3964,7 +3964,7 @@ class PocdMt000040LegalAuthenticator:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4002,7 +4002,7 @@ class PocdMt000040Location:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4025,7 +4025,7 @@ class PocdMt000040Location:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4055,7 +4055,7 @@ class PocdMt000040Participant1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4071,7 +4071,7 @@ class PocdMt000040Participant1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    function_code: None | Ce = field(
+    function_code: Ce | None = field(
         default=None,
         metadata={
             "name": "functionCode",
@@ -4079,7 +4079,7 @@ class PocdMt000040Participant1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4093,7 +4093,7 @@ class PocdMt000040Participant1:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4129,7 +4129,7 @@ class PocdMt000040Participant2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4145,14 +4145,14 @@ class PocdMt000040Participant2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    awareness_code: None | Ce = field(
+    awareness_code: Ce | None = field(
         default=None,
         metadata={
             "name": "awarenessCode",
@@ -4167,7 +4167,7 @@ class PocdMt000040Participant2:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4203,7 +4203,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4219,7 +4219,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | Ii = field(
+    id: Ii | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4233,7 +4233,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    administrative_gender_code: None | Ce = field(
+    administrative_gender_code: Ce | None = field(
         default=None,
         metadata={
             "name": "administrativeGenderCode",
@@ -4241,7 +4241,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birth_time: None | TsExplicit = field(
+    birth_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "birthTime",
@@ -4249,7 +4249,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    marital_status_code: None | Ce = field(
+    marital_status_code: Ce | None = field(
         default=None,
         metadata={
             "name": "maritalStatusCode",
@@ -4257,7 +4257,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    religious_affiliation_code: None | Ce = field(
+    religious_affiliation_code: Ce | None = field(
         default=None,
         metadata={
             "name": "religiousAffiliationCode",
@@ -4265,7 +4265,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    race_code: None | Ce = field(
+    race_code: Ce | None = field(
         default=None,
         metadata={
             "name": "raceCode",
@@ -4273,7 +4273,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    ethnic_group_code: None | Ce = field(
+    ethnic_group_code: Ce | None = field(
         default=None,
         metadata={
             "name": "ethnicGroupCode",
@@ -4288,7 +4288,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birthplace: None | PocdMt000040Birthplace = field(
+    birthplace: PocdMt000040Birthplace | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4303,7 +4303,7 @@ class PocdMt000040Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4341,7 +4341,7 @@ class PocdMt000040Performer1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4357,7 +4357,7 @@ class PocdMt000040Performer1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    function_code: None | Ce = field(
+    function_code: Ce | None = field(
         default=None,
         metadata={
             "name": "functionCode",
@@ -4365,7 +4365,7 @@ class PocdMt000040Performer1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4379,7 +4379,7 @@ class PocdMt000040Performer1:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4407,7 +4407,7 @@ class PocdMt000040Performer2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4423,14 +4423,14 @@ class PocdMt000040Performer2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    time: None | IvlTsExplicit = field(
+    time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    mode_code: None | Ce = field(
+    mode_code: Ce | None = field(
         default=None,
         metadata={
             "name": "modeCode",
@@ -4445,7 +4445,7 @@ class PocdMt000040Performer2:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4475,7 +4475,7 @@ class PocdMt000040Product:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4498,7 +4498,7 @@ class PocdMt000040Product:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4528,7 +4528,7 @@ class PocdMt000040ResponsibleParty:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4551,7 +4551,7 @@ class PocdMt000040ResponsibleParty:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4581,7 +4581,7 @@ class PocdMt000040Specimen:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4604,7 +4604,7 @@ class PocdMt000040Specimen:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4634,7 +4634,7 @@ class PocdMt000040Subject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4650,7 +4650,7 @@ class PocdMt000040Subject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    awareness_code: None | Ce = field(
+    awareness_code: Ce | None = field(
         default=None,
         metadata={
             "name": "awarenessCode",
@@ -4665,7 +4665,7 @@ class PocdMt000040Subject:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4703,7 +4703,7 @@ class PocdMt000040AssignedAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4727,7 +4727,7 @@ class PocdMt000040AssignedAuthor:
             "min_occurs": 1,
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4748,7 +4748,7 @@ class PocdMt000040AssignedAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_person: None | PocdMt000040Person = field(
+    assigned_person: PocdMt000040Person | None = field(
         default=None,
         metadata={
             "name": "assignedPerson",
@@ -4756,7 +4756,7 @@ class PocdMt000040AssignedAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    assigned_authoring_device: None | PocdMt000040AuthoringDevice = field(
+    assigned_authoring_device: PocdMt000040AuthoringDevice | None = field(
         default=None,
         metadata={
             "name": "assignedAuthoringDevice",
@@ -4764,7 +4764,7 @@ class PocdMt000040AssignedAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    represented_organization: None | PocdMt000040Organization = field(
+    represented_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "representedOrganization",
@@ -4772,7 +4772,7 @@ class PocdMt000040AssignedAuthor:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4802,7 +4802,7 @@ class PocdMt000040EncompassingEncounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4825,7 +4825,7 @@ class PocdMt000040EncompassingEncounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4839,7 +4839,7 @@ class PocdMt000040EncompassingEncounter:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    discharge_disposition_code: None | Ce = field(
+    discharge_disposition_code: Ce | None = field(
         default=None,
         metadata={
             "name": "dischargeDispositionCode",
@@ -4847,7 +4847,7 @@ class PocdMt000040EncompassingEncounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    responsible_party: None | PocdMt000040ResponsibleParty = field(
+    responsible_party: PocdMt000040ResponsibleParty | None = field(
         default=None,
         metadata={
             "name": "responsibleParty",
@@ -4863,14 +4863,14 @@ class PocdMt000040EncompassingEncounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    location: None | PocdMt000040Location = field(
+    location: PocdMt000040Location | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -4908,7 +4908,7 @@ class PocdMt000040PatientRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -4946,14 +4946,14 @@ class PocdMt000040PatientRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient: None | PocdMt000040Patient = field(
+    patient: PocdMt000040Patient | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    provider_organization: None | PocdMt000040Organization = field(
+    provider_organization: PocdMt000040Organization | None = field(
         default=None,
         metadata={
             "name": "providerOrganization",
@@ -4961,7 +4961,7 @@ class PocdMt000040PatientRole:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5008,7 +5008,7 @@ class PocdMt000040ServiceEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5031,14 +5031,14 @@ class PocdMt000040ServiceEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -5053,7 +5053,7 @@ class PocdMt000040ServiceEvent:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5090,7 +5090,7 @@ class PocdMt000040Author:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5106,7 +5106,7 @@ class PocdMt000040Author:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    function_code: None | Ce = field(
+    function_code: Ce | None = field(
         default=None,
         metadata={
             "name": "functionCode",
@@ -5127,7 +5127,7 @@ class PocdMt000040Author:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5165,7 +5165,7 @@ class PocdMt000040Component1:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5188,7 +5188,7 @@ class PocdMt000040Component1:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5218,7 +5218,7 @@ class PocdMt000040DocumentationOf:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5241,7 +5241,7 @@ class PocdMt000040DocumentationOf:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5292,7 +5292,7 @@ class PocdMt000040RecordTarget:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5315,7 +5315,7 @@ class PocdMt000040RecordTarget:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5353,7 +5353,7 @@ class PocdMt000040Act:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5382,14 +5382,14 @@ class PocdMt000040Act:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -5397,7 +5397,7 @@ class PocdMt000040Act:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -5405,7 +5405,7 @@ class PocdMt000040Act:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    priority_code: None | Ce = field(
+    priority_code: Ce | None = field(
         default=None,
         metadata={
             "name": "priorityCode",
@@ -5413,7 +5413,7 @@ class PocdMt000040Act:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -5421,7 +5421,7 @@ class PocdMt000040Act:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5485,7 +5485,7 @@ class PocdMt000040Act:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5504,7 +5504,7 @@ class PocdMt000040Act:
             "type": "Attribute",
         }
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -5527,7 +5527,7 @@ class PocdMt000040Encounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5550,21 +5550,21 @@ class PocdMt000040Encounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -5572,7 +5572,7 @@ class PocdMt000040Encounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -5580,7 +5580,7 @@ class PocdMt000040Encounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    discharge_disposition_code: None | DischargeDispositionCode = field(
+    discharge_disposition_code: DischargeDispositionCode | None = field(
         default=None,
         metadata={
             "name": "dischargeDispositionCode",
@@ -5588,7 +5588,7 @@ class PocdMt000040Encounter:
             "namespace": "urn:hl7-org:sdtc",
         },
     )
-    priority_code: None | Ce = field(
+    priority_code: Ce | None = field(
         default=None,
         metadata={
             "name": "priorityCode",
@@ -5596,7 +5596,7 @@ class PocdMt000040Encounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5660,7 +5660,7 @@ class PocdMt000040Encounter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5694,7 +5694,7 @@ class PocdMt000040Component4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5710,7 +5710,7 @@ class PocdMt000040Component4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    sequence_number: None | Int = field(
+    sequence_number: Int | None = field(
         default=None,
         metadata={
             "name": "sequenceNumber",
@@ -5718,7 +5718,7 @@ class PocdMt000040Component4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    seperatable_ind: None | Bl = field(
+    seperatable_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "seperatableInd",
@@ -5726,28 +5726,28 @@ class PocdMt000040Component4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    act: None | PocdMt000040Act = field(
+    act: PocdMt000040Act | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    encounter: None | PocdMt000040Encounter = field(
+    encounter: PocdMt000040Encounter | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    observation: None | PocdMt000040Observation = field(
+    observation: PocdMt000040Observation | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    observation_media: None | PocdMt000040ObservationMedia = field(
+    observation_media: PocdMt000040ObservationMedia | None = field(
         default=None,
         metadata={
             "name": "observationMedia",
@@ -5755,21 +5755,21 @@ class PocdMt000040Component4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    organizer: None | PocdMt000040Organizer = field(
+    organizer: PocdMt000040Organizer | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    procedure: None | PocdMt000040Procedure = field(
+    procedure: PocdMt000040Procedure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    region_of_interest: None | PocdMt000040RegionOfInterest = field(
+    region_of_interest: PocdMt000040RegionOfInterest | None = field(
         default=None,
         metadata={
             "name": "regionOfInterest",
@@ -5777,7 +5777,7 @@ class PocdMt000040Component4:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    substance_administration: None | PocdMt000040SubstanceAdministration = (
+    substance_administration: PocdMt000040SubstanceAdministration | None = (
         field(
             default=None,
             metadata={
@@ -5787,14 +5787,14 @@ class PocdMt000040Component4:
             },
         )
     )
-    supply: None | PocdMt000040Supply = field(
+    supply: PocdMt000040Supply | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5833,7 +5833,7 @@ class PocdMt000040Organizer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5856,7 +5856,7 @@ class PocdMt000040Organizer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5870,7 +5870,7 @@ class PocdMt000040Organizer:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -5878,7 +5878,7 @@ class PocdMt000040Organizer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5941,7 +5941,7 @@ class PocdMt000040Organizer:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -5975,7 +5975,7 @@ class PocdMt000040EntryRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -5991,7 +5991,7 @@ class PocdMt000040EntryRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    sequence_number: None | Int = field(
+    sequence_number: Int | None = field(
         default=None,
         metadata={
             "name": "sequenceNumber",
@@ -5999,7 +5999,7 @@ class PocdMt000040EntryRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    seperatable_ind: None | Bl = field(
+    seperatable_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "seperatableInd",
@@ -6007,28 +6007,28 @@ class PocdMt000040EntryRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    act: None | PocdMt000040Act = field(
+    act: PocdMt000040Act | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    encounter: None | PocdMt000040Encounter = field(
+    encounter: PocdMt000040Encounter | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    observation: None | PocdMt000040Observation = field(
+    observation: PocdMt000040Observation | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    observation_media: None | PocdMt000040ObservationMedia = field(
+    observation_media: PocdMt000040ObservationMedia | None = field(
         default=None,
         metadata={
             "name": "observationMedia",
@@ -6036,21 +6036,21 @@ class PocdMt000040EntryRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    organizer: None | PocdMt000040Organizer = field(
+    organizer: PocdMt000040Organizer | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    procedure: None | PocdMt000040Procedure = field(
+    procedure: PocdMt000040Procedure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    region_of_interest: None | PocdMt000040RegionOfInterest = field(
+    region_of_interest: PocdMt000040RegionOfInterest | None = field(
         default=None,
         metadata={
             "name": "regionOfInterest",
@@ -6058,7 +6058,7 @@ class PocdMt000040EntryRelationship:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    substance_administration: None | PocdMt000040SubstanceAdministration = (
+    substance_administration: PocdMt000040SubstanceAdministration | None = (
         field(
             default=None,
             metadata={
@@ -6068,14 +6068,14 @@ class PocdMt000040EntryRelationship:
             },
         )
     )
-    supply: None | PocdMt000040Supply = field(
+    supply: PocdMt000040Supply | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -6088,7 +6088,7 @@ class PocdMt000040EntryRelationship:
             "type": "Attribute",
         }
     )
-    inversion_ind: None | str = field(
+    inversion_ind: str | None = field(
         default=None,
         metadata={
             "name": "inversionInd",
@@ -6104,7 +6104,7 @@ class PocdMt000040EntryRelationship:
             "pattern": r"true|false",
         },
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -6127,7 +6127,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -6156,7 +6156,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    derivation_expr: None | StExplicit = field(
+    derivation_expr: StExplicit | None = field(
         default=None,
         metadata={
             "name": "derivationExpr",
@@ -6164,14 +6164,14 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -6179,7 +6179,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -6187,7 +6187,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    priority_code: None | Ce = field(
+    priority_code: Ce | None = field(
         default=None,
         metadata={
             "name": "priorityCode",
@@ -6195,7 +6195,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    repeat_number: None | IvlInt = field(
+    repeat_number: IvlInt | None = field(
         default=None,
         metadata={
             "name": "repeatNumber",
@@ -6203,7 +6203,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -6242,7 +6242,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -6314,7 +6314,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -6333,7 +6333,7 @@ class PocdMt000040Observation:
             "type": "Attribute",
         }
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -6356,7 +6356,7 @@ class PocdMt000040ObservationMedia:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -6379,7 +6379,7 @@ class PocdMt000040ObservationMedia:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -6393,7 +6393,7 @@ class PocdMt000040ObservationMedia:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -6457,14 +6457,14 @@ class PocdMt000040ObservationMedia:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id_attribute: None | str = field(
+    id_attribute: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -6498,7 +6498,7 @@ class PocdMt000040Procedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -6521,21 +6521,21 @@ class PocdMt000040Procedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -6543,7 +6543,7 @@ class PocdMt000040Procedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -6551,7 +6551,7 @@ class PocdMt000040Procedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    priority_code: None | Ce = field(
+    priority_code: Ce | None = field(
         default=None,
         metadata={
             "name": "priorityCode",
@@ -6559,7 +6559,7 @@ class PocdMt000040Procedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -6591,7 +6591,7 @@ class PocdMt000040Procedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -6655,7 +6655,7 @@ class PocdMt000040Procedure:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -6674,7 +6674,7 @@ class PocdMt000040Procedure:
             "type": "Attribute",
         }
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -6697,7 +6697,7 @@ class PocdMt000040RegionOfInterest:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -6735,7 +6735,7 @@ class PocdMt000040RegionOfInterest:
             "min_occurs": 1,
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -6799,14 +6799,14 @@ class PocdMt000040RegionOfInterest:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id_attribute: None | str = field(
+    id_attribute: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -6846,7 +6846,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -6869,21 +6869,21 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -6899,7 +6899,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    priority_code: None | Ce = field(
+    priority_code: Ce | None = field(
         default=None,
         metadata={
             "name": "priorityCode",
@@ -6907,7 +6907,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    repeat_number: None | IvlInt = field(
+    repeat_number: IvlInt | None = field(
         default=None,
         metadata={
             "name": "repeatNumber",
@@ -6915,7 +6915,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    route_code: None | Ce = field(
+    route_code: Ce | None = field(
         default=None,
         metadata={
             "name": "routeCode",
@@ -6931,7 +6931,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    dose_quantity: None | IvlPq = field(
+    dose_quantity: IvlPq | None = field(
         default=None,
         metadata={
             "name": "doseQuantity",
@@ -6939,7 +6939,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    rate_quantity: None | IvlPq = field(
+    rate_quantity: IvlPq | None = field(
         default=None,
         metadata={
             "name": "rateQuantity",
@@ -6947,7 +6947,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    max_dose_quantity: None | RtoPqPq = field(
+    max_dose_quantity: RtoPqPq | None = field(
         default=None,
         metadata={
             "name": "maxDoseQuantity",
@@ -6955,7 +6955,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    administration_unit_code: None | Ce = field(
+    administration_unit_code: Ce | None = field(
         default=None,
         metadata={
             "name": "administrationUnitCode",
@@ -6963,7 +6963,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -7033,7 +7033,7 @@ class PocdMt000040SubstanceAdministration:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -7055,7 +7055,7 @@ class PocdMt000040SubstanceAdministration:
             "type": "Attribute",
         }
     )
-    negation_ind: None | str = field(
+    negation_ind: str | None = field(
         default=None,
         metadata={
             "name": "negationInd",
@@ -7078,7 +7078,7 @@ class PocdMt000040Supply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -7101,21 +7101,21 @@ class PocdMt000040Supply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    status_code: None | Cs = field(
+    status_code: Cs | None = field(
         default=None,
         metadata={
             "name": "statusCode",
@@ -7139,7 +7139,7 @@ class PocdMt000040Supply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    repeat_number: None | IvlInt = field(
+    repeat_number: IvlInt | None = field(
         default=None,
         metadata={
             "name": "repeatNumber",
@@ -7147,7 +7147,7 @@ class PocdMt000040Supply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    independent_ind: None | Bl = field(
+    independent_ind: Bl | None = field(
         default=None,
         metadata={
             "name": "independentInd",
@@ -7155,14 +7155,14 @@ class PocdMt000040Supply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    quantity: None | Pq = field(
+    quantity: Pq | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    expected_use_time: None | IvlTsExplicit = field(
+    expected_use_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "expectedUseTime",
@@ -7170,7 +7170,7 @@ class PocdMt000040Supply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -7184,7 +7184,7 @@ class PocdMt000040Supply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    product: None | PocdMt000040Product = field(
+    product: PocdMt000040Product | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -7241,7 +7241,7 @@ class PocdMt000040Supply:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -7278,7 +7278,7 @@ class PocdMt000040Entry:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -7294,28 +7294,28 @@ class PocdMt000040Entry:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    act: None | PocdMt000040Act = field(
+    act: PocdMt000040Act | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    encounter: None | PocdMt000040Encounter = field(
+    encounter: PocdMt000040Encounter | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    observation: None | PocdMt000040Observation = field(
+    observation: PocdMt000040Observation | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    observation_media: None | PocdMt000040ObservationMedia = field(
+    observation_media: PocdMt000040ObservationMedia | None = field(
         default=None,
         metadata={
             "name": "observationMedia",
@@ -7323,21 +7323,21 @@ class PocdMt000040Entry:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    organizer: None | PocdMt000040Organizer = field(
+    organizer: PocdMt000040Organizer | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    procedure: None | PocdMt000040Procedure = field(
+    procedure: PocdMt000040Procedure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    region_of_interest: None | PocdMt000040RegionOfInterest = field(
+    region_of_interest: PocdMt000040RegionOfInterest | None = field(
         default=None,
         metadata={
             "name": "regionOfInterest",
@@ -7345,7 +7345,7 @@ class PocdMt000040Entry:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    substance_administration: None | PocdMt000040SubstanceAdministration = (
+    substance_administration: PocdMt000040SubstanceAdministration | None = (
         field(
             default=None,
             metadata={
@@ -7355,14 +7355,14 @@ class PocdMt000040Entry:
             },
         )
     )
-    supply: None | PocdMt000040Supply = field(
+    supply: PocdMt000040Supply | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -7400,7 +7400,7 @@ class PocdMt000040Section:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -7416,35 +7416,35 @@ class PocdMt000040Section:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id: None | Ii = field(
+    id: Ii | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Ce = field(
+    code: Ce | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    title: None | StExplicit = field(
+    title: StExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | StrucDocText = field(
+    text: StrucDocText | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    confidentiality_code: None | Ce = field(
+    confidentiality_code: Ce | None = field(
         default=None,
         metadata={
             "name": "confidentialityCode",
@@ -7452,7 +7452,7 @@ class PocdMt000040Section:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -7460,7 +7460,7 @@ class PocdMt000040Section:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    subject: None | PocdMt000040Subject = field(
+    subject: PocdMt000040Subject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -7495,14 +7495,14 @@ class PocdMt000040Section:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    id_attribute: None | str = field(
+    id_attribute: str | None = field(
         default=None,
         metadata={
             "name": "ID",
             "type": "Attribute",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -7540,7 +7540,7 @@ class PocdMt000040Component3:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -7562,7 +7562,7 @@ class PocdMt000040Component3:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -7601,7 +7601,7 @@ class PocdMt000040StructuredBody:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -7617,7 +7617,7 @@ class PocdMt000040StructuredBody:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    confidentiality_code: None | Ce = field(
+    confidentiality_code: Ce | None = field(
         default=None,
         metadata={
             "name": "confidentialityCode",
@@ -7625,7 +7625,7 @@ class PocdMt000040StructuredBody:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -7641,7 +7641,7 @@ class PocdMt000040StructuredBody:
             "min_occurs": 1,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -7679,7 +7679,7 @@ class PocdMt000040Component2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | PocdMt000040InfrastructureRootTypeId = field(
+    type_id: PocdMt000040InfrastructureRootTypeId | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -7695,7 +7695,7 @@ class PocdMt000040Component2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    non_xmlbody: None | PocdMt000040NonXmlbody = field(
+    non_xmlbody: PocdMt000040NonXmlbody | None = field(
         default=None,
         metadata={
             "name": "nonXMLBody",
@@ -7703,7 +7703,7 @@ class PocdMt000040Component2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    structured_body: None | PocdMt000040StructuredBody = field(
+    structured_body: PocdMt000040StructuredBody | None = field(
         default=None,
         metadata={
             "name": "structuredBody",
@@ -7711,7 +7711,7 @@ class PocdMt000040Component2:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -7777,7 +7777,7 @@ class PocdMt000040ClinicalDocument:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    title: None | StExplicit = field(
+    title: StExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -7798,7 +7798,7 @@ class PocdMt000040ClinicalDocument:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    language_code: None | Cs = field(
+    language_code: Cs | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -7806,7 +7806,7 @@ class PocdMt000040ClinicalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    set_id: None | Ii = field(
+    set_id: Ii | None = field(
         default=None,
         metadata={
             "name": "setId",
@@ -7814,7 +7814,7 @@ class PocdMt000040ClinicalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    version_number: None | Int = field(
+    version_number: Int | None = field(
         default=None,
         metadata={
             "name": "versionNumber",
@@ -7822,7 +7822,7 @@ class PocdMt000040ClinicalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    copy_time: None | TsExplicit = field(
+    copy_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "copyTime",
@@ -7847,7 +7847,7 @@ class PocdMt000040ClinicalDocument:
             "min_occurs": 1,
         },
     )
-    data_enterer: None | PocdMt000040DataEnterer = field(
+    data_enterer: PocdMt000040DataEnterer | None = field(
         default=None,
         metadata={
             "name": "dataEnterer",
@@ -7876,7 +7876,7 @@ class PocdMt000040ClinicalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    legal_authenticator: None | PocdMt000040LegalAuthenticator = field(
+    legal_authenticator: PocdMt000040LegalAuthenticator | None = field(
         default=None,
         metadata={
             "name": "legalAuthenticator",
@@ -7929,7 +7929,7 @@ class PocdMt000040ClinicalDocument:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    component_of: None | PocdMt000040Component1 = field(
+    component_of: PocdMt000040Component1 | None = field(
         default=None,
         metadata={
             "name": "componentOf",
@@ -7943,7 +7943,7 @@ class PocdMt000040ClinicalDocument:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

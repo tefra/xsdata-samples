@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class EngineeringPmType:
-    machinery_type: None | str = field(
+    machinery_type: str | None = field(
         default=None,
         metadata={
             "name": "MachineryType",
@@ -24,7 +24,7 @@ class EngineeringPmType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    insured_values_cpm_cpe_machinery: None | AmountType = field(
+    insured_values_cpm_cpe_machinery: AmountType | None = field(
         default=None,
         metadata={
             "name": "InsuredValuesCpmCpeMachinery",
@@ -32,7 +32,7 @@ class EngineeringPmType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    rate_cpm_cpe_machinery: None | NumericType = field(
+    rate_cpm_cpe_machinery: NumericType | None = field(
         default=None,
         metadata={
             "name": "RateCpmCpeMachinery",
@@ -40,7 +40,7 @@ class EngineeringPmType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    mflmachinery: None | NumericType = field(
+    mflmachinery: NumericType | None = field(
         default=None,
         metadata={
             "name": "MFLMachinery",

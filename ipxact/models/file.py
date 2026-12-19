@@ -64,7 +64,7 @@ class File:
             "min_occurs": 1,
         },
     )
-    is_structural: None | bool = field(
+    is_structural: bool | None = field(
         default=None,
         metadata={
             "name": "isStructural",
@@ -72,14 +72,14 @@ class File:
             "empty_value": "false",
         },
     )
-    is_include_file: None | File.IsIncludeFile = field(
+    is_include_file: File.IsIncludeFile | None = field(
         default=None,
         metadata={
             "name": "isIncludeFile",
             "type": "Element",
         },
     )
-    logical_name: None | File.LogicalName = field(
+    logical_name: File.LogicalName | None = field(
         default=None,
         metadata={
             "name": "logicalName",
@@ -93,7 +93,7 @@ class File:
             "type": "Element",
         },
     )
-    build_command: None | File.BuildCommand = field(
+    build_command: File.BuildCommand | None = field(
         default=None,
         metadata={
             "name": "buildCommand",
@@ -119,20 +119,20 @@ class File:
             "type": "Element",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    file_id: None | str = field(
+    file_id: str | None = field(
         default=None,
         metadata={
             "name": "fileId",
@@ -146,7 +146,7 @@ class File:
             "namespace": "##other",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -190,7 +190,7 @@ class File:
     @dataclass(kw_only=True)
     class ExportedName:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -215,26 +215,26 @@ class File:
             from the source file.
         """
 
-        command: None | StringExpression = field(
+        command: StringExpression | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        flags: None | File.BuildCommand.Flags = field(
+        flags: File.BuildCommand.Flags | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        replace_default_flags: None | UnsignedBitExpression = field(
+        replace_default_flags: UnsignedBitExpression | None = field(
             default=None,
             metadata={
                 "name": "replaceDefaultFlags",
                 "type": "Element",
             },
         )
-        target_name: None | IpxactUri = field(
+        target_name: IpxactUri | None = field(
             default=None,
             metadata={
                 "name": "targetName",
@@ -250,7 +250,7 @@ class File:
                 flags will replace any existing default flags.
             """
 
-            append: None | bool = field(
+            append: bool | None = field(
                 default=None,
                 metadata={
                     "type": "Attribute",
@@ -260,7 +260,7 @@ class File:
     @dataclass(kw_only=True)
     class ImageType:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

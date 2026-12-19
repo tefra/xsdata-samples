@@ -21,7 +21,7 @@ class Tax1:
         name = "Tax"
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",

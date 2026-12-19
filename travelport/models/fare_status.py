@@ -23,7 +23,7 @@ class FareStatus:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    fare_status_failure_info: None | FareStatusFailureInfo = field(
+    fare_status_failure_info: FareStatusFailureInfo | None = field(
         default=None,
         metadata={
             "name": "FareStatusFailureInfo",

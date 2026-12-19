@@ -29,12 +29,12 @@ class VehicleSharingPlaceAssignmentVersionStructure(
         name = "VehicleSharingPlaceAssignment_VersionStructure"
 
     common_vehicle_service_ref_or_vehicle_pooling_service_ref: (
-        None
-        | VehicleRentalServiceRef
+        VehicleRentalServiceRef
         | VehicleSharingServiceRef
         | ChauffeuredVehicleServiceRef
         | TaxiServiceRef
         | CarPoolingServiceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -76,11 +76,11 @@ class VehicleSharingPlaceAssignmentVersionStructure(
         }
     )
     parking_bay_ref_or_vehicle_sharing_parking_bay_ref: (
-        None
-        | VehiclePoolingParkingBayRef
+        VehiclePoolingParkingBayRef
         | MonitoredVehicleSharingParkingBayRef
         | VehicleSharingParkingBayRef
         | ParkingBayRef
+        | None
     ) = field(
         default=None,
         metadata={

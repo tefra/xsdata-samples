@@ -116,7 +116,7 @@ class DiagnosticEventInfoNeeds:
         }
     )
     short_name_fragments: (
-        None | DiagnosticEventInfoNeeds.ShortNameFragments
+        DiagnosticEventInfoNeeds.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -125,7 +125,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -133,7 +133,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -141,7 +141,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -149,7 +149,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -157,7 +157,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -165,7 +165,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticEventInfoNeeds.Annotations = field(
+    annotations: DiagnosticEventInfoNeeds.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -173,7 +173,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    audiences: None | DiagnosticEventInfoNeeds.Audiences = field(
+    audiences: DiagnosticEventInfoNeeds.Audiences | None = field(
         default=None,
         metadata={
             "name": "AUDIENCES",
@@ -181,7 +181,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    diag_requirement: None | DiagRequirementIdString = field(
+    diag_requirement: DiagRequirementIdString | None = field(
         default=None,
         metadata={
             "name": "DIAG-REQUIREMENT",
@@ -189,7 +189,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    security_access_level: None | PositiveInteger = field(
+    security_access_level: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SECURITY-ACCESS-LEVEL",
@@ -197,7 +197,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dtc_kind: None | DtcKindEnum = field(
+    dtc_kind: DtcKindEnum | None = field(
         default=None,
         metadata={
             "name": "DTC-KIND",
@@ -205,7 +205,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dtc_number: None | PositiveInteger = field(
+    dtc_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DTC-NUMBER",
@@ -213,7 +213,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    obd_dtc_number: None | PositiveInteger = field(
+    obd_dtc_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "OBD-DTC-NUMBER",
@@ -221,7 +221,7 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uds_dtc_number: None | PositiveInteger = field(
+    uds_dtc_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UDS-DTC-NUMBER",
@@ -229,14 +229,14 @@ class DiagnosticEventInfoNeeds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -244,7 +244,7 @@ class DiagnosticEventInfoNeeds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

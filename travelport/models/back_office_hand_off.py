@@ -34,14 +34,14 @@ class BackOfficeHandOff:
             "type": "Attribute",
         }
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
             "type": "Attribute",
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",

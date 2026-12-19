@@ -56,8 +56,8 @@ class DataPrototypeTransformationProps:
         name = "DATA-PROTOTYPE-TRANSFORMATION-PROPS"
 
     data_protototype_in_port_interface_ref: (
-        None
-        | DataPrototypeTransformationProps.DataProtototypeInPortInterfaceRef
+        DataPrototypeTransformationProps.DataProtototypeInPortInterfaceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -67,7 +67,7 @@ class DataPrototypeTransformationProps:
         },
     )
     data_prototype_in_port_interface_ref: (
-        None | DataPrototypeTransformationProps.DataPrototypeInPortInterfaceRef
+        DataPrototypeTransformationProps.DataPrototypeInPortInterfaceRef | None
     ) = field(
         default=None,
         metadata={
@@ -77,7 +77,7 @@ class DataPrototypeTransformationProps:
         },
     )
     data_prototype_ref: (
-        None | DataPrototypeTransformationProps.DataPrototypeRef
+        DataPrototypeTransformationProps.DataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -86,7 +86,7 @@ class DataPrototypeTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_representation_props: None | SwDataDefProps = field(
+    network_representation_props: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "NETWORK-REPRESENTATION-PROPS",
@@ -95,7 +95,7 @@ class DataPrototypeTransformationProps:
         },
     )
     transformation_props_ref: (
-        None | DataPrototypeTransformationProps.TransformationPropsRef
+        DataPrototypeTransformationProps.TransformationPropsRef | None
     ) = field(
         default=None,
         metadata={
@@ -104,14 +104,14 @@ class DataPrototypeTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -123,8 +123,8 @@ class DataPrototypeTransformationProps:
     @dataclass(kw_only=True)
     class DataProtototypeInPortInterfaceRef:
         data_prototype_in_port_interface_ref: (
-            None
-            | DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef
+            DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef
+            | None
         ) = field(
             default=None,
             metadata={
@@ -134,7 +134,7 @@ class DataPrototypeTransformationProps:
             },
         )
         implementation_data_type_element_in_port_interface_ref: (
-            None | ImplementationDataTypeElementInPortInterfaceRef
+            ImplementationDataTypeElementInPortInterfaceRef | None
         ) = field(
             default=None,
             metadata={
@@ -147,8 +147,8 @@ class DataPrototypeTransformationProps:
     @dataclass(kw_only=True)
     class DataPrototypeInPortInterfaceRef:
         data_prototype_in_port_interface_ref: (
-            None
-            | DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef
+            DataPrototypeInPortInterfaceRefDataPrototypeInPortInterfaceRef
+            | None
         ) = field(
             default=None,
             metadata={
@@ -158,7 +158,7 @@ class DataPrototypeTransformationProps:
             },
         )
         implementation_data_type_element_in_port_interface_ref: (
-            None | ImplementationDataTypeElementInPortInterfaceRef
+            ImplementationDataTypeElementInPortInterfaceRef | None
         ) = field(
             default=None,
             metadata={
@@ -171,7 +171,7 @@ class DataPrototypeTransformationProps:
     @dataclass(kw_only=True)
     class DataPrototypeRef:
         data_prototype_with_application_data_type_in_system_ref: (
-            None | DataPrototypeWithApplicationDataTypeInSystemRef
+            DataPrototypeWithApplicationDataTypeInSystemRef | None
         ) = field(
             default=None,
             metadata={
@@ -181,7 +181,7 @@ class DataPrototypeTransformationProps:
             },
         )
         implementation_data_type_element_in_system_ref: (
-            None | ImplementationDataTypeElementInSystemRef
+            ImplementationDataTypeElementInSystemRef | None
         ) = field(
             default=None,
             metadata={

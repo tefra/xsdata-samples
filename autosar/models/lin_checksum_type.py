@@ -30,14 +30,14 @@ class LinChecksumType:
         name = "LIN-CHECKSUM-TYPE"
 
     value: LinChecksumTypeSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

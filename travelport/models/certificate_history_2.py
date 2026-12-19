@@ -32,42 +32,42 @@ class CertificateHistory2:
         name = "CertificateHistory"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    discount_amount: None | str = field(
+    discount_amount: str | None = field(
         default=None,
         metadata={
             "name": "DiscountAmount",
             "type": "Attribute",
         },
     )
-    discount_percentage: None | int = field(
+    discount_percentage: int | None = field(
         default=None,
         metadata={
             "name": "DiscountPercentage",
             "type": "Attribute",
         },
     )
-    not_valid_before: None | XmlDate = field(
+    not_valid_before: XmlDate | None = field(
         default=None,
         metadata={
             "name": "NotValidBefore",
             "type": "Attribute",
         },
     )
-    not_valid_after: None | XmlDate = field(
+    not_valid_after: XmlDate | None = field(
         default=None,
         metadata={
             "name": "NotValidAfter",

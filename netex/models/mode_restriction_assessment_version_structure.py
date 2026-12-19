@@ -21,7 +21,7 @@ class ModeRestrictionAssessmentVersionStructure(
     class Meta:
         name = "ModeRestrictionAssessment_VersionStructure"
 
-    exclude: None | bool = field(
+    exclude: bool | None = field(
         default=None,
         metadata={
             "name": "Exclude",
@@ -30,7 +30,7 @@ class ModeRestrictionAssessmentVersionStructure(
             "empty_value": "true",
         },
     )
-    transport_modes: None | TransportModesRelStructure = field(
+    transport_modes: TransportModesRelStructure | None = field(
         default=None,
         metadata={
             "name": "transportModes",
@@ -39,13 +39,13 @@ class ModeRestrictionAssessmentVersionStructure(
         },
     )
     mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref: (
-        None
-        | PersonalModeOfOperationRef
+        PersonalModeOfOperationRef
         | VehiclePoolingRef
         | VehicleSharingRef
         | VehicleRentalRef
         | FlexibleModeOfOperationRef
         | ScheduledModeOfOperationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -84,7 +84,7 @@ class ModeRestrictionAssessmentVersionStructure(
             ),
         },
     )
-    minimum_number_of_passengers: None | int = field(
+    minimum_number_of_passengers: int | None = field(
         default=None,
         metadata={
             "name": "MinimumNumberOfPassengers",

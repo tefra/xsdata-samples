@@ -22,7 +22,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "TransportType_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -30,7 +30,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -38,7 +38,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -46,7 +46,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -54,7 +54,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    euro_class: None | str = field(
+    euro_class: str | None = field(
         default=None,
         metadata={
             "name": "EuroClass",
@@ -62,7 +62,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    reversing_direction: None | bool = field(
+    reversing_direction: bool | None = field(
         default=None,
         metadata={
             "name": "ReversingDirection",
@@ -71,7 +71,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    self_propelled: None | bool = field(
+    self_propelled: bool | None = field(
         default=None,
         metadata={
             "name": "SelfPropelled",
@@ -80,7 +80,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    propulsion_type: None | PropulsionTypeEnumeration = field(
+    propulsion_type: PropulsionTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "PropulsionType",
@@ -89,9 +89,9 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
         },
     )
     fuel_type_or_type_of_fuel: (
-        None
-        | TransportTypeVersionStructure.FuelType
+        TransportTypeVersionStructure.FuelType
         | TransportTypeVersionStructure.TypeOfFuel
+        | None
     ) = field(
         default=None,
         metadata={
@@ -114,7 +114,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    maximum_range: None | Decimal = field(
+    maximum_range: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumRange",
@@ -122,7 +122,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transport_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -130,7 +130,7 @@ class TransportTypeVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    passenger_capacity: None | PassengerCapacityStructure = field(
+    passenger_capacity: PassengerCapacityStructure | None = field(
         default=None,
         metadata={
             "name": "PassengerCapacity",

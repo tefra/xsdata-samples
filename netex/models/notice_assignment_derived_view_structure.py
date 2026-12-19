@@ -17,7 +17,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
     class Meta:
         name = "NoticeAssignment_DerivedViewStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -25,7 +25,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_ref: None | NoticeRef = field(
+    notice_ref: NoticeRef | None = field(
         default=None,
         metadata={
             "name": "NoticeRef",
@@ -33,7 +33,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    mark: None | str = field(
+    mark: str | None = field(
         default=None,
         metadata={
             "name": "Mark",
@@ -41,7 +41,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    mark_url: None | str = field(
+    mark_url: str | None = field(
         default=None,
         metadata={
             "name": "MarkUrl",
@@ -49,7 +49,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    publicity_channel: None | PublicityChannelEnumeration = field(
+    publicity_channel: PublicityChannelEnumeration | None = field(
         default=None,
         metadata={
             "name": "PublicityChannel",
@@ -58,7 +58,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "empty_value": "all",
         },
     )
-    advertised: None | bool = field(
+    advertised: bool | None = field(
         default=None,
         metadata={
             "name": "Advertised",
@@ -66,7 +66,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    text: None | MultilingualString = field(
+    text: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Text",
@@ -74,7 +74,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: None | str = field(
+    public_code: str | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -82,7 +82,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_code: None | str = field(
+    short_code: str | None = field(
         default=None,
         metadata={
             "name": "ShortCode",
@@ -90,7 +90,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -98,7 +98,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_notice_ref: None | TypeOfNoticeRef = field(
+    type_of_notice_ref: TypeOfNoticeRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfNoticeRef",
@@ -106,7 +106,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    can_be_advertised: None | bool = field(
+    can_be_advertised: bool | None = field(
         default=None,
         metadata={
             "name": "CanBeAdvertised",
@@ -114,7 +114,7 @@ class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

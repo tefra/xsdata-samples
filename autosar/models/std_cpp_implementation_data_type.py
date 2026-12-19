@@ -137,7 +137,7 @@ class StdCppImplementationDataType:
         }
     )
     short_name_fragments: (
-        None | StdCppImplementationDataType.ShortNameFragments
+        StdCppImplementationDataType.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -146,7 +146,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -154,7 +154,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -162,7 +162,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -170,7 +170,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -178,7 +178,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -186,7 +186,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | StdCppImplementationDataType.Annotations = field(
+    annotations: StdCppImplementationDataType.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -194,7 +194,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    blueprint_policys: None | StdCppImplementationDataType.BlueprintPolicys = (
+    blueprint_policys: StdCppImplementationDataType.BlueprintPolicys | None = (
         field(
             default=None,
             metadata={
@@ -204,7 +204,7 @@ class StdCppImplementationDataType:
             },
         )
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -212,7 +212,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -220,7 +220,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_def_props: None | SwDataDefProps = field(
+    sw_data_def_props: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEF-PROPS",
@@ -228,7 +228,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    array_size: None | PositiveIntegerValueVariationPoint = field(
+    array_size: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "ARRAY-SIZE",
@@ -236,7 +236,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    header_file: None | String = field(
+    header_file: String | None = field(
         default=None,
         metadata={
             "name": "HEADER-FILE",
@@ -244,7 +244,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    namespaces: None | StdCppImplementationDataType.Namespaces = field(
+    namespaces: StdCppImplementationDataType.Namespaces | None = field(
         default=None,
         metadata={
             "name": "NAMESPACES",
@@ -252,7 +252,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_elements: None | StdCppImplementationDataType.SubElements = field(
+    sub_elements: StdCppImplementationDataType.SubElements | None = field(
         default=None,
         metadata={
             "name": "SUB-ELEMENTS",
@@ -261,7 +261,7 @@ class StdCppImplementationDataType:
         },
     )
     template_arguments: (
-        None | StdCppImplementationDataType.TemplateArguments
+        StdCppImplementationDataType.TemplateArguments | None
     ) = field(
         default=None,
         metadata={
@@ -270,7 +270,7 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_emitter: None | NmtokenString = field(
+    type_emitter: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "TYPE-EMITTER",
@@ -279,7 +279,7 @@ class StdCppImplementationDataType:
         },
     )
     type_reference_ref: (
-        None | StdCppImplementationDataType.TypeReferenceRef
+        StdCppImplementationDataType.TypeReferenceRef | None
     ) = field(
         default=None,
         metadata={
@@ -288,14 +288,14 @@ class StdCppImplementationDataType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -303,7 +303,7 @@ class StdCppImplementationDataType:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

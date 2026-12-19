@@ -25,7 +25,7 @@ class StringName:
         name = "string-name"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    content_type: None | object = field(
+    content_type: object | None = field(
         default=None,
         metadata={
             "name": "content-type",
@@ -39,14 +39,14 @@ class StringName:
             "type": "Attribute",
         },
     )
-    specific_use: None | object = field(
+    specific_use: object | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    language: None | StringNameLanguage = field(
+    language: StringNameLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

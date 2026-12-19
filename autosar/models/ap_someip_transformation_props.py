@@ -142,7 +142,7 @@ class ApSomeipTransformationProps:
         }
     )
     short_name_fragments: (
-        None | ApSomeipTransformationProps.ShortNameFragments
+        ApSomeipTransformationProps.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -151,7 +151,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -159,7 +159,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -167,7 +167,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -175,7 +175,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -183,7 +183,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -191,7 +191,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ApSomeipTransformationProps.Annotations = field(
+    annotations: ApSomeipTransformationProps.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -199,7 +199,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alignment: None | PositiveInteger = field(
+    alignment: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "ALIGNMENT",
@@ -207,7 +207,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    byte_order: None | ByteOrderEnum = field(
+    byte_order: ByteOrderEnum | None = field(
         default=None,
         metadata={
             "name": "BYTE-ORDER",
@@ -215,7 +215,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    implements_legacy_string_serialization: None | Boolean = field(
+    implements_legacy_string_serialization: Boolean | None = field(
         default=None,
         metadata={
             "name": "IMPLEMENTS-LEGACY-STRING-SERIALIZATION",
@@ -223,7 +223,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_dynamic_length_field_size: None | Boolean = field(
+    is_dynamic_length_field_size: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-DYNAMIC-LENGTH-FIELD-SIZE",
@@ -231,7 +231,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    session_handling: None | SomeipTransformerSessionHandlingEnum = field(
+    session_handling: SomeipTransformerSessionHandlingEnum | None = field(
         default=None,
         metadata={
             "name": "SESSION-HANDLING",
@@ -239,7 +239,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_array_length_field: None | PositiveInteger = field(
+    size_of_array_length_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-ARRAY-LENGTH-FIELD",
@@ -247,7 +247,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_string_length_field: None | PositiveInteger = field(
+    size_of_string_length_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-STRING-LENGTH-FIELD",
@@ -255,7 +255,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_struct_length_field: None | PositiveInteger = field(
+    size_of_struct_length_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-STRUCT-LENGTH-FIELD",
@@ -263,7 +263,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_union_length_field: None | PositiveInteger = field(
+    size_of_union_length_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-UNION-LENGTH-FIELD",
@@ -271,7 +271,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size_of_union_type_selector_field: None | PositiveInteger = field(
+    size_of_union_type_selector_field: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE-OF-UNION-TYPE-SELECTOR-FIELD",
@@ -279,7 +279,7 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    string_encoding: None | BaseTypeEncodingString = field(
+    string_encoding: BaseTypeEncodingString | None = field(
         default=None,
         metadata={
             "name": "STRING-ENCODING",
@@ -287,14 +287,14 @@ class ApSomeipTransformationProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -302,7 +302,7 @@ class ApSomeipTransformationProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

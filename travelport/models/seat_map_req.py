@@ -47,7 +47,7 @@ class SeatMapReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    agency_sell_info: None | AgencySellInfo1 = field(
+    agency_sell_info: AgencySellInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencySellInfo",
@@ -80,14 +80,14 @@ class SeatMapReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    host_reservation: None | HostReservation = field(
+    host_reservation: HostReservation | None = field(
         default=None,
         metadata={
             "name": "HostReservation",
             "type": "Element",
         },
     )
-    merchandising_pricing_modifiers: None | MerchandisingPricingModifiers = (
+    merchandising_pricing_modifiers: MerchandisingPricingModifiers | None = (
         field(
             default=None,
             metadata={

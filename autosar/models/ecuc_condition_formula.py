@@ -34,14 +34,14 @@ class EcucConditionFormula:
     class Meta:
         name = "ECUC-CONDITION-FORMULA"
 
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

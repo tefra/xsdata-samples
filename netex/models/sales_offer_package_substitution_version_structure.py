@@ -16,7 +16,7 @@ class SalesOfferPackageSubstitutionVersionStructure(
     class Meta:
         name = "SalesOfferPackageSubstitution_VersionStructure"
 
-    sales_offer_package_ref: None | SalesOfferPackageRef = field(
+    sales_offer_package_ref: SalesOfferPackageRef | None = field(
         default=None,
         metadata={
             "name": "SalesOfferPackageRef",

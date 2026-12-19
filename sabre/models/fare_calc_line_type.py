@@ -11,7 +11,7 @@ class FareCalcLineType:
     IntelliSell Type.
     """
 
-    info: None | str = field(
+    info: str | None = field(
         default=None,
         metadata={
             "name": "Info",

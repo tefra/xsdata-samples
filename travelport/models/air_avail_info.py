@@ -42,7 +42,7 @@ class AirAvailInfo:
             "max_occurs": 999,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -51,7 +51,7 @@ class AirAvailInfo:
             "max_length": 5,
         },
     )
-    host_token_ref: None | str = field(
+    host_token_ref: str | None = field(
         default=None,
         metadata={
             "name": "HostTokenRef",

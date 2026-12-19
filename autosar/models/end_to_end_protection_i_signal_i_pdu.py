@@ -53,7 +53,7 @@ class EndToEndProtectionISignalIPdu:
     class Meta:
         name = "END-TO-END-PROTECTION-I-SIGNAL-I-PDU"
 
-    data_offset: None | Integer = field(
+    data_offset: Integer | None = field(
         default=None,
         metadata={
             "name": "DATA-OFFSET",
@@ -62,7 +62,7 @@ class EndToEndProtectionISignalIPdu:
         },
     )
     i_signal_group_ref: (
-        None | EndToEndProtectionISignalIPdu.ISignalGroupRef
+        EndToEndProtectionISignalIPdu.ISignalGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -71,7 +71,7 @@ class EndToEndProtectionISignalIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_signal_i_pdu_ref: None | EndToEndProtectionISignalIPdu.ISignalIPduRef = (
+    i_signal_i_pdu_ref: EndToEndProtectionISignalIPdu.ISignalIPduRef | None = (
         field(
             default=None,
             metadata={
@@ -81,7 +81,7 @@ class EndToEndProtectionISignalIPdu:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -89,14 +89,14 @@ class EndToEndProtectionISignalIPdu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

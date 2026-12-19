@@ -22,7 +22,7 @@ class TypeFlexibleTimeSpec6(TypeTimeSpec6):
     class Meta:
         name = "typeFlexibleTimeSpec"
 
-    search_extra_days: None | TypeFlexibleTimeSpec6.SearchExtraDays = field(
+    search_extra_days: TypeFlexibleTimeSpec6.SearchExtraDays | None = field(
         default=None,
         metadata={
             "name": "SearchExtraDays",
@@ -42,14 +42,14 @@ class TypeFlexibleTimeSpec6(TypeTimeSpec6):
             Number of days to search after the specified date
         """
 
-        days_before: None | int = field(
+        days_before: int | None = field(
             default=None,
             metadata={
                 "name": "DaysBefore",
                 "type": "Attribute",
             },
         )
-        days_after: None | int = field(
+        days_after: int | None = field(
             default=None,
             metadata={
                 "name": "DaysAfter",

@@ -38,14 +38,14 @@ class TicketDistribPrefType:
             "type": "Attribute",
         },
     )
-    distrib_type: None | str = field(
+    distrib_type: str | None = field(
         default=None,
         metadata={
             "name": "DistribType",
             "type": "Attribute",
         },
     )
-    ticket_time: None | XmlDuration = field(
+    ticket_time: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "TicketTime",

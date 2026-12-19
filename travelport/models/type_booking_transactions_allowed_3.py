@@ -18,7 +18,7 @@ class TypeBookingTransactionsAllowed3:
     class Meta:
         name = "typeBookingTransactionsAllowed"
 
-    booking_enabled: None | bool = field(
+    booking_enabled: bool | None = field(
         default=None,
         metadata={
             "name": "BookingEnabled",

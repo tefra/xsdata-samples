@@ -37,8 +37,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 @dataclass(kw_only=True)
 class PriceRuleStepResultStructure:
     fare_price_ref: (
-        None
-        | CustomerPurchasePackagePriceRef
+        CustomerPurchasePackagePriceRef
         | ParkingPriceRef
         | TimeIntervalPriceRef
         | TimeUnitPriceRef
@@ -56,6 +55,7 @@ class PriceRuleStepResultStructure:
         | CappingRulePriceRef
         | FareProductPriceRef
         | FarePriceRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -154,7 +154,7 @@ class PriceRuleStepResultStructure:
             ),
         },
     )
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -162,7 +162,7 @@ class PriceRuleStepResultStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -173,7 +173,7 @@ class PriceRuleStepResultStructure:
             "pattern": r"[A-Z][A-Z][A-Z]",
         },
     )
-    price_unit_ref: None | PriceUnitRef = field(
+    price_unit_ref: PriceUnitRef | None = field(
         default=None,
         metadata={
             "name": "PriceUnitRef",
@@ -181,7 +181,7 @@ class PriceRuleStepResultStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    units: None | Decimal = field(
+    units: Decimal | None = field(
         default=None,
         metadata={
             "name": "Units",
@@ -189,7 +189,7 @@ class PriceRuleStepResultStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rate_used: None | Decimal = field(
+    rate_used: Decimal | None = field(
         default=None,
         metadata={
             "name": "RateUsed",
@@ -197,7 +197,7 @@ class PriceRuleStepResultStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    adjustment_amount: None | Decimal = field(
+    adjustment_amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "AdjustmentAmount",
@@ -205,7 +205,7 @@ class PriceRuleStepResultStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    adjustment_units: None | Decimal = field(
+    adjustment_units: Decimal | None = field(
         default=None,
         metadata={
             "name": "AdjustmentUnits",
@@ -214,7 +214,7 @@ class PriceRuleStepResultStructure:
         },
     )
     discounting_rule_ref_or_pricing_rule_ref: (
-        None | LimitingRuleRef | DiscountingRuleRef | PricingRuleRef
+        LimitingRuleRef | DiscountingRuleRef | PricingRuleRef | None
     ) = field(
         default=None,
         metadata={
@@ -238,7 +238,7 @@ class PriceRuleStepResultStructure:
             ),
         },
     )
-    rounding_ref: None | RoundingRef = field(
+    rounding_ref: RoundingRef | None = field(
         default=None,
         metadata={
             "name": "RoundingRef",
@@ -246,7 +246,7 @@ class PriceRuleStepResultStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rounding_step_ref: None | RoundingStepRef = field(
+    rounding_step_ref: RoundingStepRef | None = field(
         default=None,
         metadata={
             "name": "RoundingStepRef",
@@ -254,7 +254,7 @@ class PriceRuleStepResultStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    narrative: None | MultilingualString = field(
+    narrative: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Narrative",
@@ -262,13 +262,13 @@ class PriceRuleStepResultStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

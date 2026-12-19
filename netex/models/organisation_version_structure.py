@@ -34,7 +34,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Organisation_VersionStructure"
 
-    public_code: None | PrivateCodeStructure = field(
+    public_code: PrivateCodeStructure | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -42,7 +42,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -50,7 +50,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    company_number: None | str = field(
+    company_number: str | None = field(
         default=None,
         metadata={
             "name": "CompanyNumber",
@@ -58,7 +58,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vatnumber: None | str = field(
+    vatnumber: str | None = field(
         default=None,
         metadata={
             "name": "VATNumber",
@@ -66,7 +66,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    external_operator_ref: None | ExternalObjectRefStructure = field(
+    external_operator_ref: ExternalObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "ExternalOperatorRef",
@@ -74,7 +74,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -82,7 +82,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -90,7 +90,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    legal_name: None | MultilingualString = field(
+    legal_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "LegalName",
@@ -98,7 +98,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    trading_name: None | MultilingualString = field(
+    trading_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "TradingName",
@@ -106,7 +106,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    alternative_names: None | AlternativeNamesRelStructure = field(
+    alternative_names: AlternativeNamesRelStructure | None = field(
         default=None,
         metadata={
             "name": "alternativeNames",
@@ -114,7 +114,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -122,7 +122,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    remarks: None | MultilingualString = field(
+    remarks: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Remarks",
@@ -130,7 +130,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    locale: None | Locale = field(
+    locale: Locale | None = field(
         default=None,
         metadata={
             "name": "Locale",
@@ -138,7 +138,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    contact_details: None | ContactStructure = field(
+    contact_details: ContactStructure | None = field(
         default=None,
         metadata={
             "name": "ContactDetails",
@@ -146,7 +146,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_contact_details: None | ContactStructure = field(
+    private_contact_details: ContactStructure | None = field(
         default=None,
         metadata={
             "name": "PrivateContactDetails",
@@ -163,7 +163,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "tokens": True,
         },
     )
-    types_of_organisation: None | TypeOfOrganisationRefsRelStructure = field(
+    types_of_organisation: TypeOfOrganisationRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "typesOfOrganisation",
@@ -171,7 +171,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    status: None | bool = field(
+    status: bool | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -180,7 +180,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    validity_period: None | OrganisationVersionStructure.ValidityPeriod = (
+    validity_period: OrganisationVersionStructure.ValidityPeriod | None = (
         field(
             default=None,
             metadata={
@@ -190,14 +190,14 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             },
         )
     )
-    parts: None | OrganisationPartsRelStructure = field(
+    parts: OrganisationPartsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    own_responsibility_sets: None | ResponsibilitySetsRelStructure = field(
+    own_responsibility_sets: ResponsibilitySetsRelStructure | None = field(
         default=None,
         metadata={
             "name": "ownResponsibilitySets",
@@ -205,7 +205,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    delegated_responsibility_sets: None | ResponsibilitySetsRelStructure = (
+    delegated_responsibility_sets: ResponsibilitySetsRelStructure | None = (
         field(
             default=None,
             metadata={
@@ -215,7 +215,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             },
         )
     )
-    delegated_from: None | OrganisationRefsRelStructure = field(
+    delegated_from: OrganisationRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "delegatedFrom",
@@ -223,7 +223,7 @@ class OrganisationVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    related_organisations: None | RelatedOrganisationsRelStructure = field(
+    related_organisations: RelatedOrganisationsRelStructure | None = field(
         default=None,
         metadata={
             "name": "relatedOrganisations",

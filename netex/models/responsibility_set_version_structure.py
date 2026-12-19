@@ -17,7 +17,7 @@ class ResponsibilitySetVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "ResponsibilitySet_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -25,7 +25,7 @@ class ResponsibilitySetVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -33,7 +33,7 @@ class ResponsibilitySetVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    roles: None | ResponsibilityRoleAssignmentsRelStructure = field(
+    roles: ResponsibilityRoleAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -51,7 +51,7 @@ class OverrideDefinition:
             "type": "Attribute",
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -60,21 +60,21 @@ class OverrideDefinition:
             "max_length": 128,
         },
     )
-    min_occurs_override: None | int = field(
+    min_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MinOccursOverride",
             "type": "Attribute",
         },
     )
-    read_only: None | bool = field(
+    read_only: bool | None = field(
         default=None,
         metadata={
             "name": "ReadOnly",
             "type": "Attribute",
         },
     )
-    template_field_type: None | TypeCustomFieldOrGroupType = field(
+    template_field_type: TypeCustomFieldOrGroupType | None = field(
         default=None,
         metadata={
             "name": "TemplateFieldType",

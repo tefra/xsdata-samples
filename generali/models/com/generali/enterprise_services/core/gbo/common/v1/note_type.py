@@ -38,7 +38,7 @@ class NoteType(BaseSimpleComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         }
     )
-    last_modified_date_time: None | DateTimeType = field(
+    last_modified_date_time: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "LastModifiedDateTime",
@@ -46,7 +46,7 @@ class NoteType(BaseSimpleComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    agent_id: None | Idtype = field(
+    agent_id: Idtype | None = field(
         default=None,
         metadata={
             "name": "AgentID",

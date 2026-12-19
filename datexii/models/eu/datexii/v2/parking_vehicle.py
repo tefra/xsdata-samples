@@ -44,7 +44,7 @@ class ParkingVehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    parking_space_reference: None | str = field(
+    parking_space_reference: str | None = field(
         default=None,
         metadata={
             "name": "parkingSpaceReference",
@@ -76,7 +76,7 @@ class ParkingVehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    individual_charge: None | IndividualCharge = field(
+    individual_charge: IndividualCharge | None = field(
         default=None,
         metadata={
             "name": "individualCharge",
@@ -84,7 +84,7 @@ class ParkingVehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    parking_period: None | OverallPeriod = field(
+    parking_period: OverallPeriod | None = field(
         default=None,
         metadata={
             "name": "parkingPeriod",
@@ -92,7 +92,7 @@ class ParkingVehicle:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    parking_vehicle_extension: None | ExtensionType = field(
+    parking_vehicle_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "parkingVehicleExtension",

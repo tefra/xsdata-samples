@@ -33,7 +33,7 @@ class UniversalRecordHistorySearchRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    last_result: None | bool = field(
+    last_result: bool | None = field(
         default=None,
         metadata={
             "name": "LastResult",

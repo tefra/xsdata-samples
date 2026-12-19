@@ -18,14 +18,14 @@ class MctLookupReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    mct_search: None | MctSearch = field(
+    mct_search: MctSearch | None = field(
         default=None,
         metadata={
             "name": "MctSearch",
             "type": "Element",
         },
     )
-    mct_query: None | MctQuery = field(
+    mct_query: MctQuery | None = field(
         default=None,
         metadata={
             "name": "MctQuery",

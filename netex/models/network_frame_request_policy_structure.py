@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkFrameRequestPolicyStructure:
-    maximum_number_of_elements: None | int = field(
+    maximum_number_of_elements: int | None = field(
         default=None,
         metadata={
             "name": "MaximumNumberOfElements",
@@ -20,7 +20,7 @@ class NetworkFrameRequestPolicyStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    include_deleted: None | bool = field(
+    include_deleted: bool | None = field(
         default=None,
         metadata={
             "name": "IncludeDeleted",
@@ -29,7 +29,7 @@ class NetworkFrameRequestPolicyStructure:
             "empty_value": "false",
         },
     )
-    urgency: None | XmlDuration = field(
+    urgency: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "Urgency",
@@ -37,7 +37,7 @@ class NetworkFrameRequestPolicyStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    must_have_by: None | XmlDateTime = field(
+    must_have_by: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "MustHaveBy",
@@ -45,7 +45,7 @@ class NetworkFrameRequestPolicyStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    language: None | str = field(
+    language: str | None = field(
         default=None,
         metadata={
             "name": "Language",

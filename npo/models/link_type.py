@@ -12,21 +12,21 @@ class LinkType:
     class Meta:
         name = "linkType"
 
-    text: None | str = field(
+    text: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    page_ref: None | str = field(
+    page_ref: str | None = field(
         default=None,
         metadata={
             "name": "pageRef",
             "type": "Attribute",
         },
     )
-    type_value: None | LinkTypeEnum = field(
+    type_value: LinkTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",

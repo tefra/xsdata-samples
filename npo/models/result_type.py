@@ -12,33 +12,33 @@ class ResultType:
     class Meta:
         name = "resultType"
 
-    items: None | ResultType.Items = field(
+    items: ResultType.Items | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    total: None | int = field(
+    total: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    total_qualifier: None | TotalQualifier = field(
+    total_qualifier: TotalQualifier | None = field(
         default=None,
         metadata={
             "name": "totalQualifier",
             "type": "Attribute",
         },
     )
-    offset: None | int = field(
+    offset: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    max: None | int = field(
+    max: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

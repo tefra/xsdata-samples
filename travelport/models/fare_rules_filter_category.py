@@ -34,7 +34,7 @@ class FareRulesFilterCategory:
             "max_occurs": 35,
         },
     )
-    fare_info_ref: None | str = field(
+    fare_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "FareInfoRef",

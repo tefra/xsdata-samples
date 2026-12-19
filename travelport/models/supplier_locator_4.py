@@ -54,14 +54,14 @@ class SupplierLocator4:
             "type": "Attribute",
         }
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    create_date_time: None | XmlDateTime = field(
+    create_date_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "CreateDateTime",

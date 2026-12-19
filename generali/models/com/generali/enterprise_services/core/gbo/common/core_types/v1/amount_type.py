@@ -53,21 +53,21 @@ class AmountType:
     """
 
     value: Decimal = field()
-    currency_id: None | str = field(
+    currency_id: str | None = field(
         default=None,
         metadata={
             "name": "currencyID",
             "type": "Attribute",
         },
     )
-    currency_code_list_version_id: None | str = field(
+    currency_code_list_version_id: str | None = field(
         default=None,
         metadata={
             "name": "currencyCodeListVersionID",
             "type": "Attribute",
         },
     )
-    unit_code: None | str = field(
+    unit_code: str | None = field(
         default=None,
         metadata={
             "name": "unitCode",

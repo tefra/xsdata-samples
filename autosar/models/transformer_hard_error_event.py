@@ -122,7 +122,7 @@ class TransformerHardErrorEvent:
         }
     )
     short_name_fragments: (
-        None | TransformerHardErrorEvent.ShortNameFragments
+        TransformerHardErrorEvent.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -131,7 +131,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -139,7 +139,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -147,7 +147,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -155,7 +155,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -163,7 +163,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -171,7 +171,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TransformerHardErrorEvent.Annotations = field(
+    annotations: TransformerHardErrorEvent.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -180,7 +180,7 @@ class TransformerHardErrorEvent:
         },
     )
     activation_reason_representation_ref: (
-        None | TransformerHardErrorEvent.ActivationReasonRepresentationRef
+        TransformerHardErrorEvent.ActivationReasonRepresentationRef | None
     ) = field(
         default=None,
         metadata={
@@ -189,7 +189,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    disabled_mode_irefs: None | TransformerHardErrorEvent.DisabledModeIrefs = (
+    disabled_mode_irefs: TransformerHardErrorEvent.DisabledModeIrefs | None = (
         field(
             default=None,
             metadata={
@@ -199,7 +199,7 @@ class TransformerHardErrorEvent:
             },
         )
     )
-    start_on_event_ref: None | TransformerHardErrorEvent.StartOnEventRef = (
+    start_on_event_ref: TransformerHardErrorEvent.StartOnEventRef | None = (
         field(
             default=None,
             metadata={
@@ -209,7 +209,7 @@ class TransformerHardErrorEvent:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -217,7 +217,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    operation_iref: None | POperationInAtomicSwcInstanceRef = field(
+    operation_iref: POperationInAtomicSwcInstanceRef | None = field(
         default=None,
         metadata={
             "name": "OPERATION-IREF",
@@ -225,7 +225,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    required_trigger_iref: None | RTriggerInAtomicSwcInstanceRef = field(
+    required_trigger_iref: RTriggerInAtomicSwcInstanceRef | None = field(
         default=None,
         metadata={
             "name": "REQUIRED-TRIGGER-IREF",
@@ -233,7 +233,7 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trigger_iref: None | PTriggerInAtomicSwcTypeInstanceRef = field(
+    trigger_iref: PTriggerInAtomicSwcTypeInstanceRef | None = field(
         default=None,
         metadata={
             "name": "TRIGGER-IREF",
@@ -241,14 +241,14 @@ class TransformerHardErrorEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -256,7 +256,7 @@ class TransformerHardErrorEvent:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -15,7 +15,7 @@ class SaleDiscountRightVersionStructure(FareProductVersionStructure):
     class Meta:
         name = "SaleDiscountRight_VersionStructure"
 
-    product_type: None | SaleDiscountRightEnumeration = field(
+    product_type: SaleDiscountRightEnumeration | None = field(
         default=None,
         metadata={
             "name": "ProductType",
@@ -24,7 +24,7 @@ class SaleDiscountRightVersionStructure(FareProductVersionStructure):
         },
     )
     general_group_of_entities_ref_or_general_group_of_entities: (
-        None | GeneralGroupOfEntitiesRef | GeneralGroupOfEntities
+        GeneralGroupOfEntitiesRef | GeneralGroupOfEntities | None
     ) = field(
         default=None,
         metadata={

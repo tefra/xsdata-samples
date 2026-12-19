@@ -28,14 +28,14 @@ class VehicleRateInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    tour_code: None | str = field(
+    tour_code: str | None = field(
         default=None,
         metadata={
             "name": "TourCode",
             "type": "Attribute",
         },
     )
-    discount_number: None | str = field(
+    discount_number: str | None = field(
         default=None,
         metadata={
             "name": "DiscountNumber",
@@ -43,7 +43,7 @@ class VehicleRateInfo:
             "max_length": 25,
         },
     )
-    promotional_code: None | str = field(
+    promotional_code: str | None = field(
         default=None,
         metadata={
             "name": "PromotionalCode",

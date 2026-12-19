@@ -37,8 +37,7 @@ class JourneyLayoverStructure(JourneyTimingVersionedChildStructure):
         }
     )
     choice: (
-        None
-        | VehicleMeetingPointRef
+        VehicleMeetingPointRef
         | WirePointRef
         | RoadPointRef
         | RailwayPointRef
@@ -54,6 +53,7 @@ class JourneyLayoverStructure(JourneyTimingVersionedChildStructure):
         | TimingPointRef
         | RoutePointRef
         | PointRef
+        | None
     ) = field(
         default=None,
         metadata={

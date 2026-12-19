@@ -51,7 +51,7 @@ class SubPortType:
             "pattern": r"\i[\p{L}\p{N}\.\-:_]*",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
@@ -59,7 +59,7 @@ class SubPortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
@@ -67,42 +67,42 @@ class SubPortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    wire: None | PortWireType = field(
+    wire: PortWireType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    structured: None | PortStructuredType = field(
+    structured: PortStructuredType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    arrays: None | Arrays = field(
+    arrays: Arrays | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    access: None | PortAccessType1 = field(
+    access: PortAccessType1 | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
@@ -110,14 +110,14 @@ class SubPortType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    is_io: None | bool = field(
+    is_io: bool | None = field(
         default=None,
         metadata={
             "name": "isIO",
@@ -143,35 +143,35 @@ class PortStructuredType:
     class Meta:
         name = "portStructuredType"
 
-    struct: None | PortStructuredType.Struct = field(
+    struct: PortStructuredType.Struct | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    union: None | PortStructuredType.UnionType = field(
+    union: PortStructuredType.UnionType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    interface: None | PortStructuredType.Interface = field(
+    interface: PortStructuredType.Interface | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    vectors: None | ExtendedVectorsType = field(
+    vectors: ExtendedVectorsType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    sub_ports: None | PortStructuredType.SubPorts = field(
+    sub_ports: PortStructuredType.SubPorts | None = field(
         default=None,
         metadata={
             "name": "subPorts",
@@ -216,7 +216,7 @@ class PortStructuredType:
             model.
         """
 
-        direction: None | ComponentPortDirectionType = field(
+        direction: ComponentPortDirectionType | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -234,7 +234,7 @@ class PortStructuredType:
             model.
         """
 
-        direction: None | ComponentPortDirectionType = field(
+        direction: ComponentPortDirectionType | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -243,7 +243,7 @@ class PortStructuredType:
 
     @dataclass(kw_only=True)
     class Interface:
-        phantom: None | bool = field(
+        phantom: bool | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

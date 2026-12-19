@@ -13,7 +13,7 @@ class GroupType(BaseMediaType):
     class Meta:
         name = "groupType"
 
-    po_series_id: None | str = field(
+    po_series_id: str | None = field(
         default=None,
         metadata={
             "name": "poSeriesID",
@@ -33,7 +33,7 @@ class GroupType(BaseMediaType):
             "type": "Attribute",
         }
     )
-    default_element: None | int = field(
+    default_element: int | None = field(
         default=None,
         metadata={
             "name": "defaultElement",

@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class VesselInterestType:
-    template_name: None | str = field(
+    template_name: str | None = field(
         default=None,
         metadata={
             "name": "TemplateName",
@@ -24,7 +24,7 @@ class VesselInterestType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -32,7 +32,7 @@ class VesselInterestType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    value: None | AmountType = field(
+    value: AmountType | None = field(
         default=None,
         metadata={
             "name": "Value",
@@ -40,7 +40,7 @@ class VesselInterestType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    rate: None | NumericType = field(
+    rate: NumericType | None = field(
         default=None,
         metadata={
             "name": "Rate",
@@ -48,7 +48,7 @@ class VesselInterestType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    deductible: None | AmountType = field(
+    deductible: AmountType | None = field(
         default=None,
         metadata={
             "name": "Deductible",

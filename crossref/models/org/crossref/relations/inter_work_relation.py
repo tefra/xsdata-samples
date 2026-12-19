@@ -40,7 +40,7 @@ class InterWorkRelation:
             "type": "Attribute",
         }
     )
-    namespace: None | str = field(
+    namespace: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

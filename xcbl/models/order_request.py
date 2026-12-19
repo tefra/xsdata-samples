@@ -110,14 +110,14 @@ class OrderRequestNumber:
             "type": "Element",
         }
     )
-    seller_order_request_number: None | SellerOrderRequestNumber = field(
+    seller_order_request_number: SellerOrderRequestNumber | None = field(
         default=None,
         metadata={
             "name": "SellerOrderRequestNumber",
             "type": "Element",
         },
     )
-    list_of_message_id: None | ListOfMessageId = field(
+    list_of_message_id: ListOfMessageId | None = field(
         default=None,
         metadata={
             "name": "ListOfMessageID",
@@ -128,14 +128,14 @@ class OrderRequestNumber:
 
 @dataclass(kw_only=True)
 class OrderRequestParty:
-    buyer_party: None | BuyerParty = field(
+    buyer_party: BuyerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerParty",
             "type": "Element",
         },
     )
-    buyer_tax_information: None | BuyerTaxInformation = field(
+    buyer_tax_information: BuyerTaxInformation | None = field(
         default=None,
         metadata={
             "name": "BuyerTaxInformation",
@@ -148,42 +148,42 @@ class OrderRequestParty:
             "type": "Element",
         }
     )
-    seller_tax_information: None | SellerTaxInformation = field(
+    seller_tax_information: SellerTaxInformation | None = field(
         default=None,
         metadata={
             "name": "SellerTaxInformation",
             "type": "Element",
         },
     )
-    ship_to_party: None | ShipToParty = field(
+    ship_to_party: ShipToParty | None = field(
         default=None,
         metadata={
             "name": "ShipToParty",
             "type": "Element",
         },
     )
-    bill_to_party: None | BillToParty = field(
+    bill_to_party: BillToParty | None = field(
         default=None,
         metadata={
             "name": "BillToParty",
             "type": "Element",
         },
     )
-    remit_to_party: None | RemitToParty = field(
+    remit_to_party: RemitToParty | None = field(
         default=None,
         metadata={
             "name": "RemitToParty",
             "type": "Element",
         },
     )
-    ship_from_party: None | ShipFromParty = field(
+    ship_from_party: ShipFromParty | None = field(
         default=None,
         metadata={
             "name": "ShipFromParty",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
@@ -230,7 +230,7 @@ class OrderDetail:
             "type": "Element",
         }
     )
-    list_of_package_detail: None | ListOfPackageDetail = field(
+    list_of_package_detail: ListOfPackageDetail | None = field(
         default=None,
         metadata={
             "name": "ListOfPackageDetail",
@@ -241,7 +241,7 @@ class OrderDetail:
 
 @dataclass(kw_only=True)
 class OrderRequestHeader:
-    order_request_number: None | OrderRequestNumber = field(
+    order_request_number: OrderRequestNumber | None = field(
         default=None,
         metadata={
             "name": "OrderRequestNumber",
@@ -254,21 +254,21 @@ class OrderRequestHeader:
             "type": "Element",
         }
     )
-    order_request_references: None | OrderRequestReferences = field(
+    order_request_references: OrderRequestReferences | None = field(
         default=None,
         metadata={
             "name": "OrderRequestReferences",
             "type": "Element",
         },
     )
-    purpose: None | Purpose = field(
+    purpose: Purpose | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Element",
         },
     )
-    requested_response: None | RequestedResponse = field(
+    requested_response: RequestedResponse | None = field(
         default=None,
         metadata={
             "name": "RequestedResponse",
@@ -281,7 +281,7 @@ class OrderRequestHeader:
             "type": "Element",
         }
     )
-    tax_accounting_currency: None | TaxAccountingCurrency = field(
+    tax_accounting_currency: TaxAccountingCurrency | None = field(
         default=None,
         metadata={
             "name": "TaxAccountingCurrency",
@@ -294,14 +294,14 @@ class OrderRequestHeader:
             "type": "Element",
         }
     )
-    order_request_tax_reference: None | OrderRequestTaxReference = field(
+    order_request_tax_reference: OrderRequestTaxReference | None = field(
         default=None,
         metadata={
             "name": "OrderRequestTaxReference",
             "type": "Element",
         },
     )
-    order_invoice_medium_type_coded: None | OrderInvoiceMediumTypeCoded = (
+    order_invoice_medium_type_coded: OrderInvoiceMediumTypeCoded | None = (
         field(
             default=None,
             metadata={
@@ -311,7 +311,7 @@ class OrderRequestHeader:
         )
     )
     order_invoice_medium_type_coded_other: (
-        None | OrderInvoiceMediumTypeCodedOther
+        OrderInvoiceMediumTypeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -319,14 +319,14 @@ class OrderRequestHeader:
             "type": "Element",
         },
     )
-    order_request_dates: None | OrderRequestDates = field(
+    order_request_dates: OrderRequestDates | None = field(
         default=None,
         metadata={
             "name": "OrderRequestDates",
             "type": "Element",
         },
     )
-    partial_shipment_allowed: None | PartialShipmentAllowed = field(
+    partial_shipment_allowed: PartialShipmentAllowed | None = field(
         default=None,
         metadata={
             "name": "PartialShipmentAllowed",
@@ -339,7 +339,7 @@ class OrderRequestHeader:
             "type": "Element",
         }
     )
-    list_of_transport: None | ListOfTransport = field(
+    list_of_transport: ListOfTransport | None = field(
         default=None,
         metadata={
             "name": "ListOfTransport",
@@ -353,49 +353,49 @@ class OrderRequestHeader:
             "type": "Element",
         },
     )
-    order_header_price: None | OrderHeaderPrice = field(
+    order_header_price: OrderHeaderPrice | None = field(
         default=None,
         metadata={
             "name": "OrderHeaderPrice",
             "type": "Element",
         },
     )
-    order_payment_instructions: None | OrderPaymentInstructions = field(
+    order_payment_instructions: OrderPaymentInstructions | None = field(
         default=None,
         metadata={
             "name": "OrderPaymentInstructions",
             "type": "Element",
         },
     )
-    order_allowances_or_charges: None | OrderAllowancesOrCharges = field(
+    order_allowances_or_charges: OrderAllowancesOrCharges | None = field(
         default=None,
         metadata={
             "name": "OrderAllowancesOrCharges",
             "type": "Element",
         },
     )
-    round_trip_information: None | RoundTripInformation = field(
+    round_trip_information: RoundTripInformation | None = field(
         default=None,
         metadata={
             "name": "RoundTripInformation",
             "type": "Element",
         },
     )
-    order_header_note: None | OrderHeaderNote = field(
+    order_header_note: OrderHeaderNote | None = field(
         default=None,
         metadata={
             "name": "OrderHeaderNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    order_header_attachments: None | OrderHeaderAttachments = field(
+    order_header_attachments: OrderHeaderAttachments | None = field(
         default=None,
         metadata={
             "name": "OrderHeaderAttachments",
@@ -422,14 +422,14 @@ class OrderRequest:
             "type": "Element",
         }
     )
-    order_request_detail: None | OrderRequestDetail = field(
+    order_request_detail: OrderRequestDetail | None = field(
         default=None,
         metadata={
             "name": "OrderRequestDetail",
             "type": "Element",
         },
     )
-    order_request_summary: None | OrderRequestSummary = field(
+    order_request_summary: OrderRequestSummary | None = field(
         default=None,
         metadata={
             "name": "OrderRequestSummary",

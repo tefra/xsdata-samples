@@ -117,98 +117,98 @@ class RailPricingInfo:
             "type": "Attribute",
         }
     )
-    exchange_amount: None | str = field(
+    exchange_amount: str | None = field(
         default=None,
         metadata={
             "name": "ExchangeAmount",
             "type": "Attribute",
         },
     )
-    approximate_exchange_amount: None | str = field(
+    approximate_exchange_amount: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateExchangeAmount",
             "type": "Attribute",
         },
     )
-    total_price: None | str = field(
+    total_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalPrice",
             "type": "Attribute",
         },
     )
-    base_price: None | str = field(
+    base_price: str | None = field(
         default=None,
         metadata={
             "name": "BasePrice",
             "type": "Attribute",
         },
     )
-    approximate_total_price: None | str = field(
+    approximate_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotalPrice",
             "type": "Attribute",
         },
     )
-    approximate_base_price: None | str = field(
+    approximate_base_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBasePrice",
             "type": "Attribute",
         },
     )
-    equivalent_base_price: None | str = field(
+    equivalent_base_price: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentBasePrice",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    fees: None | str = field(
+    fees: str | None = field(
         default=None,
         metadata={
             "name": "Fees",
             "type": "Attribute",
         },
     )
-    services: None | str = field(
+    services: str | None = field(
         default=None,
         metadata={
             "name": "Services",
             "type": "Attribute",
         },
     )
-    approximate_taxes: None | str = field(
+    approximate_taxes: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTaxes",
             "type": "Attribute",
         },
     )
-    approximate_fees: None | str = field(
+    approximate_fees: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateFees",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

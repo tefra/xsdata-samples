@@ -41,7 +41,7 @@ class StaticPart:
     class Meta:
         name = "STATIC-PART"
 
-    segment_positions: None | StaticPart.SegmentPositions = field(
+    segment_positions: StaticPart.SegmentPositions | None = field(
         default=None,
         metadata={
             "name": "SEGMENT-POSITIONS",
@@ -49,7 +49,7 @@ class StaticPart:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    i_pdu_ref: None | StaticPart.IPduRef = field(
+    i_pdu_ref: StaticPart.IPduRef | None = field(
         default=None,
         metadata={
             "name": "I-PDU-REF",
@@ -57,7 +57,7 @@ class StaticPart:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -65,14 +65,14 @@ class StaticPart:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

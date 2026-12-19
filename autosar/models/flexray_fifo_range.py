@@ -29,7 +29,7 @@ class FlexrayFifoRange:
     class Meta:
         name = "FLEXRAY-FIFO-RANGE"
 
-    range_max: None | Integer = field(
+    range_max: Integer | None = field(
         default=None,
         metadata={
             "name": "RANGE-MAX",
@@ -37,7 +37,7 @@ class FlexrayFifoRange:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    range_min: None | Integer = field(
+    range_min: Integer | None = field(
         default=None,
         metadata={
             "name": "RANGE-MIN",
@@ -45,14 +45,14 @@ class FlexrayFifoRange:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

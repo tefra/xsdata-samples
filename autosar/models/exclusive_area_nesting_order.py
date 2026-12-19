@@ -52,7 +52,7 @@ class ExclusiveAreaNestingOrder:
         }
     )
     short_name_fragments: (
-        None | ExclusiveAreaNestingOrder.ShortNameFragments
+        ExclusiveAreaNestingOrder.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -61,7 +61,7 @@ class ExclusiveAreaNestingOrder:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    exclusive_area_refs: None | ExclusiveAreaNestingOrder.ExclusiveAreaRefs = (
+    exclusive_area_refs: ExclusiveAreaNestingOrder.ExclusiveAreaRefs | None = (
         field(
             default=None,
             metadata={
@@ -71,7 +71,7 @@ class ExclusiveAreaNestingOrder:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -79,14 +79,14 @@ class ExclusiveAreaNestingOrder:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

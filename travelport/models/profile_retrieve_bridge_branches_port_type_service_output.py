@@ -26,7 +26,7 @@ class ProfileRetrieveBridgeBranchesPortTypeServiceOutput:
     @dataclass(kw_only=True)
     class Body:
         profile_retrieve_bridge_branches_rsp: (
-            None | ProfileRetrieveBridgeBranchesRsp
+            ProfileRetrieveBridgeBranchesRsp | None
         ) = field(
             default=None,
             metadata={
@@ -36,8 +36,8 @@ class ProfileRetrieveBridgeBranchesPortTypeServiceOutput:
             },
         )
         fault: (
-            None
-            | ProfileRetrieveBridgeBranchesPortTypeServiceOutput.Body.Fault
+            ProfileRetrieveBridgeBranchesPortTypeServiceOutput.Body.Fault
+            | None
         ) = field(
             default=None,
             metadata={
@@ -60,7 +60,7 @@ class ProfileRetrieveBridgeBranchesPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -68,8 +68,8 @@ class ProfileRetrieveBridgeBranchesPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileRetrieveBridgeBranchesPortTypeServiceOutput.Body.Fault.Detail
+                ProfileRetrieveBridgeBranchesPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -80,7 +80,7 @@ class ProfileRetrieveBridgeBranchesPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

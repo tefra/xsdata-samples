@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoadNumberRangeStructure:
-    from_number: None | int = field(
+    from_number: int | None = field(
         default=None,
         metadata={
             "name": "FromNumber",
@@ -15,7 +15,7 @@ class RoadNumberRangeStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    to_number: None | int = field(
+    to_number: int | None = field(
         default=None,
         metadata={
             "name": "ToNumber",

@@ -568,7 +568,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through Bravo'
                                                     ),
-                                                    distance_from_start=Decimal('300'),
+                                                    distance_from_start=Decimal(300),
                                                     choice=ScheduledStopPointRef(
                                                         value='',
                                                         version='any',
@@ -1224,7 +1224,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('0'),
+                                                    distance_from_start=Decimal(0),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1238,7 +1238,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('200'),
+                                                    distance_from_start=Decimal(200),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1252,7 +1252,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through timing poit SSP_001_t1   '
                                                     ),
-                                                    distance_from_start=Decimal('300'),
+                                                    distance_from_start=Decimal(300),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1266,7 +1266,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 2 '
                                                     ),
-                                                    distance_from_start=Decimal('400'),
+                                                    distance_from_start=Decimal(400),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1280,7 +1280,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through timing point SSP_001_t2   '
                                                     ),
-                                                    distance_from_start=Decimal('500'),
+                                                    distance_from_start=Decimal(500),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1294,7 +1294,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through ap1 '
                                                     ),
-                                                    distance_from_start=Decimal('550'),
+                                                    distance_from_start=Decimal(550),
                                                     choice=ActivationPointRef(
                                                         value='',
                                                         version='any',
@@ -1308,7 +1308,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt  '
                                                     ),
-                                                    distance_from_start=Decimal('600'),
+                                                    distance_from_start=Decimal(600),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1322,7 +1322,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through ap2 '
                                                     ),
-                                                    distance_from_start=Decimal('1300'),
+                                                    distance_from_start=Decimal(1300),
                                                     choice=ActivationPointRef(
                                                         value='',
                                                         version='any',
@@ -1336,7 +1336,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('1500'),
+                                                    distance_from_start=Decimal(1500),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1378,7 +1378,7 @@ obj = PublicationDelivery(
                                                         ref='mybus:RL_24o_RT_24_4_to_RT_24_5'
                                                     ),
                                                     start_point_on_link_ref_or_start_point_on_link_by_value=PointOnLinkByValueStructure(
-                                                        distance_from_start=Decimal('50')
+                                                        distance_from_start=Decimal(50)
                                                     )
                                                 ),
                                                 LinkProjection(
@@ -1421,7 +1421,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('0'),
+                                                    distance_from_start=Decimal(0),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1435,7 +1435,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('800'),
+                                                    distance_from_start=Decimal(800),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1449,7 +1449,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through timing poit SSP_001_t1   '
                                                     ),
-                                                    distance_from_start=Decimal('900'),
+                                                    distance_from_start=Decimal(900),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1463,7 +1463,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('800'),
+                                                    distance_from_start=Decimal(800),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1477,7 +1477,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Activation Point 3'
                                                     ),
-                                                    distance_from_start=Decimal('900'),
+                                                    distance_from_start=Decimal(900),
                                                     choice=ActivationPointRef(
                                                         value='',
                                                         version='any',
@@ -1491,7 +1491,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('2000'),
+                                                    distance_from_start=Decimal(2000),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1833,7 +1833,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('0'),
+                                                    distance_from_start=Decimal(0),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1847,7 +1847,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('200'),
+                                                    distance_from_start=Decimal(200),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1882,7 +1882,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 2 '
                                                     ),
-                                                    distance_from_start=Decimal('400'),
+                                                    distance_from_start=Decimal(400),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1917,7 +1917,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through ap1 '
                                                     ),
-                                                    distance_from_start=Decimal('550'),
+                                                    distance_from_start=Decimal(550),
                                                     choice=ActivationPointRef(
                                                         value='',
                                                         version='any',
@@ -1931,7 +1931,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt  '
                                                     ),
-                                                    distance_from_start=Decimal('600'),
+                                                    distance_from_start=Decimal(600),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1945,7 +1945,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through ap2 '
                                                     ),
-                                                    distance_from_start=Decimal('1300'),
+                                                    distance_from_start=Decimal(1300),
                                                     choice=ActivationPointRef(
                                                         value='',
                                                         version='any',
@@ -1959,7 +1959,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('1500'),
+                                                    distance_from_start=Decimal(1500),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -1994,7 +1994,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('0'),
+                                                    distance_from_start=Decimal(0),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -2008,7 +2008,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('800'),
+                                                    distance_from_start=Decimal(800),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -2043,7 +2043,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('800'),
+                                                    distance_from_start=Decimal(800),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -2057,7 +2057,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Activation Point 3'
                                                     ),
-                                                    distance_from_start=Decimal('900'),
+                                                    distance_from_start=Decimal(900),
                                                     choice=ActivationPointRef(
                                                         value='',
                                                         version='any',
@@ -2071,7 +2071,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('2000'),
+                                                    distance_from_start=Decimal(2000),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -2830,7 +2830,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='mybus:SSP_001_to_SSP_002'
                                                     ),
-                                                    distance=Decimal('900')
+                                                    distance=Decimal(900)
                                                 ),
                                                 PointProjection(
                                                     id='hde:ppj_tcp_01_pj02',
@@ -2870,7 +2870,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='mybus:SSP_002_to_SSP_077'
                                                     ),
-                                                    distance=Decimal('400')
+                                                    distance=Decimal(400)
                                                 ),
                                             ]
                                         )
@@ -2910,7 +2910,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='mybus:SSP_001_to_SSP_002'
                                                     ),
-                                                    distance=Decimal('10050')
+                                                    distance=Decimal(10050)
                                                 ),
                                                 PointProjection(
                                                     id='hde:ppj_01_pj02',
@@ -2923,7 +2923,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='mybus:SSP_001_t2_to_SSP_002'
                                                     ),
-                                                    distance=Decimal('50')
+                                                    distance=Decimal(50)
                                                 ),
                                                 PointProjection(
                                                     id='hde:ppj_01_pj03',
@@ -2941,7 +2941,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='mybus:RL_24o_RT_24_3_to_RT_24_4'
                                                     ),
-                                                    distance=Decimal('80')
+                                                    distance=Decimal(80)
                                                 ),
                                             ]
                                         ),
@@ -2980,7 +2980,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='mybus:SSP_002'
                                                     ),
-                                                    distance=Decimal('2000')
+                                                    distance=Decimal(2000)
                                                 ),
                                                 PointProjection(
                                                     id='hde:ppj_02_pj03',
@@ -3031,7 +3031,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='mybus:SSP_002_to_SSP_077'
                                                     ),
-                                                    distance=Decimal('2000')
+                                                    distance=Decimal(2000)
                                                 ),
                                                 PointProjection(
                                                     id='hde:ppj_ap03_pj02',
@@ -3086,7 +3086,7 @@ obj = PublicationDelivery(
                                                         version='any',
                                                         ref='mybus:SSP_001_to_SSP_002'
                                                     ),
-                                                    distance=Decimal('900')
+                                                    distance=Decimal(900)
                                                 ),
                                                 PointProjection(
                                                     id='hde:ppj_bp_01_pj02',
@@ -3162,7 +3162,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through timing poit SSP_001_t2   '
                                                     ),
-                                                    distance_from_start=Decimal('500'),
+                                                    distance_from_start=Decimal(500),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -3176,7 +3176,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt  '
                                                     ),
-                                                    distance_from_start=Decimal('600'),
+                                                    distance_from_start=Decimal(600),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',
@@ -3190,7 +3190,7 @@ obj = PublicationDelivery(
                                                     name=MultilingualString(
                                                         value='Goes through rtpt 11 '
                                                     ),
-                                                    distance_from_start=Decimal('1500'),
+                                                    distance_from_start=Decimal(1500),
                                                     choice=RoutePointRef(
                                                         value='',
                                                         version='any',

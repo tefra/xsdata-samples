@@ -42,7 +42,7 @@ class ProfileRetrieveHistoryReq2(BaseReq5):
         }
     )
     profile_history_retrieve_criteria: (
-        None | ProfileHistoryRetrieveCriteria2
+        ProfileHistoryRetrieveCriteria2 | None
     ) = field(
         default=None,
         metadata={
@@ -50,7 +50,7 @@ class ProfileRetrieveHistoryReq2(BaseReq5):
             "type": "Element",
         },
     )
-    profile_search_modifiers: None | ProfileSearchModifiers2 = field(
+    profile_search_modifiers: ProfileSearchModifiers2 | None = field(
         default=None,
         metadata={
             "name": "ProfileSearchModifiers",

@@ -59,7 +59,7 @@ class SocketConnectionIpduIdentifier:
     class Meta:
         name = "SOCKET-CONNECTION-IPDU-IDENTIFIER"
 
-    header_id: None | PositiveInteger = field(
+    header_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "HEADER-ID",
@@ -67,7 +67,7 @@ class SocketConnectionIpduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_pdu_timeout: None | TimeValue = field(
+    pdu_collection_pdu_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-PDU-TIMEOUT",
@@ -75,7 +75,7 @@ class SocketConnectionIpduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_semantics: None | PduCollectionSemanticsEnum = field(
+    pdu_collection_semantics: PduCollectionSemanticsEnum | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-SEMANTICS",
@@ -83,7 +83,7 @@ class SocketConnectionIpduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_collection_trigger: None | PduCollectionTriggerEnum = field(
+    pdu_collection_trigger: PduCollectionTriggerEnum | None = field(
         default=None,
         metadata={
             "name": "PDU-COLLECTION-TRIGGER",
@@ -91,7 +91,7 @@ class SocketConnectionIpduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pdu_ref: None | SocketConnectionIpduIdentifier.PduRef = field(
+    pdu_ref: SocketConnectionIpduIdentifier.PduRef | None = field(
         default=None,
         metadata={
             "name": "PDU-REF",
@@ -100,7 +100,7 @@ class SocketConnectionIpduIdentifier:
         },
     )
     pdu_triggering_ref: (
-        None | SocketConnectionIpduIdentifier.PduTriggeringRef
+        SocketConnectionIpduIdentifier.PduTriggeringRef | None
     ) = field(
         default=None,
         metadata={
@@ -110,7 +110,7 @@ class SocketConnectionIpduIdentifier:
         },
     )
     routing_group_refs: (
-        None | SocketConnectionIpduIdentifier.RoutingGroupRefs
+        SocketConnectionIpduIdentifier.RoutingGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -119,14 +119,14 @@ class SocketConnectionIpduIdentifier:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

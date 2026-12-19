@@ -84,7 +84,7 @@ class J1939TpConnection:
     class Meta:
         name = "J-1939-TP-CONNECTION"
 
-    ident: None | TpConnectionIdent = field(
+    ident: TpConnectionIdent | None = field(
         default=None,
         metadata={
             "name": "IDENT",
@@ -92,7 +92,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    broadcast: None | Boolean = field(
+    broadcast: Boolean | None = field(
         default=None,
         metadata={
             "name": "BROADCAST",
@@ -100,7 +100,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    buffer_ratio: None | PositiveInteger = field(
+    buffer_ratio: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "BUFFER-RATIO",
@@ -108,7 +108,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cancellation: None | Boolean = field(
+    cancellation: Boolean | None = field(
         default=None,
         metadata={
             "name": "CANCELLATION",
@@ -116,7 +116,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_pdu_ref: None | J1939TpConnection.DataPduRef = field(
+    data_pdu_ref: J1939TpConnection.DataPduRef | None = field(
         default=None,
         metadata={
             "name": "DATA-PDU-REF",
@@ -124,7 +124,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    direct_pdu_ref: None | J1939TpConnection.DirectPduRef = field(
+    direct_pdu_ref: J1939TpConnection.DirectPduRef | None = field(
         default=None,
         metadata={
             "name": "DIRECT-PDU-REF",
@@ -132,7 +132,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dynamic_bs: None | Boolean = field(
+    dynamic_bs: Boolean | None = field(
         default=None,
         metadata={
             "name": "DYNAMIC-BS",
@@ -140,7 +140,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    flow_control_pdu_refs: None | J1939TpConnection.FlowControlPduRefs = field(
+    flow_control_pdu_refs: J1939TpConnection.FlowControlPduRefs | None = field(
         default=None,
         metadata={
             "name": "FLOW-CONTROL-PDU-REFS",
@@ -148,7 +148,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_bs: None | PositiveInteger = field(
+    max_bs: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-BS",
@@ -156,7 +156,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_exp_bs: None | PositiveInteger = field(
+    max_exp_bs: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-EXP-BS",
@@ -164,7 +164,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    receiver_refs: None | J1939TpConnection.ReceiverRefs = field(
+    receiver_refs: J1939TpConnection.ReceiverRefs | None = field(
         default=None,
         metadata={
             "name": "RECEIVER-REFS",
@@ -172,7 +172,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    retry: None | Boolean = field(
+    retry: Boolean | None = field(
         default=None,
         metadata={
             "name": "RETRY",
@@ -180,7 +180,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_pgs: None | J1939TpConnection.TpPgs = field(
+    tp_pgs: J1939TpConnection.TpPgs | None = field(
         default=None,
         metadata={
             "name": "TP-PGS",
@@ -188,7 +188,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_sdu_refs: None | J1939TpConnection.TpSduRefs = field(
+    tp_sdu_refs: J1939TpConnection.TpSduRefs | None = field(
         default=None,
         metadata={
             "name": "TP-SDU-REFS",
@@ -196,7 +196,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transmitter_ref: None | J1939TpConnection.TransmitterRef = field(
+    transmitter_ref: J1939TpConnection.TransmitterRef | None = field(
         default=None,
         metadata={
             "name": "TRANSMITTER-REF",
@@ -204,7 +204,7 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -212,14 +212,14 @@ class J1939TpConnection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

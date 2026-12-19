@@ -45,7 +45,7 @@ class SomeipServiceDiscovery:
         name = "SOMEIP-SERVICE-DISCOVERY"
 
     multicast_sd_ip_address_ref: (
-        None | SomeipServiceDiscovery.MulticastSdIpAddressRef
+        SomeipServiceDiscovery.MulticastSdIpAddressRef | None
     ) = field(
         default=None,
         metadata={
@@ -55,7 +55,7 @@ class SomeipServiceDiscovery:
         },
     )
     multicast_secure_com_props_ref: (
-        None | SomeipServiceDiscovery.MulticastSecureComPropsRef
+        SomeipServiceDiscovery.MulticastSecureComPropsRef | None
     ) = field(
         default=None,
         metadata={
@@ -64,7 +64,7 @@ class SomeipServiceDiscovery:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    someip_service_discovery_port: None | PositiveInteger = field(
+    someip_service_discovery_port: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SOMEIP-SERVICE-DISCOVERY-PORT",
@@ -73,7 +73,7 @@ class SomeipServiceDiscovery:
         },
     )
     unicast_secure_com_props_refs: (
-        None | SomeipServiceDiscovery.UnicastSecureComPropsRefs
+        SomeipServiceDiscovery.UnicastSecureComPropsRefs | None
     ) = field(
         default=None,
         metadata={
@@ -82,14 +82,14 @@ class SomeipServiceDiscovery:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

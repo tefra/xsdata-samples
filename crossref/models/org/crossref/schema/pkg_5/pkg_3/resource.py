@@ -29,13 +29,13 @@ class Resource:
             "pattern": r"([hH][tT][tT][pP]|[hH][tT][tT][pP][sS]|[fF][tT][pP])://.*",
         }
     )
-    mime_type: None | ResourceMimeType = field(
+    mime_type: ResourceMimeType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    content_version: None | ResourceContentVersion = field(
+    content_version: ResourceContentVersion | None = field(
         default=None,
         metadata={
             "type": "Attribute",

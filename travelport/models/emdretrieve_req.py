@@ -29,14 +29,14 @@ class EmdretrieveReq(BaseReq1):
         name = "EMDRetrieveReq"
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    list_retrieve: None | EmdretrieveReq.ListRetrieve = field(
+    list_retrieve: EmdretrieveReq.ListRetrieve | None = field(
         default=None,
         metadata={
             "name": "ListRetrieve",
             "type": "Element",
         },
     )
-    detail_retrieve: None | EmdretrieveReq.DetailRetrieve = field(
+    detail_retrieve: EmdretrieveReq.DetailRetrieve | None = field(
         default=None,
         metadata={
             "name": "DetailRetrieve",
@@ -79,7 +79,7 @@ class EmdretrieveReq(BaseReq1):
             the mentioned PNR.
         """
 
-        provider_reservation_detail: None | ProviderReservationDetail1 = field(
+        provider_reservation_detail: ProviderReservationDetail1 | None = field(
             default=None,
             metadata={
                 "name": "ProviderReservationDetail",

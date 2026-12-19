@@ -17,7 +17,7 @@ class TransferVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "Transfer_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -25,7 +25,7 @@ class TransferVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_transfer_ref: None | TypeOfTransferRef = field(
+    type_of_transfer_ref: TypeOfTransferRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfTransferRef",
@@ -33,7 +33,7 @@ class TransferVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -41,7 +41,7 @@ class TransferVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distance: None | Decimal = field(
+    distance: Decimal | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -49,7 +49,7 @@ class TransferVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    transfer_duration: None | TransferDurationStructure = field(
+    transfer_duration: TransferDurationStructure | None = field(
         default=None,
         metadata={
             "name": "TransferDuration",
@@ -57,7 +57,7 @@ class TransferVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    walk_transfer_duration: None | TransferDurationStructure = field(
+    walk_transfer_duration: TransferDurationStructure | None = field(
         default=None,
         metadata={
             "name": "WalkTransferDuration",
@@ -65,7 +65,7 @@ class TransferVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    both_ways: None | bool = field(
+    both_ways: bool | None = field(
         default=None,
         metadata={
             "name": "BothWays",
@@ -74,7 +74,7 @@ class TransferVersionStructure(DataManagedObjectStructure):
             "empty_value": "true",
         },
     )
-    transfer_mode: None | AccessModeEnumeration = field(
+    transfer_mode: AccessModeEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransferMode",

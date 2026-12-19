@@ -16,7 +16,7 @@ class ProgramType(BaseMediaType):
     class Meta:
         name = "programType"
 
-    schedule_events: None | ScheduleEventsType = field(
+    schedule_events: ScheduleEventsType | None = field(
         default=None,
         metadata={
             "name": "scheduleEvents",
@@ -36,7 +36,7 @@ class ProgramType(BaseMediaType):
             ),
         },
     )
-    segments: None | SegmentsType = field(
+    segments: SegmentsType | None = field(
         default=None,
         metadata={
             "type": "Element",

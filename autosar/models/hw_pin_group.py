@@ -110,7 +110,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | HwPinGroup.ShortNameFragments = field(
+    short_name_fragments: HwPinGroup.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -118,7 +118,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -126,7 +126,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -134,7 +134,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -142,7 +142,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -150,7 +150,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -158,7 +158,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | HwPinGroup.Annotations = field(
+    annotations: HwPinGroup.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -166,7 +166,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_type_ref: None | HwPinGroup.HwTypeRef = field(
+    hw_type_ref: HwPinGroup.HwTypeRef | None = field(
         default=None,
         metadata={
             "name": "HW-TYPE-REF",
@@ -174,7 +174,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_category_refs: None | HwPinGroup.HwCategoryRefs = field(
+    hw_category_refs: HwPinGroup.HwCategoryRefs | None = field(
         default=None,
         metadata={
             "name": "HW-CATEGORY-REFS",
@@ -182,7 +182,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_attribute_values: None | HwPinGroup.HwAttributeValues = field(
+    hw_attribute_values: HwPinGroup.HwAttributeValues | None = field(
         default=None,
         metadata={
             "name": "HW-ATTRIBUTE-VALUES",
@@ -190,7 +190,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_pin_group_content: None | HwPinGroupContent = field(
+    hw_pin_group_content: HwPinGroupContent | None = field(
         default=None,
         metadata={
             "name": "HW-PIN-GROUP-CONTENT",
@@ -198,7 +198,7 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -206,14 +206,14 @@ class HwPinGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -221,7 +221,7 @@ class HwPinGroup:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -336,14 +336,14 @@ class HwPinGroupContent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

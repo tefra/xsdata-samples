@@ -38,7 +38,7 @@ class SwCalprmRefProxy:
     class Meta:
         name = "SW-CALPRM-REF-PROXY"
 
-    ar_parameter: None | AutosarParameterRef = field(
+    ar_parameter: AutosarParameterRef | None = field(
         default=None,
         metadata={
             "name": "AR-PARAMETER",
@@ -46,7 +46,7 @@ class SwCalprmRefProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mc_data_instance_ref: None | SwCalprmRefProxy.McDataInstanceRef = field(
+    mc_data_instance_ref: SwCalprmRefProxy.McDataInstanceRef | None = field(
         default=None,
         metadata={
             "name": "MC-DATA-INSTANCE-REF",
@@ -54,14 +54,14 @@ class SwCalprmRefProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

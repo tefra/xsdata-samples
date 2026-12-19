@@ -67,7 +67,7 @@ class PtcfareBreakdownType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    endorsements: None | PtcfareBreakdownType.Endorsements = field(
+    endorsements: PtcfareBreakdownType.Endorsements | None = field(
         default=None,
         metadata={
             "name": "Endorsements",
@@ -75,7 +75,7 @@ class PtcfareBreakdownType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    tpa_extensions: None | PtcfareBreakdownType.TpaExtensions = field(
+    tpa_extensions: PtcfareBreakdownType.TpaExtensions | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -83,7 +83,7 @@ class PtcfareBreakdownType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    fare_infos: None | PtcfareBreakdownType.FareInfos = field(
+    fare_infos: PtcfareBreakdownType.FareInfos | None = field(
         default=None,
         metadata={
             "name": "FareInfos",
@@ -91,7 +91,7 @@ class PtcfareBreakdownType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    pricing_source: None | str = field(
+    pricing_source: str | None = field(
         default=None,
         metadata={
             "name": "PricingSource",
@@ -99,7 +99,7 @@ class PtcfareBreakdownType:
             "pattern": r"[0-9A-Z_]{1,13}",
         },
     )
-    private_fare_type: None | str = field(
+    private_fare_type: str | None = field(
         default=None,
         metadata={
             "name": "PrivateFareType",
@@ -107,21 +107,21 @@ class PtcfareBreakdownType:
             "length": 1,
         },
     )
-    last_ticket_date: None | str | XmlTime = field(
+    last_ticket_date: str | XmlTime | None = field(
         default=None,
         metadata={
             "name": "LastTicketDate",
             "type": "Attribute",
         },
     )
-    previous_exchange_date: None | XmlDate = field(
+    previous_exchange_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "PreviousExchangeDate",
             "type": "Attribute",
         },
     )
-    reissue_exchange: None | PtcfareBreakdownTypeReissueExchange = field(
+    reissue_exchange: PtcfareBreakdownTypeReissueExchange | None = field(
         default=None,
         metadata={
             "name": "ReissueExchange",
@@ -189,7 +189,7 @@ class PtcfareBreakdownType:
                     "max_length": 16,
                 }
             )
-            private_fare_type: None | str = field(
+            private_fare_type: str | None = field(
                 default=None,
                 metadata={
                     "name": "PrivateFareType",
@@ -197,14 +197,14 @@ class PtcfareBreakdownType:
                     "length": 1,
                 },
             )
-            fare_component_reference_id: None | int = field(
+            fare_component_reference_id: int | None = field(
                 default=None,
                 metadata={
                     "name": "FareComponentReferenceID",
                     "type": "Attribute",
                 },
             )
-            account_code: None | str = field(
+            account_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "AccountCode",
@@ -213,14 +213,14 @@ class PtcfareBreakdownType:
                     "max_length": 20,
                 },
             )
-            mileage: None | int = field(
+            mileage: int | None = field(
                 default=None,
                 metadata={
                     "name": "Mileage",
                     "type": "Attribute",
                 },
             )
-            booking_code: None | str = field(
+            booking_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "BookingCode",
@@ -228,28 +228,28 @@ class PtcfareBreakdownType:
                     "length": 1,
                 },
             )
-            availability_break: None | bool = field(
+            availability_break: bool | None = field(
                 default=None,
                 metadata={
                     "name": "AvailabilityBreak",
                     "type": "Attribute",
                 },
             )
-            departure_airport_code: None | object = field(
+            departure_airport_code: object | None = field(
                 default=None,
                 metadata={
                     "name": "DepartureAirportCode",
                     "type": "Attribute",
                 },
             )
-            arrival_airport_code: None | object = field(
+            arrival_airport_code: object | None = field(
                 default=None,
                 metadata={
                     "name": "ArrivalAirportCode",
                     "type": "Attribute",
                 },
             )
-            fare_component_begin_airport: None | str = field(
+            fare_component_begin_airport: str | None = field(
                 default=None,
                 metadata={
                     "name": "FareComponentBeginAirport",
@@ -257,7 +257,7 @@ class PtcfareBreakdownType:
                     "pattern": r"[A-Z]{3}",
                 },
             )
-            fare_component_end_airport: None | str = field(
+            fare_component_end_airport: str | None = field(
                 default=None,
                 metadata={
                     "name": "FareComponentEndAirport",
@@ -265,14 +265,14 @@ class PtcfareBreakdownType:
                     "pattern": r"[A-Z]{3}",
                 },
             )
-            fare_component_directionality: None | FareDirectionality = field(
+            fare_component_directionality: FareDirectionality | None = field(
                 default=None,
                 metadata={
                     "name": "FareComponentDirectionality",
                     "type": "Attribute",
                 },
             )
-            gov_carrier: None | str = field(
+            gov_carrier: str | None = field(
                 default=None,
                 metadata={
                     "name": "GovCarrier",
@@ -302,7 +302,7 @@ class PtcfareBreakdownType:
                 "max_occurs": 9,
             },
         )
-        tpa_extensions: None | str = field(
+        tpa_extensions: str | None = field(
             default=None,
             metadata={
                 "name": "TPA_Extensions",
@@ -310,14 +310,14 @@ class PtcfareBreakdownType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        non_refundable_indicator: None | bool = field(
+        non_refundable_indicator: bool | None = field(
             default=None,
             metadata={
                 "name": "NonRefundableIndicator",
                 "type": "Attribute",
             },
         )
-        non_endorsable_indicator: None | bool = field(
+        non_endorsable_indicator: bool | None = field(
             default=None,
             metadata={
                 "name": "NonEndorsableIndicator",
@@ -333,7 +333,7 @@ class PtcfareBreakdownType:
             fare_type:
         """
 
-        fare_calc_line: None | FareCalcLineType = field(
+        fare_calc_line: FareCalcLineType | None = field(
             default=None,
             metadata={
                 "name": "FareCalcLine",
@@ -341,7 +341,7 @@ class PtcfareBreakdownType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        fare_type: None | PtcfareBreakdownType.TpaExtensions.FareType = field(
+        fare_type: PtcfareBreakdownType.TpaExtensions.FareType | None = field(
             default=None,
             metadata={
                 "name": "FareType",
@@ -353,7 +353,7 @@ class PtcfareBreakdownType:
         @dataclass(kw_only=True)
         class FareType:
             value: str = field()
-            name: None | str = field(
+            name: str | None = field(
                 default=None,
                 metadata={
                     "name": "Name",
@@ -397,7 +397,7 @@ class PtcfareBreakdownType:
                     fare.
             """
 
-            departure_date: None | str = field(
+            departure_date: str | None = field(
                 default=None,
                 metadata={
                     "name": "DepartureDate",
@@ -414,7 +414,7 @@ class PtcfareBreakdownType:
                     "max_length": 8,
                 }
             )
-            rule_info: None | RuleInfoType = field(
+            rule_info: RuleInfoType | None = field(
                 default=None,
                 metadata={
                     "name": "RuleInfo",
@@ -430,7 +430,7 @@ class PtcfareBreakdownType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            departure_airport: None | ResponseLocationType = field(
+            departure_airport: ResponseLocationType | None = field(
                 default=None,
                 metadata={
                     "name": "DepartureAirport",
@@ -438,7 +438,7 @@ class PtcfareBreakdownType:
                     "namespace": "http://www.opentravel.org/OTA/2003/05",
                 },
             )
-            arrival_airport: None | ResponseLocationType = field(
+            arrival_airport: ResponseLocationType | None = field(
                 default=None,
                 metadata={
                     "name": "ArrivalAirport",
@@ -447,7 +447,7 @@ class PtcfareBreakdownType:
                 },
             )
             tpa_extensions: (
-                None | PtcfareBreakdownType.FareInfos.FareInfo.TpaExtensions
+                PtcfareBreakdownType.FareInfos.FareInfo.TpaExtensions | None
             ) = field(
                 default=None,
                 metadata={
@@ -463,7 +463,7 @@ class PtcfareBreakdownType:
                     "type": "Attribute",
                 },
             )
-            negotiated_fare_code: None | str = field(
+            negotiated_fare_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "NegotiatedFareCode",
@@ -474,8 +474,8 @@ class PtcfareBreakdownType:
             @dataclass(kw_only=True)
             class TpaExtensions:
                 seats_remaining: (
-                    None
-                    | PtcfareBreakdownType.FareInfos.FareInfo.TpaExtensions.SeatsRemaining
+                    PtcfareBreakdownType.FareInfos.FareInfo.TpaExtensions.SeatsRemaining
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -485,8 +485,8 @@ class PtcfareBreakdownType:
                     },
                 )
                 cabin: (
-                    None
-                    | PtcfareBreakdownType.FareInfos.FareInfo.TpaExtensions.Cabin
+                    PtcfareBreakdownType.FareInfos.FareInfo.TpaExtensions.Cabin
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -506,8 +506,8 @@ class PtcfareBreakdownType:
                     },
                 )
                 meal: (
-                    None
-                    | PtcfareBreakdownType.FareInfos.FareInfo.TpaExtensions.Meal
+                    PtcfareBreakdownType.FareInfos.FareInfo.TpaExtensions.Meal
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -529,14 +529,14 @@ class PtcfareBreakdownType:
 
                 @dataclass(kw_only=True)
                 class SeatsRemaining:
-                    number: None | int = field(
+                    number: int | None = field(
                         default=None,
                         metadata={
                             "name": "Number",
                             "type": "Attribute",
                         },
                     )
-                    below_min: None | bool = field(
+                    below_min: bool | None = field(
                         default=None,
                         metadata={
                             "name": "BelowMin",
@@ -556,21 +556,21 @@ class PtcfareBreakdownType:
 
                 @dataclass(kw_only=True)
                 class FareNote:
-                    fare_type_name: None | str = field(
+                    fare_type_name: str | None = field(
                         default=None,
                         metadata={
                             "name": "FareTypeName",
                             "type": "Attribute",
                         },
                     )
-                    priority_level: None | int = field(
+                    priority_level: int | None = field(
                         default=None,
                         metadata={
                             "name": "PriorityLevel",
                             "type": "Attribute",
                         },
                     )
-                    content_id: None | str = field(
+                    content_id: str | None = field(
                         default=None,
                         metadata={
                             "name": "ContentID",
@@ -580,7 +580,7 @@ class PtcfareBreakdownType:
 
                 @dataclass(kw_only=True)
                 class Meal:
-                    code: None | str = field(
+                    code: str | None = field(
                         default=None,
                         metadata={
                             "name": "Code",
@@ -590,14 +590,14 @@ class PtcfareBreakdownType:
 
                 @dataclass(kw_only=True)
                 class Rule:
-                    type_value: None | str = field(
+                    type_value: str | None = field(
                         default=None,
                         metadata={
                             "name": "Type",
                             "type": "Attribute",
                         },
                     )
-                    id: None | int = field(
+                    id: int | None = field(
                         default=None,
                         metadata={
                             "name": "ID",

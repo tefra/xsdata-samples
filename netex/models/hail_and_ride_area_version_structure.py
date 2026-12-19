@@ -17,7 +17,7 @@ class HailAndRideAreaVersionStructure(FlexibleQuayVersionStructure):
     class Meta:
         name = "HailAndRideArea_VersionStructure"
 
-    bearing_compass: None | CompassBearing16Enumeration = field(
+    bearing_compass: CompassBearing16Enumeration | None = field(
         default=None,
         metadata={
             "name": "BearingCompass",
@@ -25,7 +25,7 @@ class HailAndRideAreaVersionStructure(FlexibleQuayVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    bearing_degrees: None | int = field(
+    bearing_degrees: int | None = field(
         default=None,
         metadata={
             "name": "BearingDegrees",
@@ -33,7 +33,7 @@ class HailAndRideAreaVersionStructure(FlexibleQuayVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destinations: None | DestinationDisplayViewsRelStructure = field(
+    destinations: DestinationDisplayViewsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

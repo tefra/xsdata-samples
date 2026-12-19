@@ -182,7 +182,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | GlobalTimeDomain.ShortNameFragments = field(
+    short_name_fragments: GlobalTimeDomain.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -190,7 +190,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -198,7 +198,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -206,7 +206,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -214,7 +214,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -222,7 +222,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -230,7 +230,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | GlobalTimeDomain.Annotations = field(
+    annotations: GlobalTimeDomain.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -238,7 +238,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -247,7 +247,7 @@ class GlobalTimeDomain:
         },
     )
     communication_cluster_refs: (
-        None | GlobalTimeDomain.CommunicationClusterRefs
+        GlobalTimeDomain.CommunicationClusterRefs | None
     ) = field(
         default=None,
         metadata={
@@ -256,7 +256,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    debounce_time: None | TimeValue = field(
+    debounce_time: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DEBOUNCE-TIME",
@@ -264,7 +264,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    domain_id: None | PositiveInteger = field(
+    domain_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DOMAIN-ID",
@@ -272,7 +272,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    follow_up_timeout_value: None | TimeValue = field(
+    follow_up_timeout_value: TimeValue | None = field(
         default=None,
         metadata={
             "name": "FOLLOW-UP-TIMEOUT-VALUE",
@@ -280,7 +280,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    gateways: None | GlobalTimeDomain.Gateways = field(
+    gateways: GlobalTimeDomain.Gateways | None = field(
         default=None,
         metadata={
             "name": "GATEWAYS",
@@ -288,7 +288,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_time_correction_props: None | GlobalTimeCorrectionProps = field(
+    global_time_correction_props: GlobalTimeCorrectionProps | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-TIME-CORRECTION-PROPS",
@@ -297,7 +297,7 @@ class GlobalTimeDomain:
         },
     )
     global_time_domain_propertys: (
-        None | GlobalTimeDomain.GlobalTimeDomainPropertys
+        GlobalTimeDomain.GlobalTimeDomainPropertys | None
     ) = field(
         default=None,
         metadata={
@@ -306,7 +306,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_time_domain_props: None | GlobalTimeDomain.GlobalTimeDomainProps = (
+    global_time_domain_props: GlobalTimeDomain.GlobalTimeDomainProps | None = (
         field(
             default=None,
             metadata={
@@ -316,7 +316,7 @@ class GlobalTimeDomain:
             },
         )
     )
-    global_time_masters: None | GlobalTimeDomain.GlobalTimeMasters = field(
+    global_time_masters: GlobalTimeDomain.GlobalTimeMasters | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-TIME-MASTERS",
@@ -324,7 +324,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_time_pdu_ref: None | GlobalTimeDomain.GlobalTimePduRef = field(
+    global_time_pdu_ref: GlobalTimeDomain.GlobalTimePduRef | None = field(
         default=None,
         metadata={
             "name": "GLOBAL-TIME-PDU-REF",
@@ -333,7 +333,7 @@ class GlobalTimeDomain:
         },
     )
     global_time_pdu_triggering_ref: (
-        None | GlobalTimeDomain.GlobalTimePduTriggeringRef
+        GlobalTimeDomain.GlobalTimePduTriggeringRef | None
     ) = field(
         default=None,
         metadata={
@@ -342,7 +342,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    global_time_sub_domains: None | GlobalTimeDomain.GlobalTimeSubDomains = (
+    global_time_sub_domains: GlobalTimeDomain.GlobalTimeSubDomains | None = (
         field(
             default=None,
             metadata={
@@ -352,7 +352,7 @@ class GlobalTimeDomain:
             },
         )
     )
-    master: None | GlobalTimeDomain.Master = field(
+    master: GlobalTimeDomain.Master | None = field(
         default=None,
         metadata={
             "name": "MASTER",
@@ -360,7 +360,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    network_segment_id: None | NetworkSegmentIdentification = field(
+    network_segment_id: NetworkSegmentIdentification | None = field(
         default=None,
         metadata={
             "name": "NETWORK-SEGMENT-ID",
@@ -368,7 +368,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    offset_time_domain_ref: None | GlobalTimeDomain.OffsetTimeDomainRef = (
+    offset_time_domain_ref: GlobalTimeDomain.OffsetTimeDomainRef | None = (
         field(
             default=None,
             metadata={
@@ -378,7 +378,7 @@ class GlobalTimeDomain:
             },
         )
     )
-    pdu_triggerings: None | GlobalTimeDomain.PduTriggerings = field(
+    pdu_triggerings: GlobalTimeDomain.PduTriggerings | None = field(
         default=None,
         metadata={
             "name": "PDU-TRIGGERINGS",
@@ -386,7 +386,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    slaves: None | GlobalTimeDomain.Slaves = field(
+    slaves: GlobalTimeDomain.Slaves | None = field(
         default=None,
         metadata={
             "name": "SLAVES",
@@ -394,7 +394,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sub_domain_refs: None | GlobalTimeDomain.SubDomainRefs = field(
+    sub_domain_refs: GlobalTimeDomain.SubDomainRefs | None = field(
         default=None,
         metadata={
             "name": "SUB-DOMAIN-REFS",
@@ -402,7 +402,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sync_loss_threshold: None | TimeValue = field(
+    sync_loss_threshold: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SYNC-LOSS-THRESHOLD",
@@ -410,7 +410,7 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sync_loss_timeout: None | TimeValue = field(
+    sync_loss_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SYNC-LOSS-TIMEOUT",
@@ -418,14 +418,14 @@ class GlobalTimeDomain:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -433,7 +433,7 @@ class GlobalTimeDomain:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -525,7 +525,7 @@ class GlobalTimeDomain:
 
     @dataclass(kw_only=True)
     class GlobalTimeDomainProps:
-        can_global_time_domain_props: None | CanGlobalTimeDomainProps = field(
+        can_global_time_domain_props: CanGlobalTimeDomainProps | None = field(
             default=None,
             metadata={
                 "name": "CAN-GLOBAL-TIME-DOMAIN-PROPS",
@@ -533,7 +533,7 @@ class GlobalTimeDomain:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        eth_global_time_domain_props: None | EthGlobalTimeDomainProps = field(
+        eth_global_time_domain_props: EthGlobalTimeDomainProps | None = field(
             default=None,
             metadata={
                 "name": "ETH-GLOBAL-TIME-DOMAIN-PROPS",
@@ -541,7 +541,7 @@ class GlobalTimeDomain:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        fr_global_time_domain_props: None | FrGlobalTimeDomainProps = field(
+        fr_global_time_domain_props: FrGlobalTimeDomainProps | None = field(
             default=None,
             metadata={
                 "name": "FR-GLOBAL-TIME-DOMAIN-PROPS",
@@ -620,7 +620,7 @@ class GlobalTimeDomain:
 
     @dataclass(kw_only=True)
     class Master:
-        global_time_can_master: None | GlobalTimeCanMaster = field(
+        global_time_can_master: GlobalTimeCanMaster | None = field(
             default=None,
             metadata={
                 "name": "GLOBAL-TIME-CAN-MASTER",
@@ -628,7 +628,7 @@ class GlobalTimeDomain:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        global_time_eth_master: None | GlobalTimeEthMaster = field(
+        global_time_eth_master: GlobalTimeEthMaster | None = field(
             default=None,
             metadata={
                 "name": "GLOBAL-TIME-ETH-MASTER",
@@ -636,7 +636,7 @@ class GlobalTimeDomain:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        global_time_fr_master: None | GlobalTimeFrMaster = field(
+        global_time_fr_master: GlobalTimeFrMaster | None = field(
             default=None,
             metadata={
                 "name": "GLOBAL-TIME-FR-MASTER",
@@ -644,7 +644,7 @@ class GlobalTimeDomain:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        user_defined_global_time_master: None | UserDefinedGlobalTimeMaster = (
+        user_defined_global_time_master: UserDefinedGlobalTimeMaster | None = (
             field(
                 default=None,
                 metadata={

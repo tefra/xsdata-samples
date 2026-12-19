@@ -22,7 +22,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "IndividualTraveller_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -30,7 +30,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_ref: None | CustomerRef = field(
+    customer_ref: CustomerRef | None = field(
         default=None,
         metadata={
             "name": "CustomerRef",
@@ -38,7 +38,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    identity_verified: None | bool = field(
+    identity_verified: bool | None = field(
         default=None,
         metadata={
             "name": "IdentityVerified",
@@ -46,7 +46,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    ranking: None | int = field(
+    ranking: int | None = field(
         default=None,
         metadata={
             "name": "Ranking",
@@ -54,7 +54,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    gender: None | GenderEnumeration = field(
+    gender: GenderEnumeration | None = field(
         default=None,
         metadata={
             "name": "Gender",
@@ -62,7 +62,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    talkative: None | bool = field(
+    talkative: bool | None = field(
         default=None,
         metadata={
             "name": "Talkative",
@@ -70,7 +70,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    smoker: None | bool = field(
+    smoker: bool | None = field(
         default=None,
         metadata={
             "name": "Smoker",
@@ -88,7 +88,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
         },
     )
     vehicle_pooling_driver_infos: (
-        None | VehiclePoolingDriverInfosRelStructure
+        VehiclePoolingDriverInfosRelStructure | None
     ) = field(
         default=None,
         metadata={
@@ -97,7 +97,7 @@ class IndividualTravellerVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    individual_passenger_infos: None | IndividualPassengerInfosRelStructure = (
+    individual_passenger_infos: IndividualPassengerInfosRelStructure | None = (
         field(
             default=None,
             metadata={

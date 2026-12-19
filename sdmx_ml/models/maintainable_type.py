@@ -65,14 +65,14 @@ class MaintainableType(MaintainableBaseType):
             "type": "Attribute",
         },
     )
-    service_url: None | str = field(
+    service_url: str | None = field(
         default=None,
         metadata={
             "name": "serviceURL",
             "type": "Attribute",
         },
     )
-    structure_url: None | str = field(
+    structure_url: str | None = field(
         default=None,
         metadata={
             "name": "structureURL",

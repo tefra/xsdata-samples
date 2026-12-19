@@ -101,7 +101,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ComOfferServiceGrant.ShortNameFragments = (
+    short_name_fragments: ComOfferServiceGrant.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -111,7 +111,7 @@ class ComOfferServiceGrant:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -119,7 +119,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -127,7 +127,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -135,7 +135,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -143,7 +143,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -151,7 +151,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ComOfferServiceGrant.Annotations = field(
+    annotations: ComOfferServiceGrant.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -159,7 +159,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -167,7 +167,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    design_ref: None | ComOfferServiceGrant.DesignRef = field(
+    design_ref: ComOfferServiceGrant.DesignRef | None = field(
         default=None,
         metadata={
             "name": "DESIGN-REF",
@@ -175,7 +175,7 @@ class ComOfferServiceGrant:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_instance_ref: None | ComOfferServiceGrant.ServiceInstanceRef = (
+    service_instance_ref: ComOfferServiceGrant.ServiceInstanceRef | None = (
         field(
             default=None,
             metadata={
@@ -185,14 +185,14 @@ class ComOfferServiceGrant:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -200,7 +200,7 @@ class ComOfferServiceGrant:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

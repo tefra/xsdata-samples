@@ -32,7 +32,7 @@ class DiscountCard5:
         name = "DiscountCard"
         namespace = "http://www.travelport.com/schema/common_v34_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -47,7 +47,7 @@ class DiscountCard5:
             "max_length": 8,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -56,7 +56,7 @@ class DiscountCard5:
             "max_length": 255,
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -65,14 +65,14 @@ class DiscountCard5:
             "max_length": 36,
         },
     )
-    el_stat: None | TypeElementStatus6 = field(
+    el_stat: TypeElementStatus6 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

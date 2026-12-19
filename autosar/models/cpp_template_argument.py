@@ -48,7 +48,7 @@ class CppTemplateArgument:
     class Meta:
         name = "CPP-TEMPLATE-ARGUMENT"
 
-    allocator_ref: None | CppTemplateArgument.AllocatorRef = field(
+    allocator_ref: CppTemplateArgument.AllocatorRef | None = field(
         default=None,
         metadata={
             "name": "ALLOCATOR-REF",
@@ -56,7 +56,7 @@ class CppTemplateArgument:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -64,7 +64,7 @@ class CppTemplateArgument:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    inplace: None | Boolean = field(
+    inplace: Boolean | None = field(
         default=None,
         metadata={
             "name": "INPLACE",
@@ -72,7 +72,7 @@ class CppTemplateArgument:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    template_type_ref: None | CppTemplateArgument.TemplateTypeRef = field(
+    template_type_ref: CppTemplateArgument.TemplateTypeRef | None = field(
         default=None,
         metadata={
             "name": "TEMPLATE-TYPE-REF",
@@ -80,14 +80,14 @@ class CppTemplateArgument:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -26,7 +26,7 @@ class PrecipitationIntensityValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    precipitation_intensity_value_extension: None | ExtensionType = field(
+    precipitation_intensity_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "precipitationIntensityValueExtension",

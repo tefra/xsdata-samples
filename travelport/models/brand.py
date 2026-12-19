@@ -88,7 +88,7 @@ class Brand:
             "max_occurs": 3,
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
@@ -103,14 +103,14 @@ class Brand:
             "max_occurs": 99,
         },
     )
-    service_associations: None | ServiceAssociations = field(
+    service_associations: ServiceAssociations | None = field(
         default=None,
         metadata={
             "name": "ServiceAssociations",
             "type": "Element",
         },
     )
-    upsell_brand: None | UpsellBrand = field(
+    upsell_brand: UpsellBrand | None = field(
         default=None,
         metadata={
             "name": "UpsellBrand",
@@ -133,14 +133,14 @@ class Brand:
             "max_occurs": 99,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    brand_id: None | str = field(
+    brand_id: str | None = field(
         default=None,
         metadata={
             "name": "BrandID",
@@ -149,21 +149,21 @@ class Brand:
             "max_length": 19,
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    air_itinerary_details_ref: None | str = field(
+    air_itinerary_details_ref: str | None = field(
         default=None,
         metadata={
             "name": "AirItineraryDetailsRef",
             "type": "Attribute",
         },
     )
-    up_sell_brand_id: None | str = field(
+    up_sell_brand_id: str | None = field(
         default=None,
         metadata={
             "name": "UpSellBrandID",
@@ -172,28 +172,28 @@ class Brand:
             "max_length": 19,
         },
     )
-    brand_found: None | bool = field(
+    brand_found: bool | None = field(
         default=None,
         metadata={
             "name": "BrandFound",
             "type": "Attribute",
         },
     )
-    up_sell_brand_found: None | bool = field(
+    up_sell_brand_found: bool | None = field(
         default=None,
         metadata={
             "name": "UpSellBrandFound",
             "type": "Attribute",
         },
     )
-    branded_details_available: None | bool = field(
+    branded_details_available: bool | None = field(
         default=None,
         metadata={
             "name": "BrandedDetailsAvailable",
             "type": "Attribute",
         },
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",
@@ -201,7 +201,7 @@ class Brand:
             "length": 2,
         },
     )
-    brand_tier: None | str = field(
+    brand_tier: str | None = field(
         default=None,
         metadata={
             "name": "BrandTier",
@@ -210,7 +210,7 @@ class Brand:
             "max_length": 10,
         },
     )
-    brand_maintained: None | str = field(
+    brand_maintained: str | None = field(
         default=None,
         metadata={
             "name": "BrandMaintained",

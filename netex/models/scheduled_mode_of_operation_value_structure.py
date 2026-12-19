@@ -19,7 +19,7 @@ class ScheduledModeOfOperationValueStructure(
     class Meta:
         name = "ScheduledModeOfOperation_ValueStructure"
 
-    scheduled_operation_type: None | ScheduledOperationTypeEnumeration = field(
+    scheduled_operation_type: ScheduledOperationTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "ScheduledOperationType",

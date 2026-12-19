@@ -17,7 +17,7 @@ class Postscript6(TypeRemark6):
         name = "Postscript"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

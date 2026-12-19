@@ -32,28 +32,28 @@ class NumTripsType:
             "min_inclusive": 1,
         },
     )
-    per_date_min: None | int = field(
+    per_date_min: int | None = field(
         default=None,
         metadata={
             "name": "PerDateMin",
             "type": "Attribute",
         },
     )
-    per_date_max: None | int = field(
+    per_date_max: int | None = field(
         default=None,
         metadata={
             "name": "PerDateMax",
             "type": "Attribute",
         },
     )
-    per_market: None | int = field(
+    per_market: int | None = field(
         default=None,
         metadata={
             "name": "PerMarket",
             "type": "Attribute",
         },
     )
-    per_month: None | int = field(
+    per_month: int | None = field(
         default=None,
         metadata={
             "name": "PerMonth",

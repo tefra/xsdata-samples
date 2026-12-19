@@ -111,7 +111,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SdgClass.ShortNameFragments = field(
+    short_name_fragments: SdgClass.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -119,7 +119,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -127,7 +127,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -135,7 +135,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -143,7 +143,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -151,7 +151,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -159,7 +159,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SdgClass.Annotations = field(
+    annotations: SdgClass.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -167,7 +167,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    gid: None | NmtokenString = field(
+    gid: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "GID",
@@ -175,7 +175,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    extends_meta_class: None | MetaClassName = field(
+    extends_meta_class: MetaClassName | None = field(
         default=None,
         metadata={
             "name": "EXTENDS-META-CLASS",
@@ -183,7 +183,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    caption: None | Boolean = field(
+    caption: Boolean | None = field(
         default=None,
         metadata={
             "name": "CAPTION",
@@ -191,7 +191,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    attributes: None | SdgClass.Attributes = field(
+    attributes: SdgClass.Attributes | None = field(
         default=None,
         metadata={
             "name": "ATTRIBUTES",
@@ -199,7 +199,7 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sdg_constraint_refs: None | SdgClass.SdgConstraintRefs = field(
+    sdg_constraint_refs: SdgClass.SdgConstraintRefs | None = field(
         default=None,
         metadata={
             "name": "SDG-CONSTRAINT-REFS",
@@ -207,14 +207,14 @@ class SdgClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -222,7 +222,7 @@ class SdgClass:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

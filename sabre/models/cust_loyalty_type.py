@@ -44,21 +44,21 @@ class CustLoyaltyType:
             response.
     """
 
-    share_synch_ind: None | CustLoyaltyTypeShareSynchInd = field(
+    share_synch_ind: CustLoyaltyTypeShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: None | CustLoyaltyTypeShareMarketInd = field(
+    share_market_ind: CustLoyaltyTypeShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
             "type": "Attribute",
         },
     )
-    program_id: None | str = field(
+    program_id: str | None = field(
         default=None,
         metadata={
             "name": "ProgramID",
@@ -67,7 +67,7 @@ class CustLoyaltyType:
             "max_length": 16,
         },
     )
-    membership_id: None | str = field(
+    membership_id: str | None = field(
         default=None,
         metadata={
             "name": "MembershipID",
@@ -76,14 +76,14 @@ class CustLoyaltyType:
             "max_length": 32,
         },
     )
-    travel_sector: None | str = field(
+    travel_sector: str | None = field(
         default=None,
         metadata={
             "name": "TravelSector",
             "type": "Attribute",
         },
     )
-    loyal_level: None | str = field(
+    loyal_level: str | None = field(
         default=None,
         metadata={
             "name": "LoyalLevel",
@@ -92,35 +92,35 @@ class CustLoyaltyType:
             "max_length": 16,
         },
     )
-    single_vendor_ind: None | CustLoyaltyTypeSingleVendorInd = field(
+    single_vendor_ind: CustLoyaltyTypeSingleVendorInd | None = field(
         default=None,
         metadata={
             "name": "SingleVendorInd",
             "type": "Attribute",
         },
     )
-    signup_date: None | XmlDate = field(
+    signup_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "SignupDate",
             "type": "Attribute",
         },
     )
-    effective_date: None | XmlDate = field(
+    effective_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "EffectiveDate",
             "type": "Attribute",
         },
     )
-    expire_date: None | XmlDate = field(
+    expire_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ExpireDate",
             "type": "Attribute",
         },
     )
-    rph: None | str = field(
+    rph: str | None = field(
         default=None,
         metadata={
             "name": "RPH",

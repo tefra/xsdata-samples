@@ -21,7 +21,7 @@ class PenaltyFareInformation:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    penalty_info: None | TypeFarePenalty = field(
+    penalty_info: TypeFarePenalty | None = field(
         default=None,
         metadata={
             "name": "PenaltyInfo",

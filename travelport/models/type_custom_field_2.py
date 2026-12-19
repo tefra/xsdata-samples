@@ -69,7 +69,7 @@ class TypeCustomField2:
     class Meta:
         name = "typeCustomField"
 
-    freeform_text_restriction: None | FreeformTextRestriction2 = field(
+    freeform_text_restriction: FreeformTextRestriction2 | None = field(
         default=None,
         metadata={
             "name": "FreeformTextRestriction",
@@ -77,7 +77,7 @@ class TypeCustomField2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    whole_number_restriction: None | WholeNumberRestriction2 = field(
+    whole_number_restriction: WholeNumberRestriction2 | None = field(
         default=None,
         metadata={
             "name": "WholeNumberRestriction",
@@ -85,7 +85,7 @@ class TypeCustomField2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    decimal_restriction: None | DecimalRestriction2 = field(
+    decimal_restriction: DecimalRestriction2 | None = field(
         default=None,
         metadata={
             "name": "DecimalRestriction",
@@ -93,7 +93,7 @@ class TypeCustomField2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    text_restriction: None | TextRestriction2 = field(
+    text_restriction: TextRestriction2 | None = field(
         default=None,
         metadata={
             "name": "TextRestriction",
@@ -101,7 +101,7 @@ class TypeCustomField2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    alpha_numeric_restriction: None | AlphaNumericRestriction2 = field(
+    alpha_numeric_restriction: AlphaNumericRestriction2 | None = field(
         default=None,
         metadata={
             "name": "AlphaNumericRestriction",
@@ -109,7 +109,7 @@ class TypeCustomField2:
             "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
         },
     )
-    percentage_restriction: None | PercentageRestriction2 = field(
+    percentage_restriction: PercentageRestriction2 | None = field(
         default=None,
         metadata={
             "name": "PercentageRestriction",
@@ -131,7 +131,7 @@ class TypeCustomField2:
             "max_length": 128,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -160,7 +160,7 @@ class TypeCustomField2:
             "type": "Attribute",
         },
     )
-    default_value: None | str = field(
+    default_value: str | None = field(
         default=None,
         metadata={
             "name": "DefaultValue",
@@ -176,7 +176,7 @@ class TypeCustomField2:
             "type": "Attribute",
         },
     )
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",
@@ -190,14 +190,14 @@ class TypeCustomField2:
             "type": "Attribute",
         },
     )
-    min_occurs: None | int = field(
+    min_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MinOccurs",
             "type": "Attribute",
         },
     )
-    max_occurs: None | int = field(
+    max_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccurs",

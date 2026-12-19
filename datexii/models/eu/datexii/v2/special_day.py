@@ -46,7 +46,7 @@ class SpecialDay:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    special_day_name: None | MultilingualString = field(
+    special_day_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "specialDayName",
@@ -62,7 +62,7 @@ class SpecialDay:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    special_day_extension: None | ExtensionType = field(
+    special_day_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "specialDayExtension",

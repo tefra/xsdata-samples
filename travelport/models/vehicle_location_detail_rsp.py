@@ -29,7 +29,7 @@ class VehicleLocationDetailRsp(BaseRsp1):
             "max_occurs": 2,
         },
     )
-    vehicle_policy: None | VehiclePolicy = field(
+    vehicle_policy: VehiclePolicy | None = field(
         default=None,
         metadata={
             "name": "VehiclePolicy",

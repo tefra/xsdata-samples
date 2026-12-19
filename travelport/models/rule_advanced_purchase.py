@@ -32,35 +32,35 @@ class RuleAdvancedPurchase:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    reservation_latest_period: None | str = field(
+    reservation_latest_period: str | None = field(
         default=None,
         metadata={
             "name": "ReservationLatestPeriod",
             "type": "Attribute",
         },
     )
-    reservation_latest_unit: None | TypeStayUnit = field(
+    reservation_latest_unit: TypeStayUnit | None = field(
         default=None,
         metadata={
             "name": "ReservationLatestUnit",
             "type": "Attribute",
         },
     )
-    ticketing_earliest_date: None | str = field(
+    ticketing_earliest_date: str | None = field(
         default=None,
         metadata={
             "name": "TicketingEarliestDate",
             "type": "Attribute",
         },
     )
-    ticketing_latest_date: None | str = field(
+    ticketing_latest_date: str | None = field(
         default=None,
         metadata={
             "name": "TicketingLatestDate",
             "type": "Attribute",
         },
     )
-    more_rules_present: None | bool = field(
+    more_rules_present: bool | None = field(
         default=None,
         metadata={
             "name": "MoreRulesPresent",

@@ -35,7 +35,7 @@ class SystemInfo:
             "type": "Attribute",
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

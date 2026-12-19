@@ -54,21 +54,21 @@ class TypeFeeInfo2:
             "max_occurs": 999,
         },
     )
-    base_amount: None | str = field(
+    base_amount: str | None = field(
         default=None,
         metadata={
             "name": "BaseAmount",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
             "type": "Attribute",
         },
     )
-    sub_code: None | str = field(
+    sub_code: str | None = field(
         default=None,
         metadata={
             "name": "SubCode",
@@ -93,28 +93,28 @@ class TypeFeeInfo2:
             "type": "Attribute",
         }
     )
-    fee_token: None | str = field(
+    fee_token: str | None = field(
         default=None,
         metadata={
             "name": "FeeToken",
             "type": "Attribute",
         },
     )
-    payment_ref: None | str = field(
+    payment_ref: str | None = field(
         default=None,
         metadata={
             "name": "PaymentRef",
             "type": "Attribute",
         },
     )
-    booking_traveler_ref: None | str = field(
+    booking_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "BookingTravelerRef",
             "type": "Attribute",
         },
     )
-    passenger_type_code: None | str = field(
+    passenger_type_code: str | None = field(
         default=None,
         metadata={
             "name": "PassengerTypeCode",
@@ -123,7 +123,7 @@ class TypeFeeInfo2:
             "max_length": 5,
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
@@ -132,7 +132,7 @@ class TypeFeeInfo2:
             "max_length": 5,
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -141,14 +141,14 @@ class TypeFeeInfo2:
             "max_length": 5,
         },
     )
-    el_stat: None | TypeElementStatus3 = field(
+    el_stat: TypeElementStatus3 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

@@ -64,7 +64,7 @@ class AgentAction2:
             "type": "Attribute",
         }
     )
-    agent_sine: None | str = field(
+    agent_sine: str | None = field(
         default=None,
         metadata={
             "name": "AgentSine",

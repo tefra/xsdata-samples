@@ -27,7 +27,7 @@ class StdAltAsPublished(StdDesignatorT):
             "tokens": True,
         },
     )
-    approved_month: None | int = field(
+    approved_month: int | None = field(
         default=None,
         metadata={
             "name": "approvedMonth",

@@ -26,7 +26,7 @@ class CatalogueReference:
             "max_length": 1024,
         }
     )
-    catalogue_reference_extension: None | ExtensionType = field(
+    catalogue_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "catalogueReferenceExtension",

@@ -23,26 +23,26 @@ class Rhs:
     class Meta:
         name = "rhs"
 
-    funapp: None | RhsFunapp = field(
+    funapp: RhsFunapp | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    var: None | Var = field(
+    var: Var | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lambda_value: None | RhsLambda = field(
+    lambda_value: RhsLambda | None = field(
         default=None,
         metadata={
             "name": "lambda",
             "type": "Element",
         },
     )
-    application: None | RhsApplication = field(
+    application: RhsApplication | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -22,10 +22,10 @@ class PassengerStopAssignmentDerivedViewStructure(DerivedViewStructure):
         name = "PassengerStopAssignment_DerivedViewStructure"
 
     passenger_stop_assignment_ref: (
-        None
-        | VehicleJourneyStopAssignmentRef
+        VehicleJourneyStopAssignmentRef
         | DynamicStopAssignmentRef
         | PassengerStopAssignmentRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -49,7 +49,7 @@ class PassengerStopAssignmentDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    stop_place_ref: None | TaxiRankRef | StopPlaceRef = field(
+    stop_place_ref: TaxiRankRef | StopPlaceRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -67,7 +67,7 @@ class PassengerStopAssignmentDerivedViewStructure(DerivedViewStructure):
             ),
         },
     )
-    quay_ref: None | QuayRefStructure = field(
+    quay_ref: QuayRefStructure | None = field(
         default=None,
         metadata={
             "name": "QuayRef",
@@ -75,7 +75,7 @@ class PassengerStopAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    quay_name: None | MultilingualString = field(
+    quay_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "QuayName",
@@ -83,7 +83,7 @@ class PassengerStopAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -91,7 +91,7 @@ class PassengerStopAssignmentDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -109,7 +109,7 @@ class SwRecordLayoutGroup:
     class Meta:
         name = "SW-RECORD-LAYOUT-GROUP"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -117,7 +117,7 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | AsamRecordLayoutSemantics = field(
+    category: AsamRecordLayoutSemantics | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -125,7 +125,7 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -133,7 +133,7 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_group_axis: None | AxisIndexType = field(
+    sw_record_layout_group_axis: AxisIndexType | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-GROUP-AXIS",
@@ -141,7 +141,7 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_group_index: None | NmtokenString = field(
+    sw_record_layout_group_index: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-GROUP-INDEX",
@@ -150,7 +150,7 @@ class SwRecordLayoutGroup:
         },
     )
     sw_generic_axis_param_type_ref: (
-        None | SwRecordLayoutGroup.SwGenericAxisParamTypeRef
+        SwRecordLayoutGroup.SwGenericAxisParamTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -159,7 +159,7 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_group_from: None | RecordLayoutIteratorPoint = field(
+    sw_record_layout_group_from: RecordLayoutIteratorPoint | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-GROUP-FROM",
@@ -167,7 +167,7 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_group_to: None | RecordLayoutIteratorPoint = field(
+    sw_record_layout_group_to: RecordLayoutIteratorPoint | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-GROUP-TO",
@@ -175,7 +175,7 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_group_step: None | Integer = field(
+    sw_record_layout_group_step: Integer | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-GROUP-STEP",
@@ -183,7 +183,7 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_record_layout_component: None | Identifier = field(
+    sw_record_layout_component: Identifier | None = field(
         default=None,
         metadata={
             "name": "SW-RECORD-LAYOUT-COMPONENT",
@@ -215,14 +215,14 @@ class SwRecordLayoutGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

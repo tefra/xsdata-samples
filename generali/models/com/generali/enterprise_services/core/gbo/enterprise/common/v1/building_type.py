@@ -31,7 +31,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class BuildingType(SinglePointStructureType):
-    floor_area_m2: None | NumericType = field(
+    floor_area_m2: NumericType | None = field(
         default=None,
         metadata={
             "name": "FloorAreaM2",
@@ -39,7 +39,7 @@ class BuildingType(SinglePointStructureType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    floor_count: None | NumberType = field(
+    floor_count: NumberType | None = field(
         default=None,
         metadata={
             "name": "FloorCount",
@@ -47,7 +47,7 @@ class BuildingType(SinglePointStructureType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    floors_occupied: None | TextType = field(
+    floors_occupied: TextType | None = field(
         default=None,
         metadata={
             "name": "FloorsOccupied",
@@ -55,7 +55,7 @@ class BuildingType(SinglePointStructureType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    height_in_meter: None | QuantityType = field(
+    height_in_meter: QuantityType | None = field(
         default=None,
         metadata={
             "name": "HeightInMeter",
@@ -63,7 +63,7 @@ class BuildingType(SinglePointStructureType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    lift_count: None | NumberType = field(
+    lift_count: NumberType | None = field(
         default=None,
         metadata={
             "name": "LiftCount",
@@ -71,7 +71,7 @@ class BuildingType(SinglePointStructureType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    lowest_floor_occupied: None | TextType = field(
+    lowest_floor_occupied: TextType | None = field(
         default=None,
         metadata={
             "name": "LowestFloorOccupied",
@@ -79,7 +79,7 @@ class BuildingType(SinglePointStructureType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    completition_state: None | BuildingTypeCompletitionState = field(
+    completition_state: BuildingTypeCompletitionState | None = field(
         default=None,
         metadata={
             "name": "CompletitionState",
@@ -87,7 +87,7 @@ class BuildingType(SinglePointStructureType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
         },
     )
-    occupancy: None | CodeDescriptionType = field(
+    occupancy: CodeDescriptionType | None = field(
         default=None,
         metadata={
             "name": "Occupancy",

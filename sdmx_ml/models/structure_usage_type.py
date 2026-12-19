@@ -22,7 +22,7 @@ class StructureUsageType(MaintainableType):
         metadata structure definition reference).
     """
 
-    structure: None | str = field(
+    structure: str | None = field(
         default=None,
         metadata={
             "name": "Structure",

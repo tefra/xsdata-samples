@@ -17,7 +17,7 @@ class AirUpsellQualifySearchCriteria(UpsellSearchCriteria):
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    account_code: None | AccountCode1 = field(
+    account_code: AccountCode1 | None = field(
         default=None,
         metadata={
             "name": "AccountCode",
@@ -32,7 +32,7 @@ class AirUpsellQualifySearchCriteria(UpsellSearchCriteria):
             "length": 2,
         }
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -41,7 +41,7 @@ class AirUpsellQualifySearchCriteria(UpsellSearchCriteria):
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",

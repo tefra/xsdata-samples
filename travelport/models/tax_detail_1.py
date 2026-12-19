@@ -21,7 +21,7 @@ class TaxDetail1:
             "type": "Attribute",
         }
     )
-    origin_airport: None | str = field(
+    origin_airport: str | None = field(
         default=None,
         metadata={
             "name": "OriginAirport",
@@ -29,7 +29,7 @@ class TaxDetail1:
             "length": 3,
         },
     )
-    destination_airport: None | str = field(
+    destination_airport: str | None = field(
         default=None,
         metadata={
             "name": "DestinationAirport",
@@ -37,14 +37,14 @@ class TaxDetail1:
             "length": 3,
         },
     )
-    country_code: None | str = field(
+    country_code: str | None = field(
         default=None,
         metadata={
             "name": "CountryCode",
             "type": "Attribute",
         },
     )
-    fare_info_ref: None | str = field(
+    fare_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "FareInfoRef",

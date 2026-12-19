@@ -23,7 +23,7 @@ class AirPrePayPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_pre_pay_rsp: None | AirPrePayRsp = field(
+        air_pre_pay_rsp: AirPrePayRsp | None = field(
             default=None,
             metadata={
                 "name": "AirPrePayRsp",
@@ -31,7 +31,7 @@ class AirPrePayPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirPrePayPortTypeServiceOutput.Body.Fault = field(
+        fault: AirPrePayPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,14 +53,14 @@ class AirPrePayPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "",
                 },
             )
-            detail: None | AirPrePayPortTypeServiceOutput.Body.Fault.Detail = (
+            detail: AirPrePayPortTypeServiceOutput.Body.Fault.Detail | None = (
                 field(
                     default=None,
                     metadata={
@@ -72,7 +72,7 @@ class AirPrePayPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -32,7 +32,7 @@ class SpecialLocationParkingSite(ParkingSite):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    parking_other_special_location: None | MultilingualString = field(
+    parking_other_special_location: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "parkingOtherSpecialLocation",
@@ -40,7 +40,7 @@ class SpecialLocationParkingSite(ParkingSite):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    special_location_parking_site_extension: None | ExtensionType = field(
+    special_location_parking_site_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "specialLocationParkingSiteExtension",

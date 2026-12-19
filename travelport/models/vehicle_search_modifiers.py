@@ -73,14 +73,14 @@ class VehicleSearchModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    permitted_vendors: None | VehicleSearchModifiers.PermittedVendors = field(
+    permitted_vendors: VehicleSearchModifiers.PermittedVendors | None = field(
         default=None,
         metadata={
             "name": "PermittedVendors",
             "type": "Element",
         },
     )
-    prohibited_vendors: None | VehicleSearchModifiers.ProhibitedVendors = (
+    prohibited_vendors: VehicleSearchModifiers.ProhibitedVendors | None = (
         field(
             default=None,
             metadata={
@@ -113,7 +113,7 @@ class VehicleSearchModifiers:
             "max_occurs": 999,
         },
     )
-    rate_host_indicator: None | TypeRateHostIndicator = field(
+    rate_host_indicator: TypeRateHostIndicator | None = field(
         default=None,
         metadata={
             "name": "RateHostIndicator",
@@ -129,7 +129,7 @@ class VehicleSearchModifiers:
             "max_occurs": 999,
         },
     )
-    reference_point: None | ReferencePoint1 = field(
+    reference_point: ReferencePoint1 | None = field(
         default=None,
         metadata={
             "name": "ReferencePoint",
@@ -137,7 +137,7 @@ class VehicleSearchModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    booking_source: None | BookingSource1 = field(
+    booking_source: BookingSource1 | None = field(
         default=None,
         metadata={
             "name": "BookingSource",
@@ -154,7 +154,7 @@ class VehicleSearchModifiers:
             "max_occurs": 5,
         },
     )
-    search_distance: None | TypeVehicleSearchDistance = field(
+    search_distance: TypeVehicleSearchDistance | None = field(
         default=None,
         metadata={
             "name": "SearchDistance",
@@ -169,21 +169,21 @@ class VehicleSearchModifiers:
             "max_occurs": 999,
         },
     )
-    driver_info: None | DriverInfo = field(
+    driver_info: DriverInfo | None = field(
         default=None,
         metadata={
             "name": "DriverInfo",
             "type": "Element",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    preferred_currency: None | str = field(
+    preferred_currency: str | None = field(
         default=None,
         metadata={
             "name": "PreferredCurrency",
@@ -191,14 +191,14 @@ class VehicleSearchModifiers:
             "length": 3,
         },
     )
-    unlimited_mileage: None | bool = field(
+    unlimited_mileage: bool | None = field(
         default=None,
         metadata={
             "name": "UnlimitedMileage",
             "type": "Attribute",
         },
     )
-    rate_category: None | TypeRateCategory = field(
+    rate_category: TypeRateCategory | None = field(
         default=None,
         metadata={
             "name": "RateCategory",
@@ -212,14 +212,14 @@ class VehicleSearchModifiers:
             "type": "Attribute",
         },
     )
-    rate_period: None | TypeRateTimePeriod = field(
+    rate_period: TypeRateTimePeriod | None = field(
         default=None,
         metadata={
             "name": "RatePeriod",
             "type": "Attribute",
         },
     )
-    sellable_rates_only: None | bool = field(
+    sellable_rates_only: bool | None = field(
         default=None,
         metadata={
             "name": "SellableRatesOnly",

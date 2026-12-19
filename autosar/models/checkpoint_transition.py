@@ -93,7 +93,7 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | CheckpointTransition.ShortNameFragments = (
+    short_name_fragments: CheckpointTransition.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -103,7 +103,7 @@ class CheckpointTransition:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -111,7 +111,7 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -119,7 +119,7 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -127,7 +127,7 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -135,7 +135,7 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -143,7 +143,7 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CheckpointTransition.Annotations = field(
+    annotations: CheckpointTransition.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -151,7 +151,7 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_ref: None | CheckpointTransition.SourceRef = field(
+    source_ref: CheckpointTransition.SourceRef | None = field(
         default=None,
         metadata={
             "name": "SOURCE-REF",
@@ -159,7 +159,7 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_ref: None | CheckpointTransition.TargetRef = field(
+    target_ref: CheckpointTransition.TargetRef | None = field(
         default=None,
         metadata={
             "name": "TARGET-REF",
@@ -167,14 +167,14 @@ class CheckpointTransition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -182,7 +182,7 @@ class CheckpointTransition:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

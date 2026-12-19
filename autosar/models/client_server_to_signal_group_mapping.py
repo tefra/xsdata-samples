@@ -96,7 +96,7 @@ class ClientServerToSignalGroupMapping:
     class Meta:
         name = "CLIENT-SERVER-TO-SIGNAL-GROUP-MAPPING"
 
-    communication_direction: None | CommunicationDirectionType = field(
+    communication_direction: CommunicationDirectionType | None = field(
         default=None,
         metadata={
             "name": "COMMUNICATION-DIRECTION",
@@ -105,7 +105,7 @@ class ClientServerToSignalGroupMapping:
         },
     )
     event_group_refs: (
-        None | ClientServerToSignalGroupMapping.EventGroupRefs
+        ClientServerToSignalGroupMapping.EventGroupRefs | None
     ) = field(
         default=None,
         metadata={
@@ -115,7 +115,7 @@ class ClientServerToSignalGroupMapping:
         },
     )
     event_handler_refs: (
-        None | ClientServerToSignalGroupMapping.EventHandlerRefs
+        ClientServerToSignalGroupMapping.EventHandlerRefs | None
     ) = field(
         default=None,
         metadata={
@@ -124,7 +124,7 @@ class ClientServerToSignalGroupMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -133,7 +133,7 @@ class ClientServerToSignalGroupMapping:
         },
     )
     service_instance_refs: (
-        None | ClientServerToSignalGroupMapping.ServiceInstanceRefs
+        ClientServerToSignalGroupMapping.ServiceInstanceRefs | None
     ) = field(
         default=None,
         metadata={
@@ -142,7 +142,7 @@ class ClientServerToSignalGroupMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -150,7 +150,7 @@ class ClientServerToSignalGroupMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    application_error: None | ApplicationErrorMapping = field(
+    application_error: ApplicationErrorMapping | None = field(
         default=None,
         metadata={
             "name": "APPLICATION-ERROR",
@@ -158,7 +158,7 @@ class ClientServerToSignalGroupMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    client_id: None | ClientIdMapping = field(
+    client_id: ClientIdMapping | None = field(
         default=None,
         metadata={
             "name": "CLIENT-ID",
@@ -167,7 +167,7 @@ class ClientServerToSignalGroupMapping:
         },
     )
     composite_type_mappings: (
-        None | ClientServerToSignalGroupMapping.CompositeTypeMappings
+        ClientServerToSignalGroupMapping.CompositeTypeMappings | None
     ) = field(
         default=None,
         metadata={
@@ -176,7 +176,7 @@ class ClientServerToSignalGroupMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    empty_signal: None | EmptySignalMapping = field(
+    empty_signal: EmptySignalMapping | None = field(
         default=None,
         metadata={
             "name": "EMPTY-SIGNAL",
@@ -184,7 +184,7 @@ class ClientServerToSignalGroupMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mapped_operation_iref: None | OperationInSystemInstanceRef = field(
+    mapped_operation_iref: OperationInSystemInstanceRef | None = field(
         default=None,
         metadata={
             "name": "MAPPED-OPERATION-IREF",
@@ -193,7 +193,7 @@ class ClientServerToSignalGroupMapping:
         },
     )
     primitive_type_mappings: (
-        None | ClientServerToSignalGroupMapping.PrimitiveTypeMappings
+        ClientServerToSignalGroupMapping.PrimitiveTypeMappings | None
     ) = field(
         default=None,
         metadata={
@@ -203,7 +203,7 @@ class ClientServerToSignalGroupMapping:
         },
     )
     request_group_ref: (
-        None | ClientServerToSignalGroupMapping.RequestGroupRef
+        ClientServerToSignalGroupMapping.RequestGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -213,7 +213,7 @@ class ClientServerToSignalGroupMapping:
         },
     )
     response_group_ref: (
-        None | ClientServerToSignalGroupMapping.ResponseGroupRef
+        ClientServerToSignalGroupMapping.ResponseGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -222,7 +222,7 @@ class ClientServerToSignalGroupMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sequence_counter: None | SequenceCounterMapping = field(
+    sequence_counter: SequenceCounterMapping | None = field(
         default=None,
         metadata={
             "name": "SEQUENCE-COUNTER",
@@ -230,14 +230,14 @@ class ClientServerToSignalGroupMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

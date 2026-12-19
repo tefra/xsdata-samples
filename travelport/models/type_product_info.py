@@ -32,7 +32,7 @@ class TypeProductInfo:
             "type": "Attribute",
         }
     )
-    vendor_code: None | str = field(
+    vendor_code: str | None = field(
         default=None,
         metadata={
             "name": "VendorCode",

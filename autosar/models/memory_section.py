@@ -164,7 +164,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | MemorySection.ShortNameFragments = field(
+    short_name_fragments: MemorySection.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -172,7 +172,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -180,7 +180,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -188,7 +188,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -196,7 +196,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -204,7 +204,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -212,7 +212,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | MemorySection.Annotations = field(
+    annotations: MemorySection.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -220,7 +220,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    alignment: None | AlignmentType = field(
+    alignment: AlignmentType | None = field(
         default=None,
         metadata={
             "name": "ALIGNMENT",
@@ -228,7 +228,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    executable_entity_refs: None | MemorySection.ExecutableEntityRefs = field(
+    executable_entity_refs: MemorySection.ExecutableEntityRefs | None = field(
         default=None,
         metadata={
             "name": "EXECUTABLE-ENTITY-REFS",
@@ -236,7 +236,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mem_class_symbol: None | CIdentifier = field(
+    mem_class_symbol: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "MEM-CLASS-SYMBOL",
@@ -244,7 +244,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    options: None | MemorySection.Options = field(
+    options: MemorySection.Options | None = field(
         default=None,
         metadata={
             "name": "OPTIONS",
@@ -252,7 +252,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    prefix_ref: None | MemorySection.PrefixRef = field(
+    prefix_ref: MemorySection.PrefixRef | None = field(
         default=None,
         metadata={
             "name": "PREFIX-REF",
@@ -260,7 +260,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    size: None | PositiveInteger = field(
+    size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SIZE",
@@ -268,7 +268,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_addrmethod_ref: None | MemorySection.SwAddrmethodRef = field(
+    sw_addrmethod_ref: MemorySection.SwAddrmethodRef | None = field(
         default=None,
         metadata={
             "name": "SW-ADDRMETHOD-REF",
@@ -276,7 +276,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol: None | Identifier = field(
+    symbol: Identifier | None = field(
         default=None,
         metadata={
             "name": "SYMBOL",
@@ -284,7 +284,7 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -292,14 +292,14 @@ class MemorySection:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -307,7 +307,7 @@ class MemorySection:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

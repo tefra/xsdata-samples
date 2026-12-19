@@ -39,7 +39,7 @@ class RailInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -48,7 +48,7 @@ class RailInfo:
             "white_space": "collapse",
         },
     )
-    rail_loc_origin: None | str = field(
+    rail_loc_origin: str | None = field(
         default=None,
         metadata={
             "name": "RailLocOrigin",
@@ -58,7 +58,7 @@ class RailInfo:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -67,7 +67,7 @@ class RailInfo:
             "white_space": "collapse",
         },
     )
-    rail_loc_destination: None | str = field(
+    rail_loc_destination: str | None = field(
         default=None,
         metadata={
             "name": "RailLocDestination",
@@ -83,7 +83,7 @@ class RailInfo:
             "type": "Attribute",
         }
     )
-    arrival_time: None | str = field(
+    arrival_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalTime",

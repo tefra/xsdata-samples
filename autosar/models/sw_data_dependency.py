@@ -41,7 +41,7 @@ class SwDataDependency:
     class Meta:
         name = "SW-DATA-DEPENDENCY"
 
-    sw_data_dependency_formula: None | CompuGenericMath = field(
+    sw_data_dependency_formula: CompuGenericMath | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEPENDENCY-FORMULA",
@@ -49,7 +49,7 @@ class SwDataDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_dependency_args: None | SwDataDependencyArgs = field(
+    sw_data_dependency_args: SwDataDependencyArgs | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEPENDENCY-ARGS",
@@ -57,14 +57,14 @@ class SwDataDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

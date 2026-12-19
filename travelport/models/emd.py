@@ -64,7 +64,7 @@ class Emd:
         name = "EMD"
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    fulfillment_type: None | int = field(
+    fulfillment_type: int | None = field(
         default=None,
         metadata={
             "name": "FulfillmentType",
@@ -73,21 +73,21 @@ class Emd:
             "max_inclusive": 5,
         },
     )
-    fulfillment_type_description: None | str = field(
+    fulfillment_type_description: str | None = field(
         default=None,
         metadata={
             "name": "FulfillmentTypeDescription",
             "type": "Attribute",
         },
     )
-    associated_item: None | str = field(
+    associated_item: str | None = field(
         default=None,
         metadata={
             "name": "AssociatedItem",
             "type": "Attribute",
         },
     )
-    availability_charge_indicator: None | EmdAvailabilityChargeIndicator = (
+    availability_charge_indicator: EmdAvailabilityChargeIndicator | None = (
         field(
             default=None,
             metadata={
@@ -96,28 +96,28 @@ class Emd:
             },
         )
     )
-    refund_reissue_indicator: None | EmdRefundReissueIndicator = field(
+    refund_reissue_indicator: EmdRefundReissueIndicator | None = field(
         default=None,
         metadata={
             "name": "RefundReissueIndicator",
             "type": "Attribute",
         },
     )
-    commissionable: None | bool = field(
+    commissionable: bool | None = field(
         default=None,
         metadata={
             "name": "Commissionable",
             "type": "Attribute",
         },
     )
-    mileage_indicator: None | bool = field(
+    mileage_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "MileageIndicator",
             "type": "Attribute",
         },
     )
-    location: None | str = field(
+    location: str | None = field(
         default=None,
         metadata={
             "name": "Location",
@@ -126,28 +126,28 @@ class Emd:
             "white_space": "collapse",
         },
     )
-    date: None | XmlDateTime = field(
+    date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "Date",
             "type": "Attribute",
         },
     )
-    booking: None | TypeBooking = field(
+    booking: TypeBooking | None = field(
         default=None,
         metadata={
             "name": "Booking",
             "type": "Attribute",
         },
     )
-    display_category: None | TypeDisplayCategory = field(
+    display_category: TypeDisplayCategory | None = field(
         default=None,
         metadata={
             "name": "DisplayCategory",
             "type": "Attribute",
         },
     )
-    reusable: None | bool = field(
+    reusable: bool | None = field(
         default=None,
         metadata={
             "name": "Reusable",

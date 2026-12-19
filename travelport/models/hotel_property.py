@@ -67,7 +67,7 @@ class HotelProperty:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    property_address: None | TypeUnstructuredAddress = field(
+    property_address: TypeUnstructuredAddress | None = field(
         default=None,
         metadata={
             "name": "PropertyAddress",
@@ -83,7 +83,7 @@ class HotelProperty:
             "max_occurs": 999,
         },
     )
-    coordinate_location: None | CoordinateLocation1 = field(
+    coordinate_location: CoordinateLocation1 | None = field(
         default=None,
         metadata={
             "name": "CoordinateLocation",
@@ -91,7 +91,7 @@ class HotelProperty:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    distance: None | Distance1 = field(
+    distance: Distance1 | None = field(
         default=None,
         metadata={
             "name": "Distance",
@@ -107,14 +107,14 @@ class HotelProperty:
             "max_occurs": 999,
         },
     )
-    amenities: None | Amenities = field(
+    amenities: Amenities | None = field(
         default=None,
         metadata={
             "name": "Amenities",
             "type": "Element",
         },
     )
-    marketing_message: None | MarketingMessage = field(
+    marketing_message: MarketingMessage | None = field(
         default=None,
         metadata={
             "name": "MarketingMessage",
@@ -135,7 +135,7 @@ class HotelProperty:
             "max_length": 32,
         }
     )
-    hotel_location: None | str = field(
+    hotel_location: str | None = field(
         default=None,
         metadata={
             "name": "HotelLocation",
@@ -144,35 +144,35 @@ class HotelProperty:
             "max_length": 6,
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    vendor_location_key: None | str = field(
+    vendor_location_key: str | None = field(
         default=None,
         metadata={
             "name": "VendorLocationKey",
             "type": "Attribute",
         },
     )
-    hotel_transportation: None | int = field(
+    hotel_transportation: int | None = field(
         default=None,
         metadata={
             "name": "HotelTransportation",
             "type": "Attribute",
         },
     )
-    reserve_requirement: None | TypeReserveRequirement = field(
+    reserve_requirement: TypeReserveRequirement | None = field(
         default=None,
         metadata={
             "name": "ReserveRequirement",
             "type": "Attribute",
         },
     )
-    participation_level: None | str = field(
+    participation_level: str | None = field(
         default=None,
         metadata={
             "name": "ParticipationLevel",
@@ -180,35 +180,35 @@ class HotelProperty:
             "length": 1,
         },
     )
-    availability: None | TypeHotelAvailability = field(
+    availability: TypeHotelAvailability | None = field(
         default=None,
         metadata={
             "name": "Availability",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    preferred_option: None | bool = field(
+    preferred_option: bool | None = field(
         default=None,
         metadata={
             "name": "PreferredOption",
             "type": "Attribute",
         },
     )
-    more_rates: None | bool = field(
+    more_rates: bool | None = field(
         default=None,
         metadata={
             "name": "MoreRates",
             "type": "Attribute",
         },
     )
-    more_rates_token: None | str = field(
+    more_rates_token: str | None = field(
         default=None,
         metadata={
             "name": "MoreRatesToken",
@@ -217,14 +217,14 @@ class HotelProperty:
             "max_length": 30,
         },
     )
-    net_trans_commission_ind: None | TypeNetTransCommission = field(
+    net_trans_commission_ind: TypeNetTransCommission | None = field(
         default=None,
         metadata={
             "name": "NetTransCommissionInd",
             "type": "Attribute",
         },
     )
-    num_of_rate_plans: None | int = field(
+    num_of_rate_plans: int | None = field(
         default=None,
         metadata={
             "name": "NumOfRatePlans",

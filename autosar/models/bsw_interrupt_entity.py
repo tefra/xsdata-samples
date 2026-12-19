@@ -195,7 +195,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | BswInterruptEntity.ShortNameFragments = field(
+    short_name_fragments: BswInterruptEntity.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -203,7 +203,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -211,7 +211,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -219,7 +219,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -227,7 +227,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -235,7 +235,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -243,7 +243,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BswInterruptEntity.Annotations = field(
+    annotations: BswInterruptEntity.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -251,7 +251,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    activation_reasons: None | BswInterruptEntity.ActivationReasons = field(
+    activation_reasons: BswInterruptEntity.ActivationReasons | None = field(
         default=None,
         metadata={
             "name": "ACTIVATION-REASONS",
@@ -260,7 +260,7 @@ class BswInterruptEntity:
         },
     )
     can_enter_exclusive_area_refs: (
-        None | BswInterruptEntity.CanEnterExclusiveAreaRefs
+        BswInterruptEntity.CanEnterExclusiveAreaRefs | None
     ) = field(
         default=None,
         metadata={
@@ -270,7 +270,7 @@ class BswInterruptEntity:
         },
     )
     exclusive_area_nesting_order_refs: (
-        None | BswInterruptEntity.ExclusiveAreaNestingOrderRefs
+        BswInterruptEntity.ExclusiveAreaNestingOrderRefs | None
     ) = field(
         default=None,
         metadata={
@@ -279,7 +279,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_start_interval: None | TimeValue = field(
+    minimum_start_interval: TimeValue | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-START-INTERVAL",
@@ -287,7 +287,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reentrancy_level: None | ReentrancyLevelEnum = field(
+    reentrancy_level: ReentrancyLevelEnum | None = field(
         default=None,
         metadata={
             "name": "REENTRANCY-LEVEL",
@@ -296,7 +296,7 @@ class BswInterruptEntity:
         },
     )
     runs_inside_exclusive_area_refs: (
-        None | BswInterruptEntity.RunsInsideExclusiveAreaRefs
+        BswInterruptEntity.RunsInsideExclusiveAreaRefs | None
     ) = field(
         default=None,
         metadata={
@@ -305,7 +305,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_addr_method_ref: None | BswInterruptEntity.SwAddrMethodRef = field(
+    sw_addr_method_ref: BswInterruptEntity.SwAddrMethodRef | None = field(
         default=None,
         metadata={
             "name": "SW-ADDR-METHOD-REF",
@@ -313,7 +313,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    accessed_mode_groups: None | BswInterruptEntity.AccessedModeGroups = field(
+    accessed_mode_groups: BswInterruptEntity.AccessedModeGroups | None = field(
         default=None,
         metadata={
             "name": "ACCESSED-MODE-GROUPS",
@@ -321,7 +321,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    activation_points: None | BswInterruptEntity.ActivationPoints = field(
+    activation_points: BswInterruptEntity.ActivationPoints | None = field(
         default=None,
         metadata={
             "name": "ACTIVATION-POINTS",
@@ -329,7 +329,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    call_points: None | BswInterruptEntity.CallPoints = field(
+    call_points: BswInterruptEntity.CallPoints | None = field(
         default=None,
         metadata={
             "name": "CALL-POINTS",
@@ -337,7 +337,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    called_entrys: None | BswInterruptEntity.CalledEntrys = field(
+    called_entrys: BswInterruptEntity.CalledEntrys | None = field(
         default=None,
         metadata={
             "name": "CALLED-ENTRYS",
@@ -345,7 +345,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_receive_points: None | BswInterruptEntity.DataReceivePoints = field(
+    data_receive_points: BswInterruptEntity.DataReceivePoints | None = field(
         default=None,
         metadata={
             "name": "DATA-RECEIVE-POINTS",
@@ -353,7 +353,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_send_points: None | BswInterruptEntity.DataSendPoints = field(
+    data_send_points: BswInterruptEntity.DataSendPoints | None = field(
         default=None,
         metadata={
             "name": "DATA-SEND-POINTS",
@@ -361,7 +361,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    implemented_entry_ref: None | BswInterruptEntity.ImplementedEntryRef = (
+    implemented_entry_ref: BswInterruptEntity.ImplementedEntryRef | None = (
         field(
             default=None,
             metadata={
@@ -371,7 +371,7 @@ class BswInterruptEntity:
             },
         )
     )
-    issued_triggers: None | BswInterruptEntity.IssuedTriggers = field(
+    issued_triggers: BswInterruptEntity.IssuedTriggers | None = field(
         default=None,
         metadata={
             "name": "ISSUED-TRIGGERS",
@@ -379,7 +379,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    managed_mode_groups: None | BswInterruptEntity.ManagedModeGroups = field(
+    managed_mode_groups: BswInterruptEntity.ManagedModeGroups | None = field(
         default=None,
         metadata={
             "name": "MANAGED-MODE-GROUPS",
@@ -388,7 +388,7 @@ class BswInterruptEntity:
         },
     )
     scheduler_name_prefix_ref: (
-        None | BswInterruptEntity.SchedulerNamePrefixRef
+        BswInterruptEntity.SchedulerNamePrefixRef | None
     ) = field(
         default=None,
         metadata={
@@ -397,7 +397,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -405,7 +405,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    interrupt_category: None | BswInterruptCategory = field(
+    interrupt_category: BswInterruptCategory | None = field(
         default=None,
         metadata={
             "name": "INTERRUPT-CATEGORY",
@@ -413,7 +413,7 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    interrupt_source: None | String = field(
+    interrupt_source: String | None = field(
         default=None,
         metadata={
             "name": "INTERRUPT-SOURCE",
@@ -421,14 +421,14 @@ class BswInterruptEntity:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -436,7 +436,7 @@ class BswInterruptEntity:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

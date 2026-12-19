@@ -31,7 +31,7 @@ class McoexchangeInfo4:
         name = "MCOExchangeInfo"
         namespace = "http://www.travelport.com/schema/common_v37_0"
 
-    form_of_payment: None | FormOfPayment5 = field(
+    form_of_payment: FormOfPayment5 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -46,7 +46,7 @@ class McoexchangeInfo4:
             "max_occurs": 4,
         },
     )
-    original_ticket_number: None | str = field(
+    original_ticket_number: str | None = field(
         default=None,
         metadata={
             "name": "OriginalTicketNumber",
@@ -54,7 +54,7 @@ class McoexchangeInfo4:
             "length": 13,
         },
     )
-    original_city_code: None | str = field(
+    original_city_code: str | None = field(
         default=None,
         metadata={
             "name": "OriginalCityCode",
@@ -62,7 +62,7 @@ class McoexchangeInfo4:
             "length": 3,
         },
     )
-    original_ticket_date: None | str = field(
+    original_ticket_date: str | None = field(
         default=None,
         metadata={
             "name": "OriginalTicketDate",
@@ -70,7 +70,7 @@ class McoexchangeInfo4:
             "pattern": r"[^:Z].*",
         },
     )
-    iatacode: None | str = field(
+    iatacode: str | None = field(
         default=None,
         metadata={
             "name": "IATACode",

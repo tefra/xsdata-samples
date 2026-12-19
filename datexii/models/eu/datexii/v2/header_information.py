@@ -37,7 +37,7 @@ class HeaderInformation:
     :ivar header_information_extension:
     """
 
-    area_of_interest: None | AreaOfInterestEnum = field(
+    area_of_interest: AreaOfInterestEnum | None = field(
         default=None,
         metadata={
             "name": "areaOfInterest",
@@ -58,14 +58,14 @@ class HeaderInformation:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    urgency: None | UrgencyEnum = field(
+    urgency: UrgencyEnum | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    header_information_extension: None | ExtensionType = field(
+    header_information_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "headerInformationExtension",

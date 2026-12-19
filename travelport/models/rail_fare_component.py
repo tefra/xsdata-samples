@@ -44,21 +44,21 @@ class RailFareComponent:
             "type": "Attribute",
         }
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",
             "type": "Attribute",
         },
     )
-    passenger_type_code: None | str = field(
+    passenger_type_code: str | None = field(
         default=None,
         metadata={
             "name": "PassengerTypeCode",
@@ -67,14 +67,14 @@ class RailFareComponent:
             "max_length": 5,
         },
     )
-    supplier_passenger_type: None | str = field(
+    supplier_passenger_type: str | None = field(
         default=None,
         metadata={
             "name": "SupplierPassengerType",
             "type": "Attribute",
         },
     )
-    quantity: None | int = field(
+    quantity: int | None = field(
         default=None,
         metadata={
             "name": "Quantity",
@@ -94,7 +94,7 @@ class RailFareComponent:
                 "max_occurs": 9,
             },
         )
-        key: None | str = field(
+        key: str | None = field(
             default=None,
             metadata={
                 "name": "Key",

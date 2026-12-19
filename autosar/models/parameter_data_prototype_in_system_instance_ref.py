@@ -40,7 +40,7 @@ class ParameterDataPrototypeInSystemInstanceRef:
         name = "PARAMETER-DATA-PROTOTYPE-IN-SYSTEM-INSTANCE-REF"
 
     context_composition_ref: (
-        None | ParameterDataPrototypeInSystemInstanceRef.ContextCompositionRef
+        ParameterDataPrototypeInSystemInstanceRef.ContextCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class ParameterDataPrototypeInSystemInstanceRef:
         },
     )
     context_port_ref: (
-        None | ParameterDataPrototypeInSystemInstanceRef.ContextPortRef
+        ParameterDataPrototypeInSystemInstanceRef.ContextPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -70,8 +70,8 @@ class ParameterDataPrototypeInSystemInstanceRef:
         },
     )
     target_parameter_data_prototype_ref: (
-        None
-        | ParameterDataPrototypeInSystemInstanceRef.TargetParameterDataPrototypeRef
+        ParameterDataPrototypeInSystemInstanceRef.TargetParameterDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -80,14 +80,14 @@ class ParameterDataPrototypeInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

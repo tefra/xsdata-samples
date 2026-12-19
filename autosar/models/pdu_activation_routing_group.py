@@ -65,7 +65,7 @@ class PduActivationRoutingGroup:
         }
     )
     short_name_fragments: (
-        None | PduActivationRoutingGroup.ShortNameFragments
+        PduActivationRoutingGroup.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -74,7 +74,7 @@ class PduActivationRoutingGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_group_control_type: None | EventGroupControlTypeEnum = field(
+    event_group_control_type: EventGroupControlTypeEnum | None = field(
         default=None,
         metadata={
             "name": "EVENT-GROUP-CONTROL-TYPE",
@@ -83,7 +83,7 @@ class PduActivationRoutingGroup:
         },
     )
     i_pdu_identifier_tcp_refs: (
-        None | PduActivationRoutingGroup.IPduIdentifierTcpRefs
+        PduActivationRoutingGroup.IPduIdentifierTcpRefs | None
     ) = field(
         default=None,
         metadata={
@@ -93,7 +93,7 @@ class PduActivationRoutingGroup:
         },
     )
     i_pdu_identifier_udp_refs: (
-        None | PduActivationRoutingGroup.IPduIdentifierUdpRefs
+        PduActivationRoutingGroup.IPduIdentifierUdpRefs | None
     ) = field(
         default=None,
         metadata={
@@ -102,7 +102,7 @@ class PduActivationRoutingGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -110,14 +110,14 @@ class PduActivationRoutingGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

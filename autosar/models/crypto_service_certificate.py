@@ -108,7 +108,7 @@ class CryptoServiceCertificate:
         }
     )
     short_name_fragments: (
-        None | CryptoServiceCertificate.ShortNameFragments
+        CryptoServiceCertificate.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -117,7 +117,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -125,7 +125,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -133,7 +133,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -141,7 +141,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -149,7 +149,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -157,7 +157,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | CryptoServiceCertificate.Annotations = field(
+    annotations: CryptoServiceCertificate.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -165,7 +165,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -173,7 +173,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    algorithm_family: None | CryptoCertificateAlgorithmFamilyEnum = field(
+    algorithm_family: CryptoCertificateAlgorithmFamilyEnum | None = field(
         default=None,
         metadata={
             "name": "ALGORITHM-FAMILY",
@@ -181,7 +181,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    format: None | CryptoCertificateFormatEnum = field(
+    format: CryptoCertificateFormatEnum | None = field(
         default=None,
         metadata={
             "name": "FORMAT",
@@ -189,7 +189,7 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_length: None | PositiveInteger = field(
+    maximum_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-LENGTH",
@@ -198,7 +198,7 @@ class CryptoServiceCertificate:
         },
     )
     next_higher_certificate_ref: (
-        None | CryptoServiceCertificate.NextHigherCertificateRef
+        CryptoServiceCertificate.NextHigherCertificateRef | None
     ) = field(
         default=None,
         metadata={
@@ -207,14 +207,14 @@ class CryptoServiceCertificate:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -222,7 +222,7 @@ class CryptoServiceCertificate:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

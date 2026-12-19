@@ -16,14 +16,14 @@ class HotelSuperShopperReq(BaseSearchReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    hotel_search_location: None | HotelSearchLocation = field(
+    hotel_search_location: HotelSearchLocation | None = field(
         default=None,
         metadata={
             "name": "HotelSearchLocation",
             "type": "Element",
         },
     )
-    hotel_search_modifiers: None | HotelSearchModifiers = field(
+    hotel_search_modifiers: HotelSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "HotelSearchModifiers",
@@ -36,7 +36,7 @@ class HotelSuperShopperReq(BaseSearchReq1):
             "type": "Element",
         }
     )
-    quick_response: None | QuickResponse = field(
+    quick_response: QuickResponse | None = field(
         default=None,
         metadata={
             "name": "QuickResponse",

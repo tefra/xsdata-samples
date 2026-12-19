@@ -29,14 +29,14 @@ class CanFrameRxBehaviorEnum:
         name = "CAN-FRAME-RX-BEHAVIOR-ENUM"
 
     value: CanFrameRxBehaviorEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

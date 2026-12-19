@@ -32,14 +32,14 @@ class CruiseBookingTravelerRef:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    waiver_indicator: None | bool = field(
+    waiver_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "WaiverIndicator",

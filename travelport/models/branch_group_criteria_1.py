@@ -26,14 +26,14 @@ class BranchGroupCriteria1(TypeProfileSearchCriteria1):
         name = "BranchGroupCriteria"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Attribute",
         },
     )
-    branch_group_code: None | str = field(
+    branch_group_code: str | None = field(
         default=None,
         metadata={
             "name": "BranchGroupCode",

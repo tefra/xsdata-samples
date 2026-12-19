@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class GeometryPropertyType:
-    choice: None | MultiSurface | Polygon | LineString | Point1 = field(
+    choice: MultiSurface | Polygon | LineString | Point1 | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -41,7 +41,7 @@ class GeometryPropertyType:
             ),
         },
     )
-    nil_reason: None | str | NilReasonEnumerationValue = field(
+    nil_reason: str | NilReasonEnumerationValue | None = field(
         default=None,
         metadata={
             "name": "nilReason",

@@ -25,7 +25,7 @@ class EnumeratedValues:
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
     enumeration_definition_ref: (
-        None | EnumeratedValues.EnumerationDefinitionRef
+        EnumeratedValues.EnumerationDefinitionRef | None
     ) = field(
         default=None,
         metadata={

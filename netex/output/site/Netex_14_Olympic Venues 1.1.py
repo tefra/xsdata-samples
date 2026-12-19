@@ -1029,7 +1029,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to Hockey Centre'
                                         ),
-                                        distance=Decimal('1562'),
+                                        distance=Decimal(1562),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1062,7 +1062,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Hockey Centre to OPK East Entrance'
                                         ),
-                                        distance=Decimal('1562'),
+                                        distance=Decimal(1562),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1093,7 +1093,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to Handball Arena'
                                         ),
-                                        distance=Decimal('1033'),
+                                        distance=Decimal(1033),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1126,7 +1126,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Handball Arena to OPK East Entrance'
                                         ),
-                                        distance=Decimal('1033'),
+                                        distance=Decimal(1033),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1157,7 +1157,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to Olympic Stadium'
                                         ),
-                                        distance=Decimal('442'),
+                                        distance=Decimal(442),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1190,7 +1190,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Olympic Stadium to OPK East Entrance'
                                         ),
-                                        distance=Decimal('442'),
+                                        distance=Decimal(442),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1223,7 +1223,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to Basketball Arena'
                                         ),
-                                        distance=Decimal('1707'),
+                                        distance=Decimal(1707),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1256,7 +1256,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Basketball Arena to OPK East Entrance'
                                         ),
-                                        distance=Decimal('1707'),
+                                        distance=Decimal(1707),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1287,7 +1287,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to Water Polo Arena'
                                         ),
-                                        distance=Decimal('566'),
+                                        distance=Decimal(566),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1320,7 +1320,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Water Polo Arena to OPK East Entrance'
                                         ),
-                                        distance=Decimal('566'),
+                                        distance=Decimal(566),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1351,7 +1351,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to Aquatics Centre'
                                         ),
-                                        distance=Decimal('631'),
+                                        distance=Decimal(631),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1384,7 +1384,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Aquatics Centre to OPK East Entrance'
                                         ),
-                                        distance=Decimal('631'),
+                                        distance=Decimal(631),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1417,7 +1417,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to Velodrome'
                                         ),
-                                        distance=Decimal('1826'),
+                                        distance=Decimal(1826),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1450,7 +1450,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Velodrome to OPK East Entrance'
                                         ),
-                                        distance=Decimal('1826'),
+                                        distance=Decimal(1826),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1483,7 +1483,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to Eton Manor'
                                         ),
-                                        distance=Decimal('2086'),
+                                        distance=Decimal(2086),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1516,7 +1516,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Eton Manor to OPK East Entrance'
                                         ),
-                                        distance=Decimal('2086'),
+                                        distance=Decimal(2086),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1549,7 +1549,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to BMX Circuit'
                                         ),
-                                        distance=Decimal('2076'),
+                                        distance=Decimal(2076),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1582,7 +1582,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='BMX Circuit to OPK East Entrance'
                                         ),
-                                        distance=Decimal('2076'),
+                                        distance=Decimal(2076),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1615,7 +1615,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK East Entrance to centre of Olympic Park'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1648,7 +1648,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='centre of Olympic Park to OPK East Entrance'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1681,7 +1681,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to Hockey Centre'
                                         ),
-                                        distance=Decimal('1627'),
+                                        distance=Decimal(1627),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1714,7 +1714,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Hockey Centre to OPK South Entrance'
                                         ),
-                                        distance=Decimal('1627'),
+                                        distance=Decimal(1627),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1747,7 +1747,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to Handball Arena'
                                         ),
-                                        distance=Decimal('1243'),
+                                        distance=Decimal(1243),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1780,7 +1780,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Handball Arena to OPK South Entrance'
                                         ),
-                                        distance=Decimal('1243'),
+                                        distance=Decimal(1243),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1811,7 +1811,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to Olympic Stadium'
                                         ),
-                                        distance=Decimal('387'),
+                                        distance=Decimal(387),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1844,7 +1844,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Olympic Stadium to OPK South Entrance'
                                         ),
-                                        distance=Decimal('387'),
+                                        distance=Decimal(387),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1877,7 +1877,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to Basketball Arena'
                                         ),
-                                        distance=Decimal('1852'),
+                                        distance=Decimal(1852),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1910,7 +1910,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Basketball Arena to OPK South Entrance'
                                         ),
-                                        distance=Decimal('1852'),
+                                        distance=Decimal(1852),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1941,7 +1941,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to Water Polo Arena'
                                         ),
-                                        distance=Decimal('774'),
+                                        distance=Decimal(774),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -1974,7 +1974,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Water Polo Arena to OPK South Entrance'
                                         ),
-                                        distance=Decimal('774'),
+                                        distance=Decimal(774),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2005,7 +2005,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to Aquatics Centre'
                                         ),
-                                        distance=Decimal('470'),
+                                        distance=Decimal(470),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2038,7 +2038,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Aquatics Centre to OPK South Entrance'
                                         ),
-                                        distance=Decimal('470'),
+                                        distance=Decimal(470),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2071,7 +2071,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to Velodrome'
                                         ),
-                                        distance=Decimal('2036'),
+                                        distance=Decimal(2036),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2104,7 +2104,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Velodrome to OPK South Entrance'
                                         ),
-                                        distance=Decimal('2036'),
+                                        distance=Decimal(2036),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2137,7 +2137,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to Eton Manor'
                                         ),
-                                        distance=Decimal('2296'),
+                                        distance=Decimal(2296),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2170,7 +2170,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Eton Manor to OPK South Entrance'
                                         ),
-                                        distance=Decimal('2296'),
+                                        distance=Decimal(2296),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2203,7 +2203,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to BMX Circuit'
                                         ),
-                                        distance=Decimal('2286'),
+                                        distance=Decimal(2286),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2236,7 +2236,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='BMX Circuit to OPK South Entrance'
                                         ),
-                                        distance=Decimal('2286'),
+                                        distance=Decimal(2286),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2269,7 +2269,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK South Entrance to centre of Olympic Park'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2302,7 +2302,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='centre of Olympic Park to OPK South Entrance'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2335,7 +2335,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to Eton Manor'
                                         ),
-                                        distance=Decimal('148'),
+                                        distance=Decimal(148),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2368,7 +2368,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Eton Manor to OPK North Entrance'
                                         ),
-                                        distance=Decimal('148'),
+                                        distance=Decimal(148),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2399,7 +2399,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to Velodrome'
                                         ),
-                                        distance=Decimal('407'),
+                                        distance=Decimal(407),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2432,7 +2432,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Velodrome to OPK North Entrance'
                                         ),
-                                        distance=Decimal('407'),
+                                        distance=Decimal(407),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2463,7 +2463,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to Basketball Arena'
                                         ),
-                                        distance=Decimal('620'),
+                                        distance=Decimal(620),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2496,7 +2496,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Basketball Arena to OPK North Entrance'
                                         ),
-                                        distance=Decimal('620'),
+                                        distance=Decimal(620),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2527,7 +2527,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to Hockey Centre'
                                         ),
-                                        distance=Decimal('808'),
+                                        distance=Decimal(808),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2560,7 +2560,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Hockey Centre to OPK North Entrance'
                                         ),
-                                        distance=Decimal('808'),
+                                        distance=Decimal(808),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2593,7 +2593,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to Handball Arena'
                                         ),
-                                        distance=Decimal('1211'),
+                                        distance=Decimal(1211),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2626,7 +2626,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Handball Arena to OPK North Entrance'
                                         ),
-                                        distance=Decimal('1211'),
+                                        distance=Decimal(1211),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2659,7 +2659,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to Olympic Stadium'
                                         ),
-                                        distance=Decimal('1528'),
+                                        distance=Decimal(1528),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2692,7 +2692,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Olympic Stadium to OPK North Entrance'
                                         ),
-                                        distance=Decimal('1528'),
+                                        distance=Decimal(1528),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2725,7 +2725,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to Water Polo Arena'
                                         ),
-                                        distance=Decimal('1664'),
+                                        distance=Decimal(1664),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2758,7 +2758,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Water Polo Arena to OPK North Entrance'
                                         ),
-                                        distance=Decimal('1664'),
+                                        distance=Decimal(1664),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2791,7 +2791,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to Aquatics Centre'
                                         ),
-                                        distance=Decimal('2054'),
+                                        distance=Decimal(2054),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2824,7 +2824,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Aquatics Centre to OPK North Entrance'
                                         ),
-                                        distance=Decimal('2054'),
+                                        distance=Decimal(2054),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2857,7 +2857,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to BMX Circuit'
                                         ),
-                                        distance=Decimal('657'),
+                                        distance=Decimal(657),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2890,7 +2890,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='BMX Circuit to OPK North Entrance'
                                         ),
-                                        distance=Decimal('657'),
+                                        distance=Decimal(657),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2923,7 +2923,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK North Entrance to centre of Olympic Park'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2956,7 +2956,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='centre of Olympic Park to OPK North Entrance'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -2989,7 +2989,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to Hockey Centre'
                                         ),
-                                        distance=Decimal('1313'),
+                                        distance=Decimal(1313),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3022,7 +3022,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Hockey Centre to OPK West Entrance'
                                         ),
-                                        distance=Decimal('1313'),
+                                        distance=Decimal(1313),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3055,7 +3055,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to Basketball Arena'
                                         ),
-                                        distance=Decimal('1380'),
+                                        distance=Decimal(1380),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3088,7 +3088,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Basketball Arena to OPK West Entrance'
                                         ),
-                                        distance=Decimal('1380'),
+                                        distance=Decimal(1380),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3119,7 +3119,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to Handball Arena'
                                         ),
-                                        distance=Decimal('792'),
+                                        distance=Decimal(792),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3152,7 +3152,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Handball Arena to OPK West Entrance'
                                         ),
-                                        distance=Decimal('792'),
+                                        distance=Decimal(792),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3183,7 +3183,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to Water Polo Arena'
                                         ),
-                                        distance=Decimal('733'),
+                                        distance=Decimal(733),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3216,7 +3216,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Water Polo Arena to OPK West Entrance'
                                         ),
-                                        distance=Decimal('733'),
+                                        distance=Decimal(733),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3249,7 +3249,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to Aquatics Centre'
                                         ),
-                                        distance=Decimal('1123'),
+                                        distance=Decimal(1123),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3282,7 +3282,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Aquatics Centre to OPK West Entrance'
                                         ),
-                                        distance=Decimal('1123'),
+                                        distance=Decimal(1123),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3315,7 +3315,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to Olympic Stadium'
                                         ),
-                                        distance=Decimal('180'),
+                                        distance=Decimal(180),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3348,7 +3348,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Olympic Stadium to OPK West Entrance'
                                         ),
-                                        distance=Decimal('180'),
+                                        distance=Decimal(180),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3381,7 +3381,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to Velodrome'
                                         ),
-                                        distance=Decimal('1560'),
+                                        distance=Decimal(1560),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3414,7 +3414,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Velodrome to OPK West Entrance'
                                         ),
-                                        distance=Decimal('1560'),
+                                        distance=Decimal(1560),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3447,7 +3447,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to Eton Manor'
                                         ),
-                                        distance=Decimal('1830'),
+                                        distance=Decimal(1830),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3480,7 +3480,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Eton Manor to OPK West Entrance'
                                         ),
-                                        distance=Decimal('1830'),
+                                        distance=Decimal(1830),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3513,7 +3513,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to BMX Circuit'
                                         ),
-                                        distance=Decimal('1810'),
+                                        distance=Decimal(1810),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3546,7 +3546,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='BMX Circuit to OPK West Entrance'
                                         ),
-                                        distance=Decimal('1810'),
+                                        distance=Decimal(1810),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3579,7 +3579,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='OPK West Entrance to centre of Olympic Park'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -3612,7 +3612,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='centre of Olympic Park to OPK West Entrance'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4058,7 +4058,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL Entrance to North Sports Hall 1'
                                         ),
-                                        distance=Decimal('150'),
+                                        distance=Decimal(150),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4089,7 +4089,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL Entrance to North Sports Hall 2'
                                         ),
-                                        distance=Decimal('400'),
+                                        distance=Decimal(400),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4120,7 +4120,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL Entrance to South Sports Hall 1'
                                         ),
-                                        distance=Decimal('150'),
+                                        distance=Decimal(150),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4151,7 +4151,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL Entrance to South Sports Hall 2'
                                         ),
-                                        distance=Decimal('400'),
+                                        distance=Decimal(400),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4182,7 +4182,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL Entrance to South Sports Hall 3'
                                         ),
-                                        distance=Decimal('600'),
+                                        distance=Decimal(600),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4213,7 +4213,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL Entrance to Excel (nominal venue point)'
                                         ),
-                                        distance=Decimal('400'),
+                                        distance=Decimal(400),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4244,7 +4244,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL North Sports Hall 1 to Exit'
                                         ),
-                                        distance=Decimal('550'),
+                                        distance=Decimal(550),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4275,7 +4275,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL North Sports Hall 2 to Exit'
                                         ),
-                                        distance=Decimal('300'),
+                                        distance=Decimal(300),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4306,7 +4306,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL South Sports Hall 1 to Exit'
                                         ),
-                                        distance=Decimal('550'),
+                                        distance=Decimal(550),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4337,7 +4337,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL South Sports Hall 2 to Exit'
                                         ),
-                                        distance=Decimal('300'),
+                                        distance=Decimal(300),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4368,7 +4368,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL South Sports Hall 3 to Exit'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4399,7 +4399,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='ExCeL (nominal venue point) to Exit'
                                         ),
-                                        distance=Decimal('300'),
+                                        distance=Decimal(300),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4755,7 +4755,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Greenwich Park Greenwich Entrance to Venue'
                                         ),
-                                        distance=Decimal('180'),
+                                        distance=Decimal(180),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4788,7 +4788,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Greenwich Park Venue to Greenwich Entrance'
                                         ),
-                                        distance=Decimal('180'),
+                                        distance=Decimal(180),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4819,7 +4819,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Greenwich Park Blackheath Entrance (Days 1-4) to Venue'
                                         ),
-                                        distance=Decimal('940'),
+                                        distance=Decimal(940),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4852,7 +4852,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Greenwich Park Venue to Blackheath Entrance (Days 1-4)'
                                         ),
-                                        distance=Decimal('940'),
+                                        distance=Decimal(940),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4883,7 +4883,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Greenwich Park Blackheath Entrance (Days 6-16) to Venue'
                                         ),
-                                        distance=Decimal('490'),
+                                        distance=Decimal(490),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -4916,7 +4916,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Greenwich Park Venue to Blackheath Entrance (Days 6-16)'
                                         ),
-                                        distance=Decimal('490'),
+                                        distance=Decimal(490),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -5122,7 +5122,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='NGA Entrance to Venue'
                                         ),
-                                        distance=Decimal('500'),
+                                        distance=Decimal(500),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -5153,7 +5153,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='NGA Venue to Exit'
                                         ),
-                                        distance=Decimal('330'),
+                                        distance=Decimal(330),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -5409,7 +5409,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='The Royal Artillery Barracks Northern Spectator Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('260'),
+                                        distance=Decimal(260),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -5442,7 +5442,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='The Royal Artillery Barracks Spectator Area to Northern Spectator Gate (Exit)'
                                         ),
-                                        distance=Decimal('260'),
+                                        distance=Decimal(260),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -5475,7 +5475,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='The Royal Artillery Barracks Southern Spectator Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('260'),
+                                        distance=Decimal(260),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -5508,7 +5508,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='The Royal Artillery Barracks Spectator Area to Southern Spectator Gate (Exit)'
                                         ),
-                                        distance=Decimal('260'),
+                                        distance=Decimal(260),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -5714,7 +5714,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Earls Court Spectator Entrance to Venue'
                                         ),
-                                        distance=Decimal('1380'),
+                                        distance=Decimal(1380),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -5747,7 +5747,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Earls Court Venue to Spectator Exit'
                                         ),
-                                        distance=Decimal('1380'),
+                                        distance=Decimal(1380),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6003,7 +6003,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Lords Cricket Ground Western Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('175'),
+                                        distance=Decimal(175),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6036,7 +6036,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Lords Cricket Ground Spectator Area to Western Gate (Exit)'
                                         ),
-                                        distance=Decimal('175'),
+                                        distance=Decimal(175),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6069,7 +6069,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Lords Cricket Ground Eastern Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('250'),
+                                        distance=Decimal(250),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6102,7 +6102,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Lords Cricket Ground Spectator Area to Eastern Gate (Exit)'
                                         ),
-                                        distance=Decimal('250'),
+                                        distance=Decimal(250),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6428,7 +6428,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wimbledon Northern Spectator Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('236'),
+                                        distance=Decimal(236),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6459,7 +6459,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wimbledon Spectator Area to Northern Gate (Exit)'
                                         ),
-                                        distance=Decimal('236'),
+                                        distance=Decimal(236),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6490,7 +6490,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wimbledon Central Spectator Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('156'),
+                                        distance=Decimal(156),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6521,7 +6521,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wimbledon Spectator Area to Central Gate (Exit)'
                                         ),
-                                        distance=Decimal('156'),
+                                        distance=Decimal(156),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6552,7 +6552,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wimbledon Southern Spectator Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('333'),
+                                        distance=Decimal(333),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6583,7 +6583,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wimbledon Spectator Area to Southern Gate (Exit)'
                                         ),
-                                        distance=Decimal('333'),
+                                        distance=Decimal(333),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6897,7 +6897,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Horse Guards Parade Northern Spectator Entrance to Venue'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6928,7 +6928,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Horse Guards Parade Venue to Northern Spectator Exit'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6959,7 +6959,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Horse Guards Parade Southern Spectator Entrance to Venue'
                                         ),
-                                        distance=Decimal('320'),
+                                        distance=Decimal(320),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -6990,7 +6990,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Horse Guards Parade Venue to Southern Spectator Exit'
                                         ),
-                                        distance=Decimal('360'),
+                                        distance=Decimal(360),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7240,7 +7240,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='The Mall Northern Spectator Gate to Venue'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7271,7 +7271,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='The Mall Venue to Northern Spectator Gate'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7302,7 +7302,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='The Mall Southern Spectator Gate to Venue'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7333,7 +7333,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='The Mall Venue to Southern Spectator Gate'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7507,7 +7507,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Hyde Park Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('200'),
+                                        distance=Decimal(200),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7538,7 +7538,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Hyde Park Spectator Area to Gate (Exit)'
                                         ),
-                                        distance=Decimal('200'),
+                                        distance=Decimal(200),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7744,7 +7744,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wembley Arena Spectator Entrance to Venue'
                                         ),
-                                        distance=Decimal('172'),
+                                        distance=Decimal(172),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7775,7 +7775,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wembley Arena Venue to Spectator Exit'
                                         ),
-                                        distance=Decimal('100'),
+                                        distance=Decimal(100),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7949,7 +7949,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Lee Valley Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('303'),
+                                        distance=Decimal(303),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -7980,7 +7980,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Lee Valley Spectator Area to Gate (Exit)'
                                         ),
-                                        distance=Decimal('303'),
+                                        distance=Decimal(303),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8154,7 +8154,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Hadleigh Farm Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('500'),
+                                        distance=Decimal(500),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8185,7 +8185,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Hadleigh Farm Spectator Area to Gate (Exit)'
                                         ),
-                                        distance=Decimal('500'),
+                                        distance=Decimal(500),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8435,7 +8435,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Eton Dorney Northern Spectator Gate to Venue'
                                         ),
-                                        distance=Decimal('750'),
+                                        distance=Decimal(750),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8466,7 +8466,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Eton Dorney Venue to Northern Spectator Gate'
                                         ),
-                                        distance=Decimal('750'),
+                                        distance=Decimal(750),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8497,7 +8497,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Eton Dorney Transport Hub Spectator Gate to Venue'
                                         ),
-                                        distance=Decimal('1400'),
+                                        distance=Decimal(1400),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8528,7 +8528,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Eton Dorney Venue to Transport Hub Spectator Gate'
                                         ),
-                                        distance=Decimal('1400'),
+                                        distance=Decimal(1400),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8702,7 +8702,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Weymouth and Portland Gate (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('150'),
+                                        distance=Decimal(150),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8733,7 +8733,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Weymouth and Portland Spectator Area to Gate (Exit)'
                                         ),
-                                        distance=Decimal('150'),
+                                        distance=Decimal(150),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8903,7 +8903,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wembley Stadium Turnstiles (Entry) to Spectator Area'
                                         ),
-                                        distance=Decimal('175'),
+                                        distance=Decimal(175),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',
@@ -8934,7 +8934,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Wembley Stadium Spectator Area to Turnstiles (Exit)'
                                         ),
-                                        distance=Decimal('175'),
+                                        distance=Decimal(175),
                                         from_value=PathLinkEndStructure(
                                             place_ref=PlaceRefStructure(
                                                 value='',

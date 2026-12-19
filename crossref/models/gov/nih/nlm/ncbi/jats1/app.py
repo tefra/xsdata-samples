@@ -61,20 +61,20 @@ class App:
         name = "app"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    sec_meta: None | SecMeta = field(
+    sec_meta: SecMeta | None = field(
         default=None,
         metadata={
             "name": "sec-meta",
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -330,40 +330,40 @@ class App:
             "type": "Element",
         },
     )
-    permissions: None | Permissions = field(
+    permissions: Permissions | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

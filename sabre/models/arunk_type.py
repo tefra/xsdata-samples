@@ -31,7 +31,7 @@ class ArunkType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    side_trip: None | SideTripType = field(
+    side_trip: SideTripType | None = field(
         default=None,
         metadata={
             "name": "SideTrip",

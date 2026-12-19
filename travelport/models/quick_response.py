@@ -21,14 +21,14 @@ class QuickResponse:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    fast_result: None | bool = field(
+    fast_result: bool | None = field(
         default=None,
         metadata={
             "name": "FastResult",
             "type": "Attribute",
         },
     )
-    more_token: None | str = field(
+    more_token: str | None = field(
         default=None,
         metadata={
             "name": "MoreToken",

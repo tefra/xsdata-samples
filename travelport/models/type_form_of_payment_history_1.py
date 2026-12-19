@@ -63,7 +63,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
     class Meta:
         name = "typeFormOfPaymentHistory"
 
-    credit_card: None | TypeCreditCardTypeHistory1 = field(
+    credit_card: TypeCreditCardTypeHistory1 | None = field(
         default=None,
         metadata={
             "name": "CreditCard",
@@ -71,7 +71,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    debit_card: None | TypePaymentCardHistory1 = field(
+    debit_card: TypePaymentCardHistory1 | None = field(
         default=None,
         metadata={
             "name": "DebitCard",
@@ -79,7 +79,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    certificate_history: None | CertificateHistory1 = field(
+    certificate_history: CertificateHistory1 | None = field(
         default=None,
         metadata={
             "name": "CertificateHistory",
@@ -87,7 +87,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    ticket_number_history: None | TicketNumberHistory1 = field(
+    ticket_number_history: TicketNumberHistory1 | None = field(
         default=None,
         metadata={
             "name": "TicketNumberHistory",
@@ -95,7 +95,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    check: None | Check2 = field(
+    check: Check2 | None = field(
         default=None,
         metadata={
             "name": "Check",
@@ -103,7 +103,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    requisition: None | Requisition2 = field(
+    requisition: Requisition2 | None = field(
         default=None,
         metadata={
             "name": "Requisition",
@@ -111,7 +111,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    misc_form_of_payment_history: None | MiscFormOfPaymentHistory1 = field(
+    misc_form_of_payment_history: MiscFormOfPaymentHistory1 | None = field(
         default=None,
         metadata={
             "name": "MiscFormOfPaymentHistory",
@@ -119,7 +119,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    agency_payment_history: None | AgencyPaymentHistory1 = field(
+    agency_payment_history: AgencyPaymentHistory1 | None = field(
         default=None,
         metadata={
             "name": "AgencyPaymentHistory",
@@ -127,7 +127,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    united_nations_history: None | UnitedNationsHistory1 = field(
+    united_nations_history: UnitedNationsHistory1 | None = field(
         default=None,
         metadata={
             "name": "UnitedNationsHistory",
@@ -135,7 +135,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    direct_payment: None | DirectPayment2 = field(
+    direct_payment: DirectPayment2 | None = field(
         default=None,
         metadata={
             "name": "DirectPayment",
@@ -143,7 +143,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    agent_voucher_history: None | AgentVoucherHistory1 = field(
+    agent_voucher_history: AgentVoucherHistory1 | None = field(
         default=None,
         metadata={
             "name": "AgentVoucherHistory",
@@ -151,7 +151,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    guarantee: None | TypeGuaranteeInformationHistory1 = field(
+    guarantee: TypeGuaranteeInformationHistory1 | None = field(
         default=None,
         metadata={
             "name": "Guarantee",
@@ -159,7 +159,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    voucher: None | TypeVoucherInformationHistory1 = field(
+    voucher: TypeVoucherInformationHistory1 | None = field(
         default=None,
         metadata={
             "name": "Voucher",
@@ -167,7 +167,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    cash: None | str = field(
+    cash: str | None = field(
         default=None,
         metadata={
             "name": "Cash",
@@ -175,14 +175,14 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    type_value: None | object = field(
+    type_value: object | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -191,7 +191,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "max_length": 255,
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",
@@ -200,7 +200,7 @@ class TypeFormOfPaymentHistory1(TypeKeyElement1):
             "max_inclusive": 99,
         },
     )
-    owner_id: None | int = field(
+    owner_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerID",

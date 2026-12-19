@@ -27,7 +27,7 @@ class AdvResTicketingType:
             or response.
     """
 
-    adv_reservation: None | AdvResTicketingType.AdvReservation = field(
+    adv_reservation: AdvResTicketingType.AdvReservation | None = field(
         default=None,
         metadata={
             "name": "AdvReservation",
@@ -35,7 +35,7 @@ class AdvResTicketingType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    adv_ticketing: None | AdvResTicketingType.AdvTicketing = field(
+    adv_ticketing: AdvResTicketingType.AdvTicketing | None = field(
         default=None,
         metadata={
             "name": "AdvTicketing",
@@ -43,14 +43,14 @@ class AdvResTicketingType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    adv_res_ind: None | bool = field(
+    adv_res_ind: bool | None = field(
         default=None,
         metadata={
             "name": "AdvResInd",
             "type": "Attribute",
         },
     )
-    adv_ticketing_ind: None | bool = field(
+    adv_ticketing_ind: bool | None = field(
         default=None,
         metadata={
             "name": "AdvTicketingInd",
@@ -72,14 +72,14 @@ class AdvResTicketingType:
                 to be applied to the LatestPeriod value.
         """
 
-        latest_time_of_day: None | str | XmlTime = field(
+        latest_time_of_day: str | XmlTime | None = field(
             default=None,
             metadata={
                 "name": "LatestTimeOfDay",
                 "type": "Attribute",
             },
         )
-        latest_period: None | str = field(
+        latest_period: str | None = field(
             default=None,
             metadata={
                 "name": "LatestPeriod",
@@ -87,7 +87,7 @@ class AdvResTicketingType:
                 "pattern": r"[0-9]{1,3}",
             },
         )
-        latest_unit: None | StayUnitType = field(
+        latest_unit: StayUnitType | None = field(
             default=None,
             metadata={
                 "name": "LatestUnit",
@@ -119,14 +119,14 @@ class AdvResTicketingType:
                 that a ticket must be purchased.
         """
 
-        from_res_time_of_day: None | str | XmlTime = field(
+        from_res_time_of_day: str | XmlTime | None = field(
             default=None,
             metadata={
                 "name": "FromResTimeOfDay",
                 "type": "Attribute",
             },
         )
-        from_res_period: None | str = field(
+        from_res_period: str | None = field(
             default=None,
             metadata={
                 "name": "FromResPeriod",
@@ -134,21 +134,21 @@ class AdvResTicketingType:
                 "pattern": r"[0-9]{1,3}",
             },
         )
-        from_res_unit: None | StayUnitType = field(
+        from_res_unit: StayUnitType | None = field(
             default=None,
             metadata={
                 "name": "FromResUnit",
                 "type": "Attribute",
             },
         )
-        from_depart_time_of_day: None | str | XmlTime = field(
+        from_depart_time_of_day: str | XmlTime | None = field(
             default=None,
             metadata={
                 "name": "FromDepartTimeOfDay",
                 "type": "Attribute",
             },
         )
-        from_depart_period: None | str = field(
+        from_depart_period: str | None = field(
             default=None,
             metadata={
                 "name": "FromDepartPeriod",
@@ -156,7 +156,7 @@ class AdvResTicketingType:
                 "pattern": r"[0-9]{1,3}",
             },
         )
-        from_depart_unit: None | StayUnitType = field(
+        from_depart_unit: StayUnitType | None = field(
             default=None,
             metadata={
                 "name": "FromDepartUnit",

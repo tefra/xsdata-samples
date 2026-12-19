@@ -12,7 +12,7 @@ class NaturalLanguageStringStructure:
             "min_length": 1,
         }
     )
-    lang: None | str = field(
+    lang: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

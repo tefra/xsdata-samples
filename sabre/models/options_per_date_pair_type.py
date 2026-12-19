@@ -22,7 +22,7 @@ class OptionsPerDatePairType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
         }
     )
-    return_value: None | str = field(
+    return_value: str | None = field(
         default=None,
         metadata={
             "name": "Return",

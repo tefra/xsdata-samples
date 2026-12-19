@@ -36,7 +36,7 @@ class Journal:
             "type": "Element",
         }
     )
-    journal_issue: None | JournalIssue = field(
+    journal_issue: JournalIssue | None = field(
         default=None,
         metadata={
             "type": "Element",

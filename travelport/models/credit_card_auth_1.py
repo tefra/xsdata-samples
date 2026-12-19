@@ -37,28 +37,28 @@ class CreditCardAuth1:
         name = "CreditCardAuth"
         namespace = "http://www.travelport.com/schema/common_v52_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    payment_ref: None | str = field(
+    payment_ref: str | None = field(
         default=None,
         metadata={
             "name": "PaymentRef",
             "type": "Attribute",
         },
     )
-    trans_id: None | str = field(
+    trans_id: str | None = field(
         default=None,
         metadata={
             "name": "TransId",
             "type": "Attribute",
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",
@@ -73,7 +73,7 @@ class CreditCardAuth1:
             "type": "Attribute",
         }
     )
-    auth_code: None | str = field(
+    auth_code: str | None = field(
         default=None,
         metadata={
             "name": "AuthCode",
@@ -86,28 +86,28 @@ class CreditCardAuth1:
             "type": "Attribute",
         }
     )
-    avsresult_code: None | str = field(
+    avsresult_code: str | None = field(
         default=None,
         metadata={
             "name": "AVSResultCode",
             "type": "Attribute",
         },
     )
-    message: None | str = field(
+    message: str | None = field(
         default=None,
         metadata={
             "name": "Message",
             "type": "Attribute",
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    form_of_payment_ref: None | str = field(
+    form_of_payment_ref: str | None = field(
         default=None,
         metadata={
             "name": "FormOfPaymentRef",

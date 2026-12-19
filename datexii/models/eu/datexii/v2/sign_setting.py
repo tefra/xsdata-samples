@@ -23,7 +23,7 @@ class SignSetting(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    sign_setting_extension: None | ExtensionType = field(
+    sign_setting_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "signSettingExtension",

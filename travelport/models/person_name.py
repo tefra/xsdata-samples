@@ -23,7 +23,7 @@ class PersonName:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    first: None | str = field(
+    first: str | None = field(
         default=None,
         metadata={
             "name": "First",
@@ -40,7 +40,7 @@ class PersonName:
             "max_length": 64,
         }
     )
-    prefix: None | str = field(
+    prefix: str | None = field(
         default=None,
         metadata={
             "name": "Prefix",

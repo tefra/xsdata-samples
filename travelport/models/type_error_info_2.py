@@ -51,7 +51,7 @@ class TypeErrorInfo2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         }
     )
-    trace_id: None | str = field(
+    trace_id: str | None = field(
         default=None,
         metadata={
             "name": "TraceId",
@@ -59,7 +59,7 @@ class TypeErrorInfo2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    command_history: None | str = field(
+    command_history: str | None = field(
         default=None,
         metadata={
             "name": "CommandHistory",
@@ -67,7 +67,7 @@ class TypeErrorInfo2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    auxdata: None | Auxdata2 = field(
+    auxdata: Auxdata2 | None = field(
         default=None,
         metadata={
             "name": "Auxdata",
@@ -75,7 +75,7 @@ class TypeErrorInfo2:
             "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
         },
     )
-    stack_trace: None | str = field(
+    stack_trace: str | None = field(
         default=None,
         metadata={
             "name": "StackTrace",

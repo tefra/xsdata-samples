@@ -23,19 +23,19 @@ class Bld:
             "type": "Attribute",
         }
     )
-    prm: None | str = field(
+    prm: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    lrg: None | str = field(
+    lrg: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    alt: None | str = field(
+    alt: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -48,7 +48,7 @@ class Bld:
             "required": True,
         },
     )
-    mrk: None | str = field(
+    mrk: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

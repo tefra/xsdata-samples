@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class NumberWithAccuracyType(NumericType):
-    accuracy: None | AccuracyCodeList = field(
+    accuracy: AccuracyCodeList | None = field(
         default=None,
         metadata={
             "name": "Accuracy",

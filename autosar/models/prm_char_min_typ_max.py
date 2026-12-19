@@ -31,7 +31,7 @@ class PrmCharMinTypMax:
     class Meta:
         name = "PRM-CHAR-MIN-TYP-MAX"
 
-    min: None | NumericalValue = field(
+    min: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "MIN",
@@ -39,7 +39,7 @@ class PrmCharMinTypMax:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    typ: None | NumericalValue = field(
+    typ: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "TYP",
@@ -47,7 +47,7 @@ class PrmCharMinTypMax:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max: None | NumericalValue = field(
+    max: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "MAX",
@@ -55,14 +55,14 @@ class PrmCharMinTypMax:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

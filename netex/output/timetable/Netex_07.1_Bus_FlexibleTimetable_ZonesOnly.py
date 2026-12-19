@@ -171,7 +171,7 @@ obj = PublicationDelivery(
                                                                     12345.76,
                                                                 ]
                                                             ),
-                                                            precision=Decimal('12')
+                                                            precision=Decimal(12)
                                                         )
                                                     ),
                                                     polygon_or_multi_surface=Polygon(
@@ -261,7 +261,7 @@ obj = PublicationDelivery(
                                                                     2344.2,
                                                                 ]
                                                             ),
-                                                            precision=Decimal('12')
+                                                            precision=Decimal(12)
                                                         )
                                                     ),
                                                     polygon_or_multi_surface=Polygon(
@@ -318,7 +318,7 @@ obj = PublicationDelivery(
                                                                     12345.76,
                                                                 ]
                                                             ),
-                                                            precision=Decimal('12')
+                                                            precision=Decimal(12)
                                                         )
                                                     ),
                                                     polygon_or_multi_surface=Polygon(

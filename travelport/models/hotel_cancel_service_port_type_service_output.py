@@ -23,7 +23,7 @@ class HotelCancelServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        hotel_cancel_rsp: None | HotelCancelRsp = field(
+        hotel_cancel_rsp: HotelCancelRsp | None = field(
             default=None,
             metadata={
                 "name": "HotelCancelRsp",
@@ -31,7 +31,7 @@ class HotelCancelServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/universal_v52_0",
             },
         )
-        fault: None | HotelCancelServicePortTypeServiceOutput.Body.Fault = (
+        fault: HotelCancelServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class HotelCancelServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class HotelCancelServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | HotelCancelServicePortTypeServiceOutput.Body.Fault.Detail
+                HotelCancelServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class HotelCancelServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

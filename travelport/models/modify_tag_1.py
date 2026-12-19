@@ -33,7 +33,7 @@ class ModifyTag1:
             "type": "Attribute",
         }
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -42,7 +42,7 @@ class ModifyTag1:
             "max_length": 50,
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -51,7 +51,7 @@ class ModifyTag1:
             "max_length": 50,
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -60,7 +60,7 @@ class ModifyTag1:
             "max_length": 255,
         },
     )
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",

@@ -59,7 +59,7 @@ class SeatMapRsp(BaseRsp1):
             "max_occurs": 99,
         },
     )
-    cabin_class: None | CabinClass1 = field(
+    cabin_class: CabinClass1 | None = field(
         default=None,
         metadata={
             "name": "CabinClass",
@@ -83,14 +83,14 @@ class SeatMapRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
             "type": "Element",
         },
     )
-    remark: None | Remark1 = field(
+    remark: Remark1 | None = field(
         default=None,
         metadata={
             "name": "Remark",
@@ -123,14 +123,14 @@ class SeatMapRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    copyright: None | str = field(
+    copyright: str | None = field(
         default=None,
         metadata={
             "name": "Copyright",
             "type": "Element",
         },
     )
-    group_seat_price: None | str = field(
+    group_seat_price: str | None = field(
         default=None,
         metadata={
             "name": "GroupSeatPrice",

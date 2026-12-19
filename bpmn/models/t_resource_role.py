@@ -15,7 +15,7 @@ class TResourceRole(TBaseElement):
     class Meta:
         name = "tResourceRole"
 
-    resource_ref: None | QName = field(
+    resource_ref: QName | None = field(
         default=None,
         metadata={
             "name": "resourceRef",
@@ -31,7 +31,7 @@ class TResourceRole(TBaseElement):
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    resource_assignment_expression: None | ResourceAssignmentExpression = (
+    resource_assignment_expression: ResourceAssignmentExpression | None = (
         field(
             default=None,
             metadata={
@@ -41,7 +41,7 @@ class TResourceRole(TBaseElement):
             },
         )
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

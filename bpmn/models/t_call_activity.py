@@ -13,7 +13,7 @@ class TCallActivity(TActivity):
     class Meta:
         name = "tCallActivity"
 
-    called_element: None | QName = field(
+    called_element: QName | None = field(
         default=None,
         metadata={
             "name": "calledElement",

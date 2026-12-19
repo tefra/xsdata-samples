@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfProductCategoryStructure(TypeOfEntityVersionStructure):
-    external_product_category_ref: None | ExternalObjectRefStructure = field(
+    external_product_category_ref: ExternalObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "ExternalProductCategoryRef",
@@ -19,7 +19,7 @@ class TypeOfProductCategoryStructure(TypeOfEntityVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",

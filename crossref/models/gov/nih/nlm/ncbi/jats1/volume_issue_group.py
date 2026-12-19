@@ -41,7 +41,7 @@ class VolumeIssueGroup:
             "type": "Element",
         },
     )
-    volume_series: None | VolumeSeries = field(
+    volume_series: VolumeSeries | None = field(
         default=None,
         metadata={
             "name": "volume-series",
@@ -82,41 +82,41 @@ class VolumeIssueGroup:
             "type": "Element",
         },
     )
-    issue_part: None | IssuePart = field(
+    issue_part: IssuePart | None = field(
         default=None,
         metadata={
             "name": "issue-part",
             "type": "Element",
         },
     )
-    content_type: None | str = field(
+    content_type: str | None = field(
         default=None,
         metadata={
             "name": "content-type",
             "type": "Attribute",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

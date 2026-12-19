@@ -61,8 +61,7 @@ class PointOnSectionVersionedChildStructure(
         name = "PointOnSection_VersionedChildStructure"
 
     choice_1: (
-        None
-        | VehicleMeetingPointRef
+        VehicleMeetingPointRef
         | WirePointRef
         | RoadPointRef
         | RailwayPointRef
@@ -95,6 +94,7 @@ class PointOnSectionVersionedChildStructure(
         | BeaconPoint
         | ActivationPoint
         | Point2
+        | None
     ) = field(
         default=None,
         metadata={
@@ -269,8 +269,7 @@ class PointOnSectionVersionedChildStructure(
         },
     )
     link_ref_or_infrastructure_link_ref: (
-        None
-        | OnwardVehicleMeetingLinkRef
+        OnwardVehicleMeetingLinkRef
         | VehicleMeetingLinkRef
         | ServiceLinkRef
         | LineLinkRef
@@ -281,6 +280,7 @@ class PointOnSectionVersionedChildStructure(
         | ActivationLinkRef
         | PathLinkRef
         | RouteLinkRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -344,7 +344,7 @@ class PointOnSectionVersionedChildStructure(
             ),
         },
     )
-    reverse: None | bool = field(
+    reverse: bool | None = field(
         default=None,
         metadata={
             "name": "Reverse",

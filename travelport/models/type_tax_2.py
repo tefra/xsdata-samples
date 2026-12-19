@@ -10,14 +10,14 @@ class TypeTax2:
     class Meta:
         name = "typeTax"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",

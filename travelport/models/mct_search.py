@@ -26,7 +26,7 @@ class MctSearch:
             "white_space": "collapse",
         }
     )
-    depart_station: None | str = field(
+    depart_station: str | None = field(
         default=None,
         metadata={
             "name": "DepartStation",
@@ -35,14 +35,14 @@ class MctSearch:
             "white_space": "collapse",
         },
     )
-    connection: None | TypeMctConnection = field(
+    connection: TypeMctConnection | None = field(
         default=None,
         metadata={
             "name": "Connection",
             "type": "Attribute",
         },
     )
-    arrive_carrier: None | str = field(
+    arrive_carrier: str | None = field(
         default=None,
         metadata={
             "name": "ArriveCarrier",
@@ -50,7 +50,7 @@ class MctSearch:
             "length": 2,
         },
     )
-    depart_carrier: None | str = field(
+    depart_carrier: str | None = field(
         default=None,
         metadata={
             "name": "DepartCarrier",
@@ -58,21 +58,21 @@ class MctSearch:
             "length": 2,
         },
     )
-    arrive_flight: None | str = field(
+    arrive_flight: str | None = field(
         default=None,
         metadata={
             "name": "ArriveFlight",
             "type": "Attribute",
         },
     )
-    depart_flight: None | str = field(
+    depart_flight: str | None = field(
         default=None,
         metadata={
             "name": "DepartFlight",
             "type": "Attribute",
         },
     )
-    previous_station: None | str = field(
+    previous_station: str | None = field(
         default=None,
         metadata={
             "name": "PreviousStation",
@@ -81,7 +81,7 @@ class MctSearch:
             "white_space": "collapse",
         },
     )
-    next_station: None | str = field(
+    next_station: str | None = field(
         default=None,
         metadata={
             "name": "NextStation",
@@ -90,7 +90,7 @@ class MctSearch:
             "white_space": "collapse",
         },
     )
-    previous_country: None | str = field(
+    previous_country: str | None = field(
         default=None,
         metadata={
             "name": "PreviousCountry",
@@ -98,7 +98,7 @@ class MctSearch:
             "length": 2,
         },
     )
-    next_country: None | str = field(
+    next_country: str | None = field(
         default=None,
         metadata={
             "name": "NextCountry",
@@ -106,7 +106,7 @@ class MctSearch:
             "length": 2,
         },
     )
-    previous_state: None | str = field(
+    previous_state: str | None = field(
         default=None,
         metadata={
             "name": "PreviousState",
@@ -114,7 +114,7 @@ class MctSearch:
             "max_length": 6,
         },
     )
-    next_state: None | str = field(
+    next_state: str | None = field(
         default=None,
         metadata={
             "name": "NextState",
@@ -122,7 +122,7 @@ class MctSearch:
             "max_length": 6,
         },
     )
-    travel_date: None | XmlDate = field(
+    travel_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TravelDate",

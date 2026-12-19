@@ -26,7 +26,7 @@ class FrontingInvolvementType(OrganisationInvolvementType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    fronting_agreement_identifier: None | Idtype = field(
+    fronting_agreement_identifier: Idtype | None = field(
         default=None,
         metadata={
             "name": "FrontingAgreementIdentifier",

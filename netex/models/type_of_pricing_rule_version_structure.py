@@ -13,7 +13,7 @@ class TypeOfPricingRuleVersionStructure(TypeOfValueVersionStructure):
     class Meta:
         name = "TypeOfPricingRule_VersionStructure"
 
-    tax_category: None | TaxCategoryEnumeration = field(
+    tax_category: TaxCategoryEnumeration | None = field(
         default=None,
         metadata={
             "name": "TaxCategory",

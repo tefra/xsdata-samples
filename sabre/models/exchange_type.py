@@ -70,7 +70,7 @@ class ExchangeType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    travel_preferences: None | ExchangeAirSearchPrefsType = field(
+    travel_preferences: ExchangeAirSearchPrefsType | None = field(
         default=None,
         metadata={
             "name": "TravelPreferences",
@@ -85,7 +85,7 @@ class ExchangeType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    tpa_extensions: None | ExchangeTpaExtensionsType = field(
+    tpa_extensions: ExchangeTpaExtensionsType | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -100,7 +100,7 @@ class ExchangeType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?",
         }
     )
-    exchanged_tkt_issue_date_time: None | str = field(
+    exchanged_tkt_issue_date_time: str | None = field(
         default=None,
         metadata={
             "name": "ExchangedTktIssueDateTime",
@@ -108,7 +108,7 @@ class ExchangeType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?",
         },
     )
-    previous_exchange_date_time: None | str = field(
+    previous_exchange_date_time: str | None = field(
         default=None,
         metadata={
             "name": "PreviousExchangeDateTime",
@@ -116,14 +116,14 @@ class ExchangeType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?",
         },
     )
-    number_of_tax_boxes: None | int = field(
+    number_of_tax_boxes: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfTaxBoxes",
             "type": "Attribute",
         },
     )
-    bypass_advance_purchase_option: None | str = field(
+    bypass_advance_purchase_option: str | None = field(
         default=None,
         metadata={
             "name": "BypassAdvancePurchaseOption",

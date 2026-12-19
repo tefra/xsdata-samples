@@ -27,7 +27,7 @@ class ModalLinkRefByValue2Structure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    type_of_link_ref: None | TypeOfLinkRef = field(
+    type_of_link_ref: TypeOfLinkRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfLinkRef",
@@ -35,7 +35,7 @@ class ModalLinkRefByValue2Structure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vehicle_mode: None | VehicleMode = field(
+    vehicle_mode: VehicleMode | None = field(
         default=None,
         metadata={
             "name": "VehicleMode",
@@ -43,26 +43,26 @@ class ModalLinkRefByValue2Structure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name_of_class: None | str = field(
+    name_of_class: str | None = field(
         default=None,
         metadata={
             "name": "nameOfClass",
             "type": "Attribute",
         },
     )
-    created: None | XmlDateTime = field(
+    created: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    changed: None | XmlDateTime = field(
+    changed: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    version: None | str = field(
+    version: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

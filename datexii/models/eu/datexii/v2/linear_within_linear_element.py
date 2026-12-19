@@ -46,7 +46,7 @@ class LinearWithinLinearElement:
     :ivar linear_within_linear_element_extension:
     """
 
-    administrative_area_of_linear_section: None | MultilingualString = field(
+    administrative_area_of_linear_section: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "administrativeAreaOfLinearSection",
@@ -54,7 +54,7 @@ class LinearWithinLinearElement:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    direction_bound_on_linear_section: None | DirectionEnum = field(
+    direction_bound_on_linear_section: DirectionEnum | None = field(
         default=None,
         metadata={
             "name": "directionBoundOnLinearSection",
@@ -63,7 +63,7 @@ class LinearWithinLinearElement:
         },
     )
     direction_relative_on_linear_section: (
-        None | LinearReferencingDirectionEnum
+        LinearReferencingDirectionEnum | None
     ) = field(
         default=None,
         metadata={
@@ -72,7 +72,7 @@ class LinearWithinLinearElement:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    height_grade_of_linear_section: None | HeightGradeEnum = field(
+    height_grade_of_linear_section: HeightGradeEnum | None = field(
         default=None,
         metadata={
             "name": "heightGradeOfLinearSection",
@@ -101,7 +101,7 @@ class LinearWithinLinearElement:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    linear_within_linear_element_extension: None | ExtensionType = field(
+    linear_within_linear_element_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "linearWithinLinearElementExtension",

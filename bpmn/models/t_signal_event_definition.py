@@ -13,7 +13,7 @@ class TSignalEventDefinition(TEventDefinition):
     class Meta:
         name = "tSignalEventDefinition"
 
-    signal_ref: None | QName = field(
+    signal_ref: QName | None = field(
         default=None,
         metadata={
             "name": "signalRef",

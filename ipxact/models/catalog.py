@@ -59,93 +59,93 @@ class Catalog:
             "type": "Element",
         }
     )
-    display_name: None | str = field(
+    display_name: str | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    catalogs: None | IpxactFilesType = field(
+    catalogs: IpxactFilesType | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    bus_definitions: None | IpxactFilesType = field(
+    bus_definitions: IpxactFilesType | None = field(
         default=None,
         metadata={
             "name": "busDefinitions",
             "type": "Element",
         },
     )
-    abstraction_definitions: None | IpxactFilesType = field(
+    abstraction_definitions: IpxactFilesType | None = field(
         default=None,
         metadata={
             "name": "abstractionDefinitions",
             "type": "Element",
         },
     )
-    components: None | IpxactFilesType = field(
+    components: IpxactFilesType | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    abstractors: None | IpxactFilesType = field(
+    abstractors: IpxactFilesType | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    designs: None | IpxactFilesType = field(
+    designs: IpxactFilesType | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    design_configurations: None | IpxactFilesType = field(
+    design_configurations: IpxactFilesType | None = field(
         default=None,
         metadata={
             "name": "designConfigurations",
             "type": "Element",
         },
     )
-    generator_chains: None | IpxactFilesType = field(
+    generator_chains: IpxactFilesType | None = field(
         default=None,
         metadata={
             "name": "generatorChains",
             "type": "Element",
         },
     )
-    type_definitions: None | IpxactFilesType = field(
+    type_definitions: IpxactFilesType | None = field(
         default=None,
         metadata={
             "name": "typeDefinitions",
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

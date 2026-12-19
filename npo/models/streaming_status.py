@@ -13,14 +13,14 @@ class StreamingStatus:
         name = "streamingStatus"
         namespace = "urn:vpro:media:2009"
 
-    with_drm: None | StreamingStatusValue = field(
+    with_drm: StreamingStatusValue | None = field(
         default=None,
         metadata={
             "name": "withDrm",
             "type": "Attribute",
         },
     )
-    without_drm: None | StreamingStatusValue = field(
+    without_drm: StreamingStatusValue | None = field(
         default=None,
         metadata={
             "name": "withoutDrm",

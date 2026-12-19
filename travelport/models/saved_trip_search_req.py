@@ -33,56 +33,56 @@ class SavedTripSearchReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    saved_trip_search_modifiers: None | SavedTripSearchModifiers = field(
+    saved_trip_search_modifiers: SavedTripSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "SavedTripSearchModifiers",
             "type": "Element",
         },
     )
-    traveler_criteria: None | TravelerCriteria1 = field(
+    traveler_criteria: TravelerCriteria1 | None = field(
         default=None,
         metadata={
             "name": "TravelerCriteria",
             "type": "Element",
         },
     )
-    search_agent: None | SearchAgent = field(
+    search_agent: SearchAgent | None = field(
         default=None,
         metadata={
             "name": "SearchAgent",
             "type": "Element",
         },
     )
-    air_reservation_criteria: None | AirReservationCriteria = field(
+    air_reservation_criteria: AirReservationCriteria | None = field(
         default=None,
         metadata={
             "name": "AirReservationCriteria",
             "type": "Element",
         },
     )
-    hotel_reservation_criteria: None | HotelReservationCriteria = field(
+    hotel_reservation_criteria: HotelReservationCriteria | None = field(
         default=None,
         metadata={
             "name": "HotelReservationCriteria",
             "type": "Element",
         },
     )
-    vehicle_reservation_criteria: None | VehicleReservationCriteria = field(
+    vehicle_reservation_criteria: VehicleReservationCriteria | None = field(
         default=None,
         metadata={
             "name": "VehicleReservationCriteria",
             "type": "Element",
         },
     )
-    rail_reservation_criteria: None | RailReservationCriteria = field(
+    rail_reservation_criteria: RailReservationCriteria | None = field(
         default=None,
         metadata={
             "name": "RailReservationCriteria",
             "type": "Element",
         },
     )
-    record_status: None | TypeSavedTripRecordStatus = field(
+    record_status: TypeSavedTripRecordStatus | None = field(
         default=None,
         metadata={
             "name": "RecordStatus",

@@ -41,35 +41,35 @@ class FareNote:
             "type": "Attribute",
         }
     )
-    precedence: None | int = field(
+    precedence: int | None = field(
         default=None,
         metadata={
             "name": "Precedence",
             "type": "Attribute",
         },
     )
-    note_name: None | str = field(
+    note_name: str | None = field(
         default=None,
         metadata={
             "name": "NoteName",
             "type": "Attribute",
         },
     )
-    fare_info_message_ref: None | str = field(
+    fare_info_message_ref: str | None = field(
         default=None,
         metadata={
             "name": "FareInfoMessageRef",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

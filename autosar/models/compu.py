@@ -39,7 +39,7 @@ class Compu:
     class Meta:
         name = "COMPU"
 
-    compu_scales: None | Compu.CompuScales = field(
+    compu_scales: Compu.CompuScales | None = field(
         default=None,
         metadata={
             "name": "COMPU-SCALES",
@@ -47,7 +47,7 @@ class Compu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    compu_default_value: None | CompuConst = field(
+    compu_default_value: CompuConst | None = field(
         default=None,
         metadata={
             "name": "COMPU-DEFAULT-VALUE",
@@ -55,14 +55,14 @@ class Compu:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

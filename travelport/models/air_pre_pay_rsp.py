@@ -38,7 +38,7 @@ class AirPrePayRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    max_results: None | int = field(
+    max_results: int | None = field(
         default=None,
         metadata={
             "name": "MaxResults",
@@ -47,14 +47,14 @@ class AirPrePayRsp(BaseRsp1):
             "max_inclusive": 200,
         },
     )
-    more_indicator: None | bool = field(
+    more_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "MoreIndicator",
             "type": "Attribute",
         },
     )
-    more_data_start_index: None | str = field(
+    more_data_start_index: str | None = field(
         default=None,
         metadata={
             "name": "MoreDataStartIndex",

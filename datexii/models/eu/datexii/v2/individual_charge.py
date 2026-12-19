@@ -36,7 +36,7 @@ class IndividualCharge:
     :ivar individual_charge_extension:
     """
 
-    charge_band_reference: None | ChargeBandVersionedReference = field(
+    charge_band_reference: ChargeBandVersionedReference | None = field(
         default=None,
         metadata={
             "name": "chargeBandReference",
@@ -53,7 +53,7 @@ class IndividualCharge:
             "fraction_digits": 2,
         }
     )
-    charge_currency: None | CurrencyEnum = field(
+    charge_currency: CurrencyEnum | None = field(
         default=None,
         metadata={
             "name": "chargeCurrency",
@@ -61,7 +61,7 @@ class IndividualCharge:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    used_means_of_payment: None | MeansOfPaymentEnum = field(
+    used_means_of_payment: MeansOfPaymentEnum | None = field(
         default=None,
         metadata={
             "name": "usedMeansOfPayment",
@@ -69,7 +69,7 @@ class IndividualCharge:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    with_reservation: None | bool = field(
+    with_reservation: bool | None = field(
         default=None,
         metadata={
             "name": "withReservation",
@@ -77,7 +77,7 @@ class IndividualCharge:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    used_payment_card: None | UsedPaymentCard = field(
+    used_payment_card: UsedPaymentCard | None = field(
         default=None,
         metadata={
             "name": "usedPaymentCard",
@@ -85,7 +85,7 @@ class IndividualCharge:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    individual_charge_extension: None | ExtensionType = field(
+    individual_charge_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "individualChargeExtension",

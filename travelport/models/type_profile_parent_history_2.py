@@ -28,28 +28,28 @@ class TypeProfileParentHistory2:
     class Meta:
         name = "typeProfileParentHistory"
 
-    profile_id: None | int = field(
+    profile_id: int | None = field(
         default=None,
         metadata={
             "name": "ProfileID",
             "type": "Attribute",
         },
     )
-    profile_type: None | TypeProfileType7 = field(
+    profile_type: TypeProfileType7 | None = field(
         default=None,
         metadata={
             "name": "ProfileType",
             "type": "Attribute",
         },
     )
-    profile_name: None | str = field(
+    profile_name: str | None = field(
         default=None,
         metadata={
             "name": "ProfileName",
             "type": "Attribute",
         },
     )
-    provisioning_code: None | str = field(
+    provisioning_code: str | None = field(
         default=None,
         metadata={
             "name": "ProvisioningCode",

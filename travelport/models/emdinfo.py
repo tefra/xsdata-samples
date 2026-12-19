@@ -93,7 +93,7 @@ class Emdinfo:
             "max_occurs": 999,
         },
     )
-    payment: None | Payment1 = field(
+    payment: Payment1 | None = field(
         default=None,
         metadata={
             "name": "Payment",
@@ -101,7 +101,7 @@ class Emdinfo:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    form_of_payment: None | FormOfPayment1 = field(
+    form_of_payment: FormOfPayment1 | None = field(
         default=None,
         metadata={
             "name": "FormOfPayment",
@@ -109,7 +109,7 @@ class Emdinfo:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    emdpricing_info: None | EmdpricingInfo = field(
+    emdpricing_info: EmdpricingInfo | None = field(
         default=None,
         metadata={
             "name": "EMDPricingInfo",
@@ -124,14 +124,14 @@ class Emdinfo:
             "max_occurs": 999,
         },
     )
-    fare_calc: None | FareCalc = field(
+    fare_calc: FareCalc | None = field(
         default=None,
         metadata={
             "name": "FareCalc",
             "type": "Element",
         },
     )
-    emdcommission: None | Emdcommission = field(
+    emdcommission: Emdcommission | None = field(
         default=None,
         metadata={
             "name": "EMDCommission",
@@ -153,7 +153,7 @@ class Emdinfo:
             "max_length": 15,
         }
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
@@ -162,21 +162,21 @@ class Emdinfo:
             "max_length": 5,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus1 = field(
+    el_stat: TypeElementStatus1 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

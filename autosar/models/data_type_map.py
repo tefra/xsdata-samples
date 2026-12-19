@@ -38,7 +38,7 @@ class DataTypeMap:
     class Meta:
         name = "DATA-TYPE-MAP"
 
-    application_data_type_ref: None | DataTypeMap.ApplicationDataTypeRef = (
+    application_data_type_ref: DataTypeMap.ApplicationDataTypeRef | None = (
         field(
             default=None,
             metadata={
@@ -49,7 +49,7 @@ class DataTypeMap:
         )
     )
     implementation_data_type_ref: (
-        None | DataTypeMap.ImplementationDataTypeRef
+        DataTypeMap.ImplementationDataTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -58,14 +58,14 @@ class DataTypeMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

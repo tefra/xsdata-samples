@@ -31,7 +31,7 @@ class FlightArrivalInformation:
             "length": 2,
         }
     )
-    flight_number: None | str = field(
+    flight_number: str | None = field(
         default=None,
         metadata={
             "name": "FlightNumber",
@@ -39,7 +39,7 @@ class FlightArrivalInformation:
             "max_length": 30,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

@@ -70,7 +70,7 @@ class NetworkManagement(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    automatically_initiated: None | bool = field(
+    automatically_initiated: bool | None = field(
         default=None,
         metadata={
             "name": "automaticallyInitiated",
@@ -86,7 +86,7 @@ class NetworkManagement(OperatorAction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    network_management_extension: None | ExtensionType = field(
+    network_management_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "networkManagementExtension",

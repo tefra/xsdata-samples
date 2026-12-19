@@ -28,7 +28,7 @@ class Restriction5:
             "type": "Attribute",
         }
     )
-    reason: None | str = field(
+    reason: str | None = field(
         default=None,
         metadata={
             "name": "Reason",

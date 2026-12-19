@@ -38,7 +38,7 @@ class RiskElementInvolvementType(RiskInvolvement):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         }
     )
-    validity: None | TimePeriodType = field(
+    validity: TimePeriodType | None = field(
         default=None,
         metadata={
             "name": "Validity",
@@ -46,7 +46,7 @@ class RiskElementInvolvementType(RiskInvolvement):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    classification_code: None | ClassificationType = field(
+    classification_code: ClassificationType | None = field(
         default=None,
         metadata={
             "name": "ClassificationCode",
@@ -54,7 +54,7 @@ class RiskElementInvolvementType(RiskInvolvement):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    engineering_car_ear: None | EngineeringCarEarType = field(
+    engineering_car_ear: EngineeringCarEarType | None = field(
         default=None,
         metadata={
             "name": "EngineeringCarEar",
@@ -62,7 +62,7 @@ class RiskElementInvolvementType(RiskInvolvement):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    engineering_mb: None | EngineeringMbType = field(
+    engineering_mb: EngineeringMbType | None = field(
         default=None,
         metadata={
             "name": "EngineeringMb",
@@ -70,7 +70,7 @@ class RiskElementInvolvementType(RiskInvolvement):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    engineering_pm: None | EngineeringPmType = field(
+    engineering_pm: EngineeringPmType | None = field(
         default=None,
         metadata={
             "name": "EngineeringPm",

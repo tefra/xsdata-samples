@@ -536,7 +536,7 @@ obj = PublicationDelivery(
                                                                     ),
                                                                     allowed=ResellTypeEnumeration.PARTIAL,
                                                                     only_at_certain_distribution_points=True,
-                                                                    exchangable_until_any_time_or_exchangable_until_duration_or_exchangable_until_percent_use=Decimal('80'),
+                                                                    exchangable_until_any_time_or_exchangable_until_duration_or_exchangable_until_percent_use=Decimal(80),
                                                                     has_fee=True,
                                                                     refund_type=RefundTypeEnumeration.CANCELLATION,
                                                                     refund_policy=[
@@ -842,7 +842,7 @@ obj = PublicationDelivery(
                                                                     value='Initial purchase of carnet'
                                                                 ),
                                                                 date=XmlDateTime(2020, 9, 6, 1, 7, 0),
-                                                                amount=Decimal('10000'),
+                                                                amount=Decimal(10000),
                                                                 currency='NOK',
                                                                 payment_method=PaymentMethodEnumeration.DEBIT_CARD,
                                                                 travel_specifications=TravelSpecificationsRelStructure(
@@ -850,7 +850,7 @@ obj = PublicationDelivery(
                                                                         TravelSpecification1(
                                                                             id='ENT:5781234501',
                                                                             version='1',
-                                                                            units=Decimal('380'),
+                                                                            units=Decimal(380),
                                                                             start_of_validity=XmlDateTime(2020, 1, 1, 7, 5, 0),
                                                                             end_of_validity=XmlDateTime(2020, 12, 31, 16, 0, 0),
                                                                             specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(
@@ -900,7 +900,7 @@ obj = PublicationDelivery(
                                                                                     TravelSpecification1(
                                                                                         id='ENX:1234@school_transport',
                                                                                         version='1',
-                                                                                        units=Decimal('380'),
+                                                                                        units=Decimal(380),
                                                                                         start_of_validity=XmlDateTime(2020, 1, 1, 7, 5, 0),
                                                                                         end_of_validity=XmlDateTime(2020, 12, 31, 16, 0, 0),
                                                                                         specific_parameter_assignments=SpecificParameterAssignmentsRelStructure(

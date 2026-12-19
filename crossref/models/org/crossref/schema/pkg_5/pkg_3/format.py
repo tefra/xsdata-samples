@@ -26,7 +26,7 @@ class Format:
             "max_length": 130,
         }
     )
-    mime_type: None | FormatMimeType = field(
+    mime_type: FormatMimeType | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LocaleStructure:
-    time_zone_offset: None | Decimal = field(
+    time_zone_offset: Decimal | None = field(
         default=None,
         metadata={
             "name": "TimeZoneOffset",
@@ -19,7 +19,7 @@ class LocaleStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    time_zone: None | str = field(
+    time_zone: str | None = field(
         default=None,
         metadata={
             "name": "TimeZone",
@@ -27,7 +27,7 @@ class LocaleStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    summer_time_zone_offset: None | Decimal = field(
+    summer_time_zone_offset: Decimal | None = field(
         default=None,
         metadata={
             "name": "SummerTimeZoneOffset",
@@ -35,7 +35,7 @@ class LocaleStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    summer_time_zone: None | str = field(
+    summer_time_zone: str | None = field(
         default=None,
         metadata={
             "name": "SummerTimeZone",
@@ -43,7 +43,7 @@ class LocaleStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    default_language: None | str = field(
+    default_language: str | None = field(
         default=None,
         metadata={
             "name": "DefaultLanguage",
@@ -51,7 +51,7 @@ class LocaleStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    languages: None | LocaleStructure.Languages = field(
+    languages: LocaleStructure.Languages | None = field(
         default=None,
         metadata={
             "type": "Element",

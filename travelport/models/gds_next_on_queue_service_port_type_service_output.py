@@ -23,7 +23,7 @@ class GdsNextOnQueueServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        gds_next_on_queue_rsp: None | GdsNextOnQueueRsp = field(
+        gds_next_on_queue_rsp: GdsNextOnQueueRsp | None = field(
             default=None,
             metadata={
                 "name": "GdsNextOnQueueRsp",
@@ -31,7 +31,7 @@ class GdsNextOnQueueServicePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/gdsQueue_v52_0",
             },
         )
-        fault: None | GdsNextOnQueueServicePortTypeServiceOutput.Body.Fault = (
+        fault: GdsNextOnQueueServicePortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class GdsNextOnQueueServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class GdsNextOnQueueServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | GdsNextOnQueueServicePortTypeServiceOutput.Body.Fault.Detail
+                GdsNextOnQueueServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class GdsNextOnQueueServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

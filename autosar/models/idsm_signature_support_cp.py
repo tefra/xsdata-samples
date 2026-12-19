@@ -39,7 +39,7 @@ class IdsmSignatureSupportCp:
     class Meta:
         name = "IDSM-SIGNATURE-SUPPORT-CP"
 
-    authentication_ref: None | IdsmSignatureSupportCp.AuthenticationRef = (
+    authentication_ref: IdsmSignatureSupportCp.AuthenticationRef | None = (
         field(
             default=None,
             metadata={
@@ -50,7 +50,7 @@ class IdsmSignatureSupportCp:
         )
     )
     crypto_service_key_ref: (
-        None | IdsmSignatureSupportCp.CryptoServiceKeyRef
+        IdsmSignatureSupportCp.CryptoServiceKeyRef | None
     ) = field(
         default=None,
         metadata={
@@ -59,14 +59,14 @@ class IdsmSignatureSupportCp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

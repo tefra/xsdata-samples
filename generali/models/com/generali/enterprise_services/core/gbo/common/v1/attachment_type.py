@@ -37,7 +37,7 @@ class AttachmentType(BaseIdentifiedComponentType):
         external document.</description>
     """
 
-    size_measure: None | AttachmentTypeSizeMeasure = field(
+    size_measure: AttachmentTypeSizeMeasure | None = field(
         default=None,
         metadata={
             "name": "SizeMeasure",
@@ -45,7 +45,7 @@ class AttachmentType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    binary_object: None | BinaryObjectType = field(
+    binary_object: BinaryObjectType | None = field(
         default=None,
         metadata={
             "name": "BinaryObject",
@@ -53,7 +53,7 @@ class AttachmentType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
         },
     )
-    reference_uri: None | Uritype = field(
+    reference_uri: Uritype | None = field(
         default=None,
         metadata={
             "name": "ReferenceURI",

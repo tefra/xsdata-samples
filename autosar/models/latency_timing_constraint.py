@@ -124,7 +124,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | LatencyTimingConstraint.ShortNameFragments = (
+    short_name_fragments: LatencyTimingConstraint.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -134,7 +134,7 @@ class LatencyTimingConstraint:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -142,7 +142,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -150,7 +150,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -158,7 +158,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -166,7 +166,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -174,7 +174,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | LatencyTimingConstraint.Annotations = field(
+    annotations: LatencyTimingConstraint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -182,7 +182,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | LatencyTimingConstraint.TraceRefs = field(
+    trace_refs: LatencyTimingConstraint.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -190,7 +190,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    timing_condition_ref: None | LatencyTimingConstraint.TimingConditionRef = (
+    timing_condition_ref: LatencyTimingConstraint.TimingConditionRef | None = (
         field(
             default=None,
             metadata={
@@ -200,7 +200,7 @@ class LatencyTimingConstraint:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -208,7 +208,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    latency_constraint_type: None | LatencyConstraintTypeEnum = field(
+    latency_constraint_type: LatencyConstraintTypeEnum | None = field(
         default=None,
         metadata={
             "name": "LATENCY-CONSTRAINT-TYPE",
@@ -216,7 +216,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    scope_ref: None | LatencyTimingConstraint.ScopeRef = field(
+    scope_ref: LatencyTimingConstraint.ScopeRef | None = field(
         default=None,
         metadata={
             "name": "SCOPE-REF",
@@ -224,7 +224,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum: None | MultidimensionalTime = field(
+    minimum: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MINIMUM",
@@ -232,7 +232,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum: None | MultidimensionalTime = field(
+    maximum: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM",
@@ -240,7 +240,7 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nominal: None | MultidimensionalTime = field(
+    nominal: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "NOMINAL",
@@ -248,14 +248,14 @@ class LatencyTimingConstraint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -263,7 +263,7 @@ class LatencyTimingConstraint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

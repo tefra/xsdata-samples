@@ -41,7 +41,7 @@ class McGroupDataRefSetConditional:
         name = "MC-GROUP-DATA-REF-SET-CONDITIONAL"
 
     flat_map_entry_refs: (
-        None | McGroupDataRefSetConditional.FlatMapEntryRefs
+        McGroupDataRefSetConditional.FlatMapEntryRefs | None
     ) = field(
         default=None,
         metadata={
@@ -51,7 +51,7 @@ class McGroupDataRefSetConditional:
         },
     )
     mc_data_instance_refs: (
-        None | McGroupDataRefSetConditional.McDataInstanceRefs
+        McGroupDataRefSetConditional.McDataInstanceRefs | None
     ) = field(
         default=None,
         metadata={
@@ -60,7 +60,7 @@ class McGroupDataRefSetConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -68,14 +68,14 @@ class McGroupDataRefSetConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

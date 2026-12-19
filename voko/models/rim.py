@@ -29,13 +29,13 @@ class Rim:
     class Meta:
         name = "rim"
 
-    num: None | str = field(
+    num: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    mrk: None | str = field(
+    mrk: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

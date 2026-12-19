@@ -100,21 +100,21 @@ class FareDisplay:
             "max_occurs": 99,
         },
     )
-    fare_routing_information: None | FareRoutingInformation = field(
+    fare_routing_information: FareRoutingInformation | None = field(
         default=None,
         metadata={
             "name": "FareRoutingInformation",
             "type": "Element",
         },
     )
-    fare_mileage_information: None | FareMileageInformation = field(
+    fare_mileage_information: FareMileageInformation | None = field(
         default=None,
         metadata={
             "name": "FareMileageInformation",
             "type": "Element",
         },
     )
-    air_fare_display_rule_key: None | AirFareDisplayRuleKey = field(
+    air_fare_display_rule_key: AirFareDisplayRuleKey | None = field(
         default=None,
         metadata={
             "name": "AirFareDisplayRuleKey",
@@ -138,14 +138,14 @@ class FareDisplay:
             "max_occurs": 999,
         },
     )
-    addl_booking_code_information: None | AddlBookingCodeInformation = field(
+    addl_booking_code_information: AddlBookingCodeInformation | None = field(
         default=None,
         metadata={
             "name": "AddlBookingCodeInformation",
             "type": "Element",
         },
     )
-    fare_rule_failure_info: None | FareRuleFailureInfo = field(
+    fare_rule_failure_info: FareRuleFailureInfo | None = field(
         default=None,
         metadata={
             "name": "FareRuleFailureInfo",
@@ -179,14 +179,14 @@ class FareDisplay:
             "type": "Attribute",
         }
     )
-    trip_type: None | TypeFareTripType = field(
+    trip_type: TypeFareTripType | None = field(
         default=None,
         metadata={
             "name": "TripType",
             "type": "Attribute",
         },
     )
-    fare_type_code: None | str = field(
+    fare_type_code: str | None = field(
         default=None,
         metadata={
             "name": "FareTypeCode",
@@ -195,77 +195,77 @@ class FareDisplay:
             "max_length": 5,
         },
     )
-    special_fare: None | bool = field(
+    special_fare: bool | None = field(
         default=None,
         metadata={
             "name": "SpecialFare",
             "type": "Attribute",
         },
     )
-    instant_purchase: None | bool = field(
+    instant_purchase: bool | None = field(
         default=None,
         metadata={
             "name": "InstantPurchase",
             "type": "Attribute",
         },
     )
-    eligibility_restricted: None | bool = field(
+    eligibility_restricted: bool | None = field(
         default=None,
         metadata={
             "name": "EligibilityRestricted",
             "type": "Attribute",
         },
     )
-    flight_restricted: None | bool = field(
+    flight_restricted: bool | None = field(
         default=None,
         metadata={
             "name": "FlightRestricted",
             "type": "Attribute",
         },
     )
-    stopovers_restricted: None | bool = field(
+    stopovers_restricted: bool | None = field(
         default=None,
         metadata={
             "name": "StopoversRestricted",
             "type": "Attribute",
         },
     )
-    transfers_restricted: None | bool = field(
+    transfers_restricted: bool | None = field(
         default=None,
         metadata={
             "name": "TransfersRestricted",
             "type": "Attribute",
         },
     )
-    blackouts_exist: None | bool = field(
+    blackouts_exist: bool | None = field(
         default=None,
         metadata={
             "name": "BlackoutsExist",
             "type": "Attribute",
         },
     )
-    accompanied_travel: None | bool = field(
+    accompanied_travel: bool | None = field(
         default=None,
         metadata={
             "name": "AccompaniedTravel",
             "type": "Attribute",
         },
     )
-    mile_or_route_based_fare: None | TypeMileOrRouteBasedFare = field(
+    mile_or_route_based_fare: TypeMileOrRouteBasedFare | None = field(
         default=None,
         metadata={
             "name": "MileOrRouteBasedFare",
             "type": "Attribute",
         },
     )
-    global_indicator: None | TypeAtpcoglobalIndicator = field(
+    global_indicator: TypeAtpcoglobalIndicator | None = field(
         default=None,
         metadata={
             "name": "GlobalIndicator",
             "type": "Attribute",
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -274,7 +274,7 @@ class FareDisplay:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -283,14 +283,14 @@ class FareDisplay:
             "white_space": "collapse",
         },
     )
-    fare_ticketing_code: None | str = field(
+    fare_ticketing_code: str | None = field(
         default=None,
         metadata={
             "name": "FareTicketingCode",
             "type": "Attribute",
         },
     )
-    fare_ticketing_designator: None | str = field(
+    fare_ticketing_designator: str | None = field(
         default=None,
         metadata={
             "name": "FareTicketingDesignator",

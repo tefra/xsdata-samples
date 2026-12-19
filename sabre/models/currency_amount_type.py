@@ -20,7 +20,7 @@ class CurrencyAmountType:
             standard "minor unit".
     """
 
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -28,7 +28,7 @@ class CurrencyAmountType:
             "fraction_digits": 3,
         },
     )
-    currency_code: None | str = field(
+    currency_code: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyCode",
@@ -36,7 +36,7 @@ class CurrencyAmountType:
             "pattern": r"[a-zA-Z]{3}",
         },
     )
-    decimal_places: None | int = field(
+    decimal_places: int | None = field(
         default=None,
         metadata={
             "name": "DecimalPlaces",

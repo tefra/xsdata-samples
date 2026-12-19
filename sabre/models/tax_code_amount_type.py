@@ -14,7 +14,7 @@ class TaxCodeAmountType(TaxCodeType):
     Defines the data fields available for tax code and amount.
     """
 
-    amount: None | Decimal = field(
+    amount: Decimal | None = field(
         default=None,
         metadata={
             "name": "Amount",

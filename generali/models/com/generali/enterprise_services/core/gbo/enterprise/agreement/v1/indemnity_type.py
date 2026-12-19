@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class IndemnityType:
-    limit: None | AmountType = field(
+    limit: AmountType | None = field(
         default=None,
         metadata={
             "name": "Limit",
@@ -24,7 +24,7 @@ class IndemnityType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    period: None | QuantityType = field(
+    period: QuantityType | None = field(
         default=None,
         metadata={
             "name": "Period",

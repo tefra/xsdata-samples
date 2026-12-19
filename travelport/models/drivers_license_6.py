@@ -31,7 +31,7 @@ class DriversLicense6:
         name = "DriversLicense"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -44,14 +44,14 @@ class DriversLicense6:
             "type": "Attribute",
         }
     )
-    el_stat: None | TypeElementStatus7 = field(
+    el_stat: TypeElementStatus7 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

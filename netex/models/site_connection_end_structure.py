@@ -37,7 +37,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteConnectionEndStructure:
-    transport_mode: None | AllVehicleModesOfTransportEnumeration = field(
+    transport_mode: AllVehicleModesOfTransportEnumeration | None = field(
         default=None,
         metadata={
             "name": "TransportMode",
@@ -46,7 +46,7 @@ class SiteConnectionEndStructure:
             "empty_value": "all",
         },
     )
-    stop_area_ref: None | StopAreaRefStructure = field(
+    stop_area_ref: StopAreaRefStructure | None = field(
         default=None,
         metadata={
             "name": "StopAreaRef",
@@ -55,7 +55,7 @@ class SiteConnectionEndStructure:
         },
     )
     scheduled_stop_point_ref_or_vehicle_meeting_point_ref: (
-        None | ScheduledStopPointRefStructure | PointRefStructure
+        ScheduledStopPointRefStructure | PointRefStructure | None
     ) = field(
         default=None,
         metadata={
@@ -193,7 +193,7 @@ class SiteConnectionEndStructure:
         },
     )
     authority_ref_or_operator_ref_or_operator_view: (
-        None | AuthorityRef | OperatorRef | OperatorView
+        AuthorityRef | OperatorRef | OperatorView | None
     ) = field(
         default=None,
         metadata={
@@ -217,7 +217,7 @@ class SiteConnectionEndStructure:
             ),
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",

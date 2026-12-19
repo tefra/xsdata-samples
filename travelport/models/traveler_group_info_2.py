@@ -78,7 +78,7 @@ class TravelerGroupInfo2(TypeAccountTypeProfileInfo2):
             "max_length": 128,
         }
     )
-    local_language_name: None | str = field(
+    local_language_name: str | None = field(
         default=None,
         metadata={
             "name": "LocalLanguageName",

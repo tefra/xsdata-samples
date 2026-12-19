@@ -22,7 +22,7 @@ class CountryNameType:
             "max_length": 64,
         }
     )
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",

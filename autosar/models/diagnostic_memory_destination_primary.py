@@ -117,7 +117,7 @@ class DiagnosticMemoryDestinationPrimary:
         }
     )
     short_name_fragments: (
-        None | DiagnosticMemoryDestinationPrimary.ShortNameFragments
+        DiagnosticMemoryDestinationPrimary.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -126,7 +126,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -134,7 +134,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -142,7 +142,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -150,7 +150,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -158,7 +158,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -166,7 +166,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticMemoryDestinationPrimary.Annotations = field(
+    annotations: DiagnosticMemoryDestinationPrimary.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -174,7 +174,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -182,7 +182,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dtc_status_availability_mask: None | PositiveInteger = field(
+    dtc_status_availability_mask: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DTC-STATUS-AVAILABILITY-MASK",
@@ -191,7 +191,7 @@ class DiagnosticMemoryDestinationPrimary:
         },
     )
     event_displacement_strategy: (
-        None | DiagnosticEventDisplacementStrategyEnum
+        DiagnosticEventDisplacementStrategyEnum | None
     ) = field(
         default=None,
         metadata={
@@ -200,7 +200,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_number_of_event_entries: None | PositiveInteger = field(
+    max_number_of_event_entries: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-NUMBER-OF-EVENT-ENTRIES",
@@ -209,7 +209,7 @@ class DiagnosticMemoryDestinationPrimary:
         },
     )
     memory_entry_storage_trigger: (
-        None | DiagnosticMemoryEntryStorageTriggerEnum
+        DiagnosticMemoryEntryStorageTriggerEnum | None
     ) = field(
         default=None,
         metadata={
@@ -219,7 +219,7 @@ class DiagnosticMemoryDestinationPrimary:
         },
     )
     type_of_freeze_frame_record_numeration: (
-        None | DiagnosticTypeOfFreezeFrameRecordNumerationEnum
+        DiagnosticTypeOfFreezeFrameRecordNumerationEnum | None
     ) = field(
         default=None,
         metadata={
@@ -228,7 +228,7 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_of_dtc_supported: None | DiagnosticTypeOfDtcSupportedEnum = field(
+    type_of_dtc_supported: DiagnosticTypeOfDtcSupportedEnum | None = field(
         default=None,
         metadata={
             "name": "TYPE-OF-DTC-SUPPORTED",
@@ -236,14 +236,14 @@ class DiagnosticMemoryDestinationPrimary:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -251,7 +251,7 @@ class DiagnosticMemoryDestinationPrimary:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

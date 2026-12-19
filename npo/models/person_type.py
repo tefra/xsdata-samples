@@ -32,14 +32,14 @@ class PersonType:
             "type": "Attribute",
         }
     )
-    gtaa_uri: None | str = field(
+    gtaa_uri: str | None = field(
         default=None,
         metadata={
             "name": "gtaaUri",
             "type": "Attribute",
         },
     )
-    gtaa_status: None | GtaaStatusType = field(
+    gtaa_status: GtaaStatusType | None = field(
         default=None,
         metadata={
             "name": "gtaaStatus",

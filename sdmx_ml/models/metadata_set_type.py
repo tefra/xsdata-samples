@@ -53,9 +53,9 @@ class MetadataSetType(MetadataSetBaseType):
     """
 
     metadata_provision_agreement_or_metadataflow: (
-        None
-        | MetadataSetType.MetadataProvisionAgreement
+        MetadataSetType.MetadataProvisionAgreement
         | MetadataSetType.Metadataflow
+        | None
     ) = field(
         default=None,
         metadata={
@@ -93,34 +93,34 @@ class MetadataSetType(MetadataSetBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/metadata/generic",
         },
     )
-    action: None | ActionType = field(
+    action: ActionType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    reporting_begin_date: None | XmlPeriod | XmlDate | XmlDateTime = field(
+    reporting_begin_date: XmlPeriod | XmlDate | XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "reportingBeginDate",
             "type": "Attribute",
         },
     )
-    reporting_end_date: None | XmlPeriod | XmlDate | XmlDateTime = field(
+    reporting_end_date: XmlPeriod | XmlDate | XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "reportingEndDate",
             "type": "Attribute",
         },
     )
-    publication_year: None | XmlPeriod = field(
+    publication_year: XmlPeriod | None = field(
         default=None,
         metadata={
             "name": "publicationYear",
             "type": "Attribute",
         },
     )
-    publication_period: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    publication_period: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "publicationPeriod",

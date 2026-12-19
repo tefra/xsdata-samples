@@ -45,7 +45,7 @@ class BaseBaggageAllowanceInfo:
             "max_occurs": 999,
         },
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -54,7 +54,7 @@ class BaseBaggageAllowanceInfo:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -63,7 +63,7 @@ class BaseBaggageAllowanceInfo:
             "white_space": "collapse",
         },
     )
-    carrier: None | str = field(
+    carrier: str | None = field(
         default=None,
         metadata={
             "name": "Carrier",

@@ -104,7 +104,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | PerInstanceMemory.ShortNameFragments = field(
+    short_name_fragments: PerInstanceMemory.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -112,7 +112,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -120,7 +120,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -128,7 +128,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -136,7 +136,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -144,7 +144,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -152,7 +152,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PerInstanceMemory.Annotations = field(
+    annotations: PerInstanceMemory.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -160,7 +160,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    init_value: None | String = field(
+    init_value: String | None = field(
         default=None,
         metadata={
             "name": "INIT-VALUE",
@@ -168,7 +168,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sw_data_def_props: None | SwDataDefProps = field(
+    sw_data_def_props: SwDataDefProps | None = field(
         default=None,
         metadata={
             "name": "SW-DATA-DEF-PROPS",
@@ -176,7 +176,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_value: None | CIdentifier = field(
+    type_value: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "TYPE",
@@ -184,7 +184,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_definition: None | String = field(
+    type_definition: String | None = field(
         default=None,
         metadata={
             "name": "TYPE-DEFINITION",
@@ -192,7 +192,7 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -200,14 +200,14 @@ class PerInstanceMemory:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -215,7 +215,7 @@ class PerInstanceMemory:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -49,7 +49,7 @@ class DeterministicClientResource:
     class Meta:
         name = "DETERMINISTIC-CLIENT-RESOURCE"
 
-    number_of_instructions: None | NormalizedInstruction = field(
+    number_of_instructions: NormalizedInstruction | None = field(
         default=None,
         metadata={
             "name": "NUMBER-OF-INSTRUCTIONS",
@@ -57,7 +57,7 @@ class DeterministicClientResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sequential_instructions_begin: None | NormalizedInstruction = field(
+    sequential_instructions_begin: NormalizedInstruction | None = field(
         default=None,
         metadata={
             "name": "SEQUENTIAL-INSTRUCTIONS-BEGIN",
@@ -65,7 +65,7 @@ class DeterministicClientResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sequential_instructions_end: None | NormalizedInstruction = field(
+    sequential_instructions_end: NormalizedInstruction | None = field(
         default=None,
         metadata={
             "name": "SEQUENTIAL-INSTRUCTIONS-END",
@@ -73,7 +73,7 @@ class DeterministicClientResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    speedup: None | Float = field(
+    speedup: Float | None = field(
         default=None,
         metadata={
             "name": "SPEEDUP",
@@ -81,14 +81,14 @@ class DeterministicClientResource:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

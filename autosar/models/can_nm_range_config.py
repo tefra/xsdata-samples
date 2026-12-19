@@ -36,7 +36,7 @@ class CanNmRangeConfig:
     class Meta:
         name = "CAN-NM-RANGE-CONFIG"
 
-    lower_can_id: None | PositiveInteger = field(
+    lower_can_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOWER-CAN-ID",
@@ -44,7 +44,7 @@ class CanNmRangeConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_can_id: None | PositiveInteger = field(
+    upper_can_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UPPER-CAN-ID",
@@ -52,14 +52,14 @@ class CanNmRangeConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

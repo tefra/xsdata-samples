@@ -71,14 +71,14 @@ class ProfileHistory1:
             "type": "Attribute",
         }
     )
-    created_by_agent_id: None | int = field(
+    created_by_agent_id: int | None = field(
         default=None,
         metadata={
             "name": "CreatedByAgentID",
             "type": "Attribute",
         },
     )
-    created_by_agent_user_name: None | str = field(
+    created_by_agent_user_name: str | None = field(
         default=None,
         metadata={
             "name": "CreatedByAgentUserName",
@@ -86,21 +86,21 @@ class ProfileHistory1:
             "pattern": r"[a-zA-Z0-9\-_\.@ ]{1,128}",
         },
     )
-    created_date: None | XmlDateTime = field(
+    created_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "CreatedDate",
             "type": "Attribute",
         },
     )
-    last_modified_by_agent_id: None | int = field(
+    last_modified_by_agent_id: int | None = field(
         default=None,
         metadata={
             "name": "LastModifiedByAgentID",
             "type": "Attribute",
         },
     )
-    last_modified_by_agent_user_name: None | str = field(
+    last_modified_by_agent_user_name: str | None = field(
         default=None,
         metadata={
             "name": "LastModifiedByAgentUserName",
@@ -108,7 +108,7 @@ class ProfileHistory1:
             "pattern": r"[a-zA-Z0-9\-_\.@ ]{1,128}",
         },
     )
-    last_modified_date: None | XmlDateTime = field(
+    last_modified_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "LastModifiedDate",

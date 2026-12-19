@@ -48,7 +48,7 @@ class PassengerDetails:
             "max_length": 5,
         }
     )
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",

@@ -40,7 +40,7 @@ class HotelKeywordReq(BaseReq1):
             "max_occurs": 15,
         },
     )
-    permitted_providers: None | PermittedProviders1 = field(
+    permitted_providers: PermittedProviders1 | None = field(
         default=None,
         metadata={
             "name": "PermittedProviders",
@@ -55,7 +55,7 @@ class HotelKeywordReq(BaseReq1):
             "length": 2,
         }
     )
-    hotel_code: None | str = field(
+    hotel_code: str | None = field(
         default=None,
         metadata={
             "name": "HotelCode",
@@ -63,7 +63,7 @@ class HotelKeywordReq(BaseReq1):
             "max_length": 32,
         },
     )
-    checkin_date: None | str = field(
+    checkin_date: str | None = field(
         default=None,
         metadata={
             "name": "CheckinDate",
@@ -71,7 +71,7 @@ class HotelKeywordReq(BaseReq1):
             "pattern": r"[^:Z].*",
         },
     )
-    return_keyword_list: None | bool = field(
+    return_keyword_list: bool | None = field(
         default=None,
         metadata={
             "name": "ReturnKeywordList",

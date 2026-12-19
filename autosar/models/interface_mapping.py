@@ -106,7 +106,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | InterfaceMapping.ShortNameFragments = field(
+    short_name_fragments: InterfaceMapping.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -114,7 +114,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -122,7 +122,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -130,7 +130,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -138,7 +138,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -146,7 +146,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -154,7 +154,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | InterfaceMapping.Annotations = field(
+    annotations: InterfaceMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -162,7 +162,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_mappings: None | InterfaceMapping.EventMappings = field(
+    event_mappings: InterfaceMapping.EventMappings | None = field(
         default=None,
         metadata={
             "name": "EVENT-MAPPINGS",
@@ -170,7 +170,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    field_mappings: None | InterfaceMapping.FieldMappings = field(
+    field_mappings: InterfaceMapping.FieldMappings | None = field(
         default=None,
         metadata={
             "name": "FIELD-MAPPINGS",
@@ -178,7 +178,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fire_and_forget_mappings: None | InterfaceMapping.FireAndForgetMappings = (
+    fire_and_forget_mappings: InterfaceMapping.FireAndForgetMappings | None = (
         field(
             default=None,
             metadata={
@@ -188,7 +188,7 @@ class InterfaceMapping:
             },
         )
     )
-    method_mappings: None | InterfaceMapping.MethodMappings = field(
+    method_mappings: InterfaceMapping.MethodMappings | None = field(
         default=None,
         metadata={
             "name": "METHOD-MAPPINGS",
@@ -196,7 +196,7 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -204,14 +204,14 @@ class InterfaceMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -219,7 +219,7 @@ class InterfaceMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

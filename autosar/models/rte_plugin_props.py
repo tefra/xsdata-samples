@@ -38,7 +38,7 @@ class RtePluginProps:
         name = "RTE-PLUGIN-PROPS"
 
     associated_cross_sw_cluster_com_rte_plugin_ref: (
-        None | RtePluginProps.AssociatedCrossSwClusterComRtePluginRef
+        RtePluginProps.AssociatedCrossSwClusterComRtePluginRef | None
     ) = field(
         default=None,
         metadata={
@@ -47,7 +47,7 @@ class RtePluginProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    associated_rte_plugin_ref: None | RtePluginProps.AssociatedRtePluginRef = (
+    associated_rte_plugin_ref: RtePluginProps.AssociatedRtePluginRef | None = (
         field(
             default=None,
             metadata={
@@ -57,14 +57,14 @@ class RtePluginProps:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -29,7 +29,7 @@ class Junction:
     :ivar junction_extension:
     """
 
-    junction_classification: None | JunctionClassificationEnum = field(
+    junction_classification: JunctionClassificationEnum | None = field(
         default=None,
         metadata={
             "name": "junctionClassification",
@@ -44,7 +44,7 @@ class Junction:
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    junction_number: None | str = field(
+    junction_number: str | None = field(
         default=None,
         metadata={
             "name": "junctionNumber",
@@ -53,7 +53,7 @@ class Junction:
             "max_length": 1024,
         },
     )
-    motorway: None | Road = field(
+    motorway: Road | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -68,7 +68,7 @@ class Junction:
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    junction_extension: None | ExtensionType = field(
+    junction_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "junctionExtension",

@@ -23,7 +23,7 @@ class AnimalPresenceObstruction(Obstruction):
     :ivar animal_presence_obstruction_extension:
     """
 
-    alive: None | bool = field(
+    alive: bool | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -37,7 +37,7 @@ class AnimalPresenceObstruction(Obstruction):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    animal_presence_obstruction_extension: None | ExtensionType = field(
+    animal_presence_obstruction_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "animalPresenceObstructionExtension",

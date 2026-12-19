@@ -8,13 +8,13 @@ class Type:
     class Meta:
         name = "type"
 
-    basic: None | str = field(
+    basic: str | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    arrow: None | TypeArrow = field(
+    arrow: TypeArrow | None = field(
         default=None,
         metadata={
             "type": "Element",

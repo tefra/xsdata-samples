@@ -23,7 +23,7 @@ class DomainTypeDef:
         name = "domainTypeDef"
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
-    type_name: None | DomainTypeDef.TypeName = field(
+    type_name: DomainTypeDef.TypeName | None = field(
         default=None,
         metadata={
             "name": "typeName",
@@ -44,7 +44,7 @@ class DomainTypeDef:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -55,7 +55,7 @@ class DomainTypeDef:
     @dataclass(kw_only=True)
     class TypeName:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -66,7 +66,7 @@ class DomainTypeDef:
     @dataclass(kw_only=True)
     class TypeDefinition:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",
@@ -77,7 +77,7 @@ class DomainTypeDef:
     @dataclass(kw_only=True)
     class ViewRef:
         value: str = field()
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

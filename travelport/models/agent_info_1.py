@@ -91,7 +91,7 @@ class AgentInfo1(TypeProfileInfo1):
             "max_length": 128,
         }
     )
-    occupational_title: None | str = field(
+    occupational_title: str | None = field(
         default=None,
         metadata={
             "name": "OccupationalTitle",
@@ -100,7 +100,7 @@ class AgentInfo1(TypeProfileInfo1):
             "max_length": 255,
         },
     )
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "name": "Title",
@@ -109,7 +109,7 @@ class AgentInfo1(TypeProfileInfo1):
             "max_length": 128,
         },
     )
-    nickname: None | str = field(
+    nickname: str | None = field(
         default=None,
         metadata={
             "name": "Nickname",
@@ -126,7 +126,7 @@ class AgentInfo1(TypeProfileInfo1):
             "max_length": 128,
         }
     )
-    other_name: None | str = field(
+    other_name: str | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -143,7 +143,7 @@ class AgentInfo1(TypeProfileInfo1):
             "max_length": 128,
         }
     )
-    suffix: None | str = field(
+    suffix: str | None = field(
         default=None,
         metadata={
             "name": "Suffix",
@@ -152,14 +152,14 @@ class AgentInfo1(TypeProfileInfo1):
             "max_length": 128,
         },
     )
-    default_branch_id: None | int = field(
+    default_branch_id: int | None = field(
         default=None,
         metadata={
             "name": "DefaultBranchID",
             "type": "Attribute",
         },
     )
-    default_branch_code: None | str = field(
+    default_branch_code: str | None = field(
         default=None,
         metadata={
             "name": "DefaultBranchCode",
@@ -168,7 +168,7 @@ class AgentInfo1(TypeProfileInfo1):
             "max_length": 25,
         },
     )
-    alternate_agent_id: None | str = field(
+    alternate_agent_id: str | None = field(
         default=None,
         metadata={
             "name": "AlternateAgentID",

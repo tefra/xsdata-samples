@@ -20,7 +20,7 @@ class BookingBaseRsp(BaseRsp1):
         Session Token that was used to do the transaction echoed back.
     """
 
-    universal_record: None | UniversalRecord = field(
+    universal_record: UniversalRecord | None = field(
         default=None,
         metadata={
             "name": "UniversalRecord",

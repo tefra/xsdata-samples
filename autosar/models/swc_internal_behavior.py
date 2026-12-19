@@ -301,7 +301,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SwcInternalBehavior.ShortNameFragments = (
+    short_name_fragments: SwcInternalBehavior.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -311,7 +311,7 @@ class SwcInternalBehavior:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -319,7 +319,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -327,7 +327,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -335,7 +335,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -343,7 +343,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -351,7 +351,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SwcInternalBehavior.Annotations = field(
+    annotations: SwcInternalBehavior.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -359,7 +359,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    constant_memorys: None | SwcInternalBehavior.ConstantMemorys = field(
+    constant_memorys: SwcInternalBehavior.ConstantMemorys | None = field(
         default=None,
         metadata={
             "name": "CONSTANT-MEMORYS",
@@ -368,7 +368,7 @@ class SwcInternalBehavior:
         },
     )
     constant_value_mapping_refs: (
-        None | SwcInternalBehavior.ConstantValueMappingRefs
+        SwcInternalBehavior.ConstantValueMappingRefs | None
     ) = field(
         default=None,
         metadata={
@@ -377,7 +377,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_type_mapping_refs: None | SwcInternalBehavior.DataTypeMappingRefs = (
+    data_type_mapping_refs: SwcInternalBehavior.DataTypeMappingRefs | None = (
         field(
             default=None,
             metadata={
@@ -387,7 +387,7 @@ class SwcInternalBehavior:
             },
         )
     )
-    exclusive_areas: None | SwcInternalBehavior.ExclusiveAreas = field(
+    exclusive_areas: SwcInternalBehavior.ExclusiveAreas | None = field(
         default=None,
         metadata={
             "name": "EXCLUSIVE-AREAS",
@@ -396,7 +396,7 @@ class SwcInternalBehavior:
         },
     )
     exclusive_area_nesting_orders: (
-        None | SwcInternalBehavior.ExclusiveAreaNestingOrders
+        SwcInternalBehavior.ExclusiveAreaNestingOrders | None
     ) = field(
         default=None,
         metadata={
@@ -405,7 +405,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    static_memorys: None | SwcInternalBehavior.StaticMemorys = field(
+    static_memorys: SwcInternalBehavior.StaticMemorys | None = field(
         default=None,
         metadata={
             "name": "STATIC-MEMORYS",
@@ -414,7 +414,7 @@ class SwcInternalBehavior:
         },
     )
     ar_typed_per_instance_memorys: (
-        None | SwcInternalBehavior.ArTypedPerInstanceMemorys
+        SwcInternalBehavior.ArTypedPerInstanceMemorys | None
     ) = field(
         default=None,
         metadata={
@@ -423,7 +423,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    events: None | SwcInternalBehavior.Events = field(
+    events: SwcInternalBehavior.Events | None = field(
         default=None,
         metadata={
             "name": "EVENTS",
@@ -431,7 +431,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    exclusive_area_policys: None | SwcInternalBehavior.ExclusiveAreaPolicys = (
+    exclusive_area_policys: SwcInternalBehavior.ExclusiveAreaPolicys | None = (
         field(
             default=None,
             metadata={
@@ -442,7 +442,7 @@ class SwcInternalBehavior:
         )
     )
     explicit_inter_runnable_variables: (
-        None | SwcInternalBehavior.ExplicitInterRunnableVariables
+        SwcInternalBehavior.ExplicitInterRunnableVariables | None
     ) = field(
         default=None,
         metadata={
@@ -451,7 +451,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    handle_termination_and_restart: None | HandleTerminationAndRestartEnum = (
+    handle_termination_and_restart: HandleTerminationAndRestartEnum | None = (
         field(
             default=None,
             metadata={
@@ -462,7 +462,7 @@ class SwcInternalBehavior:
         )
     )
     implicit_inter_runnable_variables: (
-        None | SwcInternalBehavior.ImplicitInterRunnableVariables
+        SwcInternalBehavior.ImplicitInterRunnableVariables | None
     ) = field(
         default=None,
         metadata={
@@ -472,7 +472,7 @@ class SwcInternalBehavior:
         },
     )
     included_data_type_sets: (
-        None | SwcInternalBehavior.IncludedDataTypeSets
+        SwcInternalBehavior.IncludedDataTypeSets | None
     ) = field(
         default=None,
         metadata={
@@ -482,7 +482,7 @@ class SwcInternalBehavior:
         },
     )
     included_mode_declaration_group_sets: (
-        None | SwcInternalBehavior.IncludedModeDeclarationGroupSets
+        SwcInternalBehavior.IncludedModeDeclarationGroupSets | None
     ) = field(
         default=None,
         metadata={
@@ -492,7 +492,7 @@ class SwcInternalBehavior:
         },
     )
     instantiation_data_def_propss: (
-        None | SwcInternalBehavior.InstantiationDataDefPropss
+        SwcInternalBehavior.InstantiationDataDefPropss | None
     ) = field(
         default=None,
         metadata={
@@ -501,7 +501,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    per_instance_memorys: None | SwcInternalBehavior.PerInstanceMemorys = (
+    per_instance_memorys: SwcInternalBehavior.PerInstanceMemorys | None = (
         field(
             default=None,
             metadata={
@@ -512,7 +512,7 @@ class SwcInternalBehavior:
         )
     )
     per_instance_parameters: (
-        None | SwcInternalBehavior.PerInstanceParameters
+        SwcInternalBehavior.PerInstanceParameters | None
     ) = field(
         default=None,
         metadata={
@@ -521,7 +521,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_api_options: None | SwcInternalBehavior.PortApiOptions = field(
+    port_api_options: SwcInternalBehavior.PortApiOptions | None = field(
         default=None,
         metadata={
             "name": "PORT-API-OPTIONS",
@@ -529,7 +529,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    runnables: None | SwcInternalBehavior.Runnables = field(
+    runnables: SwcInternalBehavior.Runnables | None = field(
         default=None,
         metadata={
             "name": "RUNNABLES",
@@ -537,7 +537,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_dependencys: None | SwcInternalBehavior.ServiceDependencys = field(
+    service_dependencys: SwcInternalBehavior.ServiceDependencys | None = field(
         default=None,
         metadata={
             "name": "SERVICE-DEPENDENCYS",
@@ -545,7 +545,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    shared_parameters: None | SwcInternalBehavior.SharedParameters = field(
+    shared_parameters: SwcInternalBehavior.SharedParameters | None = field(
         default=None,
         metadata={
             "name": "SHARED-PARAMETERS",
@@ -553,7 +553,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    supports_multiple_instantiation: None | Boolean = field(
+    supports_multiple_instantiation: Boolean | None = field(
         default=None,
         metadata={
             "name": "SUPPORTS-MULTIPLE-INSTANTIATION",
@@ -561,7 +561,7 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point_proxys: None | SwcInternalBehavior.VariationPointProxys = (
+    variation_point_proxys: SwcInternalBehavior.VariationPointProxys | None = (
         field(
             default=None,
             metadata={
@@ -571,7 +571,7 @@ class SwcInternalBehavior:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -579,14 +579,14 @@ class SwcInternalBehavior:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -594,7 +594,7 @@ class SwcInternalBehavior:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

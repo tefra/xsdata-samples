@@ -2399,22 +2399,22 @@ obj = PublicationDelivery(
                                         DiscountingRule(
                                             id='cdla:£0-Off',
                                             version='any',
-                                            discount_as_value=Decimal('0')
+                                            discount_as_value=Decimal(0)
                                         ),
                                         DiscountingRule(
                                             id='cdla:£80-Off',
                                             version='any',
-                                            discount_as_value=Decimal('80')
+                                            discount_as_value=Decimal(80)
                                         ),
                                         DiscountingRule(
                                             id='cdla:£115-Off',
                                             version='any',
-                                            discount_as_value=Decimal('115')
+                                            discount_as_value=Decimal(115)
                                         ),
                                         DiscountingRule(
                                             id='cdla:£135-Off',
                                             version='any',
-                                            discount_as_value=Decimal('135')
+                                            discount_as_value=Decimal(135)
                                         ),
                                     ]
                                 )
@@ -2502,7 +2502,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Midlands Adult full fare weekly'
                                                         ),
-                                                        amount=Decimal('21')
+                                                        amount=Decimal(21)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2535,7 +2535,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Midlands Adult full fare 4 weekly'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2568,7 +2568,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Midlands Adult full fare Annual'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2603,7 +2603,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2011, 8, 22),
                                                         end_date=XmlDate(2012, 7, 31),
-                                                        amount=Decimal('140')
+                                                        amount=Decimal(140)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2643,7 +2643,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2012, 1, 2),
                                                         end_date=XmlDate(2012, 3, 30),
-                                                        amount=Decimal('140')
+                                                        amount=Decimal(140)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2683,7 +2683,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2012, 4, 16),
                                                         end_date=XmlDate(2012, 7, 31),
-                                                        amount=Decimal('140')
+                                                        amount=Decimal(140)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2723,7 +2723,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2011, 9, 1),
                                                         end_date=XmlDate(2012, 7, 31),
-                                                        amount=Decimal('400')
+                                                        amount=Decimal(400)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2794,7 +2794,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Burton and Swadlincote Adult full fare weekly'
                                                         ),
-                                                        amount=Decimal('15')
+                                                        amount=Decimal(15)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2827,7 +2827,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Burton and Swadlincote Adult full fare 4 weekly'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2860,7 +2860,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Burton and Swadlincote Adult full fare'
                                                         ),
-                                                        amount=Decimal('490')
+                                                        amount=Decimal(490)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2926,7 +2926,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Cannock Adult full fare weekly'
                                                         ),
-                                                        amount=Decimal('15')
+                                                        amount=Decimal(15)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2959,7 +2959,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Cannock Adult full fare 4 weekly'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -2992,7 +2992,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Cannock Adult full fare Annual'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3058,7 +3058,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Leicester_City_Plus Adult full fare weekly'
                                                         ),
-                                                        amount=Decimal('15')
+                                                        amount=Decimal(15)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3091,7 +3091,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Leicester_City_Plus Adult full fare 4 weekly'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3124,7 +3124,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Leicester_City_Plus Adult full fare Annual'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3159,7 +3159,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2011, 8, 22),
                                                         end_date=XmlDate(2012, 7, 31),
-                                                        amount=Decimal('320')
+                                                        amount=Decimal(320)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3199,11 +3199,11 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2011, 8, 22),
                                                         end_date=XmlDate(2012, 7, 31),
-                                                        amount=Decimal('320'),
+                                                        amount=Decimal(320),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRule(
                                                             id='cdla:Leicester_City_Plus@student@academic_year@Promo',
                                                             version='any',
-                                                            discount_as_value=Decimal('288')
+                                                            discount_as_value=Decimal(288)
                                                         )
                                                     ),
                                                     choice_1=[
@@ -3275,7 +3275,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Stafford Adult full fare weekly'
                                                         ),
-                                                        amount=Decimal('15')
+                                                        amount=Decimal(15)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3308,7 +3308,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Stafford Adult full fare 4 weekly'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3341,7 +3341,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Stafford Adult full fare Annual'
                                                         ),
-                                                        amount=Decimal('45')
+                                                        amount=Decimal(45)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3376,7 +3376,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2011, 8, 22),
                                                         end_date=XmlDate(2012, 7, 31),
-                                                        amount=Decimal('115')
+                                                        amount=Decimal(115)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3416,7 +3416,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2012, 1, 2),
                                                         end_date=XmlDate(2012, 3, 30),
-                                                        amount=Decimal('115')
+                                                        amount=Decimal(115)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3456,7 +3456,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2012, 4, 16),
                                                         end_date=XmlDate(2012, 7, 31),
-                                                        amount=Decimal('115')
+                                                        amount=Decimal(115)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3604,7 +3604,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='North East Adult full fare weekly'
                                                         ),
-                                                        amount=Decimal('12')
+                                                        amount=Decimal(12)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3703,7 +3703,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='North East Adult full fare Annual'
                                                         ),
-                                                        amount=Decimal('900')
+                                                        amount=Decimal(900)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3737,7 +3737,7 @@ obj = PublicationDelivery(
                                                             value='North East    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('250'),
+                                                        amount=Decimal(250),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
@@ -3786,7 +3786,7 @@ obj = PublicationDelivery(
                                                             value='North East    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('170'),
+                                                        amount=Decimal(170),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
@@ -3830,7 +3830,7 @@ obj = PublicationDelivery(
                                                             value='North East    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('135'),
+                                                        amount=Decimal(135),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
@@ -3874,7 +3874,7 @@ obj = PublicationDelivery(
                                                             value='North East    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('115'),
+                                                        amount=Decimal(115),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
@@ -3918,7 +3918,7 @@ obj = PublicationDelivery(
                                                             value='North East    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('50')
+                                                        amount=Decimal(50)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -3958,7 +3958,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2011, 9, 5),
                                                         end_date=XmlDate(2012, 7, 27),
-                                                        amount=Decimal('720')
+                                                        amount=Decimal(720)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -4095,7 +4095,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Bishop Auckland Adult full fare weekly'
                                                         ),
-                                                        amount=Decimal('15')
+                                                        amount=Decimal(15)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -4161,7 +4161,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Bishop Auckland Adult full fare Annual'
                                                         ),
-                                                        amount=Decimal('500')
+                                                        amount=Decimal(500)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -4260,7 +4260,7 @@ obj = PublicationDelivery(
                                                         name=MultilingualString(
                                                             value='Blyth plus Ashington Triple  adult   fare Day'
                                                         ),
-                                                        amount=Decimal('5')
+                                                        amount=Decimal(5)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -4327,7 +4327,7 @@ obj = PublicationDelivery(
                                                             value='County Durham    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('220'),
+                                                        amount=Decimal(220),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
@@ -4371,7 +4371,7 @@ obj = PublicationDelivery(
                                                             value='County Durham    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('140'),
+                                                        amount=Decimal(140),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
@@ -4415,7 +4415,7 @@ obj = PublicationDelivery(
                                                             value='County Durham    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('105'),
+                                                        amount=Decimal(105),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
@@ -4459,7 +4459,7 @@ obj = PublicationDelivery(
                                                             value='County Durham    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('85'),
+                                                        amount=Decimal(85),
                                                         discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule=DiscountingRuleRef(
                                                             value='',
                                                             version='any',
@@ -4503,7 +4503,7 @@ obj = PublicationDelivery(
                                                             value='County Durham    student   fare 15Week unfunded'
                                                         ),
                                                         start_date=XmlDate(2011, 8, 8),
-                                                        amount=Decimal('35')
+                                                        amount=Decimal(35)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(
@@ -4543,7 +4543,7 @@ obj = PublicationDelivery(
                                                         ),
                                                         start_date=XmlDate(2011, 9, 5),
                                                         end_date=XmlDate(2012, 7, 27),
-                                                        amount=Decimal('640')
+                                                        amount=Decimal(640)
                                                     ),
                                                     choice_1=[
                                                         FareProductRef(

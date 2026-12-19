@@ -18,14 +18,14 @@ class BookingHotelSegmentReq(BookingBaseReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    add_hotel_segment: None | AddHotelSegment = field(
+    add_hotel_segment: AddHotelSegment | None = field(
         default=None,
         metadata={
             "name": "AddHotelSegment",
             "type": "Element",
         },
     )
-    delete_hotel_segment: None | DeleteHotelSegment = field(
+    delete_hotel_segment: DeleteHotelSegment | None = field(
         default=None,
         metadata={
             "name": "DeleteHotelSegment",

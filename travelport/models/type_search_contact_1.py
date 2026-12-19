@@ -35,7 +35,7 @@ class TypeSearchContact1:
     class Meta:
         name = "typeSearchContact"
 
-    given_name: None | str = field(
+    given_name: str | None = field(
         default=None,
         metadata={
             "name": "GivenName",
@@ -43,7 +43,7 @@ class TypeSearchContact1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    other_name: None | str = field(
+    other_name: str | None = field(
         default=None,
         metadata={
             "name": "OtherName",
@@ -51,7 +51,7 @@ class TypeSearchContact1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    surname: None | str = field(
+    surname: str | None = field(
         default=None,
         metadata={
             "name": "Surname",
@@ -59,7 +59,7 @@ class TypeSearchContact1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    nick_name: None | str = field(
+    nick_name: str | None = field(
         default=None,
         metadata={
             "name": "NickName",
@@ -67,7 +67,7 @@ class TypeSearchContact1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    address: None | TypeSearchAddress1 = field(
+    address: TypeSearchAddress1 | None = field(
         default=None,
         metadata={
             "name": "Address",
@@ -75,7 +75,7 @@ class TypeSearchContact1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    phone: None | TypeSearchPhone1 = field(
+    phone: TypeSearchPhone1 | None = field(
         default=None,
         metadata={
             "name": "Phone",
@@ -83,7 +83,7 @@ class TypeSearchContact1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    electronic_address: None | TypeSearchElectronicAddress1 = field(
+    electronic_address: TypeSearchElectronicAddress1 | None = field(
         default=None,
         metadata={
             "name": "ElectronicAddress",
@@ -91,7 +91,7 @@ class TypeSearchContact1:
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    type_value: None | TypeContactType1 = field(
+    type_value: TypeContactType1 | None = field(
         default=None,
         metadata={
             "name": "Type",

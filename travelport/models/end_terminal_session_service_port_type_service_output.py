@@ -23,7 +23,7 @@ class EndTerminalSessionServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        end_terminal_session_rsp: None | EndTerminalSessionRsp = field(
+        end_terminal_session_rsp: EndTerminalSessionRsp | None = field(
             default=None,
             metadata={
                 "name": "EndTerminalSessionRsp",
@@ -32,7 +32,7 @@ class EndTerminalSessionServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | EndTerminalSessionServicePortTypeServiceOutput.Body.Fault
+            EndTerminalSessionServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -55,7 +55,7 @@ class EndTerminalSessionServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class EndTerminalSessionServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | EndTerminalSessionServicePortTypeServiceOutput.Body.Fault.Detail
+                EndTerminalSessionServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class EndTerminalSessionServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo4 = field(
+                error_info: ErrorInfo4 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

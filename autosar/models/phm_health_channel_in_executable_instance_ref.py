@@ -40,8 +40,8 @@ class PhmHealthChannelInExecutableInstanceRef:
         name = "PHM-HEALTH-CHANNEL-IN-EXECUTABLE-INSTANCE-REF"
 
     context_root_sw_component_prototype_ref: (
-        None
-        | PhmHealthChannelInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        PhmHealthChannelInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -61,7 +61,7 @@ class PhmHealthChannelInExecutableInstanceRef:
         },
     )
     context_r_port_prototype_ref: (
-        None | PhmHealthChannelInExecutableInstanceRef.ContextRPortPrototypeRef
+        PhmHealthChannelInExecutableInstanceRef.ContextRPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -71,7 +71,7 @@ class PhmHealthChannelInExecutableInstanceRef:
         },
     )
     target_health_channel_ref: (
-        None | PhmHealthChannelInExecutableInstanceRef.TargetHealthChannelRef
+        PhmHealthChannelInExecutableInstanceRef.TargetHealthChannelRef | None
     ) = field(
         default=None,
         metadata={
@@ -80,14 +80,14 @@ class PhmHealthChannelInExecutableInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

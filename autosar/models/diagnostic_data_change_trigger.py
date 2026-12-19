@@ -38,7 +38,7 @@ class DiagnosticDataChangeTrigger:
     class Meta:
         name = "DIAGNOSTIC-DATA-CHANGE-TRIGGER"
 
-    initial_event_status: None | DiagnosticInitialEventStatusEnum = field(
+    initial_event_status: DiagnosticInitialEventStatusEnum | None = field(
         default=None,
         metadata={
             "name": "INITIAL-EVENT-STATUS",
@@ -47,7 +47,7 @@ class DiagnosticDataChangeTrigger:
         },
     )
     data_identifier_ref: (
-        None | DiagnosticDataChangeTrigger.DataIdentifierRef
+        DiagnosticDataChangeTrigger.DataIdentifierRef | None
     ) = field(
         default=None,
         metadata={
@@ -56,14 +56,14 @@ class DiagnosticDataChangeTrigger:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

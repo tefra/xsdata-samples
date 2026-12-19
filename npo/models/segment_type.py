@@ -16,7 +16,7 @@ class SegmentType(BaseMediaType):
     class Meta:
         name = "segmentType"
 
-    segment_of: None | RecursiveMemberRef = field(
+    segment_of: RecursiveMemberRef | None = field(
         default=None,
         metadata={
             "name": "segmentOf",

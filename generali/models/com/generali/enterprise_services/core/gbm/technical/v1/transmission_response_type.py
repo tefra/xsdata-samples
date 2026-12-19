@@ -23,7 +23,7 @@ class TransmissionResponseType(BaseGbmtype):
             "namespace": "http://generali.com/enterprise-services/core/gbm/technical/v1",
         }
     )
-    error_message: None | str = field(
+    error_message: str | None = field(
         default=None,
         metadata={
             "name": "ErrorMessage",

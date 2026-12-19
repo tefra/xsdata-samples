@@ -25,7 +25,7 @@ class BookingRetrieveDocumentPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        booking_retrieve_document_rsp: None | BookingRetrieveDocumentRsp = (
+        booking_retrieve_document_rsp: BookingRetrieveDocumentRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class BookingRetrieveDocumentPortTypeServiceOutput:
             )
         )
         fault: (
-            None | BookingRetrieveDocumentPortTypeServiceOutput.Body.Fault
+            BookingRetrieveDocumentPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class BookingRetrieveDocumentPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class BookingRetrieveDocumentPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | BookingRetrieveDocumentPortTypeServiceOutput.Body.Fault.Detail
+                BookingRetrieveDocumentPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class BookingRetrieveDocumentPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

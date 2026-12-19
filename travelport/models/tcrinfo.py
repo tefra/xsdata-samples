@@ -32,7 +32,7 @@ class Tcrinfo:
             "type": "Attribute",
         }
     )
-    date: None | XmlDateTime = field(
+    date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "Date",

@@ -58,7 +58,7 @@ class End2EndMethodProtectionProps:
     class Meta:
         name = "END-2-END-METHOD-PROTECTION-PROPS"
 
-    data_ids: None | End2EndMethodProtectionProps.DataIds = field(
+    data_ids: End2EndMethodProtectionProps.DataIds | None = field(
         default=None,
         metadata={
             "name": "DATA-IDS",
@@ -66,7 +66,7 @@ class End2EndMethodProtectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_length: None | PositiveInteger = field(
+    data_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "DATA-LENGTH",
@@ -74,7 +74,7 @@ class End2EndMethodProtectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_update_period: None | TimeValue = field(
+    data_update_period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "DATA-UPDATE-PERIOD",
@@ -83,7 +83,7 @@ class End2EndMethodProtectionProps:
         },
     )
     e_2_e_profile_configuration_ref: (
-        None | End2EndMethodProtectionProps.E2EProfileConfigurationRef
+        End2EndMethodProtectionProps.E2EProfileConfigurationRef | None
     ) = field(
         default=None,
         metadata={
@@ -92,7 +92,7 @@ class End2EndMethodProtectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_data_length: None | PositiveInteger = field(
+    max_data_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-DATA-LENGTH",
@@ -100,7 +100,7 @@ class End2EndMethodProtectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    method_ref: None | End2EndMethodProtectionProps.MethodRef = field(
+    method_ref: End2EndMethodProtectionProps.MethodRef | None = field(
         default=None,
         metadata={
             "name": "METHOD-REF",
@@ -108,7 +108,7 @@ class End2EndMethodProtectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_data_length: None | PositiveInteger = field(
+    min_data_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN-DATA-LENGTH",
@@ -116,7 +116,7 @@ class End2EndMethodProtectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    source_id: None | PositiveInteger = field(
+    source_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SOURCE-ID",
@@ -124,14 +124,14 @@ class End2EndMethodProtectionProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

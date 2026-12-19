@@ -56,7 +56,7 @@ class TdEventOccurrenceExpression:
     class Meta:
         name = "TD-EVENT-OCCURRENCE-EXPRESSION"
 
-    arguments: None | TdEventOccurrenceExpression.Arguments = field(
+    arguments: TdEventOccurrenceExpression.Arguments | None = field(
         default=None,
         metadata={
             "name": "ARGUMENTS",
@@ -64,7 +64,7 @@ class TdEventOccurrenceExpression:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    formula: None | TdEventOccurrenceExpressionFormula = field(
+    formula: TdEventOccurrenceExpressionFormula | None = field(
         default=None,
         metadata={
             "name": "FORMULA",
@@ -72,7 +72,7 @@ class TdEventOccurrenceExpression:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    modes: None | TdEventOccurrenceExpression.Modes = field(
+    modes: TdEventOccurrenceExpression.Modes | None = field(
         default=None,
         metadata={
             "name": "MODES",
@@ -80,7 +80,7 @@ class TdEventOccurrenceExpression:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variables: None | TdEventOccurrenceExpression.Variables = field(
+    variables: TdEventOccurrenceExpression.Variables | None = field(
         default=None,
         metadata={
             "name": "VARIABLES",
@@ -88,14 +88,14 @@ class TdEventOccurrenceExpression:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

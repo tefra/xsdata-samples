@@ -20,7 +20,7 @@ class NetworkLocation(Location):
     """
 
     supplementary_positional_description: (
-        None | SupplementaryPositionalDescription
+        SupplementaryPositionalDescription | None
     ) = field(
         default=None,
         metadata={
@@ -29,14 +29,14 @@ class NetworkLocation(Location):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    destination: None | Destination = field(
+    destination: Destination | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    network_location_extension: None | ExtensionType = field(
+    network_location_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "networkLocationExtension",

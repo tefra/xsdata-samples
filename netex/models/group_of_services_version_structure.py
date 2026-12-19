@@ -29,7 +29,7 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "GroupOfServices_VersionStructure"
 
-    day_types: None | GroupOfServicesVersionStructure.DayTypes = field(
+    day_types: GroupOfServicesVersionStructure.DayTypes | None = field(
         default=None,
         metadata={
             "name": "dayTypes",
@@ -37,7 +37,7 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_type: None | DirectionType = field(
+    direction_type: DirectionType | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -45,7 +45,7 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_ref_or_direction_view: None | DirectionRef | DirectionView = (
+    direction_ref_or_direction_view: DirectionRef | DirectionView | None = (
         field(
             default=None,
             metadata={
@@ -65,7 +65,7 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
             },
         )
     )
-    origin: None | GroupOfServicesEndPointDerivedViewStructure = field(
+    origin: GroupOfServicesEndPointDerivedViewStructure | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -73,7 +73,7 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destination: None | GroupOfServicesEndPointDerivedViewStructure = field(
+    destination: GroupOfServicesEndPointDerivedViewStructure | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -81,7 +81,7 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destination_displays: None | DestinationDisplayRefsRelStructure = field(
+    destination_displays: DestinationDisplayRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "destinationDisplays",
@@ -89,14 +89,14 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    members: None | GroupOfServicesMembersRelStructure = field(
+    members: GroupOfServicesMembersRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",

@@ -33,14 +33,14 @@ class VehicleDisclaimer:
             "type": "Attribute",
         }
     )
-    sub_type: None | str = field(
+    sub_type: str | None = field(
         default=None,
         metadata={
             "name": "SubType",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

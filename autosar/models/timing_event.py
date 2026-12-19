@@ -112,7 +112,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TimingEvent.ShortNameFragments = field(
+    short_name_fragments: TimingEvent.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -120,7 +120,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -128,7 +128,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -136,7 +136,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -144,7 +144,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -152,7 +152,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -160,7 +160,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TimingEvent.Annotations = field(
+    annotations: TimingEvent.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -169,7 +169,7 @@ class TimingEvent:
         },
     )
     activation_reason_representation_ref: (
-        None | TimingEvent.ActivationReasonRepresentationRef
+        TimingEvent.ActivationReasonRepresentationRef | None
     ) = field(
         default=None,
         metadata={
@@ -178,7 +178,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    disabled_mode_irefs: None | TimingEvent.DisabledModeIrefs = field(
+    disabled_mode_irefs: TimingEvent.DisabledModeIrefs | None = field(
         default=None,
         metadata={
             "name": "DISABLED-MODE-IREFS",
@@ -186,7 +186,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    start_on_event_ref: None | TimingEvent.StartOnEventRef = field(
+    start_on_event_ref: TimingEvent.StartOnEventRef | None = field(
         default=None,
         metadata={
             "name": "START-ON-EVENT-REF",
@@ -194,7 +194,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -202,7 +202,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    offset: None | TimeValue = field(
+    offset: TimeValue | None = field(
         default=None,
         metadata={
             "name": "OFFSET",
@@ -210,7 +210,7 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    period: None | TimeValue = field(
+    period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PERIOD",
@@ -218,14 +218,14 @@ class TimingEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -233,7 +233,7 @@ class TimingEvent:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

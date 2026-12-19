@@ -23,7 +23,7 @@ class ProfileSearchFieldPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        profile_search_field_rsp: None | ProfileSearchFieldRsp1 = field(
+        profile_search_field_rsp: ProfileSearchFieldRsp1 | None = field(
             default=None,
             metadata={
                 "name": "ProfileSearchFieldRsp",
@@ -31,7 +31,7 @@ class ProfileSearchFieldPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
             },
         )
-        fault: None | ProfileSearchFieldPortTypeServiceOutput.Body.Fault = (
+        fault: ProfileSearchFieldPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -55,7 +55,7 @@ class ProfileSearchFieldPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -63,8 +63,8 @@ class ProfileSearchFieldPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileSearchFieldPortTypeServiceOutput.Body.Fault.Detail
+                ProfileSearchFieldPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -75,7 +75,7 @@ class ProfileSearchFieldPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

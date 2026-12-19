@@ -22,7 +22,7 @@ class VehicleUpsellSearchCriteria:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
     vehicle_upsell_offer_search_criteria: (
-        None | VehicleUpsellOfferSearchCriteria
+        VehicleUpsellOfferSearchCriteria | None
     ) = field(
         default=None,
         metadata={

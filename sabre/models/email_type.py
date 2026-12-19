@@ -29,14 +29,14 @@ class EmailType:
             "max_length": 128,
         }
     )
-    share_synch_ind: None | EmailTypeShareSynchInd = field(
+    share_synch_ind: EmailTypeShareSynchInd | None = field(
         default=None,
         metadata={
             "name": "ShareSynchInd",
             "type": "Attribute",
         },
     )
-    share_market_ind: None | EmailTypeShareMarketInd = field(
+    share_market_ind: EmailTypeShareMarketInd | None = field(
         default=None,
         metadata={
             "name": "ShareMarketInd",
@@ -50,7 +50,7 @@ class EmailType:
             "type": "Attribute",
         },
     )
-    email_type: None | str = field(
+    email_type: str | None = field(
         default=None,
         metadata={
             "name": "EmailType",

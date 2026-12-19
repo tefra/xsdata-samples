@@ -86,7 +86,7 @@ class ProfileTemplate:
             "max_length": 128,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -102,14 +102,14 @@ class ProfileTemplate:
             "min_inclusive": 0,
         }
     )
-    base_template_id: None | int = field(
+    base_template_id: int | None = field(
         default=None,
         metadata={
             "name": "BaseTemplateID",
             "type": "Attribute",
         },
     )
-    owner_profile_id: None | int = field(
+    owner_profile_id: int | None = field(
         default=None,
         metadata={
             "name": "OwnerProfileID",

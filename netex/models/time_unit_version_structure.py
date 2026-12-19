@@ -15,7 +15,7 @@ class TimeUnitVersionStructure(FareUnitVersionStructure):
     class Meta:
         name = "TimeUnit_VersionStructure"
 
-    type_value: None | str = field(
+    type_value: str | None = field(
         default=None,
         metadata={
             "name": "Type",
@@ -23,7 +23,7 @@ class TimeUnitVersionStructure(FareUnitVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    duration: None | XmlDuration = field(
+    duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "Duration",
@@ -31,7 +31,7 @@ class TimeUnitVersionStructure(FareUnitVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | TimeUnitPricesRelStructure = field(
+    prices: TimeUnitPricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

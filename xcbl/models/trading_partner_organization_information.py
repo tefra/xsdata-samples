@@ -155,7 +155,7 @@ class AddressType:
             "type": "Element",
         }
     )
-    address_type_coded_other: None | AddressTypeCodedOther = field(
+    address_type_coded_other: AddressTypeCodedOther | None = field(
         default=None,
         metadata={
             "name": "AddressTypeCodedOther",
@@ -182,7 +182,7 @@ class Currency:
             "type": "Element",
         }
     )
-    currency_coded_other: None | CurrencyCodedOther = field(
+    currency_coded_other: CurrencyCodedOther | None = field(
         default=None,
         metadata={
             "name": "CurrencyCodedOther",
@@ -230,7 +230,7 @@ class TradingPartnerOrganizationPurpose:
         }
     )
     trading_partner_organization_purpose_coded_other: (
-        None | TradingPartnerOrganizationPurposeCodedOther
+        TradingPartnerOrganizationPurposeCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -249,7 +249,7 @@ class TradingPartnerOrganizationVisibility:
         }
     )
     trading_partner_organization_visibility_coded_other: (
-        None | TradingPartnerOrganizationVisibilityCodedOther
+        TradingPartnerOrganizationVisibilityCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -277,7 +277,7 @@ class TradingPartnerType:
             "type": "Element",
         }
     )
-    trading_partner_type_coded_other: None | TradingPartnerTypeCodedOther = (
+    trading_partner_type_coded_other: TradingPartnerTypeCodedOther | None = (
         field(
             default=None,
             metadata={
@@ -296,14 +296,14 @@ class BankDetail:
             "type": "Element",
         }
     )
-    bank_key: None | BankKey = field(
+    bank_key: BankKey | None = field(
         default=None,
         metadata={
             "name": "BankKey",
             "type": "Element",
         },
     )
-    swiftcode: None | Swiftcode = field(
+    swiftcode: Swiftcode | None = field(
         default=None,
         metadata={
             "name": "SWIFTCode",
@@ -317,7 +317,7 @@ class BankDetail:
         }
     )
     international_bank_account_number: (
-        None | InternationalBankAccountNumber
+        InternationalBankAccountNumber | None
     ) = field(
         default=None,
         metadata={
@@ -325,21 +325,21 @@ class BankDetail:
             "type": "Element",
         },
     )
-    trading_partner_account_holder: None | TradingPartnerAccountHolder = field(
+    trading_partner_account_holder: TradingPartnerAccountHolder | None = field(
         default=None,
         metadata={
             "name": "TradingPartnerAccountHolder",
             "type": "Element",
         },
     )
-    bank_account_control_key: None | BankAccountControlKey = field(
+    bank_account_control_key: BankAccountControlKey | None = field(
         default=None,
         metadata={
             "name": "BankAccountControlKey",
             "type": "Element",
         },
     )
-    bank_reference: None | BankReference = field(
+    bank_reference: BankReference | None = field(
         default=None,
         metadata={
             "name": "BankReference",
@@ -362,7 +362,7 @@ class ListOfTradingPartnerType:
 
 @dataclass(kw_only=True)
 class OrganizationAddress:
-    address_type: None | AddressType = field(
+    address_type: AddressType | None = field(
         default=None,
         metadata={
             "name": "AddressType",
@@ -375,42 +375,42 @@ class OrganizationAddress:
             "type": "Element",
         }
     )
-    pobox: None | Pobox = field(
+    pobox: Pobox | None = field(
         default=None,
         metadata={
             "name": "POBox",
             "type": "Element",
         },
     )
-    street: None | Street = field(
+    street: Street | None = field(
         default=None,
         metadata={
             "name": "Street",
             "type": "Element",
         },
     )
-    house_number: None | HouseNumber = field(
+    house_number: HouseNumber | None = field(
         default=None,
         metadata={
             "name": "HouseNumber",
             "type": "Element",
         },
     )
-    street_supplement1: None | StreetSupplement1 = field(
+    street_supplement1: StreetSupplement1 | None = field(
         default=None,
         metadata={
             "name": "StreetSupplement1",
             "type": "Element",
         },
     )
-    street_supplement2: None | StreetSupplement2 = field(
+    street_supplement2: StreetSupplement2 | None = field(
         default=None,
         metadata={
             "name": "StreetSupplement2",
             "type": "Element",
         },
     )
-    postal_code: None | PostalCode = field(
+    postal_code: PostalCode | None = field(
         default=None,
         metadata={
             "name": "PostalCode",
@@ -423,21 +423,21 @@ class OrganizationAddress:
             "type": "Element",
         }
     )
-    county: None | County = field(
+    county: County | None = field(
         default=None,
         metadata={
             "name": "County",
             "type": "Element",
         },
     )
-    region: None | Region = field(
+    region: Region | None = field(
         default=None,
         metadata={
             "name": "Region",
             "type": "Element",
         },
     )
-    district: None | District = field(
+    district: District | None = field(
         default=None,
         metadata={
             "name": "District",
@@ -450,7 +450,7 @@ class OrganizationAddress:
             "type": "Element",
         }
     )
-    trading_partner_timezone: None | TradingPartnerTimezone = field(
+    trading_partner_timezone: TradingPartnerTimezone | None = field(
         default=None,
         metadata={
             "name": "TradingPartnerTimezone",
@@ -503,7 +503,7 @@ class PrimaryOrganizationAddress:
 
 @dataclass(kw_only=True)
 class TradingPartnerOrganizationHeader:
-    validity_dates: None | ValidityDates = field(
+    validity_dates: ValidityDates | None = field(
         default=None,
         metadata={
             "name": "ValidityDates",
@@ -533,13 +533,13 @@ class TradingPartnerOrganizationHeader:
             "type": "Element",
         }
     )
-    name2: None | Name22 = field(
+    name2: Name22 | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    name3: None | Name32 = field(
+    name3: Name32 | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -564,7 +564,7 @@ class TradingPartnerOrganizationHeader:
         }
     )
     parent_trading_partner_identifications: (
-        None | ParentTradingPartnerIdentifications
+        ParentTradingPartnerIdentifications | None
     ) = field(
         default=None,
         metadata={
@@ -572,7 +572,7 @@ class TradingPartnerOrganizationHeader:
             "type": "Element",
         },
     )
-    general_notes: None | GeneralNotes = field(
+    general_notes: GeneralNotes | None = field(
         default=None,
         metadata={
             "name": "GeneralNotes",
@@ -589,7 +589,7 @@ class OrganizationAddresses:
             "type": "Element",
         }
     )
-    list_of_organization_address: None | ListOfOrganizationAddress = field(
+    list_of_organization_address: ListOfOrganizationAddress | None = field(
         default=None,
         metadata={
             "name": "ListOfOrganizationAddress",

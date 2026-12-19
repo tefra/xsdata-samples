@@ -14,7 +14,7 @@ class VehicleCharacteristicsExtensionType:
     class Meta:
         name = "_VehicleCharacteristicsExtensionType"
 
-    vehicle_characteristics_extended: None | VehicleCharacteristicsExtended = (
+    vehicle_characteristics_extended: VehicleCharacteristicsExtended | None = (
         field(
             default=None,
             metadata={

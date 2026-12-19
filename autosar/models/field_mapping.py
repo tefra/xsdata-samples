@@ -103,7 +103,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | FieldMapping.ShortNameFragments = field(
+    short_name_fragments: FieldMapping.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -111,7 +111,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -119,7 +119,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -127,7 +127,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -135,7 +135,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -143,7 +143,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -151,7 +151,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | FieldMapping.Annotations = field(
+    annotations: FieldMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -159,7 +159,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    field_ref: None | FieldMapping.FieldRef = field(
+    field_ref: FieldMapping.FieldRef | None = field(
         default=None,
         metadata={
             "name": "FIELD-REF",
@@ -167,7 +167,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    getter_operation_ref: None | FieldMapping.GetterOperationRef = field(
+    getter_operation_ref: FieldMapping.GetterOperationRef | None = field(
         default=None,
         metadata={
             "name": "GETTER-OPERATION-REF",
@@ -175,7 +175,7 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    notifier_data_element_ref: None | FieldMapping.NotifierDataElementRef = (
+    notifier_data_element_ref: FieldMapping.NotifierDataElementRef | None = (
         field(
             default=None,
             metadata={
@@ -185,7 +185,7 @@ class FieldMapping:
             },
         )
     )
-    setter_operation_ref: None | FieldMapping.SetterOperationRef = field(
+    setter_operation_ref: FieldMapping.SetterOperationRef | None = field(
         default=None,
         metadata={
             "name": "SETTER-OPERATION-REF",
@@ -193,14 +193,14 @@ class FieldMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -208,7 +208,7 @@ class FieldMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

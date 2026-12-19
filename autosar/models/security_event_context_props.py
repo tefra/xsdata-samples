@@ -118,7 +118,7 @@ class SecurityEventContextProps:
         }
     )
     short_name_fragments: (
-        None | SecurityEventContextProps.ShortNameFragments
+        SecurityEventContextProps.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -127,7 +127,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -167,7 +167,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SecurityEventContextProps.Annotations = field(
+    annotations: SecurityEventContextProps.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -175,7 +175,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    context_datas: None | SecurityEventContextProps.ContextDatas = field(
+    context_datas: SecurityEventContextProps.ContextDatas | None = field(
         default=None,
         metadata={
             "name": "CONTEXT-DATAS",
@@ -183,7 +183,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    default_reporting_mode: None | SecurityEventReportingModeEnum = field(
+    default_reporting_mode: SecurityEventReportingModeEnum | None = field(
         default=None,
         metadata={
             "name": "DEFAULT-REPORTING-MODE",
@@ -191,7 +191,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    persistent_storage: None | Boolean = field(
+    persistent_storage: Boolean | None = field(
         default=None,
         metadata={
             "name": "PERSISTENT-STORAGE",
@@ -199,7 +199,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    security_events: None | SecurityEventContextProps.SecurityEvents = field(
+    security_events: SecurityEventContextProps.SecurityEvents | None = field(
         default=None,
         metadata={
             "name": "SECURITY-EVENTS",
@@ -207,7 +207,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sensor_instance_id: None | PositiveInteger = field(
+    sensor_instance_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SENSOR-INSTANCE-ID",
@@ -215,7 +215,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    severity: None | PositiveInteger = field(
+    severity: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SEVERITY",
@@ -223,7 +223,7 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -231,14 +231,14 @@ class SecurityEventContextProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -246,7 +246,7 @@ class SecurityEventContextProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -21,7 +21,7 @@ class WindInformation(WeatherData):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    wind_information_extension: None | ExtensionType = field(
+    wind_information_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "windInformationExtension",

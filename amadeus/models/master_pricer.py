@@ -12,7 +12,7 @@ class FareMasterPricerTravelBoardSearch:
         name = "Fare_MasterPricerTravelBoardSearch"
         namespace = "http://xml.amadeus.com/FMPTBQ_15_3_1A"
 
-    number_of_unit: None | FareMasterPricerTravelBoardSearch.NumberOfUnit = (
+    number_of_unit: FareMasterPricerTravelBoardSearch.NumberOfUnit | None = (
         field(
             default=None,
             metadata={
@@ -21,7 +21,7 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
     )
-    global_options: None | FareMasterPricerTravelBoardSearch.GlobalOptions = (
+    global_options: FareMasterPricerTravelBoardSearch.GlobalOptions | None = (
         field(
             default=None,
             metadata={
@@ -40,7 +40,7 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
     )
-    customer_ref: None | FareMasterPricerTravelBoardSearch.CustomerRef = field(
+    customer_ref: FareMasterPricerTravelBoardSearch.CustomerRef | None = field(
         default=None,
         metadata={
             "name": "customerRef",
@@ -87,14 +87,14 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
     )
-    fare_options: None | FareMasterPricerTravelBoardSearch.FareOptions = field(
+    fare_options: FareMasterPricerTravelBoardSearch.FareOptions | None = field(
         default=None,
         metadata={
             "name": "fareOptions",
             "type": "Element",
         },
     )
-    price_to_beat: None | FareMasterPricerTravelBoardSearch.PriceToBeat = (
+    price_to_beat: FareMasterPricerTravelBoardSearch.PriceToBeat | None = (
         field(
             default=None,
             metadata={
@@ -112,7 +112,7 @@ class FareMasterPricerTravelBoardSearch:
         },
     )
     travel_flight_info: (
-        None | FareMasterPricerTravelBoardSearch.TravelFlightInfo
+        FareMasterPricerTravelBoardSearch.TravelFlightInfo | None
     ) = field(
         default=None,
         metadata={
@@ -143,7 +143,7 @@ class FareMasterPricerTravelBoardSearch:
         },
     )
     ticket_change_info: (
-        None | FareMasterPricerTravelBoardSearch.TicketChangeInfo
+        FareMasterPricerTravelBoardSearch.TicketChangeInfo | None
     ) = field(
         default=None,
         metadata={
@@ -234,7 +234,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 }
             )
-            option_information: None | str = field(
+            option_information: str | None = field(
                 default=None,
                 metadata={
                     "name": "optionInformation",
@@ -273,7 +273,7 @@ class FareMasterPricerTravelBoardSearch:
                     "type": "Element",
                 }
             )
-            infant_indicator: None | str = field(
+            infant_indicator: str | None = field(
                 default=None,
                 metadata={
                     "name": "infantIndicator",
@@ -307,7 +307,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 }
             )
-            reference_number: None | str = field(
+            reference_number: str | None = field(
                 default=None,
                 metadata={
                     "name": "referenceNumber",
@@ -316,7 +316,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 35,
                 },
             )
-            reference_party_name: None | str = field(
+            reference_party_name: str | None = field(
                 default=None,
                 metadata={
                     "name": "referencePartyName",
@@ -325,7 +325,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 35,
                 },
             )
-            traveller_reference_nbr: None | str = field(
+            traveller_reference_nbr: str | None = field(
                 default=None,
                 metadata={
                     "name": "travellerReferenceNbr",
@@ -344,8 +344,8 @@ class FareMasterPricerTravelBoardSearch:
             }
         )
         passenger_fee_reference: (
-            None
-            | FareMasterPricerTravelBoardSearch.FormOfPaymentByPassenger.PassengerFeeReference
+            FareMasterPricerTravelBoardSearch.FormOfPaymentByPassenger.PassengerFeeReference
+            | None
         ) = field(
             default=None,
             metadata={
@@ -377,14 +377,14 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     }
                 )
-                charged_amount: None | Decimal = field(
+                charged_amount: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "chargedAmount",
                         "type": "Element",
                     },
                 )
-                credit_card_number: None | str = field(
+                credit_card_number: str | None = field(
                     default=None,
                     metadata={
                         "name": "creditCardNumber",
@@ -396,7 +396,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class PassengerFeeReference:
-            passenger_fee_ref_type: None | str = field(
+            passenger_fee_ref_type: str | None = field(
                 default=None,
                 metadata={
                     "name": "passengerFeeRefType",
@@ -405,7 +405,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            passenger_fee_ref_number: None | Decimal = field(
+            passenger_fee_ref_number: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "passengerFeeRefNumber",
@@ -413,8 +413,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             other_characteristics: (
-                None
-                | FareMasterPricerTravelBoardSearch.FormOfPaymentByPassenger.PassengerFeeReference.OtherCharacteristics
+                FareMasterPricerTravelBoardSearch.FormOfPaymentByPassenger.PassengerFeeReference.OtherCharacteristics
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -425,7 +425,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class OtherCharacteristics:
-                passenger_fee_ref_qualif: None | str = field(
+                passenger_fee_ref_qualif: str | None = field(
                     default=None,
                     metadata={
                         "name": "passengerFeeRefQualif",
@@ -437,7 +437,7 @@ class FareMasterPricerTravelBoardSearch:
 
     @dataclass(kw_only=True)
     class SolutionFamily:
-        value_qualifier: None | str = field(
+        value_qualifier: str | None = field(
             default=None,
             metadata={
                 "name": "valueQualifier",
@@ -446,14 +446,14 @@ class FareMasterPricerTravelBoardSearch:
                 "max_length": 3,
             },
         )
-        value: None | Decimal = field(
+        value: Decimal | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
         fare_details: (
-            None | FareMasterPricerTravelBoardSearch.SolutionFamily.FareDetails
+            FareMasterPricerTravelBoardSearch.SolutionFamily.FareDetails | None
         ) = field(
             default=None,
             metadata={
@@ -461,7 +461,7 @@ class FareMasterPricerTravelBoardSearch:
                 "type": "Element",
             },
         )
-        identity_number: None | str = field(
+        identity_number: str | None = field(
             default=None,
             metadata={
                 "name": "identityNumber",
@@ -471,8 +471,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         fare_type_grouping: (
-            None
-            | FareMasterPricerTravelBoardSearch.SolutionFamily.FareTypeGrouping
+            FareMasterPricerTravelBoardSearch.SolutionFamily.FareTypeGrouping
+            | None
         ) = field(
             default=None,
             metadata={
@@ -480,7 +480,7 @@ class FareMasterPricerTravelBoardSearch:
                 "type": "Element",
             },
         )
-        rate_category: None | str = field(
+        rate_category: str | None = field(
             default=None,
             metadata={
                 "name": "rateCategory",
@@ -492,7 +492,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class FareDetails:
-            qualifier: None | str = field(
+            qualifier: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -500,13 +500,13 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            rate: None | Decimal = field(
+            rate: Decimal | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            country: None | str = field(
+            country: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -514,7 +514,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            fare_category: None | str = field(
+            fare_category: str | None = field(
                 default=None,
                 metadata={
                     "name": "fareCategory",
@@ -526,7 +526,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class FareTypeGrouping:
-            pricing_group: None | str = field(
+            pricing_group: str | None = field(
                 default=None,
                 metadata={
                     "name": "pricingGroup",
@@ -570,7 +570,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class SegmentControlDetails:
-                quantity: None | Decimal = field(
+                quantity: Decimal | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -586,8 +586,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             flequent_flyer_details: (
-                None
-                | FareMasterPricerTravelBoardSearch.PassengerInfoGrp.PsgDetailsInfo.FlequentFlyerDetails
+                FareMasterPricerTravelBoardSearch.PassengerInfoGrp.PsgDetailsInfo.FlequentFlyerDetails
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -598,7 +598,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class DiscountPtc:
-                value_qualifier: None | str = field(
+                value_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "valueQualifier",
@@ -607,7 +607,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                value: None | Decimal = field(
+                value: Decimal | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -630,7 +630,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class FrequentTravellerDetails:
-                    carrier: None | str = field(
+                    carrier: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -638,7 +638,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 35,
                         },
                     )
-                    number: None | str = field(
+                    number: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -646,7 +646,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 28,
                         },
                     )
-                    customer_reference: None | str = field(
+                    customer_reference: str | None = field(
                         default=None,
                         metadata={
                             "name": "customerReference",
@@ -655,7 +655,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 10,
                         },
                     )
-                    status: None | str = field(
+                    status: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -663,7 +663,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         },
                     )
-                    tier_level: None | str = field(
+                    tier_level: str | None = field(
                         default=None,
                         metadata={
                             "name": "tierLevel",
@@ -672,7 +672,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 35,
                         },
                     )
-                    priority_code: None | str = field(
+                    priority_code: str | None = field(
                         default=None,
                         metadata={
                             "name": "priorityCode",
@@ -681,7 +681,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 12,
                         },
                     )
-                    tier_description: None | str = field(
+                    tier_description: str | None = field(
                         default=None,
                         metadata={
                             "name": "tierDescription",
@@ -690,7 +690,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 35,
                         },
                     )
-                    company_code: None | str = field(
+                    company_code: str | None = field(
                         default=None,
                         metadata={
                             "name": "companyCode",
@@ -699,14 +699,14 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 35,
                         },
                     )
-                    customer_value: None | Decimal = field(
+                    customer_value: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "customerValue",
                             "type": "Element",
                         },
                     )
-                    type_value: None | str = field(
+                    type_value: str | None = field(
                         default=None,
                         metadata={
                             "name": "type",
@@ -725,8 +725,8 @@ class FareMasterPricerTravelBoardSearch:
             }
         )
         family_criteria: (
-            None
-            | FareMasterPricerTravelBoardSearch.FareFamilies.FamilyCriteria
+            FareMasterPricerTravelBoardSearch.FareFamilies.FamilyCriteria
+            | None
         ) = field(
             default=None,
             metadata={
@@ -757,14 +757,14 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class FamilyInformation:
-            ref_number: None | Decimal = field(
+            ref_number: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "refNumber",
                     "type": "Element",
                 },
             )
-            fare_familyname: None | str = field(
+            fare_familyname: str | None = field(
                 default=None,
                 metadata={
                     "name": "fareFamilyname",
@@ -773,7 +773,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 10,
                 },
             )
-            hierarchy: None | Decimal = field(
+            hierarchy: Decimal | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -823,8 +823,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             fare_family_info: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareFamilies.FamilyCriteria.FareFamilyInfo
+                FareMasterPricerTravelBoardSearch.FareFamilies.FamilyCriteria.FareFamilyInfo
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -862,7 +862,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_occurs": 6,
                 },
             )
-            cabin_processing_identifier: None | str = field(
+            cabin_processing_identifier: str | None = field(
                 default=None,
                 metadata={
                     "name": "cabinProcessingIdentifier",
@@ -908,7 +908,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class FareProductDetail:
-                fare_basis: None | str = field(
+                fare_basis: str | None = field(
                     default=None,
                     metadata={
                         "name": "fareBasis",
@@ -930,7 +930,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class CorporateInfo:
-                corporate_number_identifier: None | str = field(
+                corporate_number_identifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "corporateNumberIdentifier",
@@ -939,7 +939,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 12,
                     },
                 )
-                corporate_name: None | str = field(
+                corporate_name: str | None = field(
                     default=None,
                     metadata={
                         "name": "corporateName",
@@ -969,7 +969,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 6,
                     }
                 )
-                other_date: None | Decimal = field(
+                other_date: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "otherDate",
@@ -1005,8 +1005,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             family_criteria: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareFamilies.FareFamilySegment.FamilyCriteria
+                FareMasterPricerTravelBoardSearch.FareFamilies.FareFamilySegment.FamilyCriteria
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1030,7 +1030,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class ReferencingDetail:
-                    ref_qualifier: None | str = field(
+                    ref_qualifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "refQualifier",
@@ -1068,8 +1068,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 fare_family_info: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.FareFamilies.FareFamilySegment.FamilyCriteria.FareFamilyInfo
+                    FareMasterPricerTravelBoardSearch.FareFamilies.FareFamilySegment.FamilyCriteria.FareFamilyInfo
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -1107,7 +1107,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_occurs": 6,
                     },
                 )
-                cabin_processing_identifier: None | str = field(
+                cabin_processing_identifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "cabinProcessingIdentifier",
@@ -1153,7 +1153,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class FareProductDetail:
-                    fare_basis: None | str = field(
+                    fare_basis: str | None = field(
                         default=None,
                         metadata={
                             "name": "fareBasis",
@@ -1175,7 +1175,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class CorporateInfo:
-                    corporate_number_identifier: None | str = field(
+                    corporate_number_identifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "corporateNumberIdentifier",
@@ -1184,7 +1184,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 12,
                         },
                     )
-                    corporate_name: None | str = field(
+                    corporate_name: str | None = field(
                         default=None,
                         metadata={
                             "name": "corporateName",
@@ -1214,7 +1214,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 6,
                         }
                     )
-                    other_date: None | Decimal = field(
+                    other_date: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "otherDate",
@@ -1250,8 +1250,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             family_criteria: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareFamilies.OtherPossibleCriteria.FamilyCriteria
+                FareMasterPricerTravelBoardSearch.FareFamilies.OtherPossibleCriteria.FamilyCriteria
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1281,7 +1281,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class BooleanExpression:
-                    code_operator: None | str = field(
+                    code_operator: str | None = field(
                         default=None,
                         metadata={
                             "name": "codeOperator",
@@ -1313,8 +1313,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 fare_family_info: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.FareFamilies.OtherPossibleCriteria.FamilyCriteria.FareFamilyInfo
+                    FareMasterPricerTravelBoardSearch.FareFamilies.OtherPossibleCriteria.FamilyCriteria.FareFamilyInfo
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -1352,7 +1352,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_occurs": 6,
                     },
                 )
-                cabin_processing_identifier: None | str = field(
+                cabin_processing_identifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "cabinProcessingIdentifier",
@@ -1398,7 +1398,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class FareProductDetail:
-                    fare_basis: None | str = field(
+                    fare_basis: str | None = field(
                         default=None,
                         metadata={
                             "name": "fareBasis",
@@ -1420,7 +1420,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class CorporateInfo:
-                    corporate_number_identifier: None | str = field(
+                    corporate_number_identifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "corporateNumberIdentifier",
@@ -1429,7 +1429,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 12,
                         },
                     )
-                    corporate_name: None | str = field(
+                    corporate_name: str | None = field(
                         default=None,
                         metadata={
                             "name": "corporateName",
@@ -1459,7 +1459,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 6,
                         }
                     )
-                    other_date: None | Decimal = field(
+                    other_date: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "otherDate",
@@ -1495,8 +1495,8 @@ class FareMasterPricerTravelBoardSearch:
                     }
                 )
                 family_criteria: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.FareFamilies.OtherPossibleCriteria.FareFamilySegment.FamilyCriteria
+                    FareMasterPricerTravelBoardSearch.FareFamilies.OtherPossibleCriteria.FareFamilySegment.FamilyCriteria
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -1520,7 +1520,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class ReferencingDetail:
-                        ref_qualifier: None | str = field(
+                        ref_qualifier: str | None = field(
                             default=None,
                             metadata={
                                 "name": "refQualifier",
@@ -1558,8 +1558,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     fare_family_info: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.FareFamilies.OtherPossibleCriteria.FareFamilySegment.FamilyCriteria.FareFamilyInfo
+                        FareMasterPricerTravelBoardSearch.FareFamilies.OtherPossibleCriteria.FareFamilySegment.FamilyCriteria.FareFamilyInfo
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -1597,7 +1597,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_occurs": 6,
                         },
                     )
-                    cabin_processing_identifier: None | str = field(
+                    cabin_processing_identifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "cabinProcessingIdentifier",
@@ -1643,7 +1643,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class FareProductDetail:
-                        fare_basis: None | str = field(
+                        fare_basis: str | None = field(
                             default=None,
                             metadata={
                                 "name": "fareBasis",
@@ -1665,7 +1665,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class CorporateInfo:
-                        corporate_number_identifier: None | str = field(
+                        corporate_number_identifier: str | None = field(
                             default=None,
                             metadata={
                                 "name": "corporateNumberIdentifier",
@@ -1674,7 +1674,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 12,
                             },
                         )
-                        corporate_name: None | str = field(
+                        corporate_name: str | None = field(
                             default=None,
                             metadata={
                                 "name": "corporateName",
@@ -1704,7 +1704,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 6,
                             }
                         )
-                        other_date: None | Decimal = field(
+                        other_date: Decimal | None = field(
                             default=None,
                             metadata={
                                 "name": "otherDate",
@@ -1740,7 +1740,7 @@ class FareMasterPricerTravelBoardSearch:
             }
         )
         corporate: (
-            None | FareMasterPricerTravelBoardSearch.FareOptions.Corporate
+            FareMasterPricerTravelBoardSearch.FareOptions.Corporate | None
         ) = field(
             default=None,
             metadata={
@@ -1748,8 +1748,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         ticketing_price_scheme: (
-            None
-            | FareMasterPricerTravelBoardSearch.FareOptions.TicketingPriceScheme
+            FareMasterPricerTravelBoardSearch.FareOptions.TicketingPriceScheme
+            | None
         ) = field(
             default=None,
             metadata={
@@ -1758,8 +1758,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         fee_id_description: (
-            None
-            | FareMasterPricerTravelBoardSearch.FareOptions.FeeIdDescription
+            FareMasterPricerTravelBoardSearch.FareOptions.FeeIdDescription
+            | None
         ) = field(
             default=None,
             metadata={
@@ -1768,7 +1768,7 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         conversion_rate: (
-            None | FareMasterPricerTravelBoardSearch.FareOptions.ConversionRate
+            FareMasterPricerTravelBoardSearch.FareOptions.ConversionRate | None
         ) = field(
             default=None,
             metadata={
@@ -1777,7 +1777,7 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         form_of_payment: (
-            None | FareMasterPricerTravelBoardSearch.FareOptions.FormOfPayment
+            FareMasterPricerTravelBoardSearch.FareOptions.FormOfPayment | None
         ) = field(
             default=None,
             metadata={
@@ -1786,8 +1786,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         frequent_traveller_info: (
-            None
-            | FareMasterPricerTravelBoardSearch.FareOptions.FrequentTravellerInfo
+            FareMasterPricerTravelBoardSearch.FareOptions.FrequentTravellerInfo
+            | None
         ) = field(
             default=None,
             metadata={
@@ -1796,8 +1796,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         monetary_cabin_info: (
-            None
-            | FareMasterPricerTravelBoardSearch.FareOptions.MonetaryCabinInfo
+            FareMasterPricerTravelBoardSearch.FareOptions.MonetaryCabinInfo
+            | None
         ) = field(
             default=None,
             metadata={
@@ -1809,8 +1809,8 @@ class FareMasterPricerTravelBoardSearch:
         @dataclass(kw_only=True)
         class PricingTickInfo:
             pricing_ticketing: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.PricingTicketing
+                FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.PricingTicketing
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1819,8 +1819,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             ticketing_date: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.TicketingDate
+                FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.TicketingDate
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1828,7 +1828,7 @@ class FareMasterPricerTravelBoardSearch:
                     "type": "Element",
                 },
             )
-            company_id: None | object = field(
+            company_id: object | None = field(
                 default=None,
                 metadata={
                     "name": "companyId",
@@ -1836,8 +1836,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             selling_point: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.SellingPoint
+                FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.SellingPoint
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1846,8 +1846,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             ticketing_point: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.TicketingPoint
+                FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.TicketingPoint
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1856,8 +1856,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             journey_origin_point: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.JourneyOriginPoint
+                FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.JourneyOriginPoint
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1866,8 +1866,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             corporate_id: (
-                None
-                | FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.CorporateId
+                FareMasterPricerTravelBoardSearch.FareOptions.PricingTickInfo.CorporateId
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -1899,7 +1899,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 6,
                     }
                 )
-                rtc_date: None | str = field(
+                rtc_date: str | None = field(
                     default=None,
                     metadata={
                         "name": "rtcDate",
@@ -1919,7 +1919,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                country: None | str = field(
+                country: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -1938,7 +1938,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                country: None | str = field(
+                country: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -1957,7 +1957,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                country: None | str = field(
+                country: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -1968,7 +1968,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class CorporateId:
-                arc_number: None | str = field(
+                arc_number: str | None = field(
                     default=None,
                     metadata={
                         "name": "arcNumber",
@@ -1977,7 +1977,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 12,
                     },
                 )
-                ersp_number: None | str = field(
+                ersp_number: str | None = field(
                     default=None,
                     metadata={
                         "name": "erspNumber",
@@ -1986,7 +1986,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 12,
                     },
                 )
-                iata_number: None | str = field(
+                iata_number: str | None = field(
                     default=None,
                     metadata={
                         "name": "iataNumber",
@@ -2040,7 +2040,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 35,
                 }
             )
-            name: None | str = field(
+            name: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2048,7 +2048,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 35,
                 },
             )
-            status: None | str = field(
+            status: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2056,7 +2056,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            description: None | str = field(
+            description: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2113,7 +2113,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class ConversionRateDetail:
-                conversion_type: None | str = field(
+                conversion_type: str | None = field(
                     default=None,
                     metadata={
                         "name": "conversionType",
@@ -2153,14 +2153,14 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     }
                 )
-                charged_amount: None | Decimal = field(
+                charged_amount: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "chargedAmount",
                         "type": "Element",
                     },
                 )
-                credit_card_number: None | str = field(
+                credit_card_number: str | None = field(
                     default=None,
                     metadata={
                         "name": "creditCardNumber",
@@ -2193,7 +2193,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     }
                 )
-                number: None | str = field(
+                number: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -2201,7 +2201,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 25,
                     },
                 )
-                customer_reference: None | str = field(
+                customer_reference: str | None = field(
                     default=None,
                     metadata={
                         "name": "customerReference",
@@ -2210,7 +2210,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 10,
                     },
                 )
-                tier_level: None | str = field(
+                tier_level: str | None = field(
                     default=None,
                     metadata={
                         "name": "tierLevel",
@@ -2219,7 +2219,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 35,
                     },
                 )
-                priority_code: None | str = field(
+                priority_code: str | None = field(
                     default=None,
                     metadata={
                         "name": "priorityCode",
@@ -2228,7 +2228,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 12,
                     },
                 )
-                tier_description: None | str = field(
+                tier_description: str | None = field(
                     default=None,
                     metadata={
                         "name": "tierDescription",
@@ -2237,7 +2237,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 35,
                     },
                 )
-                type_value: None | str = field(
+                type_value: str | None = field(
                     default=None,
                     metadata={
                         "name": "type",
@@ -2262,7 +2262,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class MoneyAndCabinInfo:
-                amount_type: None | str = field(
+                amount_type: str | None = field(
                     default=None,
                     metadata={
                         "name": "amountType",
@@ -2276,7 +2276,7 @@ class FareMasterPricerTravelBoardSearch:
                         "type": "Element",
                     }
                 )
-                currency: None | str = field(
+                currency: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -2284,7 +2284,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                location_id: None | str = field(
+                location_id: str | None = field(
                     default=None,
                     metadata={
                         "name": "locationId",
@@ -2327,7 +2327,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class MoneyInfo:
-            qualifier: None | str = field(
+            qualifier: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2340,7 +2340,7 @@ class FareMasterPricerTravelBoardSearch:
                     "type": "Element",
                 }
             )
-            currency: None | str = field(
+            currency: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2351,7 +2351,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class AdditionalMoneyInfo:
-            qualifier: None | str = field(
+            qualifier: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2364,7 +2364,7 @@ class FareMasterPricerTravelBoardSearch:
                     "type": "Element",
                 }
             )
-            currency: None | str = field(
+            currency: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2372,7 +2372,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            location_id: None | str = field(
+            location_id: str | None = field(
                 default=None,
                 metadata={
                     "name": "locationId",
@@ -2384,7 +2384,7 @@ class FareMasterPricerTravelBoardSearch:
 
     @dataclass(kw_only=True)
     class TaxInfo:
-        withhold_tax_surcharge: None | str = field(
+        withhold_tax_surcharge: str | None = field(
             default=None,
             metadata={
                 "name": "withholdTaxSurcharge",
@@ -2406,7 +2406,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class TaxDetail:
-            rate: None | str = field(
+            rate: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2414,7 +2414,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 18,
                 },
             )
-            country: None | str = field(
+            country: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2422,7 +2422,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            currency: None | str = field(
+            currency: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2430,7 +2430,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            type_value: None | str = field(
+            type_value: str | None = field(
                 default=None,
                 metadata={
                     "name": "type",
@@ -2439,7 +2439,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            amount_qualifier: None | str = field(
+            amount_qualifier: str | None = field(
                 default=None,
                 metadata={
                     "name": "amountQualifier",
@@ -2452,7 +2452,7 @@ class FareMasterPricerTravelBoardSearch:
     @dataclass(kw_only=True)
     class TravelFlightInfo:
         cabin_id: (
-            None | FareMasterPricerTravelBoardSearch.TravelFlightInfo.CabinId
+            FareMasterPricerTravelBoardSearch.TravelFlightInfo.CabinId | None
         ) = field(
             default=None,
             metadata={
@@ -2471,8 +2471,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         flight_detail: (
-            None
-            | FareMasterPricerTravelBoardSearch.TravelFlightInfo.FlightDetail
+            FareMasterPricerTravelBoardSearch.TravelFlightInfo.FlightDetail
+            | None
         ) = field(
             default=None,
             metadata={
@@ -2513,7 +2513,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class CabinId:
-            cabin_qualifier: None | str = field(
+            cabin_qualifier: str | None = field(
                 default=None,
                 metadata={
                     "name": "cabinQualifier",
@@ -2585,7 +2585,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 5,
                 }
             )
-            airport_city_qualifier: None | str = field(
+            airport_city_qualifier: str | None = field(
                 default=None,
                 metadata={
                     "name": "airportCityQualifier",
@@ -2613,7 +2613,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 5,
                 }
             )
-            airport_city_qualifier: None | str = field(
+            airport_city_qualifier: str | None = field(
                 default=None,
                 metadata={
                     "name": "airportCityQualifier",
@@ -2642,7 +2642,7 @@ class FareMasterPricerTravelBoardSearch:
 
     @dataclass(kw_only=True)
     class ValueSearch:
-        criteria_name: None | str = field(
+        criteria_name: str | None = field(
             default=None,
             metadata={
                 "name": "criteriaName",
@@ -2651,7 +2651,7 @@ class FareMasterPricerTravelBoardSearch:
                 "max_length": 50,
             },
         )
-        criteria_code: None | str = field(
+        criteria_code: str | None = field(
             default=None,
             metadata={
                 "name": "criteriaCode",
@@ -2660,7 +2660,7 @@ class FareMasterPricerTravelBoardSearch:
                 "max_length": 3,
             },
         )
-        value: None | str = field(
+        value: str | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -2681,7 +2681,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class CriteriaDetails:
-            type_value: None | str = field(
+            type_value: str | None = field(
                 default=None,
                 metadata={
                     "name": "type",
@@ -2690,7 +2690,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            value: None | str = field(
+            value: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2731,7 +2731,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class BucketInfo:
-            number: None | str = field(
+            number: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2739,7 +2739,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            name: None | str = field(
+            name: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2747,7 +2747,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 20,
                 },
             )
-            completion: None | str = field(
+            completion: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2755,7 +2755,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            mode: None | str = field(
+            mode: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2763,7 +2763,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            value_ref: None | str = field(
+            value_ref: str | None = field(
                 default=None,
                 metadata={
                     "name": "valueRef",
@@ -2772,19 +2772,19 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            weight: None | Decimal = field(
+            weight: Decimal | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            count: None | Decimal = field(
+            count: Decimal | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                 },
             )
-            attribute_count: None | Decimal = field(
+            attribute_count: Decimal | None = field(
                 default=None,
                 metadata={
                     "name": "attributeCount",
@@ -2794,7 +2794,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class BucketDetails:
-            code: None | str = field(
+            code: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -2802,7 +2802,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            type_value: None | str = field(
+            type_value: str | None = field(
                 default=None,
                 metadata={
                     "name": "type",
@@ -2823,7 +2823,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class Attribute:
-                requested_sgt: None | str = field(
+                requested_sgt: str | None = field(
                     default=None,
                     metadata={
                         "name": "requestedSgt",
@@ -2851,8 +2851,8 @@ class FareMasterPricerTravelBoardSearch:
             }
         )
         departure_localization: (
-            None
-            | FareMasterPricerTravelBoardSearch.Itinerary.DepartureLocalization
+            FareMasterPricerTravelBoardSearch.Itinerary.DepartureLocalization
+            | None
         ) = field(
             default=None,
             metadata={
@@ -2861,8 +2861,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         arrival_localization: (
-            None
-            | FareMasterPricerTravelBoardSearch.Itinerary.ArrivalLocalization
+            FareMasterPricerTravelBoardSearch.Itinerary.ArrivalLocalization
+            | None
         ) = field(
             default=None,
             metadata={
@@ -2871,7 +2871,7 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         time_details: (
-            None | FareMasterPricerTravelBoardSearch.Itinerary.TimeDetails
+            FareMasterPricerTravelBoardSearch.Itinerary.TimeDetails | None
         ) = field(
             default=None,
             metadata={
@@ -2880,7 +2880,7 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         flight_info: (
-            None | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfo
+            FareMasterPricerTravelBoardSearch.Itinerary.FlightInfo | None
         ) = field(
             default=None,
             metadata={
@@ -2889,8 +2889,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         family_information: (
-            None
-            | FareMasterPricerTravelBoardSearch.Itinerary.FamilyInformation
+            FareMasterPricerTravelBoardSearch.Itinerary.FamilyInformation
+            | None
         ) = field(
             default=None,
             metadata={
@@ -2929,8 +2929,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         requested_segment_action: (
-            None
-            | FareMasterPricerTravelBoardSearch.Itinerary.RequestedSegmentAction
+            FareMasterPricerTravelBoardSearch.Itinerary.RequestedSegmentAction
+            | None
         ) = field(
             default=None,
             metadata={
@@ -2939,7 +2939,7 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         attributes: (
-            None | FareMasterPricerTravelBoardSearch.Itinerary.Attributes
+            FareMasterPricerTravelBoardSearch.Itinerary.Attributes | None
         ) = field(
             default=None,
             metadata={
@@ -2986,8 +2986,8 @@ class FareMasterPricerTravelBoardSearch:
         @dataclass(kw_only=True)
         class DepartureLocalization:
             departure_point: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.DepartureLocalization.DeparturePoint
+                FareMasterPricerTravelBoardSearch.Itinerary.DepartureLocalization.DeparturePoint
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -3006,8 +3006,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             first_pnr_segment_ref: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.DepartureLocalization.FirstPnrSegmentRef
+                FareMasterPricerTravelBoardSearch.Itinerary.DepartureLocalization.FirstPnrSegmentRef
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -3028,13 +3028,13 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class DeparturePoint:
-                distance: None | Decimal = field(
+                distance: Decimal | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
                     },
                 )
-                distance_unit: None | str = field(
+                distance_unit: str | None = field(
                     default=None,
                     metadata={
                         "name": "distanceUnit",
@@ -3043,7 +3043,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                location_id: None | str = field(
+                location_id: str | None = field(
                     default=None,
                     metadata={
                         "name": "locationId",
@@ -3052,7 +3052,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     },
                 )
-                airport_city_qualifier: None | str = field(
+                airport_city_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "airportCityQualifier",
@@ -3061,7 +3061,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 1,
                     },
                 )
-                latitude: None | str = field(
+                latitude: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -3069,7 +3069,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 6,
                     },
                 )
-                longitude: None | str = field(
+                longitude: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -3088,7 +3088,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                airport_city_qualifier: None | str = field(
+                airport_city_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "airportCityQualifier",
@@ -3100,14 +3100,14 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class FirstPnrSegmentRef:
-                pnr_segment_tattoo: None | Decimal = field(
+                pnr_segment_tattoo: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "pnrSegmentTattoo",
                         "type": "Element",
                     },
                 )
-                pnr_segment_qualifier: None | str = field(
+                pnr_segment_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "pnrSegmentQualifier",
@@ -3119,7 +3119,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class AttributeDetails:
-                type_value: None | str = field(
+                type_value: str | None = field(
                     default=None,
                     metadata={
                         "name": "type",
@@ -3141,8 +3141,8 @@ class FareMasterPricerTravelBoardSearch:
         @dataclass(kw_only=True)
         class ArrivalLocalization:
             arrival_point_details: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.ArrivalLocalization.ArrivalPointDetails
+                FareMasterPricerTravelBoardSearch.Itinerary.ArrivalLocalization.ArrivalPointDetails
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -3173,13 +3173,13 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class ArrivalPointDetails:
-                distance: None | Decimal = field(
+                distance: Decimal | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
                     },
                 )
-                distance_unit: None | str = field(
+                distance_unit: str | None = field(
                     default=None,
                     metadata={
                         "name": "distanceUnit",
@@ -3188,7 +3188,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                location_id: None | str = field(
+                location_id: str | None = field(
                     default=None,
                     metadata={
                         "name": "locationId",
@@ -3197,7 +3197,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     },
                 )
-                airport_city_qualifier: None | str = field(
+                airport_city_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "airportCityQualifier",
@@ -3206,7 +3206,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 1,
                     },
                 )
-                latitude: None | str = field(
+                latitude: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -3214,7 +3214,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 6,
                     },
                 )
-                longitude: None | str = field(
+                longitude: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -3233,7 +3233,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                airport_city_qualifier: None | str = field(
+                airport_city_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "airportCityQualifier",
@@ -3245,7 +3245,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class AttributeDetails:
-                type_value: None | str = field(
+                type_value: str | None = field(
                     default=None,
                     metadata={
                         "name": "type",
@@ -3273,8 +3273,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             range_of_date: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.TimeDetails.RangeOfDate
+                FareMasterPricerTravelBoardSearch.Itinerary.TimeDetails.RangeOfDate
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -3283,8 +3283,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             trip_details: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.TimeDetails.TripDetails
+                FareMasterPricerTravelBoardSearch.Itinerary.TimeDetails.TripDetails
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -3295,7 +3295,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class FirstDateTimeDetail:
-                time_qualifier: None | str = field(
+                time_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "timeQualifier",
@@ -3304,7 +3304,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                date: None | str = field(
+                date: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -3312,7 +3312,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 6,
                     },
                 )
-                time: None | str = field(
+                time: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -3320,7 +3320,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 4,
                     },
                 )
-                time_window: None | str = field(
+                time_window: str | None = field(
                     default=None,
                     metadata={
                         "name": "timeWindow",
@@ -3332,7 +3332,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class RangeOfDate:
-                range_qualifier: None | str = field(
+                range_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "rangeQualifier",
@@ -3341,14 +3341,14 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                day_interval: None | Decimal = field(
+                day_interval: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "dayInterval",
                         "type": "Element",
                     },
                 )
-                time_atdestination: None | str = field(
+                time_atdestination: str | None = field(
                     default=None,
                     metadata={
                         "name": "timeAtdestination",
@@ -3360,7 +3360,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class TripDetails:
-                flexibility_qualifier: None | str = field(
+                flexibility_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "flexibilityQualifier",
@@ -3369,14 +3369,14 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                trip_interval: None | Decimal = field(
+                trip_interval: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "tripInterval",
                         "type": "Element",
                     },
                 )
-                trip_duration: None | Decimal = field(
+                trip_duration: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "tripDuration",
@@ -3387,8 +3387,8 @@ class FareMasterPricerTravelBoardSearch:
         @dataclass(kw_only=True)
         class FlightInfo:
             cabin_id: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfo.CabinId
+                FareMasterPricerTravelBoardSearch.Itinerary.FlightInfo.CabinId
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -3407,8 +3407,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             flight_detail: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfo.FlightDetail
+                FareMasterPricerTravelBoardSearch.Itinerary.FlightInfo.FlightDetail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -3449,7 +3449,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class CabinId:
-                cabin_qualifier: None | str = field(
+                cabin_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "cabinQualifier",
@@ -3521,7 +3521,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                airport_city_qualifier: None | str = field(
+                airport_city_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "airportCityQualifier",
@@ -3549,7 +3549,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                airport_city_qualifier: None | str = field(
+                airport_city_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "airportCityQualifier",
@@ -3602,7 +3602,7 @@ class FareMasterPricerTravelBoardSearch:
 
         @dataclass(kw_only=True)
         class ValueSearch:
-            criteria_name: None | str = field(
+            criteria_name: str | None = field(
                 default=None,
                 metadata={
                     "name": "criteriaName",
@@ -3611,7 +3611,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 50,
                 },
             )
-            criteria_code: None | str = field(
+            criteria_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "criteriaCode",
@@ -3620,7 +3620,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 3,
                 },
             )
-            value: None | str = field(
+            value: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -3641,7 +3641,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class CriteriaDetails:
-                type_value: None | str = field(
+                type_value: str | None = field(
                     default=None,
                     metadata={
                         "name": "type",
@@ -3650,7 +3650,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                value: None | str = field(
+                value: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -3677,8 +3677,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             price_to_beat: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.PriceToBeat
+                FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.PriceToBeat
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -3711,7 +3711,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_occurs": 9,
                     },
                 )
-                flight_characteristic: None | str = field(
+                flight_characteristic: str | None = field(
                     default=None,
                     metadata={
                         "name": "flightCharacteristic",
@@ -3720,7 +3720,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                maj_cabin: None | str = field(
+                maj_cabin: str | None = field(
                     default=None,
                     metadata={
                         "name": "majCabin",
@@ -3732,7 +3732,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class FlightProposal:
-                    ref: None | str = field(
+                    ref: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -3740,7 +3740,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 6,
                         },
                     )
-                    unit_qualifier: None | str = field(
+                    unit_qualifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "unitQualifier",
@@ -3771,7 +3771,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class MoneyInfo:
-                    qualifier: None | str = field(
+                    qualifier: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -3784,7 +3784,7 @@ class FareMasterPricerTravelBoardSearch:
                             "type": "Element",
                         }
                     )
-                    currency: None | str = field(
+                    currency: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -3795,7 +3795,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class AdditionalMoneyInfo:
-                    qualifier: None | str = field(
+                    qualifier: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -3808,7 +3808,7 @@ class FareMasterPricerTravelBoardSearch:
                             "type": "Element",
                         }
                     )
-                    currency: None | str = field(
+                    currency: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -3816,7 +3816,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         },
                     )
-                    location_id: None | str = field(
+                    location_id: str | None = field(
                         default=None,
                         metadata={
                             "name": "locationId",
@@ -3855,8 +3855,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 commercial_agreement: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.CommercialAgreement
+                    FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.CommercialAgreement
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -3865,8 +3865,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 add_info: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.AddInfo
+                    FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.AddInfo
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -3885,8 +3885,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 reservation_info: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.ReservationInfo
+                    FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.ReservationInfo
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -3895,8 +3895,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 price_to_beat: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.PriceToBeat
+                    FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.PriceToBeat
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -3924,8 +3924,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     company_id: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.FlightInformation.CompanyId
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.FlightInformation.CompanyId
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -3933,7 +3933,7 @@ class FareMasterPricerTravelBoardSearch:
                             "type": "Element",
                         },
                     )
-                    flight_ortrain_number: None | str = field(
+                    flight_ortrain_number: str | None = field(
                         default=None,
                         metadata={
                             "name": "flightOrtrainNumber",
@@ -3943,8 +3943,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     product_detail: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.FlightInformation.ProductDetail
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.FlightInformation.ProductDetail
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -3953,8 +3953,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     add_product_detail: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.FlightInformation.AddProductDetail
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.FlightInformation.AddProductDetail
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -3983,7 +3983,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 6,
                             }
                         )
-                        time_of_departure: None | str = field(
+                        time_of_departure: str | None = field(
                             default=None,
                             metadata={
                                 "name": "timeOfDeparture",
@@ -3992,7 +3992,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 4,
                             },
                         )
-                        date_of_arrival: None | str = field(
+                        date_of_arrival: str | None = field(
                             default=None,
                             metadata={
                                 "name": "dateOfArrival",
@@ -4001,7 +4001,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 6,
                             },
                         )
-                        time_of_arrival: None | str = field(
+                        time_of_arrival: str | None = field(
                             default=None,
                             metadata={
                                 "name": "timeOfArrival",
@@ -4010,7 +4010,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 4,
                             },
                         )
-                        date_variation: None | str = field(
+                        date_variation: str | None = field(
                             default=None,
                             metadata={
                                 "name": "dateVariation",
@@ -4030,7 +4030,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 5,
                             }
                         )
-                        airport_city_qualifier: None | str = field(
+                        airport_city_qualifier: str | None = field(
                             default=None,
                             metadata={
                                 "name": "airportCityQualifier",
@@ -4039,7 +4039,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             },
                         )
-                        terminal: None | str = field(
+                        terminal: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4058,7 +4058,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             }
                         )
-                        operating_carrier: None | str = field(
+                        operating_carrier: str | None = field(
                             default=None,
                             metadata={
                                 "name": "operatingCarrier",
@@ -4070,7 +4070,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class ProductDetail:
-                        equipment_type: None | str = field(
+                        equipment_type: str | None = field(
                             default=None,
                             metadata={
                                 "name": "equipmentType",
@@ -4079,7 +4079,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        operating_day: None | str = field(
+                        operating_day: str | None = field(
                             default=None,
                             metadata={
                                 "name": "operatingDay",
@@ -4088,7 +4088,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 7,
                             },
                         )
-                        tech_stop_number: None | Decimal = field(
+                        tech_stop_number: Decimal | None = field(
                             default=None,
                             metadata={
                                 "name": "techStopNumber",
@@ -4108,7 +4108,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class AddProductDetail:
-                        last_seat_available: None | str = field(
+                        last_seat_available: str | None = field(
                             default=None,
                             metadata={
                                 "name": "lastSeatAvailable",
@@ -4117,7 +4117,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             },
                         )
-                        level_of_access: None | str = field(
+                        level_of_access: str | None = field(
                             default=None,
                             metadata={
                                 "name": "levelOfAccess",
@@ -4126,7 +4126,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        electronic_ticketing: None | str = field(
+                        electronic_ticketing: str | None = field(
                             default=None,
                             metadata={
                                 "name": "electronicTicketing",
@@ -4135,7 +4135,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             },
                         )
-                        operational_suffix: None | str = field(
+                        operational_suffix: str | None = field(
                             default=None,
                             metadata={
                                 "name": "operationalSuffix",
@@ -4144,7 +4144,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             },
                         )
-                        product_detail_qualifier: None | str = field(
+                        product_detail_qualifier: str | None = field(
                             default=None,
                             metadata={
                                 "name": "productDetailQualifier",
@@ -4174,7 +4174,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 5,
                             }
                         )
-                        attribute_description: None | str = field(
+                        attribute_description: str | None = field(
                             default=None,
                             metadata={
                                 "name": "attributeDescription",
@@ -4197,8 +4197,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     context_details: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.AvlInfo.ContextDetails
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.AvlInfo.ContextDetails
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4216,7 +4216,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             }
                         )
-                        booking_modifier: None | str = field(
+                        booking_modifier: str | None = field(
                             default=None,
                             metadata={
                                 "name": "bookingModifier",
@@ -4225,7 +4225,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             },
                         )
-                        cabin: None | str = field(
+                        cabin: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4233,7 +4233,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             },
                         )
-                        avl_status: None | str = field(
+                        avl_status: str | None = field(
                             default=None,
                             metadata={
                                 "name": "avlStatus",
@@ -4272,7 +4272,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class StopDetails:
-                        date_qualifier: None | str = field(
+                        date_qualifier: str | None = field(
                             default=None,
                             metadata={
                                 "name": "dateQualifier",
@@ -4281,7 +4281,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        date: None | str = field(
+                        date: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4289,7 +4289,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 6,
                             },
                         )
-                        first_time: None | str = field(
+                        first_time: str | None = field(
                             default=None,
                             metadata={
                                 "name": "firstTime",
@@ -4298,7 +4298,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 4,
                             },
                         )
-                        equipement_type: None | str = field(
+                        equipement_type: str | None = field(
                             default=None,
                             metadata={
                                 "name": "equipementType",
@@ -4307,7 +4307,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        location_id: None | str = field(
+                        location_id: str | None = field(
                             default=None,
                             metadata={
                                 "name": "locationId",
@@ -4320,8 +4320,8 @@ class FareMasterPricerTravelBoardSearch:
                 @dataclass(kw_only=True)
                 class CommercialAgreement:
                     codeshare_details: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.CommercialAgreement.CodeshareDetails
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.CommercialAgreement.CodeshareDetails
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4342,7 +4342,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class CodeshareDetails:
-                        code_share_type: None | str = field(
+                        code_share_type: str | None = field(
                             default=None,
                             metadata={
                                 "name": "codeShareType",
@@ -4351,7 +4351,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             },
                         )
-                        airline_designator: None | str = field(
+                        airline_designator: str | None = field(
                             default=None,
                             metadata={
                                 "name": "airlineDesignator",
@@ -4360,7 +4360,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        flight_number: None | Decimal = field(
+                        flight_number: Decimal | None = field(
                             default=None,
                             metadata={
                                 "name": "flightNumber",
@@ -4370,7 +4370,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class OtherCodeshareDetails:
-                        code_share_type: None | str = field(
+                        code_share_type: str | None = field(
                             default=None,
                             metadata={
                                 "name": "codeShareType",
@@ -4379,7 +4379,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 1,
                             },
                         )
-                        airline_designator: None | str = field(
+                        airline_designator: str | None = field(
                             default=None,
                             metadata={
                                 "name": "airlineDesignator",
@@ -4388,7 +4388,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        flight_number: None | Decimal = field(
+                        flight_number: Decimal | None = field(
                             default=None,
                             metadata={
                                 "name": "flightNumber",
@@ -4408,8 +4408,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     date_time_period_details: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.AddInfo.DateTimePeriodDetails
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.AddInfo.DateTimePeriodDetails
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4417,7 +4417,7 @@ class FareMasterPricerTravelBoardSearch:
                             "type": "Element",
                         },
                     )
-                    reference_number: None | str = field(
+                    reference_number: str | None = field(
                         default=None,
                         metadata={
                             "name": "referenceNumber",
@@ -4446,7 +4446,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             }
                         )
-                        value: None | str = field(
+                        value: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4458,8 +4458,8 @@ class FareMasterPricerTravelBoardSearch:
                 @dataclass(kw_only=True)
                 class TerminalEquipmentDetails:
                     leg_details: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.TerminalEquipmentDetails.LegDetails
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.TerminalEquipmentDetails.LegDetails
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4468,8 +4468,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     departure_station_info: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.TerminalEquipmentDetails.DepartureStationInfo
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.TerminalEquipmentDetails.DepartureStationInfo
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4478,8 +4478,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     arrival_station_info: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.TerminalEquipmentDetails.ArrivalStationInfo
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.TerminalEquipmentDetails.ArrivalStationInfo
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4488,8 +4488,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     mileage_time_details: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.TerminalEquipmentDetails.MileageTimeDetails
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.TerminalEquipmentDetails.MileageTimeDetails
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4500,7 +4500,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class LegDetails:
-                        equipment: None | str = field(
+                        equipment: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4508,13 +4508,13 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        duration: None | Decimal = field(
+                        duration: Decimal | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
                             },
                         )
-                        complexing_flight_indicator: None | str = field(
+                        complexing_flight_indicator: str | None = field(
                             default=None,
                             metadata={
                                 "name": "complexingFlightIndicator",
@@ -4526,7 +4526,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class DepartureStationInfo:
-                        terminal: None | str = field(
+                        terminal: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4537,7 +4537,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class ArrivalStationInfo:
-                        terminal: None | str = field(
+                        terminal: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4548,7 +4548,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class MileageTimeDetails:
-                        elapsed_ground_time: None | Decimal = field(
+                        elapsed_ground_time: Decimal | None = field(
                             default=None,
                             metadata={
                                 "name": "elapsedGroundTime",
@@ -4558,7 +4558,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class ReservationInfo:
-                    booking: None | str = field(
+                    booking: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -4566,7 +4566,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 1,
                         },
                     )
-                    identifier: None | str = field(
+                    identifier: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -4574,7 +4574,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 1,
                         },
                     )
-                    status: None | str = field(
+                    status: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -4582,7 +4582,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         },
                     )
-                    item_number: None | Decimal = field(
+                    item_number: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "itemNumber",
@@ -4590,8 +4590,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     date_time_details: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.ReservationInfo.DateTimeDetails
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.ReservationInfo.DateTimeDetails
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4599,7 +4599,7 @@ class FareMasterPricerTravelBoardSearch:
                             "type": "Element",
                         },
                     )
-                    designator: None | str = field(
+                    designator: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -4607,7 +4607,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 1,
                         },
                     )
-                    movement_type: None | str = field(
+                    movement_type: str | None = field(
                         default=None,
                         metadata={
                             "name": "movementType",
@@ -4617,8 +4617,8 @@ class FareMasterPricerTravelBoardSearch:
                         },
                     )
                     product_type_details: (
-                        None
-                        | FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.ReservationInfo.ProductTypeDetails
+                        FareMasterPricerTravelBoardSearch.Itinerary.GroupOfFlights.FlightDetails.ReservationInfo.ProductTypeDetails
+                        | None
                     ) = field(
                         default=None,
                         metadata={
@@ -4636,7 +4636,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 6,
                             }
                         )
-                        time: None | str = field(
+                        time: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4647,7 +4647,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class ProductTypeDetails:
-                        sequence_number: None | str = field(
+                        sequence_number: str | None = field(
                             default=None,
                             metadata={
                                 "name": "sequenceNumber",
@@ -4656,7 +4656,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 6,
                             },
                         )
-                        availability_context: None | str = field(
+                        availability_context: str | None = field(
                             default=None,
                             metadata={
                                 "name": "availabilityContext",
@@ -4687,7 +4687,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class MoneyInfo:
-                        qualifier: None | str = field(
+                        qualifier: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4700,7 +4700,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "type": "Element",
                             }
                         )
-                        currency: None | str = field(
+                        currency: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4711,7 +4711,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class AdditionalMoneyInfo:
-                        qualifier: None | str = field(
+                        qualifier: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4724,7 +4724,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "type": "Element",
                             }
                         )
-                        currency: None | str = field(
+                        currency: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -4732,7 +4732,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        location_id: None | str = field(
+                        location_id: str | None = field(
                             default=None,
                             metadata={
                                 "name": "locationId",
@@ -4751,8 +4751,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             time_table_date: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TimeTableDate
+                FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TimeTableDate
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -4771,8 +4771,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             codeshare_data: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.CodeshareData
+                FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.CodeshareData
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -4781,8 +4781,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             disclosure: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.Disclosure
+                FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.Disclosure
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -4790,8 +4790,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             stop_details: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.StopDetails
+                FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.StopDetails
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -4800,8 +4800,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             traffic_restriction_data: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TrafficRestrictionData
+                FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TrafficRestrictionData
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -4810,8 +4810,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             reservation_info: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.ReservationInfo
+                FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.ReservationInfo
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -4833,8 +4833,8 @@ class FareMasterPricerTravelBoardSearch:
             @dataclass(kw_only=True)
             class TravelResponseDetails:
                 flight_date: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TravelResponseDetails.FlightDate
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TravelResponseDetails.FlightDate
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -4861,8 +4861,8 @@ class FareMasterPricerTravelBoardSearch:
                     }
                 )
                 flight_identification: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TravelResponseDetails.FlightIdentification
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TravelResponseDetails.FlightIdentification
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -4871,8 +4871,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 flight_type_details: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TravelResponseDetails.FlightTypeDetails
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TravelResponseDetails.FlightTypeDetails
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -4883,7 +4883,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class FlightDate:
-                    departure_date: None | str = field(
+                    departure_date: str | None = field(
                         default=None,
                         metadata={
                             "name": "departureDate",
@@ -4892,7 +4892,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 8,
                         },
                     )
-                    departure_time: None | str = field(
+                    departure_time: str | None = field(
                         default=None,
                         metadata={
                             "name": "departureTime",
@@ -4901,7 +4901,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 4,
                         },
                     )
-                    arrival_date: None | str = field(
+                    arrival_date: str | None = field(
                         default=None,
                         metadata={
                             "name": "arrivalDate",
@@ -4910,7 +4910,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 8,
                         },
                     )
-                    arrival_time: None | str = field(
+                    arrival_time: str | None = field(
                         default=None,
                         metadata={
                             "name": "arrivalTime",
@@ -4919,7 +4919,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 4,
                         },
                     )
-                    date_variation: None | str = field(
+                    date_variation: str | None = field(
                         default=None,
                         metadata={
                             "name": "dateVariation",
@@ -4970,7 +4970,7 @@ class FareMasterPricerTravelBoardSearch:
                             "type": "Element",
                         }
                     )
-                    operational_suffix: None | str = field(
+                    operational_suffix: str | None = field(
                         default=None,
                         metadata={
                             "name": "operationalSuffix",
@@ -4997,8 +4997,8 @@ class FareMasterPricerTravelBoardSearch:
             @dataclass(kw_only=True)
             class TimeTableDate:
                 begin_date_time: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TimeTableDate.BeginDateTime
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TimeTableDate.BeginDateTime
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5007,8 +5007,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 end_date_time: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TimeTableDate.EndDateTime
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TimeTableDate.EndDateTime
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5017,8 +5017,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 frequency: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TimeTableDate.Frequency
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TimeTableDate.Frequency
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5028,7 +5028,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class BeginDateTime:
-                    year: None | str = field(
+                    year: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5036,13 +5036,13 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 4,
                         },
                     )
-                    month: None | Decimal = field(
+                    month: Decimal | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    day: None | Decimal = field(
+                    day: Decimal | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5051,7 +5051,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class EndDateTime:
-                    year: None | str = field(
+                    year: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5059,13 +5059,13 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 4,
                         },
                     )
-                    month: None | Decimal = field(
+                    month: Decimal | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    day: None | Decimal = field(
+                    day: Decimal | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5094,8 +5094,8 @@ class FareMasterPricerTravelBoardSearch:
             @dataclass(kw_only=True)
             class TerminalEquipmentDetails:
                 leg_details: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TerminalEquipmentDetails.LegDetails
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TerminalEquipmentDetails.LegDetails
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5104,8 +5104,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 departure_station_info: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TerminalEquipmentDetails.DepartureStationInfo
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TerminalEquipmentDetails.DepartureStationInfo
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5114,8 +5114,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 arrival_station_info: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TerminalEquipmentDetails.ArrivalStationInfo
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TerminalEquipmentDetails.ArrivalStationInfo
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5124,8 +5124,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 mileage_time_details: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TerminalEquipmentDetails.MileageTimeDetails
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.TerminalEquipmentDetails.MileageTimeDetails
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5136,7 +5136,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class LegDetails:
-                    equipment: None | str = field(
+                    equipment: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5144,13 +5144,13 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         },
                     )
-                    duration: None | Decimal = field(
+                    duration: Decimal | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
                         },
                     )
-                    complexing_flight_indicator: None | str = field(
+                    complexing_flight_indicator: str | None = field(
                         default=None,
                         metadata={
                             "name": "complexingFlightIndicator",
@@ -5162,7 +5162,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class DepartureStationInfo:
-                    terminal: None | str = field(
+                    terminal: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5173,7 +5173,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class ArrivalStationInfo:
-                    terminal: None | str = field(
+                    terminal: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5184,7 +5184,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class MileageTimeDetails:
-                    elapsed_ground_time: None | Decimal = field(
+                    elapsed_ground_time: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "elapsedGroundTime",
@@ -5221,7 +5221,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 1,
                         }
                     )
-                    airline_designator: None | str = field(
+                    airline_designator: str | None = field(
                         default=None,
                         metadata={
                             "name": "airlineDesignator",
@@ -5230,14 +5230,14 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         },
                     )
-                    flight_number: None | Decimal = field(
+                    flight_number: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "flightNumber",
                             "type": "Element",
                         },
                     )
-                    operational_suffix: None | str = field(
+                    operational_suffix: str | None = field(
                         default=None,
                         metadata={
                             "name": "operationalSuffix",
@@ -5257,7 +5257,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 1,
                         }
                     )
-                    airline_designator: None | str = field(
+                    airline_designator: str | None = field(
                         default=None,
                         metadata={
                             "name": "airlineDesignator",
@@ -5266,14 +5266,14 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         },
                     )
-                    flight_number: None | Decimal = field(
+                    flight_number: Decimal | None = field(
                         default=None,
                         metadata={
                             "name": "flightNumber",
                             "type": "Element",
                         },
                     )
-                    operational_suffix: None | str = field(
+                    operational_suffix: str | None = field(
                         default=None,
                         metadata={
                             "name": "operationalSuffix",
@@ -5310,7 +5310,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         }
                     )
-                    information_type: None | str = field(
+                    information_type: str | None = field(
                         default=None,
                         metadata={
                             "name": "informationType",
@@ -5349,7 +5349,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class RoutingDetails:
-                    station: None | str = field(
+                    station: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5373,7 +5373,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class TrafficRestrictionDetails:
-                    code: None | str = field(
+                    code: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5384,7 +5384,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class ReservationInfo:
-                booking: None | str = field(
+                booking: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -5392,7 +5392,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 1,
                     },
                 )
-                identifier: None | str = field(
+                identifier: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -5400,7 +5400,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 1,
                     },
                 )
-                status: None | str = field(
+                status: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -5408,7 +5408,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                item_number: None | Decimal = field(
+                item_number: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "itemNumber",
@@ -5416,8 +5416,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 date_time_details: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.ReservationInfo.DateTimeDetails
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.ReservationInfo.DateTimeDetails
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5425,7 +5425,7 @@ class FareMasterPricerTravelBoardSearch:
                         "type": "Element",
                     },
                 )
-                designator: None | str = field(
+                designator: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -5433,7 +5433,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 1,
                     },
                 )
-                movement_type: None | str = field(
+                movement_type: str | None = field(
                     default=None,
                     metadata={
                         "name": "movementType",
@@ -5443,8 +5443,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 product_type_details: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.ReservationInfo.ProductTypeDetails
+                    FareMasterPricerTravelBoardSearch.Itinerary.FlightInfoPnr.ReservationInfo.ProductTypeDetails
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5462,7 +5462,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 6,
                         }
                     )
-                    time: None | str = field(
+                    time: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -5473,7 +5473,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class ProductTypeDetails:
-                    sequence_number: None | str = field(
+                    sequence_number: str | None = field(
                         default=None,
                         metadata={
                             "name": "sequenceNumber",
@@ -5482,7 +5482,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 6,
                         },
                     )
-                    availability_context: None | str = field(
+                    availability_context: str | None = field(
                         default=None,
                         metadata={
                             "name": "availabilityContext",
@@ -5516,7 +5516,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class DateTimeDetails:
-                        qualifier: None | str = field(
+                        qualifier: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -5524,7 +5524,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        date: None | str = field(
+                        date: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -5532,7 +5532,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 6,
                             },
                         )
-                        time: None | str = field(
+                        time: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -5540,7 +5540,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 4,
                             },
                         )
-                        qualifier2: None | str = field(
+                        qualifier2: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -5548,7 +5548,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        reserved1: None | str = field(
+                        reserved1: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -5556,7 +5556,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        reserved2: None | str = field(
+                        reserved2: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -5576,8 +5576,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             product_details: (
-                None
-                | FareMasterPricerTravelBoardSearch.Itinerary.RequestedSegmentAction.ProductDetails
+                FareMasterPricerTravelBoardSearch.Itinerary.RequestedSegmentAction.ProductDetails
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -5596,7 +5596,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                booking_class: None | str = field(
+                booking_class: str | None = field(
                     default=None,
                     metadata={
                         "name": "bookingClass",
@@ -5605,7 +5605,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 2,
                     },
                 )
-                operational_suffix: None | str = field(
+                operational_suffix: str | None = field(
                     default=None,
                     metadata={
                         "name": "operationalSuffix",
@@ -5648,7 +5648,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                attribute_description: None | str = field(
+                attribute_description: str | None = field(
                     default=None,
                     metadata={
                         "name": "attributeDescription",
@@ -5693,7 +5693,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class DocumentDetails:
-                number: None | str = field(
+                number: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -5711,8 +5711,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             connect_point_details: (
-                None
-                | FareMasterPricerTravelBoardSearch.TicketChangeInfo.TicketRequestedSegments.ConnectPointDetails
+                FareMasterPricerTravelBoardSearch.TicketChangeInfo.TicketRequestedSegments.ConnectPointDetails
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -5732,8 +5732,8 @@ class FareMasterPricerTravelBoardSearch:
                     }
                 )
                 product_details: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.TicketChangeInfo.TicketRequestedSegments.ActionIdentification.ProductDetails
+                    FareMasterPricerTravelBoardSearch.TicketChangeInfo.TicketRequestedSegments.ActionIdentification.ProductDetails
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -5752,7 +5752,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 5,
                         }
                     )
-                    booking_class: None | str = field(
+                    booking_class: str | None = field(
                         default=None,
                         metadata={
                             "name": "bookingClass",
@@ -5761,7 +5761,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 2,
                         },
                     )
-                    operational_suffix: None | str = field(
+                    operational_suffix: str | None = field(
                         default=None,
                         metadata={
                             "name": "operationalSuffix",
@@ -5813,8 +5813,8 @@ class FareMasterPricerTravelBoardSearch:
             }
         )
         nb_of_units: (
-            None
-            | FareMasterPricerTravelBoardSearch.CombinationFareFamilies.NbOfUnits
+            FareMasterPricerTravelBoardSearch.CombinationFareFamilies.NbOfUnits
+            | None
         ) = field(
             default=None,
             metadata={
@@ -5844,7 +5844,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class ItemNumberId:
-                number: None | str = field(
+                number: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -5852,7 +5852,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 4,
                     },
                 )
-                type_value: None | str = field(
+                type_value: str | None = field(
                     default=None,
                     metadata={
                         "name": "type",
@@ -5861,7 +5861,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                qualifier: None | str = field(
+                qualifier: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -5869,7 +5869,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     },
                 )
-                responsible_agency: None | str = field(
+                responsible_agency: str | None = field(
                     default=None,
                     metadata={
                         "name": "responsibleAgency",
@@ -5895,7 +5895,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class UnitNumberDetail:
-                number_of_units: None | Decimal = field(
+                number_of_units: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "numberOfUnits",
@@ -5926,7 +5926,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class ReferencingDetail:
-                ref_qualifier: None | str = field(
+                ref_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "refQualifier",
@@ -5951,7 +5951,7 @@ class FareMasterPricerTravelBoardSearch:
             }
         )
         rate_tax: (
-            None | FareMasterPricerTravelBoardSearch.FeeOption.RateTax
+            FareMasterPricerTravelBoardSearch.FeeOption.RateTax | None
         ) = field(
             default=None,
             metadata={
@@ -5999,7 +5999,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     }
                 )
-                option_information: None | str = field(
+                option_information: str | None = field(
                     default=None,
                     metadata={
                         "name": "optionInformation",
@@ -6018,7 +6018,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     }
                 )
-                option_information: None | str = field(
+                option_information: str | None = field(
                     default=None,
                     metadata={
                         "name": "optionInformation",
@@ -6052,7 +6052,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 3,
                     }
                 )
-                amount: None | str = field(
+                amount: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -6060,7 +6060,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 12,
                     },
                 )
-                currency: None | str = field(
+                currency: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -6078,8 +6078,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             associated_amounts: (
-                None
-                | FareMasterPricerTravelBoardSearch.FeeOption.FeeDetails.AssociatedAmounts
+                FareMasterPricerTravelBoardSearch.FeeOption.FeeDetails.AssociatedAmounts
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6088,8 +6088,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             fee_description_grp: (
-                None
-                | FareMasterPricerTravelBoardSearch.FeeOption.FeeDetails.FeeDescriptionGrp
+                FareMasterPricerTravelBoardSearch.FeeOption.FeeDetails.FeeDescriptionGrp
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6127,7 +6127,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         }
                     )
-                    option: None | str = field(
+                    option: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -6138,7 +6138,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class DataInformation:
-                    indicator: None | str = field(
+                    indicator: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -6171,7 +6171,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         }
                     )
-                    amount: None | str = field(
+                    amount: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -6179,7 +6179,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 12,
                         },
                     )
-                    currency: None | str = field(
+                    currency: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -6187,7 +6187,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 3,
                         },
                     )
-                    location: None | str = field(
+                    location: str | None = field(
                         default=None,
                         metadata={
                             "type": "Element",
@@ -6205,8 +6205,8 @@ class FareMasterPricerTravelBoardSearch:
                     }
                 )
                 service_attributes_info: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.FeeOption.FeeDetails.FeeDescriptionGrp.ServiceAttributesInfo
+                    FareMasterPricerTravelBoardSearch.FeeOption.FeeDetails.FeeDescriptionGrp.ServiceAttributesInfo
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -6215,8 +6215,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 service_description_info: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.FeeOption.FeeDetails.FeeDescriptionGrp.ServiceDescriptionInfo
+                    FareMasterPricerTravelBoardSearch.FeeOption.FeeDetails.FeeDescriptionGrp.ServiceDescriptionInfo
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -6236,7 +6236,7 @@ class FareMasterPricerTravelBoardSearch:
 
                     @dataclass(kw_only=True)
                     class ItemNumberDetails:
-                        number: None | str = field(
+                        number: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -6244,7 +6244,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 4,
                             },
                         )
-                        type_value: None | str = field(
+                        type_value: str | None = field(
                             default=None,
                             metadata={
                                 "name": "type",
@@ -6253,7 +6253,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        qualifier: None | str = field(
+                        qualifier: str | None = field(
                             default=None,
                             metadata={
                                 "type": "Element",
@@ -6261,7 +6261,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        responsible_agency: None | str = field(
+                        responsible_agency: str | None = field(
                             default=None,
                             metadata={
                                 "name": "responsibleAgency",
@@ -6273,7 +6273,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class ServiceAttributesInfo:
-                    attribute_qualifier: None | str = field(
+                    attribute_qualifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "attributeQualifier",
@@ -6304,7 +6304,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 25,
                             }
                         )
-                        attribute_description: None | str = field(
+                        attribute_description: str | None = field(
                             default=None,
                             metadata={
                                 "name": "attributeDescription",
@@ -6343,7 +6343,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 4,
                             }
                         )
-                        service_status: None | str = field(
+                        service_status: str | None = field(
                             default=None,
                             metadata={
                                 "name": "serviceStatus",
@@ -6352,14 +6352,14 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        service_number_of_instances: None | Decimal = field(
+                        service_number_of_instances: Decimal | None = field(
                             default=None,
                             metadata={
                                 "name": "serviceNumberOfInstances",
                                 "type": "Element",
                             },
                         )
-                        service_marketing_carrier: None | str = field(
+                        service_marketing_carrier: str | None = field(
                             default=None,
                             metadata={
                                 "name": "serviceMarketingCarrier",
@@ -6368,7 +6368,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        service_group: None | str = field(
+                        service_group: str | None = field(
                             default=None,
                             metadata={
                                 "name": "serviceGroup",
@@ -6377,7 +6377,7 @@ class FareMasterPricerTravelBoardSearch:
                                 "max_length": 3,
                             },
                         )
-                        service_sub_group: None | str = field(
+                        service_sub_group: str | None = field(
                             default=None,
                             metadata={
                                 "name": "serviceSubGroup",
@@ -6419,7 +6419,7 @@ class FareMasterPricerTravelBoardSearch:
             }
         )
         nb_of_units: (
-            None | FareMasterPricerTravelBoardSearch.OfficeIdDetails.NbOfUnits
+            FareMasterPricerTravelBoardSearch.OfficeIdDetails.NbOfUnits | None
         ) = field(
             default=None,
             metadata={
@@ -6428,7 +6428,7 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         uid_option: (
-            None | FareMasterPricerTravelBoardSearch.OfficeIdDetails.UidOption
+            FareMasterPricerTravelBoardSearch.OfficeIdDetails.UidOption | None
         ) = field(
             default=None,
             metadata={
@@ -6437,8 +6437,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         pricing_tick_info: (
-            None
-            | FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo
+            FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo
+            | None
         ) = field(
             default=None,
             metadata={
@@ -6447,8 +6447,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         corporate_fare_info: (
-            None
-            | FareMasterPricerTravelBoardSearch.OfficeIdDetails.CorporateFareInfo
+            FareMasterPricerTravelBoardSearch.OfficeIdDetails.CorporateFareInfo
+            | None
         ) = field(
             default=None,
             metadata={
@@ -6457,8 +6457,8 @@ class FareMasterPricerTravelBoardSearch:
             },
         )
         travel_flight_info: (
-            None
-            | FareMasterPricerTravelBoardSearch.OfficeIdDetails.TravelFlightInfo
+            FareMasterPricerTravelBoardSearch.OfficeIdDetails.TravelFlightInfo
+            | None
         ) = field(
             default=None,
             metadata={
@@ -6480,8 +6480,8 @@ class FareMasterPricerTravelBoardSearch:
         @dataclass(kw_only=True)
         class OfficeIdInformation:
             office_identification: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.OfficeIdInformation.OfficeIdentification
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.OfficeIdInformation.OfficeIdentification
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6489,7 +6489,7 @@ class FareMasterPricerTravelBoardSearch:
                     "type": "Element",
                 },
             )
-            office_type: None | str = field(
+            office_type: str | None = field(
                 default=None,
                 metadata={
                     "name": "officeType",
@@ -6498,7 +6498,7 @@ class FareMasterPricerTravelBoardSearch:
                     "max_length": 1,
                 },
             )
-            office_code: None | str = field(
+            office_code: str | None = field(
                 default=None,
                 metadata={
                     "name": "officeCode",
@@ -6510,14 +6510,14 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class OfficeIdentification:
-                office_name: None | Decimal = field(
+                office_name: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "officeName",
                         "type": "Element",
                     },
                 )
-                agent_signin: None | str = field(
+                agent_signin: str | None = field(
                     default=None,
                     metadata={
                         "name": "agentSignin",
@@ -6526,7 +6526,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 9,
                     },
                 )
-                confidential_office: None | str = field(
+                confidential_office: str | None = field(
                     default=None,
                     metadata={
                         "name": "confidentialOffice",
@@ -6535,7 +6535,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 9,
                     },
                 )
-                other_office: None | str = field(
+                other_office: str | None = field(
                     default=None,
                     metadata={
                         "name": "otherOffice",
@@ -6561,7 +6561,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class UnitNumberDetail:
-                number_of_units: None | Decimal = field(
+                number_of_units: Decimal | None = field(
                     default=None,
                     metadata={
                         "name": "numberOfUnits",
@@ -6601,7 +6601,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                attribute_description: None | str = field(
+                attribute_description: str | None = field(
                     default=None,
                     metadata={
                         "name": "attributeDescription",
@@ -6614,8 +6614,8 @@ class FareMasterPricerTravelBoardSearch:
         @dataclass(kw_only=True)
         class PricingTickInfo:
             pricing_ticketing: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.PricingTicketing
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.PricingTicketing
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6624,8 +6624,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             ticketing_date: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.TicketingDate
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.TicketingDate
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6633,7 +6633,7 @@ class FareMasterPricerTravelBoardSearch:
                     "type": "Element",
                 },
             )
-            company_id: None | object = field(
+            company_id: object | None = field(
                 default=None,
                 metadata={
                     "name": "companyId",
@@ -6641,8 +6641,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             selling_point: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.SellingPoint
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.SellingPoint
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6651,8 +6651,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             ticketing_point: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.TicketingPoint
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.TicketingPoint
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6661,8 +6661,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             journey_origin_point: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.JourneyOriginPoint
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.JourneyOriginPoint
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6671,8 +6671,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             corporate_id: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.CorporateId
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.PricingTickInfo.CorporateId
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6704,7 +6704,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 6,
                     }
                 )
-                rtc_date: None | str = field(
+                rtc_date: str | None = field(
                     default=None,
                     metadata={
                         "name": "rtcDate",
@@ -6724,7 +6724,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                country: None | str = field(
+                country: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -6743,7 +6743,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                country: None | str = field(
+                country: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -6762,7 +6762,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                country: None | str = field(
+                country: str | None = field(
                     default=None,
                     metadata={
                         "type": "Element",
@@ -6773,7 +6773,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class CorporateId:
-                arc_number: None | str = field(
+                arc_number: str | None = field(
                     default=None,
                     metadata={
                         "name": "arcNumber",
@@ -6782,7 +6782,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 12,
                     },
                 )
-                ersp_number: None | str = field(
+                ersp_number: str | None = field(
                     default=None,
                     metadata={
                         "name": "erspNumber",
@@ -6791,7 +6791,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 12,
                     },
                 )
-                iata_number: None | str = field(
+                iata_number: str | None = field(
                     default=None,
                     metadata={
                         "name": "iataNumber",
@@ -6804,8 +6804,8 @@ class FareMasterPricerTravelBoardSearch:
         @dataclass(kw_only=True)
         class CorporateFareInfo:
             corporate_fare_identifiers: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.CorporateFareInfo.CorporateFareIdentifiers
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.CorporateFareInfo.CorporateFareIdentifiers
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6816,7 +6816,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class CorporateFareIdentifiers:
-                fare_qualifier: None | str = field(
+                fare_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "fareQualifier",
@@ -6839,8 +6839,8 @@ class FareMasterPricerTravelBoardSearch:
         @dataclass(kw_only=True)
         class TravelFlightInfo:
             cabin_id: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.TravelFlightInfo.CabinId
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.TravelFlightInfo.CabinId
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6859,8 +6859,8 @@ class FareMasterPricerTravelBoardSearch:
                 },
             )
             flight_detail: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.TravelFlightInfo.FlightDetail
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.TravelFlightInfo.FlightDetail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -6901,7 +6901,7 @@ class FareMasterPricerTravelBoardSearch:
 
             @dataclass(kw_only=True)
             class CabinId:
-                cabin_qualifier: None | str = field(
+                cabin_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "cabinQualifier",
@@ -6974,7 +6974,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                airport_city_qualifier: None | str = field(
+                airport_city_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "airportCityQualifier",
@@ -7002,7 +7002,7 @@ class FareMasterPricerTravelBoardSearch:
                         "max_length": 5,
                     }
                 )
-                airport_city_qualifier: None | str = field(
+                airport_city_qualifier: str | None = field(
                     default=None,
                     metadata={
                         "name": "airportCityQualifier",
@@ -7038,8 +7038,8 @@ class FareMasterPricerTravelBoardSearch:
                 }
             )
             flight_info: (
-                None
-                | FareMasterPricerTravelBoardSearch.OfficeIdDetails.AirlineDistributionDetails.FlightInfo
+                FareMasterPricerTravelBoardSearch.OfficeIdDetails.AirlineDistributionDetails.FlightInfo
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -7087,8 +7087,8 @@ class FareMasterPricerTravelBoardSearch:
             @dataclass(kw_only=True)
             class FlightInfo:
                 cabin_id: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.OfficeIdDetails.AirlineDistributionDetails.FlightInfo.CabinId
+                    FareMasterPricerTravelBoardSearch.OfficeIdDetails.AirlineDistributionDetails.FlightInfo.CabinId
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -7107,8 +7107,8 @@ class FareMasterPricerTravelBoardSearch:
                     },
                 )
                 flight_detail: (
-                    None
-                    | FareMasterPricerTravelBoardSearch.OfficeIdDetails.AirlineDistributionDetails.FlightInfo.FlightDetail
+                    FareMasterPricerTravelBoardSearch.OfficeIdDetails.AirlineDistributionDetails.FlightInfo.FlightDetail
+                    | None
                 ) = field(
                     default=None,
                     metadata={
@@ -7149,7 +7149,7 @@ class FareMasterPricerTravelBoardSearch:
 
                 @dataclass(kw_only=True)
                 class CabinId:
-                    cabin_qualifier: None | str = field(
+                    cabin_qualifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "cabinQualifier",
@@ -7222,7 +7222,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 5,
                         }
                     )
-                    airport_city_qualifier: None | str = field(
+                    airport_city_qualifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "airportCityQualifier",
@@ -7250,7 +7250,7 @@ class FareMasterPricerTravelBoardSearch:
                             "max_length": 5,
                         }
                     )
-                    airport_city_qualifier: None | str = field(
+                    airport_city_qualifier: str | None = field(
                         default=None,
                         metadata={
                             "name": "airportCityQualifier",

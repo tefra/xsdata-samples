@@ -13,7 +13,7 @@ class MemberRefFacetType(MediaFacetType):
     class Meta:
         name = "memberRefFacetType"
 
-    sub_search: None | MemberRefSearchType = field(
+    sub_search: MemberRefSearchType | None = field(
         default=None,
         metadata={
             "name": "subSearch",

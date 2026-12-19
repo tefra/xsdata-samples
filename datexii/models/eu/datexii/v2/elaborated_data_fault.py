@@ -29,7 +29,7 @@ class ElaboratedDataFault(Fault):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    elaborated_data_fault_extension: None | ExtensionType = field(
+    elaborated_data_fault_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "elaboratedDataFaultExtension",

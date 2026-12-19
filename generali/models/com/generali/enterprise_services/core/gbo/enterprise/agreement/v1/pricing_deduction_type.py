@@ -19,7 +19,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class PricingDeductionType(BaseIdentifiedComponentType):
-    deduction_type: None | CodeDescriptionType = field(
+    deduction_type: CodeDescriptionType | None = field(
         default=None,
         metadata={
             "name": "DeductionType",
@@ -27,7 +27,7 @@ class PricingDeductionType(BaseIdentifiedComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    value: None | ValueType = field(
+    value: ValueType | None = field(
         default=None,
         metadata={
             "name": "Value",

@@ -74,7 +74,7 @@ class AirMerchandisingFulfillmentReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    agency_sell_info: None | AgencySellInfo1 = field(
+    agency_sell_info: AgencySellInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencySellInfo",
@@ -89,7 +89,7 @@ class AirMerchandisingFulfillmentReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         }
     )
-    credit_card: None | CreditCard1 = field(
+    credit_card: CreditCard1 | None = field(
         default=None,
         metadata={
             "name": "CreditCard",
@@ -97,7 +97,7 @@ class AirMerchandisingFulfillmentReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    agency_payment: None | AgencyPayment1 = field(
+    agency_payment: AgencyPayment1 | None = field(
         default=None,
         metadata={
             "name": "AgencyPayment",
@@ -105,7 +105,7 @@ class AirMerchandisingFulfillmentReq(BaseReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
@@ -131,14 +131,14 @@ class AirMerchandisingFulfillmentReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    confirmation_email: None | str = field(
+    confirmation_email: str | None = field(
         default=None,
         metadata={
             "name": "ConfirmationEmail",
             "type": "Element",
         },
     )
-    merchandising_pricing_modifiers: None | MerchandisingPricingModifiers = (
+    merchandising_pricing_modifiers: MerchandisingPricingModifiers | None = (
         field(
             default=None,
             metadata={

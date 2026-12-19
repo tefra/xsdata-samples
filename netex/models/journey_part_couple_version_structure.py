@@ -21,7 +21,7 @@ class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "JourneyPartCouple_VersionStructure"
 
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -36,7 +36,7 @@ class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    start_time_day_offset: None | int = field(
+    start_time_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "StartTimeDayOffset",
@@ -52,7 +52,7 @@ class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    end_time_day_offset: None | int = field(
+    end_time_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "EndTimeDayOffset",
@@ -82,7 +82,7 @@ class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    block_ref: None | TrainBlockRef | BlockRef = field(
+    block_ref: TrainBlockRef | BlockRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -100,7 +100,7 @@ class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    journey_parts: None | JourneyPartRefsRelStructure = field(
+    journey_parts: JourneyPartRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "journeyParts",
@@ -108,7 +108,7 @@ class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_number_ref: None | TrainNumberRef = field(
+    train_number_ref: TrainNumberRef | None = field(
         default=None,
         metadata={
             "name": "TrainNumberRef",

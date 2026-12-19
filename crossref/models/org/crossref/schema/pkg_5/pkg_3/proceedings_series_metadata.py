@@ -48,19 +48,19 @@ class ProceedingsSeriesMetadata:
             "type": "Element",
         }
     )
-    proceedings_title: None | ProceedingsTitle = field(
+    proceedings_title: ProceedingsTitle | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    volume: None | Volume = field(
+    volume: Volume | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    proceedings_subject: None | ProceedingsSubject = field(
+    proceedings_subject: ProceedingsSubject | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -87,25 +87,25 @@ class ProceedingsSeriesMetadata:
             "max_occurs": 6,
         },
     )
-    noisbn: None | Noisbn = field(
+    noisbn: Noisbn | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    publisher_item: None | PublisherItem = field(
+    publisher_item: PublisherItem | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",

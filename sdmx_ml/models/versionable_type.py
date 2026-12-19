@@ -25,21 +25,21 @@ class VersionableType(NameableType):
         version.
     """
 
-    version: None | str = field(
+    version: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "pattern": r"(0|[1-9]\d*)(\.(0|[1-9]\d*))?",
         },
     )
-    valid_from: None | XmlDateTime = field(
+    valid_from: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "validFrom",
             "type": "Attribute",
         },
     )
-    valid_to: None | XmlDateTime = field(
+    valid_to: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "validTo",

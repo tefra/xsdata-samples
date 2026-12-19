@@ -19,7 +19,7 @@ class FixedValueMapType(AnnotableType):
     """
 
     source_or_target: (
-        None | FixedValueMapType.Source | FixedValueMapType.Target
+        FixedValueMapType.Source | FixedValueMapType.Target | None
     ) = field(
         default=None,
         metadata={

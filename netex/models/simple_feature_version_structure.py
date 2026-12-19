@@ -23,8 +23,7 @@ class SimpleFeatureVersionStructure(GroupOfPointsVersionStructure):
         name = "SimpleFeature_VersionStructure"
 
     zone_ref_or_tariff_zone_ref: (
-        None
-        | MobilityServiceConstraintZoneRef
+        MobilityServiceConstraintZoneRef
         | StopAreaRef
         | TransportAdministrativeZoneRef
         | AccessZoneRef
@@ -32,6 +31,7 @@ class SimpleFeatureVersionStructure(GroupOfPointsVersionStructure):
         | FareZoneRef
         | TariffZoneRef
         | ZoneRef
+        | None
     ) = field(
         default=None,
         metadata={

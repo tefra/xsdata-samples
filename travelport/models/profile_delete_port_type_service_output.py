@@ -23,7 +23,7 @@ class ProfileDeletePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        profile_delete_rsp: None | ProfileDeleteRsp1 = field(
+        profile_delete_rsp: ProfileDeleteRsp1 | None = field(
             default=None,
             metadata={
                 "name": "ProfileDeleteRsp",
@@ -31,7 +31,7 @@ class ProfileDeletePortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
             },
         )
-        fault: None | ProfileDeletePortTypeServiceOutput.Body.Fault = field(
+        fault: ProfileDeletePortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class ProfileDeletePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class ProfileDeletePortTypeServiceOutput:
                 },
             )
             detail: (
-                None | ProfileDeletePortTypeServiceOutput.Body.Fault.Detail
+                ProfileDeletePortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class ProfileDeletePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

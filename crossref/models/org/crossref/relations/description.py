@@ -32,7 +32,7 @@ class Description:
         name = "description"
         namespace = "http://www.crossref.org/relations.xsd"
 
-    language: None | DescriptionLanguage = field(
+    language: DescriptionLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -66,7 +66,7 @@ class SearchSpecificAirSegment:
             "white_space": "collapse",
         }
     )
-    segment_index: None | int = field(
+    segment_index: int | None = field(
         default=None,
         metadata={
             "name": "SegmentIndex",

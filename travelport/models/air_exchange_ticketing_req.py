@@ -76,7 +76,7 @@ class AirExchangeTicketingReq(BaseReq1):
             "max_occurs": 999,
         },
     )
-    waiver_code: None | WaiverCode = field(
+    waiver_code: WaiverCode | None = field(
         default=None,
         metadata={
             "name": "WaiverCode",

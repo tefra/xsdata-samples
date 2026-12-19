@@ -44,7 +44,7 @@ class HotelPreference2(TypeBasePreference2):
         name = "HotelPreference"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    bed_type_misc_travel: None | str = field(
+    bed_type_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "BedTypeMiscTravel",
@@ -52,7 +52,7 @@ class HotelPreference2(TypeBasePreference2):
             "max_length": 6,
         },
     )
-    bed_type_ref_category: None | str = field(
+    bed_type_ref_category: str | None = field(
         default=None,
         metadata={
             "name": "BedTypeRefCategory",
@@ -60,21 +60,21 @@ class HotelPreference2(TypeBasePreference2):
             "max_length": 3,
         },
     )
-    check_in_start_date: None | XmlDate = field(
+    check_in_start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "CheckInStartDate",
             "type": "Attribute",
         },
     )
-    check_in_end_date: None | XmlDate = field(
+    check_in_end_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "CheckInEndDate",
             "type": "Attribute",
         },
     )
-    corporate_discount_number: None | str = field(
+    corporate_discount_number: str | None = field(
         default=None,
         metadata={
             "name": "CorporateDiscountNumber",
@@ -82,14 +82,14 @@ class HotelPreference2(TypeBasePreference2):
             "max_length": 25,
         },
     )
-    max_room_rate_amount: None | str = field(
+    max_room_rate_amount: str | None = field(
         default=None,
         metadata={
             "name": "MaxRoomRateAmount",
             "type": "Attribute",
         },
     )
-    multi_level_rate_code: None | str = field(
+    multi_level_rate_code: str | None = field(
         default=None,
         metadata={
             "name": "MultiLevelRateCode",
@@ -97,7 +97,7 @@ class HotelPreference2(TypeBasePreference2):
             "max_length": 25,
         },
     )
-    property_id: None | str = field(
+    property_id: str | None = field(
         default=None,
         metadata={
             "name": "PropertyID",
@@ -105,7 +105,7 @@ class HotelPreference2(TypeBasePreference2):
             "max_length": 20,
         },
     )
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",
@@ -120,7 +120,7 @@ class HotelPreference2(TypeBasePreference2):
             "type": "Attribute",
         },
     )
-    special_request_misc_travel: None | str = field(
+    special_request_misc_travel: str | None = field(
         default=None,
         metadata={
             "name": "SpecialRequestMiscTravel",
@@ -128,7 +128,7 @@ class HotelPreference2(TypeBasePreference2):
             "max_length": 6,
         },
     )
-    special_request_ref_category: None | str = field(
+    special_request_ref_category: str | None = field(
         default=None,
         metadata={
             "name": "SpecialRequestRefCategory",

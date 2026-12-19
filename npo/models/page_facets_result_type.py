@@ -19,7 +19,7 @@ class PageFacetsResultType:
     class Meta:
         name = "pageFacetsResultType"
 
-    sort_dates: list[None | DateFacetResultItemType] = field(
+    sort_dates: list[DateFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "name": "sortDates",
@@ -28,7 +28,7 @@ class PageFacetsResultType:
             "nillable": True,
         },
     )
-    types: list[None | TermFacetResultItemType] = field(
+    types: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -36,7 +36,7 @@ class PageFacetsResultType:
             "nillable": True,
         },
     )
-    broadcasters: list[None | TermFacetResultItemType] = field(
+    broadcasters: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -44,7 +44,7 @@ class PageFacetsResultType:
             "nillable": True,
         },
     )
-    tags: list[None | TermFacetResultItemType] = field(
+    tags: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -52,7 +52,7 @@ class PageFacetsResultType:
             "nillable": True,
         },
     )
-    keywords: list[None | TermFacetResultItemType] = field(
+    keywords: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -60,7 +60,7 @@ class PageFacetsResultType:
             "nillable": True,
         },
     )
-    genres: list[None | PageGenreFacetResultItemType] = field(
+    genres: list[PageGenreFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -68,7 +68,7 @@ class PageFacetsResultType:
             "nillable": True,
         },
     )
-    portals: list[None | TermFacetResultItemType] = field(
+    portals: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -76,7 +76,7 @@ class PageFacetsResultType:
             "nillable": True,
         },
     )
-    sections: list[None | TermFacetResultItemType] = field(
+    sections: list[TermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -84,7 +84,7 @@ class PageFacetsResultType:
             "nillable": True,
         },
     )
-    relations: list[None | NamedTermFacetResultItemType] = field(
+    relations: list[NamedTermFacetResultItemType | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",

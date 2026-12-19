@@ -64,7 +64,7 @@ class SearchAirLeg:
             "max_occurs": 999,
         },
     )
-    air_leg_modifiers: None | AirLegModifiers = field(
+    air_leg_modifiers: AirLegModifiers | None = field(
         default=None,
         metadata={
             "name": "AirLegModifiers",

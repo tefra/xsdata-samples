@@ -16,21 +16,21 @@ class AirFareDiscount:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    percentage: None | float = field(
+    percentage: float | None = field(
         default=None,
         metadata={
             "name": "Percentage",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    discount_method: None | TypeFareDiscount = field(
+    discount_method: TypeFareDiscount | None = field(
         default=None,
         metadata={
             "name": "DiscountMethod",

@@ -12,7 +12,7 @@ class PriceUnitVersionStructure(TypeOfValueVersionStructure):
     class Meta:
         name = "PriceUnit_VersionStructure"
 
-    precision: None | int = field(
+    precision: int | None = field(
         default=None,
         metadata={
             "name": "Precision",

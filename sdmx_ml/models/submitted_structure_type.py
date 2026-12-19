@@ -45,13 +45,13 @@ class SubmittedStructureType:
             "pattern": r".+\)",
         }
     )
-    action: None | ActionType = field(
+    action: ActionType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    external_dependencies: None | bool = field(
+    external_dependencies: bool | None = field(
         default=None,
         metadata={
             "name": "externalDependencies",

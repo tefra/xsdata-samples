@@ -52,7 +52,7 @@ class ThirdPartyInformation4:
             "max_occurs": 999,
         },
     )
-    third_party_code: None | str = field(
+    third_party_code: str | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyCode",
@@ -61,7 +61,7 @@ class ThirdPartyInformation4:
             "max_length": 5,
         },
     )
-    third_party_locator_code: None | str = field(
+    third_party_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyLocatorCode",
@@ -69,7 +69,7 @@ class ThirdPartyInformation4:
             "max_length": 36,
         },
     )
-    third_party_name: None | str = field(
+    third_party_name: str | None = field(
         default=None,
         metadata={
             "name": "ThirdPartyName",
@@ -77,28 +77,28 @@ class ThirdPartyInformation4:
             "max_length": 64,
         },
     )
-    provider_reservation_info_ref: None | str = field(
+    provider_reservation_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "ProviderReservationInfoRef",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus5 = field(
+    el_stat: TypeElementStatus5 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

@@ -116,7 +116,7 @@ class UblextensionType:
     class Meta:
         name = "UBLExtensionType"
 
-    id: None | Id = field(
+    id: Id | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -124,7 +124,7 @@ class UblextensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    name: None | Name = field(
+    name: Name | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -132,7 +132,7 @@ class UblextensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2",
         },
     )
-    extension_agency_id: None | ExtensionAgencyId = field(
+    extension_agency_id: ExtensionAgencyId | None = field(
         default=None,
         metadata={
             "name": "ExtensionAgencyID",
@@ -140,7 +140,7 @@ class UblextensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    extension_agency_name: None | ExtensionAgencyName = field(
+    extension_agency_name: ExtensionAgencyName | None = field(
         default=None,
         metadata={
             "name": "ExtensionAgencyName",
@@ -148,7 +148,7 @@ class UblextensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    extension_version_id: None | ExtensionVersionId = field(
+    extension_version_id: ExtensionVersionId | None = field(
         default=None,
         metadata={
             "name": "ExtensionVersionID",
@@ -156,7 +156,7 @@ class UblextensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    extension_agency_uri: None | ExtensionAgencyUri = field(
+    extension_agency_uri: ExtensionAgencyUri | None = field(
         default=None,
         metadata={
             "name": "ExtensionAgencyURI",
@@ -164,7 +164,7 @@ class UblextensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    extension_uri: None | ExtensionUri = field(
+    extension_uri: ExtensionUri | None = field(
         default=None,
         metadata={
             "name": "ExtensionURI",
@@ -172,7 +172,7 @@ class UblextensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    extension_reason_code: None | ExtensionReasonCode = field(
+    extension_reason_code: ExtensionReasonCode | None = field(
         default=None,
         metadata={
             "name": "ExtensionReasonCode",
@@ -180,7 +180,7 @@ class UblextensionType:
             "namespace": "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2",
         },
     )
-    extension_reason: None | ExtensionReason = field(
+    extension_reason: ExtensionReason | None = field(
         default=None,
         metadata={
             "name": "ExtensionReason",

@@ -53,7 +53,7 @@ class PendingPublication:
         name = "pending_publication"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    contributors: None | Contributors = field(
+    contributors: Contributors | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -64,7 +64,7 @@ class PendingPublication:
             "type": "Element",
         }
     )
-    titles: None | Titles = field(
+    titles: Titles | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -89,7 +89,7 @@ class PendingPublication:
             "max_occurs": 3,
         },
     )
-    intent_statement: None | IntentStatement = field(
+    intent_statement: IntentStatement | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -102,20 +102,20 @@ class PendingPublication:
             "namespace": "http://www.ncbi.nlm.nih.gov/JATS1",
         },
     )
-    crossmark: None | Crossmark = field(
+    crossmark: Crossmark | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    program: None | FundrefProgram = field(
+    program: FundrefProgram | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.crossref.org/fundref.xsd",
         },
     )
-    program_1: None | AccessIndicatorsProgram = field(
+    program_1: AccessIndicatorsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -123,7 +123,7 @@ class PendingPublication:
             "namespace": "http://www.crossref.org/AccessIndicators.xsd",
         },
     )
-    program_2: None | RelationsProgram = field(
+    program_2: RelationsProgram | None = field(
         default=None,
         metadata={
             "name": "program",
@@ -136,7 +136,7 @@ class PendingPublication:
             "type": "Element",
         }
     )
-    language: None | PendingPublicationLanguage = field(
+    language: PendingPublicationLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

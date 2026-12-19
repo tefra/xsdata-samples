@@ -28,7 +28,7 @@ class BaseHotelSearchReq(BaseSearchReq1):
         external to UAPI.
     """
 
-    hotel_search_location: None | HotelSearchLocation = field(
+    hotel_search_location: HotelSearchLocation | None = field(
         default=None,
         metadata={
             "name": "HotelSearchLocation",
@@ -36,7 +36,7 @@ class BaseHotelSearchReq(BaseSearchReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         },
     )
-    hotel_search_modifiers: None | HotelSearchModifiers = field(
+    hotel_search_modifiers: HotelSearchModifiers | None = field(
         default=None,
         metadata={
             "name": "HotelSearchModifiers",
@@ -51,7 +51,7 @@ class BaseHotelSearchReq(BaseSearchReq1):
             "namespace": "http://www.travelport.com/schema/hotel_v52_0",
         }
     )
-    point_of_sale: None | PointOfSale1 = field(
+    point_of_sale: PointOfSale1 | None = field(
         default=None,
         metadata={
             "name": "PointOfSale",
@@ -59,7 +59,7 @@ class BaseHotelSearchReq(BaseSearchReq1):
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    policy_reference: None | str = field(
+    policy_reference: str | None = field(
         default=None,
         metadata={
             "name": "PolicyReference",

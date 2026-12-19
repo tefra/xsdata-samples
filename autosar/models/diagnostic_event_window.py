@@ -34,7 +34,7 @@ class DiagnosticEventWindow:
     class Meta:
         name = "DIAGNOSTIC-EVENT-WINDOW"
 
-    event_window_time: None | DiagnosticEventWindowTimeEnum = field(
+    event_window_time: DiagnosticEventWindowTimeEnum | None = field(
         default=None,
         metadata={
             "name": "EVENT-WINDOW-TIME",
@@ -42,7 +42,7 @@ class DiagnosticEventWindow:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    storage_state_evaluation: None | Boolean = field(
+    storage_state_evaluation: Boolean | None = field(
         default=None,
         metadata={
             "name": "STORAGE-STATE-EVALUATION",
@@ -50,14 +50,14 @@ class DiagnosticEventWindow:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -1298,7 +1298,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='gamma_area+alphaville_centre',
                                         version='any',
-                                        distance=Decimal('20'),
+                                        distance=Decimal(20),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -1313,7 +1313,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='gamma_area+alphaville_gare',
                                         version='any',
-                                        distance=Decimal('23'),
+                                        distance=Decimal(23),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -1328,7 +1328,7 @@ obj = PublicationDelivery(
                                     VehicleMeetingLink(
                                         id='alphaville_gare+alphaville_centre',
                                         version='any',
-                                        distance=Decimal('3'),
+                                        distance=Decimal(3),
                                         from_point_ref=VehicleMeetingPointRefStructure(
                                             value='',
                                             version='any',
@@ -2315,7 +2315,7 @@ obj = PublicationDelivery(
                                         fuel_type_or_type_of_fuel=TransportTypeVersionStructure.FuelType(
                                             value=FuelTypeEnumeration.PETROL_UNLEADED
                                         ),
-                                        maximum_range=Decimal('400'),
+                                        maximum_range=Decimal(400),
                                         licence_requirements=LicenceRequirementsEnumeration.FULL,
                                         vehicle_category=SimpleVehicleCategoryEnumeration.MEDIUM_CAR,
                                         portable=False
@@ -2811,7 +2811,7 @@ obj = PublicationDelivery(
                                                                     ref='fxc:product_purchase',
                                                                     version_ref='EXTERNAL'
                                                                 ),
-                                                                amount=Decimal('0'),
+                                                                amount=Decimal(0),
                                                                 travel_specifications=TravelSpecificationsRelStructure(
                                                                     travel_specification_ref_or_travel_specification=[
                                                                         OfferedTravelSpecification(
@@ -2823,7 +2823,7 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='rydt:Cust555@trans001@join_as_member'
                                                                             ),
-                                                                            amount=Decimal('0'),
+                                                                            amount=Decimal(0),
                                                                             start_of_validity=XmlDateTime(2020, 2, 28, 13, 0, 0),
                                                                             travel_specification_summary_view=TravelSpecificationSummaryView(
                                                                                 start=XmlDateTime(2020, 2, 28, 13, 0, 0),
@@ -3229,7 +3229,7 @@ obj = PublicationDelivery(
                                                                     ref='fxc:product_purchase',
                                                                     version_ref='EXTERNAL'
                                                                 ),
-                                                                amount=Decimal('0'),
+                                                                amount=Decimal(0),
                                                                 travel_specifications=TravelSpecificationsRelStructure(
                                                                     travel_specification_ref_or_travel_specification=[
                                                                         OfferedTravelSpecification(
@@ -3241,7 +3241,7 @@ obj = PublicationDelivery(
                                                                                 version='any',
                                                                                 ref='rydt:Cust777@trans001@join_as_member'
                                                                             ),
-                                                                            amount=Decimal('0'),
+                                                                            amount=Decimal(0),
                                                                             start_of_validity=XmlDateTime(2019, 1, 5, 12, 0, 0),
                                                                             travel_specification_summary_view=TravelSpecificationSummaryView(
                                                                                 start=XmlDateTime(2019, 1, 5, 12, 0, 0),
@@ -3499,7 +3499,7 @@ obj = PublicationDelivery(
                                                                             rule_step_results=PriceRuleStepResultsRelStructure(
                                                                                 rule_step_result=[
                                                                                     PriceRuleStepResultStructure(
-                                                                                        amount=Decimal('-10'),
+                                                                                        amount=Decimal(-10),
                                                                                         adjustment_amount=Decimal('2.00'),
                                                                                         discounting_rule_ref_or_pricing_rule_ref=PricingRuleRef(
                                                                                             value='',

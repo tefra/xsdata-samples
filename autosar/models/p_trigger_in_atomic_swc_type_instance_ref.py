@@ -32,7 +32,7 @@ class PTriggerInAtomicSwcTypeInstanceRef:
         name = "P-TRIGGER-IN-ATOMIC-SWC-TYPE-INSTANCE-REF"
 
     context_p_port_ref: (
-        None | PTriggerInAtomicSwcTypeInstanceRef.ContextPPortRef
+        PTriggerInAtomicSwcTypeInstanceRef.ContextPPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -42,7 +42,7 @@ class PTriggerInAtomicSwcTypeInstanceRef:
         },
     )
     target_trigger_ref: (
-        None | PTriggerInAtomicSwcTypeInstanceRef.TargetTriggerRef
+        PTriggerInAtomicSwcTypeInstanceRef.TargetTriggerRef | None
     ) = field(
         default=None,
         metadata={
@@ -51,14 +51,14 @@ class PTriggerInAtomicSwcTypeInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

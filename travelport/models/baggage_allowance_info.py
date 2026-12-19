@@ -27,7 +27,7 @@ class BaggageAllowanceInfo(BaseBaggageAllowanceInfo):
             "max_occurs": 999,
         },
     )
-    traveler_type: None | str = field(
+    traveler_type: str | None = field(
         default=None,
         metadata={
             "name": "TravelerType",
@@ -36,7 +36,7 @@ class BaggageAllowanceInfo(BaseBaggageAllowanceInfo):
             "max_length": 5,
         },
     )
-    fare_info_ref: None | str = field(
+    fare_info_ref: str | None = field(
         default=None,
         metadata={
             "name": "FareInfoRef",

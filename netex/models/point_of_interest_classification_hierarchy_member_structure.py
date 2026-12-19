@@ -15,7 +15,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassificationHierarchyMemberStructure(
     VersionedChildStructure
 ):
-    point_of_interest_hierarchy_ref: None | PointOfInterestHierarchyRef = (
+    point_of_interest_hierarchy_ref: PointOfInterestHierarchyRef | None = (
         field(
             default=None,
             metadata={

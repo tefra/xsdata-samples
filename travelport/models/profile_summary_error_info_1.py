@@ -39,7 +39,7 @@ class ProfileSummaryErrorInfo1(TypeErrorInfo2):
             "max_occurs": 100,
         },
     )
-    number_of_children: None | int = field(
+    number_of_children: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfChildren",
@@ -86,14 +86,14 @@ class ProfileSummaryErrorInfo1(TypeErrorInfo2):
                 "type": "Attribute",
             }
         )
-        description: None | str = field(
+        description: str | None = field(
             default=None,
             metadata={
                 "name": "Description",
                 "type": "Attribute",
             },
         )
-        provisioning_code: None | str = field(
+        provisioning_code: str | None = field(
             default=None,
             metadata={
                 "name": "ProvisioningCode",

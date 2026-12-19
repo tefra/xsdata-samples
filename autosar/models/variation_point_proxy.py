@@ -139,7 +139,7 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | VariationPointProxy.ShortNameFragments = (
+    short_name_fragments: VariationPointProxy.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -149,7 +149,7 @@ class VariationPointProxy:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -157,7 +157,7 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -165,7 +165,7 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -173,7 +173,7 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -181,7 +181,7 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -189,7 +189,7 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | VariationPointProxy.Annotations = field(
+    annotations: VariationPointProxy.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -197,7 +197,7 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    condition_access: None | ConditionByFormula = field(
+    condition_access: ConditionByFormula | None = field(
         default=None,
         metadata={
             "name": "CONDITION-ACCESS",
@@ -206,7 +206,7 @@ class VariationPointProxy:
         },
     )
     implementation_data_type_ref: (
-        None | VariationPointProxy.ImplementationDataTypeRef
+        VariationPointProxy.ImplementationDataTypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -216,7 +216,7 @@ class VariationPointProxy:
         },
     )
     post_build_value_access_ref: (
-        None | VariationPointProxy.PostBuildValueAccessRef
+        VariationPointProxy.PostBuildValueAccessRef | None
     ) = field(
         default=None,
         metadata={
@@ -226,7 +226,7 @@ class VariationPointProxy:
         },
     )
     post_build_variant_conditions: (
-        None | VariationPointProxy.PostBuildVariantConditions
+        VariationPointProxy.PostBuildVariantConditions | None
     ) = field(
         default=None,
         metadata={
@@ -235,7 +235,7 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    value_access: None | VariationPointProxy.ValueAccess = field(
+    value_access: VariationPointProxy.ValueAccess | None = field(
         default=None,
         metadata={
             "name": "VALUE-ACCESS",
@@ -243,14 +243,14 @@ class VariationPointProxy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -258,7 +258,7 @@ class VariationPointProxy:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -319,7 +319,7 @@ class VariationPointProxy:
 
     @dataclass(kw_only=True)
     class ValueAccess:
-        boolean_value_variation_point: None | BooleanValueVariationPoint = (
+        boolean_value_variation_point: BooleanValueVariationPoint | None = (
             field(
                 default=None,
                 metadata={
@@ -330,7 +330,7 @@ class VariationPointProxy:
             )
         )
         diagnostic_debounce_behavior_enum_value_variation_point: (
-            None | DiagnosticDebounceBehaviorEnumValueVariationPoint
+            DiagnosticDebounceBehaviorEnumValueVariationPoint | None
         ) = field(
             default=None,
             metadata={
@@ -340,7 +340,7 @@ class VariationPointProxy:
             },
         )
         diagnostic_indicator_type_enum_value_variation_point: (
-            None | DiagnosticIndicatorTypeEnumValueVariationPoint
+            DiagnosticIndicatorTypeEnumValueVariationPoint | None
         ) = field(
             default=None,
             metadata={
@@ -350,7 +350,7 @@ class VariationPointProxy:
             },
         )
         diagnostic_test_result_update_enum_value_variation_point: (
-            None | DiagnosticTestResultUpdateEnumValueVariationPoint
+            DiagnosticTestResultUpdateEnumValueVariationPoint | None
         ) = field(
             default=None,
             metadata={
@@ -360,7 +360,7 @@ class VariationPointProxy:
             },
         )
         diagnostic_wwh_obd_dtc_class_enum_value_variation_point: (
-            None | DiagnosticWwhObdDtcClassEnumValueVariationPoint
+            DiagnosticWwhObdDtcClassEnumValueVariationPoint | None
         ) = field(
             default=None,
             metadata={
@@ -369,7 +369,7 @@ class VariationPointProxy:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        float_value_variation_point: None | FloatValueVariationPoint = field(
+        float_value_variation_point: FloatValueVariationPoint | None = field(
             default=None,
             metadata={
                 "name": "FLOAT-VALUE-VARIATION-POINT",
@@ -377,7 +377,7 @@ class VariationPointProxy:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        integer_value_variation_point: None | IntegerValueVariationPoint = (
+        integer_value_variation_point: IntegerValueVariationPoint | None = (
             field(
                 default=None,
                 metadata={
@@ -387,7 +387,7 @@ class VariationPointProxy:
                 },
             )
         )
-        limit: None | Limit = field(
+        limit: Limit | None = field(
             default=None,
             metadata={
                 "name": "LIMIT",
@@ -396,7 +396,7 @@ class VariationPointProxy:
             },
         )
         name_token_value_variation_point: (
-            None | NameTokenValueVariationPoint
+            NameTokenValueVariationPoint | None
         ) = field(
             default=None,
             metadata={
@@ -406,7 +406,7 @@ class VariationPointProxy:
             },
         )
         numerical_value_variation_point: (
-            None | NumericalValueVariationPoint
+            NumericalValueVariationPoint | None
         ) = field(
             default=None,
             metadata={
@@ -416,7 +416,7 @@ class VariationPointProxy:
             },
         )
         positive_integer_value_variation_point: (
-            None | PositiveIntegerValueVariationPoint
+            PositiveIntegerValueVariationPoint | None
         ) = field(
             default=None,
             metadata={
@@ -426,7 +426,7 @@ class VariationPointProxy:
             },
         )
         time_value_value_variation_point: (
-            None | TimeValueValueVariationPoint
+            TimeValueValueVariationPoint | None
         ) = field(
             default=None,
             metadata={
@@ -436,7 +436,7 @@ class VariationPointProxy:
             },
         )
         unlimited_integer_value_variation_point: (
-            None | UnlimitedIntegerValueVariationPoint
+            UnlimitedIntegerValueVariationPoint | None
         ) = field(
             default=None,
             metadata={

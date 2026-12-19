@@ -25,7 +25,7 @@ class ProfileRetrieveHierarchyPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        profile_retrieve_hierarchy_rsp: None | ProfileRetrieveHierarchyRsp = (
+        profile_retrieve_hierarchy_rsp: ProfileRetrieveHierarchyRsp | None = (
             field(
                 default=None,
                 metadata={
@@ -36,7 +36,7 @@ class ProfileRetrieveHierarchyPortTypeServiceOutput:
             )
         )
         fault: (
-            None | ProfileRetrieveHierarchyPortTypeServiceOutput.Body.Fault
+            ProfileRetrieveHierarchyPortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -59,7 +59,7 @@ class ProfileRetrieveHierarchyPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -67,8 +67,8 @@ class ProfileRetrieveHierarchyPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileRetrieveHierarchyPortTypeServiceOutput.Body.Fault.Detail
+                ProfileRetrieveHierarchyPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -79,7 +79,7 @@ class ProfileRetrieveHierarchyPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

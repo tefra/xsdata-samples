@@ -32,14 +32,14 @@ class UniversalRecordHistorySearchModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    element_type: None | str = field(
+    element_type: str | None = field(
         default=None,
         metadata={
             "name": "ElementType",
             "type": "Element",
         },
     )
-    modified_date: None | XmlDate = field(
+    modified_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ModifiedDate",
@@ -47,7 +47,7 @@ class UniversalRecordHistorySearchModifiers:
         },
     )
     modified_range: (
-        None | UniversalRecordHistorySearchModifiers.ModifiedRange
+        UniversalRecordHistorySearchModifiers.ModifiedRange | None
     ) = field(
         default=None,
         metadata={
@@ -72,7 +72,7 @@ class UniversalRecordHistorySearchModifiers:
             "min_inclusive": 1,
         },
     )
-    modified_by: None | object = field(
+    modified_by: object | None = field(
         default=None,
         metadata={
             "name": "ModifiedBy",

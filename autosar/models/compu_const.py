@@ -38,7 +38,7 @@ class CompuConst:
     class Meta:
         name = "COMPU-CONST"
 
-    vf: None | NumericalValueVariationPoint = field(
+    vf: NumericalValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "VF",
@@ -46,7 +46,7 @@ class CompuConst:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    v: None | NumericalValue = field(
+    v: NumericalValue | None = field(
         default=None,
         metadata={
             "name": "V",
@@ -54,7 +54,7 @@ class CompuConst:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    vt: None | VerbatimString = field(
+    vt: VerbatimString | None = field(
         default=None,
         metadata={
             "name": "VT",
@@ -62,14 +62,14 @@ class CompuConst:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

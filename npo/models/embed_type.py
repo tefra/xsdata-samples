@@ -14,35 +14,35 @@ class EmbedType:
     class Meta:
         name = "embedType"
 
-    title: None | str = field(
+    title: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:pages:2013",
         },
     )
-    group: None | Group = field(
+    group: Group | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    program: None | Program = field(
+    program: Program | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    segment: None | Segment = field(
+    segment: Segment | None = field(
         default=None,
         metadata={
             "type": "Element",

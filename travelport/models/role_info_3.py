@@ -40,14 +40,14 @@ class RoleInfo3:
             "max_length": 128,
         }
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",

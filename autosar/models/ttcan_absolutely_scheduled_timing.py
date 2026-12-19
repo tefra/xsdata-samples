@@ -43,7 +43,7 @@ class TtcanAbsolutelyScheduledTiming:
         name = "TTCAN-ABSOLUTELY-SCHEDULED-TIMING"
 
     communication_cycle: (
-        None | TtcanAbsolutelyScheduledTiming.CommunicationCycle
+        TtcanAbsolutelyScheduledTiming.CommunicationCycle | None
     ) = field(
         default=None,
         metadata={
@@ -52,7 +52,7 @@ class TtcanAbsolutelyScheduledTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    time_mark: None | Integer = field(
+    time_mark: Integer | None = field(
         default=None,
         metadata={
             "name": "TIME-MARK",
@@ -60,7 +60,7 @@ class TtcanAbsolutelyScheduledTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trigger: None | TtcanTriggerType = field(
+    trigger: TtcanTriggerType | None = field(
         default=None,
         metadata={
             "name": "TRIGGER",
@@ -68,14 +68,14 @@ class TtcanAbsolutelyScheduledTiming:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -86,7 +86,7 @@ class TtcanAbsolutelyScheduledTiming:
 
     @dataclass(kw_only=True)
     class CommunicationCycle:
-        cycle_counter: None | CycleCounter = field(
+        cycle_counter: CycleCounter | None = field(
             default=None,
             metadata={
                 "name": "CYCLE-COUNTER",
@@ -94,7 +94,7 @@ class TtcanAbsolutelyScheduledTiming:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        cycle_repetition: None | CycleRepetition = field(
+        cycle_repetition: CycleRepetition | None = field(
             default=None,
             metadata={
                 "name": "CYCLE-REPETITION",

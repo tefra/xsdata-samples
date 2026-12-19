@@ -60,7 +60,7 @@ class McSwEmulationMethodSupport:
     class Meta:
         name = "MC-SW-EMULATION-METHOD-SUPPORT"
 
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -68,7 +68,7 @@ class McSwEmulationMethodSupport:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | Identifier = field(
+    category: Identifier | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -76,7 +76,7 @@ class McSwEmulationMethodSupport:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_reference_ref: None | McSwEmulationMethodSupport.BaseReferenceRef = (
+    base_reference_ref: McSwEmulationMethodSupport.BaseReferenceRef | None = (
         field(
             default=None,
             metadata={
@@ -86,7 +86,7 @@ class McSwEmulationMethodSupport:
             },
         )
     )
-    element_groups: None | McSwEmulationMethodSupport.ElementGroups = field(
+    element_groups: McSwEmulationMethodSupport.ElementGroups | None = field(
         default=None,
         metadata={
             "name": "ELEMENT-GROUPS",
@@ -95,7 +95,7 @@ class McSwEmulationMethodSupport:
         },
     )
     reference_table_ref: (
-        None | McSwEmulationMethodSupport.ReferenceTableRef
+        McSwEmulationMethodSupport.ReferenceTableRef | None
     ) = field(
         default=None,
         metadata={
@@ -104,7 +104,7 @@ class McSwEmulationMethodSupport:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -112,14 +112,14 @@ class McSwEmulationMethodSupport:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

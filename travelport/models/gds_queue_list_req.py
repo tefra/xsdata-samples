@@ -34,7 +34,7 @@ class GdsQueueListReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/gdsQueue_v52_0"
 
-    next_result_reference: None | NextResultReference1 = field(
+    next_result_reference: NextResultReference1 | None = field(
         default=None,
         metadata={
             "name": "NextResultReference",
@@ -56,7 +56,7 @@ class GdsQueueListReq(BaseReq1):
             "max_length": 5,
         }
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",
@@ -65,14 +65,14 @@ class GdsQueueListReq(BaseReq1):
             "max_length": 10,
         },
     )
-    retrieve_all: None | bool = field(
+    retrieve_all: bool | None = field(
         default=None,
         metadata={
             "name": "RetrieveAll",
             "type": "Attribute",
         },
     )
-    queue_session_token: None | str = field(
+    queue_session_token: str | None = field(
         default=None,
         metadata={
             "name": "QueueSessionToken",

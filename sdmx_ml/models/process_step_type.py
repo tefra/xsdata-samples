@@ -51,7 +51,7 @@ class ProcessStepType(ProcessStepBaseType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    computation: None | ComputationType = field(
+    computation: ComputationType | None = field(
         default=None,
         metadata={
             "name": "Computation",

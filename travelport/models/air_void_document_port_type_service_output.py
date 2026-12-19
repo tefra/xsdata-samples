@@ -23,7 +23,7 @@ class AirVoidDocumentPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_void_document_rsp: None | AirVoidDocumentRsp = field(
+        air_void_document_rsp: AirVoidDocumentRsp | None = field(
             default=None,
             metadata={
                 "name": "AirVoidDocumentRsp",
@@ -31,7 +31,7 @@ class AirVoidDocumentPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirVoidDocumentPortTypeServiceOutput.Body.Fault = field(
+        fault: AirVoidDocumentPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class AirVoidDocumentPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class AirVoidDocumentPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirVoidDocumentPortTypeServiceOutput.Body.Fault.Detail
+                AirVoidDocumentPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class AirVoidDocumentPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

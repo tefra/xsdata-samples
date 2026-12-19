@@ -48,7 +48,7 @@ class ModeAccessPoint:
     class Meta:
         name = "MODE-ACCESS-POINT"
 
-    ident: None | ModeAccessPointIdent = field(
+    ident: ModeAccessPointIdent | None = field(
         default=None,
         metadata={
             "name": "IDENT",
@@ -56,7 +56,7 @@ class ModeAccessPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_group_iref: None | ModeAccessPoint.ModeGroupIref = field(
+    mode_group_iref: ModeAccessPoint.ModeGroupIref | None = field(
         default=None,
         metadata={
             "name": "MODE-GROUP-IREF",
@@ -64,7 +64,7 @@ class ModeAccessPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -72,14 +72,14 @@ class ModeAccessPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -91,7 +91,7 @@ class ModeAccessPoint:
     @dataclass(kw_only=True)
     class ModeGroupIref:
         p_mode_group_in_atomic_swc_instance_ref: (
-            None | PModeGroupInAtomicSwcInstanceRef
+            PModeGroupInAtomicSwcInstanceRef | None
         ) = field(
             default=None,
             metadata={
@@ -101,7 +101,7 @@ class ModeAccessPoint:
             },
         )
         r_mode_group_in_atomic_swc_instance_ref: (
-            None | RModeGroupInAtomicSwcInstanceRef
+            RModeGroupInAtomicSwcInstanceRef | None
         ) = field(
             default=None,
             metadata={

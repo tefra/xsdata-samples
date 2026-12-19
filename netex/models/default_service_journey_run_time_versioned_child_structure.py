@@ -28,7 +28,7 @@ class DefaultServiceJourneyRunTimeVersionedChildStructure(
         }
     )
     service_journey_ref: (
-        None | TemplateServiceJourneyRef | ServiceJourneyRef
+        TemplateServiceJourneyRef | ServiceJourneyRef | None
     ) = field(
         default=None,
         metadata={

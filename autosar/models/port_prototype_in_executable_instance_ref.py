@@ -36,8 +36,8 @@ class PortPrototypeInExecutableInstanceRef:
         name = "PORT-PROTOTYPE-IN-EXECUTABLE-INSTANCE-REF"
 
     context_root_sw_component_prototype_ref: (
-        None
-        | PortPrototypeInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        PortPrototypeInExecutableInstanceRef.ContextRootSwComponentPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -57,7 +57,7 @@ class PortPrototypeInExecutableInstanceRef:
         },
     )
     target_port_prototype_ref: (
-        None | PortPrototypeInExecutableInstanceRef.TargetPortPrototypeRef
+        PortPrototypeInExecutableInstanceRef.TargetPortPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -66,14 +66,14 @@ class PortPrototypeInExecutableInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

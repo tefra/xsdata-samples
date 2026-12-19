@@ -19,21 +19,21 @@ class BookingHotelPnrElementReq(BookingBaseReq):
     class Meta:
         namespace = "http://www.travelport.com/schema/sharedBooking_v52_0"
 
-    add_hotel_pnr_element: None | AddHotelPnrElement = field(
+    add_hotel_pnr_element: AddHotelPnrElement | None = field(
         default=None,
         metadata={
             "name": "AddHotelPnrElement",
             "type": "Element",
         },
     )
-    update_hotel_pnr_element: None | UpdateHotelPnrElement = field(
+    update_hotel_pnr_element: UpdateHotelPnrElement | None = field(
         default=None,
         metadata={
             "name": "UpdateHotelPnrElement",
             "type": "Element",
         },
     )
-    delete_hotel_pnr_element: None | DeleteHotelPnrElement = field(
+    delete_hotel_pnr_element: DeleteHotelPnrElement | None = field(
         default=None,
         metadata={
             "name": "DeleteHotelPnrElement",

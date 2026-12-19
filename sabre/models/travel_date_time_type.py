@@ -22,7 +22,7 @@ class TravelDateTimeType:
         arrival_window: This should be of the form HHMMHHMM.
     """
 
-    departure_date_time: None | str = field(
+    departure_date_time: str | None = field(
         default=None,
         metadata={
             "name": "DepartureDateTime",
@@ -31,7 +31,7 @@ class TravelDateTimeType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}",
         },
     )
-    arrival_date_time: None | str = field(
+    arrival_date_time: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalDateTime",
@@ -40,7 +40,7 @@ class TravelDateTimeType:
             "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}",
         },
     )
-    departure_dates: None | TravelDateTimeType.DepartureDates = field(
+    departure_dates: TravelDateTimeType.DepartureDates | None = field(
         default=None,
         metadata={
             "name": "DepartureDates",
@@ -48,7 +48,7 @@ class TravelDateTimeType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    arrival_dates: None | TravelDateTimeType.ArrivalDates = field(
+    arrival_dates: TravelDateTimeType.ArrivalDates | None = field(
         default=None,
         metadata={
             "name": "ArrivalDates",
@@ -56,7 +56,7 @@ class TravelDateTimeType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    departure_window: None | str = field(
+    departure_window: str | None = field(
         default=None,
         metadata={
             "name": "DepartureWindow",
@@ -65,7 +65,7 @@ class TravelDateTimeType:
             "pattern": r"([0-2][0-9][0-5][0-9]){2}",
         },
     )
-    arrival_window: None | str = field(
+    arrival_window: str | None = field(
         default=None,
         metadata={
             "name": "ArrivalWindow",
@@ -185,7 +185,7 @@ class TravelDateTimeType:
                     "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
                 }
             )
-            week_days: None | str = field(
+            week_days: str | None = field(
                 default=None,
                 metadata={
                     "name": "WeekDays",
@@ -239,7 +239,7 @@ class TravelDateTimeType:
                     "pattern": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
                 }
             )
-            week_days: None | str = field(
+            week_days: str | None = field(
                 default=None,
                 metadata={
                     "name": "WeekDays",

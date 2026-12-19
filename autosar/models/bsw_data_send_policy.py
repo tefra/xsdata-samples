@@ -40,7 +40,7 @@ class BswDataSendPolicy:
     class Meta:
         name = "BSW-DATA-SEND-POLICY"
 
-    enable_take_address: None | Boolean = field(
+    enable_take_address: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENABLE-TAKE-ADDRESS",
@@ -48,7 +48,7 @@ class BswDataSendPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    provided_data_ref: None | BswDataSendPolicy.ProvidedDataRef = field(
+    provided_data_ref: BswDataSendPolicy.ProvidedDataRef | None = field(
         default=None,
         metadata={
             "name": "PROVIDED-DATA-REF",
@@ -56,7 +56,7 @@ class BswDataSendPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    proviede_data_ref: None | BswDataSendPolicy.ProviedeDataRef = field(
+    proviede_data_ref: BswDataSendPolicy.ProviedeDataRef | None = field(
         default=None,
         metadata={
             "name": "PROVIEDE-DATA-REF",
@@ -64,7 +64,7 @@ class BswDataSendPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -72,14 +72,14 @@ class BswDataSendPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

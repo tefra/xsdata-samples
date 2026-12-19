@@ -15,7 +15,7 @@ class DirectionValueStructure(TypeOfValueVersionStructure):
     class Meta:
         name = "Direction_ValueStructure"
 
-    external_direction_ref: None | ExternalObjectRefStructure = field(
+    external_direction_ref: ExternalObjectRefStructure | None = field(
         default=None,
         metadata={
             "name": "ExternalDirectionRef",
@@ -23,7 +23,7 @@ class DirectionValueStructure(TypeOfValueVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_type: None | DirectionType = field(
+    direction_type: DirectionType | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -31,7 +31,7 @@ class DirectionValueStructure(TypeOfValueVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    opposite_direction_ref: None | DirectionRefStructure = field(
+    opposite_direction_ref: DirectionRefStructure | None = field(
         default=None,
         metadata={
             "name": "OppositeDirectionRef",

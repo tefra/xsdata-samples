@@ -150,7 +150,7 @@ class SensorActuatorSwComponentType:
         }
     )
     short_name_fragments: (
-        None | SensorActuatorSwComponentType.ShortNameFragments
+        SensorActuatorSwComponentType.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -159,7 +159,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -167,7 +167,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -175,7 +175,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -183,7 +183,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -191,7 +191,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -199,7 +199,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SensorActuatorSwComponentType.Annotations = field(
+    annotations: SensorActuatorSwComponentType.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -207,7 +207,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -216,7 +216,7 @@ class SensorActuatorSwComponentType:
         },
     )
     blueprint_policys: (
-        None | SensorActuatorSwComponentType.BlueprintPolicys
+        SensorActuatorSwComponentType.BlueprintPolicys | None
     ) = field(
         default=None,
         metadata={
@@ -225,7 +225,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_name_pattern: None | String = field(
+    short_name_pattern: String | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-PATTERN",
@@ -234,7 +234,7 @@ class SensorActuatorSwComponentType:
         },
     )
     sw_component_documentations: (
-        None | SensorActuatorSwComponentType.SwComponentDocumentations
+        SensorActuatorSwComponentType.SwComponentDocumentations | None
     ) = field(
         default=None,
         metadata={
@@ -244,7 +244,7 @@ class SensorActuatorSwComponentType:
         },
     )
     consistency_needss: (
-        None | SensorActuatorSwComponentType.ConsistencyNeedss
+        SensorActuatorSwComponentType.ConsistencyNeedss | None
     ) = field(
         default=None,
         metadata={
@@ -253,7 +253,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ports: None | SensorActuatorSwComponentType.Ports = field(
+    ports: SensorActuatorSwComponentType.Ports | None = field(
         default=None,
         metadata={
             "name": "PORTS",
@@ -261,7 +261,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    port_groups: None | SensorActuatorSwComponentType.PortGroups = field(
+    port_groups: SensorActuatorSwComponentType.PortGroups | None = field(
         default=None,
         metadata={
             "name": "PORT-GROUPS",
@@ -269,7 +269,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unit_group_refs: None | SensorActuatorSwComponentType.UnitGroupRefs = (
+    unit_group_refs: SensorActuatorSwComponentType.UnitGroupRefs | None = (
         field(
             default=None,
             metadata={
@@ -280,7 +280,7 @@ class SensorActuatorSwComponentType:
         )
     )
     internal_behaviors: (
-        None | SensorActuatorSwComponentType.InternalBehaviors
+        SensorActuatorSwComponentType.InternalBehaviors | None
     ) = field(
         default=None,
         metadata={
@@ -289,7 +289,7 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol_props: None | SymbolProps = field(
+    symbol_props: SymbolProps | None = field(
         default=None,
         metadata={
             "name": "SYMBOL-PROPS",
@@ -298,7 +298,7 @@ class SensorActuatorSwComponentType:
         },
     )
     sensor_actuator_ref: (
-        None | SensorActuatorSwComponentType.SensorActuatorRef
+        SensorActuatorSwComponentType.SensorActuatorRef | None
     ) = field(
         default=None,
         metadata={
@@ -307,14 +307,14 @@ class SensorActuatorSwComponentType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -322,7 +322,7 @@ class SensorActuatorSwComponentType:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

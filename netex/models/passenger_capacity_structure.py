@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerCapacityStructure(DataManagedObjectStructure):
-    fare_class: None | FareClassEnumeration = field(
+    fare_class: FareClassEnumeration | None = field(
         default=None,
         metadata={
             "name": "FareClass",
@@ -19,7 +19,7 @@ class PassengerCapacityStructure(DataManagedObjectStructure):
             "empty_value": "any",
         },
     )
-    total_capacity: None | int = field(
+    total_capacity: int | None = field(
         default=None,
         metadata={
             "name": "TotalCapacity",
@@ -27,7 +27,7 @@ class PassengerCapacityStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    seating_capacity: None | int = field(
+    seating_capacity: int | None = field(
         default=None,
         metadata={
             "name": "SeatingCapacity",
@@ -35,7 +35,7 @@ class PassengerCapacityStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    standing_capacity: None | int = field(
+    standing_capacity: int | None = field(
         default=None,
         metadata={
             "name": "StandingCapacity",
@@ -43,7 +43,7 @@ class PassengerCapacityStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    special_place_capacity: None | int = field(
+    special_place_capacity: int | None = field(
         default=None,
         metadata={
             "name": "SpecialPlaceCapacity",
@@ -51,7 +51,7 @@ class PassengerCapacityStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pushchair_capacity: None | int = field(
+    pushchair_capacity: int | None = field(
         default=None,
         metadata={
             "name": "PushchairCapacity",
@@ -59,7 +59,7 @@ class PassengerCapacityStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wheelchair_place_capacity: None | int = field(
+    wheelchair_place_capacity: int | None = field(
         default=None,
         metadata={
             "name": "WheelchairPlaceCapacity",

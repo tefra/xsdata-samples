@@ -25,7 +25,7 @@ class QueuePlace3:
         name = "QueuePlace"
         namespace = "http://www.travelport.com/schema/common_v33_0"
 
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",

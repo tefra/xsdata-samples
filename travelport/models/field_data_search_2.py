@@ -31,14 +31,14 @@ class FieldDataSearch2:
         name = "FieldDataSearch"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    field_id: None | str = field(
+    field_id: str | None = field(
         default=None,
         metadata={
             "name": "FieldID",
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -54,7 +54,7 @@ class FieldDataSearch2:
             "min_length": 1,
         }
     )
-    field_group_id: None | str = field(
+    field_group_id: str | None = field(
         default=None,
         metadata={
             "name": "FieldGroupID",

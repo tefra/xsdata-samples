@@ -37,7 +37,7 @@ class TypeTaggableAddress1(TypeAddress1):
             "namespace": "http://www.travelport.com/schema/sharedUprofile_v20_0",
         },
     )
-    delivery_description: None | str = field(
+    delivery_description: str | None = field(
         default=None,
         metadata={
             "name": "DeliveryDescription",
@@ -46,14 +46,14 @@ class TypeTaggableAddress1(TypeAddress1):
             "max_length": 255,
         },
     )
-    purpose: None | TypeContactPurpose1 = field(
+    purpose: TypeContactPurpose1 | None = field(
         default=None,
         metadata={
             "name": "Purpose",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

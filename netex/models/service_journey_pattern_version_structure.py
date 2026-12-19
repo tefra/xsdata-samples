@@ -16,7 +16,7 @@ class ServiceJourneyPatternVersionStructure(JourneyPatternVersionStructure):
         name = "ServiceJourneyPattern_VersionStructure"
 
     service_journey_pattern_type: (
-        None | ServiceJourneyPatternTypeEnumeration
+        ServiceJourneyPatternTypeEnumeration | None
     ) = field(
         default=None,
         metadata={

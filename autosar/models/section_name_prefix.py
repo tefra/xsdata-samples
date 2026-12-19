@@ -57,7 +57,7 @@ class SectionNamePrefix:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SectionNamePrefix.ShortNameFragments = field(
+    short_name_fragments: SectionNamePrefix.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -65,7 +65,7 @@ class SectionNamePrefix:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbol: None | CIdentifier = field(
+    symbol: CIdentifier | None = field(
         default=None,
         metadata={
             "name": "SYMBOL",
@@ -73,7 +73,7 @@ class SectionNamePrefix:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    implemented_in_ref: None | SectionNamePrefix.ImplementedInRef = field(
+    implemented_in_ref: SectionNamePrefix.ImplementedInRef | None = field(
         default=None,
         metadata={
             "name": "IMPLEMENTED-IN-REF",
@@ -81,7 +81,7 @@ class SectionNamePrefix:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -89,14 +89,14 @@ class SectionNamePrefix:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

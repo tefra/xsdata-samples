@@ -39,7 +39,7 @@ class ProviderReservationStatus:
     class Meta:
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
-    cancel_info: None | TypeResultMessage1 = field(
+    cancel_info: TypeResultMessage1 | None = field(
         default=None,
         metadata={
             "name": "CancelInfo",

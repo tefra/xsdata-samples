@@ -90,7 +90,7 @@ class ContractAndSystemReference:
             "type": "Element",
         }
     )
-    system_id: None | SystemId = field(
+    system_id: SystemId | None = field(
         default=None,
         metadata={
             "name": "SystemID",
@@ -108,7 +108,7 @@ class OrderConfirmationAction:
         }
     )
     order_confirmation_action_coded_other: (
-        None | OrderConfirmationActionCodedOther
+        OrderConfirmationActionCodedOther | None
     ) = field(
         default=None,
         metadata={
@@ -120,28 +120,28 @@ class OrderConfirmationAction:
 
 @dataclass(kw_only=True)
 class OrderConfirmationParty:
-    buyer_party: None | BuyerParty = field(
+    buyer_party: BuyerParty | None = field(
         default=None,
         metadata={
             "name": "BuyerParty",
             "type": "Element",
         },
     )
-    seller_party: None | SellerParty = field(
+    seller_party: SellerParty | None = field(
         default=None,
         metadata={
             "name": "SellerParty",
             "type": "Element",
         },
     )
-    ship_to_party: None | ShipToParty = field(
+    ship_to_party: ShipToParty | None = field(
         default=None,
         metadata={
             "name": "ShipToParty",
             "type": "Element",
         },
     )
-    list_of_party_coded: None | ListOfPartyCoded = field(
+    list_of_party_coded: ListOfPartyCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfPartyCoded",
@@ -158,28 +158,28 @@ class OrderConfirmationDetailReferences:
             "type": "Element",
         }
     )
-    category: None | Category = field(
+    category: Category | None = field(
         default=None,
         metadata={
             "name": "Category",
             "type": "Element",
         },
     )
-    catalog_reference: None | CatalogReference = field(
+    catalog_reference: CatalogReference | None = field(
         default=None,
         metadata={
             "name": "CatalogReference",
             "type": "Element",
         },
     )
-    contract_and_system_reference: None | ContractAndSystemReference = field(
+    contract_and_system_reference: ContractAndSystemReference | None = field(
         default=None,
         metadata={
             "name": "ContractAndSystemReference",
             "type": "Element",
         },
     )
-    list_of_reference_coded: None | ListOfReferenceCoded = field(
+    list_of_reference_coded: ListOfReferenceCoded | None = field(
         default=None,
         metadata={
             "name": "ListOfReferenceCoded",
@@ -208,35 +208,35 @@ class OrderConfirmationHeader:
             "type": "Element",
         }
     )
-    order_confirmation_type: None | OrderConfirmationType = field(
+    order_confirmation_type: OrderConfirmationType | None = field(
         default=None,
         metadata={
             "name": "OrderConfirmationType",
             "type": "Element",
         },
     )
-    language: None | Language = field(
+    language: Language | None = field(
         default=None,
         metadata={
             "name": "Language",
             "type": "Element",
         },
     )
-    currency: None | Currency = field(
+    currency: Currency | None = field(
         default=None,
         metadata={
             "name": "Currency",
             "type": "Element",
         },
     )
-    order_confirmation_party: None | OrderConfirmationParty = field(
+    order_confirmation_party: OrderConfirmationParty | None = field(
         default=None,
         metadata={
             "name": "OrderConfirmationParty",
             "type": "Element",
         },
     )
-    order_confirmation_action: None | OrderConfirmationAction = field(
+    order_confirmation_action: OrderConfirmationAction | None = field(
         default=None,
         metadata={
             "name": "OrderConfirmationAction",
@@ -244,7 +244,7 @@ class OrderConfirmationHeader:
         },
     )
     order_confirmation_header_short_description: (
-        None | OrderConfirmationHeaderShortDescription
+        OrderConfirmationHeaderShortDescription | None
     ) = field(
         default=None,
         metadata={
@@ -252,28 +252,28 @@ class OrderConfirmationHeader:
             "type": "Element",
         },
     )
-    order_confirmation_header_note: None | OrderConfirmationHeaderNote = field(
+    order_confirmation_header_note: OrderConfirmationHeaderNote | None = field(
         default=None,
         metadata={
             "name": "OrderConfirmationHeaderNote",
             "type": "Element",
         },
     )
-    list_of_structured_note: None | ListOfStructuredNote = field(
+    list_of_structured_note: ListOfStructuredNote | None = field(
         default=None,
         metadata={
             "name": "ListOfStructuredNote",
             "type": "Element",
         },
     )
-    list_of_name_value_set: None | ListOfNameValueSet = field(
+    list_of_name_value_set: ListOfNameValueSet | None = field(
         default=None,
         metadata={
             "name": "ListOfNameValueSet",
             "type": "Element",
         },
     )
-    list_of_attachment: None | ListOfAttachment = field(
+    list_of_attachment: ListOfAttachment | None = field(
         default=None,
         metadata={
             "name": "ListOfAttachment",
@@ -290,7 +290,7 @@ class OrderConfirmationItemDetail:
             "type": "Element",
         }
     )
-    order_confirmation_action: None | OrderConfirmationAction = field(
+    order_confirmation_action: OrderConfirmationAction | None = field(
         default=None,
         metadata={
             "name": "OrderConfirmationAction",
@@ -298,7 +298,7 @@ class OrderConfirmationItemDetail:
         },
     )
     order_confirmation_detail_short_description: (
-        None | OrderConfirmationDetailShortDescription
+        OrderConfirmationDetailShortDescription | None
     ) = field(
         default=None,
         metadata={
@@ -314,7 +314,7 @@ class OrderConfirmationItemDetail:
             }
         )
     )
-    delivery_complete: None | DeliveryComplete = field(
+    delivery_complete: DeliveryComplete | None = field(
         default=None,
         metadata={
             "name": "DeliveryComplete",
@@ -327,7 +327,7 @@ class OrderConfirmationItemDetail:
             "type": "Element",
         }
     )
-    list_of_account_assignment: None | ListOfAccountAssignment = field(
+    list_of_account_assignment: ListOfAccountAssignment | None = field(
         default=None,
         metadata={
             "name": "ListOfAccountAssignment",

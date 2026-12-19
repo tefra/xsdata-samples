@@ -9,7 +9,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class SubscriptionContextStructure:
-    heartbeat_interval: None | XmlDuration = field(
+    heartbeat_interval: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "HeartbeatInterval",

@@ -123,7 +123,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SomeipMethodDeployment.ShortNameFragments = (
+    short_name_fragments: SomeipMethodDeployment.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -133,7 +133,7 @@ class SomeipMethodDeployment:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -141,7 +141,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -149,7 +149,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -157,7 +157,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -165,7 +165,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -173,7 +173,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SomeipMethodDeployment.Annotations = field(
+    annotations: SomeipMethodDeployment.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -181,7 +181,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    method_ref: None | SomeipMethodDeployment.MethodRef = field(
+    method_ref: SomeipMethodDeployment.MethodRef | None = field(
         default=None,
         metadata={
             "name": "METHOD-REF",
@@ -189,7 +189,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_segment_length_request: None | PositiveInteger = field(
+    maximum_segment_length_request: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-SEGMENT-LENGTH-REQUEST",
@@ -197,7 +197,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    maximum_segment_length_response: None | PositiveInteger = field(
+    maximum_segment_length_response: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAXIMUM-SEGMENT-LENGTH-RESPONSE",
@@ -205,7 +205,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    method_id: None | PositiveInteger = field(
+    method_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "METHOD-ID",
@@ -213,7 +213,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    separation_time_request: None | TimeValue = field(
+    separation_time_request: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SEPARATION-TIME-REQUEST",
@@ -221,7 +221,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    separation_time_response: None | TimeValue = field(
+    separation_time_response: TimeValue | None = field(
         default=None,
         metadata={
             "name": "SEPARATION-TIME-RESPONSE",
@@ -229,7 +229,7 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    transport_protocol: None | TransportLayerProtocolEnum = field(
+    transport_protocol: TransportLayerProtocolEnum | None = field(
         default=None,
         metadata={
             "name": "TRANSPORT-PROTOCOL",
@@ -237,14 +237,14 @@ class SomeipMethodDeployment:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -252,7 +252,7 @@ class SomeipMethodDeployment:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

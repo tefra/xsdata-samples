@@ -22,7 +22,7 @@ class HotelUpsellSearchCriteria:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
     hotel_upsell_offer_search_criteria: (
-        None | HotelUpsellOfferSearchCriteria
+        HotelUpsellOfferSearchCriteria | None
     ) = field(
         default=None,
         metadata={

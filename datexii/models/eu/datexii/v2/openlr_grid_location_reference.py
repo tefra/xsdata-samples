@@ -34,7 +34,7 @@ class OpenlrGridLocationReference(OpenlrAreaLocationReference):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    openlr_grid_location_reference_extension: None | ExtensionType = field(
+    openlr_grid_location_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "openlrGridLocationReferenceExtension",

@@ -60,7 +60,7 @@ class UniversalRecordSearchReq(BaseReq1):
         namespace = "http://www.travelport.com/schema/universal_v52_0"
 
     universal_record_search_modifiers: (
-        None | UniversalRecordSearchModifiers
+        UniversalRecordSearchModifiers | None
     ) = field(
         default=None,
         metadata={
@@ -68,98 +68,98 @@ class UniversalRecordSearchReq(BaseReq1):
             "type": "Element",
         },
     )
-    traveler_criteria: None | TravelerCriteria1 = field(
+    traveler_criteria: TravelerCriteria1 | None = field(
         default=None,
         metadata={
             "name": "TravelerCriteria",
             "type": "Element",
         },
     )
-    search_agent: None | SearchAgent = field(
+    search_agent: SearchAgent | None = field(
         default=None,
         metadata={
             "name": "SearchAgent",
             "type": "Element",
         },
     )
-    air_reservation_criteria: None | AirReservationCriteria = field(
+    air_reservation_criteria: AirReservationCriteria | None = field(
         default=None,
         metadata={
             "name": "AirReservationCriteria",
             "type": "Element",
         },
     )
-    hotel_reservation_criteria: None | HotelReservationCriteria = field(
+    hotel_reservation_criteria: HotelReservationCriteria | None = field(
         default=None,
         metadata={
             "name": "HotelReservationCriteria",
             "type": "Element",
         },
     )
-    vehicle_reservation_criteria: None | VehicleReservationCriteria = field(
+    vehicle_reservation_criteria: VehicleReservationCriteria | None = field(
         default=None,
         metadata={
             "name": "VehicleReservationCriteria",
             "type": "Element",
         },
     )
-    rail_reservation_criteria: None | RailReservationCriteria = field(
+    rail_reservation_criteria: RailReservationCriteria | None = field(
         default=None,
         metadata={
             "name": "RailReservationCriteria",
             "type": "Element",
         },
     )
-    search_account: None | SearchAccount = field(
+    search_account: SearchAccount | None = field(
         default=None,
         metadata={
             "name": "SearchAccount",
             "type": "Element",
         },
     )
-    action_date: None | XmlDate = field(
+    action_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ActionDate",
             "type": "Attribute",
         },
     )
-    record_status: None | TypeRecordStatus = field(
+    record_status: TypeRecordStatus | None = field(
         default=None,
         metadata={
             "name": "RecordStatus",
             "type": "Attribute",
         },
     )
-    client_id: None | str = field(
+    client_id: str | None = field(
         default=None,
         metadata={
             "name": "ClientId",
             "type": "Attribute",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
             "type": "Attribute",
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
             "type": "Attribute",
         },
     )
-    external_search_index: None | str = field(
+    external_search_index: str | None = field(
         default=None,
         metadata={
             "name": "ExternalSearchIndex",
             "type": "Attribute",
         },
     )
-    restrict_to_profile_id: None | object = field(
+    restrict_to_profile_id: object | None = field(
         default=None,
         metadata={
             "name": "RestrictToProfileId",
@@ -173,7 +173,7 @@ class UniversalRecordSearchReq(BaseReq1):
             "type": "Attribute",
         },
     )
-    ticket_status: None | UrticketStatus = field(
+    ticket_status: UrticketStatus | None = field(
         default=None,
         metadata={
             "name": "TicketStatus",

@@ -40,7 +40,7 @@ class OriginalItineraryDetails:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    itinerary_type: None | TypeItineraryCode = field(
+    itinerary_type: TypeItineraryCode | None = field(
         default=None,
         metadata={
             "name": "ItineraryType",
@@ -54,7 +54,7 @@ class OriginalItineraryDetails:
             "type": "Attribute",
         },
     )
-    ticketing_pcc: None | str = field(
+    ticketing_pcc: str | None = field(
         default=None,
         metadata={
             "name": "TicketingPCC",
@@ -63,7 +63,7 @@ class OriginalItineraryDetails:
             "max_length": 10,
         },
     )
-    ticketing_iata: None | str = field(
+    ticketing_iata: str | None = field(
         default=None,
         metadata={
             "name": "TicketingIATA",
@@ -71,7 +71,7 @@ class OriginalItineraryDetails:
             "max_length": 8,
         },
     )
-    ticketing_country: None | str = field(
+    ticketing_country: str | None = field(
         default=None,
         metadata={
             "name": "TicketingCountry",
@@ -79,7 +79,7 @@ class OriginalItineraryDetails:
             "length": 2,
         },
     )
-    tour_code: None | str = field(
+    tour_code: str | None = field(
         default=None,
         metadata={
             "name": "TourCode",
@@ -87,7 +87,7 @@ class OriginalItineraryDetails:
             "max_length": 15,
         },
     )
-    ticketing_date: None | XmlDate = field(
+    ticketing_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "TicketingDate",

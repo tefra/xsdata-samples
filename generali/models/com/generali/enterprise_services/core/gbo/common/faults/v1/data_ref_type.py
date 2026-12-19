@@ -27,7 +27,7 @@ class DataRefType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/faults/v1",
         }
     )
-    path_value_text: None | str = field(
+    path_value_text: str | None = field(
         default=None,
         metadata={
             "name": "PathValueText",

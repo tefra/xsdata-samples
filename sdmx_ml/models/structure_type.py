@@ -25,7 +25,7 @@ class StructureType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
         }
     )
-    structures: None | StructuresType = field(
+    structures: StructuresType | None = field(
         default=None,
         metadata={
             "name": "Structures",
@@ -33,7 +33,7 @@ class StructureType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/message",
         },
     )
-    footer: None | Footer = field(
+    footer: Footer | None = field(
         default=None,
         metadata={
             "name": "Footer",

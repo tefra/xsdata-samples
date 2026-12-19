@@ -21,7 +21,7 @@ class HigherOrderSignature:
     class Meta:
         name = "higherOrderSignature"
 
-    variable_type_info: None | HigherOrderSignatureVariableTypeInfo = field(
+    variable_type_info: HigherOrderSignatureVariableTypeInfo | None = field(
         default=None,
         metadata={
             "name": "variableTypeInfo",

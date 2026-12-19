@@ -20,7 +20,7 @@ class CategorisationType(CategorisationBaseType):
         referenced object is to be mapped to.
     """
 
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",
@@ -29,7 +29,7 @@ class CategorisationType(CategorisationBaseType):
             "pattern": r".+\)(\.[A-Za-z0-9_@$\-]+(\.[A-Za-z0-9_@$\-]+)*)?",
         },
     )
-    target: None | str = field(
+    target: str | None = field(
         default=None,
         metadata={
             "name": "Target",

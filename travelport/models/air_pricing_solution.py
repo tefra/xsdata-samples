@@ -215,21 +215,21 @@ class AirPricingSolution:
             "max_occurs": 999,
         },
     )
-    optional_services: None | OptionalServices = field(
+    optional_services: OptionalServices | None = field(
         default=None,
         metadata={
             "name": "OptionalServices",
             "type": "Element",
         },
     )
-    available_ssr: None | AvailableSsr = field(
+    available_ssr: AvailableSsr | None = field(
         default=None,
         metadata={
             "name": "AvailableSSR",
             "type": "Element",
         },
     )
-    pricing_details: None | PricingDetails = field(
+    pricing_details: PricingDetails | None = field(
         default=None,
         metadata={
             "name": "PricingDetails",
@@ -249,84 +249,84 @@ class AirPricingSolution:
             "type": "Attribute",
         },
     )
-    quote_date: None | XmlDate = field(
+    quote_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "QuoteDate",
             "type": "Attribute",
         },
     )
-    total_price: None | str = field(
+    total_price: str | None = field(
         default=None,
         metadata={
             "name": "TotalPrice",
             "type": "Attribute",
         },
     )
-    base_price: None | str = field(
+    base_price: str | None = field(
         default=None,
         metadata={
             "name": "BasePrice",
             "type": "Attribute",
         },
     )
-    approximate_total_price: None | str = field(
+    approximate_total_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTotalPrice",
             "type": "Attribute",
         },
     )
-    approximate_base_price: None | str = field(
+    approximate_base_price: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateBasePrice",
             "type": "Attribute",
         },
     )
-    equivalent_base_price: None | str = field(
+    equivalent_base_price: str | None = field(
         default=None,
         metadata={
             "name": "EquivalentBasePrice",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    fees: None | str = field(
+    fees: str | None = field(
         default=None,
         metadata={
             "name": "Fees",
             "type": "Attribute",
         },
     )
-    services: None | str = field(
+    services: str | None = field(
         default=None,
         metadata={
             "name": "Services",
             "type": "Attribute",
         },
     )
-    approximate_taxes: None | str = field(
+    approximate_taxes: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateTaxes",
             "type": "Attribute",
         },
     )
-    approximate_fees: None | str = field(
+    approximate_fees: str | None = field(
         default=None,
         metadata={
             "name": "ApproximateFees",
             "type": "Attribute",
         },
     )
-    itinerary: None | AirPricingSolutionItinerary = field(
+    itinerary: AirPricingSolutionItinerary | None = field(
         default=None,
         metadata={
             "name": "Itinerary",

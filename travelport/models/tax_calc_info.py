@@ -36,21 +36,21 @@ class TaxCalcInfo:
             "type": "Attribute",
         }
     )
-    qsurcharge: None | str = field(
+    qsurcharge: str | None = field(
         default=None,
         metadata={
             "name": "QSurcharge",
             "type": "Attribute",
         },
     )
-    stop_over_fee: None | str = field(
+    stop_over_fee: str | None = field(
         default=None,
         metadata={
             "name": "StopOverFee",
             "type": "Attribute",
         },
     )
-    tax: None | str = field(
+    tax: str | None = field(
         default=None,
         metadata={
             "name": "Tax",

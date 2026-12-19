@@ -64,28 +64,28 @@ class VehicleDetail:
             "type": "Attribute",
         }
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
             "type": "Attribute",
         },
     )
-    passenger_count: None | str = field(
+    passenger_count: str | None = field(
         default=None,
         metadata={
             "name": "PassengerCount",
             "type": "Attribute",
         },
     )
-    number_of_doors: None | str = field(
+    number_of_doors: str | None = field(
         default=None,
         metadata={
             "name": "NumberOfDoors",
             "type": "Attribute",
         },
     )
-    bag_count: None | str = field(
+    bag_count: str | None = field(
         default=None,
         metadata={
             "name": "BagCount",
@@ -122,14 +122,14 @@ class VehicleDetail:
             "type": "Attribute",
         }
     )
-    fuel_type: None | TypeFuel = field(
+    fuel_type: TypeFuel | None = field(
         default=None,
         metadata={
             "name": "FuelType",
             "type": "Attribute",
         },
     )
-    acriss_vehicle_code: None | str = field(
+    acriss_vehicle_code: str | None = field(
         default=None,
         metadata={
             "name": "AcrissVehicleCode",
@@ -137,7 +137,7 @@ class VehicleDetail:
             "max_length": 4,
         },
     )
-    preferred_option: None | bool = field(
+    preferred_option: bool | None = field(
         default=None,
         metadata={
             "name": "PreferredOption",

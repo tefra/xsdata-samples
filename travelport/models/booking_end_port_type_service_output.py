@@ -23,7 +23,7 @@ class BookingEndPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        booking_end_rsp: None | BookingEndRsp = field(
+        booking_end_rsp: BookingEndRsp | None = field(
             default=None,
             metadata={
                 "name": "BookingEndRsp",
@@ -31,7 +31,7 @@ class BookingEndPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/sharedBooking_v52_0",
             },
         )
-        fault: None | BookingEndPortTypeServiceOutput.Body.Fault = field(
+        fault: BookingEndPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class BookingEndPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class BookingEndPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | BookingEndPortTypeServiceOutput.Body.Fault.Detail
+                BookingEndPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class BookingEndPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

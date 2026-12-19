@@ -41,7 +41,7 @@ class OfferAvailabilityModifiers:
             "length": 2,
         },
     )
-    currency_type: None | str = field(
+    currency_type: str | None = field(
         default=None,
         metadata={
             "name": "CurrencyType",

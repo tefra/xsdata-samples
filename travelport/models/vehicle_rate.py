@@ -135,21 +135,21 @@ class VehicleRate:
     class Meta:
         namespace = "http://www.travelport.com/schema/vehicle_v52_0"
 
-    supplier_rate: None | SupplierRate = field(
+    supplier_rate: SupplierRate | None = field(
         default=None,
         metadata={
             "name": "SupplierRate",
             "type": "Element",
         },
     )
-    rate_variance: None | TypeRateVariance = field(
+    rate_variance: TypeRateVariance | None = field(
         default=None,
         metadata={
             "name": "RateVariance",
             "type": "Element",
         },
     )
-    approximate_rate: None | TypeVehicleRates = field(
+    approximate_rate: TypeVehicleRates | None = field(
         default=None,
         metadata={
             "name": "ApproximateRate",
@@ -172,21 +172,21 @@ class VehicleRate:
             "max_occurs": 99,
         },
     )
-    rate_host_indicator: None | TypeRateHostIndicator = field(
+    rate_host_indicator: TypeRateHostIndicator | None = field(
         default=None,
         metadata={
             "name": "RateHostIndicator",
             "type": "Element",
         },
     )
-    hourly_late_charge: None | TypeRateInfo = field(
+    hourly_late_charge: TypeRateInfo | None = field(
         default=None,
         metadata={
             "name": "HourlyLateCharge",
             "type": "Element",
         },
     )
-    daily_late_charge: None | TypeRateInfo = field(
+    daily_late_charge: TypeRateInfo | None = field(
         default=None,
         metadata={
             "name": "DailyLateCharge",
@@ -201,84 +201,84 @@ class VehicleRate:
             "max_occurs": 999,
         },
     )
-    rate_inclusions: None | RateInclusions = field(
+    rate_inclusions: RateInclusions | None = field(
         default=None,
         metadata={
             "name": "RateInclusions",
             "type": "Element",
         },
     )
-    weekly_late_charge: None | TypeRateInfo = field(
+    weekly_late_charge: TypeRateInfo | None = field(
         default=None,
         metadata={
             "name": "WeeklyLateCharge",
             "type": "Element",
         },
     )
-    print_text: None | str = field(
+    print_text: str | None = field(
         default=None,
         metadata={
             "name": "PrintText",
             "type": "Element",
         },
     )
-    rate_period: None | TypeRateTimePeriod = field(
+    rate_period: TypeRateTimePeriod | None = field(
         default=None,
         metadata={
             "name": "RatePeriod",
             "type": "Attribute",
         },
     )
-    number_of_periods: None | int = field(
+    number_of_periods: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfPeriods",
             "type": "Attribute",
         },
     )
-    unlimited_mileage: None | bool = field(
+    unlimited_mileage: bool | None = field(
         default=None,
         metadata={
             "name": "UnlimitedMileage",
             "type": "Attribute",
         },
     )
-    mileage_allowance: None | int = field(
+    mileage_allowance: int | None = field(
         default=None,
         metadata={
             "name": "MileageAllowance",
             "type": "Attribute",
         },
     )
-    units: None | TypeDistance = field(
+    units: TypeDistance | None = field(
         default=None,
         metadata={
             "name": "Units",
             "type": "Attribute",
         },
     )
-    rate_source: None | str = field(
+    rate_source: str | None = field(
         default=None,
         metadata={
             "name": "RateSource",
             "type": "Attribute",
         },
     )
-    rate_availability: None | TypeRateAvailability = field(
+    rate_availability: TypeRateAvailability | None = field(
         default=None,
         metadata={
             "name": "RateAvailability",
             "type": "Attribute",
         },
     )
-    required_charges: None | str = field(
+    required_charges: str | None = field(
         default=None,
         metadata={
             "name": "RequiredCharges",
             "type": "Attribute",
         },
     )
-    rate_code: None | str = field(
+    rate_code: str | None = field(
         default=None,
         metadata={
             "name": "RateCode",
@@ -286,21 +286,21 @@ class VehicleRate:
             "max_length": 10,
         },
     )
-    requested_rate_code_applied: None | TypeTrinary = field(
+    requested_rate_code_applied: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "RequestedRateCodeApplied",
             "type": "Attribute",
         },
     )
-    rate_category: None | TypeRateCategory = field(
+    rate_category: TypeRateCategory | None = field(
         default=None,
         metadata={
             "name": "RateCategory",
             "type": "Attribute",
         },
     )
-    discount_number: None | str = field(
+    discount_number: str | None = field(
         default=None,
         metadata={
             "name": "DiscountNumber",
@@ -308,14 +308,14 @@ class VehicleRate:
             "max_length": 25,
         },
     )
-    discount_number_applied: None | TypeTrinary = field(
+    discount_number_applied: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "DiscountNumberApplied",
             "type": "Attribute",
         },
     )
-    vendor_code: None | str = field(
+    vendor_code: str | None = field(
         default=None,
         metadata={
             "name": "VendorCode",
@@ -331,91 +331,91 @@ class VehicleRate:
             "type": "Attribute",
         },
     )
-    rate_code_period: None | str = field(
+    rate_code_period: str | None = field(
         default=None,
         metadata={
             "name": "RateCodePeriod",
             "type": "Attribute",
         },
     )
-    promotional_code: None | str = field(
+    promotional_code: str | None = field(
         default=None,
         metadata={
             "name": "PromotionalCode",
             "type": "Attribute",
         },
     )
-    promotional_code_applied: None | TypeTrinary = field(
+    promotional_code_applied: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "PromotionalCodeApplied",
             "type": "Attribute",
         },
     )
-    tour_code: None | str = field(
+    tour_code: str | None = field(
         default=None,
         metadata={
             "name": "TourCode",
             "type": "Attribute",
         },
     )
-    tour_code_applied: None | TypeTrinary = field(
+    tour_code_applied: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "TourCodeApplied",
             "type": "Attribute",
         },
     )
-    rate_guarantee_type: None | TypeRateGuarantee = field(
+    rate_guarantee_type: TypeRateGuarantee | None = field(
         default=None,
         metadata={
             "name": "RateGuaranteeType",
             "type": "Attribute",
         },
     )
-    required_payment: None | VehicleRateRequiredPayment = field(
+    required_payment: VehicleRateRequiredPayment | None = field(
         default=None,
         metadata={
             "name": "RequiredPayment",
             "type": "Attribute",
         },
     )
-    drop_off_charges_included: None | bool = field(
+    drop_off_charges_included: bool | None = field(
         default=None,
         metadata={
             "name": "DropOffChargesIncluded",
             "type": "Attribute",
         },
     )
-    corporate_rate: None | bool = field(
+    corporate_rate: bool | None = field(
         default=None,
         metadata={
             "name": "CorporateRate",
             "type": "Attribute",
         },
     )
-    advanced_booking: None | str = field(
+    advanced_booking: str | None = field(
         default=None,
         metadata={
             "name": "AdvancedBooking",
             "type": "Attribute",
         },
     )
-    rental_restriction: None | bool = field(
+    rental_restriction: bool | None = field(
         default=None,
         metadata={
             "name": "RentalRestriction",
             "type": "Attribute",
         },
     )
-    flight_restriction: None | bool = field(
+    flight_restriction: bool | None = field(
         default=None,
         metadata={
             "name": "FlightRestriction",
             "type": "Attribute",
         },
     )
-    card_number: None | str = field(
+    card_number: str | None = field(
         default=None,
         metadata={
             "name": "CardNumber",
@@ -424,14 +424,14 @@ class VehicleRate:
             "max_length": 36,
         },
     )
-    card_number_applied: None | TypeTrinary = field(
+    card_number_applied: TypeTrinary | None = field(
         default=None,
         metadata={
             "name": "CardNumberApplied",
             "type": "Attribute",
         },
     )
-    rate_qualifier_ind: None | int = field(
+    rate_qualifier_ind: int | None = field(
         default=None,
         metadata={
             "name": "RateQualifierInd",

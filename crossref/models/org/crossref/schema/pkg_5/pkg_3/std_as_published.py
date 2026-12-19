@@ -20,19 +20,19 @@ class StdAsPublished(StdDesignatorT):
         name = "std_as_published"
         namespace = "http://www.crossref.org/schema/5.3.1"
 
-    family: None | str = field(
+    family: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    set: None | str = field(
+    set: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    undated: None | str = field(
+    undated: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

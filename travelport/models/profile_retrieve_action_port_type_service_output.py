@@ -25,7 +25,7 @@ class ProfileRetrieveActionPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        profile_retrieve_action_rsp: None | ProfileRetrieveActionRsp = field(
+        profile_retrieve_action_rsp: ProfileRetrieveActionRsp | None = field(
             default=None,
             metadata={
                 "name": "ProfileRetrieveActionRsp",
@@ -33,7 +33,7 @@ class ProfileRetrieveActionPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
             },
         )
-        fault: None | ProfileRetrieveActionPortTypeServiceOutput.Body.Fault = (
+        fault: ProfileRetrieveActionPortTypeServiceOutput.Body.Fault | None = (
             field(
                 default=None,
                 metadata={
@@ -57,7 +57,7 @@ class ProfileRetrieveActionPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class ProfileRetrieveActionPortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | ProfileRetrieveActionPortTypeServiceOutput.Body.Fault.Detail
+                ProfileRetrieveActionPortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class ProfileRetrieveActionPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

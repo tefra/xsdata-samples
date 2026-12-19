@@ -48,7 +48,7 @@ class CoctMt050002Uv04NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -78,7 +78,7 @@ class CoctMt050002Uv04NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    administrative_gender_code: None | Ce = field(
+    administrative_gender_code: Ce | None = field(
         default=None,
         metadata={
             "name": "administrativeGenderCode",
@@ -86,7 +86,7 @@ class CoctMt050002Uv04NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birth_time: None | TsExplicit = field(
+    birth_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "birthTime",
@@ -94,7 +94,7 @@ class CoctMt050002Uv04NonPersonLivingSubject:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -131,7 +131,7 @@ class CoctMt050002Uv04Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -161,7 +161,7 @@ class CoctMt050002Uv04Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    administrative_gender_code: None | Ce = field(
+    administrative_gender_code: Ce | None = field(
         default=None,
         metadata={
             "name": "administrativeGenderCode",
@@ -169,7 +169,7 @@ class CoctMt050002Uv04Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    birth_time: None | TsExplicit = field(
+    birth_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "birthTime",
@@ -177,7 +177,7 @@ class CoctMt050002Uv04Person:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -217,7 +217,7 @@ class CoctMt050002Uv04Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -248,7 +248,7 @@ class CoctMt050002Uv04Patient:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    patient_person: None | CoctMt050002Uv04Person = field(
+    patient_person: CoctMt050002Uv04Person | None = field(
         default=None,
         metadata={
             "name": "patientPerson",
@@ -258,7 +258,7 @@ class CoctMt050002Uv04Patient:
         },
     )
     patient_non_person_living_subject: (
-        None | CoctMt050002Uv04NonPersonLivingSubject
+        CoctMt050002Uv04NonPersonLivingSubject | None
     ) = field(
         default=None,
         metadata={
@@ -268,7 +268,7 @@ class CoctMt050002Uv04Patient:
             "nillable": True,
         },
     )
-    provider_organization: None | CoctMt150003Uv03Organization = field(
+    provider_organization: CoctMt150003Uv03Organization | None = field(
         default=None,
         metadata={
             "name": "providerOrganization",
@@ -277,7 +277,7 @@ class CoctMt050002Uv04Patient:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

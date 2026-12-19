@@ -111,7 +111,7 @@ class DiagnosticReadDataByPeriodicIdClass:
         }
     )
     short_name_fragments: (
-        None | DiagnosticReadDataByPeriodicIdClass.ShortNameFragments
+        DiagnosticReadDataByPeriodicIdClass.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -120,7 +120,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -128,7 +128,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -136,7 +136,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -144,7 +144,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -152,7 +152,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -160,7 +160,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticReadDataByPeriodicIdClass.Annotations = (
+    annotations: DiagnosticReadDataByPeriodicIdClass.Annotations | None = (
         field(
             default=None,
             metadata={
@@ -170,7 +170,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -179,7 +179,7 @@ class DiagnosticReadDataByPeriodicIdClass:
         },
     )
     access_permission_ref: (
-        None | DiagnosticReadDataByPeriodicIdClass.AccessPermissionRef
+        DiagnosticReadDataByPeriodicIdClass.AccessPermissionRef | None
     ) = field(
         default=None,
         metadata={
@@ -189,7 +189,7 @@ class DiagnosticReadDataByPeriodicIdClass:
         },
     )
     access_permission_validity: (
-        None | DiagnosticAccessPermissionValidityEnum
+        DiagnosticAccessPermissionValidityEnum | None
     ) = field(
         default=None,
         metadata={
@@ -198,7 +198,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_periodic_did_to_read: None | PositiveInteger = field(
+    max_periodic_did_to_read: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-PERIODIC-DID-TO-READ",
@@ -207,7 +207,7 @@ class DiagnosticReadDataByPeriodicIdClass:
         },
     )
     periodic_rates: (
-        None | DiagnosticReadDataByPeriodicIdClass.PeriodicRates
+        DiagnosticReadDataByPeriodicIdClass.PeriodicRates | None
     ) = field(
         default=None,
         metadata={
@@ -216,7 +216,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    scheduler_max_number: None | PositiveInteger = field(
+    scheduler_max_number: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SCHEDULER-MAX-NUMBER",
@@ -224,14 +224,14 @@ class DiagnosticReadDataByPeriodicIdClass:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -239,7 +239,7 @@ class DiagnosticReadDataByPeriodicIdClass:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

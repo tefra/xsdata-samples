@@ -57,7 +57,7 @@ class BaseTypeDirectDefinition:
     class Meta:
         name = "BASE-TYPE-DIRECT-DEFINITION"
 
-    base_type_size: None | PositiveInteger = field(
+    base_type_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "BASE-TYPE-SIZE",
@@ -65,7 +65,7 @@ class BaseTypeDirectDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_base_type_size: None | PositiveInteger = field(
+    max_base_type_size: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-BASE-TYPE-SIZE",
@@ -73,7 +73,7 @@ class BaseTypeDirectDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    base_type_encoding: None | BaseTypeEncodingString = field(
+    base_type_encoding: BaseTypeEncodingString | None = field(
         default=None,
         metadata={
             "name": "BASE-TYPE-ENCODING",
@@ -81,7 +81,7 @@ class BaseTypeDirectDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mem_alignment: None | PositiveInteger = field(
+    mem_alignment: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MEM-ALIGNMENT",
@@ -89,7 +89,7 @@ class BaseTypeDirectDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    byte_order: None | ByteOrderEnum = field(
+    byte_order: ByteOrderEnum | None = field(
         default=None,
         metadata={
             "name": "BYTE-ORDER",
@@ -97,7 +97,7 @@ class BaseTypeDirectDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    native_declaration: None | NativeDeclarationString = field(
+    native_declaration: NativeDeclarationString | None = field(
         default=None,
         metadata={
             "name": "NATIVE-DECLARATION",
@@ -105,14 +105,14 @@ class BaseTypeDirectDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

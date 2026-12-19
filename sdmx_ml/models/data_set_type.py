@@ -91,7 +91,7 @@ class DataSetType(AnnotableType):
     :ivar local_attributes:
     """
 
-    data_provider: None | str = field(
+    data_provider: str | None = field(
         default=None,
         metadata={
             "name": "DataProvider",
@@ -130,7 +130,7 @@ class DataSetType(AnnotableType):
             },
         )
     )
-    metadata: None | MetadataType = field(
+    metadata: MetadataType | None = field(
         default=None,
         metadata={
             "name": "Metadata",
@@ -145,7 +145,7 @@ class DataSetType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
         }
     )
-    set_id: None | str = field(
+    set_id: str | None = field(
         default=None,
         metadata={
             "name": "setID",
@@ -154,14 +154,14 @@ class DataSetType(AnnotableType):
             "pattern": r"[A-Za-z0-9_@$\-]+",
         },
     )
-    action: None | ActionType = field(
+    action: ActionType | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
         },
     )
-    reporting_begin_date: None | XmlPeriod | XmlDate | XmlDateTime = field(
+    reporting_begin_date: XmlPeriod | XmlDate | XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "reportingBeginDate",
@@ -169,7 +169,7 @@ class DataSetType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
         },
     )
-    reporting_end_date: None | XmlPeriod | XmlDate | XmlDateTime = field(
+    reporting_end_date: XmlPeriod | XmlDate | XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "reportingEndDate",
@@ -177,7 +177,7 @@ class DataSetType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
         },
     )
-    valid_from_date: None | XmlDateTime = field(
+    valid_from_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "validFromDate",
@@ -185,7 +185,7 @@ class DataSetType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
         },
     )
-    valid_to_date: None | XmlDateTime = field(
+    valid_to_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "validToDate",
@@ -193,7 +193,7 @@ class DataSetType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
         },
     )
-    publication_year: None | XmlPeriod = field(
+    publication_year: XmlPeriod | None = field(
         default=None,
         metadata={
             "name": "publicationYear",
@@ -201,7 +201,7 @@ class DataSetType(AnnotableType):
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/data/structurespecific",
         },
     )
-    publication_period: None | XmlPeriod | XmlDate | XmlDateTime | str = field(
+    publication_period: XmlPeriod | XmlDate | XmlDateTime | str | None = field(
         default=None,
         metadata={
             "name": "publicationPeriod",

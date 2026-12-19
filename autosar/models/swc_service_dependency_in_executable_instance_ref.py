@@ -38,8 +38,8 @@ class SwcServiceDependencyInExecutableInstanceRef:
         name = "SWC-SERVICE-DEPENDENCY-IN-EXECUTABLE-INSTANCE-REF"
 
     context_root_component_ref: (
-        None
-        | SwcServiceDependencyInExecutableInstanceRef.ContextRootComponentRef
+        SwcServiceDependencyInExecutableInstanceRef.ContextRootComponentRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -59,8 +59,8 @@ class SwcServiceDependencyInExecutableInstanceRef:
         },
     )
     target_swc_service_dependency_ref: (
-        None
-        | SwcServiceDependencyInExecutableInstanceRef.TargetSwcServiceDependencyRef
+        SwcServiceDependencyInExecutableInstanceRef.TargetSwcServiceDependencyRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -69,14 +69,14 @@ class SwcServiceDependencyInExecutableInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

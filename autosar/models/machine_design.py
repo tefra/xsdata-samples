@@ -119,7 +119,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | MachineDesign.ShortNameFragments = field(
+    short_name_fragments: MachineDesign.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -127,7 +127,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -135,7 +135,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -143,7 +143,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -151,7 +151,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -159,7 +159,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -167,7 +167,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | MachineDesign.Annotations = field(
+    annotations: MachineDesign.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -175,7 +175,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -183,7 +183,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    access_control: None | AccessControlEnum = field(
+    access_control: AccessControlEnum | None = field(
         default=None,
         metadata={
             "name": "ACCESS-CONTROL",
@@ -191,7 +191,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    communication_connectors: None | MachineDesign.CommunicationConnectors = (
+    communication_connectors: MachineDesign.CommunicationConnectors | None = (
         field(
             default=None,
             metadata={
@@ -201,7 +201,7 @@ class MachineDesign:
             },
         )
     )
-    eth_ip_props_ref: None | MachineDesign.EthIpPropsRef = field(
+    eth_ip_props_ref: MachineDesign.EthIpPropsRef | None = field(
         default=None,
         metadata={
             "name": "ETH-IP-PROPS-REF",
@@ -209,7 +209,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pn_reset_timer: None | TimeValue = field(
+    pn_reset_timer: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PN-RESET-TIMER",
@@ -217,7 +217,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pnc_prepare_sleep_timer: None | TimeValue = field(
+    pnc_prepare_sleep_timer: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PNC-PREPARE-SLEEP-TIMER",
@@ -225,7 +225,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_discover_configs: None | MachineDesign.ServiceDiscoverConfigs = (
+    service_discover_configs: MachineDesign.ServiceDiscoverConfigs | None = (
         field(
             default=None,
             metadata={
@@ -235,7 +235,7 @@ class MachineDesign:
             },
         )
     )
-    tcp_ip_icmp_props_ref: None | MachineDesign.TcpIpIcmpPropsRef = field(
+    tcp_ip_icmp_props_ref: MachineDesign.TcpIpIcmpPropsRef | None = field(
         default=None,
         metadata={
             "name": "TCP-IP-ICMP-PROPS-REF",
@@ -243,7 +243,7 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_ip_props_ref: None | MachineDesign.TcpIpPropsRef = field(
+    tcp_ip_props_ref: MachineDesign.TcpIpPropsRef | None = field(
         default=None,
         metadata={
             "name": "TCP-IP-PROPS-REF",
@@ -251,14 +251,14 @@ class MachineDesign:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -266,7 +266,7 @@ class MachineDesign:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

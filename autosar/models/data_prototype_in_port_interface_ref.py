@@ -44,7 +44,7 @@ class DataPrototypeInPortInterfaceRef:
     class Meta:
         name = "DATA-PROTOTYPE-IN-PORT-INTERFACE-REF"
 
-    tag_id: None | PositiveInteger = field(
+    tag_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TAG-ID",
@@ -53,7 +53,7 @@ class DataPrototypeInPortInterfaceRef:
         },
     )
     data_prototype_iref: (
-        None | DataPrototypeInPortInterfaceRef.DataPrototypeIref
+        DataPrototypeInPortInterfaceRef.DataPrototypeIref | None
     ) = field(
         default=None,
         metadata={
@@ -62,14 +62,14 @@ class DataPrototypeInPortInterfaceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -81,8 +81,8 @@ class DataPrototypeInPortInterfaceRef:
     @dataclass(kw_only=True)
     class DataPrototypeIref:
         root_data_prototype_in_cs_ref: (
-            None
-            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInCsRef
+            DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInCsRef
+            | None
         ) = field(
             default=None,
             metadata={
@@ -102,8 +102,8 @@ class DataPrototypeInPortInterfaceRef:
             },
         )
         target_data_prototype_in_cs_ref: (
-            None
-            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInCsRef
+            DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInCsRef
+            | None
         ) = field(
             default=None,
             metadata={
@@ -113,8 +113,8 @@ class DataPrototypeInPortInterfaceRef:
             },
         )
         root_data_prototype_in_sr_ref: (
-            None
-            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInSrRef
+            DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeInSrRef
+            | None
         ) = field(
             default=None,
             metadata={
@@ -134,8 +134,8 @@ class DataPrototypeInPortInterfaceRef:
             },
         )
         target_data_prototype_in_sr_ref: (
-            None
-            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInSrRef
+            DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeInSrRef
+            | None
         ) = field(
             default=None,
             metadata={
@@ -145,8 +145,8 @@ class DataPrototypeInPortInterfaceRef:
             },
         )
         root_data_prototype_ref: (
-            None
-            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeRef
+            DataPrototypeInPortInterfaceRef.DataPrototypeIref.RootDataPrototypeRef
+            | None
         ) = field(
             default=None,
             metadata={
@@ -166,8 +166,8 @@ class DataPrototypeInPortInterfaceRef:
             },
         )
         target_data_prototype_ref: (
-            None
-            | DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeRef
+            DataPrototypeInPortInterfaceRef.DataPrototypeIref.TargetDataPrototypeRef
+            | None
         ) = field(
             default=None,
             metadata={

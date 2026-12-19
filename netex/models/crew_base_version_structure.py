@@ -19,7 +19,7 @@ class CrewBaseVersionStructure(GroupOfEntitiesVersionStructure):
         name = "CrewBase_VersionStructure"
 
     parking_point_ref_or_relief_point_ref: (
-        None | GaragePointRef | ParkingPointRef | ReliefPointRef
+        GaragePointRef | ParkingPointRef | ReliefPointRef | None
     ) = field(
         default=None,
         metadata={
@@ -43,7 +43,7 @@ class CrewBaseVersionStructure(GroupOfEntitiesVersionStructure):
             ),
         },
     )
-    garages: None | GarageRefsRelStructure = field(
+    garages: GarageRefsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

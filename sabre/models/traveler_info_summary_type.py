@@ -51,7 +51,7 @@ class TravelerInfoSummaryType:
             "max_occurs": 4,
         },
     )
-    price_request_information: None | PriceRequestInformationType = field(
+    price_request_information: PriceRequestInformationType | None = field(
         default=None,
         metadata={
             "name": "PriceRequestInformation",
@@ -59,7 +59,7 @@ class TravelerInfoSummaryType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    tpa_extensions: None | TravelerInfoSummaryTpaExtensionsType = field(
+    tpa_extensions: TravelerInfoSummaryTpaExtensionsType | None = field(
         default=None,
         metadata={
             "name": "TPA_Extensions",
@@ -67,7 +67,7 @@ class TravelerInfoSummaryType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    specific_ptc_indicator: None | bool = field(
+    specific_ptc_indicator: bool | None = field(
         default=None,
         metadata={
             "name": "SpecificPTC_Indicator",

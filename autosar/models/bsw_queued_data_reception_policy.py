@@ -40,7 +40,7 @@ class BswQueuedDataReceptionPolicy:
     class Meta:
         name = "BSW-QUEUED-DATA-RECEPTION-POLICY"
 
-    enable_take_address: None | Boolean = field(
+    enable_take_address: Boolean | None = field(
         default=None,
         metadata={
             "name": "ENABLE-TAKE-ADDRESS",
@@ -48,7 +48,7 @@ class BswQueuedDataReceptionPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    received_data_ref: None | BswQueuedDataReceptionPolicy.ReceivedDataRef = (
+    received_data_ref: BswQueuedDataReceptionPolicy.ReceivedDataRef | None = (
         field(
             default=None,
             metadata={
@@ -58,7 +58,7 @@ class BswQueuedDataReceptionPolicy:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -66,7 +66,7 @@ class BswQueuedDataReceptionPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    queue_length: None | PositiveInteger = field(
+    queue_length: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "QUEUE-LENGTH",
@@ -74,14 +74,14 @@ class BswQueuedDataReceptionPolicy:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -32,7 +32,7 @@ class TravelerInformationType:
             "max_occurs": 9,
         },
     )
-    air_traveler: None | AirTravelerType = field(
+    air_traveler: AirTravelerType | None = field(
         default=None,
         metadata={
             "name": "AirTraveler",

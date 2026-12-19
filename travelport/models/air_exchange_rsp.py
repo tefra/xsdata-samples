@@ -48,7 +48,7 @@ class AirExchangeRsp(BaseRsp1):
             "max_occurs": 999,
         },
     )
-    air_reservation: None | TypeAirReservationWithFop = field(
+    air_reservation: TypeAirReservationWithFop | None = field(
         default=None,
         metadata={
             "name": "AirReservation",

@@ -76,42 +76,42 @@ class CreateField2:
         name = "CreateField"
         namespace = "http://www.travelport.com/schema/uprofile_v37_0"
 
-    freeform_text_restriction: None | TypeStringRestriction2 = field(
+    freeform_text_restriction: TypeStringRestriction2 | None = field(
         default=None,
         metadata={
             "name": "FreeformTextRestriction",
             "type": "Element",
         },
     )
-    whole_number_restriction: None | TypeIntegerRestriction2 = field(
+    whole_number_restriction: TypeIntegerRestriction2 | None = field(
         default=None,
         metadata={
             "name": "WholeNumberRestriction",
             "type": "Element",
         },
     )
-    decimal_restriction: None | TypeFloatRestriction2 = field(
+    decimal_restriction: TypeFloatRestriction2 | None = field(
         default=None,
         metadata={
             "name": "DecimalRestriction",
             "type": "Element",
         },
     )
-    text_restriction: None | TypeStringRestriction2 = field(
+    text_restriction: TypeStringRestriction2 | None = field(
         default=None,
         metadata={
             "name": "TextRestriction",
             "type": "Element",
         },
     )
-    alpha_numeric_restriction: None | TypeStringRestriction2 = field(
+    alpha_numeric_restriction: TypeStringRestriction2 | None = field(
         default=None,
         metadata={
             "name": "AlphaNumericRestriction",
             "type": "Element",
         },
     )
-    percentage_restriction: None | TypeFloatRestriction2 = field(
+    percentage_restriction: TypeFloatRestriction2 | None = field(
         default=None,
         metadata={
             "name": "PercentageRestriction",
@@ -126,7 +126,7 @@ class CreateField2:
             "max_length": 128,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -155,7 +155,7 @@ class CreateField2:
             "type": "Attribute",
         },
     )
-    default_value: None | str = field(
+    default_value: str | None = field(
         default=None,
         metadata={
             "name": "DefaultValue",
@@ -171,7 +171,7 @@ class CreateField2:
             "type": "Attribute",
         },
     )
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",
@@ -185,14 +185,14 @@ class CreateField2:
             "type": "Attribute",
         },
     )
-    min_occurs: None | int = field(
+    min_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MinOccurs",
             "type": "Attribute",
         },
     )
-    max_occurs: None | int = field(
+    max_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccurs",

@@ -25,21 +25,21 @@ class Deposit:
     class Meta:
         namespace = "http://www.travelport.com/schema/cruise_v52_0"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    due_date: None | XmlDate = field(
+    due_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DueDate",
             "type": "Attribute",
         },
     )
-    received_date: None | XmlDate = field(
+    received_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "ReceivedDate",

@@ -10,40 +10,40 @@ class Font:
     class Meta:
         namespace = "http://www.omg.org/spec/DD/20100524/DC"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    size: None | float = field(
+    size: float | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    is_bold: None | bool = field(
+    is_bold: bool | None = field(
         default=None,
         metadata={
             "name": "isBold",
             "type": "Attribute",
         },
     )
-    is_italic: None | bool = field(
+    is_italic: bool | None = field(
         default=None,
         metadata={
             "name": "isItalic",
             "type": "Attribute",
         },
     )
-    is_underline: None | bool = field(
+    is_underline: bool | None = field(
         default=None,
         metadata={
             "name": "isUnderline",
             "type": "Attribute",
         },
     )
-    is_strike_through: None | bool = field(
+    is_strike_through: bool | None = field(
         default=None,
         metadata={
             "name": "isStrikeThrough",

@@ -11,7 +11,7 @@ class FareGroupType:
     IntelliSell Type.
     """
 
-    fare_type_name: None | str = field(
+    fare_type_name: str | None = field(
         default=None,
         metadata={
             "name": "FareTypeName",

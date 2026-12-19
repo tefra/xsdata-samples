@@ -40,7 +40,7 @@ class OriginDestinationInformationType(TravelDateTimeType):
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         }
     )
-    connection_locations: None | ConnectionType = field(
+    connection_locations: ConnectionType | None = field(
         default=None,
         metadata={
             "name": "ConnectionLocations",
@@ -57,7 +57,7 @@ class OriginDestinationInformationType(TravelDateTimeType):
                 are to be processed as origin airports.
         """
 
-        all_airports: None | bool = field(
+        all_airports: bool | None = field(
             default=None,
             metadata={
                 "name": "AllAirports",
@@ -73,7 +73,7 @@ class OriginDestinationInformationType(TravelDateTimeType):
                 cities are to be processed as destination airports.
         """
 
-        all_airports: None | bool = field(
+        all_airports: bool | None = field(
             default=None,
             metadata={
                 "name": "AllAirports",

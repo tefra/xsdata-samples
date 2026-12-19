@@ -20,7 +20,7 @@ class TServiceTask(TTask):
             "type": "Attribute",
         },
     )
-    operation_ref: None | QName = field(
+    operation_ref: QName | None = field(
         default=None,
         metadata={
             "name": "operationRef",

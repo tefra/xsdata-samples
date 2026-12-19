@@ -42,7 +42,7 @@ class TransitInformation(NonRoadEventInformation):
     :ivar transit_information_extension:
     """
 
-    journey_destination: None | MultilingualString = field(
+    journey_destination: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "journeyDestination",
@@ -50,7 +50,7 @@ class TransitInformation(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    journey_origin: None | MultilingualString = field(
+    journey_origin: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "journeyOrigin",
@@ -58,7 +58,7 @@ class TransitInformation(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    journey_reference: None | str = field(
+    journey_reference: str | None = field(
         default=None,
         metadata={
             "name": "journeyReference",
@@ -81,7 +81,7 @@ class TransitInformation(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    scheduled_departure_time: None | XmlDateTime = field(
+    scheduled_departure_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "scheduledDepartureTime",
@@ -89,7 +89,7 @@ class TransitInformation(NonRoadEventInformation):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    transit_information_extension: None | ExtensionType = field(
+    transit_information_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "transitInformationExtension",

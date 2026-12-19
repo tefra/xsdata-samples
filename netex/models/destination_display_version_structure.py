@@ -19,7 +19,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "DestinationDisplay_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -27,7 +27,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_name: None | MultilingualString = field(
+    short_name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "ShortName",
@@ -35,7 +35,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    side_text: None | MultilingualString = field(
+    side_text: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "SideText",
@@ -43,7 +43,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    front_text: None | MultilingualString = field(
+    front_text: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "FrontText",
@@ -51,7 +51,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    driver_display_text: None | MultilingualString = field(
+    driver_display_text: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "DriverDisplayText",
@@ -59,7 +59,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    short_code: None | str = field(
+    short_code: str | None = field(
         default=None,
         metadata={
             "name": "ShortCode",
@@ -67,7 +67,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    public_code: None | str = field(
+    public_code: str | None = field(
         default=None,
         metadata={
             "name": "PublicCode",
@@ -75,7 +75,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    private_code: None | PrivateCode = field(
+    private_code: PrivateCode | None = field(
         default=None,
         metadata={
             "name": "PrivateCode",
@@ -83,7 +83,7 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    presentation: None | PresentationStructure = field(
+    presentation: PresentationStructure | None = field(
         default=None,
         metadata={
             "name": "Presentation",
@@ -91,14 +91,14 @@ class DestinationDisplayVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    vias: None | ViasRelStructure = field(
+    vias: ViasRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    variants: None | DestinationDisplayVariantsRelStructure = field(
+    variants: DestinationDisplayVariantsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

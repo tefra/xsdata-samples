@@ -220,7 +220,7 @@ obj = StockAvailabilityReport(
                 value='1'
             ),
             quantity=Quantity(
-                value=Decimal('50'),
+                value=Decimal(50),
                 unit_code='NAR'
             ),
             availability_date=AvailabilityDate(
@@ -255,7 +255,7 @@ obj = StockAvailabilityReport(
                 value='2'
             ),
             quantity=Quantity(
-                value=Decimal('80'),
+                value=Decimal(80),
                 unit_code='NAR'
             ),
             availability_date=AvailabilityDate(
@@ -290,7 +290,7 @@ obj = StockAvailabilityReport(
                 value='3'
             ),
             quantity=Quantity(
-                value=Decimal('0'),
+                value=Decimal(0),
                 unit_code='NAR'
             ),
             availability_status_code=AvailabilityStatusCode(

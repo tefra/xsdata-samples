@@ -29,14 +29,14 @@ class Ipv4AddressSourceEnum:
         name = "IPV-4-ADDRESS-SOURCE-ENUM"
 
     value: Ipv4AddressSourceEnumSimple = field()
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

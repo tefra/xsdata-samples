@@ -40,7 +40,7 @@ class NameOverride1:
             "max_length": 256,
         }
     )
-    age: None | int = field(
+    age: int | None = field(
         default=None,
         metadata={
             "name": "Age",

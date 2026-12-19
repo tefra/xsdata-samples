@@ -99,7 +99,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ModeSwitchPoint.ShortNameFragments = field(
+    short_name_fragments: ModeSwitchPoint.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -107,7 +107,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -115,7 +115,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -123,7 +123,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -131,7 +131,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -139,7 +139,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -147,7 +147,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ModeSwitchPoint.Annotations = field(
+    annotations: ModeSwitchPoint.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -155,7 +155,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    return_value_provision: None | RteApiReturnValueProvisionEnum = field(
+    return_value_provision: RteApiReturnValueProvisionEnum | None = field(
         default=None,
         metadata={
             "name": "RETURN-VALUE-PROVISION",
@@ -163,7 +163,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    mode_group_iref: None | PModeGroupInAtomicSwcInstanceRef = field(
+    mode_group_iref: PModeGroupInAtomicSwcInstanceRef | None = field(
         default=None,
         metadata={
             "name": "MODE-GROUP-IREF",
@@ -171,7 +171,7 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -179,14 +179,14 @@ class ModeSwitchPoint:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -194,7 +194,7 @@ class ModeSwitchPoint:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

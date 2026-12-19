@@ -18,42 +18,42 @@ class FareDisplayRule:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    rule_advanced_purchase: None | RuleAdvancedPurchase = field(
+    rule_advanced_purchase: RuleAdvancedPurchase | None = field(
         default=None,
         metadata={
             "name": "RuleAdvancedPurchase",
             "type": "Element",
         },
     )
-    rule_length_of_stay: None | RuleLengthOfStay = field(
+    rule_length_of_stay: RuleLengthOfStay | None = field(
         default=None,
         metadata={
             "name": "RuleLengthOfStay",
             "type": "Element",
         },
     )
-    rule_charges: None | RuleCharges = field(
+    rule_charges: RuleCharges | None = field(
         default=None,
         metadata={
             "name": "RuleCharges",
             "type": "Element",
         },
     )
-    rule_number: None | str = field(
+    rule_number: str | None = field(
         default=None,
         metadata={
             "name": "RuleNumber",
             "type": "Attribute",
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",
             "type": "Attribute",
         },
     )
-    tariff_number: None | str = field(
+    tariff_number: str | None = field(
         default=None,
         metadata={
             "name": "TariffNumber",

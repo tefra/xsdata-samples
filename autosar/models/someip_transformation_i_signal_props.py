@@ -52,7 +52,7 @@ class SomeipTransformationISignalProps:
     class Meta:
         name = "SOMEIP-TRANSFORMATION-I-SIGNAL-PROPS"
 
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -60,7 +60,7 @@ class SomeipTransformationISignalProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -68,7 +68,7 @@ class SomeipTransformationISignalProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -76,7 +76,7 @@ class SomeipTransformationISignalProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -85,8 +85,8 @@ class SomeipTransformationISignalProps:
         },
     )
     someip_transformation_i_signal_props_variants: (
-        None
-        | SomeipTransformationISignalProps.SomeipTransformationISignalPropsVariants
+        SomeipTransformationISignalProps.SomeipTransformationISignalPropsVariants
+        | None
     ) = field(
         default=None,
         metadata={
@@ -95,14 +95,14 @@ class SomeipTransformationISignalProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

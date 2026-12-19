@@ -19,7 +19,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class TerminationResponseStatusStructure:
-    response_timestamp: None | ResponseTimestamp = field(
+    response_timestamp: ResponseTimestamp | None = field(
         default=None,
         metadata={
             "name": "ResponseTimestamp",
@@ -27,7 +27,7 @@ class TerminationResponseStatusStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    request_message_ref: None | MessageQualifierStructure = field(
+    request_message_ref: MessageQualifierStructure | None = field(
         default=None,
         metadata={
             "name": "RequestMessageRef",
@@ -35,7 +35,7 @@ class TerminationResponseStatusStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    subscriber_ref: None | ParticipantRefStructure = field(
+    subscriber_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={
             "name": "SubscriberRef",
@@ -43,7 +43,7 @@ class TerminationResponseStatusStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    subscription_filter_ref: None | SubscriptionFilterRefStructure = field(
+    subscription_filter_ref: SubscriptionFilterRefStructure | None = field(
         default=None,
         metadata={
             "name": "SubscriptionFilterRef",
@@ -51,7 +51,7 @@ class TerminationResponseStatusStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    subscription_ref: None | SubscriptionQualifierStructure = field(
+    subscription_ref: SubscriptionQualifierStructure | None = field(
         default=None,
         metadata={
             "name": "SubscriptionRef",
@@ -67,7 +67,7 @@ class TerminationResponseStatusStructure:
         }
     )
     error_condition: (
-        None | TerminationResponseStatusStructure.ErrorCondition
+        TerminationResponseStatusStructure.ErrorCondition | None
     ) = field(
         default=None,
         metadata={
@@ -80,11 +80,11 @@ class TerminationResponseStatusStructure:
     @dataclass(kw_only=True)
     class ErrorCondition:
         choice: (
-            None
-            | CapabilityNotSupportedError
+            CapabilityNotSupportedError
             | UnknownSubscriberError
             | UnknownSubscriptionError
             | OtherError
+            | None
         ) = field(
             default=None,
             metadata={
@@ -113,7 +113,7 @@ class TerminationResponseStatusStructure:
                 ),
             },
         )
-        description: None | ErrorDescriptionStructure = field(
+        description: ErrorDescriptionStructure | None = field(
             default=None,
             metadata={
                 "name": "Description",

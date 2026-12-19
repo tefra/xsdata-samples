@@ -93,7 +93,7 @@ class PostBuildVariantCriterion:
         }
     )
     short_name_fragments: (
-        None | PostBuildVariantCriterion.ShortNameFragments
+        PostBuildVariantCriterion.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -102,7 +102,7 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -110,7 +110,7 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -118,7 +118,7 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -126,7 +126,7 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -134,7 +134,7 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -142,7 +142,7 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | PostBuildVariantCriterion.Annotations = field(
+    annotations: PostBuildVariantCriterion.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -150,7 +150,7 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -158,7 +158,7 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    compu_method_ref: None | PostBuildVariantCriterion.CompuMethodRef = field(
+    compu_method_ref: PostBuildVariantCriterion.CompuMethodRef | None = field(
         default=None,
         metadata={
             "name": "COMPU-METHOD-REF",
@@ -166,14 +166,14 @@ class PostBuildVariantCriterion:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -181,7 +181,7 @@ class PostBuildVariantCriterion:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

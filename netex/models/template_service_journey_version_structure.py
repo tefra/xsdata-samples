@@ -17,7 +17,7 @@ class TemplateServiceJourneyVersionStructure(ServiceJourneyVersionStructure):
         name = "TemplateServiceJourney_VersionStructure"
 
     template_vehicle_journey_type: (
-        None | TemplateVehicleJourneyTypeEnumeration
+        TemplateVehicleJourneyTypeEnumeration | None
     ) = field(
         default=None,
         metadata={
@@ -26,7 +26,7 @@ class TemplateServiceJourneyVersionStructure(ServiceJourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    frequency_groups: None | FrequencyGroupsRelStructure = field(
+    frequency_groups: FrequencyGroupsRelStructure | None = field(
         default=None,
         metadata={
             "name": "frequencyGroups",

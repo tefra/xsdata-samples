@@ -574,7 +574,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralFrameMemberStructure(VersionedChildStructure):
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -583,8 +583,7 @@ class GeneralFrameMemberStructure(VersionedChildStructure):
         },
     )
     choice: (
-        None
-        | TripLegRef
+        TripLegRef
         | IndividualPassengerInfoRef
         | VehiclePoolingDriverInfoRef
         | IndividualTravellerRef
@@ -1104,6 +1103,7 @@ class GeneralFrameMemberStructure(VersionedChildStructure):
         | DataSourceRef
         | VersionRef
         | VersionOfObjectRef
+        | None
     ) = field(
         default=None,
         metadata={

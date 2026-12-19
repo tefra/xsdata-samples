@@ -19,21 +19,21 @@ class UpsellAdminReq(BaseReq1):
     class Meta:
         namespace = "http://www.travelport.com/schema/util_v52_0"
 
-    air_upsell_criteria: None | AirUpsellCriteria = field(
+    air_upsell_criteria: AirUpsellCriteria | None = field(
         default=None,
         metadata={
             "name": "AirUpsellCriteria",
             "type": "Element",
         },
     )
-    vehicle_upsell_criteria: None | VehicleUpsellCriteria = field(
+    vehicle_upsell_criteria: VehicleUpsellCriteria | None = field(
         default=None,
         metadata={
             "name": "VehicleUpsellCriteria",
             "type": "Element",
         },
     )
-    hotel_upsell_criteria: None | HotelUpsellCriteria = field(
+    hotel_upsell_criteria: HotelUpsellCriteria | None = field(
         default=None,
         metadata={
             "name": "HotelUpsellCriteria",

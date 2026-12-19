@@ -39,7 +39,7 @@ class TypeTravelDocumentAddressHistory2:
             "max_occurs": 3,
         },
     )
-    state: None | str = field(
+    state: str | None = field(
         default=None,
         metadata={
             "name": "State",
@@ -48,7 +48,7 @@ class TypeTravelDocumentAddressHistory2:
             "max_length": 128,
         },
     )
-    other_state_province: None | str = field(
+    other_state_province: str | None = field(
         default=None,
         metadata={
             "name": "OtherStateProvince",
@@ -57,7 +57,7 @@ class TypeTravelDocumentAddressHistory2:
             "max_length": 128,
         },
     )
-    country: None | str = field(
+    country: str | None = field(
         default=None,
         metadata={
             "name": "Country",
@@ -66,7 +66,7 @@ class TypeTravelDocumentAddressHistory2:
             "max_length": 128,
         },
     )
-    postal: None | str = field(
+    postal: str | None = field(
         default=None,
         metadata={
             "name": "Postal",
@@ -74,7 +74,7 @@ class TypeTravelDocumentAddressHistory2:
             "max_length": 12,
         },
     )
-    city: None | str = field(
+    city: str | None = field(
         default=None,
         metadata={
             "name": "City",

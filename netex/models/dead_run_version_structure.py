@@ -22,7 +22,7 @@ class DeadRunVersionStructure(VehicleJourneyVersionStructure):
     class Meta:
         name = "DeadRun_VersionStructure"
 
-    operator_ref: None | OperatorRef = field(
+    operator_ref: OperatorRef | None = field(
         default=None,
         metadata={
             "name": "OperatorRef",
@@ -30,7 +30,7 @@ class DeadRunVersionStructure(VehicleJourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    line_ref: None | FlexibleLineRef | LineRef = field(
+    line_ref: FlexibleLineRef | LineRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -48,7 +48,7 @@ class DeadRunVersionStructure(VehicleJourneyVersionStructure):
             ),
         },
     )
-    direction_type: None | DirectionType = field(
+    direction_type: DirectionType | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -56,7 +56,7 @@ class DeadRunVersionStructure(VehicleJourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    groups_of_services: None | GroupOfServicesRefsRelStructure = field(
+    groups_of_services: GroupOfServicesRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "groupsOfServices",
@@ -64,7 +64,7 @@ class DeadRunVersionStructure(VehicleJourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_numbers: None | TrainNumberRefsRelStructure = field(
+    train_numbers: TrainNumberRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "trainNumbers",
@@ -72,7 +72,7 @@ class DeadRunVersionStructure(VehicleJourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    origin: None | DeadRunEndpointStructure = field(
+    origin: DeadRunEndpointStructure | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -80,7 +80,7 @@ class DeadRunVersionStructure(VehicleJourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destination: None | DeadRunEndpointStructure = field(
+    destination: DeadRunEndpointStructure | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -88,7 +88,7 @@ class DeadRunVersionStructure(VehicleJourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    dead_run_type: None | DeadRunTypeEnumeration = field(
+    dead_run_type: DeadRunTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "DeadRunType",

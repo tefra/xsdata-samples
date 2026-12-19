@@ -26,7 +26,7 @@ class AirItineraryType:
     """
 
     origin_destination_options: (
-        None | AirItineraryType.OriginDestinationOptions
+        AirItineraryType.OriginDestinationOptions | None
     ) = field(
         default=None,
         metadata={
@@ -35,14 +35,14 @@ class AirItineraryType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    direction_ind: None | AirTripType = field(
+    direction_ind: AirTripType | None = field(
         default=None,
         metadata={
             "name": "DirectionInd",
             "type": "Attribute",
         },
     )
-    departure_date: None | XmlDate = field(
+    departure_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "DepartureDate",

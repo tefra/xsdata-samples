@@ -51,7 +51,7 @@ class BswTriggerDirectImplementation:
     class Meta:
         name = "BSW-TRIGGER-DIRECT-IMPLEMENTATION"
 
-    cat_2_isr: None | Identifier = field(
+    cat_2_isr: Identifier | None = field(
         default=None,
         metadata={
             "name": "CAT-2-ISR",
@@ -60,7 +60,7 @@ class BswTriggerDirectImplementation:
         },
     )
     mastered_trigger_ref: (
-        None | BswTriggerDirectImplementation.MasteredTriggerRef
+        BswTriggerDirectImplementation.MasteredTriggerRef | None
     ) = field(
         default=None,
         metadata={
@@ -69,7 +69,7 @@ class BswTriggerDirectImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    task: None | Identifier = field(
+    task: Identifier | None = field(
         default=None,
         metadata={
             "name": "TASK",
@@ -77,7 +77,7 @@ class BswTriggerDirectImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -85,14 +85,14 @@ class BswTriggerDirectImplementation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

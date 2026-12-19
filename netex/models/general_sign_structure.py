@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralSignStructure(SignEquipmentVersionStructure):
-    content: None | MultilingualString = field(
+    content: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Content",
@@ -19,7 +19,7 @@ class GeneralSignStructure(SignEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    sign_content_type: None | SignContentEnumeration = field(
+    sign_content_type: SignContentEnumeration | None = field(
         default=None,
         metadata={
             "name": "SignContentType",

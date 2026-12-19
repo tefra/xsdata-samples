@@ -42,7 +42,7 @@ class SpecificParameterAssignmentVersionStructure(
     class Meta:
         name = "SpecificParameterAssignment_VersionStructure"
 
-    access_number: None | int = field(
+    access_number: int | None = field(
         default=None,
         metadata={
             "name": "AccessNumber",
@@ -50,7 +50,7 @@ class SpecificParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    includes_grouping_type: None | LogicalOperationEnumeration = field(
+    includes_grouping_type: LogicalOperationEnumeration | None = field(
         default=None,
         metadata={
             "name": "IncludesGroupingType",
@@ -59,14 +59,14 @@ class SpecificParameterAssignmentVersionStructure(
             "empty_value": "OR",
         },
     )
-    includes: None | SpecificParameterAssignmentsRelStructure = field(
+    includes: SpecificParameterAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    distribution_assignment_ref: None | DistributionAssignmentRef = field(
+    distribution_assignment_ref: DistributionAssignmentRef | None = field(
         default=None,
         metadata={
             "name": "DistributionAssignmentRef",
@@ -74,7 +74,7 @@ class SpecificParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    retailing_organization_ref: None | OrganisationRefStructure = field(
+    retailing_organization_ref: OrganisationRefStructure | None = field(
         default=None,
         metadata={
             "name": "RetailingOrganizationRef",
@@ -82,7 +82,7 @@ class SpecificParameterAssignmentVersionStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    collection_point_ref: None | PointRefStructure = field(
+    collection_point_ref: PointRefStructure | None = field(
         default=None,
         metadata={
             "name": "CollectionPointRef",

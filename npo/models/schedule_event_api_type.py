@@ -15,21 +15,21 @@ class ScheduleEventApiType(ScheduleEventType):
     class Meta:
         name = "scheduleEventApiType"
 
-    program: None | Program = field(
+    program: Program | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    group: None | Group = field(
+    group: Group | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    segment: None | Segment = field(
+    segment: Segment | None = field(
         default=None,
         metadata={
             "type": "Element",

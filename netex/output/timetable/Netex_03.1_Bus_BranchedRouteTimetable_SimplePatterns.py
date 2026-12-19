@@ -1837,7 +1837,7 @@ obj = PublicationDelivery(
                                         name=MultilingualString(
                                             value='Transfer buses  at Charley'
                                         ),
-                                        distance=Decimal('0'),
+                                        distance=Decimal(0),
                                         transfer_duration=TransferDurationStructure(
                                             default_duration=XmlDuration("PT1M")
                                         ),

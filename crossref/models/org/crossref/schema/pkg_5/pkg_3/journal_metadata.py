@@ -56,25 +56,25 @@ class JournalMetadata:
             "max_occurs": 6,
         },
     )
-    coden: None | Coden = field(
+    coden: Coden | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    archive_locations: None | ArchiveLocations = field(
+    archive_locations: ArchiveLocations | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    doi_data: None | DoiData = field(
+    doi_data: DoiData | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    language: None | JournalMetadataLanguage = field(
+    language: JournalMetadataLanguage | None = field(
         default=None,
         metadata={
             "type": "Attribute",

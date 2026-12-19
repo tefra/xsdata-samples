@@ -54,7 +54,7 @@ class FlightInfoCriteria:
             "max_length": 5,
         }
     )
-    origin: None | str = field(
+    origin: str | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -63,7 +63,7 @@ class FlightInfoCriteria:
             "white_space": "collapse",
         },
     )
-    destination: None | str = field(
+    destination: str | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -78,7 +78,7 @@ class FlightInfoCriteria:
             "type": "Attribute",
         }
     )
-    class_of_service: None | str = field(
+    class_of_service: str | None = field(
         default=None,
         metadata={
             "name": "ClassOfService",

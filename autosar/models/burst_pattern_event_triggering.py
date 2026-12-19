@@ -126,7 +126,7 @@ class BurstPatternEventTriggering:
         }
     )
     short_name_fragments: (
-        None | BurstPatternEventTriggering.ShortNameFragments
+        BurstPatternEventTriggering.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -135,7 +135,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -143,7 +143,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -151,7 +151,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -159,7 +159,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -167,7 +167,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -175,7 +175,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | BurstPatternEventTriggering.Annotations = field(
+    annotations: BurstPatternEventTriggering.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -183,7 +183,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trace_refs: None | BurstPatternEventTriggering.TraceRefs = field(
+    trace_refs: BurstPatternEventTriggering.TraceRefs | None = field(
         default=None,
         metadata={
             "name": "TRACE-REFS",
@@ -192,7 +192,7 @@ class BurstPatternEventTriggering:
         },
     )
     timing_condition_ref: (
-        None | BurstPatternEventTriggering.TimingConditionRef
+        BurstPatternEventTriggering.TimingConditionRef | None
     ) = field(
         default=None,
         metadata={
@@ -201,7 +201,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -209,7 +209,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_ref: None | BurstPatternEventTriggering.EventRef = field(
+    event_ref: BurstPatternEventTriggering.EventRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-REF",
@@ -217,7 +217,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_number_of_occurrences: None | PositiveInteger = field(
+    max_number_of_occurrences: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-NUMBER-OF-OCCURRENCES",
@@ -225,7 +225,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    minimum_inter_arrival_time: None | MultidimensionalTime = field(
+    minimum_inter_arrival_time: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "MINIMUM-INTER-ARRIVAL-TIME",
@@ -233,7 +233,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pattern_jitter: None | MultidimensionalTime = field(
+    pattern_jitter: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "PATTERN-JITTER",
@@ -241,7 +241,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pattern_length: None | MultidimensionalTime = field(
+    pattern_length: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "PATTERN-LENGTH",
@@ -249,7 +249,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pattern_period: None | MultidimensionalTime = field(
+    pattern_period: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "PATTERN-PERIOD",
@@ -257,7 +257,7 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min_number_of_occurrences: None | PositiveInteger = field(
+    min_number_of_occurrences: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN-NUMBER-OF-OCCURRENCES",
@@ -265,14 +265,14 @@ class BurstPatternEventTriggering:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -280,7 +280,7 @@ class BurstPatternEventTriggering:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -16,7 +16,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class AppliedDeductionType:
-    amount: None | AmountType = field(
+    amount: AmountType | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -24,7 +24,7 @@ class AppliedDeductionType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    premium: None | PremiumType = field(
+    premium: PremiumType | None = field(
         default=None,
         metadata={
             "name": "Premium",

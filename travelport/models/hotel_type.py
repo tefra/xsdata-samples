@@ -19,7 +19,7 @@ class HotelType:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    source_link: None | bool = field(
+    source_link: bool | None = field(
         default=None,
         metadata={
             "name": "SourceLink",

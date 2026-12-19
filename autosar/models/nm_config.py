@@ -106,7 +106,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | NmConfig.ShortNameFragments = field(
+    short_name_fragments: NmConfig.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -114,7 +114,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -122,7 +122,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -130,7 +130,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -138,7 +138,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -146,7 +146,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -154,7 +154,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | NmConfig.Annotations = field(
+    annotations: NmConfig.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -162,7 +162,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -170,7 +170,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_clusters: None | NmConfig.NmClusters = field(
+    nm_clusters: NmConfig.NmClusters | None = field(
         default=None,
         metadata={
             "name": "NM-CLUSTERS",
@@ -178,7 +178,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_cluster_couplings: None | NmConfig.NmClusterCouplings = field(
+    nm_cluster_couplings: NmConfig.NmClusterCouplings | None = field(
         default=None,
         metadata={
             "name": "NM-CLUSTER-COUPLINGS",
@@ -186,7 +186,7 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_if_ecus: None | NmConfig.NmIfEcus = field(
+    nm_if_ecus: NmConfig.NmIfEcus | None = field(
         default=None,
         metadata={
             "name": "NM-IF-ECUS",
@@ -194,14 +194,14 @@ class NmConfig:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -209,7 +209,7 @@ class NmConfig:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

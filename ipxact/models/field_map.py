@@ -45,7 +45,7 @@ class FieldMap:
             "type": "Element",
         },
     )
-    part_select: None | PartSelect = field(
+    part_select: PartSelect | None = field(
         default=None,
         metadata={
             "name": "partSelect",
@@ -59,7 +59,7 @@ class FieldMap:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -69,21 +69,21 @@ class FieldMap:
 
     @dataclass(kw_only=True)
     class FieldSlice:
-        address_space_ref: None | FieldMap.FieldSlice.AddressSpaceRef = field(
+        address_space_ref: FieldMap.FieldSlice.AddressSpaceRef | None = field(
             default=None,
             metadata={
                 "name": "addressSpaceRef",
                 "type": "Element",
             },
         )
-        memory_map_ref: None | FieldMap.FieldSlice.MemoryMapRef = field(
+        memory_map_ref: FieldMap.FieldSlice.MemoryMapRef | None = field(
             default=None,
             metadata={
                 "name": "memoryMapRef",
                 "type": "Element",
             },
         )
-        memory_remap_ref: None | MemoryRemapRef = field(
+        memory_remap_ref: MemoryRemapRef | None = field(
             default=None,
             metadata={
                 "name": "memoryRemapRef",
@@ -116,7 +116,7 @@ class FieldMap:
                 "type": "Element",
             }
         )
-        alternate_register_ref: None | AlternateRegisterRef = field(
+        alternate_register_ref: AlternateRegisterRef | None = field(
             default=None,
             metadata={
                 "name": "alternateRegisterRef",
@@ -129,7 +129,7 @@ class FieldMap:
                 "type": "Element",
             }
         )
-        range: None | Range = field(
+        range: Range | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -162,7 +162,7 @@ class FieldMap:
                 "type": "Attribute",
             }
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

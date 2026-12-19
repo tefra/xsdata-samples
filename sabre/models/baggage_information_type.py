@@ -54,21 +54,21 @@ class BaggageInformationType:
             unit: Units of the Weight Limit
         """
 
-        pieces: None | int = field(
+        pieces: int | None = field(
             default=None,
             metadata={
                 "name": "Pieces",
                 "type": "Attribute",
             },
         )
-        weight: None | int = field(
+        weight: int | None = field(
             default=None,
             metadata={
                 "name": "Weight",
                 "type": "Attribute",
             },
         )
-        unit: None | AllowanceUnit = field(
+        unit: AllowanceUnit | None = field(
             default=None,
             metadata={
                 "name": "Unit",

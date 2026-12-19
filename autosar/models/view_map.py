@@ -107,7 +107,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | ViewMap.ShortNameFragments = field(
+    short_name_fragments: ViewMap.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -115,7 +115,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -123,7 +123,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -131,7 +131,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -139,7 +139,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -147,7 +147,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -155,7 +155,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | ViewMap.Annotations = field(
+    annotations: ViewMap.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -163,7 +163,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    role: None | Identifier = field(
+    role: Identifier | None = field(
         default=None,
         metadata={
             "name": "ROLE",
@@ -171,7 +171,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    first_element_refs: None | ViewMap.FirstElementRefs = field(
+    first_element_refs: ViewMap.FirstElementRefs | None = field(
         default=None,
         metadata={
             "name": "FIRST-ELEMENT-REFS",
@@ -179,7 +179,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    second_element_refs: None | ViewMap.SecondElementRefs = field(
+    second_element_refs: ViewMap.SecondElementRefs | None = field(
         default=None,
         metadata={
             "name": "SECOND-ELEMENT-REFS",
@@ -187,7 +187,7 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    first_element_instance_irefs: None | ViewMap.FirstElementInstanceIrefs = (
+    first_element_instance_irefs: ViewMap.FirstElementInstanceIrefs | None = (
         field(
             default=None,
             metadata={
@@ -198,7 +198,7 @@ class ViewMap:
         )
     )
     second_element_instance_irefs: (
-        None | ViewMap.SecondElementInstanceIrefs
+        ViewMap.SecondElementInstanceIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -207,14 +207,14 @@ class ViewMap:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -222,7 +222,7 @@ class ViewMap:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

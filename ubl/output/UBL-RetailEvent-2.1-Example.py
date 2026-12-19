@@ -333,7 +333,7 @@ obj = RetailEvent(
                         ),
                         event_line_item=EventLineItem(
                             line_number_numeric=LineNumberNumeric(
-                                value=Decimal('1')
+                                value=Decimal(1)
                             ),
                             participating_locations_location=ParticipatingLocationsLocation(
                                 id=Id(

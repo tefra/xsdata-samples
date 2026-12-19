@@ -14,7 +14,7 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CheckStatusResponseBodyStructure:
-    status: None | Status = field(
+    status: Status | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -22,7 +22,7 @@ class CheckStatusResponseBodyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    data_ready: None | bool = field(
+    data_ready: bool | None = field(
         default=None,
         metadata={
             "name": "DataReady",
@@ -30,7 +30,7 @@ class CheckStatusResponseBodyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    error_condition: None | CheckStatusResponseBodyStructure.ErrorCondition = (
+    error_condition: CheckStatusResponseBodyStructure.ErrorCondition | None = (
         field(
             default=None,
             metadata={
@@ -40,7 +40,7 @@ class CheckStatusResponseBodyStructure:
             },
         )
     )
-    valid_until: None | XmlDateTime = field(
+    valid_until: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "ValidUntil",
@@ -48,7 +48,7 @@ class CheckStatusResponseBodyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    shortest_possible_cycle: None | XmlDuration = field(
+    shortest_possible_cycle: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "ShortestPossibleCycle",
@@ -56,7 +56,7 @@ class CheckStatusResponseBodyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    service_started_time: None | XmlDateTime = field(
+    service_started_time: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "ServiceStartedTime",
@@ -68,7 +68,7 @@ class CheckStatusResponseBodyStructure:
     @dataclass(kw_only=True)
     class ErrorCondition:
         service_not_available_error_or_other_error: (
-            None | ServiceNotAvailableError | OtherError
+            ServiceNotAvailableError | OtherError | None
         ) = field(
             default=None,
             metadata={
@@ -87,7 +87,7 @@ class CheckStatusResponseBodyStructure:
                 ),
             },
         )
-        description: None | ErrorDescriptionStructure = field(
+        description: ErrorDescriptionStructure | None = field(
             default=None,
             metadata={
                 "name": "Description",

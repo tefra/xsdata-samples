@@ -51,7 +51,7 @@ class TypeBranchInfoHistory2(TypeProfileInfo2):
             "max_occurs": 999,
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -60,7 +60,7 @@ class TypeBranchInfoHistory2(TypeProfileInfo2):
             "max_length": 128,
         },
     )
-    geo_city_code: None | str = field(
+    geo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "GeoCityCode",
@@ -68,14 +68,14 @@ class TypeBranchInfoHistory2(TypeProfileInfo2):
             "max_length": 10,
         },
     )
-    control: None | bool = field(
+    control: bool | None = field(
         default=None,
         metadata={
             "name": "Control",
             "type": "Attribute",
         },
     )
-    branch_code: None | str = field(
+    branch_code: str | None = field(
         default=None,
         metadata={
             "name": "BranchCode",
@@ -84,7 +84,7 @@ class TypeBranchInfoHistory2(TypeProfileInfo2):
             "max_length": 25,
         },
     )
-    currency: None | str = field(
+    currency: str | None = field(
         default=None,
         metadata={
             "name": "Currency",
@@ -92,21 +92,21 @@ class TypeBranchInfoHistory2(TypeProfileInfo2):
             "length": 3,
         },
     )
-    profile_sync_to: None | bool = field(
+    profile_sync_to: bool | None = field(
         default=None,
         metadata={
             "name": "ProfileSyncTo",
             "type": "Attribute",
         },
     )
-    profile_sync_from: None | bool = field(
+    profile_sync_from: bool | None = field(
         default=None,
         metadata={
             "name": "ProfileSyncFrom",
             "type": "Attribute",
         },
     )
-    ursync_to: None | bool = field(
+    ursync_to: bool | None = field(
         default=None,
         metadata={
             "name": "URSyncTo",

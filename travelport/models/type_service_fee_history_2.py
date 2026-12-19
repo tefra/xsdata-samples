@@ -34,35 +34,35 @@ class TypeServiceFeeHistory2(TypeKeyElement2):
     class Meta:
         name = "typeServiceFeeHistory"
 
-    type_value: None | TypeServiceFeeType2 = field(
+    type_value: TypeServiceFeeType2 | None = field(
         default=None,
         metadata={
             "name": "Type",
             "type": "Attribute",
         },
     )
-    start_date: None | XmlDate = field(
+    start_date: XmlDate | None = field(
         default=None,
         metadata={
             "name": "StartDate",
             "type": "Attribute",
         },
     )
-    supplier_type: None | TypeSupplierType2 = field(
+    supplier_type: TypeSupplierType2 | None = field(
         default=None,
         metadata={
             "name": "SupplierType",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    priority_order: None | int = field(
+    priority_order: int | None = field(
         default=None,
         metadata={
             "name": "PriorityOrder",

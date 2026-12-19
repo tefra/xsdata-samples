@@ -52,7 +52,7 @@ class ProviderReservationSearchResult:
             "max_occurs": 999,
         },
     )
-    agency_info: None | AgencyInfo1 = field(
+    agency_info: AgencyInfo1 | None = field(
         default=None,
         metadata={
             "name": "AgencyInfo",
@@ -60,21 +60,21 @@ class ProviderReservationSearchResult:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    universal_record_locator_code: None | str = field(
+    universal_record_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "UniversalRecordLocatorCode",
             "type": "Attribute",
         },
     )
-    created_date: None | str = field(
+    created_date: str | None = field(
         default=None,
         metadata={
             "name": "CreatedDate",
             "type": "Attribute",
         },
     )
-    earliest_travel_date: None | str = field(
+    earliest_travel_date: str | None = field(
         default=None,
         metadata={
             "name": "EarliestTravelDate",
@@ -93,14 +93,14 @@ class ProviderReservationSearchResult:
             "type": "Attribute",
         }
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
             "type": "Attribute",
         },
     )
-    external_search_index: None | str = field(
+    external_search_index: str | None = field(
         default=None,
         metadata={
             "name": "ExternalSearchIndex",

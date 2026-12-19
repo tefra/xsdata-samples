@@ -91,7 +91,7 @@ class EventHandler:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | EventHandler.ShortNameFragments = field(
+    short_name_fragments: EventHandler.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -99,7 +99,7 @@ class EventHandler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    application_endpoint_ref: None | EventHandler.ApplicationEndpointRef = (
+    application_endpoint_ref: EventHandler.ApplicationEndpointRef | None = (
         field(
             default=None,
             metadata={
@@ -109,7 +109,7 @@ class EventHandler:
             },
         )
     )
-    consumed_event_group_refs: None | EventHandler.ConsumedEventGroupRefs = (
+    consumed_event_group_refs: EventHandler.ConsumedEventGroupRefs | None = (
         field(
             default=None,
             metadata={
@@ -119,7 +119,7 @@ class EventHandler:
             },
         )
     )
-    event_group_identifier: None | PositiveInteger = field(
+    event_group_identifier: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "EVENT-GROUP-IDENTIFIER",
@@ -127,7 +127,7 @@ class EventHandler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_multicast_addresss: None | EventHandler.EventMulticastAddresss = (
+    event_multicast_addresss: EventHandler.EventMulticastAddresss | None = (
         field(
             default=None,
             metadata={
@@ -137,7 +137,7 @@ class EventHandler:
             },
         )
     )
-    multicast_threshold: None | PositiveInteger = field(
+    multicast_threshold: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MULTICAST-THRESHOLD",
@@ -146,7 +146,7 @@ class EventHandler:
         },
     )
     pdu_activation_routing_groups: (
-        None | EventHandler.PduActivationRoutingGroups
+        EventHandler.PduActivationRoutingGroups | None
     ) = field(
         default=None,
         metadata={
@@ -155,7 +155,7 @@ class EventHandler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    routing_group_refs: None | EventHandler.RoutingGroupRefs = field(
+    routing_group_refs: EventHandler.RoutingGroupRefs | None = field(
         default=None,
         metadata={
             "name": "ROUTING-GROUP-REFS",
@@ -163,7 +163,7 @@ class EventHandler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    sd_server_config: None | SdServerConfig = field(
+    sd_server_config: SdServerConfig | None = field(
         default=None,
         metadata={
             "name": "SD-SERVER-CONFIG",
@@ -172,7 +172,7 @@ class EventHandler:
         },
     )
     sd_server_eg_timing_configs: (
-        None | EventHandler.SdServerEgTimingConfigs
+        EventHandler.SdServerEgTimingConfigs | None
     ) = field(
         default=None,
         metadata={
@@ -181,7 +181,7 @@ class EventHandler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -189,14 +189,14 @@ class EventHandler:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

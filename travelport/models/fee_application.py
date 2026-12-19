@@ -20,7 +20,7 @@ class FeeApplication:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
     value: str = field()
-    code: None | str = field(
+    code: str | None = field(
         default=None,
         metadata={
             "name": "Code",

@@ -17,7 +17,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
     class Meta:
         name = "CrossingEquipment_VersionStructure"
 
-    crossing_type: None | CrossingTypeEnumeration = field(
+    crossing_type: CrossingTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "CrossingType",
@@ -25,7 +25,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    zebra_crossing: None | bool = field(
+    zebra_crossing: bool | None = field(
         default=None,
         metadata={
             "name": "ZebraCrossing",
@@ -33,7 +33,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pedestrian_lights: None | bool = field(
+    pedestrian_lights: bool | None = field(
         default=None,
         metadata={
             "name": "PedestrianLights",
@@ -42,7 +42,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "empty_value": "false",
         },
     )
-    acoustic_device_sensors: None | bool = field(
+    acoustic_device_sensors: bool | None = field(
         default=None,
         metadata={
             "name": "AcousticDeviceSensors",
@@ -51,7 +51,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "empty_value": "false",
         },
     )
-    acoustic_crossing_aids: None | bool = field(
+    acoustic_crossing_aids: bool | None = field(
         default=None,
         metadata={
             "name": "AcousticCrossingAids",
@@ -60,7 +60,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "empty_value": "false",
         },
     )
-    tactile_guidance_strips: None | bool = field(
+    tactile_guidance_strips: bool | None = field(
         default=None,
         metadata={
             "name": "TactileGuidanceStrips",
@@ -69,7 +69,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "empty_value": "false",
         },
     )
-    tactile_warning_strip: None | TactileWarningStripEnumeration = field(
+    tactile_warning_strip: TactileWarningStripEnumeration | None = field(
         default=None,
         metadata={
             "name": "TactileWarningStrip",
@@ -77,7 +77,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    visual_guidance_bands: None | bool = field(
+    visual_guidance_bands: bool | None = field(
         default=None,
         metadata={
             "name": "VisualGuidanceBands",
@@ -86,7 +86,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "empty_value": "false",
         },
     )
-    dropped_kerb: None | bool = field(
+    dropped_kerb: bool | None = field(
         default=None,
         metadata={
             "name": "DroppedKerb",
@@ -94,7 +94,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    suitable_for_cycles: None | bool = field(
+    suitable_for_cycles: bool | None = field(
         default=None,
         metadata={
             "name": "SuitableForCycles",
@@ -102,7 +102,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    marking_status: None | MarkingStatusEnumeration = field(
+    marking_status: MarkingStatusEnumeration | None = field(
         default=None,
         metadata={
             "name": "MarkingStatus",
@@ -111,7 +111,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "empty_value": "good",
         },
     )
-    vibrating_crossing_aids: None | bool = field(
+    vibrating_crossing_aids: bool | None = field(
         default=None,
         metadata={
             "name": "VibratingCrossingAids",
@@ -119,7 +119,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    bump_crossing: None | bool = field(
+    bump_crossing: bool | None = field(
         default=None,
         metadata={
             "name": "BumpCrossing",
@@ -127,7 +127,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    visual_obstacle: None | VisualObstacleEnumeration = field(
+    visual_obstacle: VisualObstacleEnumeration | None = field(
         default=None,
         metadata={
             "name": "VisualObstacle",
@@ -135,7 +135,7 @@ class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    bollard_crossing: None | BollardCrossingEnumeration = field(
+    bollard_crossing: BollardCrossingEnumeration | None = field(
         default=None,
         metadata={
             "name": "BollardCrossing",

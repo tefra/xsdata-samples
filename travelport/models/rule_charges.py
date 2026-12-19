@@ -26,35 +26,35 @@ class RuleCharges:
     class Meta:
         namespace = "http://www.travelport.com/schema/air_v52_0"
 
-    penalty_type: None | str = field(
+    penalty_type: str | None = field(
         default=None,
         metadata={
             "name": "PenaltyType",
             "type": "Attribute",
         },
     )
-    departure_status: None | str = field(
+    departure_status: str | None = field(
         default=None,
         metadata={
             "name": "DepartureStatus",
             "type": "Attribute",
         },
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    percent: None | Decimal = field(
+    percent: Decimal | None = field(
         default=None,
         metadata={
             "name": "Percent",
             "type": "Attribute",
         },
     )
-    more_rules_present: None | bool = field(
+    more_rules_present: bool | None = field(
         default=None,
         metadata={
             "name": "MoreRulesPresent",

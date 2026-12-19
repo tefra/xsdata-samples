@@ -40,7 +40,7 @@ class FlexrayNmClusterCoupling:
     class Meta:
         name = "FLEXRAY-NM-CLUSTER-COUPLING"
 
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -49,7 +49,7 @@ class FlexrayNmClusterCoupling:
         },
     )
     coupled_cluster_refs: (
-        None | FlexrayNmClusterCoupling.CoupledClusterRefs
+        FlexrayNmClusterCoupling.CoupledClusterRefs | None
     ) = field(
         default=None,
         metadata={
@@ -58,7 +58,7 @@ class FlexrayNmClusterCoupling:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_control_bit_vector_enabled: None | Boolean = field(
+    nm_control_bit_vector_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-CONTROL-BIT-VECTOR-ENABLED",
@@ -66,7 +66,7 @@ class FlexrayNmClusterCoupling:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_data_disabled: None | Boolean = field(
+    nm_data_disabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "NM-DATA-DISABLED",
@@ -74,7 +74,7 @@ class FlexrayNmClusterCoupling:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    nm_schedule_variant: None | FlexrayNmScheduleVariant = field(
+    nm_schedule_variant: FlexrayNmScheduleVariant | None = field(
         default=None,
         metadata={
             "name": "NM-SCHEDULE-VARIANT",
@@ -82,14 +82,14 @@ class FlexrayNmClusterCoupling:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

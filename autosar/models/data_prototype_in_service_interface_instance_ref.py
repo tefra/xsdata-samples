@@ -36,7 +36,7 @@ class DataPrototypeInServiceInterfaceInstanceRef:
         name = "DATA-PROTOTYPE-IN-SERVICE-INTERFACE-INSTANCE-REF"
 
     root_data_prototype_ref: (
-        None | DataPrototypeInServiceInterfaceInstanceRef.RootDataPrototypeRef
+        DataPrototypeInServiceInterfaceInstanceRef.RootDataPrototypeRef | None
     ) = field(
         default=None,
         metadata={
@@ -56,8 +56,8 @@ class DataPrototypeInServiceInterfaceInstanceRef:
         },
     )
     target_data_prototype_ref: (
-        None
-        | DataPrototypeInServiceInterfaceInstanceRef.TargetDataPrototypeRef
+        DataPrototypeInServiceInterfaceInstanceRef.TargetDataPrototypeRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -66,14 +66,14 @@ class DataPrototypeInServiceInterfaceInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

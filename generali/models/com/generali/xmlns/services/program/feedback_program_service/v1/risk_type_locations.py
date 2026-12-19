@@ -16,7 +16,7 @@ class RiskTypeLocations:
     class Meta:
         global_type = False
 
-    location: None | LocationType = field(
+    location: LocationType | None = field(
         default=None,
         metadata={
             "name": "Location",

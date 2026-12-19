@@ -32,7 +32,7 @@ class TrafficFlow(TrafficData):
     :ivar traffic_flow_extension:
     """
 
-    axle_flow: None | AxleFlowValue = field(
+    axle_flow: AxleFlowValue | None = field(
         default=None,
         metadata={
             "name": "axleFlow",
@@ -40,7 +40,7 @@ class TrafficFlow(TrafficData):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    pcu_flow: None | PcuFlowValue = field(
+    pcu_flow: PcuFlowValue | None = field(
         default=None,
         metadata={
             "name": "pcuFlow",
@@ -48,7 +48,7 @@ class TrafficFlow(TrafficData):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    percentage_long_vehicles: None | PercentageValue = field(
+    percentage_long_vehicles: PercentageValue | None = field(
         default=None,
         metadata={
             "name": "percentageLongVehicles",
@@ -56,7 +56,7 @@ class TrafficFlow(TrafficData):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    vehicle_flow: None | VehicleFlowValue = field(
+    vehicle_flow: VehicleFlowValue | None = field(
         default=None,
         metadata={
             "name": "vehicleFlow",
@@ -64,7 +64,7 @@ class TrafficFlow(TrafficData):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    traffic_flow_extension: None | ExtensionType = field(
+    traffic_flow_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "trafficFlowExtension",

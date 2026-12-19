@@ -302,7 +302,7 @@ obj = ExceptionNotification(
                 value='LOCAL_INTERPOLATED_VALUE'
             ),
             compared_value_measure=ComparedValueMeasure(
-                value=Decimal('2'),
+                value=Decimal(2),
                 unit_code='KGM'
             ),
             source_value_measure=SourceValueMeasure(
@@ -310,7 +310,7 @@ obj = ExceptionNotification(
                 unit_code='KGM'
             ),
             variance_quantity=VarianceQuantity(
-                value=Decimal('20'),
+                value=Decimal(20),
                 unit_code='KGM'
             ),
             exception_observation_period=ExceptionObservationPeriod(

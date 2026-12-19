@@ -16,28 +16,28 @@ class MediaRelationSearchType:
     class Meta:
         name = "mediaRelationSearchType"
 
-    types: None | TextMatcherListType = field(
+    types: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    broadcasters: None | TextMatcherListType = field(
+    broadcasters: TextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    values: None | ExtendedTextMatcherListType = field(
+    values: ExtendedTextMatcherListType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    uri_refs: None | TextMatcherListType = field(
+    uri_refs: TextMatcherListType | None = field(
         default=None,
         metadata={
             "name": "uriRefs",
@@ -45,7 +45,7 @@ class MediaRelationSearchType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    match: None | Match = field(
+    match: Match | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -32,7 +32,7 @@ class RoadOrCarriagewayOrLaneManagement(NetworkManagement):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    minimum_car_occupancy: None | int = field(
+    minimum_car_occupancy: int | None = field(
         default=None,
         metadata={
             "name": "minimumCarOccupancy",
@@ -40,7 +40,7 @@ class RoadOrCarriagewayOrLaneManagement(NetworkManagement):
             "namespace": "http://datex2.eu/schema/2/2_0",
         },
     )
-    road_or_carriageway_or_lane_management_extension: None | ExtensionType = (
+    road_or_carriageway_or_lane_management_extension: ExtensionType | None = (
         field(
             default=None,
             metadata={

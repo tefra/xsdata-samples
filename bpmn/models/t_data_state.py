@@ -12,7 +12,7 @@ class TDataState(TBaseElement):
     class Meta:
         name = "tDataState"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

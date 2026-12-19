@@ -104,7 +104,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | FireAndForgetMapping.ShortNameFragments = (
+    short_name_fragments: FireAndForgetMapping.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -114,7 +114,7 @@ class FireAndForgetMapping:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -122,7 +122,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -130,7 +130,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -138,7 +138,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -146,7 +146,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -154,7 +154,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | FireAndForgetMapping.Annotations = field(
+    annotations: FireAndForgetMapping.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -162,7 +162,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_element_ref: None | FireAndForgetMapping.DataElementRef = field(
+    data_element_ref: FireAndForgetMapping.DataElementRef | None = field(
         default=None,
         metadata={
             "name": "DATA-ELEMENT-REF",
@@ -170,7 +170,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    method_ref: None | FireAndForgetMapping.MethodRef = field(
+    method_ref: FireAndForgetMapping.MethodRef | None = field(
         default=None,
         metadata={
             "name": "METHOD-REF",
@@ -178,7 +178,7 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trigger_ref: None | FireAndForgetMapping.TriggerRef = field(
+    trigger_ref: FireAndForgetMapping.TriggerRef | None = field(
         default=None,
         metadata={
             "name": "TRIGGER-REF",
@@ -186,14 +186,14 @@ class FireAndForgetMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -201,7 +201,7 @@ class FireAndForgetMapping:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

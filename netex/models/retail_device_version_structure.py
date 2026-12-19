@@ -25,7 +25,7 @@ class RetailDeviceVersionStructure(InstalledEquipmentVersionStructure):
     class Meta:
         name = "RetailDevice_VersionStructure"
 
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -34,8 +34,7 @@ class RetailDeviceVersionStructure(InstalledEquipmentVersionStructure):
         },
     )
     organisation_ref_or_other_organisation_ref_or_transport_organisation_ref: (
-        None
-        | RetailConsortiumRef
+        RetailConsortiumRef
         | OnlineServiceOperatorRef
         | GeneralOrganisationRef
         | ManagementAgentRef
@@ -45,6 +44,7 @@ class RetailDeviceVersionStructure(InstalledEquipmentVersionStructure):
         | AuthorityRef
         | OperatorRef
         | OrganisationRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -103,7 +103,7 @@ class RetailDeviceVersionStructure(InstalledEquipmentVersionStructure):
             ),
         },
     )
-    type_of_retail_device_ref: None | TypeOfRetailDeviceRef = field(
+    type_of_retail_device_ref: TypeOfRetailDeviceRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfRetailDeviceRef",

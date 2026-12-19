@@ -34,35 +34,35 @@ class PassiveInfo2:
             "max_occurs": 999,
         },
     )
-    commission: None | Commission5 = field(
+    commission: Commission5 | None = field(
         default=None,
         metadata={
             "name": "Commission",
             "type": "Element",
         },
     )
-    provider_code: None | str = field(
+    provider_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderCode",
             "type": "Attribute",
         },
     )
-    provider_locator_code: None | str = field(
+    provider_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "ProviderLocatorCode",
             "type": "Attribute",
         },
     )
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",
             "type": "Attribute",
         },
     )
-    supplier_locator_code: None | str = field(
+    supplier_locator_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierLocatorCode",

@@ -60,20 +60,20 @@ class Notes:
         name = "notes"
         namespace = "http://www.ncbi.nlm.nih.gov/JATS1"
 
-    sec_meta: None | SecMeta = field(
+    sec_meta: SecMeta | None = field(
         default=None,
         metadata={
             "name": "sec-meta",
             "type": "Element",
         },
     )
-    label: None | Label = field(
+    label: Label | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    title: None | Title = field(
+    title: Title | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -329,34 +329,34 @@ class Notes:
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    notes_type: None | str = field(
+    notes_type: str | None = field(
         default=None,
         metadata={
             "name": "notes-type",
             "type": "Attribute",
         },
     )
-    specific_use: None | str = field(
+    specific_use: str | None = field(
         default=None,
         metadata={
             "name": "specific-use",
             "type": "Attribute",
         },
     )
-    base: None | str = field(
+    base: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-    lang: None | str | LangValue = field(
+    lang: str | LangValue | None = field(
         default=None,
         metadata={
             "type": "Attribute",

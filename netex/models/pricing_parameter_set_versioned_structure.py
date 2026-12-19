@@ -24,7 +24,7 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
     class Meta:
         name = "PricingParameterSet_VersionedStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -32,7 +32,7 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    price_unit_ref: None | PriceUnitRef = field(
+    price_unit_ref: PriceUnitRef | None = field(
         default=None,
         metadata={
             "name": "PriceUnitRef",
@@ -40,7 +40,7 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    price_units: None | PriceUnitsRelStructure = field(
+    price_units: PriceUnitsRelStructure | None = field(
         default=None,
         metadata={
             "name": "priceUnits",
@@ -48,7 +48,7 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pricing_rules: None | PricingRulesRelStructure = field(
+    pricing_rules: PricingRulesRelStructure | None = field(
         default=None,
         metadata={
             "name": "pricingRules",
@@ -56,7 +56,7 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    allow_cumulative_discounts: None | bool = field(
+    allow_cumulative_discounts: bool | None = field(
         default=None,
         metadata={
             "name": "AllowCumulativeDiscounts",
@@ -64,7 +64,7 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    rounding_ref: None | RoundingRef = field(
+    rounding_ref: RoundingRef | None = field(
         default=None,
         metadata={
             "name": "RoundingRef",
@@ -72,14 +72,14 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    roundings: None | RoundingsRelStructure = field(
+    roundings: RoundingsRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_type_ref: None | FareDayTypeRef | DayTypeRef = field(
+    day_type_ref: FareDayTypeRef | DayTypeRef | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -97,7 +97,7 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
             ),
         },
     )
-    month_validity_offsets: None | MonthValidityOffsetsRelStructure = field(
+    month_validity_offsets: MonthValidityOffsetsRelStructure | None = field(
         default=None,
         metadata={
             "name": "monthValidityOffsets",
@@ -105,7 +105,7 @@ class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    pricing_services: None | PricingServicesRelStructure = field(
+    pricing_services: PricingServicesRelStructure | None = field(
         default=None,
         metadata={
             "name": "pricingServices",

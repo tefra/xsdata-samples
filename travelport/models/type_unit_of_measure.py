@@ -18,14 +18,14 @@ class TypeUnitOfMeasure:
     class Meta:
         name = "typeUnitOfMeasure"
 
-    value: None | float = field(
+    value: float | None = field(
         default=None,
         metadata={
             "name": "Value",
             "type": "Attribute",
         },
     )
-    unit: None | str = field(
+    unit: str | None = field(
         default=None,
         metadata={
             "name": "Unit",

@@ -81,7 +81,7 @@ class ObservedPassingTimeViewStructure(PassingTimeViewStructure):
             "max_occurs": 5,
         },
     )
-    actual_headway: None | HeadwayIntervalStructure = field(
+    actual_headway: HeadwayIntervalStructure | None = field(
         default=None,
         metadata={
             "name": "ActualHeadway",

@@ -8,7 +8,7 @@ class Tezrad:
     class Meta:
         name = "tezrad"
 
-    fak: None | str = field(
+    fak: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

@@ -28,7 +28,7 @@ class RecursiveMemberRef:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    segment_of: None | RecursiveMemberRef = field(
+    segment_of: RecursiveMemberRef | None = field(
         default=None,
         metadata={
             "name": "segmentOf",
@@ -36,21 +36,21 @@ class RecursiveMemberRef:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    mid_ref: None | str = field(
+    mid_ref: str | None = field(
         default=None,
         metadata={
             "name": "midRef",
             "type": "Attribute",
         },
     )
-    type_value: None | MediaTypeEnum = field(
+    type_value: MediaTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",
             "type": "Attribute",
         },
     )
-    index: None | int = field(
+    index: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

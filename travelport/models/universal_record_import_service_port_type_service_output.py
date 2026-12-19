@@ -25,7 +25,7 @@ class UniversalRecordImportServicePortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        universal_record_import_rsp: None | UniversalRecordImportRsp = field(
+        universal_record_import_rsp: UniversalRecordImportRsp | None = field(
             default=None,
             metadata={
                 "name": "UniversalRecordImportRsp",
@@ -34,7 +34,7 @@ class UniversalRecordImportServicePortTypeServiceOutput:
             },
         )
         fault: (
-            None | UniversalRecordImportServicePortTypeServiceOutput.Body.Fault
+            UniversalRecordImportServicePortTypeServiceOutput.Body.Fault | None
         ) = field(
             default=None,
             metadata={
@@ -57,7 +57,7 @@ class UniversalRecordImportServicePortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -65,8 +65,8 @@ class UniversalRecordImportServicePortTypeServiceOutput:
                 },
             )
             detail: (
-                None
-                | UniversalRecordImportServicePortTypeServiceOutput.Body.Fault.Detail
+                UniversalRecordImportServicePortTypeServiceOutput.Body.Fault.Detail
+                | None
             ) = field(
                 default=None,
                 metadata={
@@ -77,7 +77,7 @@ class UniversalRecordImportServicePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

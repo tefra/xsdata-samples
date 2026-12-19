@@ -109,7 +109,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | TlsIamRemoteSubject.ShortNameFragments = (
+    short_name_fragments: TlsIamRemoteSubject.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -119,7 +119,7 @@ class TlsIamRemoteSubject:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -127,7 +127,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -135,7 +135,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -143,7 +143,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -151,7 +151,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -159,7 +159,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | TlsIamRemoteSubject.Annotations = field(
+    annotations: TlsIamRemoteSubject.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -167,7 +167,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -176,7 +176,7 @@ class TlsIamRemoteSubject:
         },
     )
     accepted_crypto_cipher_suite_with_psk_refs: (
-        None | TlsIamRemoteSubject.AcceptedCryptoCipherSuiteWithPskRefs
+        TlsIamRemoteSubject.AcceptedCryptoCipherSuiteWithPskRefs | None
     ) = field(
         default=None,
         metadata={
@@ -186,7 +186,7 @@ class TlsIamRemoteSubject:
         },
     )
     accepted_remote_certificate_refs: (
-        None | TlsIamRemoteSubject.AcceptedRemoteCertificateRefs
+        TlsIamRemoteSubject.AcceptedRemoteCertificateRefs | None
     ) = field(
         default=None,
         metadata={
@@ -195,7 +195,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    cert_common_name: None | String = field(
+    cert_common_name: String | None = field(
         default=None,
         metadata={
             "name": "CERT-COMMON-NAME",
@@ -203,7 +203,7 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    derived_certificate_accepted: None | Boolean = field(
+    derived_certificate_accepted: Boolean | None = field(
         default=None,
         metadata={
             "name": "DERIVED-CERTIFICATE-ACCEPTED",
@@ -212,7 +212,7 @@ class TlsIamRemoteSubject:
         },
     )
     iam_relevant_tls_secure_com_props_refs: (
-        None | TlsIamRemoteSubject.IamRelevantTlsSecureComPropsRefs
+        TlsIamRemoteSubject.IamRelevantTlsSecureComPropsRefs | None
     ) = field(
         default=None,
         metadata={
@@ -221,14 +221,14 @@ class TlsIamRemoteSubject:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -236,7 +236,7 @@ class TlsIamRemoteSubject:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

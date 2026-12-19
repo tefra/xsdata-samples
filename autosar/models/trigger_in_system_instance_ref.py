@@ -42,7 +42,7 @@ class TriggerInSystemInstanceRef:
         name = "TRIGGER-IN-SYSTEM-INSTANCE-REF"
 
     context_composition_ref: (
-        None | TriggerInSystemInstanceRef.ContextCompositionRef
+        TriggerInSystemInstanceRef.ContextCompositionRef | None
     ) = field(
         default=None,
         metadata={
@@ -61,7 +61,7 @@ class TriggerInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    context_port_ref: None | TriggerInSystemInstanceRef.ContextPortRef = field(
+    context_port_ref: TriggerInSystemInstanceRef.ContextPortRef | None = field(
         default=None,
         metadata={
             "name": "CONTEXT-PORT-REF",
@@ -69,7 +69,7 @@ class TriggerInSystemInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    target_trigger_ref: None | TriggerInSystemInstanceRef.TargetTriggerRef = (
+    target_trigger_ref: TriggerInSystemInstanceRef.TargetTriggerRef | None = (
         field(
             default=None,
             metadata={
@@ -79,14 +79,14 @@ class TriggerInSystemInstanceRef:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

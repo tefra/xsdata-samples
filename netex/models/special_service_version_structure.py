@@ -34,7 +34,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
     class Meta:
         name = "SpecialService_VersionStructure"
 
-    departure_time: None | XmlTime = field(
+    departure_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "DepartureTime",
@@ -42,7 +42,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    departure_day_offset: None | int = field(
+    departure_day_offset: int | None = field(
         default=None,
         metadata={
             "name": "DepartureDayOffset",
@@ -50,7 +50,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    frequency: None | FrequencyStructure = field(
+    frequency: FrequencyStructure | None = field(
         default=None,
         metadata={
             "name": "Frequency",
@@ -58,7 +58,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_duration: None | XmlDuration = field(
+    journey_duration: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "JourneyDuration",
@@ -66,7 +66,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    client: None | MultilingualString = field(
+    client: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Client",
@@ -74,7 +74,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    day_types: None | DayTypeRefsRelStructure = field(
+    day_types: DayTypeRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "dayTypes",
@@ -83,11 +83,11 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
         },
     )
     journey_pattern_ref: (
-        None
-        | ServiceJourneyPatternRef
+        ServiceJourneyPatternRef
         | ServicePatternRef
         | DeadRunJourneyPatternRef
         | JourneyPatternRef
+        | None
     ) = field(
         default=None,
         metadata={
@@ -116,7 +116,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             ),
         },
     )
-    vehicle_type_ref: None | CompoundTrainRef | TrainRef | VehicleTypeRef = (
+    vehicle_type_ref: CompoundTrainRef | TrainRef | VehicleTypeRef | None = (
         field(
             default=None,
             metadata={
@@ -141,7 +141,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             },
         )
     )
-    origin: None | JourneyEndpointStructure = field(
+    origin: JourneyEndpointStructure | None = field(
         default=None,
         metadata={
             "name": "Origin",
@@ -149,7 +149,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    destination: None | JourneyEndpointStructure = field(
+    destination: JourneyEndpointStructure | None = field(
         default=None,
         metadata={
             "name": "Destination",
@@ -157,7 +157,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    print: None | bool = field(
+    print: bool | None = field(
         default=None,
         metadata={
             "name": "Print",
@@ -166,7 +166,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "empty_value": "true",
         },
     )
-    dynamic: None | DynamicAdvertisementEnumeration = field(
+    dynamic: DynamicAdvertisementEnumeration | None = field(
         default=None,
         metadata={
             "name": "Dynamic",
@@ -175,7 +175,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "empty_value": "always",
         },
     )
-    type_of_flexible_service_ref: None | TypeOfFlexibleServiceRef = field(
+    type_of_flexible_service_ref: TypeOfFlexibleServiceRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfFlexibleServiceRef",
@@ -183,7 +183,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    flexible_service_type: None | FlexibleServiceEnumeration = field(
+    flexible_service_type: FlexibleServiceEnumeration | None = field(
         default=None,
         metadata={
             "name": "FlexibleServiceType",
@@ -191,7 +191,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    cancellation_possible: None | bool = field(
+    cancellation_possible: bool | None = field(
         default=None,
         metadata={
             "name": "CancellationPossible",
@@ -199,7 +199,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    change_of_time_possible: None | bool = field(
+    change_of_time_possible: bool | None = field(
         default=None,
         metadata={
             "name": "ChangeOfTimePossible",
@@ -207,7 +207,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_contact: None | ContactStructure = field(
+    booking_contact: ContactStructure | None = field(
         default=None,
         metadata={
             "name": "BookingContact",
@@ -224,7 +224,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "tokens": True,
         },
     )
-    booking_access: None | BookingAccessEnumeration = field(
+    booking_access: BookingAccessEnumeration | None = field(
         default=None,
         metadata={
             "name": "BookingAccess",
@@ -232,7 +232,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    book_when: None | PurchaseWhenEnumeration = field(
+    book_when: PurchaseWhenEnumeration | None = field(
         default=None,
         metadata={
             "name": "BookWhen",
@@ -249,7 +249,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "tokens": True,
         },
     )
-    latest_booking_time: None | XmlTime = field(
+    latest_booking_time: XmlTime | None = field(
         default=None,
         metadata={
             "name": "LatestBookingTime",
@@ -257,7 +257,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    minimum_booking_period: None | XmlDuration = field(
+    minimum_booking_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MinimumBookingPeriod",
@@ -265,7 +265,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_booking_period: None | XmlDuration = field(
+    maximum_booking_period: XmlDuration | None = field(
         default=None,
         metadata={
             "name": "MaximumBookingPeriod",
@@ -273,7 +273,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_url: None | str = field(
+    booking_url: str | None = field(
         default=None,
         metadata={
             "name": "BookingUrl",
@@ -281,7 +281,7 @@ class SpecialServiceVersionStructure(JourneyVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    booking_note: None | MultilingualString = field(
+    booking_note: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "BookingNote",

@@ -23,7 +23,7 @@ class McoVoidPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        mco_void_rsp: None | McoVoidRsp = field(
+        mco_void_rsp: McoVoidRsp | None = field(
             default=None,
             metadata={
                 "name": "McoVoidRsp",
@@ -31,7 +31,7 @@ class McoVoidPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             },
         )
-        fault: None | McoVoidPortTypeServiceOutput.Body.Fault = field(
+        fault: McoVoidPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,14 +53,14 @@ class McoVoidPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
                     "namespace": "",
                 },
             )
-            detail: None | McoVoidPortTypeServiceOutput.Body.Fault.Detail = (
+            detail: McoVoidPortTypeServiceOutput.Body.Fault.Detail | None = (
                 field(
                     default=None,
                     metadata={
@@ -72,7 +72,7 @@ class McoVoidPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

@@ -28,7 +28,7 @@ class ContactByReference(Contact):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    contact_by_reference_extension: None | ExtensionType = field(
+    contact_by_reference_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "contactByReferenceExtension",

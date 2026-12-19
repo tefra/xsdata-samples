@@ -156,7 +156,7 @@ class DiagnosticTroubleCodeProps:
         }
     )
     short_name_fragments: (
-        None | DiagnosticTroubleCodeProps.ShortNameFragments
+        DiagnosticTroubleCodeProps.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -165,7 +165,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -173,7 +173,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -181,7 +181,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -189,7 +189,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -197,7 +197,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -205,7 +205,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticTroubleCodeProps.Annotations = field(
+    annotations: DiagnosticTroubleCodeProps.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -213,7 +213,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -221,7 +221,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    aging_allowed: None | Boolean = field(
+    aging_allowed: Boolean | None = field(
         default=None,
         metadata={
             "name": "AGING-ALLOWED",
@@ -229,7 +229,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    aging_ref: None | DiagnosticTroubleCodeProps.AgingRef = field(
+    aging_ref: DiagnosticTroubleCodeProps.AgingRef | None = field(
         default=None,
         metadata={
             "name": "AGING-REF",
@@ -238,7 +238,7 @@ class DiagnosticTroubleCodeProps:
         },
     )
     environment_capture_to_reporting: (
-        None | EnvironmentCaptureToReportingEnum
+        EnvironmentCaptureToReportingEnum | None
     ) = field(
         default=None,
         metadata={
@@ -248,7 +248,7 @@ class DiagnosticTroubleCodeProps:
         },
     )
     extended_data_records: (
-        None | DiagnosticTroubleCodeProps.ExtendedDataRecords
+        DiagnosticTroubleCodeProps.ExtendedDataRecords | None
     ) = field(
         default=None,
         metadata={
@@ -257,7 +257,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    fdc_threshold_storage_value: None | PositiveInteger = field(
+    fdc_threshold_storage_value: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FDC-THRESHOLD-STORAGE-VALUE",
@@ -265,7 +265,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    freeze_frames: None | DiagnosticTroubleCodeProps.FreezeFrames = field(
+    freeze_frames: DiagnosticTroubleCodeProps.FreezeFrames | None = field(
         default=None,
         metadata={
             "name": "FREEZE-FRAMES",
@@ -274,7 +274,7 @@ class DiagnosticTroubleCodeProps:
         },
     )
     freeze_frame_content_ref: (
-        None | DiagnosticTroubleCodeProps.FreezeFrameContentRef
+        DiagnosticTroubleCodeProps.FreezeFrameContentRef | None
     ) = field(
         default=None,
         metadata={
@@ -284,7 +284,7 @@ class DiagnosticTroubleCodeProps:
         },
     )
     freeze_frame_content_wwh_obd_ref: (
-        None | DiagnosticTroubleCodeProps.FreezeFrameContentWwhObdRef
+        DiagnosticTroubleCodeProps.FreezeFrameContentWwhObdRef | None
     ) = field(
         default=None,
         metadata={
@@ -293,7 +293,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    immediate_nv_data_storage: None | Boolean = field(
+    immediate_nv_data_storage: Boolean | None = field(
         default=None,
         metadata={
             "name": "IMMEDIATE-NV-DATA-STORAGE",
@@ -302,7 +302,7 @@ class DiagnosticTroubleCodeProps:
         },
     )
     legislated_freeze_frame_content_wwh_obds: (
-        None | DiagnosticTroubleCodeProps.LegislatedFreezeFrameContentWwhObds
+        DiagnosticTroubleCodeProps.LegislatedFreezeFrameContentWwhObds | None
     ) = field(
         default=None,
         metadata={
@@ -311,7 +311,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max_number_freeze_frame_records: None | PositiveInteger = field(
+    max_number_freeze_frame_records: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX-NUMBER-FREEZE-FRAME-RECORDS",
@@ -320,7 +320,7 @@ class DiagnosticTroubleCodeProps:
         },
     )
     memory_destination_refs: (
-        None | DiagnosticTroubleCodeProps.MemoryDestinationRefs
+        DiagnosticTroubleCodeProps.MemoryDestinationRefs | None
     ) = field(
         default=None,
         metadata={
@@ -329,7 +329,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    priority: None | PositiveIntegerValueVariationPoint = field(
+    priority: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "PRIORITY",
@@ -337,7 +337,7 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    significance: None | DiagnosticSignificanceEnum = field(
+    significance: DiagnosticSignificanceEnum | None = field(
         default=None,
         metadata={
             "name": "SIGNIFICANCE",
@@ -346,7 +346,7 @@ class DiagnosticTroubleCodeProps:
         },
     )
     snapshot_record_contents: (
-        None | DiagnosticTroubleCodeProps.SnapshotRecordContents
+        DiagnosticTroubleCodeProps.SnapshotRecordContents | None
     ) = field(
         default=None,
         metadata={
@@ -355,14 +355,14 @@ class DiagnosticTroubleCodeProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -370,7 +370,7 @@ class DiagnosticTroubleCodeProps:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

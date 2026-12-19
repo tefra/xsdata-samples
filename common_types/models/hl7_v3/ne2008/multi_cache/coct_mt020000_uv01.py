@@ -48,7 +48,7 @@ class CoctMt020000Uv01ActAppointmentRequest:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -70,7 +70,7 @@ class CoctMt020000Uv01ActAppointmentRequest:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -107,7 +107,7 @@ class CoctMt020000Uv01ActRequest:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -129,7 +129,7 @@ class CoctMt020000Uv01ActRequest:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -166,7 +166,7 @@ class CoctMt020000Uv01ReferencedOrder:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -182,7 +182,7 @@ class CoctMt020000Uv01ReferencedOrder:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    act_request: None | CoctMt020000Uv01ActRequest = field(
+    act_request: CoctMt020000Uv01ActRequest | None = field(
         metadata={
             "name": "actRequest",
             "type": "Element",
@@ -190,7 +190,7 @@ class CoctMt020000Uv01ReferencedOrder:
             "nillable": True,
         }
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -242,7 +242,7 @@ class CoctMt020000Uv01ScheduleRequest:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -258,7 +258,7 @@ class CoctMt020000Uv01ScheduleRequest:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    act_appointment_request: None | CoctMt020000Uv01ActAppointmentRequest = (
+    act_appointment_request: CoctMt020000Uv01ActAppointmentRequest | None = (
         field(
             metadata={
                 "name": "actAppointmentRequest",
@@ -268,7 +268,7 @@ class CoctMt020000Uv01ScheduleRequest:
             }
         )
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -320,7 +320,7 @@ class CoctMt020000Uv01Appointment:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -342,7 +342,7 @@ class CoctMt020000Uv01Appointment:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -357,7 +357,7 @@ class CoctMt020000Uv01Appointment:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    referenced_order: list[None | CoctMt020000Uv01ReferencedOrder] = field(
+    referenced_order: list[CoctMt020000Uv01ReferencedOrder | None] = field(
         default_factory=list,
         metadata={
             "name": "referencedOrder",
@@ -366,7 +366,7 @@ class CoctMt020000Uv01Appointment:
             "nillable": True,
         },
     )
-    schedule_request: list[None | CoctMt020000Uv01ScheduleRequest] = field(
+    schedule_request: list[CoctMt020000Uv01ScheduleRequest | None] = field(
         default_factory=list,
         metadata={
             "name": "scheduleRequest",
@@ -375,7 +375,7 @@ class CoctMt020000Uv01Appointment:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",

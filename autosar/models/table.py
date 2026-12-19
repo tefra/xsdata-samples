@@ -69,7 +69,7 @@ class Table:
     class Meta:
         name = "TABLE"
 
-    table_caption: None | Caption = field(
+    table_caption: Caption | None = field(
         default=None,
         metadata={
             "name": "TABLE-CAPTION",
@@ -85,7 +85,7 @@ class Table:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -93,14 +93,14 @@ class Table:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -116,7 +116,7 @@ class Table:
             "tokens": True,
         },
     )
-    view: None | str = field(
+    view: str | None = field(
         default=None,
         metadata={
             "name": "VIEW",
@@ -124,21 +124,21 @@ class Table:
             "pattern": r"(-?[a-zA-Z_]+)(( )+-?[a-zA-Z_]+)*",
         },
     )
-    break_value: None | ChapterEnumBreakSimple = field(
+    break_value: ChapterEnumBreakSimple | None = field(
         default=None,
         metadata={
             "name": "BREAK",
             "type": "Attribute",
         },
     )
-    keep_with_previous: None | KeepWithPreviousEnumSimple = field(
+    keep_with_previous: KeepWithPreviousEnumSimple | None = field(
         default=None,
         metadata={
             "name": "KEEP-WITH-PREVIOUS",
             "type": "Attribute",
         },
     )
-    colsep: None | str = field(
+    colsep: str | None = field(
         default=None,
         metadata={
             "name": "COLSEP",
@@ -146,42 +146,42 @@ class Table:
             "pattern": r"[0-1]",
         },
     )
-    float_value: None | FloatEnumSimple = field(
+    float_value: FloatEnumSimple | None = field(
         default=None,
         metadata={
             "name": "FLOAT",
             "type": "Attribute",
         },
     )
-    frame: None | FrameEnumSimple = field(
+    frame: FrameEnumSimple | None = field(
         default=None,
         metadata={
             "name": "FRAME",
             "type": "Attribute",
         },
     )
-    help_entry: None | str = field(
+    help_entry: str | None = field(
         default=None,
         metadata={
             "name": "HELP-ENTRY",
             "type": "Attribute",
         },
     )
-    orient: None | OrientEnumSimple = field(
+    orient: OrientEnumSimple | None = field(
         default=None,
         metadata={
             "name": "ORIENT",
             "type": "Attribute",
         },
     )
-    pgwide: None | str = field(
+    pgwide: str | None = field(
         default=None,
         metadata={
             "name": "PGWIDE",
             "type": "Attribute",
         },
     )
-    rowsep: None | str = field(
+    rowsep: str | None = field(
         default=None,
         metadata={
             "name": "ROWSEP",
@@ -189,7 +189,7 @@ class Table:
             "pattern": r"[0-1]",
         },
     )
-    tabstyle: None | str = field(
+    tabstyle: str | None = field(
         default=None,
         metadata={
             "name": "TABSTYLE",

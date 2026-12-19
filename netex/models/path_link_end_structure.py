@@ -18,7 +18,7 @@ class PathLinkEndStructure:
             "namespace": "http://www.netex.org.uk/netex",
         }
     )
-    level_ref: None | LevelRefStructure = field(
+    level_ref: LevelRefStructure | None = field(
         default=None,
         metadata={
             "name": "LevelRef",
@@ -26,7 +26,7 @@ class PathLinkEndStructure:
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    entrance_ref: None | EntranceRefStructure = field(
+    entrance_ref: EntranceRefStructure | None = field(
         default=None,
         metadata={
             "name": "EntranceRef",

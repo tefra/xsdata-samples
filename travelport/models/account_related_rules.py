@@ -21,7 +21,7 @@ class AccountRelatedRules:
             "max_occurs": 999,
         },
     )
-    routing_rules: None | RoutingRules = field(
+    routing_rules: RoutingRules | None = field(
         default=None,
         metadata={
             "name": "RoutingRules",

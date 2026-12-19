@@ -16,7 +16,7 @@ class EntitlementProductVersionStructure(ServiceAccessRightVersionStructure):
     class Meta:
         name = "EntitlementProduct_VersionStructure"
 
-    general_organisation_ref: None | GeneralOrganisationRef = field(
+    general_organisation_ref: GeneralOrganisationRef | None = field(
         default=None,
         metadata={
             "name": "GeneralOrganisationRef",
@@ -24,7 +24,7 @@ class EntitlementProductVersionStructure(ServiceAccessRightVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    prices: None | FareProductPricesRelStructure = field(
+    prices: FareProductPricesRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",

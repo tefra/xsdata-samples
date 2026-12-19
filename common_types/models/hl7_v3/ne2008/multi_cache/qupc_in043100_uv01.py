@@ -50,7 +50,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -66,7 +66,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    query_id: None | Ii = field(
+    query_id: Ii | None = field(
         default=None,
         metadata={
             "name": "queryId",
@@ -81,7 +81,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    modify_code: None | Cs = field(
+    modify_code: Cs | None = field(
         default=None,
         metadata={
             "name": "modifyCode",
@@ -97,7 +97,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    response_modality_code: None | Cs = field(
+    response_modality_code: Cs | None = field(
         default=None,
         metadata={
             "name": "responseModalityCode",
@@ -105,7 +105,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    response_priority_code: None | Cs = field(
+    response_priority_code: Cs | None = field(
         default=None,
         metadata={
             "name": "responsePriorityCode",
@@ -113,7 +113,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    initial_quantity: None | Int = field(
+    initial_quantity: Int | None = field(
         default=None,
         metadata={
             "name": "initialQuantity",
@@ -121,7 +121,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    initial_quantity_code: None | Ce = field(
+    initial_quantity_code: Ce | None = field(
         default=None,
         metadata={
             "name": "initialQuantityCode",
@@ -129,7 +129,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    execution_and_delivery_time: None | TsExplicit = field(
+    execution_and_delivery_time: TsExplicit | None = field(
         default=None,
         metadata={
             "name": "executionAndDeliveryTime",
@@ -146,7 +146,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "min_occurs": 1,
         },
     )
-    sort_control: list[None | QuqiMt020001Uv01SortControl] = field(
+    sort_control: list[QuqiMt020001Uv01SortControl | None] = field(
         default_factory=list,
         metadata={
             "name": "sortControl",
@@ -155,7 +155,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter:
             "nillable": True,
         },
     )
-    null_flavor: None | NullFlavor = field(
+    null_flavor: NullFlavor | None = field(
         default=None,
         metadata={
             "name": "nullFlavor",
@@ -177,7 +177,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -200,21 +200,21 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    code: None | Cd = field(
+    code: Cd | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    text: None | EdExplicit = field(
+    text: EdExplicit | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",
         },
     )
-    effective_time: None | IvlTsExplicit = field(
+    effective_time: IvlTsExplicit | None = field(
         default=None,
         metadata={
             "name": "effectiveTime",
@@ -238,7 +238,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    language_code: None | Ce = field(
+    language_code: Ce | None = field(
         default=None,
         metadata={
             "name": "languageCode",
@@ -246,7 +246,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    overseer: list[None | QuqiMt020001Uv01Overseer] = field(
+    overseer: list[QuqiMt020001Uv01Overseer | None] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -254,7 +254,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
             "nillable": True,
         },
     )
-    author_or_performer: list[None | QuqiMt020001Uv01AuthorOrPerformer] = (
+    author_or_performer: list[QuqiMt020001Uv01AuthorOrPerformer | None] = (
         field(
             default_factory=list,
             metadata={
@@ -265,7 +265,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
             },
         )
     )
-    data_enterer: list[None | QuqiMt020001Uv01DataEnterer] = field(
+    data_enterer: list[QuqiMt020001Uv01DataEnterer | None] = field(
         default_factory=list,
         metadata={
             "name": "dataEnterer",
@@ -275,7 +275,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
         },
     )
     information_recipient: list[
-        None | QuqiMt020001Uv01InformationRecipient
+        QuqiMt020001Uv01InformationRecipient | None
     ] = field(
         default_factory=list,
         metadata={
@@ -285,7 +285,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
             "nillable": True,
         },
     )
-    reason_of: list[None | QuqiMt020001Uv01Reason] = field(
+    reason_of: list[QuqiMt020001Uv01Reason | None] = field(
         default_factory=list,
         metadata={
             "name": "reasonOf",
@@ -295,7 +295,7 @@ class QupcIn043100Uv01QuqiMt020001Uv01ControlActProcess:
         },
     )
     query_by_parameter: (
-        None | QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter
+        QupcIn043100Uv01QuqiMt020001Uv01QueryByParameter | None
     ) = field(
         default=None,
         metadata={
@@ -332,7 +332,7 @@ class QupcIn043100Uv01McciMt000100Uv01Message:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    type_id: None | Ii = field(
+    type_id: Ii | None = field(
         default=None,
         metadata={
             "name": "typeId",
@@ -361,7 +361,7 @@ class QupcIn043100Uv01McciMt000100Uv01Message:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    security_text: None | St = field(
+    security_text: St | None = field(
         default=None,
         metadata={
             "name": "securityText",
@@ -369,7 +369,7 @@ class QupcIn043100Uv01McciMt000100Uv01Message:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    version_code: None | Cs = field(
+    version_code: Cs | None = field(
         default=None,
         metadata={
             "name": "versionCode",
@@ -413,7 +413,7 @@ class QupcIn043100Uv01McciMt000100Uv01Message:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    sequence_number: None | Int = field(
+    sequence_number: Int | None = field(
         default=None,
         metadata={
             "name": "sequenceNumber",
@@ -437,7 +437,7 @@ class QupcIn043100Uv01McciMt000100Uv01Message:
             "min_occurs": 1,
         },
     )
-    respond_to: list[None | McciMt000100Uv01RespondTo] = field(
+    respond_to: list[McciMt000100Uv01RespondTo | None] = field(
         default_factory=list,
         metadata={
             "name": "respondTo",
@@ -452,7 +452,7 @@ class QupcIn043100Uv01McciMt000100Uv01Message:
             "namespace": "urn:hl7-org:v3",
         }
     )
-    attention_line: list[None | McciMt000100Uv01AttentionLine] = field(
+    attention_line: list[McciMt000100Uv01AttentionLine | None] = field(
         default_factory=list,
         metadata={
             "name": "attentionLine",

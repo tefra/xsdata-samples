@@ -12,7 +12,7 @@ class ExchangeTpaExtensionsType:
     class Meta:
         name = "ExchangeTPA_ExtensionsType"
 
-    award_shopping: None | AwardShoppingType = field(
+    award_shopping: AwardShoppingType | None = field(
         default=None,
         metadata={
             "name": "AwardShopping",

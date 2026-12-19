@@ -39,7 +39,7 @@ class Row:
             "type": "Attribute",
         }
     )
-    search_traveler_ref: None | str = field(
+    search_traveler_ref: str | None = field(
         default=None,
         metadata={
             "name": "SearchTravelerRef",

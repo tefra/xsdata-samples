@@ -227,7 +227,7 @@ class StructuresType:
         service.
     """
 
-    agency_schemes: None | AgencySchemesType = field(
+    agency_schemes: AgencySchemesType | None = field(
         default=None,
         metadata={
             "name": "AgencySchemes",
@@ -235,7 +235,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    availability_constraints: None | AvailabilityConstraintsType = field(
+    availability_constraints: AvailabilityConstraintsType | None = field(
         default=None,
         metadata={
             "name": "AvailabilityConstraints",
@@ -243,7 +243,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    categorisations: None | CategorisationsType = field(
+    categorisations: CategorisationsType | None = field(
         default=None,
         metadata={
             "name": "Categorisations",
@@ -251,7 +251,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    category_scheme_maps: None | CategorySchemeMapsType = field(
+    category_scheme_maps: CategorySchemeMapsType | None = field(
         default=None,
         metadata={
             "name": "CategorySchemeMaps",
@@ -259,7 +259,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    category_schemes: None | CategorySchemesType = field(
+    category_schemes: CategorySchemesType | None = field(
         default=None,
         metadata={
             "name": "CategorySchemes",
@@ -267,7 +267,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    codelists: None | CodelistsType = field(
+    codelists: CodelistsType | None = field(
         default=None,
         metadata={
             "name": "Codelists",
@@ -275,7 +275,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    concept_scheme_maps: None | ConceptSchemeMapsType = field(
+    concept_scheme_maps: ConceptSchemeMapsType | None = field(
         default=None,
         metadata={
             "name": "ConceptSchemeMaps",
@@ -283,7 +283,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    concept_schemes: None | ConceptSchemesType = field(
+    concept_schemes: ConceptSchemesType | None = field(
         default=None,
         metadata={
             "name": "ConceptSchemes",
@@ -291,7 +291,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    custom_type_schemes: None | CustomTypeSchemesType = field(
+    custom_type_schemes: CustomTypeSchemesType | None = field(
         default=None,
         metadata={
             "name": "CustomTypeSchemes",
@@ -299,7 +299,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    data_constraints: None | DataConstraintsType = field(
+    data_constraints: DataConstraintsType | None = field(
         default=None,
         metadata={
             "name": "DataConstraints",
@@ -307,7 +307,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    data_consumer_schemes: None | DataConsumerSchemesType = field(
+    data_consumer_schemes: DataConsumerSchemesType | None = field(
         default=None,
         metadata={
             "name": "DataConsumerSchemes",
@@ -315,7 +315,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    dataflows: None | DataflowsType = field(
+    dataflows: DataflowsType | None = field(
         default=None,
         metadata={
             "name": "Dataflows",
@@ -323,7 +323,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    data_provider_schemes: None | DataProviderSchemesType = field(
+    data_provider_schemes: DataProviderSchemesType | None = field(
         default=None,
         metadata={
             "name": "DataProviderSchemes",
@@ -331,7 +331,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    data_structures: None | DataStructuresType = field(
+    data_structures: DataStructuresType | None = field(
         default=None,
         metadata={
             "name": "DataStructures",
@@ -339,7 +339,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    geographic_codelists: None | GeographicCodelistsType = field(
+    geographic_codelists: GeographicCodelistsType | None = field(
         default=None,
         metadata={
             "name": "GeographicCodelists",
@@ -347,7 +347,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    geo_grid_codelists: None | GeoGridCodelistsType = field(
+    geo_grid_codelists: GeoGridCodelistsType | None = field(
         default=None,
         metadata={
             "name": "GeoGridCodelists",
@@ -355,7 +355,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    hierarchies: None | HierarchiesType = field(
+    hierarchies: HierarchiesType | None = field(
         default=None,
         metadata={
             "name": "Hierarchies",
@@ -363,7 +363,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    hierarchy_associations: None | HierarchyAssociationsType = field(
+    hierarchy_associations: HierarchyAssociationsType | None = field(
         default=None,
         metadata={
             "name": "HierarchyAssociations",
@@ -371,7 +371,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    metadata_constraints: None | MetadataConstraintsType = field(
+    metadata_constraints: MetadataConstraintsType | None = field(
         default=None,
         metadata={
             "name": "MetadataConstraints",
@@ -379,7 +379,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    metadataflows: None | MetadataflowsType = field(
+    metadataflows: MetadataflowsType | None = field(
         default=None,
         metadata={
             "name": "Metadataflows",
@@ -387,7 +387,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    metadata_provider_schemes: None | MetadataProviderSchemesType = field(
+    metadata_provider_schemes: MetadataProviderSchemesType | None = field(
         default=None,
         metadata={
             "name": "MetadataProviderSchemes",
@@ -395,7 +395,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    metadata_provision_agreements: None | MetadataProvisionAgreementsType = (
+    metadata_provision_agreements: MetadataProvisionAgreementsType | None = (
         field(
             default=None,
             metadata={
@@ -405,7 +405,7 @@ class StructuresType:
             },
         )
     )
-    metadata_structures: None | MetadataStructuresType = field(
+    metadata_structures: MetadataStructuresType | None = field(
         default=None,
         metadata={
             "name": "MetadataStructures",
@@ -413,7 +413,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    name_personalisation_schemes: None | NamePersonalisationSchemesType = (
+    name_personalisation_schemes: NamePersonalisationSchemesType | None = (
         field(
             default=None,
             metadata={
@@ -423,7 +423,7 @@ class StructuresType:
             },
         )
     )
-    organisation_scheme_maps: None | OrganisationSchemeMapsType = field(
+    organisation_scheme_maps: OrganisationSchemeMapsType | None = field(
         default=None,
         metadata={
             "name": "OrganisationSchemeMaps",
@@ -431,7 +431,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    organisation_unit_schemes: None | OrganisationUnitSchemesType = field(
+    organisation_unit_schemes: OrganisationUnitSchemesType | None = field(
         default=None,
         metadata={
             "name": "OrganisationUnitSchemes",
@@ -439,7 +439,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    processes: None | ProcessesType = field(
+    processes: ProcessesType | None = field(
         default=None,
         metadata={
             "name": "Processes",
@@ -447,7 +447,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    provision_agreements: None | ProvisionAgreementsType = field(
+    provision_agreements: ProvisionAgreementsType | None = field(
         default=None,
         metadata={
             "name": "ProvisionAgreements",
@@ -455,7 +455,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    reporting_taxonomies: None | ReportingTaxonomiesType = field(
+    reporting_taxonomies: ReportingTaxonomiesType | None = field(
         default=None,
         metadata={
             "name": "ReportingTaxonomies",
@@ -463,7 +463,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    reporting_taxonomy_maps: None | ReportingTaxonomyMapsType = field(
+    reporting_taxonomy_maps: ReportingTaxonomyMapsType | None = field(
         default=None,
         metadata={
             "name": "ReportingTaxonomyMaps",
@@ -471,7 +471,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    representation_maps: None | RepresentationMapsType = field(
+    representation_maps: RepresentationMapsType | None = field(
         default=None,
         metadata={
             "name": "RepresentationMaps",
@@ -479,7 +479,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    ruleset_schemes: None | RulesetSchemesType = field(
+    ruleset_schemes: RulesetSchemesType | None = field(
         default=None,
         metadata={
             "name": "RulesetSchemes",
@@ -487,7 +487,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    structure_maps: None | StructureMapsType = field(
+    structure_maps: StructureMapsType | None = field(
         default=None,
         metadata={
             "name": "StructureMaps",
@@ -495,7 +495,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    transformation_schemes: None | TransformationSchemesType = field(
+    transformation_schemes: TransformationSchemesType | None = field(
         default=None,
         metadata={
             "name": "TransformationSchemes",
@@ -503,7 +503,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    user_defined_operator_schemes: None | UserDefinedOperatorSchemesType = (
+    user_defined_operator_schemes: UserDefinedOperatorSchemesType | None = (
         field(
             default=None,
             metadata={
@@ -513,7 +513,7 @@ class StructuresType:
             },
         )
     )
-    value_lists: None | ValueListsType = field(
+    value_lists: ValueListsType | None = field(
         default=None,
         metadata={
             "name": "ValueLists",
@@ -521,7 +521,7 @@ class StructuresType:
             "namespace": "http://www.sdmx.org/resources/sdmxml/schemas/v3_1/structure",
         },
     )
-    vtl_mapping_schemes: None | VtlMappingSchemesType = field(
+    vtl_mapping_schemes: VtlMappingSchemesType | None = field(
         default=None,
         metadata={
             "name": "VtlMappingSchemes",

@@ -33,7 +33,7 @@ class VmsTablePublication(PayloadPublication):
             "min_occurs": 1,
         },
     )
-    vms_table_publication_extension: None | ExtensionType = field(
+    vms_table_publication_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "vmsTablePublicationExtension",

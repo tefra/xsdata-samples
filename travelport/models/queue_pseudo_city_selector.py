@@ -16,7 +16,7 @@ class QueuePseudoCitySelector:
     class Meta:
         namespace = "http://www.travelport.com/schema/gdsQueue_v52_0"
 
-    queue_selector: None | QueueSelector1 = field(
+    queue_selector: QueueSelector1 | None = field(
         default=None,
         metadata={
             "name": "QueueSelector",
@@ -24,7 +24,7 @@ class QueuePseudoCitySelector:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    pseudo_city_code: None | str = field(
+    pseudo_city_code: str | None = field(
         default=None,
         metadata={
             "name": "PseudoCityCode",

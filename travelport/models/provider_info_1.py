@@ -44,7 +44,7 @@ class ProviderInfo1(TypeKeyElement1):
             "max_length": 10,
         }
     )
-    iatacode: None | str = field(
+    iatacode: str | None = field(
         default=None,
         metadata={
             "name": "IATACode",

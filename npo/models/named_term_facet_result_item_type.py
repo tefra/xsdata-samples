@@ -19,7 +19,7 @@ class NamedTermFacetResultItemType:
             "namespace": "urn:vpro:api:2013",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

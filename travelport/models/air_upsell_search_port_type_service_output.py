@@ -23,7 +23,7 @@ class AirUpsellSearchPortTypeServiceOutput:
 
     @dataclass(kw_only=True)
     class Body:
-        air_upsell_search_rsp: None | AirUpsellSearchRsp = field(
+        air_upsell_search_rsp: AirUpsellSearchRsp | None = field(
             default=None,
             metadata={
                 "name": "AirUpsellSearchRsp",
@@ -31,7 +31,7 @@ class AirUpsellSearchPortTypeServiceOutput:
                 "namespace": "http://www.travelport.com/schema/air_v52_0",
             },
         )
-        fault: None | AirUpsellSearchPortTypeServiceOutput.Body.Fault = field(
+        fault: AirUpsellSearchPortTypeServiceOutput.Body.Fault | None = field(
             default=None,
             metadata={
                 "name": "Fault",
@@ -53,7 +53,7 @@ class AirUpsellSearchPortTypeServiceOutput:
                     "namespace": "",
                 }
             )
-            faultactor: None | str = field(
+            faultactor: str | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -61,7 +61,7 @@ class AirUpsellSearchPortTypeServiceOutput:
                 },
             )
             detail: (
-                None | AirUpsellSearchPortTypeServiceOutput.Body.Fault.Detail
+                AirUpsellSearchPortTypeServiceOutput.Body.Fault.Detail | None
             ) = field(
                 default=None,
                 metadata={
@@ -72,7 +72,7 @@ class AirUpsellSearchPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: None | ErrorInfo1 = field(
+                error_info: ErrorInfo1 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",

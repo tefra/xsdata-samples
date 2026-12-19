@@ -298,7 +298,7 @@ obj = ExceptionCriteria(
                 value='EXCEEDS_EXCEPTION_VALUE'
             ),
             threshold_quantity=ThresholdQuantity(
-                value=Decimal('120000'),
+                value=Decimal(120000),
                 unit_code='KGM'
             ),
             exception_status_code=ExceptionStatusCode(
@@ -354,7 +354,7 @@ obj = ExceptionCriteria(
                 value='EXCEEDS_EXCEPTION_VALUE'
             ),
             threshold_quantity=ThresholdQuantity(
-                value=Decimal('120000'),
+                value=Decimal(120000),
                 unit_code='KGM'
             ),
             exception_status_code=ExceptionStatusCode(
@@ -392,7 +392,7 @@ obj = ExceptionCriteria(
                 value='EXCEEDS_EXCEPTION_VALUE'
             ),
             threshold_quantity=ThresholdQuantity(
-                value=Decimal('120000'),
+                value=Decimal(120000),
                 unit_code='KGM'
             ),
             exception_status_code=ExceptionStatusCode(
@@ -432,7 +432,7 @@ obj = ExceptionCriteria(
                     value='BUYER'
                 ),
                 time_delta_days_quantity=TimeDeltaDaysQuantity(
-                    value=Decimal('20')
+                    value=Decimal(20)
                 )
             )
         ),
@@ -444,7 +444,7 @@ obj = ExceptionCriteria(
                 value='EXCEEDS_EXCEPTION_VALUE'
             ),
             threshold_quantity=ThresholdQuantity(
-                value=Decimal('120000'),
+                value=Decimal(120000),
                 unit_code='KGM'
             ),
             exception_status_code=ExceptionStatusCode(
@@ -481,7 +481,7 @@ obj = ExceptionCriteria(
                     value='BUYER'
                 ),
                 time_delta_days_quantity=TimeDeltaDaysQuantity(
-                    value=Decimal('20')
+                    value=Decimal(20)
                 )
             )
         ),

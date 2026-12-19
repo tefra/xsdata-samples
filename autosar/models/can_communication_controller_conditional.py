@@ -40,7 +40,7 @@ class CanCommunicationControllerConditional:
     class Meta:
         name = "CAN-COMMUNICATION-CONTROLLER-CONDITIONAL"
 
-    wake_up_by_controller_supported: None | Boolean = field(
+    wake_up_by_controller_supported: Boolean | None = field(
         default=None,
         metadata={
             "name": "WAKE-UP-BY-CONTROLLER-SUPPORTED",
@@ -49,7 +49,7 @@ class CanCommunicationControllerConditional:
         },
     )
     can_controller_attributes: (
-        None | CanCommunicationControllerConditional.CanControllerAttributes
+        CanCommunicationControllerConditional.CanControllerAttributes | None
     ) = field(
         default=None,
         metadata={
@@ -58,7 +58,7 @@ class CanCommunicationControllerConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -66,14 +66,14 @@ class CanCommunicationControllerConditional:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -84,7 +84,7 @@ class CanCommunicationControllerConditional:
 
     @dataclass(kw_only=True)
     class CanControllerAttributes:
-        can_controller_configuration: None | CanControllerConfiguration = (
+        can_controller_configuration: CanControllerConfiguration | None = (
             field(
                 default=None,
                 metadata={
@@ -95,7 +95,7 @@ class CanCommunicationControllerConditional:
             )
         )
         can_controller_configuration_requirements: (
-            None | CanControllerConfigurationRequirements
+            CanControllerConfigurationRequirements | None
         ) = field(
             default=None,
             metadata={

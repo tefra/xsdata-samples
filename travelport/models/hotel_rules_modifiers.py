@@ -35,7 +35,7 @@ class HotelRulesModifiers:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    permitted_providers: None | PermittedProviders1 = field(
+    permitted_providers: PermittedProviders1 | None = field(
         default=None,
         metadata={
             "name": "PermittedProviders",
@@ -43,7 +43,7 @@ class HotelRulesModifiers:
             "namespace": "http://www.travelport.com/schema/common_v52_0",
         },
     )
-    number_of_children: None | NumberOfChildren = field(
+    number_of_children: NumberOfChildren | None = field(
         default=None,
         metadata={
             "name": "NumberOfChildren",
@@ -58,7 +58,7 @@ class HotelRulesModifiers:
             "max_occurs": 4,
         },
     )
-    rate_category: None | int = field(
+    rate_category: int | None = field(
         default=None,
         metadata={
             "name": "RateCategory",
@@ -74,7 +74,7 @@ class HotelRulesModifiers:
             "max_occurs": 2,
         },
     )
-    number_of_adults: None | int = field(
+    number_of_adults: int | None = field(
         default=None,
         metadata={
             "name": "NumberOfAdults",
@@ -88,14 +88,14 @@ class HotelRulesModifiers:
             "type": "Attribute",
         },
     )
-    total_occupants: None | int = field(
+    total_occupants: int | None = field(
         default=None,
         metadata={
             "name": "TotalOccupants",
             "type": "Attribute",
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",

@@ -111,7 +111,7 @@ class InternalTriggerOccurredEvent:
         }
     )
     short_name_fragments: (
-        None | InternalTriggerOccurredEvent.ShortNameFragments
+        InternalTriggerOccurredEvent.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -120,7 +120,7 @@ class InternalTriggerOccurredEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -128,7 +128,7 @@ class InternalTriggerOccurredEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -136,7 +136,7 @@ class InternalTriggerOccurredEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -144,7 +144,7 @@ class InternalTriggerOccurredEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -152,7 +152,7 @@ class InternalTriggerOccurredEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -160,7 +160,7 @@ class InternalTriggerOccurredEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | InternalTriggerOccurredEvent.Annotations = field(
+    annotations: InternalTriggerOccurredEvent.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -169,7 +169,7 @@ class InternalTriggerOccurredEvent:
         },
     )
     activation_reason_representation_ref: (
-        None | InternalTriggerOccurredEvent.ActivationReasonRepresentationRef
+        InternalTriggerOccurredEvent.ActivationReasonRepresentationRef | None
     ) = field(
         default=None,
         metadata={
@@ -179,7 +179,7 @@ class InternalTriggerOccurredEvent:
         },
     )
     disabled_mode_irefs: (
-        None | InternalTriggerOccurredEvent.DisabledModeIrefs
+        InternalTriggerOccurredEvent.DisabledModeIrefs | None
     ) = field(
         default=None,
         metadata={
@@ -188,7 +188,7 @@ class InternalTriggerOccurredEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    start_on_event_ref: None | InternalTriggerOccurredEvent.StartOnEventRef = (
+    start_on_event_ref: InternalTriggerOccurredEvent.StartOnEventRef | None = (
         field(
             default=None,
             metadata={
@@ -198,7 +198,7 @@ class InternalTriggerOccurredEvent:
             },
         )
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -206,7 +206,7 @@ class InternalTriggerOccurredEvent:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_source_ref: None | InternalTriggerOccurredEvent.EventSourceRef = (
+    event_source_ref: InternalTriggerOccurredEvent.EventSourceRef | None = (
         field(
             default=None,
             metadata={
@@ -216,14 +216,14 @@ class InternalTriggerOccurredEvent:
             },
         )
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -231,7 +231,7 @@ class InternalTriggerOccurredEvent:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

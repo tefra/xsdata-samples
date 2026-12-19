@@ -38,14 +38,14 @@ class Co2Emissions:
             "max_occurs": 99,
         },
     )
-    total_value: None | float = field(
+    total_value: float | None = field(
         default=None,
         metadata={
             "name": "TotalValue",
             "type": "Attribute",
         },
     )
-    unit: None | str = field(
+    unit: str | None = field(
         default=None,
         metadata={
             "name": "Unit",
@@ -54,7 +54,7 @@ class Co2Emissions:
             "max_length": 64,
         },
     )
-    category: None | str = field(
+    category: str | None = field(
         default=None,
         metadata={
             "name": "Category",
@@ -63,7 +63,7 @@ class Co2Emissions:
             "max_length": 64,
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",

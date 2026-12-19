@@ -119,7 +119,7 @@ class DiagnosticTroubleCodeUds:
         }
     )
     short_name_fragments: (
-        None | DiagnosticTroubleCodeUds.ShortNameFragments
+        DiagnosticTroubleCodeUds.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -128,7 +128,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -136,7 +136,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -144,7 +144,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -152,7 +152,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -160,7 +160,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -168,7 +168,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticTroubleCodeUds.Annotations = field(
+    annotations: DiagnosticTroubleCodeUds.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -176,7 +176,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -184,7 +184,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    consider_pto_status: None | Boolean = field(
+    consider_pto_status: Boolean | None = field(
         default=None,
         metadata={
             "name": "CONSIDER-PTO-STATUS",
@@ -192,7 +192,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    dtc_props_ref: None | DiagnosticTroubleCodeUds.DtcPropsRef = field(
+    dtc_props_ref: DiagnosticTroubleCodeUds.DtcPropsRef | None = field(
         default=None,
         metadata={
             "name": "DTC-PROPS-REF",
@@ -200,7 +200,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_obd_readiness_group: None | NmtokenString = field(
+    event_obd_readiness_group: NmtokenString | None = field(
         default=None,
         metadata={
             "name": "EVENT-OBD-READINESS-GROUP",
@@ -208,7 +208,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    functional_unit: None | PositiveInteger = field(
+    functional_unit: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "FUNCTIONAL-UNIT",
@@ -216,7 +216,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    severity: None | DiagnosticUdsSeverityEnum = field(
+    severity: DiagnosticUdsSeverityEnum | None = field(
         default=None,
         metadata={
             "name": "SEVERITY",
@@ -224,7 +224,7 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    uds_dtc_value: None | PositiveIntegerValueVariationPoint = field(
+    uds_dtc_value: PositiveIntegerValueVariationPoint | None = field(
         default=None,
         metadata={
             "name": "UDS-DTC-VALUE",
@@ -233,7 +233,7 @@ class DiagnosticTroubleCodeUds:
         },
     )
     wwh_obd_dtc_class: (
-        None | DiagnosticWwhObdDtcClassEnumValueVariationPoint
+        DiagnosticWwhObdDtcClassEnumValueVariationPoint | None
     ) = field(
         default=None,
         metadata={
@@ -242,14 +242,14 @@ class DiagnosticTroubleCodeUds:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -257,7 +257,7 @@ class DiagnosticTroubleCodeUds:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

@@ -205,7 +205,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | SwcServiceDependency.ShortNameFragments = (
+    short_name_fragments: SwcServiceDependency.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -215,7 +215,7 @@ class SwcServiceDependency:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -223,7 +223,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -231,7 +231,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -239,7 +239,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -247,7 +247,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -255,7 +255,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SwcServiceDependency.Annotations = field(
+    annotations: SwcServiceDependency.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -263,7 +263,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    assigned_data_types: None | SwcServiceDependency.AssignedDataTypes = field(
+    assigned_data_types: SwcServiceDependency.AssignedDataTypes | None = field(
         default=None,
         metadata={
             "name": "ASSIGNED-DATA-TYPES",
@@ -271,7 +271,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    symbolic_name_props: None | SymbolicNameProps = field(
+    symbolic_name_props: SymbolicNameProps | None = field(
         default=None,
         metadata={
             "name": "SYMBOLIC-NAME-PROPS",
@@ -279,7 +279,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    assigned_datas: None | SwcServiceDependency.AssignedDatas = field(
+    assigned_datas: SwcServiceDependency.AssignedDatas | None = field(
         default=None,
         metadata={
             "name": "ASSIGNED-DATAS",
@@ -287,7 +287,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    assigned_ports: None | SwcServiceDependency.AssignedPorts = field(
+    assigned_ports: SwcServiceDependency.AssignedPorts | None = field(
         default=None,
         metadata={
             "name": "ASSIGNED-PORTS",
@@ -296,7 +296,7 @@ class SwcServiceDependency:
         },
     )
     represented_port_group_ref: (
-        None | SwcServiceDependency.RepresentedPortGroupRef
+        SwcServiceDependency.RepresentedPortGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -305,7 +305,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_needs: None | SwcServiceDependency.ServiceNeeds = field(
+    service_needs: SwcServiceDependency.ServiceNeeds | None = field(
         default=None,
         metadata={
             "name": "SERVICE-NEEDS",
@@ -313,7 +313,7 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -321,14 +321,14 @@ class SwcServiceDependency:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -336,7 +336,7 @@ class SwcServiceDependency:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",
@@ -412,7 +412,7 @@ class SwcServiceDependency:
 
     @dataclass(kw_only=True)
     class ServiceNeeds:
-        bsw_mgr_needs: None | BswMgrNeeds = field(
+        bsw_mgr_needs: BswMgrNeeds | None = field(
             default=None,
             metadata={
                 "name": "BSW-MGR-NEEDS",
@@ -420,7 +420,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        com_mgr_user_needs: None | ComMgrUserNeeds = field(
+        com_mgr_user_needs: ComMgrUserNeeds | None = field(
             default=None,
             metadata={
                 "name": "COM-MGR-USER-NEEDS",
@@ -429,7 +429,7 @@ class SwcServiceDependency:
             },
         )
         crypto_certificate_key_slot_needs: (
-            None | CryptoCertificateKeySlotNeeds
+            CryptoCertificateKeySlotNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -438,7 +438,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        crypto_key_management_needs: None | CryptoKeyManagementNeeds = field(
+        crypto_key_management_needs: CryptoKeyManagementNeeds | None = field(
             default=None,
             metadata={
                 "name": "CRYPTO-KEY-MANAGEMENT-NEEDS",
@@ -446,7 +446,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        crypto_service_job_needs: None | CryptoServiceJobNeeds = field(
+        crypto_service_job_needs: CryptoServiceJobNeeds | None = field(
             default=None,
             metadata={
                 "name": "CRYPTO-SERVICE-JOB-NEEDS",
@@ -454,7 +454,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        crypto_service_needs: None | CryptoServiceNeeds = field(
+        crypto_service_needs: CryptoServiceNeeds | None = field(
             default=None,
             metadata={
                 "name": "CRYPTO-SERVICE-NEEDS",
@@ -463,7 +463,7 @@ class SwcServiceDependency:
             },
         )
         diagnostic_clear_condition_needs: (
-            None | DiagnosticClearConditionNeeds
+            DiagnosticClearConditionNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -473,7 +473,7 @@ class SwcServiceDependency:
             },
         )
         diagnostic_communication_manager_needs: (
-            None | DiagnosticCommunicationManagerNeeds
+            DiagnosticCommunicationManagerNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -482,7 +482,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_component_needs: None | DiagnosticComponentNeeds = field(
+        diagnostic_component_needs: DiagnosticComponentNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-COMPONENT-NEEDS",
@@ -490,7 +490,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_control_needs: None | DiagnosticControlNeeds = field(
+        diagnostic_control_needs: DiagnosticControlNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-CONTROL-NEEDS",
@@ -499,7 +499,7 @@ class SwcServiceDependency:
             },
         )
         diagnostic_enable_condition_needs: (
-            None | DiagnosticEnableConditionNeeds
+            DiagnosticEnableConditionNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -508,7 +508,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_event_info_needs: None | DiagnosticEventInfoNeeds = field(
+        diagnostic_event_info_needs: DiagnosticEventInfoNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-EVENT-INFO-NEEDS",
@@ -516,7 +516,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_event_manager_needs: None | DiagnosticEventManagerNeeds = (
+        diagnostic_event_manager_needs: DiagnosticEventManagerNeeds | None = (
             field(
                 default=None,
                 metadata={
@@ -526,7 +526,7 @@ class SwcServiceDependency:
                 },
             )
         )
-        diagnostic_event_needs: None | DiagnosticEventNeeds = field(
+        diagnostic_event_needs: DiagnosticEventNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-EVENT-NEEDS",
@@ -534,7 +534,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_generic_uds_needs: None | DiagnosticGenericUdsNeeds = field(
+        diagnostic_generic_uds_needs: DiagnosticGenericUdsNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-GENERIC-UDS-NEEDS",
@@ -542,7 +542,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_indicator_needs: None | DiagnosticIndicatorNeeds = field(
+        diagnostic_indicator_needs: DiagnosticIndicatorNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-INDICATOR-NEEDS",
@@ -550,7 +550,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_io_control_needs: None | DiagnosticIoControlNeeds = field(
+        diagnostic_io_control_needs: DiagnosticIoControlNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-IO-CONTROL-NEEDS",
@@ -559,7 +559,7 @@ class SwcServiceDependency:
             },
         )
         diagnostic_operation_cycle_needs: (
-            None | DiagnosticOperationCycleNeeds
+            DiagnosticOperationCycleNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -569,7 +569,7 @@ class SwcServiceDependency:
             },
         )
         diagnostic_request_file_transfer_needs: (
-            None | DiagnosticRequestFileTransferNeeds
+            DiagnosticRequestFileTransferNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -579,7 +579,7 @@ class SwcServiceDependency:
             },
         )
         diagnostic_response_on_event_needs: (
-            None | DiagnosticResponseOnEventNeeds
+            DiagnosticResponseOnEventNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -588,7 +588,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_routine_needs: None | DiagnosticRoutineNeeds = field(
+        diagnostic_routine_needs: DiagnosticRoutineNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-ROUTINE-NEEDS",
@@ -597,7 +597,7 @@ class SwcServiceDependency:
             },
         )
         diagnostic_storage_condition_needs: (
-            None | DiagnosticStorageConditionNeeds
+            DiagnosticStorageConditionNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -607,7 +607,7 @@ class SwcServiceDependency:
             },
         )
         diagnostic_upload_download_needs: (
-            None | DiagnosticUploadDownloadNeeds
+            DiagnosticUploadDownloadNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -616,7 +616,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        diagnostic_value_needs: None | DiagnosticValueNeeds = field(
+        diagnostic_value_needs: DiagnosticValueNeeds | None = field(
             default=None,
             metadata={
                 "name": "DIAGNOSTIC-VALUE-NEEDS",
@@ -625,7 +625,7 @@ class SwcServiceDependency:
             },
         )
         diagnostics_communication_security_needs: (
-            None | DiagnosticsCommunicationSecurityNeeds
+            DiagnosticsCommunicationSecurityNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -634,7 +634,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        dlt_user_needs: None | DltUserNeeds = field(
+        dlt_user_needs: DltUserNeeds | None = field(
             default=None,
             metadata={
                 "name": "DLT-USER-NEEDS",
@@ -642,7 +642,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        do_ip_activation_line_needs: None | DoIpActivationLineNeeds = field(
+        do_ip_activation_line_needs: DoIpActivationLineNeeds | None = field(
             default=None,
             metadata={
                 "name": "DO-IP-ACTIVATION-LINE-NEEDS",
@@ -650,7 +650,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        do_ip_gid_needs: None | DoIpGidNeeds = field(
+        do_ip_gid_needs: DoIpGidNeeds | None = field(
             default=None,
             metadata={
                 "name": "DO-IP-GID-NEEDS",
@@ -658,7 +658,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        do_ip_gid_synchronization_needs: None | DoIpGidSynchronizationNeeds = (
+        do_ip_gid_synchronization_needs: DoIpGidSynchronizationNeeds | None = (
             field(
                 default=None,
                 metadata={
@@ -668,7 +668,7 @@ class SwcServiceDependency:
                 },
             )
         )
-        do_ip_power_mode_status_needs: None | DoIpPowerModeStatusNeeds = field(
+        do_ip_power_mode_status_needs: DoIpPowerModeStatusNeeds | None = field(
             default=None,
             metadata={
                 "name": "DO-IP-POWER-MODE-STATUS-NEEDS",
@@ -677,7 +677,7 @@ class SwcServiceDependency:
             },
         )
         do_ip_routing_activation_authentication_needs: (
-            None | DoIpRoutingActivationAuthenticationNeeds
+            DoIpRoutingActivationAuthenticationNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -687,7 +687,7 @@ class SwcServiceDependency:
             },
         )
         do_ip_routing_activation_confirmation_needs: (
-            None | DoIpRoutingActivationConfirmationNeeds
+            DoIpRoutingActivationConfirmationNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -697,7 +697,7 @@ class SwcServiceDependency:
             },
         )
         dtc_status_change_notification_needs: (
-            None | DtcStatusChangeNotificationNeeds
+            DtcStatusChangeNotificationNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -706,7 +706,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        ecu_state_mgr_user_needs: None | EcuStateMgrUserNeeds = field(
+        ecu_state_mgr_user_needs: EcuStateMgrUserNeeds | None = field(
             default=None,
             metadata={
                 "name": "ECU-STATE-MGR-USER-NEEDS",
@@ -714,7 +714,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        error_tracer_needs: None | ErrorTracerNeeds = field(
+        error_tracer_needs: ErrorTracerNeeds | None = field(
             default=None,
             metadata={
                 "name": "ERROR-TRACER-NEEDS",
@@ -723,7 +723,7 @@ class SwcServiceDependency:
             },
         )
         function_inhibition_availability_needs: (
-            None | FunctionInhibitionAvailabilityNeeds
+            FunctionInhibitionAvailabilityNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -732,7 +732,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        function_inhibition_needs: None | FunctionInhibitionNeeds = field(
+        function_inhibition_needs: FunctionInhibitionNeeds | None = field(
             default=None,
             metadata={
                 "name": "FUNCTION-INHIBITION-NEEDS",
@@ -740,7 +740,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        further_action_byte_needs: None | FurtherActionByteNeeds = field(
+        further_action_byte_needs: FurtherActionByteNeeds | None = field(
             default=None,
             metadata={
                 "name": "FURTHER-ACTION-BYTE-NEEDS",
@@ -748,7 +748,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        global_supervision_needs: None | GlobalSupervisionNeeds = field(
+        global_supervision_needs: GlobalSupervisionNeeds | None = field(
             default=None,
             metadata={
                 "name": "GLOBAL-SUPERVISION-NEEDS",
@@ -756,7 +756,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        hardware_test_needs: None | HardwareTestNeeds = field(
+        hardware_test_needs: HardwareTestNeeds | None = field(
             default=None,
             metadata={
                 "name": "HARDWARE-TEST-NEEDS",
@@ -764,7 +764,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        ids_mgr_custom_timestamp_needs: None | IdsMgrCustomTimestampNeeds = (
+        ids_mgr_custom_timestamp_needs: IdsMgrCustomTimestampNeeds | None = (
             field(
                 default=None,
                 metadata={
@@ -774,7 +774,7 @@ class SwcServiceDependency:
                 },
             )
         )
-        ids_mgr_needs: None | IdsMgrNeeds = field(
+        ids_mgr_needs: IdsMgrNeeds | None = field(
             default=None,
             metadata={
                 "name": "IDS-MGR-NEEDS",
@@ -782,7 +782,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        indicator_status_needs: None | IndicatorStatusNeeds = field(
+        indicator_status_needs: IndicatorStatusNeeds | None = field(
             default=None,
             metadata={
                 "name": "INDICATOR-STATUS-NEEDS",
@@ -790,7 +790,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        j_1939_dcm_dm_19_support: None | J1939DcmDm19Support = field(
+        j_1939_dcm_dm_19_support: J1939DcmDm19Support | None = field(
             default=None,
             metadata={
                 "name": "J-1939-DCM-DM-19-SUPPORT",
@@ -799,7 +799,7 @@ class SwcServiceDependency:
             },
         )
         j_1939_rm_incoming_request_service_needs: (
-            None | J1939RmIncomingRequestServiceNeeds
+            J1939RmIncomingRequestServiceNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -809,7 +809,7 @@ class SwcServiceDependency:
             },
         )
         j_1939_rm_outgoing_request_service_needs: (
-            None | J1939RmOutgoingRequestServiceNeeds
+            J1939RmOutgoingRequestServiceNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -818,7 +818,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        nv_block_needs: None | NvBlockNeeds = field(
+        nv_block_needs: NvBlockNeeds | None = field(
             default=None,
             metadata={
                 "name": "NV-BLOCK-NEEDS",
@@ -826,7 +826,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        obd_control_service_needs: None | ObdControlServiceNeeds = field(
+        obd_control_service_needs: ObdControlServiceNeeds | None = field(
             default=None,
             metadata={
                 "name": "OBD-CONTROL-SERVICE-NEEDS",
@@ -834,7 +834,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        obd_info_service_needs: None | ObdInfoServiceNeeds = field(
+        obd_info_service_needs: ObdInfoServiceNeeds | None = field(
             default=None,
             metadata={
                 "name": "OBD-INFO-SERVICE-NEEDS",
@@ -842,7 +842,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        obd_monitor_service_needs: None | ObdMonitorServiceNeeds = field(
+        obd_monitor_service_needs: ObdMonitorServiceNeeds | None = field(
             default=None,
             metadata={
                 "name": "OBD-MONITOR-SERVICE-NEEDS",
@@ -850,7 +850,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        obd_pid_service_needs: None | ObdPidServiceNeeds = field(
+        obd_pid_service_needs: ObdPidServiceNeeds | None = field(
             default=None,
             metadata={
                 "name": "OBD-PID-SERVICE-NEEDS",
@@ -858,7 +858,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        obd_ratio_denominator_needs: None | ObdRatioDenominatorNeeds = field(
+        obd_ratio_denominator_needs: ObdRatioDenominatorNeeds | None = field(
             default=None,
             metadata={
                 "name": "OBD-RATIO-DENOMINATOR-NEEDS",
@@ -866,7 +866,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        obd_ratio_service_needs: None | ObdRatioServiceNeeds = field(
+        obd_ratio_service_needs: ObdRatioServiceNeeds | None = field(
             default=None,
             metadata={
                 "name": "OBD-RATIO-SERVICE-NEEDS",
@@ -875,7 +875,7 @@ class SwcServiceDependency:
             },
         )
         secure_on_board_communication_needs: (
-            None | SecureOnBoardCommunicationNeeds
+            SecureOnBoardCommunicationNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -885,7 +885,7 @@ class SwcServiceDependency:
             },
         )
         supervised_entity_checkpoint_needs: (
-            None | SupervisedEntityCheckpointNeeds
+            SupervisedEntityCheckpointNeeds | None
         ) = field(
             default=None,
             metadata={
@@ -894,7 +894,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        supervised_entity_needs: None | SupervisedEntityNeeds = field(
+        supervised_entity_needs: SupervisedEntityNeeds | None = field(
             default=None,
             metadata={
                 "name": "SUPERVISED-ENTITY-NEEDS",
@@ -902,7 +902,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        sync_time_base_mgr_user_needs: None | SyncTimeBaseMgrUserNeeds = field(
+        sync_time_base_mgr_user_needs: SyncTimeBaseMgrUserNeeds | None = field(
             default=None,
             metadata={
                 "name": "SYNC-TIME-BASE-MGR-USER-NEEDS",
@@ -910,7 +910,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        v_2_x_fac_user_needs: None | V2XFacUserNeeds = field(
+        v_2_x_fac_user_needs: V2XFacUserNeeds | None = field(
             default=None,
             metadata={
                 "name": "V-2-X-FAC-USER-NEEDS",
@@ -918,7 +918,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        v_2_x_m_user_needs: None | V2XMUserNeeds = field(
+        v_2_x_m_user_needs: V2XMUserNeeds | None = field(
             default=None,
             metadata={
                 "name": "V-2-X-M-USER-NEEDS",
@@ -926,7 +926,7 @@ class SwcServiceDependency:
                 "namespace": "http://autosar.org/schema/r4.0",
             },
         )
-        vendor_specific_service_needs: None | VendorSpecificServiceNeeds = (
+        vendor_specific_service_needs: VendorSpecificServiceNeeds | None = (
             field(
                 default=None,
                 metadata={
@@ -937,7 +937,7 @@ class SwcServiceDependency:
             )
         )
         warning_indicator_requested_bit_needs: (
-            None | WarningIndicatorRequestedBitNeeds
+            WarningIndicatorRequestedBitNeeds | None
         ) = field(
             default=None,
             metadata={

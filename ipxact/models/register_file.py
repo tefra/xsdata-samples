@@ -64,34 +64,34 @@ class RegisterFile:
             "type": "Element",
         }
     )
-    display_name: None | DisplayName = field(
+    display_name: DisplayName | None = field(
         default=None,
         metadata={
             "name": "displayName",
             "type": "Element",
         },
     )
-    short_description: None | ShortDescription = field(
+    short_description: ShortDescription | None = field(
         default=None,
         metadata={
             "name": "shortDescription",
             "type": "Element",
         },
     )
-    description: None | Description = field(
+    description: Description | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    access_handles: None | RegisterFile.AccessHandles = field(
+    access_handles: RegisterFile.AccessHandles | None = field(
         default=None,
         metadata={
             "name": "accessHandles",
             "type": "Element",
         },
     )
-    array: None | Array = field(
+    array: Array | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -104,7 +104,7 @@ class RegisterFile:
         }
     )
     register_file_definition_ref: (
-        None | RegisterFile.RegisterFileDefinitionRef
+        RegisterFile.RegisterFileDefinitionRef | None
     ) = field(
         default=None,
         metadata={
@@ -112,20 +112,20 @@ class RegisterFile:
             "type": "Element",
         },
     )
-    type_identifier: None | str = field(
+    type_identifier: str | None = field(
         default=None,
         metadata={
             "name": "typeIdentifier",
             "type": "Element",
         },
     )
-    range: None | UnsignedPositiveLongintExpression = field(
+    range: UnsignedPositiveLongintExpression | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    access_policies: None | AccessPolicies = field(
+    access_policies: AccessPolicies | None = field(
         default=None,
         metadata={
             "name": "accessPolicies",
@@ -145,20 +145,20 @@ class RegisterFile:
             "type": "Element",
         },
     )
-    parameters: None | Parameters = field(
+    parameters: Parameters | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    vendor_extensions: None | VendorExtensions = field(
+    vendor_extensions: VendorExtensions | None = field(
         default=None,
         metadata={
             "name": "vendorExtensions",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -220,34 +220,34 @@ class RegisterFile:
                 "type": "Element",
             }
         )
-        display_name: None | DisplayName = field(
+        display_name: DisplayName | None = field(
             default=None,
             metadata={
                 "name": "displayName",
                 "type": "Element",
             },
         )
-        short_description: None | ShortDescription = field(
+        short_description: ShortDescription | None = field(
             default=None,
             metadata={
                 "name": "shortDescription",
                 "type": "Element",
             },
         )
-        description: None | Description = field(
+        description: Description | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        access_handles: None | RegisterFile.Register.AccessHandles = field(
+        access_handles: RegisterFile.Register.AccessHandles | None = field(
             default=None,
             metadata={
                 "name": "accessHandles",
                 "type": "Element",
             },
         )
-        array: None | Array = field(
+        array: Array | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -260,7 +260,7 @@ class RegisterFile:
             }
         )
         register_definition_ref: (
-            None | RegisterFile.Register.RegisterDefinitionRef
+            RegisterFile.Register.RegisterDefinitionRef | None
         ) = field(
             default=None,
             metadata={
@@ -268,26 +268,26 @@ class RegisterFile:
                 "type": "Element",
             },
         )
-        type_identifier: None | str = field(
+        type_identifier: str | None = field(
             default=None,
             metadata={
                 "name": "typeIdentifier",
                 "type": "Element",
             },
         )
-        size: None | UnsignedPositiveIntExpression = field(
+        size: UnsignedPositiveIntExpression | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        volatile: None | Volatile = field(
+        volatile: Volatile | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        access_policies: None | AccessPolicies = field(
+        access_policies: AccessPolicies | None = field(
             default=None,
             metadata={
                 "name": "accessPolicies",
@@ -301,27 +301,27 @@ class RegisterFile:
                 "type": "Element",
             },
         )
-        alternate_registers: None | AlternateRegisters = field(
+        alternate_registers: AlternateRegisters | None = field(
             default=None,
             metadata={
                 "name": "alternateRegisters",
                 "type": "Element",
             },
         )
-        parameters: None | Parameters = field(
+        parameters: Parameters | None = field(
             default=None,
             metadata={
                 "type": "Element",
             },
         )
-        vendor_extensions: None | VendorExtensions = field(
+        vendor_extensions: VendorExtensions | None = field(
             default=None,
             metadata={
                 "name": "vendorExtensions",
                 "type": "Element",
             },
         )
-        id: None | str = field(
+        id: str | None = field(
             default=None,
             metadata={
                 "type": "Attribute",

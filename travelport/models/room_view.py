@@ -17,7 +17,7 @@ class RoomView:
     class Meta:
         namespace = "http://www.travelport.com/schema/hotel_v52_0"
 
-    code: None | int = field(
+    code: int | None = field(
         default=None,
         metadata={
             "name": "Code",

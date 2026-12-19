@@ -38,28 +38,28 @@ class TypeVoucherInformation6:
             "type": "Attribute",
         }
     )
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
             "type": "Attribute",
         },
     )
-    confirmation_number: None | str = field(
+    confirmation_number: str | None = field(
         default=None,
         metadata={
             "name": "ConfirmationNumber",
             "type": "Attribute",
         },
     )
-    account_name: None | str = field(
+    account_name: str | None = field(
         default=None,
         metadata={
             "name": "AccountName",
             "type": "Attribute",
         },
     )
-    number: None | str = field(
+    number: str | None = field(
         default=None,
         metadata={
             "name": "Number",

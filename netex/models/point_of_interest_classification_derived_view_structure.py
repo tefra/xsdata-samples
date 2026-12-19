@@ -17,7 +17,7 @@ class PointOfInterestClassificationDerivedViewStructure(DerivedViewStructure):
         name = "PointOfInterestClassification_DerivedViewStructure"
 
     point_of_interest_classification_ref: (
-        None | PointOfInterestClassificationRef
+        PointOfInterestClassificationRef | None
     ) = field(
         default=None,
         metadata={
@@ -26,7 +26,7 @@ class PointOfInterestClassificationDerivedViewStructure(DerivedViewStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",

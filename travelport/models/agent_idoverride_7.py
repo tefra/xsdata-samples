@@ -25,7 +25,7 @@ class AgentIdoverride7:
         name = "AgentIDOverride"
         namespace = "http://www.travelport.com/schema/common_v38_0"
 
-    supplier_code: None | str = field(
+    supplier_code: str | None = field(
         default=None,
         metadata={
             "name": "SupplierCode",

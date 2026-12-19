@@ -36,7 +36,7 @@ class ConfidenceInterval:
     class Meta:
         name = "CONFIDENCE-INTERVAL"
 
-    lower_bound: None | MultidimensionalTime = field(
+    lower_bound: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "LOWER-BOUND",
@@ -44,7 +44,7 @@ class ConfidenceInterval:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    propability: None | Float = field(
+    propability: Float | None = field(
         default=None,
         metadata={
             "name": "PROPABILITY",
@@ -52,7 +52,7 @@ class ConfidenceInterval:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_bound: None | MultidimensionalTime = field(
+    upper_bound: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "UPPER-BOUND",
@@ -60,14 +60,14 @@ class ConfidenceInterval:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

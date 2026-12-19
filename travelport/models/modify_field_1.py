@@ -89,7 +89,7 @@ class ModifyField1:
         name = "ModifyField"
         namespace = "http://www.travelport.com/schema/sharedUprofile_v20_0"
 
-    freeform_text_restriction: None | ModifyField1.FreeformTextRestriction = (
+    freeform_text_restriction: ModifyField1.FreeformTextRestriction | None = (
         field(
             default=None,
             metadata={
@@ -98,7 +98,7 @@ class ModifyField1:
             },
         )
     )
-    whole_number_restriction: None | ModifyField1.WholeNumberRestriction = (
+    whole_number_restriction: ModifyField1.WholeNumberRestriction | None = (
         field(
             default=None,
             metadata={
@@ -107,21 +107,21 @@ class ModifyField1:
             },
         )
     )
-    decimal_restriction: None | ModifyField1.DecimalRestriction = field(
+    decimal_restriction: ModifyField1.DecimalRestriction | None = field(
         default=None,
         metadata={
             "name": "DecimalRestriction",
             "type": "Element",
         },
     )
-    text_restriction: None | ModifyField1.TextRestriction = field(
+    text_restriction: ModifyField1.TextRestriction | None = field(
         default=None,
         metadata={
             "name": "TextRestriction",
             "type": "Element",
         },
     )
-    alpha_numeric_restriction: None | ModifyField1.AlphaNumericRestriction = (
+    alpha_numeric_restriction: ModifyField1.AlphaNumericRestriction | None = (
         field(
             default=None,
             metadata={
@@ -130,14 +130,14 @@ class ModifyField1:
             },
         )
     )
-    percentage_restriction: None | ModifyField1.PercentageRestriction = field(
+    percentage_restriction: ModifyField1.PercentageRestriction | None = field(
         default=None,
         metadata={
             "name": "PercentageRestriction",
             "type": "Element",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -152,7 +152,7 @@ class ModifyField1:
             "max_length": 128,
         }
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -181,7 +181,7 @@ class ModifyField1:
             "type": "Attribute",
         },
     )
-    default_value: None | str = field(
+    default_value: str | None = field(
         default=None,
         metadata={
             "name": "DefaultValue",
@@ -197,7 +197,7 @@ class ModifyField1:
             "type": "Attribute",
         },
     )
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",
@@ -211,14 +211,14 @@ class ModifyField1:
             "type": "Attribute",
         },
     )
-    min_occurs: None | int = field(
+    min_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MinOccurs",
             "type": "Attribute",
         },
     )
-    max_occurs: None | int = field(
+    max_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccurs",

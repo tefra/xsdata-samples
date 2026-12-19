@@ -26,7 +26,7 @@ class CompanyNamePrefType(CompanyNameType):
             "type": "Attribute",
         },
     )
-    type_value: None | CarrierType = field(
+    type_value: CarrierType | None = field(
         default=None,
         metadata={
             "name": "Type",

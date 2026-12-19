@@ -43,14 +43,14 @@ class FareComponentTaxesType:
             arrival_airport_code: Arrival point of flight segment.
         """
 
-        departure_airport_code: None | object = field(
+        departure_airport_code: object | None = field(
             default=None,
             metadata={
                 "name": "DepartureAirportCode",
                 "type": "Attribute",
             },
         )
-        arrival_airport_code: None | object = field(
+        arrival_airport_code: object | None = field(
             default=None,
             metadata={
                 "name": "ArrivalAirportCode",

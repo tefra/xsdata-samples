@@ -44,7 +44,7 @@ class Ipv4ArpProps:
     class Meta:
         name = "IPV-4-ARP-PROPS"
 
-    tcp_ip_arp_num_gratuitous_arp_on_startup: None | PositiveInteger = field(
+    tcp_ip_arp_num_gratuitous_arp_on_startup: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "TCP-IP-ARP-NUM-GRATUITOUS-ARP-ON-STARTUP",
@@ -52,7 +52,7 @@ class Ipv4ArpProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_ip_arp_packet_queue_enabled: None | Boolean = field(
+    tcp_ip_arp_packet_queue_enabled: Boolean | None = field(
         default=None,
         metadata={
             "name": "TCP-IP-ARP-PACKET-QUEUE-ENABLED",
@@ -60,7 +60,7 @@ class Ipv4ArpProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_ip_arp_request_timeout: None | TimeValue = field(
+    tcp_ip_arp_request_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TCP-IP-ARP-REQUEST-TIMEOUT",
@@ -68,7 +68,7 @@ class Ipv4ArpProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tcp_ip_arp_table_entry_timeout: None | TimeValue = field(
+    tcp_ip_arp_table_entry_timeout: TimeValue | None = field(
         default=None,
         metadata={
             "name": "TCP-IP-ARP-TABLE-ENTRY-TIMEOUT",
@@ -76,14 +76,14 @@ class Ipv4ArpProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -38,8 +38,7 @@ class LinkOnSectionVersionedChildStructure(
         name = "LinkOnSection_VersionedChildStructure"
 
     choice_1: (
-        None
-        | OnwardVehicleMeetingLinkRef
+        OnwardVehicleMeetingLinkRef
         | VehicleMeetingLinkRef
         | ServiceLinkRef
         | LineLinkRef
@@ -60,6 +59,7 @@ class LinkOnSectionVersionedChildStructure(
         | RoadElement
         | RailwayElement
         | ActivationLink
+        | None
     ) = field(
         default=None,
         metadata={
@@ -173,7 +173,7 @@ class LinkOnSectionVersionedChildStructure(
             ),
         },
     )
-    reverse: None | bool = field(
+    reverse: bool | None = field(
         default=None,
         metadata={
             "name": "Reverse",

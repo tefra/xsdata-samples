@@ -33,14 +33,14 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    repeat: None | RepeatType = field(
+    repeat: RepeatType | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:media:2009",
         },
     )
-    member_of: None | str = field(
+    member_of: str | None = field(
         default=None,
         metadata={
             "name": "memberOf",
@@ -48,7 +48,7 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    av_attributes: None | AvAttributesType = field(
+    av_attributes: AvAttributesType | None = field(
         default=None,
         metadata={
             "name": "avAttributes",
@@ -56,7 +56,7 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    text_subtitles: None | str = field(
+    text_subtitles: str | None = field(
         default=None,
         metadata={
             "name": "textSubtitles",
@@ -64,7 +64,7 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    text_page: None | str = field(
+    text_page: str | None = field(
         default=None,
         metadata={
             "name": "textPage",
@@ -85,7 +85,7 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         }
     )
-    offset: None | XmlDuration = field(
+    offset: XmlDuration | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -98,7 +98,7 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         }
     )
-    po_prog_id: None | str = field(
+    po_prog_id: str | None = field(
         default=None,
         metadata={
             "name": "poProgID",
@@ -106,7 +106,7 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    primary_lifestyle: None | str = field(
+    primary_lifestyle: str | None = field(
         default=None,
         metadata={
             "name": "primaryLifestyle",
@@ -114,7 +114,7 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    secondary_lifestyle: None | str = field(
+    secondary_lifestyle: str | None = field(
         default=None,
         metadata={
             "name": "secondaryLifestyle",
@@ -122,25 +122,25 @@ class ScheduleEventType:
             "namespace": "urn:vpro:media:2009",
         },
     )
-    imi: None | str = field(
+    imi: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    channel: None | ChannelEnum = field(
+    channel: ChannelEnum | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    net: None | str = field(
+    net: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    guide_day_attribute: None | XmlDate = field(
+    guide_day_attribute: XmlDate | None = field(
         default=None,
         metadata={
             "name": "guideDay",
@@ -162,7 +162,7 @@ class ScheduleEventType:
             "type": "Attribute",
         }
     )
-    type_value: None | ScheduleEventTypeEnum = field(
+    type_value: ScheduleEventTypeEnum | None = field(
         default=None,
         metadata={
             "name": "type",

@@ -68,7 +68,7 @@ class DateMapType(IdentifiableType):
             ),
         },
     )
-    resolve_period: None | ResolvePeriodType = field(
+    resolve_period: ResolvePeriodType | None = field(
         default=None,
         metadata={
             "name": "resolvePeriod",

@@ -19,14 +19,14 @@ class FareComponentBreakdownType:
         contract_id: Commission Contract ID
     """
 
-    fare_component_reference_id: None | int = field(
+    fare_component_reference_id: int | None = field(
         default=None,
         metadata={
             "name": "FareComponentReferenceID",
             "type": "Attribute",
         },
     )
-    fare_component_commission: None | Decimal = field(
+    fare_component_commission: Decimal | None = field(
         default=None,
         metadata={
             "name": "FareComponentCommission",
@@ -34,21 +34,21 @@ class FareComponentBreakdownType:
             "fraction_digits": 3,
         },
     )
-    rule_id: None | int = field(
+    rule_id: int | None = field(
         default=None,
         metadata={
             "name": "RuleID",
             "type": "Attribute",
         },
     )
-    program_id: None | int = field(
+    program_id: int | None = field(
         default=None,
         metadata={
             "name": "ProgramID",
             "type": "Attribute",
         },
     )
-    contract_id: None | int = field(
+    contract_id: int | None = field(
         default=None,
         metadata={
             "name": "ContractID",

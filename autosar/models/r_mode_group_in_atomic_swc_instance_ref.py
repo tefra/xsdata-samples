@@ -34,7 +34,7 @@ class RModeGroupInAtomicSwcInstanceRef:
         name = "R-MODE-GROUP-IN-ATOMIC-SWC-INSTANCE-REF"
 
     context_r_port_ref: (
-        None | RModeGroupInAtomicSwcInstanceRef.ContextRPortRef
+        RModeGroupInAtomicSwcInstanceRef.ContextRPortRef | None
     ) = field(
         default=None,
         metadata={
@@ -44,7 +44,7 @@ class RModeGroupInAtomicSwcInstanceRef:
         },
     )
     target_mode_group_ref: (
-        None | RModeGroupInAtomicSwcInstanceRef.TargetModeGroupRef
+        RModeGroupInAtomicSwcInstanceRef.TargetModeGroupRef | None
     ) = field(
         default=None,
         metadata={
@@ -53,14 +53,14 @@ class RModeGroupInAtomicSwcInstanceRef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -25,14 +25,14 @@ class TypeTransactionsAllowed4(TypeBookingTransactionsAllowed4):
     class Meta:
         name = "typeTransactionsAllowed"
 
-    shopping_enabled: None | bool = field(
+    shopping_enabled: bool | None = field(
         default=None,
         metadata={
             "name": "ShoppingEnabled",
             "type": "Attribute",
         },
     )
-    pricing_enabled: None | bool = field(
+    pricing_enabled: bool | None = field(
         default=None,
         metadata={
             "name": "PricingEnabled",

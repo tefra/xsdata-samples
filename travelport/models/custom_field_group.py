@@ -83,14 +83,14 @@ class CustomFieldGroup:
             "max_length": 128,
         }
     )
-    display_order: None | int = field(
+    display_order: int | None = field(
         default=None,
         metadata={
             "name": "DisplayOrder",
             "type": "Attribute",
         },
     )
-    description: None | str = field(
+    description: str | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -99,7 +99,7 @@ class CustomFieldGroup:
             "max_length": 255,
         },
     )
-    label: None | str = field(
+    label: str | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -120,28 +120,28 @@ class CustomFieldGroup:
             "type": "Attribute",
         },
     )
-    min_occurs: None | int = field(
+    min_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MinOccurs",
             "type": "Attribute",
         },
     )
-    max_occurs: None | int = field(
+    max_occurs: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccurs",
             "type": "Attribute",
         },
     )
-    min_occurs_override: None | int = field(
+    min_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MinOccursOverride",
             "type": "Attribute",
         },
     )
-    max_occurs_override: None | int = field(
+    max_occurs_override: int | None = field(
         default=None,
         metadata={
             "name": "MaxOccursOverride",
@@ -155,7 +155,7 @@ class CustomFieldGroup:
             "type": "Attribute",
         },
     )
-    read_only: None | bool = field(
+    read_only: bool | None = field(
         default=None,
         metadata={
             "name": "ReadOnly",

@@ -86,7 +86,7 @@ class IoHwAbstractionServerAnnotation:
     class Meta:
         name = "IO-HW-ABSTRACTION-SERVER-ANNOTATION"
 
-    label: None | MultilanguageLongName = field(
+    label: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LABEL",
@@ -94,7 +94,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_origin: None | String = field(
+    annotation_origin: String | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-ORIGIN",
@@ -102,7 +102,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotation_text: None | DocumentationBlock = field(
+    annotation_text: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "ANNOTATION-TEXT",
@@ -110,7 +110,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    age: None | MultidimensionalTime = field(
+    age: MultidimensionalTime | None = field(
         default=None,
         metadata={
             "name": "AGE",
@@ -118,7 +118,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    argument_ref: None | IoHwAbstractionServerAnnotation.ArgumentRef = field(
+    argument_ref: IoHwAbstractionServerAnnotation.ArgumentRef | None = field(
         default=None,
         metadata={
             "name": "ARGUMENT-REF",
@@ -126,7 +126,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    bsw_resolution: None | Float = field(
+    bsw_resolution: Float | None = field(
         default=None,
         metadata={
             "name": "BSW-RESOLUTION",
@@ -134,7 +134,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    data_element_ref: None | IoHwAbstractionServerAnnotation.DataElementRef = (
+    data_element_ref: IoHwAbstractionServerAnnotation.DataElementRef | None = (
         field(
             default=None,
             metadata={
@@ -145,7 +145,7 @@ class IoHwAbstractionServerAnnotation:
         )
     )
     failure_monitoring_ref: (
-        None | IoHwAbstractionServerAnnotation.FailureMonitoringRef
+        IoHwAbstractionServerAnnotation.FailureMonitoringRef | None
     ) = field(
         default=None,
         metadata={
@@ -154,7 +154,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    filtering_debouncing: None | FilterDebouncingEnum = field(
+    filtering_debouncing: FilterDebouncingEnum | None = field(
         default=None,
         metadata={
             "name": "FILTERING-DEBOUNCING",
@@ -162,7 +162,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    pulse_test: None | PulseTestEnum = field(
+    pulse_test: PulseTestEnum | None = field(
         default=None,
         metadata={
             "name": "PULSE-TEST",
@@ -170,7 +170,7 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    trigger_ref: None | IoHwAbstractionServerAnnotation.TriggerRef = field(
+    trigger_ref: IoHwAbstractionServerAnnotation.TriggerRef | None = field(
         default=None,
         metadata={
             "name": "TRIGGER-REF",
@@ -178,14 +178,14 @@ class IoHwAbstractionServerAnnotation:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

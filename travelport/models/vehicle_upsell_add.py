@@ -23,7 +23,7 @@ class VehicleUpsellAdd:
             "type": "Element",
         }
     )
-    vehicle_upsell_offer: None | VehicleUpsellOffer = field(
+    vehicle_upsell_offer: VehicleUpsellOffer | None = field(
         default=None,
         metadata={
             "name": "VehicleUpsellOffer",

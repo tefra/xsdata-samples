@@ -52,7 +52,7 @@ class TlvDataIdDefinition:
     class Meta:
         name = "TLV-DATA-ID-DEFINITION"
 
-    id: None | PositiveInteger = field(
+    id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "ID",
@@ -60,7 +60,7 @@ class TlvDataIdDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tlv_argument_ref: None | TlvDataIdDefinition.TlvArgumentRef = field(
+    tlv_argument_ref: TlvDataIdDefinition.TlvArgumentRef | None = field(
         default=None,
         metadata={
             "name": "TLV-ARGUMENT-REF",
@@ -69,7 +69,7 @@ class TlvDataIdDefinition:
         },
     )
     tlv_implementation_data_type_element_ref: (
-        None | TlvDataIdDefinition.TlvImplementationDataTypeElementRef
+        TlvDataIdDefinition.TlvImplementationDataTypeElementRef | None
     ) = field(
         default=None,
         metadata={
@@ -78,7 +78,7 @@ class TlvDataIdDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tlv_record_element_ref: None | TlvDataIdDefinition.TlvRecordElementRef = (
+    tlv_record_element_ref: TlvDataIdDefinition.TlvRecordElementRef | None = (
         field(
             default=None,
             metadata={
@@ -88,7 +88,7 @@ class TlvDataIdDefinition:
             },
         )
     )
-    tlv_sub_element_ref: None | TlvDataIdDefinition.TlvSubElementRef = field(
+    tlv_sub_element_ref: TlvDataIdDefinition.TlvSubElementRef | None = field(
         default=None,
         metadata={
             "name": "TLV-SUB-ELEMENT-REF",
@@ -96,14 +96,14 @@ class TlvDataIdDefinition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

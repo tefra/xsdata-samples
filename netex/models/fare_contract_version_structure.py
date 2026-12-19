@@ -21,7 +21,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "FareContract_VersionStructure"
 
-    name: None | MultilingualString = field(
+    name: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Name",
@@ -29,7 +29,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -37,7 +37,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    start_date: None | XmlDateTime = field(
+    start_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "StartDate",
@@ -45,7 +45,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    end_date: None | XmlDateTime = field(
+    end_date: XmlDateTime | None = field(
         default=None,
         metadata={
             "name": "EndDate",
@@ -53,7 +53,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    status: None | str = field(
+    status: str | None = field(
         default=None,
         metadata={
             "name": "Status",
@@ -61,7 +61,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_ref: None | CustomerRef = field(
+    customer_ref: CustomerRef | None = field(
         default=None,
         metadata={
             "name": "CustomerRef",
@@ -69,7 +69,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    customer_account_ref: None | CustomerAccountRef = field(
+    customer_account_ref: CustomerAccountRef | None = field(
         default=None,
         metadata={
             "name": "CustomerAccountRef",
@@ -77,7 +77,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    type_of_fare_contract_ref: None | TypeOfFareContractRef = field(
+    type_of_fare_contract_ref: TypeOfFareContractRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfFareContractRef",
@@ -85,7 +85,7 @@ class FareContractVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    fare_contract_entries: None | FareContractEntriesRelStructure = field(
+    fare_contract_entries: FareContractEntriesRelStructure | None = field(
         default=None,
         metadata={
             "name": "fareContractEntries",

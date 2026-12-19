@@ -102,7 +102,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | HwAttributeDef.ShortNameFragments = field(
+    short_name_fragments: HwAttributeDef.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -110,7 +110,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -118,7 +118,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -126,7 +126,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -134,7 +134,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -142,7 +142,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -150,7 +150,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | HwAttributeDef.Annotations = field(
+    annotations: HwAttributeDef.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -158,7 +158,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    hw_attribute_literals: None | HwAttributeDef.HwAttributeLiterals = field(
+    hw_attribute_literals: HwAttributeDef.HwAttributeLiterals | None = field(
         default=None,
         metadata={
             "name": "HW-ATTRIBUTE-LITERALS",
@@ -166,7 +166,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    is_required: None | Boolean = field(
+    is_required: Boolean | None = field(
         default=None,
         metadata={
             "name": "IS-REQUIRED",
@@ -174,7 +174,7 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    unit_ref: None | HwAttributeDef.UnitRef = field(
+    unit_ref: HwAttributeDef.UnitRef | None = field(
         default=None,
         metadata={
             "name": "UNIT-REF",
@@ -182,14 +182,14 @@ class HwAttributeDef:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -197,7 +197,7 @@ class HwAttributeDef:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

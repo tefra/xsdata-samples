@@ -19,7 +19,7 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class EngineeringType:
-    signoff_date: None | DateTimeType = field(
+    signoff_date: DateTimeType | None = field(
         default=None,
         metadata={
             "name": "SignoffDate",
@@ -27,7 +27,7 @@ class EngineeringType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    test_commission_days: None | NumberType = field(
+    test_commission_days: NumberType | None = field(
         default=None,
         metadata={
             "name": "TestCommissionDays",
@@ -35,7 +35,7 @@ class EngineeringType:
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
         },
     )
-    maintenance_record: None | EngineeringMaintenanceType = field(
+    maintenance_record: EngineeringMaintenanceType | None = field(
         default=None,
         metadata={
             "name": "MaintenanceRecord",

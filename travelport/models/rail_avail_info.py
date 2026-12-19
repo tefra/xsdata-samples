@@ -21,7 +21,7 @@ class RailAvailInfo:
     class Meta:
         namespace = "http://www.travelport.com/schema/rail_v52_0"
 
-    class_code: None | str = field(
+    class_code: str | None = field(
         default=None,
         metadata={
             "name": "ClassCode",
@@ -30,14 +30,14 @@ class RailAvailInfo:
             "max_length": 8,
         },
     )
-    quantity: None | int = field(
+    quantity: int | None = field(
         default=None,
         metadata={
             "name": "Quantity",
             "type": "Attribute",
         },
     )
-    cabin_class: None | str = field(
+    cabin_class: str | None = field(
         default=None,
         metadata={
             "name": "CabinClass",

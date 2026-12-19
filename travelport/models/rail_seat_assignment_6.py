@@ -43,7 +43,7 @@ class RailSeatAssignment6:
             "max_occurs": 999,
         },
     )
-    key: None | str = field(
+    key: str | None = field(
         default=None,
         metadata={
             "name": "Key",
@@ -64,28 +64,28 @@ class RailSeatAssignment6:
             "type": "Attribute",
         }
     )
-    rail_segment_ref: None | str = field(
+    rail_segment_ref: str | None = field(
         default=None,
         metadata={
             "name": "RailSegmentRef",
             "type": "Attribute",
         },
     )
-    coach_number: None | str = field(
+    coach_number: str | None = field(
         default=None,
         metadata={
             "name": "CoachNumber",
             "type": "Attribute",
         },
     )
-    el_stat: None | TypeElementStatus7 = field(
+    el_stat: TypeElementStatus7 | None = field(
         default=None,
         metadata={
             "name": "ElStat",
             "type": "Attribute",
         },
     )
-    key_override: None | bool = field(
+    key_override: bool | None = field(
         default=None,
         metadata={
             "name": "KeyOverride",

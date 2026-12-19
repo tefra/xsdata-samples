@@ -17,7 +17,7 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
     class Meta:
         name = "TrainComponent_VersionStructure"
 
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -25,7 +25,7 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    description: None | MultilingualString = field(
+    description: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Description",
@@ -33,7 +33,7 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    train_ref: None | TrainRef = field(
+    train_ref: TrainRef | None = field(
         default=None,
         metadata={
             "name": "TrainRef",
@@ -42,7 +42,7 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
         },
     )
     train_element_ref_or_train_element: (
-        None | TrainElementRef | TrainElement
+        TrainElementRef | TrainElement | None
     ) = field(
         default=None,
         metadata={
@@ -61,7 +61,7 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
             ),
         },
     )
-    operational_orientation: None | VehicleOrientationEnumeration = field(
+    operational_orientation: VehicleOrientationEnumeration | None = field(
         default=None,
         metadata={
             "name": "OperationalOrientation",
@@ -70,7 +70,7 @@ class TrainComponentVersionStructure(DataManagedObjectStructure):
             "empty_value": "forwards",
         },
     )
-    order: None | int = field(
+    order: int | None = field(
         default=None,
         metadata={
             "type": "Attribute",

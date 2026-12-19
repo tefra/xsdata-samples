@@ -44,7 +44,7 @@ class InstantiationTimingEventProps:
     class Meta:
         name = "INSTANTIATION-TIMING-EVENT-PROPS"
 
-    refined_event_iref: None | InstanceEventInCompositionInstanceRef = field(
+    refined_event_iref: InstanceEventInCompositionInstanceRef | None = field(
         default=None,
         metadata={
             "name": "REFINED-EVENT-IREF",
@@ -52,7 +52,7 @@ class InstantiationTimingEventProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    short_label: None | Identifier = field(
+    short_label: Identifier | None = field(
         default=None,
         metadata={
             "name": "SHORT-LABEL",
@@ -60,7 +60,7 @@ class InstantiationTimingEventProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -68,7 +68,7 @@ class InstantiationTimingEventProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    period: None | TimeValue = field(
+    period: TimeValue | None = field(
         default=None,
         metadata={
             "name": "PERIOD",
@@ -76,14 +76,14 @@ class InstantiationTimingEventProps:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

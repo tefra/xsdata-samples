@@ -12,21 +12,21 @@ class DateRangeFacetItemType:
     class Meta:
         name = "dateRangeFacetItemType"
 
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    begin: None | XmlDateTime = field(
+    begin: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "urn:vpro:api:2013",
         },
     )
-    end: None | XmlDateTime = field(
+    end: XmlDateTime | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -350,13 +350,13 @@ class TDefinitions:
             "namespace": "http://www.omg.org/spec/BPMN/20100524/MODEL",
         },
     )
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    name: None | str = field(
+    name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
@@ -382,13 +382,13 @@ class TDefinitions:
             "type": "Attribute",
         },
     )
-    exporter: None | str = field(
+    exporter: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
         },
     )
-    exporter_version: None | str = field(
+    exporter_version: str | None = field(
         default=None,
         metadata={
             "name": "exporterVersion",

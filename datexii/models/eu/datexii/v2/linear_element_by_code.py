@@ -30,7 +30,7 @@ class LinearElementByCode(LinearElement):
             "max_length": 1024,
         }
     )
-    linear_element_by_code_extension: None | ExtensionType = field(
+    linear_element_by_code_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "linearElementByCodeExtension",

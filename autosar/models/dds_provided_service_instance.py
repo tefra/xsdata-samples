@@ -130,7 +130,7 @@ class DdsProvidedServiceInstance:
         }
     )
     short_name_fragments: (
-        None | DdsProvidedServiceInstance.ShortNameFragments
+        DdsProvidedServiceInstance.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -139,7 +139,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -147,7 +147,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -155,7 +155,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -163,7 +163,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -171,7 +171,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -179,7 +179,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DdsProvidedServiceInstance.Annotations = field(
+    annotations: DdsProvidedServiceInstance.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -187,7 +187,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -196,7 +196,7 @@ class DdsProvidedServiceInstance:
         },
     )
     e_2_e_event_protection_propss: (
-        None | DdsProvidedServiceInstance.E2EEventProtectionPropss
+        DdsProvidedServiceInstance.E2EEventProtectionPropss | None
     ) = field(
         default=None,
         metadata={
@@ -206,7 +206,7 @@ class DdsProvidedServiceInstance:
         },
     )
     e_2_e_method_protection_propss: (
-        None | DdsProvidedServiceInstance.E2EMethodProtectionPropss
+        DdsProvidedServiceInstance.E2EMethodProtectionPropss | None
     ) = field(
         default=None,
         metadata={
@@ -215,7 +215,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    secure_com_configs: None | DdsProvidedServiceInstance.SecureComConfigs = (
+    secure_com_configs: DdsProvidedServiceInstance.SecureComConfigs | None = (
         field(
             default=None,
             metadata={
@@ -226,7 +226,7 @@ class DdsProvidedServiceInstance:
         )
     )
     service_interface_deployment_ref: (
-        None | DdsProvidedServiceInstance.ServiceInterfaceDeploymentRef
+        DdsProvidedServiceInstance.ServiceInterfaceDeploymentRef | None
     ) = field(
         default=None,
         metadata={
@@ -235,7 +235,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    qos_profile: None | String = field(
+    qos_profile: String | None = field(
         default=None,
         metadata={
             "name": "QOS-PROFILE",
@@ -243,7 +243,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    domain_id: None | Integer = field(
+    domain_id: Integer | None = field(
         default=None,
         metadata={
             "name": "DOMAIN-ID",
@@ -251,7 +251,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_qos_propss: None | DdsProvidedServiceInstance.EventQosPropss = field(
+    event_qos_propss: DdsProvidedServiceInstance.EventQosPropss | None = field(
         default=None,
         metadata={
             "name": "EVENT-QOS-PROPSS",
@@ -260,7 +260,7 @@ class DdsProvidedServiceInstance:
         },
     )
     field_notifier_qos_propss: (
-        None | DdsProvidedServiceInstance.FieldNotifierQosPropss
+        DdsProvidedServiceInstance.FieldNotifierQosPropss | None
     ) = field(
         default=None,
         metadata={
@@ -269,7 +269,7 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    service_instance_id: None | PositiveInteger = field(
+    service_instance_id: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "SERVICE-INSTANCE-ID",
@@ -277,14 +277,14 @@ class DdsProvidedServiceInstance:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -292,7 +292,7 @@ class DdsProvidedServiceInstance:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

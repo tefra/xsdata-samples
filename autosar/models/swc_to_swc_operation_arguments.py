@@ -44,7 +44,7 @@ class SwcToSwcOperationArguments:
     class Meta:
         name = "SWC-TO-SWC-OPERATION-ARGUMENTS"
 
-    direction: None | SwcToSwcOperationArgumentsDirectionEnum = field(
+    direction: SwcToSwcOperationArgumentsDirectionEnum | None = field(
         default=None,
         metadata={
             "name": "DIRECTION",
@@ -52,7 +52,7 @@ class SwcToSwcOperationArguments:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    operation_irefs: None | SwcToSwcOperationArguments.OperationIrefs = field(
+    operation_irefs: SwcToSwcOperationArguments.OperationIrefs | None = field(
         default=None,
         metadata={
             "name": "OPERATION-IREFS",
@@ -60,14 +60,14 @@ class SwcToSwcOperationArguments:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

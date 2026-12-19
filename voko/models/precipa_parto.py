@@ -12,19 +12,19 @@ class PrecipaParto:
     class Meta:
         name = "precipa-parto"
 
-    parto: None | Parto = field(
+    parto: Parto | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    sekcio: None | Sekcio = field(
+    sekcio: Sekcio | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    art: None | Art = field(
+    art: Art | None = field(
         default=None,
         metadata={
             "type": "Element",

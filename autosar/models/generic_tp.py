@@ -29,7 +29,7 @@ class GenericTp:
     class Meta:
         name = "GENERIC-TP"
 
-    tp_address: None | String = field(
+    tp_address: String | None = field(
         default=None,
         metadata={
             "name": "TP-ADDRESS",
@@ -37,7 +37,7 @@ class GenericTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    tp_technology: None | String = field(
+    tp_technology: String | None = field(
         default=None,
         metadata={
             "name": "TP-TECHNOLOGY",
@@ -45,14 +45,14 @@ class GenericTp:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

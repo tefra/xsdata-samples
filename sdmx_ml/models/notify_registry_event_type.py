@@ -46,9 +46,9 @@ class NotifyRegistryEventType:
         }
     )
     object_urn_or_registration_id: (
-        None
-        | NotifyRegistryEventType.ObjectUrn
+        NotifyRegistryEventType.ObjectUrn
         | NotifyRegistryEventType.RegistrationId
+        | None
     ) = field(
         default=None,
         metadata={
@@ -84,7 +84,7 @@ class NotifyRegistryEventType:
         }
     )
     structural_event_or_registration_event: (
-        None | StructuralEventType | RegistrationEventType
+        StructuralEventType | RegistrationEventType | None
     ) = field(
         default=None,
         metadata={

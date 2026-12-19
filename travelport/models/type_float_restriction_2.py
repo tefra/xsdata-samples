@@ -23,7 +23,7 @@ class TypeFloatRestriction2:
     class Meta:
         name = "typeFloatRestriction"
 
-    min_value: None | float = field(
+    min_value: float | None = field(
         default=None,
         metadata={
             "name": "MinValue",
@@ -31,7 +31,7 @@ class TypeFloatRestriction2:
             "max_inclusive": 9999999.0,
         },
     )
-    max_value: None | float = field(
+    max_value: float | None = field(
         default=None,
         metadata={
             "name": "MaxValue",

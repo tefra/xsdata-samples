@@ -103,7 +103,7 @@ class DiagnosticDataTransfer:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: None | DiagnosticDataTransfer.ShortNameFragments = (
+    short_name_fragments: DiagnosticDataTransfer.ShortNameFragments | None = (
         field(
             default=None,
             metadata={
@@ -113,7 +113,7 @@ class DiagnosticDataTransfer:
             },
         )
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -121,7 +121,7 @@ class DiagnosticDataTransfer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -129,7 +129,7 @@ class DiagnosticDataTransfer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -137,7 +137,7 @@ class DiagnosticDataTransfer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -145,7 +145,7 @@ class DiagnosticDataTransfer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -153,7 +153,7 @@ class DiagnosticDataTransfer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | DiagnosticDataTransfer.Annotations = field(
+    annotations: DiagnosticDataTransfer.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -161,7 +161,7 @@ class DiagnosticDataTransfer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    variation_point: None | VariationPoint = field(
+    variation_point: VariationPoint | None = field(
         default=None,
         metadata={
             "name": "VARIATION-POINT",
@@ -170,7 +170,7 @@ class DiagnosticDataTransfer:
         },
     )
     access_permission_ref: (
-        None | DiagnosticDataTransfer.AccessPermissionRef
+        DiagnosticDataTransfer.AccessPermissionRef | None
     ) = field(
         default=None,
         metadata={
@@ -180,7 +180,7 @@ class DiagnosticDataTransfer:
         },
     )
     data_transfer_class_ref: (
-        None | DiagnosticDataTransfer.DataTransferClassRef
+        DiagnosticDataTransfer.DataTransferClassRef | None
     ) = field(
         default=None,
         metadata={
@@ -189,14 +189,14 @@ class DiagnosticDataTransfer:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -204,7 +204,7 @@ class DiagnosticDataTransfer:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

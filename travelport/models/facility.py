@@ -116,7 +116,7 @@ class Facility:
             "max_occurs": 999,
         },
     )
-    emd: None | Emd = field(
+    emd: Emd | None = field(
         default=None,
         metadata={
             "name": "EMD",
@@ -132,7 +132,7 @@ class Facility:
             "max_occurs": 999,
         },
     )
-    tour_code: None | TourCode = field(
+    tour_code: TourCode | None = field(
         default=None,
         metadata={
             "name": "TourCode",
@@ -145,35 +145,35 @@ class Facility:
             "type": "Attribute",
         }
     )
-    seat_code: None | str = field(
+    seat_code: str | None = field(
         default=None,
         metadata={
             "name": "SeatCode",
             "type": "Attribute",
         },
     )
-    availability: None | TypeSeatAvailability = field(
+    availability: TypeSeatAvailability | None = field(
         default=None,
         metadata={
             "name": "Availability",
             "type": "Attribute",
         },
     )
-    seat_price: None | str = field(
+    seat_price: str | None = field(
         default=None,
         metadata={
             "name": "SeatPrice",
             "type": "Attribute",
         },
     )
-    paid: None | bool = field(
+    paid: bool | None = field(
         default=None,
         metadata={
             "name": "Paid",
             "type": "Attribute",
         },
     )
-    service_sub_code: None | str = field(
+    service_sub_code: str | None = field(
         default=None,
         metadata={
             "name": "ServiceSubCode",
@@ -181,7 +181,7 @@ class Facility:
             "max_length": 3,
         },
     )
-    ssrcode: None | str = field(
+    ssrcode: str | None = field(
         default=None,
         metadata={
             "name": "SSRCode",
@@ -190,7 +190,7 @@ class Facility:
             "max_length": 4,
         },
     )
-    issuance_reason: None | str = field(
+    issuance_reason: str | None = field(
         default=None,
         metadata={
             "name": "IssuanceReason",
@@ -199,70 +199,70 @@ class Facility:
             "max_length": 1,
         },
     )
-    base_seat_price: None | str = field(
+    base_seat_price: str | None = field(
         default=None,
         metadata={
             "name": "BaseSeatPrice",
             "type": "Attribute",
         },
     )
-    taxes: None | str = field(
+    taxes: str | None = field(
         default=None,
         metadata={
             "name": "Taxes",
             "type": "Attribute",
         },
     )
-    quantity: None | int = field(
+    quantity: int | None = field(
         default=None,
         metadata={
             "name": "Quantity",
             "type": "Attribute",
         },
     )
-    sequence_number: None | int = field(
+    sequence_number: int | None = field(
         default=None,
         metadata={
             "name": "SequenceNumber",
             "type": "Attribute",
         },
     )
-    inclusive_of_tax: None | bool = field(
+    inclusive_of_tax: bool | None = field(
         default=None,
         metadata={
             "name": "InclusiveOfTax",
             "type": "Attribute",
         },
     )
-    interline_settlement_allowed: None | bool = field(
+    interline_settlement_allowed: bool | None = field(
         default=None,
         metadata={
             "name": "InterlineSettlementAllowed",
             "type": "Attribute",
         },
     )
-    geography_specification: None | str = field(
+    geography_specification: str | None = field(
         default=None,
         metadata={
             "name": "GeographySpecification",
             "type": "Attribute",
         },
     )
-    source: None | str = field(
+    source: str | None = field(
         default=None,
         metadata={
             "name": "Source",
             "type": "Attribute",
         },
     )
-    optional_service_ref: None | str = field(
+    optional_service_ref: str | None = field(
         default=None,
         metadata={
             "name": "OptionalServiceRef",
             "type": "Attribute",
         },
     )
-    seat_information_ref: None | str = field(
+    seat_information_ref: str | None = field(
         default=None,
         metadata={
             "name": "SeatInformationRef",

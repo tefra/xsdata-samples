@@ -10,7 +10,7 @@ class Sekcio:
     class Meta:
         name = "sekcio"
 
-    lit: None | str = field(
+    lit: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

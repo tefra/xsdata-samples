@@ -10,7 +10,7 @@ class TDocumentation:
     class Meta:
         name = "tDocumentation"
 
-    id: None | str = field(
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

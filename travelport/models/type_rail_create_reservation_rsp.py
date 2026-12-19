@@ -16,7 +16,7 @@ class TypeRailCreateReservationRsp(BaseRsp1):
     class Meta:
         name = "typeRailCreateReservationRsp"
 
-    universal_record: None | UniversalRecord = field(
+    universal_record: UniversalRecord | None = field(
         default=None,
         metadata={
             "name": "UniversalRecord",

@@ -43,7 +43,7 @@ class ReferenceCondition:
     class Meta:
         name = "REFERENCE-CONDITION"
 
-    lower_multiplicity: None | PositiveInteger = field(
+    lower_multiplicity: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "LOWER-MULTIPLICITY",
@@ -51,7 +51,7 @@ class ReferenceCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_multiplicity: None | PositiveInteger = field(
+    upper_multiplicity: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "UPPER-MULTIPLICITY",
@@ -59,7 +59,7 @@ class ReferenceCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    upper_multiplicity_infinite: None | Boolean = field(
+    upper_multiplicity_infinite: Boolean | None = field(
         default=None,
         metadata={
             "name": "UPPER-MULTIPLICITY-INFINITE",
@@ -67,7 +67,7 @@ class ReferenceCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    reference_ref: None | ReferenceCondition.ReferenceRef = field(
+    reference_ref: ReferenceCondition.ReferenceRef | None = field(
         default=None,
         metadata={
             "name": "REFERENCE-REF",
@@ -75,14 +75,14 @@ class ReferenceCondition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

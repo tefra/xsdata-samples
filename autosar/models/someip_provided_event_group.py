@@ -120,7 +120,7 @@ class SomeipProvidedEventGroup:
         }
     )
     short_name_fragments: (
-        None | SomeipProvidedEventGroup.ShortNameFragments
+        SomeipProvidedEventGroup.ShortNameFragments | None
     ) = field(
         default=None,
         metadata={
@@ -129,7 +129,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    long_name: None | MultilanguageLongName = field(
+    long_name: MultilanguageLongName | None = field(
         default=None,
         metadata={
             "name": "LONG-NAME",
@@ -137,7 +137,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    desc: None | MultiLanguageOverviewParagraph = field(
+    desc: MultiLanguageOverviewParagraph | None = field(
         default=None,
         metadata={
             "name": "DESC",
@@ -145,7 +145,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -153,7 +153,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    admin_data: None | AdminData = field(
+    admin_data: AdminData | None = field(
         default=None,
         metadata={
             "name": "ADMIN-DATA",
@@ -161,7 +161,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    introduction: None | DocumentationBlock = field(
+    introduction: DocumentationBlock | None = field(
         default=None,
         metadata={
             "name": "INTRODUCTION",
@@ -169,7 +169,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: None | SomeipProvidedEventGroup.Annotations = field(
+    annotations: SomeipProvidedEventGroup.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -177,7 +177,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_group_ref: None | SomeipProvidedEventGroup.EventGroupRef = field(
+    event_group_ref: SomeipProvidedEventGroup.EventGroupRef | None = field(
         default=None,
         metadata={
             "name": "EVENT-GROUP-REF",
@@ -185,7 +185,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    event_multicast_udp_port: None | PositiveInteger = field(
+    event_multicast_udp_port: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "EVENT-MULTICAST-UDP-PORT",
@@ -193,7 +193,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ipv_4_multicast_ip_address: None | Ip4AddressString = field(
+    ipv_4_multicast_ip_address: Ip4AddressString | None = field(
         default=None,
         metadata={
             "name": "IPV-4-MULTICAST-IP-ADDRESS",
@@ -201,7 +201,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    ipv_6_multicast_ip_address: None | Ip6AddressString = field(
+    ipv_6_multicast_ip_address: Ip6AddressString | None = field(
         default=None,
         metadata={
             "name": "IPV-6-MULTICAST-IP-ADDRESS",
@@ -209,7 +209,7 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    multicast_threshold: None | PositiveInteger = field(
+    multicast_threshold: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MULTICAST-THRESHOLD",
@@ -218,7 +218,7 @@ class SomeipProvidedEventGroup:
         },
     )
     sd_server_event_group_timing_config_ref: (
-        None | SomeipProvidedEventGroup.SdServerEventGroupTimingConfigRef
+        SomeipProvidedEventGroup.SdServerEventGroupTimingConfigRef | None
     ) = field(
         default=None,
         metadata={
@@ -227,14 +227,14 @@ class SomeipProvidedEventGroup:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",
@@ -242,7 +242,7 @@ class SomeipProvidedEventGroup:
             "pattern": r"([0-9]{4}-[0-9]{2}-[0-9]{2})(T[0-9]{2}:[0-9]{2}:[0-9]{2}(Z|([+\-][0-9]{2}:[0-9]{2})))?",
         },
     )
-    uuid: None | str = field(
+    uuid: str | None = field(
         default=None,
         metadata={
             "name": "UUID",

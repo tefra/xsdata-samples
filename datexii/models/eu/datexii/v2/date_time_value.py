@@ -26,7 +26,7 @@ class DateTimeValue(DataValue):
             "namespace": "http://datex2.eu/schema/2/2_0",
         }
     )
-    date_time_value_extension: None | ExtensionType = field(
+    date_time_value_extension: ExtensionType | None = field(
         default=None,
         metadata={
             "name": "dateTimeValueExtension",

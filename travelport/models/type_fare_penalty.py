@@ -31,7 +31,7 @@ class TypeFarePenalty:
     class Meta:
         name = "typeFarePenalty"
 
-    amount: None | str = field(
+    amount: str | None = field(
         default=None,
         metadata={
             "name": "Amount",
@@ -39,7 +39,7 @@ class TypeFarePenalty:
             "namespace": "http://www.travelport.com/schema/air_v52_0",
         },
     )
-    percentage: None | str = field(
+    percentage: str | None = field(
         default=None,
         metadata={
             "name": "Percentage",
@@ -48,14 +48,14 @@ class TypeFarePenalty:
             "pattern": r"([0-9]{1,2}|100)\.[0-9]{1,2}",
         },
     )
-    penalty_applies: None | TypeFarePenaltyPenaltyApplies = field(
+    penalty_applies: TypeFarePenaltyPenaltyApplies | None = field(
         default=None,
         metadata={
             "name": "PenaltyApplies",
             "type": "Attribute",
         },
     )
-    no_show: None | bool = field(
+    no_show: bool | None = field(
         default=None,
         metadata={
             "name": "NoShow",

@@ -48,12 +48,12 @@ class QueryRegistrationRequestType:
         }
     )
     choice: (
-        None
-        | EmptyType
+        EmptyType
         | QueryRegistrationRequestType.ProvisionAgreement
         | QueryRegistrationRequestType.DataProvider
         | QueryRegistrationRequestType.Dataflow
         | QueryRegistrationRequestType.Metadataflow
+        | None
     ) = field(
         default=None,
         metadata={
@@ -95,7 +95,7 @@ class QueryRegistrationRequestType:
             ),
         },
     )
-    reference_period: None | ReferencePeriodType = field(
+    reference_period: ReferencePeriodType | None = field(
         default=None,
         metadata={
             "name": "ReferencePeriod",

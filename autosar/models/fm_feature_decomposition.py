@@ -45,7 +45,7 @@ class FmFeatureDecomposition:
     class Meta:
         name = "FM-FEATURE-DECOMPOSITION"
 
-    category: None | CategoryString = field(
+    category: CategoryString | None = field(
         default=None,
         metadata={
             "name": "CATEGORY",
@@ -53,7 +53,7 @@ class FmFeatureDecomposition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    feature_refs: None | FmFeatureDecomposition.FeatureRefs = field(
+    feature_refs: FmFeatureDecomposition.FeatureRefs | None = field(
         default=None,
         metadata={
             "name": "FEATURE-REFS",
@@ -61,7 +61,7 @@ class FmFeatureDecomposition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    max: None | PositiveInteger = field(
+    max: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MAX",
@@ -69,7 +69,7 @@ class FmFeatureDecomposition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    min: None | PositiveInteger = field(
+    min: PositiveInteger | None = field(
         default=None,
         metadata={
             "name": "MIN",
@@ -77,14 +77,14 @@ class FmFeatureDecomposition:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

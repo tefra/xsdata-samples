@@ -14,7 +14,7 @@ class ParkingComponentVersionStructure(SiteComponentVersionStructure):
     class Meta:
         name = "ParkingComponent_VersionStructure"
 
-    parking_payment_code: None | str = field(
+    parking_payment_code: str | None = field(
         default=None,
         metadata={
             "name": "ParkingPaymentCode",
@@ -22,7 +22,7 @@ class ParkingComponentVersionStructure(SiteComponentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    label: None | MultilingualString = field(
+    label: MultilingualString | None = field(
         default=None,
         metadata={
             "name": "Label",
@@ -30,7 +30,7 @@ class ParkingComponentVersionStructure(SiteComponentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_length: None | Decimal = field(
+    maximum_length: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumLength",
@@ -38,7 +38,7 @@ class ParkingComponentVersionStructure(SiteComponentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_width: None | Decimal = field(
+    maximum_width: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumWidth",
@@ -46,7 +46,7 @@ class ParkingComponentVersionStructure(SiteComponentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_height: None | Decimal = field(
+    maximum_height: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumHeight",
@@ -54,7 +54,7 @@ class ParkingComponentVersionStructure(SiteComponentVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    maximum_weight: None | Decimal = field(
+    maximum_weight: Decimal | None = field(
         default=None,
         metadata={
             "name": "MaximumWeight",

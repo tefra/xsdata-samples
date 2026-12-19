@@ -19,7 +19,7 @@ class JourneyRunTimeVersionedChildStructure(
     class Meta:
         name = "JourneyRunTime_VersionedChildStructure"
 
-    timing_link_ref: None | TimingLinkRef = field(
+    timing_link_ref: TimingLinkRef | None = field(
         default=None,
         metadata={
             "name": "TimingLinkRef",

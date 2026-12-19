@@ -33,7 +33,7 @@ class ApplicationErrorMapping:
     class Meta:
         name = "APPLICATION-ERROR-MAPPING"
 
-    system_signal_ref: None | ApplicationErrorMapping.SystemSignalRef = field(
+    system_signal_ref: ApplicationErrorMapping.SystemSignalRef | None = field(
         default=None,
         metadata={
             "name": "SYSTEM-SIGNAL-REF",
@@ -41,14 +41,14 @@ class ApplicationErrorMapping:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    s: None | str = field(
+    s: str | None = field(
         default=None,
         metadata={
             "name": "S",
             "type": "Attribute",
         },
     )
-    t: None | str = field(
+    t: str | None = field(
         default=None,
         metadata={
             "name": "T",

@@ -42,7 +42,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
     class Meta:
         name = "ServicePattern_VersionStructure"
 
-    route_ref_or_route_view: None | RouteRef | RouteView = field(
+    route_ref_or_route_view: RouteRef | RouteView | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -60,7 +60,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             ),
         },
     )
-    direction_type: None | DirectionTypeEnumeration = field(
+    direction_type: DirectionTypeEnumeration | None = field(
         default=None,
         metadata={
             "name": "DirectionType",
@@ -68,7 +68,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    direction_ref_or_direction_view: None | DirectionRef | DirectionView = (
+    direction_ref_or_direction_view: DirectionRef | DirectionView | None = (
         field(
             default=None,
             metadata={
@@ -89,7 +89,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
         )
     )
     destination_display_ref_or_destination_display_view: (
-        None | DestinationDisplayRef | DestinationDisplayView
+        DestinationDisplayRef | DestinationDisplayView | None
     ) = field(
         default=None,
         metadata={
@@ -108,7 +108,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             ),
         },
     )
-    type_of_journey_pattern_ref: None | TypeOfJourneyPatternRef = field(
+    type_of_journey_pattern_ref: TypeOfJourneyPatternRef | None = field(
         default=None,
         metadata={
             "name": "TypeOfJourneyPatternRef",
@@ -116,7 +116,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    operational_context_ref: None | OperationalContextRef = field(
+    operational_context_ref: OperationalContextRef | None = field(
         default=None,
         metadata={
             "name": "OperationalContextRef",
@@ -124,7 +124,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    timing_pattern_ref: None | TimingPatternRef = field(
+    timing_pattern_ref: TimingPatternRef | None = field(
         default=None,
         metadata={
             "name": "TimingPatternRef",
@@ -132,7 +132,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    notice_assignments: None | NoticeAssignmentsRelStructure = field(
+    notice_assignments: NoticeAssignmentsRelStructure | None = field(
         default=None,
         metadata={
             "name": "noticeAssignments",
@@ -140,7 +140,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    run_times: None | JourneyPatternRunTimesRelStructure = field(
+    run_times: JourneyPatternRunTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "runTimes",
@@ -148,7 +148,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    wait_times: None | JourneyPatternWaitTimesRelStructure = field(
+    wait_times: JourneyPatternWaitTimesRelStructure | None = field(
         default=None,
         metadata={
             "name": "waitTimes",
@@ -156,21 +156,21 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    headways: None | JourneyPatternHeadwaysRelStructure = field(
+    headways: JourneyPatternHeadwaysRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    layovers: None | JourneyPatternLayoversRelStructure = field(
+    layovers: JourneyPatternLayoversRelStructure | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    journey_patterns: None | JourneyPatternRefsRelStructure = field(
+    journey_patterns: JourneyPatternRefsRelStructure | None = field(
         default=None,
         metadata={
             "name": "journeyPatterns",
@@ -178,7 +178,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    points_in_sequence: None | StopPointsInJourneyPatternRelStructure = field(
+    points_in_sequence: StopPointsInJourneyPatternRelStructure | None = field(
         default=None,
         metadata={
             "name": "pointsInSequence",
@@ -186,7 +186,7 @@ class ServicePatternVersionStructure(LinkSequenceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    links_in_sequence: None | ServiceLinksInJourneyPatternRelStructure = field(
+    links_in_sequence: ServiceLinksInJourneyPatternRelStructure | None = field(
         default=None,
         metadata={
             "name": "linksInSequence",
