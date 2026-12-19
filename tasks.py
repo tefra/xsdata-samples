@@ -31,6 +31,7 @@ SUITES = {
     "generali": "generali/schemas -r",
     "ipxact": "ipxact/schemas/index.xsd",
     "netex": "netex/NeTEx/xsd/NeTEx_publication.xsd",
+    "nfe": "nfe/schemas",
     "npo": "npo/schemas/rs.poms.omroep.nl/v1/schema/api_2013.xsd",
     "reqif": "reqif/schemas/reqif.xsd",
     "sabre": "sabre/schemas",
