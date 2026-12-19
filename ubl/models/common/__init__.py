@@ -2704,9 +2704,7 @@ from ubl.models.common.ubl_common_basic_components_2_1 import (
 from ubl.models.common.ubl_common_basic_components_2_1 import (
     DateType as BasicComponentsDateType,
 )
-from ubl.models.common.ubl_common_basic_components_2_1 import (
-    Duty as BasicDuty,
-)
+from ubl.models.common.ubl_common_basic_components_2_1 import Duty as BasicDuty
 from ubl.models.common.ubl_common_basic_components_2_1 import (
     DutyType as BasicDutyType,
 )
