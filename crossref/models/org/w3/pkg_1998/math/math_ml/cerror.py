@@ -72,6 +72,9 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.forall import Forall
 from crossref.models.org.w3.pkg_1998.math.math_ml.gcd import Gcd
 from crossref.models.org.w3.pkg_1998.math.math_ml.geq import Geq
 from crossref.models.org.w3.pkg_1998.math.math_ml.grad import Grad
+from crossref.models.org.w3.pkg_1998.math.math_ml.group_alignment import (
+    GroupAlignment,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.gt import Gt
 from crossref.models.org.w3.pkg_1998.math.math_ml.ident import Ident
 from crossref.models.org.w3.pkg_1998.math.math_ml.image import Image
@@ -83,9 +86,7 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.infinity import Infinity
 from crossref.models.org.w3.pkg_1998.math.math_ml.int_mod import Int
 from crossref.models.org.w3.pkg_1998.math.math_ml.integers import Integers
 from crossref.models.org.w3.pkg_1998.math.math_ml.intersect import Intersect
-from crossref.models.org.w3.pkg_1998.math.math_ml.interval import Interval
 from crossref.models.org.w3.pkg_1998.math.math_ml.inverse import Inverse
-from crossref.models.org.w3.pkg_1998.math.math_ml.lambda_mod import Lambda
 from crossref.models.org.w3.pkg_1998.math.math_ml.laplacian import Laplacian
 from crossref.models.org.w3.pkg_1998.math.math_ml.lcm import Lcm
 from crossref.models.org.w3.pkg_1998.math.math_ml.leq import Leq
@@ -102,8 +103,6 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.maligngroup import (
     Maligngroup,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.malignmark import Malignmark
-from crossref.models.org.w3.pkg_1998.math.math_ml.matrix import Matrix
-from crossref.models.org.w3.pkg_1998.math.math_ml.matrixrow import Matrixrow
 from crossref.models.org.w3.pkg_1998.math.math_ml.max import Max
 from crossref.models.org.w3.pkg_1998.math.math_ml.mean import Mean
 from crossref.models.org.w3.pkg_1998.math.math_ml.median import Median
@@ -130,6 +129,12 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.mglyph import Mglyph
 from crossref.models.org.w3.pkg_1998.math.math_ml.mi import Mi
 from crossref.models.org.w3.pkg_1998.math.math_ml.min import Min
 from crossref.models.org.w3.pkg_1998.math.math_ml.minus import Minus
+from crossref.models.org.w3.pkg_1998.math.math_ml.mlabeledtr_rowalign import (
+    MlabeledtrRowalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mlabeledtr_value import (
+    MlabeledtrValue,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.mlongdiv_longdivstyle import (
     MlongdivLongdivstyle,
 )
@@ -285,8 +290,24 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.msubsup_value import (
     MsubsupValue,
 )
 from crossref.models.org.w3.pkg_1998.math.math_ml.msup_value import MsupValue
-from crossref.models.org.w3.pkg_1998.math.math_ml.mtable import Mtable
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_displaystyle import (
+    MtableDisplaystyle,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_equalcolumns import (
+    MtableEqualcolumns,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_equalrows import (
+    MtableEqualrows,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_side import MtableSide
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtable_value import (
+    MtableValue,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.mtext import Mtext
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtr_rowalign import (
+    MtrRowalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.mtr_value import MtrValue
 from crossref.models.org.w3.pkg_1998.math.math_ml.munder_accentunder import (
     MunderAccentunder,
 )
@@ -353,6 +374,12 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.sin import Sin
 from crossref.models.org.w3.pkg_1998.math.math_ml.sinh import Sinh
 from crossref.models.org.w3.pkg_1998.math.math_ml.subset import Subset
 from crossref.models.org.w3.pkg_1998.math.math_ml.sum import Sum
+from crossref.models.org.w3.pkg_1998.math.math_ml.table_cell_expression_rowalign import (
+    TableCellExpressionRowalign,
+)
+from crossref.models.org.w3.pkg_1998.math.math_ml.table_cell_expression_value import (
+    TableCellExpressionValue,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.tan import Tan
 from crossref.models.org.w3.pkg_1998.math.math_ml.tanh import Tanh
 from crossref.models.org.w3.pkg_1998.math.math_ml.tendsto import Tendsto
@@ -361,7 +388,6 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.transpose import Transpose
 from crossref.models.org.w3.pkg_1998.math.math_ml.true import TrueType
 from crossref.models.org.w3.pkg_1998.math.math_ml.union import UnionType
 from crossref.models.org.w3.pkg_1998.math.math_ml.variance import Variance
-from crossref.models.org.w3.pkg_1998.math.math_ml.vector import Vector
 from crossref.models.org.w3.pkg_1998.math.math_ml.vectorproduct import (
     Vectorproduct,
 )
@@ -1374,7 +1400,7 @@ class CiContent:
                 },
                 {
                     "name": "mtable",
-                    "type": Mtable,
+                    "type": ForwardRef("Mtable"),
                     "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
                 {
@@ -1546,7 +1572,7 @@ class CnContent:
                 },
                 {
                     "name": "mtable",
-                    "type": Mtable,
+                    "type": ForwardRef("Mtable"),
                     "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
                 {
@@ -1713,7 +1739,7 @@ class CsymbolContent:
                 },
                 {
                     "name": "mtable",
-                    "type": Mtable,
+                    "type": ForwardRef("Mtable"),
                     "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
                 {
@@ -9334,6 +9360,2134 @@ class Declare:
 
 
 @dataclass(kw_only=True)
+class IntervalType:
+    class Meta:
+        name = "interval.class"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+    apply: list[Apply] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    bind: list[Bind] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    ci: list[Ci] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    cn: list[Cn] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    csymbol: list[Csymbol] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    cbytes: list[Cbytes] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    cerror: list[Cerror] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    cs: list[Cs] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    share: list[Share] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    piecewise: list[Piecewise] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    declare: list[Declare] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    fn: list[Fn] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    reln: list[Reln] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    interval: list[Interval] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    moment: list[Moment] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    log: list[Log] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    ln: list[Ln] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    image: list[Image] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    codomain: list[Codomain] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    domain: list[Domain] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    ident: list[Ident] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    inverse: list[Inverse] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    lambda_value: list[Lambda] = field(
+        default_factory=list,
+        metadata={
+            "name": "lambda",
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    compose: list[Compose] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    quotient: list[Quotient] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    divide: list[Divide] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    minus: list[Minus] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    power: list[Power] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    rem: list[Rem] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    root: list[Root] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    factorial: list[Factorial] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    abs: list[Abs] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    conjugate: list[Conjugate] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arg: list[Arg] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    real: list[Real] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    imaginary: list[Imaginary] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    floor: list[Floor] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    ceiling: list[Ceiling] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    exp: list[Exp] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    min: list[Min] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    max: list[Max] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    lcm: list[Lcm] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    gcd: list[Gcd] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    times: list[Times] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    plus: list[Plus] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    xor: list[Xor] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    or_value: list[Or] = field(
+        default_factory=list,
+        metadata={
+            "name": "or",
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    and_value: list[And] = field(
+        default_factory=list,
+        metadata={
+            "name": "and",
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    not_value: list[Not] = field(
+        default_factory=list,
+        metadata={
+            "name": "not",
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    equivalent: list[Equivalent] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    implies: list[Implies] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    exists: list[Exists] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    forall: list[Forall] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    leq: list[Leq] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    geq: list[Geq] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    lt: list[Lt] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    gt: list[Gt] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    eq: list[Eq] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    tendsto: list[Tendsto] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    factorof: list[Factorof] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    approx: list[Approx] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    neq: list[Neq] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    int_value: list[Int] = field(
+        default_factory=list,
+        metadata={
+            "name": "int",
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    diff: list[Diff] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    partialdiff: list[Partialdiff] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    laplacian: list[Laplacian] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    curl: list[Curl] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    grad: list[Grad] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    divergence: list[Divergence] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    list_value: list[List] = field(
+        default_factory=list,
+        metadata={
+            "name": "list",
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    set: list[Set] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    cartesianproduct: list[Cartesianproduct] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    intersect: list[Intersect] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    union: list[UnionType] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    setdiff: list[Setdiff] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    notprsubset: list[Notprsubset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    notsubset: list[Notsubset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    notin: list[Notin] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    in_value: list[In] = field(
+        default_factory=list,
+        metadata={
+            "name": "in",
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    prsubset: list[Prsubset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    subset: list[Subset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    card: list[Card] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    sum: list[Sum] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    product: list[Product] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    limit: list[Limit] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arctanh: list[Arctanh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arcsinh: list[Arcsinh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arcsech: list[Arcsech] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arcsec: list[Arcsec] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arccsch: list[Arccsch] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arccsc: list[Arccsc] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arccoth: list[Arccoth] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arccot: list[Arccot] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arccosh: list[Arccosh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arctan: list[Arctan] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arccos: list[Arccos] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    arcsin: list[Arcsin] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    coth: list[Coth] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    csch: list[Csch] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    sech: list[Sech] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    tanh: list[Tanh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    cosh: list[Cosh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    sinh: list[Sinh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    cot: list[Cot] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    csc: list[Csc] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    sec: list[Sec] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    tan: list[Tan] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    cos: list[Cos] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    sin: list[Sin] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    mode: list[Mode] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    median: list[Median] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    variance: list[Variance] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    sdev: list[Sdev] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    mean: list[Mean] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    matrixrow: list[Matrixrow] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    matrix: list[Matrix] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    vector: list[Vector] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    transpose: list[Transpose] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    determinant: list[Determinant] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    selector: list[Selector] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    outerproduct: list[Outerproduct] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    scalarproduct: list[Scalarproduct] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    vectorproduct: list[Vectorproduct] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    emptyset: list[Emptyset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    primes: list[Primes] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    complexes: list[Complexes] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    naturalnumbers: list[Naturalnumbers] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    rationals: list[Rationals] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    reals: list[Reals] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    integers: list[Integers] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    infinity: list[Infinity] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    eulergamma: list[Eulergamma] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    pi: list[Pi] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    false: list[FalseType] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    true: list[TrueType] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    notanumber: list[Notanumber] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    imaginaryi: list[Imaginaryi] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    exponentiale: list[Exponentiale] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "max_occurs": 2,
+            "sequence": 1,
+        },
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    encoding: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    definition_url: str | None = field(
+        default=None,
+        metadata={
+            "name": "definitionURL",
+            "type": "Attribute",
+        },
+    )
+    closure: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Interval(IntervalType):
+    class Meta:
+        name = "interval"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+
+@dataclass(kw_only=True)
+class LambdaType:
+    class Meta:
+        name = "lambda.class"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+    bvar: list[Bvar] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    domainofapplication: list[Domainofapplication] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    condition: list[Condition] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    lowlimit: list[Lowlimit] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    uplimit: list[Uplimit] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    apply: Apply | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    bind: Bind | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    ci: Ci | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cn: Cn | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    csymbol: Csymbol | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cbytes: Cbytes | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cerror: Cerror | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cs: Cs | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    share: Share | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    piecewise: Piecewise | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    declare: Declare | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    fn: Fn | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    reln: Reln | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    interval: Interval | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    moment: Moment | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    log: Log | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    ln: Ln | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    image: Image | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    codomain: Codomain | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    domain: Domain | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    ident: Ident | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    inverse: Inverse | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    lambda_value: Lambda | None = field(
+        default=None,
+        metadata={
+            "name": "lambda",
+            "type": "Element",
+        },
+    )
+    compose: Compose | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    quotient: Quotient | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    divide: Divide | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    minus: Minus | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    power: Power | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    rem: Rem | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    root: Root | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    factorial: Factorial | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    abs: Abs | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    conjugate: Conjugate | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arg: Arg | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    real: Real | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    imaginary: Imaginary | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    floor: Floor | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    ceiling: Ceiling | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    exp: Exp | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    min: Min | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    max: Max | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    lcm: Lcm | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    gcd: Gcd | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    times: Times | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    plus: Plus | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    xor: Xor | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    or_value: Or | None = field(
+        default=None,
+        metadata={
+            "name": "or",
+            "type": "Element",
+        },
+    )
+    and_value: And | None = field(
+        default=None,
+        metadata={
+            "name": "and",
+            "type": "Element",
+        },
+    )
+    not_value: Not | None = field(
+        default=None,
+        metadata={
+            "name": "not",
+            "type": "Element",
+        },
+    )
+    equivalent: Equivalent | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    implies: Implies | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    exists: Exists | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    forall: Forall | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    leq: Leq | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    geq: Geq | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    lt: Lt | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    gt: Gt | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    eq: Eq | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    tendsto: Tendsto | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    factorof: Factorof | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    approx: Approx | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    neq: Neq | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    int_value: Int | None = field(
+        default=None,
+        metadata={
+            "name": "int",
+            "type": "Element",
+        },
+    )
+    diff: Diff | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    partialdiff: Partialdiff | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    laplacian: Laplacian | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    curl: Curl | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    grad: Grad | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    divergence: Divergence | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    list_value: List | None = field(
+        default=None,
+        metadata={
+            "name": "list",
+            "type": "Element",
+        },
+    )
+    set: Set | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cartesianproduct: Cartesianproduct | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    intersect: Intersect | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    union: UnionType | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    setdiff: Setdiff | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    notprsubset: Notprsubset | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    notsubset: Notsubset | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    notin: Notin | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    in_value: In | None = field(
+        default=None,
+        metadata={
+            "name": "in",
+            "type": "Element",
+        },
+    )
+    prsubset: Prsubset | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    subset: Subset | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    card: Card | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sum: Sum | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    product: Product | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    limit: Limit | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arctanh: Arctanh | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arcsinh: Arcsinh | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arcsech: Arcsech | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arcsec: Arcsec | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccsch: Arccsch | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccsc: Arccsc | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccoth: Arccoth | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccot: Arccot | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccosh: Arccosh | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arctan: Arctan | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccos: Arccos | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arcsin: Arcsin | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    coth: Coth | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    csch: Csch | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sech: Sech | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    tanh: Tanh | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cosh: Cosh | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sinh: Sinh | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cot: Cot | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    csc: Csc | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sec: Sec | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    tan: Tan | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cos: Cos | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sin: Sin | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    mode: Mode | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    median: Median | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    variance: Variance | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sdev: Sdev | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    mean: Mean | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    matrixrow: Matrixrow | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    matrix: Matrix | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    vector: Vector | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    transpose: Transpose | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    determinant: Determinant | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    selector: Selector | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    outerproduct: Outerproduct | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    scalarproduct: Scalarproduct | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    vectorproduct: Vectorproduct | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    emptyset: Emptyset | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    primes: Primes | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    complexes: Complexes | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    naturalnumbers: Naturalnumbers | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    rationals: Rationals | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    reals: Reals | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    integers: Integers | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    infinity: Infinity | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    eulergamma: Eulergamma | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    pi: Pi | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    false: FalseType | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    true: TrueType | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    notanumber: Notanumber | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    imaginaryi: Imaginaryi | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    exponentiale: Exponentiale | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+        },
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    encoding: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    definition_url: str | None = field(
+        default=None,
+        metadata={
+            "name": "definitionURL",
+            "type": "Attribute",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Lambda(LambdaType):
+    class Meta:
+        name = "lambda"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+
+@dataclass(kw_only=True)
 class Set:
     class Meta:
         name = "set"
@@ -11206,6 +13360,958 @@ class List:
             "type": "Attribute",
         },
     )
+
+
+@dataclass(kw_only=True)
+class NaryConstructorType:
+    class Meta:
+        name = "nary-constructor.class"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+    bvar: list[Bvar] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    domainofapplication: list[Domainofapplication] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    condition: list[Condition] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    lowlimit: list[Lowlimit] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    uplimit: list[Uplimit] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    apply: list[Apply] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    bind: list[Bind] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    ci: list[Ci] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cn: list[Cn] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    csymbol: list[Csymbol] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cbytes: list[Cbytes] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cerror: list[Cerror] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cs: list[Cs] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    share: list[Share] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    piecewise: list[Piecewise] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    declare: list[Declare] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    fn: list[Fn] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    reln: list[Reln] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    interval: list[Interval] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    moment: list[Moment] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    log: list[Log] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    ln: list[Ln] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    image: list[Image] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    codomain: list[Codomain] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    domain: list[Domain] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    ident: list[Ident] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    inverse: list[Inverse] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    lambda_value: list[Lambda] = field(
+        default_factory=list,
+        metadata={
+            "name": "lambda",
+            "type": "Element",
+        },
+    )
+    compose: list[Compose] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    quotient: list[Quotient] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    divide: list[Divide] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    minus: list[Minus] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    power: list[Power] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    rem: list[Rem] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    root: list[Root] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    factorial: list[Factorial] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    abs: list[Abs] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    conjugate: list[Conjugate] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arg: list[Arg] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    real: list[Real] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    imaginary: list[Imaginary] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    floor: list[Floor] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    ceiling: list[Ceiling] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    exp: list[Exp] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    min: list[Min] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    max: list[Max] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    lcm: list[Lcm] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    gcd: list[Gcd] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    times: list[Times] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    plus: list[Plus] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    xor: list[Xor] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    or_value: list[Or] = field(
+        default_factory=list,
+        metadata={
+            "name": "or",
+            "type": "Element",
+        },
+    )
+    and_value: list[And] = field(
+        default_factory=list,
+        metadata={
+            "name": "and",
+            "type": "Element",
+        },
+    )
+    not_value: list[Not] = field(
+        default_factory=list,
+        metadata={
+            "name": "not",
+            "type": "Element",
+        },
+    )
+    equivalent: list[Equivalent] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    implies: list[Implies] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    exists: list[Exists] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    forall: list[Forall] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    leq: list[Leq] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    geq: list[Geq] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    lt: list[Lt] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    gt: list[Gt] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    eq: list[Eq] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    tendsto: list[Tendsto] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    factorof: list[Factorof] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    approx: list[Approx] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    neq: list[Neq] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    int_value: list[Int] = field(
+        default_factory=list,
+        metadata={
+            "name": "int",
+            "type": "Element",
+        },
+    )
+    diff: list[Diff] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    partialdiff: list[Partialdiff] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    laplacian: list[Laplacian] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    curl: list[Curl] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    grad: list[Grad] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    divergence: list[Divergence] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    list_value: list[List] = field(
+        default_factory=list,
+        metadata={
+            "name": "list",
+            "type": "Element",
+        },
+    )
+    set: list[Set] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cartesianproduct: list[Cartesianproduct] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    intersect: list[Intersect] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    union: list[UnionType] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    setdiff: list[Setdiff] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    notprsubset: list[Notprsubset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    notsubset: list[Notsubset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    notin: list[Notin] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    in_value: list[In] = field(
+        default_factory=list,
+        metadata={
+            "name": "in",
+            "type": "Element",
+        },
+    )
+    prsubset: list[Prsubset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    subset: list[Subset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    card: list[Card] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sum: list[Sum] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    product: list[Product] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    limit: list[Limit] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arctanh: list[Arctanh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arcsinh: list[Arcsinh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arcsech: list[Arcsech] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arcsec: list[Arcsec] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccsch: list[Arccsch] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccsc: list[Arccsc] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccoth: list[Arccoth] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccot: list[Arccot] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccosh: list[Arccosh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arctan: list[Arctan] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arccos: list[Arccos] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    arcsin: list[Arcsin] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    coth: list[Coth] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    csch: list[Csch] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sech: list[Sech] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    tanh: list[Tanh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cosh: list[Cosh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sinh: list[Sinh] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cot: list[Cot] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    csc: list[Csc] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sec: list[Sec] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    tan: list[Tan] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    cos: list[Cos] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sin: list[Sin] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    mode: list[Mode] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    median: list[Median] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    variance: list[Variance] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    sdev: list[Sdev] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    mean: list[Mean] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    matrixrow: list[Matrixrow] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    matrix: list[Matrix] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    vector: list[Vector] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    transpose: list[Transpose] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    determinant: list[Determinant] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    selector: list[Selector] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    outerproduct: list[Outerproduct] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    scalarproduct: list[Scalarproduct] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    vectorproduct: list[Vectorproduct] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    emptyset: list[Emptyset] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    primes: list[Primes] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    complexes: list[Complexes] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    naturalnumbers: list[Naturalnumbers] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    rationals: list[Rationals] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    reals: list[Reals] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    integers: list[Integers] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    infinity: list[Infinity] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    eulergamma: list[Eulergamma] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    pi: list[Pi] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    false: list[FalseType] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    true: list[TrueType] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    notanumber: list[Notanumber] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    imaginaryi: list[Imaginaryi] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    exponentiale: list[Exponentiale] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    encoding: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    definition_url: str | None = field(
+        default=None,
+        metadata={
+            "name": "definitionURL",
+            "type": "Attribute",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Matrix(NaryConstructorType):
+    class Meta:
+        name = "matrix"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+
+@dataclass(kw_only=True)
+class Matrixrow(NaryConstructorType):
+    class Meta:
+        name = "matrixrow"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+
+@dataclass(kw_only=True)
+class Vector(NaryConstructorType):
+    class Meta:
+        name = "vector"
+        namespace = "http://www.w3.org/1998/Math/MathML"
 
 
 @dataclass(kw_only=True)
@@ -18274,6 +21380,103 @@ class Piece:
 
 
 @dataclass(kw_only=True)
+class TableCellExpression(ImpliedMrow):
+    class Meta:
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    mathcolor: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
+        },
+    )
+    mathbackground: str | TableCellExpressionValue | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
+        },
+    )
+    rowspan: int | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    columnspan: int | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    rowalign: TableCellExpressionRowalign | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    columnalign: Columnalignstyle | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    groupalign: list[GroupAlignment] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+
+
+@dataclass(kw_only=True)
 class Menclose(ImpliedMrow):
     class Meta:
         name = "menclose"
@@ -19321,6 +22524,404 @@ class Mstyle(ImpliedMrow):
         },
     )
     veryverythickmathspace: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Mtd(TableCellExpression):
+    class Meta:
+        name = "mtd"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+
+@dataclass(kw_only=True)
+class Mlabeledtr:
+    class Meta:
+        name = "mlabeledtr"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+    mtd: list[Mtd] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    mathcolor: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
+        },
+    )
+    mathbackground: str | MlabeledtrValue | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
+        },
+    )
+    rowalign: MlabeledtrRowalign | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    columnalign: list[Columnalignstyle] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    groupalign: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"(\s*\{\s*(left|center|right|decimalpoint)(\s+(left|center|right|decimalpoint))*\})*\s*",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Mtr:
+    class Meta:
+        name = "mtr"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+    mtd: list[Mtd] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    mathcolor: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
+        },
+    )
+    mathbackground: str | MtrValue | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
+        },
+    )
+    rowalign: MtrRowalign | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    columnalign: list[Columnalignstyle] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    groupalign: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"(\s*\{\s*(left|center|right|decimalpoint)(\s+(left|center|right|decimalpoint))*\})*\s*",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Mtable:
+    class Meta:
+        name = "mtable"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+    mtr: list[Mtr] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    mlabeledtr: list[Mlabeledtr] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+        },
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    mathcolor: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
+        },
+    )
+    mathbackground: str | MtableValue | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])\s*",
+        },
+    )
+    align: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*(top|bottom|center|baseline|axis)(\s+-?[0-9]+)?\s*",
+        },
+    )
+    rowalign: list[Verticalalign] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    columnalign: list[Columnalignstyle] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    groupalign: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"(\s*\{\s*(left|center|right|decimalpoint)(\s+(left|center|right|decimalpoint))*\})*\s*",
+        },
+    )
+    alignmentscope: list[MtableValue] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    columnwidth: list[MtableValue] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    width: str | MtableValue | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+        },
+    )
+    rowspacing: list[str] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "min_length": 1,
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+            "tokens": True,
+        },
+    )
+    columnspacing: list[str] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "min_length": 1,
+            "pattern": r"\s*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)\s*",
+            "tokens": True,
+        },
+    )
+    rowlines: list[Linestyle] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    columnlines: list[Linestyle] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    frame: Linestyle | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    framespacing: list[object] = field(
+        default_factory=list,
+        metadata={
+            "type": "Attribute",
+            "length": 2,
+            "tokens": True,
+        },
+    )
+    equalrows: MtableEqualrows | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    equalcolumns: MtableEqualcolumns | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    displaystyle: MtableDisplaystyle | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    side: MtableSide | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    minlabelspacing: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
