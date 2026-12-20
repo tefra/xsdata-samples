@@ -24,12 +24,15 @@ class PortSliceType:
     class Meta:
         name = "portSliceType"
 
-    path_segments: PortSliceType.PathSegments = field(
+    path_segments: list[PortPathSegmentType] = field(
+        default_factory=list,
         metadata={
-            "name": "pathSegments",
+            "wrapper": "pathSegments",
+            "name": "pathSegment",
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        }
+            "min_occurs": 1,
+        },
     )
     range: Range | None = field(
         default=None,
@@ -45,15 +48,3 @@ class PortSliceType:
             "namespace": "http://www.w3.org/XML/1998/namespace",
         },
     )
-
-    @dataclass(kw_only=True)
-    class PathSegments:
-        path_segment: list[PortPathSegmentType] = field(
-            default_factory=list,
-            metadata={
-                "name": "pathSegment",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                "min_occurs": 1,
-            },
-        )

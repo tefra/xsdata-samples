@@ -945,13 +945,11 @@ obj = Component(
                                     SlicesType(
                                         slice=[
                                             SliceType(
-                                                path_segments=SliceType.PathSegments(
-                                                    path_segment=[
-                                                        PathSegmentType(
-                                                            value='SimDone'
-                                                        ),
-                                                    ]
-                                                )
+                                                path_segments=[
+                                                    PathSegmentType(
+                                                        value='SimDone'
+                                                    ),
+                                                ]
                                             ),
                                         ]
                                     ),
@@ -963,16 +961,14 @@ obj = Component(
                                     SlicesType(
                                         slice=[
                                             SliceType(
-                                                path_segments=SliceType.PathSegments(
-                                                    path_segment=[
-                                                        PathSegmentType(
-                                                            value='ahbMaster'
-                                                        ),
-                                                        PathSegmentType(
-                                                            value='failures'
-                                                        ),
-                                                    ]
-                                                ),
+                                                path_segments=[
+                                                    PathSegmentType(
+                                                        value='ahbMaster'
+                                                    ),
+                                                    PathSegmentType(
+                                                        value='failures'
+                                                    ),
+                                                ],
                                                 range=Range(
                                                     left=Left(
                                                         value='31'

@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from ipxact.models.description import Description
 from ipxact.models.display_name import DisplayName
 from ipxact.models.endianess_type import EndianessType
-from ipxact.models.port_packet_fields_type import PortPacketFieldsType
+from ipxact.models.port_packet_field_type import PortPacketFieldType
 from ipxact.models.short_description import ShortDescription
 from ipxact.models.vendor_extensions import VendorExtensions
 
@@ -64,12 +64,15 @@ class PortPacketType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    packet_fields: PortPacketFieldsType = field(
+    packet_fields: list[PortPacketFieldType] = field(
+        default_factory=list,
         metadata={
-            "name": "packetFields",
+            "wrapper": "packetFields",
+            "name": "packetField",
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        }
+            "min_occurs": 1,
+        },
     )
     vendor_extensions: VendorExtensions | None = field(
         default=None,

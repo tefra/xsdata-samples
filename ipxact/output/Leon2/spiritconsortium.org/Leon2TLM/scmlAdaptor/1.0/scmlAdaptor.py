@@ -23,7 +23,6 @@ from ipxact.models.port_access_type import PortAccessType
 from ipxact.models.port_access_type_1 import PortAccessType1
 from ipxact.models.port_path_segment_type import PortPathSegmentType
 from ipxact.models.port_slice_type import PortSliceType
-from ipxact.models.port_slices_type import PortSlicesType
 from ipxact.models.simple_file_type import SimpleFileType
 from ipxact.models.simple_port_access_type import SimplePortAccessType
 from ipxact.models.trans_type_def import TransTypeDef
@@ -48,64 +47,62 @@ obj = Abstractor(
         name='APB',
         version='r2p0_4'
     ),
-    abstractor_interfaces=AbstractorType.AbstractorInterfaces(
-        abstractor_interface=[
-            AbstractorBusInterfaceType(
-                name='APB_Slave',
-                abstraction_types=AbstractionTypes(
-                    abstraction_type=[
-                        AbstractionTypes.AbstractionType(
-                            abstraction_ref=ConfigurableLibraryRefType(
-                                vendor='spiritconsortium.org',
-                                library='abstractiondef.tlm',
-                                name='apb_pv',
-                                version='1.4'
-                            ),
-                            port_maps=AbstractionTypes.AbstractionType.PortMaps(
-                                port_map=[
-                                    AbstractionTypes.AbstractionType.PortMaps.PortMap(
-                                        logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
-                                            name='PV_TRANS'
-                                        ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
-                                            name='apb_slave_port'
-                                        )
-                                    ),
-                                ]
-                            )
+    abstractor_interfaces=[
+        AbstractorBusInterfaceType(
+            name='APB_Slave',
+            abstraction_types=AbstractionTypes(
+                abstraction_type=[
+                    AbstractionTypes.AbstractionType(
+                        abstraction_ref=ConfigurableLibraryRefType(
+                            vendor='spiritconsortium.org',
+                            library='abstractiondef.tlm',
+                            name='apb_pv',
+                            version='1.4'
                         ),
-                    ]
-                )
-            ),
-            AbstractorBusInterfaceType(
-                name='ambaAPB',
-                abstraction_types=AbstractionTypes(
-                    abstraction_type=[
-                        AbstractionTypes.AbstractionType(
-                            abstraction_ref=ConfigurableLibraryRefType(
-                                vendor='coware.com',
-                                library='SCML',
-                                name='APB_PV',
-                                version='1.1'
-                            ),
-                            port_maps=AbstractionTypes.AbstractionType.PortMaps(
-                                port_map=[
-                                    AbstractionTypes.AbstractionType.PortMaps.PortMap(
-                                        logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
-                                            name='PV'
-                                        ),
-                                        physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
-                                            name='scml_master_port'
-                                        )
+                        port_maps=AbstractionTypes.AbstractionType.PortMaps(
+                            port_map=[
+                                AbstractionTypes.AbstractionType.PortMaps.PortMap(
+                                    logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
+                                        name='PV_TRANS'
                                     ),
-                                ]
-                            )
+                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        name='apb_slave_port'
+                                    )
+                                ),
+                            ]
+                        )
+                    ),
+                ]
+            )
+        ),
+        AbstractorBusInterfaceType(
+            name='ambaAPB',
+            abstraction_types=AbstractionTypes(
+                abstraction_type=[
+                    AbstractionTypes.AbstractionType(
+                        abstraction_ref=ConfigurableLibraryRefType(
+                            vendor='coware.com',
+                            library='SCML',
+                            name='APB_PV',
+                            version='1.1'
                         ),
-                    ]
-                )
-            ),
-        ]
-    ),
+                        port_maps=AbstractionTypes.AbstractionType.PortMaps(
+                            port_map=[
+                                AbstractionTypes.AbstractionType.PortMaps.PortMap(
+                                    logical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.LogicalPort(
+                                        name='PV'
+                                    ),
+                                    physical_port=AbstractionTypes.AbstractionType.PortMaps.PortMap.PhysicalPort(
+                                        name='scml_master_port'
+                                    )
+                                ),
+                            ]
+                        )
+                    ),
+                ]
+            )
+        ),
+    ],
     model=AbstractorModelType(
         views=AbstractorModelType.Views(
             view=[
@@ -240,19 +237,15 @@ obj = Abstractor(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='scml_master_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='scml_master_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )

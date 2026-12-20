@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ipxact.models.port_slices_type import PortSlicesType
+from ipxact.models.port_slice_type import PortSliceType
 from ipxact.models.unsigned_int_expression import UnsignedIntExpression
 from ipxact.models.vendor_extensions import VendorExtensions
 
@@ -43,11 +43,15 @@ class PortAccessHandle:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    slices: PortSlicesType = field(
+    slices: list[PortSliceType] = field(
+        default_factory=list,
         metadata={
+            "wrapper": "slices",
+            "name": "slice",
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        }
+            "min_occurs": 1,
+        },
     )
     vendor_extensions: VendorExtensions | None = field(
         default=None,

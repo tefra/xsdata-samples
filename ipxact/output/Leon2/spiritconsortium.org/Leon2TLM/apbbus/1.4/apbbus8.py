@@ -29,7 +29,6 @@ from ipxact.models.port_access_handle import PortAccessHandle
 from ipxact.models.port_access_type_1 import PortAccessType1
 from ipxact.models.port_path_segment_type import PortPathSegmentType
 from ipxact.models.port_slice_type import PortSliceType
-from ipxact.models.port_slices_type import PortSlicesType
 from ipxact.models.port_transactional_type import PortTransactionalType
 from ipxact.models.simple_file_type import SimpleFileType
 from ipxact.models.trans_type_def import TransTypeDef
@@ -913,19 +912,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='initiator_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='initiator_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )
@@ -982,19 +977,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='initiator_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='initiator_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )
@@ -1051,19 +1042,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='initiator_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='initiator_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )
@@ -1120,19 +1107,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='initiator_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='initiator_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )
@@ -1189,19 +1172,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='initiator_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='initiator_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )
@@ -1258,19 +1237,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='initiator_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='initiator_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )
@@ -1327,19 +1302,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='initiator_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='initiator_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )
@@ -1396,19 +1367,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='initiator_port'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='initiator_port'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )

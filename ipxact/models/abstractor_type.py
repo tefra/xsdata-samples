@@ -121,12 +121,16 @@ class AbstractorType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         }
     )
-    abstractor_interfaces: AbstractorType.AbstractorInterfaces = field(
+    abstractor_interfaces: list[AbstractorBusInterfaceType] = field(
+        default_factory=list,
         metadata={
-            "name": "abstractorInterfaces",
+            "wrapper": "abstractorInterfaces",
+            "name": "abstractorInterface",
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        }
+            "min_occurs": 2,
+            "max_occurs": 2,
+        },
     )
     model: AbstractorModelType | None = field(
         default=None,
@@ -201,23 +205,5 @@ class AbstractorType:
             default=None,
             metadata={
                 "type": "Attribute",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class AbstractorInterfaces:
-        """
-        :ivar abstractor_interface: An abstractor must have exactly 2
-            Interfaces.
-        """
-
-        abstractor_interface: list[AbstractorBusInterfaceType] = field(
-            default_factory=list,
-            metadata={
-                "name": "abstractorInterface",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                "min_occurs": 2,
-                "max_occurs": 2,
             },
         )
