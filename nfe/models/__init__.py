@@ -187,7 +187,25 @@ from nfe.models.leiaute_nfe_v4_00 import (
     VeicProdtpRest,
     VeicProdVIN,
 )
+from nfe.models.mdfestatusservico import (
+    MdfeCabecMsg,
+    MdfeDadosMsg,
+    MdfeStatusServicoMDFResult,
+    MDFeStatusServicoSoap12mdfeStatusServicoMDF,
+    MDFeStatusServicoSoap12mdfeStatusServicoMDFinput,
+    MDFeStatusServicoSoap12mdfeStatusServicoMDFoutput,
+)
 from nfe.models.nfe_v4_00 import NFe
+from nfe.models.nfestatusservico4 import (
+    NfeDadosMsg,
+    NfeResultMsg,
+    NFeStatusServico4Soap12nfeStatusServicoNF,
+    NFeStatusServico4Soap12nfeStatusServicoNFinput,
+    NFeStatusServico4Soap12nfeStatusServicoNFoutput,
+    NFeStatusServico4SoapnfeStatusServicoNF,
+    NFeStatusServico4SoapnfeStatusServicoNFinput,
+    NFeStatusServico4SoapnfeStatusServicoNFoutput,
+)
 from nfe.models.proc_inut_nfe_v4_00 import ProcInutNFe
 from nfe.models.proc_nfe_v4_00 import NfeProc
 from nfe.models.ret_cons_reci_nfe_v4_00 import RetConsReciNFe
@@ -309,8 +327,22 @@ __all__ = [
     "InfInutxServ",
     "InutNFe",
     "KeyInfoType",
+    "MDFeStatusServicoSoap12mdfeStatusServicoMDF",
+    "MDFeStatusServicoSoap12mdfeStatusServicoMDFinput",
+    "MDFeStatusServicoSoap12mdfeStatusServicoMDFoutput",
+    "MdfeCabecMsg",
+    "MdfeDadosMsg",
+    "MdfeStatusServicoMDFResult",
     "NFe",
+    "NFeStatusServico4Soap12nfeStatusServicoNF",
+    "NFeStatusServico4Soap12nfeStatusServicoNFinput",
+    "NFeStatusServico4Soap12nfeStatusServicoNFoutput",
+    "NFeStatusServico4SoapnfeStatusServicoNF",
+    "NFeStatusServico4SoapnfeStatusServicoNFinput",
+    "NFeStatusServico4SoapnfeStatusServicoNFoutput",
+    "NfeDadosMsg",
     "NfeProc",
+    "NfeResultMsg",
     "OrigCombindImport",
     "PISAliqCST",
     "PISOutrCST",

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap12env:Envelope xmlns:soap12env="http://www.w3.org/2003/05/soap-envelope">
+  <soap12env:Body>
+    <ns1:nfeResultMsg xmlns:ns1="http://www.portalfiscal.inf.br/nfe/wsdl/NFeStatusServico4">
+      <ns2:retConsStatServ xmlns:ns2="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+        <ns2:tpAmb>2</ns2:tpAmb>
+        <ns2:verAplic>SVRS202401251654</ns2:verAplic>
+        <ns2:cStat>107</ns2:cStat>
+        <ns2:xMotivo>Servico em Operacao</ns2:xMotivo>
+        <ns2:cUF>23</ns2:cUF>
+        <ns2:dhRecbto>2026-10-30T17:00:40-03:00</ns2:dhRecbto>
+        <ns2:tMed>1</ns2:tMed>
+      </ns2:retConsStatServ>
+    </ns1:nfeResultMsg>
+  </soap12env:Body>
+</soap12env:Envelope>
