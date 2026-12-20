@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap12env:Envelope xmlns:soap12env="http://www.w3.org/2003/05/soap-envelope">
+  <soap12env:Header>
+    <ns1:mdfeCabecMsg xmlns:ns1="http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeStatusServico">
+      <ns1:cUF>43</ns1:cUF>
+      <ns1:versaoDados>3.00</ns1:versaoDados>
+    </ns1:mdfeCabecMsg>
+  </soap12env:Header>
+  <soap12env:Body>
+    <ns1:mdfeStatusServicoMDFResult xmlns:ns1="http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeStatusServico">
+      <ns2:retConsStatServMDFe xmlns:ns2="http://www.portalfiscal.inf.br/mdfe" versao="3.00">
+        <ns2:tpAmb>2</ns2:tpAmb>
+        <ns2:verAplic>RS20240709143558</ns2:verAplic>
+        <ns2:cStat>107</ns2:cStat>
+        <ns2:xMotivo>Servico em Operacao</ns2:xMotivo>
+        <ns2:cUF>43</ns2:cUF>
+        <ns2:dhRecbto>2026-11-03T17:08:20-03:00</ns2:dhRecbto>
+        <ns2:tMed>1</ns2:tMed>
+      </ns2:retConsStatServMDFe>
+    </ns1:mdfeStatusServicoMDFResult>
+  </soap12env:Body>
+</soap12env:Envelope>
