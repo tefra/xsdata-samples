@@ -171,12 +171,15 @@ class AbstractorPortStructuredType:
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
         },
     )
-    sub_ports: AbstractorPortStructuredType.SubPorts = field(
+    sub_ports: list[AbstractorSubPortType] = field(
+        default_factory=list,
         metadata={
-            "name": "subPorts",
+            "wrapper": "subPorts",
+            "name": "subPort",
             "type": "Element",
             "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-        }
+            "min_occurs": 1,
+        },
     )
     struct_port_type_defs: StructPortTypeDefs = field(
         metadata={

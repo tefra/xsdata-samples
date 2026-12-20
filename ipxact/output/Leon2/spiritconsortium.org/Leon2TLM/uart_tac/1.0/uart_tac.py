@@ -40,7 +40,6 @@ from ipxact.models.port_access_type import PortAccessType
 from ipxact.models.port_access_type_1 import PortAccessType1
 from ipxact.models.port_path_segment_type import PortPathSegmentType
 from ipxact.models.port_slice_type import PortSliceType
-from ipxact.models.port_slices_type import PortSlicesType
 from ipxact.models.port_transactional_type import PortTransactionalType
 from ipxact.models.reset import Reset
 from ipxact.models.simple_file_type import SimpleFileType
@@ -410,19 +409,15 @@ obj = Component(
                         access_handles=PortAccessType1.AccessHandles(
                             access_handle=[
                                 PortAccessHandle(
-                                    slices=PortSlicesType(
-                                        slice=[
-                                            PortSliceType(
-                                                path_segments=PortSliceType.PathSegments(
-                                                    path_segment=[
-                                                        PortPathSegmentType(
-                                                            value='ambaAPB'
-                                                        ),
-                                                    ]
-                                                )
-                                            ),
-                                        ]
-                                    )
+                                    slices=[
+                                        PortSliceType(
+                                            path_segments=[
+                                                PortPathSegmentType(
+                                                    value='ambaAPB'
+                                                ),
+                                            ]
+                                        ),
+                                    ]
                                 ),
                             ]
                         )
