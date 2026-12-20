@@ -196,18 +196,6 @@ class AbstractorPortStructuredType:
     )
 
     @dataclass(kw_only=True)
-    class SubPorts:
-        sub_port: list[AbstractorSubPortType] = field(
-            default_factory=list,
-            metadata={
-                "name": "subPort",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
     class Struct:
         """
         :ivar direction: The direction of a wire style port. The basic
