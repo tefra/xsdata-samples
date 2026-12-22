@@ -7,6 +7,11 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+# A new push to a PR cancels its running checks; every push to main runs in full
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
 jobs:
   build:
     name: Python ${{ matrix.python }} - ${{ matrix.collection.name }}
@@ -42,16 +47,22 @@ jobs:
           - { name: "XCBL", id: "xcbl" }
     steps:
       - uses: actions/checkout@v7
-        with:
-          submodules: 'recursive'
+      # Only the suite's own submodule; some .gitmodules urls use ssh
+      - name: Checkout suite submodules
+        env:
+          SUITE: ${{ matrix.collection.id }}
+        run: >-
+          git -c url.https://github.com/.insteadOf=git@github.com:
+          submodule update --init --recursive --depth 1 -- "${SUITE//-/_}"
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: ${{ matrix.python }}
+          activate-environment: true
+          enable-cache: true
+          cache-dependency-glob: requirements.txt
       - name: Install dependencies
-        run: |
-          pip install --upgrade pip
-          pip install -r requirements.txt
+        run: uv pip install -r requirements.txt
       - name: Generate Code
         run: invoke ${{ matrix.collection.id }}.build
       - name: Run Tests
