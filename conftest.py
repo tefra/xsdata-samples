@@ -1,3 +1,4 @@
+import gc
 import json
 from pathlib import Path
 from typing import Any
@@ -15,6 +16,12 @@ from xsdata.formats.dataclass.serializers.config import SerializerConfig
 from xsdata.utils.debug import convert
 
 _session_context_data: dict[str, Any] = {}
+
+
+def pytest_configure():
+    # The generated models are long-lived objects, up to millions, scan them rarely.
+    # Disabling the collector is not faster and needs ~2.5GB more memory for netex
+    gc.set_threshold(100_000, 50, 100)
 
 
 def pytest_addoption(parser):
@@ -36,6 +43,9 @@ def pytest_addoption(parser):
 
 def pytest_sessionfinish(session, exitstatus):
     """Write accumulated context data once at end of session."""
+    # Skip the full collections pytest and the interpreter run on exit
+    gc.freeze()
+
     if not session.config.getoption("--dump-context"):
         return
 
