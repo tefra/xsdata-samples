@@ -4,6 +4,7 @@
 
 - Auto generated models and services from the `air_v48_0/Air.wsdl`
 - Serialization test for `LowFareSearchReq` sample from json -> python -> xml
+- Round trip tests for a SOAP request with a header and a SOAP fault response
 
 The given schema is an excellent example for grouping together multiple root models, and
 mixing namespaces.
