@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://www.w3.org/2002/ws/databinding/examples/6/09/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://www.w3.org/2002/ws/databinding/patterns/6/09/" xmlns:wsdl11="http://schemas.xmlsoap.org/wsdl/" xmlns:soap11enc="http://schemas.xmlsoap.org/soap/encoding/">
+  <env:Body>
+    <ex:echoTypeSubstitutionUsingXsiType>
+      <ex:assembly>
+        <ex:part>
+          <ex:number>p1</ex:number>
+        </ex:part>
+        <ex:part xsi:type="ex:Part2">
+          <ex:number>p2</ex:number>
+          <ex:description>extended part</ex:description>
+        </ex:part>
+      </ex:assembly>
+    </ex:echoTypeSubstitutionUsingXsiType>
+  </env:Body>
+</env:Envelope>
+

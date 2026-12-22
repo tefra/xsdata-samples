@@ -21,6 +21,7 @@ jobs:
           - { name: "BPMN", id: "bpmn" }
           - { name: "Common Types", id: "common-types" }
           - { name: "Crossref Metadata", id: "crossref" }
+          - { name: "Databinding", id: "databinding" }
           - { name: "DateX II", id: "datexii" }
           - { name: "EWP", id: "ewp" }
           - { name: "Generali", id: "generali", skip_mypy: true }

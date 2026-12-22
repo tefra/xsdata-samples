@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://www.w3.org/2002/ws/databinding/examples/6/09/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://www.w3.org/2002/ws/databinding/patterns/6/09/" xmlns:wsdl11="http://schemas.xmlsoap.org/wsdl/" xmlns:soap11enc="http://schemas.xmlsoap.org/soap/encoding/">
+  <env:Body>
+    <ex:echoElementMaxOccursUnbounded>
+      <ex:publications>
+        <ex:day>2002-09-24</ex:day>
+        <ex:day>2003-04-14</ex:day>
+        <ex:day>2004-03-31</ex:day>
+        <ex:day>2005-06-04</ex:day>
+        <ex:day>2006-07-03</ex:day>
+      </ex:publications>
+    </ex:echoElementMaxOccursUnbounded>
+  </env:Body>
+</env:Envelope>
+

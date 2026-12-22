@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://www.w3.org/2002/ws/databinding/examples/6/09/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://www.w3.org/2002/ws/databinding/patterns/6/09/" xmlns:wsdl11="http://schemas.xmlsoap.org/wsdl/" xmlns:soap11enc="http://schemas.xmlsoap.org/soap/encoding/">
+  <env:Body>
+    <ex:echoBareVector>
+      <ex:bareVector>
+        <ex:item1>item one</ex:item1>
+        <ex:item1>item two</ex:item1>
+        <ex:item2>item three</ex:item2>
+        <ex:item2>item four</ex:item2>
+        <ex:item3>item five</ex:item3>
+        <ex:item3>item six</ex:item3>
+      </ex:bareVector>
+    </ex:echoBareVector>
+  </env:Body>
+</env:Envelope>
+

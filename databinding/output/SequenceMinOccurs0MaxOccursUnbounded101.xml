@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://www.w3.org/2002/ws/databinding/examples/6/09/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://www.w3.org/2002/ws/databinding/patterns/6/09/" xmlns:wsdl11="http://schemas.xmlsoap.org/wsdl/" xmlns:soap11enc="http://schemas.xmlsoap.org/soap/encoding/">
+  <env:Body>
+    <ex:echoSequenceMinOccurs0MaxOccursUnbounded>
+      <ex:durationListSequence>
+        <ex:durationVal>44</ex:durationVal>
+        <ex:durationPercentage>33</ex:durationPercentage>
+        <ex:durationVal>24</ex:durationVal>
+        <ex:durationPercentage>45</ex:durationPercentage>
+        <ex:durationVal>64</ex:durationVal>
+        <ex:durationPercentage>22</ex:durationPercentage>
+      </ex:durationListSequence>
+    </ex:echoSequenceMinOccurs0MaxOccursUnbounded>
+  </env:Body>
+</env:Envelope>
+
