@@ -15,6 +15,15 @@ class SiriProducerRpcPortGetConnectionTimetableInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: SiriProducerRpcPortGetConnectionTimetableInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: SiriProducerRpcPortGetConnectionTimetableInput.Body = field(
         metadata={
             "name": "Body",
@@ -30,4 +39,14 @@ class SiriProducerRpcPortGetConnectionTimetableInput:
                 "type": "Element",
                 "namespace": "http://wsdl.siri.org.uk",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
         )

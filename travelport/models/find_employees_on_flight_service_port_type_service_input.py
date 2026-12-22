@@ -15,6 +15,15 @@ class FindEmployeesOnFlightServicePortTypeServiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: FindEmployeesOnFlightServicePortTypeServiceInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: FindEmployeesOnFlightServicePortTypeServiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -30,4 +39,14 @@ class FindEmployeesOnFlightServicePortTypeServiceInput:
                 "type": "Element",
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
         )

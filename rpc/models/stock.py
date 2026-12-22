@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from xsdata.models.datatype import XmlDate
 
@@ -46,6 +47,13 @@ class WarehousePlaceOrderInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: WarehousePlaceOrderInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: WarehousePlaceOrderInput.Body = field(
         metadata={
             "name": "Body",
@@ -63,6 +71,16 @@ class WarehousePlaceOrderInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class WarehousePlaceOrderOutput:
@@ -70,6 +88,13 @@ class WarehousePlaceOrderOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: WarehousePlaceOrderOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: WarehousePlaceOrderOutput.Body = field(
         metadata={
             "name": "Body",
@@ -97,7 +122,7 @@ class WarehousePlaceOrderOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -123,6 +148,16 @@ class WarehousePlaceOrderOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class WarehousePlaceOrder:

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from travelport.models.error_info_5 import ErrorInfo5
 from travelport.models.profile_retrieve_bridge_branches_rsp import (
@@ -16,6 +17,15 @@ class ProfileRetrieveBridgeBranchesPortTypeServiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        ProfileRetrieveBridgeBranchesPortTypeServiceOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: ProfileRetrieveBridgeBranchesPortTypeServiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -48,7 +58,7 @@ class ProfileRetrieveBridgeBranchesPortTypeServiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -88,3 +98,13 @@ class ProfileRetrieveBridgeBranchesPortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v37_0",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )

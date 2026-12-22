@@ -7354,6 +7354,13 @@ class PortTypeEchoAnySimpleTypeElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnySimpleTypeElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnySimpleTypeElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -7371,6 +7378,16 @@ class PortTypeEchoAnySimpleTypeElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnySimpleTypeElementOutput:
@@ -7378,6 +7395,13 @@ class PortTypeEchoAnySimpleTypeElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnySimpleTypeElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnySimpleTypeElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -7407,7 +7431,7 @@ class PortTypeEchoAnySimpleTypeElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -7434,6 +7458,16 @@ class PortTypeEchoAnySimpleTypeElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyTypeElementInput:
@@ -7441,6 +7475,13 @@ class PortTypeEchoAnyTypeElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyTypeElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyTypeElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -7458,6 +7499,16 @@ class PortTypeEchoAnyTypeElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyTypeElementOutput:
@@ -7465,6 +7516,13 @@ class PortTypeEchoAnyTypeElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyTypeElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyTypeElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -7492,7 +7550,7 @@ class PortTypeEchoAnyTypeElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -7519,6 +7577,16 @@ class PortTypeEchoAnyTypeElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyUrielementInput:
@@ -7526,6 +7594,13 @@ class PortTypeEchoAnyUrielementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyUrielementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyUrielementInput.Body = field(
         metadata={
             "name": "Body",
@@ -7543,6 +7618,16 @@ class PortTypeEchoAnyUrielementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyUrielementOutput:
@@ -7550,6 +7635,13 @@ class PortTypeEchoAnyUrielementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyUrielementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyUrielementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -7577,7 +7669,7 @@ class PortTypeEchoAnyUrielementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -7604,6 +7696,16 @@ class PortTypeEchoAnyUrielementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAppinfoElementInput:
@@ -7611,6 +7713,13 @@ class PortTypeEchoAppinfoElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAppinfoElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAppinfoElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -7628,6 +7737,16 @@ class PortTypeEchoAppinfoElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAppinfoElementOutput:
@@ -7635,6 +7754,13 @@ class PortTypeEchoAppinfoElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAppinfoElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAppinfoElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -7662,7 +7788,7 @@ class PortTypeEchoAppinfoElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -7689,6 +7815,16 @@ class PortTypeEchoAppinfoElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBase64BinaryElementInput:
@@ -7696,6 +7832,13 @@ class PortTypeEchoBase64BinaryElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBase64BinaryElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBase64BinaryElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -7713,6 +7856,16 @@ class PortTypeEchoBase64BinaryElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBase64BinaryElementOutput:
@@ -7720,6 +7873,13 @@ class PortTypeEchoBase64BinaryElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBase64BinaryElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBase64BinaryElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -7747,7 +7907,7 @@ class PortTypeEchoBase64BinaryElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -7774,6 +7934,16 @@ class PortTypeEchoBase64BinaryElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBooleanElementInput:
@@ -7781,6 +7951,13 @@ class PortTypeEchoBooleanElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBooleanElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBooleanElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -7798,6 +7975,16 @@ class PortTypeEchoBooleanElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBooleanElementOutput:
@@ -7805,6 +7992,13 @@ class PortTypeEchoBooleanElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBooleanElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBooleanElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -7832,7 +8026,7 @@ class PortTypeEchoBooleanElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -7859,6 +8053,16 @@ class PortTypeEchoBooleanElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoByteElementInput:
@@ -7866,6 +8070,13 @@ class PortTypeEchoByteElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoByteElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoByteElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -7883,6 +8094,16 @@ class PortTypeEchoByteElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoByteElementOutput:
@@ -7890,6 +8111,13 @@ class PortTypeEchoByteElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoByteElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoByteElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -7917,7 +8145,7 @@ class PortTypeEchoByteElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -7944,6 +8172,16 @@ class PortTypeEchoByteElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoByteSimpleTypePatternInput:
@@ -7951,6 +8189,13 @@ class PortTypeEchoByteSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoByteSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoByteSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -7968,6 +8213,16 @@ class PortTypeEchoByteSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoByteSimpleTypePatternOutput:
@@ -7975,6 +8230,13 @@ class PortTypeEchoByteSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoByteSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoByteSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8006,7 +8268,7 @@ class PortTypeEchoByteSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8033,6 +8295,16 @@ class PortTypeEchoByteSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateElementInput:
@@ -8040,6 +8312,13 @@ class PortTypeEchoDateElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -8057,6 +8336,16 @@ class PortTypeEchoDateElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateElementOutput:
@@ -8064,6 +8353,13 @@ class PortTypeEchoDateElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8091,7 +8387,7 @@ class PortTypeEchoDateElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8118,6 +8414,16 @@ class PortTypeEchoDateElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateSimpleTypePatternInput:
@@ -8125,6 +8431,13 @@ class PortTypeEchoDateSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -8142,6 +8455,16 @@ class PortTypeEchoDateSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateSimpleTypePatternOutput:
@@ -8149,6 +8472,13 @@ class PortTypeEchoDateSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8180,7 +8510,7 @@ class PortTypeEchoDateSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8207,6 +8537,16 @@ class PortTypeEchoDateSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateTimeElementInput:
@@ -8214,6 +8554,13 @@ class PortTypeEchoDateTimeElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateTimeElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateTimeElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -8231,6 +8578,16 @@ class PortTypeEchoDateTimeElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateTimeElementOutput:
@@ -8238,6 +8595,13 @@ class PortTypeEchoDateTimeElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateTimeElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateTimeElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8265,7 +8629,7 @@ class PortTypeEchoDateTimeElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8292,6 +8656,16 @@ class PortTypeEchoDateTimeElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalElementInput:
@@ -8299,6 +8673,13 @@ class PortTypeEchoDecimalElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDecimalElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -8316,6 +8697,16 @@ class PortTypeEchoDecimalElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalElementOutput:
@@ -8323,6 +8714,13 @@ class PortTypeEchoDecimalElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDecimalElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8350,7 +8748,7 @@ class PortTypeEchoDecimalElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8377,6 +8775,16 @@ class PortTypeEchoDecimalElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalSimpleTypeFractionDigitsInput:
@@ -8384,6 +8792,15 @@ class PortTypeEchoDecimalSimpleTypeFractionDigitsInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalSimpleTypeFractionDigitsInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoDecimalSimpleTypeFractionDigitsInput.Body = field(
         metadata={
             "name": "Body",
@@ -8401,6 +8818,16 @@ class PortTypeEchoDecimalSimpleTypeFractionDigitsInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalSimpleTypeFractionDigitsOutput:
@@ -8408,6 +8835,15 @@ class PortTypeEchoDecimalSimpleTypeFractionDigitsOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalSimpleTypeFractionDigitsOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoDecimalSimpleTypeFractionDigitsOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8439,7 +8875,7 @@ class PortTypeEchoDecimalSimpleTypeFractionDigitsOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8466,6 +8902,16 @@ class PortTypeEchoDecimalSimpleTypeFractionDigitsOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalSimpleTypePatternInput:
@@ -8473,6 +8919,13 @@ class PortTypeEchoDecimalSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDecimalSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -8490,6 +8943,16 @@ class PortTypeEchoDecimalSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalSimpleTypePatternOutput:
@@ -8497,6 +8960,13 @@ class PortTypeEchoDecimalSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDecimalSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8528,7 +8998,7 @@ class PortTypeEchoDecimalSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8555,6 +9025,16 @@ class PortTypeEchoDecimalSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalSimpleTypeTotalDigitsInput:
@@ -8562,6 +9042,15 @@ class PortTypeEchoDecimalSimpleTypeTotalDigitsInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalSimpleTypeTotalDigitsInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoDecimalSimpleTypeTotalDigitsInput.Body = field(
         metadata={
             "name": "Body",
@@ -8579,6 +9068,16 @@ class PortTypeEchoDecimalSimpleTypeTotalDigitsInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalSimpleTypeTotalDigitsOutput:
@@ -8586,6 +9085,15 @@ class PortTypeEchoDecimalSimpleTypeTotalDigitsOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalSimpleTypeTotalDigitsOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoDecimalSimpleTypeTotalDigitsOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8617,7 +9125,7 @@ class PortTypeEchoDecimalSimpleTypeTotalDigitsOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8644,6 +9152,16 @@ class PortTypeEchoDecimalSimpleTypeTotalDigitsOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDocumentationElementInput:
@@ -8651,6 +9169,13 @@ class PortTypeEchoDocumentationElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDocumentationElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDocumentationElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -8668,6 +9193,16 @@ class PortTypeEchoDocumentationElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDocumentationElementOutput:
@@ -8675,6 +9210,13 @@ class PortTypeEchoDocumentationElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDocumentationElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDocumentationElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8704,7 +9246,7 @@ class PortTypeEchoDocumentationElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8731,6 +9273,16 @@ class PortTypeEchoDocumentationElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDoubleElementInput:
@@ -8738,6 +9290,13 @@ class PortTypeEchoDoubleElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDoubleElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDoubleElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -8755,6 +9314,16 @@ class PortTypeEchoDoubleElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDoubleElementOutput:
@@ -8762,6 +9331,13 @@ class PortTypeEchoDoubleElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDoubleElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDoubleElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8789,7 +9365,7 @@ class PortTypeEchoDoubleElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8816,6 +9392,16 @@ class PortTypeEchoDoubleElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDoubleSimpleTypePatternInput:
@@ -8823,6 +9409,13 @@ class PortTypeEchoDoubleSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDoubleSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDoubleSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -8840,6 +9433,16 @@ class PortTypeEchoDoubleSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDoubleSimpleTypePatternOutput:
@@ -8847,6 +9450,13 @@ class PortTypeEchoDoubleSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDoubleSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDoubleSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8878,7 +9488,7 @@ class PortTypeEchoDoubleSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8905,6 +9515,16 @@ class PortTypeEchoDoubleSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDurationElementInput:
@@ -8912,6 +9532,13 @@ class PortTypeEchoDurationElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDurationElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDurationElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -8929,6 +9556,16 @@ class PortTypeEchoDurationElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDurationElementOutput:
@@ -8936,6 +9573,13 @@ class PortTypeEchoDurationElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDurationElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDurationElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -8963,7 +9607,7 @@ class PortTypeEchoDurationElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -8990,6 +9634,16 @@ class PortTypeEchoDurationElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoEntitiesattributeInput:
@@ -8997,6 +9651,13 @@ class PortTypeEchoEntitiesattributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoEntitiesattributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoEntitiesattributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -9014,6 +9675,16 @@ class PortTypeEchoEntitiesattributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoEntitiesattributeOutput:
@@ -9021,6 +9692,13 @@ class PortTypeEchoEntitiesattributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoEntitiesattributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoEntitiesattributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9048,7 +9726,7 @@ class PortTypeEchoEntitiesattributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9075,6 +9753,16 @@ class PortTypeEchoEntitiesattributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoEntitieselementInput:
@@ -9082,6 +9770,13 @@ class PortTypeEchoEntitieselementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoEntitieselementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoEntitieselementInput.Body = field(
         metadata={
             "name": "Body",
@@ -9099,6 +9794,16 @@ class PortTypeEchoEntitieselementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoEntitieselementOutput:
@@ -9106,6 +9811,13 @@ class PortTypeEchoEntitieselementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoEntitieselementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoEntitieselementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9133,7 +9845,7 @@ class PortTypeEchoEntitieselementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9160,6 +9872,16 @@ class PortTypeEchoEntitieselementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoEntityattributeInput:
@@ -9167,6 +9889,13 @@ class PortTypeEchoEntityattributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoEntityattributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoEntityattributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -9184,6 +9913,16 @@ class PortTypeEchoEntityattributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoEntityattributeOutput:
@@ -9191,6 +9930,13 @@ class PortTypeEchoEntityattributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoEntityattributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoEntityattributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9218,7 +9964,7 @@ class PortTypeEchoEntityattributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9245,6 +9991,16 @@ class PortTypeEchoEntityattributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoEntityelementInput:
@@ -9252,6 +10008,13 @@ class PortTypeEchoEntityelementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoEntityelementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoEntityelementInput.Body = field(
         metadata={
             "name": "Body",
@@ -9269,6 +10032,16 @@ class PortTypeEchoEntityelementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoEntityelementOutput:
@@ -9276,6 +10049,13 @@ class PortTypeEchoEntityelementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoEntityelementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoEntityelementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9303,7 +10083,7 @@ class PortTypeEchoEntityelementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9330,6 +10110,16 @@ class PortTypeEchoEntityelementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementEmptyComplexTypeInput:
@@ -9337,6 +10127,13 @@ class PortTypeEchoElementEmptyComplexTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementEmptyComplexTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementEmptyComplexTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -9354,6 +10151,16 @@ class PortTypeEchoElementEmptyComplexTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementEmptyComplexTypeOutput:
@@ -9361,6 +10168,13 @@ class PortTypeEchoElementEmptyComplexTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementEmptyComplexTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementEmptyComplexTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9392,7 +10206,7 @@ class PortTypeEchoElementEmptyComplexTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9419,6 +10233,16 @@ class PortTypeEchoElementEmptyComplexTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementEmptySequenceInput:
@@ -9426,6 +10250,13 @@ class PortTypeEchoElementEmptySequenceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementEmptySequenceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementEmptySequenceInput.Body = field(
         metadata={
             "name": "Body",
@@ -9443,6 +10274,16 @@ class PortTypeEchoElementEmptySequenceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementEmptySequenceOutput:
@@ -9450,6 +10291,13 @@ class PortTypeEchoElementEmptySequenceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementEmptySequenceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementEmptySequenceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9479,7 +10327,7 @@ class PortTypeEchoElementEmptySequenceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9506,6 +10354,16 @@ class PortTypeEchoElementEmptySequenceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementFixedInput:
@@ -9513,6 +10371,13 @@ class PortTypeEchoElementFixedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementFixedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementFixedInput.Body = field(
         metadata={
             "name": "Body",
@@ -9530,6 +10395,16 @@ class PortTypeEchoElementFixedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementFixedOutput:
@@ -9537,6 +10412,13 @@ class PortTypeEchoElementFixedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementFixedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementFixedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9564,7 +10446,7 @@ class PortTypeEchoElementFixedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9591,6 +10473,16 @@ class PortTypeEchoElementFixedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementTypeDefaultNamespaceInput:
@@ -9598,6 +10490,13 @@ class PortTypeEchoElementTypeDefaultNamespaceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementTypeDefaultNamespaceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementTypeDefaultNamespaceInput.Body = field(
         metadata={
             "name": "Body",
@@ -9615,6 +10514,16 @@ class PortTypeEchoElementTypeDefaultNamespaceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementTypeDefaultNamespaceOutput:
@@ -9622,6 +10531,15 @@ class PortTypeEchoElementTypeDefaultNamespaceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementTypeDefaultNamespaceOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoElementTypeDefaultNamespaceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9653,7 +10571,7 @@ class PortTypeEchoElementTypeDefaultNamespaceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9680,6 +10598,16 @@ class PortTypeEchoElementTypeDefaultNamespaceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoFloatElementInput:
@@ -9687,6 +10615,13 @@ class PortTypeEchoFloatElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoFloatElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoFloatElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -9704,6 +10639,16 @@ class PortTypeEchoFloatElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoFloatElementOutput:
@@ -9711,6 +10656,13 @@ class PortTypeEchoFloatElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoFloatElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoFloatElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9738,7 +10690,7 @@ class PortTypeEchoFloatElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9765,6 +10717,16 @@ class PortTypeEchoFloatElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoFloatSimpleTypePatternInput:
@@ -9772,6 +10734,13 @@ class PortTypeEchoFloatSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoFloatSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoFloatSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -9789,6 +10758,16 @@ class PortTypeEchoFloatSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoFloatSimpleTypePatternOutput:
@@ -9796,6 +10775,13 @@ class PortTypeEchoFloatSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoFloatSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoFloatSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9827,7 +10813,7 @@ class PortTypeEchoFloatSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9854,6 +10840,16 @@ class PortTypeEchoFloatSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGdayElementInput:
@@ -9861,6 +10857,13 @@ class PortTypeEchoGdayElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGdayElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGdayElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -9878,6 +10881,16 @@ class PortTypeEchoGdayElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGdayElementOutput:
@@ -9885,6 +10898,13 @@ class PortTypeEchoGdayElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGdayElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGdayElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -9912,7 +10932,7 @@ class PortTypeEchoGdayElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -9939,6 +10959,16 @@ class PortTypeEchoGdayElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGdaySimpleTypePatternInput:
@@ -9946,6 +10976,13 @@ class PortTypeEchoGdaySimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGdaySimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGdaySimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -9963,6 +11000,16 @@ class PortTypeEchoGdaySimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGdaySimpleTypePatternOutput:
@@ -9970,6 +11017,13 @@ class PortTypeEchoGdaySimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGdaySimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGdaySimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10001,7 +11055,7 @@ class PortTypeEchoGdaySimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10028,6 +11082,16 @@ class PortTypeEchoGdaySimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthDayElementInput:
@@ -10035,6 +11099,13 @@ class PortTypeEchoGmonthDayElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthDayElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthDayElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -10052,6 +11123,16 @@ class PortTypeEchoGmonthDayElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthDayElementOutput:
@@ -10059,6 +11140,13 @@ class PortTypeEchoGmonthDayElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthDayElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthDayElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10086,7 +11174,7 @@ class PortTypeEchoGmonthDayElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10113,6 +11201,16 @@ class PortTypeEchoGmonthDayElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthDaySimpleTypePatternInput:
@@ -10120,6 +11218,13 @@ class PortTypeEchoGmonthDaySimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthDaySimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthDaySimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -10137,6 +11242,16 @@ class PortTypeEchoGmonthDaySimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthDaySimpleTypePatternOutput:
@@ -10144,6 +11259,13 @@ class PortTypeEchoGmonthDaySimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthDaySimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthDaySimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10175,7 +11297,7 @@ class PortTypeEchoGmonthDaySimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10202,6 +11324,16 @@ class PortTypeEchoGmonthDaySimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthElementInput:
@@ -10209,6 +11341,13 @@ class PortTypeEchoGmonthElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -10226,6 +11365,16 @@ class PortTypeEchoGmonthElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthElementOutput:
@@ -10233,6 +11382,13 @@ class PortTypeEchoGmonthElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10260,7 +11416,7 @@ class PortTypeEchoGmonthElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10287,6 +11443,16 @@ class PortTypeEchoGmonthElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthSimpleTypePatternInput:
@@ -10294,6 +11460,13 @@ class PortTypeEchoGmonthSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -10311,6 +11484,16 @@ class PortTypeEchoGmonthSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthSimpleTypePatternOutput:
@@ -10318,6 +11501,13 @@ class PortTypeEchoGmonthSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10349,7 +11539,7 @@ class PortTypeEchoGmonthSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10376,6 +11566,16 @@ class PortTypeEchoGmonthSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearElementInput:
@@ -10383,6 +11583,13 @@ class PortTypeEchoGyearElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -10400,6 +11607,16 @@ class PortTypeEchoGyearElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearElementOutput:
@@ -10407,6 +11624,13 @@ class PortTypeEchoGyearElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10434,7 +11658,7 @@ class PortTypeEchoGyearElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10461,6 +11685,16 @@ class PortTypeEchoGyearElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearMonthElementInput:
@@ -10468,6 +11702,13 @@ class PortTypeEchoGyearMonthElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearMonthElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearMonthElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -10485,6 +11726,16 @@ class PortTypeEchoGyearMonthElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearMonthElementOutput:
@@ -10492,6 +11743,13 @@ class PortTypeEchoGyearMonthElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearMonthElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearMonthElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10519,7 +11777,7 @@ class PortTypeEchoGyearMonthElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10546,6 +11804,16 @@ class PortTypeEchoGyearMonthElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearMonthSimpleTypePatternInput:
@@ -10553,6 +11821,13 @@ class PortTypeEchoGyearMonthSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearMonthSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearMonthSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -10570,6 +11845,16 @@ class PortTypeEchoGyearMonthSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearMonthSimpleTypePatternOutput:
@@ -10577,6 +11862,15 @@ class PortTypeEchoGyearMonthSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearMonthSimpleTypePatternOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoGyearMonthSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10608,7 +11902,7 @@ class PortTypeEchoGyearMonthSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10635,6 +11929,16 @@ class PortTypeEchoGyearMonthSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearSimpleTypePatternInput:
@@ -10642,6 +11946,13 @@ class PortTypeEchoGyearSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -10659,6 +11970,16 @@ class PortTypeEchoGyearSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearSimpleTypePatternOutput:
@@ -10666,6 +11987,13 @@ class PortTypeEchoGyearSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10697,7 +12025,7 @@ class PortTypeEchoGyearSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10724,6 +12052,16 @@ class PortTypeEchoGyearSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementAllInput:
@@ -10731,6 +12069,13 @@ class PortTypeEchoGlobalElementAllInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementAllInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementAllInput.Body = field(
         metadata={
             "name": "Body",
@@ -10748,6 +12093,16 @@ class PortTypeEchoGlobalElementAllInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementAllOutput:
@@ -10755,6 +12110,13 @@ class PortTypeEchoGlobalElementAllOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementAllOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementAllOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10782,7 +12144,7 @@ class PortTypeEchoGlobalElementAllOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10809,6 +12171,16 @@ class PortTypeEchoGlobalElementAllOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementBlockInput:
@@ -10816,6 +12188,13 @@ class PortTypeEchoGlobalElementBlockInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementBlockInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementBlockInput.Body = field(
         metadata={
             "name": "Body",
@@ -10833,6 +12212,16 @@ class PortTypeEchoGlobalElementBlockInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementBlockOutput:
@@ -10840,6 +12229,13 @@ class PortTypeEchoGlobalElementBlockOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementBlockOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementBlockOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10867,7 +12263,7 @@ class PortTypeEchoGlobalElementBlockOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10894,6 +12290,16 @@ class PortTypeEchoGlobalElementBlockOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementChoiceInput:
@@ -10901,6 +12307,13 @@ class PortTypeEchoGlobalElementChoiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementChoiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementChoiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -10918,6 +12331,16 @@ class PortTypeEchoGlobalElementChoiceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementChoiceOutput:
@@ -10925,6 +12348,13 @@ class PortTypeEchoGlobalElementChoiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementChoiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementChoiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -10952,7 +12382,7 @@ class PortTypeEchoGlobalElementChoiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -10979,6 +12409,16 @@ class PortTypeEchoGlobalElementChoiceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementComplexTypeEmptyExtensionInput:
@@ -10986,6 +12426,15 @@ class PortTypeEchoGlobalElementComplexTypeEmptyExtensionInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoGlobalElementComplexTypeEmptyExtensionInput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementComplexTypeEmptyExtensionInput.Body = field(
         metadata={
             "name": "Body",
@@ -11003,6 +12452,16 @@ class PortTypeEchoGlobalElementComplexTypeEmptyExtensionInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementComplexTypeEmptyExtensionOutput:
@@ -11010,6 +12469,15 @@ class PortTypeEchoGlobalElementComplexTypeEmptyExtensionOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoGlobalElementComplexTypeEmptyExtensionOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementComplexTypeEmptyExtensionOutput.Body = (
         field(
             metadata={
@@ -11044,7 +12512,7 @@ class PortTypeEchoGlobalElementComplexTypeEmptyExtensionOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11071,6 +12539,16 @@ class PortTypeEchoGlobalElementComplexTypeEmptyExtensionOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementComplexTypeSequenceExtensionInput:
@@ -11078,6 +12556,16 @@ class PortTypeEchoGlobalElementComplexTypeSequenceExtensionInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoGlobalElementComplexTypeSequenceExtensionInput.Header
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementComplexTypeSequenceExtensionInput.Body = (
         field(
             metadata={
@@ -11097,6 +12585,16 @@ class PortTypeEchoGlobalElementComplexTypeSequenceExtensionInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementComplexTypeSequenceExtensionOutput:
@@ -11104,6 +12602,16 @@ class PortTypeEchoGlobalElementComplexTypeSequenceExtensionOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoGlobalElementComplexTypeSequenceExtensionOutput.Header
+        | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementComplexTypeSequenceExtensionOutput.Body = (
         field(
             metadata={
@@ -11138,7 +12646,7 @@ class PortTypeEchoGlobalElementComplexTypeSequenceExtensionOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11165,6 +12673,16 @@ class PortTypeEchoGlobalElementComplexTypeSequenceExtensionOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementConcreteInput:
@@ -11172,6 +12690,13 @@ class PortTypeEchoGlobalElementConcreteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementConcreteInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementConcreteInput.Body = field(
         metadata={
             "name": "Body",
@@ -11189,6 +12714,16 @@ class PortTypeEchoGlobalElementConcreteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementConcreteOutput:
@@ -11196,6 +12731,13 @@ class PortTypeEchoGlobalElementConcreteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementConcreteOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementConcreteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11225,7 +12767,7 @@ class PortTypeEchoGlobalElementConcreteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11252,6 +12794,16 @@ class PortTypeEchoGlobalElementConcreteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementDefaultInput:
@@ -11259,6 +12811,13 @@ class PortTypeEchoGlobalElementDefaultInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementDefaultInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementDefaultInput.Body = field(
         metadata={
             "name": "Body",
@@ -11276,6 +12835,16 @@ class PortTypeEchoGlobalElementDefaultInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementDefaultOutput:
@@ -11283,6 +12852,13 @@ class PortTypeEchoGlobalElementDefaultOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementDefaultOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementDefaultOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11312,7 +12888,7 @@ class PortTypeEchoGlobalElementDefaultOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11339,6 +12915,16 @@ class PortTypeEchoGlobalElementDefaultOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementFinalInput:
@@ -11346,6 +12932,13 @@ class PortTypeEchoGlobalElementFinalInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementFinalInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementFinalInput.Body = field(
         metadata={
             "name": "Body",
@@ -11363,6 +12956,16 @@ class PortTypeEchoGlobalElementFinalInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementFinalOutput:
@@ -11370,6 +12973,13 @@ class PortTypeEchoGlobalElementFinalOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementFinalOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementFinalOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11397,7 +13007,7 @@ class PortTypeEchoGlobalElementFinalOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11424,6 +13034,16 @@ class PortTypeEchoGlobalElementFinalOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementSequenceAnyInput:
@@ -11431,6 +13051,13 @@ class PortTypeEchoGlobalElementSequenceAnyInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementSequenceAnyInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementSequenceAnyInput.Body = field(
         metadata={
             "name": "Body",
@@ -11448,6 +13075,16 @@ class PortTypeEchoGlobalElementSequenceAnyInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementSequenceAnyOutput:
@@ -11455,6 +13092,13 @@ class PortTypeEchoGlobalElementSequenceAnyOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementSequenceAnyOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementSequenceAnyOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11486,7 +13130,7 @@ class PortTypeEchoGlobalElementSequenceAnyOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11513,6 +13157,16 @@ class PortTypeEchoGlobalElementSequenceAnyOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementSequenceInput:
@@ -11520,6 +13174,13 @@ class PortTypeEchoGlobalElementSequenceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementSequenceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementSequenceInput.Body = field(
         metadata={
             "name": "Body",
@@ -11537,6 +13198,16 @@ class PortTypeEchoGlobalElementSequenceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementSequenceOutput:
@@ -11544,6 +13215,13 @@ class PortTypeEchoGlobalElementSequenceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementSequenceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementSequenceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11573,7 +13251,7 @@ class PortTypeEchoGlobalElementSequenceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11600,6 +13278,16 @@ class PortTypeEchoGlobalElementSequenceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementInput:
@@ -11607,6 +13295,13 @@ class PortTypeEchoGlobalElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -11624,6 +13319,16 @@ class PortTypeEchoGlobalElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementOutput:
@@ -11631,6 +13336,13 @@ class PortTypeEchoGlobalElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11658,7 +13370,7 @@ class PortTypeEchoGlobalElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11685,6 +13397,16 @@ class PortTypeEchoGlobalElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoHexBinaryElementInput:
@@ -11692,6 +13414,13 @@ class PortTypeEchoHexBinaryElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoHexBinaryElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoHexBinaryElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -11709,6 +13438,16 @@ class PortTypeEchoHexBinaryElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoHexBinaryElementOutput:
@@ -11716,6 +13455,13 @@ class PortTypeEchoHexBinaryElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoHexBinaryElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoHexBinaryElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11743,7 +13489,7 @@ class PortTypeEchoHexBinaryElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11770,6 +13516,16 @@ class PortTypeEchoHexBinaryElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdattributeInput:
@@ -11777,6 +13533,13 @@ class PortTypeEchoIdattributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdattributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdattributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -11794,6 +13557,16 @@ class PortTypeEchoIdattributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdattributeOutput:
@@ -11801,6 +13574,13 @@ class PortTypeEchoIdattributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdattributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdattributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11828,7 +13608,7 @@ class PortTypeEchoIdattributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11855,6 +13635,16 @@ class PortTypeEchoIdattributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdelementInput:
@@ -11862,6 +13652,13 @@ class PortTypeEchoIdelementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdelementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdelementInput.Body = field(
         metadata={
             "name": "Body",
@@ -11879,6 +13676,16 @@ class PortTypeEchoIdelementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdelementOutput:
@@ -11886,6 +13693,13 @@ class PortTypeEchoIdelementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdelementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdelementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11913,7 +13727,7 @@ class PortTypeEchoIdelementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -11940,6 +13754,16 @@ class PortTypeEchoIdelementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdrefattributeInput:
@@ -11947,6 +13771,13 @@ class PortTypeEchoIdrefattributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdrefattributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdrefattributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -11964,6 +13795,16 @@ class PortTypeEchoIdrefattributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdrefattributeOutput:
@@ -11971,6 +13812,13 @@ class PortTypeEchoIdrefattributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdrefattributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdrefattributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -11998,7 +13846,7 @@ class PortTypeEchoIdrefattributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12025,6 +13873,16 @@ class PortTypeEchoIdrefattributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdrefelementInput:
@@ -12032,6 +13890,13 @@ class PortTypeEchoIdrefelementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdrefelementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdrefelementInput.Body = field(
         metadata={
             "name": "Body",
@@ -12049,6 +13914,16 @@ class PortTypeEchoIdrefelementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdrefelementOutput:
@@ -12056,6 +13931,13 @@ class PortTypeEchoIdrefelementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdrefelementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdrefelementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12083,7 +13965,7 @@ class PortTypeEchoIdrefelementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12110,6 +13992,16 @@ class PortTypeEchoIdrefelementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdrefsattributeInput:
@@ -12117,6 +14009,13 @@ class PortTypeEchoIdrefsattributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdrefsattributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdrefsattributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -12134,6 +14033,16 @@ class PortTypeEchoIdrefsattributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdrefsattributeOutput:
@@ -12141,6 +14050,13 @@ class PortTypeEchoIdrefsattributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdrefsattributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdrefsattributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12168,7 +14084,7 @@ class PortTypeEchoIdrefsattributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12195,6 +14111,16 @@ class PortTypeEchoIdrefsattributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdrefselementInput:
@@ -12202,6 +14128,13 @@ class PortTypeEchoIdrefselementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdrefselementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdrefselementInput.Body = field(
         metadata={
             "name": "Body",
@@ -12219,6 +14152,16 @@ class PortTypeEchoIdrefselementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdrefselementOutput:
@@ -12226,6 +14169,13 @@ class PortTypeEchoIdrefselementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdrefselementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdrefselementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12253,7 +14203,7 @@ class PortTypeEchoIdrefselementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12280,6 +14230,16 @@ class PortTypeEchoIdrefselementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdentifierNameInput:
@@ -12287,6 +14247,13 @@ class PortTypeEchoIdentifierNameInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdentifierNameInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdentifierNameInput.Body = field(
         metadata={
             "name": "Body",
@@ -12304,6 +14271,16 @@ class PortTypeEchoIdentifierNameInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdentifierNameOutput:
@@ -12311,6 +14288,13 @@ class PortTypeEchoIdentifierNameOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdentifierNameOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdentifierNameOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12338,7 +14322,7 @@ class PortTypeEchoIdentifierNameOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12365,6 +14349,16 @@ class PortTypeEchoIdentifierNameOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntElementInput:
@@ -12372,6 +14366,13 @@ class PortTypeEchoIntElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -12389,6 +14390,16 @@ class PortTypeEchoIntElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntElementOutput:
@@ -12396,6 +14407,13 @@ class PortTypeEchoIntElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12423,7 +14441,7 @@ class PortTypeEchoIntElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12450,6 +14468,16 @@ class PortTypeEchoIntElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntSimpleTypePatternInput:
@@ -12457,6 +14485,13 @@ class PortTypeEchoIntSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -12474,6 +14509,16 @@ class PortTypeEchoIntSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntSimpleTypePatternOutput:
@@ -12481,6 +14526,13 @@ class PortTypeEchoIntSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12510,7 +14562,7 @@ class PortTypeEchoIntSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12537,6 +14589,16 @@ class PortTypeEchoIntSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntegerElementInput:
@@ -12544,6 +14606,13 @@ class PortTypeEchoIntegerElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntegerElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntegerElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -12561,6 +14630,16 @@ class PortTypeEchoIntegerElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntegerElementOutput:
@@ -12568,6 +14647,13 @@ class PortTypeEchoIntegerElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntegerElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntegerElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12595,7 +14681,7 @@ class PortTypeEchoIntegerElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12622,6 +14708,16 @@ class PortTypeEchoIntegerElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntegerSimpleTypePatternInput:
@@ -12629,6 +14725,13 @@ class PortTypeEchoIntegerSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntegerSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntegerSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -12646,6 +14749,16 @@ class PortTypeEchoIntegerSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntegerSimpleTypePatternOutput:
@@ -12653,6 +14766,13 @@ class PortTypeEchoIntegerSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntegerSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntegerSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12684,7 +14804,7 @@ class PortTypeEchoIntegerSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12711,6 +14831,16 @@ class PortTypeEchoIntegerSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLanguageElementInput:
@@ -12718,6 +14848,13 @@ class PortTypeEchoLanguageElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLanguageElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLanguageElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -12735,6 +14872,16 @@ class PortTypeEchoLanguageElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLanguageElementOutput:
@@ -12742,6 +14889,13 @@ class PortTypeEchoLanguageElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLanguageElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLanguageElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12769,7 +14923,7 @@ class PortTypeEchoLanguageElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12796,6 +14950,16 @@ class PortTypeEchoLanguageElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoListInput:
@@ -12803,6 +14967,13 @@ class PortTypeEchoListInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoListInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoListInput.Body = field(
         metadata={
             "name": "Body",
@@ -12820,6 +14991,16 @@ class PortTypeEchoListInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoListOutput:
@@ -12827,6 +15008,13 @@ class PortTypeEchoListOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoListOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoListOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12854,7 +15042,7 @@ class PortTypeEchoListOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12881,6 +15069,16 @@ class PortTypeEchoListOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLongElementInput:
@@ -12888,6 +15086,13 @@ class PortTypeEchoLongElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLongElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLongElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -12905,6 +15110,16 @@ class PortTypeEchoLongElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLongElementOutput:
@@ -12912,6 +15127,13 @@ class PortTypeEchoLongElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLongElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLongElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -12939,7 +15161,7 @@ class PortTypeEchoLongElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -12966,6 +15188,16 @@ class PortTypeEchoLongElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLongSimpleTypePatternInput:
@@ -12973,6 +15205,13 @@ class PortTypeEchoLongSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLongSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLongSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -12990,6 +15229,16 @@ class PortTypeEchoLongSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLongSimpleTypePatternOutput:
@@ -12997,6 +15246,13 @@ class PortTypeEchoLongSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLongSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLongSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13028,7 +15284,7 @@ class PortTypeEchoLongSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13055,6 +15311,16 @@ class PortTypeEchoLongSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNcnameAttributeInput:
@@ -13062,6 +15328,13 @@ class PortTypeEchoNcnameAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNcnameAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNcnameAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -13079,6 +15352,16 @@ class PortTypeEchoNcnameAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNcnameAttributeOutput:
@@ -13086,6 +15369,13 @@ class PortTypeEchoNcnameAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNcnameAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNcnameAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13113,7 +15403,7 @@ class PortTypeEchoNcnameAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13140,6 +15430,16 @@ class PortTypeEchoNcnameAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNcnameElementInput:
@@ -13147,6 +15447,13 @@ class PortTypeEchoNcnameElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNcnameElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNcnameElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -13164,6 +15471,16 @@ class PortTypeEchoNcnameElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNcnameElementOutput:
@@ -13171,6 +15488,13 @@ class PortTypeEchoNcnameElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNcnameElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNcnameElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13198,7 +15522,7 @@ class PortTypeEchoNcnameElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13225,6 +15549,16 @@ class PortTypeEchoNcnameElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokenattributeInput:
@@ -13232,6 +15566,13 @@ class PortTypeEchoNmtokenattributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokenattributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokenattributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -13249,6 +15590,16 @@ class PortTypeEchoNmtokenattributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokenattributeOutput:
@@ -13256,6 +15607,13 @@ class PortTypeEchoNmtokenattributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokenattributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokenattributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13283,7 +15641,7 @@ class PortTypeEchoNmtokenattributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13310,6 +15668,16 @@ class PortTypeEchoNmtokenattributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokenelementInput:
@@ -13317,6 +15685,13 @@ class PortTypeEchoNmtokenelementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokenelementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokenelementInput.Body = field(
         metadata={
             "name": "Body",
@@ -13334,6 +15709,16 @@ class PortTypeEchoNmtokenelementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokenelementOutput:
@@ -13341,6 +15726,13 @@ class PortTypeEchoNmtokenelementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokenelementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokenelementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13368,7 +15760,7 @@ class PortTypeEchoNmtokenelementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13395,6 +15787,16 @@ class PortTypeEchoNmtokenelementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokensattributeInput:
@@ -13402,6 +15804,13 @@ class PortTypeEchoNmtokensattributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokensattributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokensattributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -13419,6 +15828,16 @@ class PortTypeEchoNmtokensattributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokensattributeOutput:
@@ -13426,6 +15845,13 @@ class PortTypeEchoNmtokensattributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokensattributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokensattributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13453,7 +15879,7 @@ class PortTypeEchoNmtokensattributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13480,6 +15906,16 @@ class PortTypeEchoNmtokensattributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokenselementInput:
@@ -13487,6 +15923,13 @@ class PortTypeEchoNmtokenselementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokenselementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokenselementInput.Body = field(
         metadata={
             "name": "Body",
@@ -13504,6 +15947,16 @@ class PortTypeEchoNmtokenselementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokenselementOutput:
@@ -13511,6 +15964,13 @@ class PortTypeEchoNmtokenselementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokenselementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokenselementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13538,7 +15998,7 @@ class PortTypeEchoNmtokenselementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13565,6 +16025,16 @@ class PortTypeEchoNmtokenselementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNameElementInput:
@@ -13572,6 +16042,13 @@ class PortTypeEchoNameElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNameElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNameElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -13589,6 +16066,16 @@ class PortTypeEchoNameElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNameElementOutput:
@@ -13596,6 +16083,13 @@ class PortTypeEchoNameElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNameElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNameElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13623,7 +16117,7 @@ class PortTypeEchoNameElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13650,6 +16144,16 @@ class PortTypeEchoNameElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNegativeIntegerElementInput:
@@ -13657,6 +16161,13 @@ class PortTypeEchoNegativeIntegerElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNegativeIntegerElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNegativeIntegerElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -13674,6 +16185,16 @@ class PortTypeEchoNegativeIntegerElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNegativeIntegerElementOutput:
@@ -13681,6 +16202,13 @@ class PortTypeEchoNegativeIntegerElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNegativeIntegerElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNegativeIntegerElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13712,7 +16240,7 @@ class PortTypeEchoNegativeIntegerElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13739,6 +16267,16 @@ class PortTypeEchoNegativeIntegerElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonIdentifierNameInput:
@@ -13746,6 +16284,13 @@ class PortTypeEchoNonIdentifierNameInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonIdentifierNameInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonIdentifierNameInput.Body = field(
         metadata={
             "name": "Body",
@@ -13763,6 +16308,16 @@ class PortTypeEchoNonIdentifierNameInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonIdentifierNameOutput:
@@ -13770,6 +16325,13 @@ class PortTypeEchoNonIdentifierNameOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonIdentifierNameOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonIdentifierNameOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13797,7 +16359,7 @@ class PortTypeEchoNonIdentifierNameOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13824,6 +16386,16 @@ class PortTypeEchoNonIdentifierNameOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonNegativeIntegerElementInput:
@@ -13831,6 +16403,13 @@ class PortTypeEchoNonNegativeIntegerElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonNegativeIntegerElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonNegativeIntegerElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -13848,6 +16427,16 @@ class PortTypeEchoNonNegativeIntegerElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonNegativeIntegerElementOutput:
@@ -13855,6 +16444,13 @@ class PortTypeEchoNonNegativeIntegerElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonNegativeIntegerElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonNegativeIntegerElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13886,7 +16482,7 @@ class PortTypeEchoNonNegativeIntegerElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -13913,6 +16509,16 @@ class PortTypeEchoNonNegativeIntegerElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonNegativeIntegerSimpleTypePatternInput:
@@ -13920,6 +16526,15 @@ class PortTypeEchoNonNegativeIntegerSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoNonNegativeIntegerSimpleTypePatternInput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonNegativeIntegerSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -13937,6 +16552,16 @@ class PortTypeEchoNonNegativeIntegerSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonNegativeIntegerSimpleTypePatternOutput:
@@ -13944,6 +16569,15 @@ class PortTypeEchoNonNegativeIntegerSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoNonNegativeIntegerSimpleTypePatternOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonNegativeIntegerSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -13976,7 +16610,7 @@ class PortTypeEchoNonNegativeIntegerSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14003,6 +16637,16 @@ class PortTypeEchoNonNegativeIntegerSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonPositiveIntegerElementInput:
@@ -14010,6 +16654,13 @@ class PortTypeEchoNonPositiveIntegerElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonPositiveIntegerElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonPositiveIntegerElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -14027,6 +16678,16 @@ class PortTypeEchoNonPositiveIntegerElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonPositiveIntegerElementOutput:
@@ -14034,6 +16695,13 @@ class PortTypeEchoNonPositiveIntegerElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonPositiveIntegerElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonPositiveIntegerElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14065,7 +16733,7 @@ class PortTypeEchoNonPositiveIntegerElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14092,6 +16760,16 @@ class PortTypeEchoNonPositiveIntegerElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNormalizedStringElementInput:
@@ -14099,6 +16777,13 @@ class PortTypeEchoNormalizedStringElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNormalizedStringElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNormalizedStringElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -14116,6 +16801,16 @@ class PortTypeEchoNormalizedStringElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNormalizedStringElementOutput:
@@ -14123,6 +16818,13 @@ class PortTypeEchoNormalizedStringElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNormalizedStringElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNormalizedStringElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14154,7 +16856,7 @@ class PortTypeEchoNormalizedStringElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14181,6 +16883,16 @@ class PortTypeEchoNormalizedStringElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoPositiveIntegerElementInput:
@@ -14188,6 +16900,13 @@ class PortTypeEchoPositiveIntegerElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPositiveIntegerElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoPositiveIntegerElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -14205,6 +16924,16 @@ class PortTypeEchoPositiveIntegerElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoPositiveIntegerElementOutput:
@@ -14212,6 +16941,13 @@ class PortTypeEchoPositiveIntegerElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPositiveIntegerElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoPositiveIntegerElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14243,7 +16979,7 @@ class PortTypeEchoPositiveIntegerElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14270,6 +17006,16 @@ class PortTypeEchoPositiveIntegerElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoPositiveIntegerSimpleTypePatternInput:
@@ -14277,6 +17023,15 @@ class PortTypeEchoPositiveIntegerSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPositiveIntegerSimpleTypePatternInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoPositiveIntegerSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -14294,6 +17049,16 @@ class PortTypeEchoPositiveIntegerSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoPositiveIntegerSimpleTypePatternOutput:
@@ -14301,6 +17066,15 @@ class PortTypeEchoPositiveIntegerSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoPositiveIntegerSimpleTypePatternOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoPositiveIntegerSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14333,7 +17107,7 @@ class PortTypeEchoPositiveIntegerSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14360,6 +17134,16 @@ class PortTypeEchoPositiveIntegerSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoQnameAttributeInput:
@@ -14367,6 +17151,13 @@ class PortTypeEchoQnameAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoQnameAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoQnameAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -14384,6 +17175,16 @@ class PortTypeEchoQnameAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoQnameAttributeOutput:
@@ -14391,6 +17192,13 @@ class PortTypeEchoQnameAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoQnameAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoQnameAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14418,7 +17226,7 @@ class PortTypeEchoQnameAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14445,6 +17253,16 @@ class PortTypeEchoQnameAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoQnameElementInput:
@@ -14452,6 +17270,13 @@ class PortTypeEchoQnameElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoQnameElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoQnameElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -14469,6 +17294,16 @@ class PortTypeEchoQnameElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoQnameElementOutput:
@@ -14476,6 +17311,13 @@ class PortTypeEchoQnameElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoQnameElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoQnameElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14503,7 +17345,7 @@ class PortTypeEchoQnameElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14530,6 +17372,16 @@ class PortTypeEchoQnameElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedLengthInput:
@@ -14537,6 +17389,13 @@ class PortTypeEchoRestrictedLengthInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedLengthInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedLengthInput.Body = field(
         metadata={
             "name": "Body",
@@ -14554,6 +17413,16 @@ class PortTypeEchoRestrictedLengthInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedLengthOutput:
@@ -14561,6 +17430,13 @@ class PortTypeEchoRestrictedLengthOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedLengthOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedLengthOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14588,7 +17464,7 @@ class PortTypeEchoRestrictedLengthOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14615,6 +17491,16 @@ class PortTypeEchoRestrictedLengthOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMaxExclusiveInput:
@@ -14622,6 +17508,13 @@ class PortTypeEchoRestrictedMaxExclusiveInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMaxExclusiveInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMaxExclusiveInput.Body = field(
         metadata={
             "name": "Body",
@@ -14639,6 +17532,16 @@ class PortTypeEchoRestrictedMaxExclusiveInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMaxExclusiveOutput:
@@ -14646,6 +17549,13 @@ class PortTypeEchoRestrictedMaxExclusiveOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMaxExclusiveOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMaxExclusiveOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14677,7 +17587,7 @@ class PortTypeEchoRestrictedMaxExclusiveOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14704,6 +17614,16 @@ class PortTypeEchoRestrictedMaxExclusiveOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMaxInclusiveInput:
@@ -14711,6 +17631,13 @@ class PortTypeEchoRestrictedMaxInclusiveInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMaxInclusiveInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMaxInclusiveInput.Body = field(
         metadata={
             "name": "Body",
@@ -14728,6 +17655,16 @@ class PortTypeEchoRestrictedMaxInclusiveInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMaxInclusiveOutput:
@@ -14735,6 +17672,13 @@ class PortTypeEchoRestrictedMaxInclusiveOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMaxInclusiveOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMaxInclusiveOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14766,7 +17710,7 @@ class PortTypeEchoRestrictedMaxInclusiveOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14793,6 +17737,16 @@ class PortTypeEchoRestrictedMaxInclusiveOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMaxLengthInput:
@@ -14800,6 +17754,13 @@ class PortTypeEchoRestrictedMaxLengthInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMaxLengthInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMaxLengthInput.Body = field(
         metadata={
             "name": "Body",
@@ -14817,6 +17778,16 @@ class PortTypeEchoRestrictedMaxLengthInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMaxLengthOutput:
@@ -14824,6 +17795,13 @@ class PortTypeEchoRestrictedMaxLengthOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMaxLengthOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMaxLengthOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14851,7 +17829,7 @@ class PortTypeEchoRestrictedMaxLengthOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14878,6 +17856,16 @@ class PortTypeEchoRestrictedMaxLengthOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMinExclusiveInput:
@@ -14885,6 +17873,13 @@ class PortTypeEchoRestrictedMinExclusiveInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMinExclusiveInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMinExclusiveInput.Body = field(
         metadata={
             "name": "Body",
@@ -14902,6 +17897,16 @@ class PortTypeEchoRestrictedMinExclusiveInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMinExclusiveOutput:
@@ -14909,6 +17914,13 @@ class PortTypeEchoRestrictedMinExclusiveOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMinExclusiveOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMinExclusiveOutput.Body = field(
         metadata={
             "name": "Body",
@@ -14940,7 +17952,7 @@ class PortTypeEchoRestrictedMinExclusiveOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -14967,6 +17979,16 @@ class PortTypeEchoRestrictedMinExclusiveOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMinInclusiveInput:
@@ -14974,6 +17996,13 @@ class PortTypeEchoRestrictedMinInclusiveInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMinInclusiveInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMinInclusiveInput.Body = field(
         metadata={
             "name": "Body",
@@ -14991,6 +18020,16 @@ class PortTypeEchoRestrictedMinInclusiveInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMinInclusiveOutput:
@@ -14998,6 +18037,13 @@ class PortTypeEchoRestrictedMinInclusiveOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMinInclusiveOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMinInclusiveOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15029,7 +18075,7 @@ class PortTypeEchoRestrictedMinInclusiveOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15056,6 +18102,16 @@ class PortTypeEchoRestrictedMinInclusiveOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMinLengthInput:
@@ -15063,6 +18119,13 @@ class PortTypeEchoRestrictedMinLengthInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMinLengthInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMinLengthInput.Body = field(
         metadata={
             "name": "Body",
@@ -15080,6 +18143,16 @@ class PortTypeEchoRestrictedMinLengthInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedMinLengthOutput:
@@ -15087,6 +18160,13 @@ class PortTypeEchoRestrictedMinLengthOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedMinLengthOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedMinLengthOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15114,7 +18194,7 @@ class PortTypeEchoRestrictedMinLengthOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15141,6 +18221,16 @@ class PortTypeEchoRestrictedMinLengthOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedStringMaxLengthInput:
@@ -15148,6 +18238,13 @@ class PortTypeEchoRestrictedStringMaxLengthInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedStringMaxLengthInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedStringMaxLengthInput.Body = field(
         metadata={
             "name": "Body",
@@ -15165,6 +18262,16 @@ class PortTypeEchoRestrictedStringMaxLengthInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedStringMaxLengthOutput:
@@ -15172,6 +18279,13 @@ class PortTypeEchoRestrictedStringMaxLengthOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedStringMaxLengthOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedStringMaxLengthOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15203,7 +18317,7 @@ class PortTypeEchoRestrictedStringMaxLengthOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15230,6 +18344,16 @@ class PortTypeEchoRestrictedStringMaxLengthOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedStringMinLengthInput:
@@ -15237,6 +18361,13 @@ class PortTypeEchoRestrictedStringMinLengthInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedStringMinLengthInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedStringMinLengthInput.Body = field(
         metadata={
             "name": "Body",
@@ -15254,6 +18385,16 @@ class PortTypeEchoRestrictedStringMinLengthInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedStringMinLengthOutput:
@@ -15261,6 +18402,13 @@ class PortTypeEchoRestrictedStringMinLengthOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedStringMinLengthOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoRestrictedStringMinLengthOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15292,7 +18440,7 @@ class PortTypeEchoRestrictedStringMinLengthOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15319,6 +18467,16 @@ class PortTypeEchoRestrictedStringMinLengthOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedStringMinMaxLengthInput:
@@ -15326,6 +18484,15 @@ class PortTypeEchoRestrictedStringMinMaxLengthInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedStringMinMaxLengthInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoRestrictedStringMinMaxLengthInput.Body = field(
         metadata={
             "name": "Body",
@@ -15343,6 +18510,16 @@ class PortTypeEchoRestrictedStringMinMaxLengthInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoRestrictedStringMinMaxLengthOutput:
@@ -15350,6 +18527,15 @@ class PortTypeEchoRestrictedStringMinMaxLengthOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoRestrictedStringMinMaxLengthOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoRestrictedStringMinMaxLengthOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15381,7 +18567,7 @@ class PortTypeEchoRestrictedStringMinMaxLengthOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15408,6 +18594,16 @@ class PortTypeEchoRestrictedStringMinMaxLengthOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoShortElementInput:
@@ -15415,6 +18611,13 @@ class PortTypeEchoShortElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoShortElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoShortElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -15432,6 +18635,16 @@ class PortTypeEchoShortElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoShortElementOutput:
@@ -15439,6 +18652,13 @@ class PortTypeEchoShortElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoShortElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoShortElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15466,7 +18686,7 @@ class PortTypeEchoShortElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15493,6 +18713,16 @@ class PortTypeEchoShortElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoShortSimpleTypePatternInput:
@@ -15500,6 +18730,13 @@ class PortTypeEchoShortSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoShortSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoShortSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -15517,6 +18754,16 @@ class PortTypeEchoShortSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoShortSimpleTypePatternOutput:
@@ -15524,6 +18771,13 @@ class PortTypeEchoShortSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoShortSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoShortSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15555,7 +18809,7 @@ class PortTypeEchoShortSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15582,6 +18836,16 @@ class PortTypeEchoShortSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSimpleTypeRenamedInput:
@@ -15589,6 +18853,13 @@ class PortTypeEchoSimpleTypeRenamedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSimpleTypeRenamedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSimpleTypeRenamedInput.Body = field(
         metadata={
             "name": "Body",
@@ -15606,6 +18877,16 @@ class PortTypeEchoSimpleTypeRenamedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSimpleTypeRenamedOutput:
@@ -15613,6 +18894,13 @@ class PortTypeEchoSimpleTypeRenamedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSimpleTypeRenamedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSimpleTypeRenamedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15640,7 +18928,7 @@ class PortTypeEchoSimpleTypeRenamedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15667,6 +18955,16 @@ class PortTypeEchoSimpleTypeRenamedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoStringElementInput:
@@ -15674,6 +18972,13 @@ class PortTypeEchoStringElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoStringElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoStringElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -15691,6 +18996,16 @@ class PortTypeEchoStringElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoStringElementOutput:
@@ -15698,6 +19013,13 @@ class PortTypeEchoStringElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoStringElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoStringElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15725,7 +19047,7 @@ class PortTypeEchoStringElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15752,6 +19074,16 @@ class PortTypeEchoStringElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoStringSimpleTypePatternInput:
@@ -15759,6 +19091,13 @@ class PortTypeEchoStringSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoStringSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoStringSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -15776,6 +19115,16 @@ class PortTypeEchoStringSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoStringSimpleTypePatternOutput:
@@ -15783,6 +19132,13 @@ class PortTypeEchoStringSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoStringSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoStringSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15814,7 +19170,7 @@ class PortTypeEchoStringSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15841,6 +19197,16 @@ class PortTypeEchoStringSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTimeElementInput:
@@ -15848,6 +19214,13 @@ class PortTypeEchoTimeElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTimeElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTimeElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -15865,6 +19238,16 @@ class PortTypeEchoTimeElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTimeElementOutput:
@@ -15872,6 +19255,13 @@ class PortTypeEchoTimeElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTimeElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTimeElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15899,7 +19289,7 @@ class PortTypeEchoTimeElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -15926,6 +19316,16 @@ class PortTypeEchoTimeElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTokenElementInput:
@@ -15933,6 +19333,13 @@ class PortTypeEchoTokenElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTokenElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTokenElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -15950,6 +19357,16 @@ class PortTypeEchoTokenElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTokenElementOutput:
@@ -15957,6 +19374,13 @@ class PortTypeEchoTokenElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTokenElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTokenElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -15984,7 +19408,7 @@ class PortTypeEchoTokenElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16011,6 +19435,16 @@ class PortTypeEchoTokenElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTokenSimpleTypePatternInput:
@@ -16018,6 +19452,13 @@ class PortTypeEchoTokenSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTokenSimpleTypePatternInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTokenSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -16035,6 +19476,16 @@ class PortTypeEchoTokenSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTokenSimpleTypePatternOutput:
@@ -16042,6 +19493,13 @@ class PortTypeEchoTokenSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTokenSimpleTypePatternOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTokenSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16073,7 +19531,7 @@ class PortTypeEchoTokenSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16100,6 +19558,16 @@ class PortTypeEchoTokenSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnionDateStringInput:
@@ -16107,6 +19575,13 @@ class PortTypeEchoUnionDateStringInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnionDateStringInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnionDateStringInput.Body = field(
         metadata={
             "name": "Body",
@@ -16124,6 +19599,16 @@ class PortTypeEchoUnionDateStringInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnionDateStringOutput:
@@ -16131,6 +19616,13 @@ class PortTypeEchoUnionDateStringOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnionDateStringOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnionDateStringOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16158,7 +19650,7 @@ class PortTypeEchoUnionDateStringOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16185,6 +19677,16 @@ class PortTypeEchoUnionDateStringOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnionMemberTypesInput:
@@ -16192,6 +19694,13 @@ class PortTypeEchoUnionMemberTypesInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnionMemberTypesInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnionMemberTypesInput.Body = field(
         metadata={
             "name": "Body",
@@ -16209,6 +19718,16 @@ class PortTypeEchoUnionMemberTypesInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnionMemberTypesOutput:
@@ -16216,6 +19735,13 @@ class PortTypeEchoUnionMemberTypesOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnionMemberTypesOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnionMemberTypesOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16243,7 +19769,7 @@ class PortTypeEchoUnionMemberTypesOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16270,6 +19796,16 @@ class PortTypeEchoUnionMemberTypesOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnionSimpleAndMemberTypesInput:
@@ -16277,6 +19813,13 @@ class PortTypeEchoUnionSimpleAndMemberTypesInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnionSimpleAndMemberTypesInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnionSimpleAndMemberTypesInput.Body = field(
         metadata={
             "name": "Body",
@@ -16294,6 +19837,16 @@ class PortTypeEchoUnionSimpleAndMemberTypesInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnionSimpleAndMemberTypesOutput:
@@ -16301,6 +19854,13 @@ class PortTypeEchoUnionSimpleAndMemberTypesOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnionSimpleAndMemberTypesOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnionSimpleAndMemberTypesOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16332,7 +19892,7 @@ class PortTypeEchoUnionSimpleAndMemberTypesOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16359,6 +19919,16 @@ class PortTypeEchoUnionSimpleAndMemberTypesOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnionSimpleDateStringInput:
@@ -16366,6 +19936,13 @@ class PortTypeEchoUnionSimpleDateStringInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnionSimpleDateStringInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnionSimpleDateStringInput.Body = field(
         metadata={
             "name": "Body",
@@ -16383,6 +19960,16 @@ class PortTypeEchoUnionSimpleDateStringInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnionSimpleDateStringOutput:
@@ -16390,6 +19977,13 @@ class PortTypeEchoUnionSimpleDateStringOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnionSimpleDateStringOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnionSimpleDateStringOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16421,7 +20015,7 @@ class PortTypeEchoUnionSimpleDateStringOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16448,6 +20042,16 @@ class PortTypeEchoUnionSimpleDateStringOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedByteElementInput:
@@ -16455,6 +20059,13 @@ class PortTypeEchoUnsignedByteElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedByteElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedByteElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -16472,6 +20083,16 @@ class PortTypeEchoUnsignedByteElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedByteElementOutput:
@@ -16479,6 +20100,13 @@ class PortTypeEchoUnsignedByteElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedByteElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedByteElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16506,7 +20134,7 @@ class PortTypeEchoUnsignedByteElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16533,6 +20161,16 @@ class PortTypeEchoUnsignedByteElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedIntElementInput:
@@ -16540,6 +20178,13 @@ class PortTypeEchoUnsignedIntElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedIntElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedIntElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -16557,6 +20202,16 @@ class PortTypeEchoUnsignedIntElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedIntElementOutput:
@@ -16564,6 +20219,13 @@ class PortTypeEchoUnsignedIntElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedIntElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedIntElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16591,7 +20253,7 @@ class PortTypeEchoUnsignedIntElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16618,6 +20280,16 @@ class PortTypeEchoUnsignedIntElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedIntSimpleTypePatternInput:
@@ -16625,6 +20297,15 @@ class PortTypeEchoUnsignedIntSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedIntSimpleTypePatternInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedIntSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -16642,6 +20323,16 @@ class PortTypeEchoUnsignedIntSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedIntSimpleTypePatternOutput:
@@ -16649,6 +20340,15 @@ class PortTypeEchoUnsignedIntSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedIntSimpleTypePatternOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedIntSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16680,7 +20380,7 @@ class PortTypeEchoUnsignedIntSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16707,6 +20407,16 @@ class PortTypeEchoUnsignedIntSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedLongElementInput:
@@ -16714,6 +20424,13 @@ class PortTypeEchoUnsignedLongElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedLongElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedLongElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -16731,6 +20448,16 @@ class PortTypeEchoUnsignedLongElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedLongElementOutput:
@@ -16738,6 +20465,13 @@ class PortTypeEchoUnsignedLongElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedLongElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedLongElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16765,7 +20499,7 @@ class PortTypeEchoUnsignedLongElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16792,6 +20526,16 @@ class PortTypeEchoUnsignedLongElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedLongSimpleTypePatternInput:
@@ -16799,6 +20543,15 @@ class PortTypeEchoUnsignedLongSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedLongSimpleTypePatternInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedLongSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -16816,6 +20569,16 @@ class PortTypeEchoUnsignedLongSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedLongSimpleTypePatternOutput:
@@ -16823,6 +20586,15 @@ class PortTypeEchoUnsignedLongSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedLongSimpleTypePatternOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedLongSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16854,7 +20626,7 @@ class PortTypeEchoUnsignedLongSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16881,6 +20653,16 @@ class PortTypeEchoUnsignedLongSimpleTypePatternOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedShortElementInput:
@@ -16888,6 +20670,13 @@ class PortTypeEchoUnsignedShortElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedShortElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedShortElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -16905,6 +20694,16 @@ class PortTypeEchoUnsignedShortElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedShortElementOutput:
@@ -16912,6 +20711,13 @@ class PortTypeEchoUnsignedShortElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedShortElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedShortElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -16941,7 +20747,7 @@ class PortTypeEchoUnsignedShortElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -16968,6 +20774,16 @@ class PortTypeEchoUnsignedShortElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedShortSimpleTypePatternInput:
@@ -16975,6 +20791,15 @@ class PortTypeEchoUnsignedShortSimpleTypePatternInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedShortSimpleTypePatternInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedShortSimpleTypePatternInput.Body = field(
         metadata={
             "name": "Body",
@@ -16992,6 +20817,16 @@ class PortTypeEchoUnsignedShortSimpleTypePatternInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedShortSimpleTypePatternOutput:
@@ -16999,6 +20834,15 @@ class PortTypeEchoUnsignedShortSimpleTypePatternOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedShortSimpleTypePatternOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedShortSimpleTypePatternOutput.Body = field(
         metadata={
             "name": "Body",
@@ -17030,7 +20874,7 @@ class PortTypeEchoUnsignedShortSimpleTypePatternOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -17056,6 +20900,16 @@ class PortTypeEchoUnsignedShortSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 @dataclass(kw_only=True)
@@ -19126,6 +22980,13 @@ class PortTypeEchoAllElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAllElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAllElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -19143,6 +23004,16 @@ class PortTypeEchoAllElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAllElementOutput:
@@ -19150,6 +23021,13 @@ class PortTypeEchoAllElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAllElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAllElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19177,7 +23055,7 @@ class PortTypeEchoAllElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19204,6 +23082,16 @@ class PortTypeEchoAllElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeLaxInput:
@@ -19211,6 +23099,13 @@ class PortTypeEchoAnyAttributeLaxInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeLaxInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeLaxInput.Body = field(
         metadata={
             "name": "Body",
@@ -19228,6 +23123,16 @@ class PortTypeEchoAnyAttributeLaxInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeLaxOutput:
@@ -19235,6 +23140,13 @@ class PortTypeEchoAnyAttributeLaxOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeLaxOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeLaxOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19262,7 +23174,7 @@ class PortTypeEchoAnyAttributeLaxOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19289,6 +23201,16 @@ class PortTypeEchoAnyAttributeLaxOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeOtherLaxInput:
@@ -19296,6 +23218,13 @@ class PortTypeEchoAnyAttributeOtherLaxInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeOtherLaxInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeOtherLaxInput.Body = field(
         metadata={
             "name": "Body",
@@ -19313,6 +23242,16 @@ class PortTypeEchoAnyAttributeOtherLaxInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeOtherLaxOutput:
@@ -19320,6 +23259,13 @@ class PortTypeEchoAnyAttributeOtherLaxOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeOtherLaxOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeOtherLaxOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19349,7 +23295,7 @@ class PortTypeEchoAnyAttributeOtherLaxOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19376,6 +23322,16 @@ class PortTypeEchoAnyAttributeOtherLaxOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeOtherSkipInput:
@@ -19383,6 +23339,13 @@ class PortTypeEchoAnyAttributeOtherSkipInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeOtherSkipInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeOtherSkipInput.Body = field(
         metadata={
             "name": "Body",
@@ -19400,6 +23363,16 @@ class PortTypeEchoAnyAttributeOtherSkipInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeOtherSkipOutput:
@@ -19407,6 +23380,13 @@ class PortTypeEchoAnyAttributeOtherSkipOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeOtherSkipOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeOtherSkipOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19438,7 +23418,7 @@ class PortTypeEchoAnyAttributeOtherSkipOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19465,6 +23445,16 @@ class PortTypeEchoAnyAttributeOtherSkipOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeOtherStrictInput:
@@ -19472,6 +23462,13 @@ class PortTypeEchoAnyAttributeOtherStrictInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeOtherStrictInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeOtherStrictInput.Body = field(
         metadata={
             "name": "Body",
@@ -19489,6 +23486,16 @@ class PortTypeEchoAnyAttributeOtherStrictInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeOtherStrictOutput:
@@ -19496,6 +23503,13 @@ class PortTypeEchoAnyAttributeOtherStrictOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeOtherStrictOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeOtherStrictOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19527,7 +23541,7 @@ class PortTypeEchoAnyAttributeOtherStrictOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19554,6 +23568,16 @@ class PortTypeEchoAnyAttributeOtherStrictOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeSkipInput:
@@ -19561,6 +23585,13 @@ class PortTypeEchoAnyAttributeSkipInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeSkipInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeSkipInput.Body = field(
         metadata={
             "name": "Body",
@@ -19578,6 +23609,16 @@ class PortTypeEchoAnyAttributeSkipInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeSkipOutput:
@@ -19585,6 +23626,13 @@ class PortTypeEchoAnyAttributeSkipOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeSkipOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeSkipOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19612,7 +23660,7 @@ class PortTypeEchoAnyAttributeSkipOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19639,6 +23687,16 @@ class PortTypeEchoAnyAttributeSkipOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeStrictInput:
@@ -19646,6 +23704,13 @@ class PortTypeEchoAnyAttributeStrictInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeStrictInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeStrictInput.Body = field(
         metadata={
             "name": "Body",
@@ -19663,6 +23728,16 @@ class PortTypeEchoAnyAttributeStrictInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyAttributeStrictOutput:
@@ -19670,6 +23745,13 @@ class PortTypeEchoAnyAttributeStrictOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyAttributeStrictOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyAttributeStrictOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19697,7 +23779,7 @@ class PortTypeEchoAnyAttributeStrictOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19724,6 +23806,16 @@ class PortTypeEchoAnyAttributeStrictOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnySimpleTypeAttributeInput:
@@ -19731,6 +23823,13 @@ class PortTypeEchoAnySimpleTypeAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnySimpleTypeAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnySimpleTypeAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -19748,6 +23847,16 @@ class PortTypeEchoAnySimpleTypeAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnySimpleTypeAttributeOutput:
@@ -19755,6 +23864,13 @@ class PortTypeEchoAnySimpleTypeAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnySimpleTypeAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnySimpleTypeAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19786,7 +23902,7 @@ class PortTypeEchoAnySimpleTypeAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19813,6 +23929,16 @@ class PortTypeEchoAnySimpleTypeAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoAnySimpleTypeElement:
     style = "document"
@@ -19838,6 +23964,13 @@ class PortTypeEchoAnyUriattributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyUriattributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyUriattributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -19855,6 +23988,16 @@ class PortTypeEchoAnyUriattributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAnyUriattributeOutput:
@@ -19862,6 +24005,13 @@ class PortTypeEchoAnyUriattributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAnyUriattributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAnyUriattributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19889,7 +24039,7 @@ class PortTypeEchoAnyUriattributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -19916,6 +24066,16 @@ class PortTypeEchoAnyUriattributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoAnyUrielement:
     style = "document"
@@ -19941,6 +24101,13 @@ class PortTypeEchoAttributeDefaultInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeDefaultInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeDefaultInput.Body = field(
         metadata={
             "name": "Body",
@@ -19958,6 +24125,16 @@ class PortTypeEchoAttributeDefaultInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeDefaultOutput:
@@ -19965,6 +24142,13 @@ class PortTypeEchoAttributeDefaultOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeDefaultOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeDefaultOutput.Body = field(
         metadata={
             "name": "Body",
@@ -19992,7 +24176,7 @@ class PortTypeEchoAttributeDefaultOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20019,6 +24203,16 @@ class PortTypeEchoAttributeDefaultOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeElementNameClashInput:
@@ -20026,6 +24220,13 @@ class PortTypeEchoAttributeElementNameClashInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeElementNameClashInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeElementNameClashInput.Body = field(
         metadata={
             "name": "Body",
@@ -20043,6 +24244,16 @@ class PortTypeEchoAttributeElementNameClashInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeElementNameClashOutput:
@@ -20050,6 +24261,13 @@ class PortTypeEchoAttributeElementNameClashOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeElementNameClashOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeElementNameClashOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20081,7 +24299,7 @@ class PortTypeEchoAttributeElementNameClashOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20108,6 +24326,16 @@ class PortTypeEchoAttributeElementNameClashOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeFixedInput:
@@ -20115,6 +24343,13 @@ class PortTypeEchoAttributeFixedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeFixedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeFixedInput.Body = field(
         metadata={
             "name": "Body",
@@ -20132,6 +24367,16 @@ class PortTypeEchoAttributeFixedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeFixedOutput:
@@ -20139,6 +24384,13 @@ class PortTypeEchoAttributeFixedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeFixedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeFixedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20166,7 +24418,7 @@ class PortTypeEchoAttributeFixedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20193,6 +24445,16 @@ class PortTypeEchoAttributeFixedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeFormQualifiedInput:
@@ -20200,6 +24462,13 @@ class PortTypeEchoAttributeFormQualifiedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeFormQualifiedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeFormQualifiedInput.Body = field(
         metadata={
             "name": "Body",
@@ -20217,6 +24486,16 @@ class PortTypeEchoAttributeFormQualifiedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeFormQualifiedOutput:
@@ -20224,6 +24503,13 @@ class PortTypeEchoAttributeFormQualifiedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeFormQualifiedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeFormQualifiedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20255,7 +24541,7 @@ class PortTypeEchoAttributeFormQualifiedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20282,6 +24568,16 @@ class PortTypeEchoAttributeFormQualifiedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeFormUnqualifiedInput:
@@ -20289,6 +24585,13 @@ class PortTypeEchoAttributeFormUnqualifiedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeFormUnqualifiedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeFormUnqualifiedInput.Body = field(
         metadata={
             "name": "Body",
@@ -20306,6 +24609,16 @@ class PortTypeEchoAttributeFormUnqualifiedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeFormUnqualifiedOutput:
@@ -20313,6 +24626,13 @@ class PortTypeEchoAttributeFormUnqualifiedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeFormUnqualifiedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeFormUnqualifiedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20344,7 +24664,7 @@ class PortTypeEchoAttributeFormUnqualifiedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20371,6 +24691,16 @@ class PortTypeEchoAttributeFormUnqualifiedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeGroupInput:
@@ -20378,6 +24708,13 @@ class PortTypeEchoAttributeGroupInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeGroupInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeGroupInput.Body = field(
         metadata={
             "name": "Body",
@@ -20395,6 +24732,16 @@ class PortTypeEchoAttributeGroupInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeGroupOutput:
@@ -20402,6 +24749,13 @@ class PortTypeEchoAttributeGroupOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeGroupOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeGroupOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20429,7 +24783,7 @@ class PortTypeEchoAttributeGroupOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20456,6 +24810,16 @@ class PortTypeEchoAttributeGroupOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeOptionalInput:
@@ -20463,6 +24827,13 @@ class PortTypeEchoAttributeOptionalInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeOptionalInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeOptionalInput.Body = field(
         metadata={
             "name": "Body",
@@ -20480,6 +24851,16 @@ class PortTypeEchoAttributeOptionalInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeOptionalOutput:
@@ -20487,6 +24868,13 @@ class PortTypeEchoAttributeOptionalOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeOptionalOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeOptionalOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20514,7 +24902,7 @@ class PortTypeEchoAttributeOptionalOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20541,6 +24929,16 @@ class PortTypeEchoAttributeOptionalOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeReferenceInput:
@@ -20548,6 +24946,13 @@ class PortTypeEchoAttributeReferenceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeReferenceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeReferenceInput.Body = field(
         metadata={
             "name": "Body",
@@ -20565,6 +24970,16 @@ class PortTypeEchoAttributeReferenceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeReferenceOutput:
@@ -20572,6 +24987,13 @@ class PortTypeEchoAttributeReferenceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeReferenceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeReferenceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20599,7 +25021,7 @@ class PortTypeEchoAttributeReferenceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20626,6 +25048,16 @@ class PortTypeEchoAttributeReferenceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeRequiredInput:
@@ -20633,6 +25065,13 @@ class PortTypeEchoAttributeRequiredInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeRequiredInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeRequiredInput.Body = field(
         metadata={
             "name": "Body",
@@ -20650,6 +25089,16 @@ class PortTypeEchoAttributeRequiredInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeRequiredOutput:
@@ -20657,6 +25106,13 @@ class PortTypeEchoAttributeRequiredOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeRequiredOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeRequiredOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20684,7 +25140,7 @@ class PortTypeEchoAttributeRequiredOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20711,6 +25167,16 @@ class PortTypeEchoAttributeRequiredOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeTypeReferenceInput:
@@ -20718,6 +25184,13 @@ class PortTypeEchoAttributeTypeReferenceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeTypeReferenceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeTypeReferenceInput.Body = field(
         metadata={
             "name": "Body",
@@ -20735,6 +25208,16 @@ class PortTypeEchoAttributeTypeReferenceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoAttributeTypeReferenceOutput:
@@ -20742,6 +25225,13 @@ class PortTypeEchoAttributeTypeReferenceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoAttributeTypeReferenceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoAttributeTypeReferenceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20773,7 +25263,7 @@ class PortTypeEchoAttributeTypeReferenceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20800,6 +25290,16 @@ class PortTypeEchoAttributeTypeReferenceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBareVectorInput:
@@ -20807,6 +25307,13 @@ class PortTypeEchoBareVectorInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBareVectorInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBareVectorInput.Body = field(
         metadata={
             "name": "Body",
@@ -20824,6 +25331,16 @@ class PortTypeEchoBareVectorInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBareVectorOutput:
@@ -20831,6 +25348,13 @@ class PortTypeEchoBareVectorOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBareVectorOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBareVectorOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20858,7 +25382,7 @@ class PortTypeEchoBareVectorOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20885,6 +25409,16 @@ class PortTypeEchoBareVectorOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBase64BinaryAttributeInput:
@@ -20892,6 +25426,13 @@ class PortTypeEchoBase64BinaryAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBase64BinaryAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBase64BinaryAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -20909,6 +25450,16 @@ class PortTypeEchoBase64BinaryAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBase64BinaryAttributeOutput:
@@ -20916,6 +25467,13 @@ class PortTypeEchoBase64BinaryAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBase64BinaryAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBase64BinaryAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -20945,7 +25503,7 @@ class PortTypeEchoBase64BinaryAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -20972,6 +25530,16 @@ class PortTypeEchoBase64BinaryAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoBase64BinaryElement:
     style = "document"
@@ -20988,6 +25556,13 @@ class PortTypeEchoBooleanAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBooleanAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBooleanAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -21005,6 +25580,16 @@ class PortTypeEchoBooleanAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoBooleanAttributeOutput:
@@ -21012,6 +25597,13 @@ class PortTypeEchoBooleanAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoBooleanAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoBooleanAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21039,7 +25631,7 @@ class PortTypeEchoBooleanAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21066,6 +25658,16 @@ class PortTypeEchoBooleanAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoBooleanElement:
     style = "document"
@@ -21082,6 +25684,13 @@ class PortTypeEchoByteAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoByteAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoByteAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -21099,6 +25708,16 @@ class PortTypeEchoByteAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoByteAttributeOutput:
@@ -21106,6 +25725,13 @@ class PortTypeEchoByteAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoByteAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoByteAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21133,7 +25759,7 @@ class PortTypeEchoByteAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21159,6 +25785,16 @@ class PortTypeEchoByteAttributeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoByteElement:
@@ -21187,6 +25823,13 @@ class PortTypeEchoChoiceChoiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceChoiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceChoiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -21204,6 +25847,16 @@ class PortTypeEchoChoiceChoiceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceChoiceOutput:
@@ -21211,6 +25864,13 @@ class PortTypeEchoChoiceChoiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceChoiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceChoiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21238,7 +25898,7 @@ class PortTypeEchoChoiceChoiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21265,6 +25925,16 @@ class PortTypeEchoChoiceChoiceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceElementInput:
@@ -21272,6 +25942,13 @@ class PortTypeEchoChoiceElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -21289,6 +25966,16 @@ class PortTypeEchoChoiceElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceElementOutput:
@@ -21296,6 +25983,13 @@ class PortTypeEchoChoiceElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21323,7 +26017,7 @@ class PortTypeEchoChoiceElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21350,6 +26044,16 @@ class PortTypeEchoChoiceElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceMaxOccursFiniteInput:
@@ -21357,6 +26061,13 @@ class PortTypeEchoChoiceMaxOccursFiniteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceMaxOccursFiniteInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceMaxOccursFiniteInput.Body = field(
         metadata={
             "name": "Body",
@@ -21374,6 +26085,16 @@ class PortTypeEchoChoiceMaxOccursFiniteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceMaxOccursFiniteOutput:
@@ -21381,6 +26102,13 @@ class PortTypeEchoChoiceMaxOccursFiniteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceMaxOccursFiniteOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceMaxOccursFiniteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21412,7 +26140,7 @@ class PortTypeEchoChoiceMaxOccursFiniteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21439,6 +26167,16 @@ class PortTypeEchoChoiceMaxOccursFiniteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceMaxOccursUnboundedInput:
@@ -21446,6 +26184,13 @@ class PortTypeEchoChoiceMaxOccursUnboundedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceMaxOccursUnboundedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceMaxOccursUnboundedInput.Body = field(
         metadata={
             "name": "Body",
@@ -21463,6 +26208,16 @@ class PortTypeEchoChoiceMaxOccursUnboundedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceMaxOccursUnboundedOutput:
@@ -21470,6 +26225,13 @@ class PortTypeEchoChoiceMaxOccursUnboundedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceMaxOccursUnboundedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceMaxOccursUnboundedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21501,7 +26263,7 @@ class PortTypeEchoChoiceMaxOccursUnboundedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21528,6 +26290,16 @@ class PortTypeEchoChoiceMaxOccursUnboundedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceMinOccurs0Input:
@@ -21535,6 +26307,13 @@ class PortTypeEchoChoiceMinOccurs0Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceMinOccurs0Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceMinOccurs0Input.Body = field(
         metadata={
             "name": "Body",
@@ -21552,6 +26331,16 @@ class PortTypeEchoChoiceMinOccurs0Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceMinOccurs0Output:
@@ -21559,6 +26348,13 @@ class PortTypeEchoChoiceMinOccurs0Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceMinOccurs0Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceMinOccurs0Output.Body = field(
         metadata={
             "name": "Body",
@@ -21586,7 +26382,7 @@ class PortTypeEchoChoiceMinOccurs0Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21613,6 +26409,16 @@ class PortTypeEchoChoiceMinOccurs0Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceMinOccursFiniteInput:
@@ -21620,6 +26426,13 @@ class PortTypeEchoChoiceMinOccursFiniteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceMinOccursFiniteInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceMinOccursFiniteInput.Body = field(
         metadata={
             "name": "Body",
@@ -21637,6 +26450,16 @@ class PortTypeEchoChoiceMinOccursFiniteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceMinOccursFiniteOutput:
@@ -21644,6 +26467,13 @@ class PortTypeEchoChoiceMinOccursFiniteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceMinOccursFiniteOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceMinOccursFiniteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21675,7 +26505,7 @@ class PortTypeEchoChoiceMinOccursFiniteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21702,6 +26532,16 @@ class PortTypeEchoChoiceMinOccursFiniteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceSequenceInput:
@@ -21709,6 +26549,13 @@ class PortTypeEchoChoiceSequenceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceSequenceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceSequenceInput.Body = field(
         metadata={
             "name": "Body",
@@ -21726,6 +26573,16 @@ class PortTypeEchoChoiceSequenceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoChoiceSequenceOutput:
@@ -21733,6 +26590,13 @@ class PortTypeEchoChoiceSequenceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoChoiceSequenceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoChoiceSequenceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21760,7 +26624,7 @@ class PortTypeEchoChoiceSequenceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21787,6 +26651,16 @@ class PortTypeEchoChoiceSequenceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeAllInput:
@@ -21794,6 +26668,13 @@ class PortTypeEchoComplexTypeAllInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeAllInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeAllInput.Body = field(
         metadata={
             "name": "Body",
@@ -21811,6 +26692,16 @@ class PortTypeEchoComplexTypeAllInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeAllOutput:
@@ -21818,6 +26709,13 @@ class PortTypeEchoComplexTypeAllOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeAllOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeAllOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21845,7 +26743,7 @@ class PortTypeEchoComplexTypeAllOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21872,6 +26770,16 @@ class PortTypeEchoComplexTypeAllOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeAnyAttributeInput:
@@ -21879,6 +26787,13 @@ class PortTypeEchoComplexTypeAnyAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeAnyAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeAnyAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -21896,6 +26811,16 @@ class PortTypeEchoComplexTypeAnyAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeAnyAttributeOutput:
@@ -21903,6 +26828,13 @@ class PortTypeEchoComplexTypeAnyAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeAnyAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeAnyAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -21934,7 +26866,7 @@ class PortTypeEchoComplexTypeAnyAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -21961,6 +26893,16 @@ class PortTypeEchoComplexTypeAnyAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeAttributeInput:
@@ -21968,6 +26910,13 @@ class PortTypeEchoComplexTypeAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -21985,6 +26934,16 @@ class PortTypeEchoComplexTypeAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeAttributeOutput:
@@ -21992,6 +26951,13 @@ class PortTypeEchoComplexTypeAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22021,7 +26987,7 @@ class PortTypeEchoComplexTypeAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22048,6 +27014,16 @@ class PortTypeEchoComplexTypeAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeChoiceInput:
@@ -22055,6 +27031,13 @@ class PortTypeEchoComplexTypeChoiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeChoiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeChoiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -22072,6 +27055,16 @@ class PortTypeEchoComplexTypeChoiceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeChoiceOutput:
@@ -22079,6 +27072,13 @@ class PortTypeEchoComplexTypeChoiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeChoiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeChoiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22106,7 +27106,7 @@ class PortTypeEchoComplexTypeChoiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22133,6 +27133,16 @@ class PortTypeEchoComplexTypeChoiceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeConcreteInput:
@@ -22140,6 +27150,13 @@ class PortTypeEchoComplexTypeConcreteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeConcreteInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeConcreteInput.Body = field(
         metadata={
             "name": "Body",
@@ -22157,6 +27174,16 @@ class PortTypeEchoComplexTypeConcreteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeConcreteOutput:
@@ -22164,6 +27191,13 @@ class PortTypeEchoComplexTypeConcreteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeConcreteOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeConcreteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22191,7 +27225,7 @@ class PortTypeEchoComplexTypeConcreteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22218,6 +27252,16 @@ class PortTypeEchoComplexTypeConcreteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeOnlyAttributeGroupInput:
@@ -22225,6 +27269,15 @@ class PortTypeEchoComplexTypeOnlyAttributeGroupInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeOnlyAttributeGroupInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoComplexTypeOnlyAttributeGroupInput.Body = field(
         metadata={
             "name": "Body",
@@ -22242,6 +27295,16 @@ class PortTypeEchoComplexTypeOnlyAttributeGroupInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeOnlyAttributeGroupOutput:
@@ -22249,6 +27312,15 @@ class PortTypeEchoComplexTypeOnlyAttributeGroupOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeOnlyAttributeGroupOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoComplexTypeOnlyAttributeGroupOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22280,7 +27352,7 @@ class PortTypeEchoComplexTypeOnlyAttributeGroupOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22307,6 +27379,16 @@ class PortTypeEchoComplexTypeOnlyAttributeGroupOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeOnlyAttributesInput:
@@ -22314,6 +27396,13 @@ class PortTypeEchoComplexTypeOnlyAttributesInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeOnlyAttributesInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeOnlyAttributesInput.Body = field(
         metadata={
             "name": "Body",
@@ -22331,6 +27420,16 @@ class PortTypeEchoComplexTypeOnlyAttributesInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeOnlyAttributesOutput:
@@ -22338,6 +27437,13 @@ class PortTypeEchoComplexTypeOnlyAttributesOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeOnlyAttributesOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeOnlyAttributesOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22369,7 +27475,7 @@ class PortTypeEchoComplexTypeOnlyAttributesOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22396,6 +27502,16 @@ class PortTypeEchoComplexTypeOnlyAttributesOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeSequenceInput:
@@ -22403,6 +27519,13 @@ class PortTypeEchoComplexTypeSequenceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeSequenceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeSequenceInput.Body = field(
         metadata={
             "name": "Body",
@@ -22420,6 +27543,16 @@ class PortTypeEchoComplexTypeSequenceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeSequenceOutput:
@@ -22427,6 +27560,13 @@ class PortTypeEchoComplexTypeSequenceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeSequenceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeSequenceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22454,7 +27594,7 @@ class PortTypeEchoComplexTypeSequenceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22481,6 +27621,16 @@ class PortTypeEchoComplexTypeSequenceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateAttributeInput:
@@ -22488,6 +27638,13 @@ class PortTypeEchoDateAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -22505,6 +27662,16 @@ class PortTypeEchoDateAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateAttributeOutput:
@@ -22512,6 +27679,13 @@ class PortTypeEchoDateAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22539,7 +27713,7 @@ class PortTypeEchoDateAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22565,6 +27739,16 @@ class PortTypeEchoDateAttributeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoDateElement:
@@ -22593,6 +27777,13 @@ class PortTypeEchoDateTimeAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateTimeAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateTimeAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -22610,6 +27801,16 @@ class PortTypeEchoDateTimeAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDateTimeAttributeOutput:
@@ -22617,6 +27818,13 @@ class PortTypeEchoDateTimeAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDateTimeAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDateTimeAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22644,7 +27852,7 @@ class PortTypeEchoDateTimeAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22671,6 +27879,16 @@ class PortTypeEchoDateTimeAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoDateTimeElement:
     style = "document"
@@ -22687,6 +27905,13 @@ class PortTypeEchoDecimalAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDecimalAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -22704,6 +27929,16 @@ class PortTypeEchoDecimalAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalAttributeOutput:
@@ -22711,6 +27946,13 @@ class PortTypeEchoDecimalAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDecimalAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22738,7 +27980,7 @@ class PortTypeEchoDecimalAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22765,6 +28007,16 @@ class PortTypeEchoDecimalAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoDecimalElement:
     style = "document"
@@ -22781,6 +28033,13 @@ class PortTypeEchoDecimalEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDecimalEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -22798,6 +28057,16 @@ class PortTypeEchoDecimalEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDecimalEnumerationTypeOutput:
@@ -22805,6 +28074,13 @@ class PortTypeEchoDecimalEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDecimalEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDecimalEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22836,7 +28112,7 @@ class PortTypeEchoDecimalEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22862,6 +28138,16 @@ class PortTypeEchoDecimalEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoDecimalSimpleTypeFractionDigits:
@@ -22906,6 +28192,13 @@ class PortTypeEchoDoubleAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDoubleAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDoubleAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -22923,6 +28216,16 @@ class PortTypeEchoDoubleAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDoubleAttributeOutput:
@@ -22930,6 +28233,13 @@ class PortTypeEchoDoubleAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDoubleAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDoubleAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -22957,7 +28267,7 @@ class PortTypeEchoDoubleAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -22984,6 +28294,16 @@ class PortTypeEchoDoubleAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoDoubleElement:
     style = "document"
@@ -23000,6 +28320,13 @@ class PortTypeEchoDoubleEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDoubleEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDoubleEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -23017,6 +28344,16 @@ class PortTypeEchoDoubleEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDoubleEnumerationTypeOutput:
@@ -23024,6 +28361,13 @@ class PortTypeEchoDoubleEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDoubleEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDoubleEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23053,7 +28397,7 @@ class PortTypeEchoDoubleEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23080,6 +28424,16 @@ class PortTypeEchoDoubleEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoDoubleSimpleTypePattern:
     style = "document"
@@ -23096,6 +28450,13 @@ class PortTypeEchoDurationAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDurationAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDurationAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -23113,6 +28474,16 @@ class PortTypeEchoDurationAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoDurationAttributeOutput:
@@ -23120,6 +28491,13 @@ class PortTypeEchoDurationAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoDurationAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoDurationAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23147,7 +28525,7 @@ class PortTypeEchoDurationAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23173,6 +28551,16 @@ class PortTypeEchoDurationAttributeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoDurationElement:
@@ -23226,6 +28614,13 @@ class PortTypeEchoElementDefaultInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementDefaultInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementDefaultInput.Body = field(
         metadata={
             "name": "Body",
@@ -23243,6 +28638,16 @@ class PortTypeEchoElementDefaultInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementDefaultOutput:
@@ -23250,6 +28655,13 @@ class PortTypeEchoElementDefaultOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementDefaultOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementDefaultOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23277,7 +28689,7 @@ class PortTypeEchoElementDefaultOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23303,6 +28715,16 @@ class PortTypeEchoElementDefaultOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoElementEmptyComplexType:
@@ -23340,6 +28762,13 @@ class PortTypeEchoElementFormQualifiedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementFormQualifiedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementFormQualifiedInput.Body = field(
         metadata={
             "name": "Body",
@@ -23357,6 +28786,16 @@ class PortTypeEchoElementFormQualifiedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementFormQualifiedOutput:
@@ -23364,6 +28803,13 @@ class PortTypeEchoElementFormQualifiedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementFormQualifiedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementFormQualifiedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23393,7 +28839,7 @@ class PortTypeEchoElementFormQualifiedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23420,6 +28866,16 @@ class PortTypeEchoElementFormQualifiedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementFormUnqualifiedInput:
@@ -23427,6 +28883,13 @@ class PortTypeEchoElementFormUnqualifiedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementFormUnqualifiedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementFormUnqualifiedInput.Body = field(
         metadata={
             "name": "Body",
@@ -23444,6 +28907,16 @@ class PortTypeEchoElementFormUnqualifiedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementFormUnqualifiedOutput:
@@ -23451,6 +28924,13 @@ class PortTypeEchoElementFormUnqualifiedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementFormUnqualifiedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementFormUnqualifiedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23482,7 +28962,7 @@ class PortTypeEchoElementFormUnqualifiedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23509,6 +28989,16 @@ class PortTypeEchoElementFormUnqualifiedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementGroupInput:
@@ -23516,6 +29006,13 @@ class PortTypeEchoElementGroupInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementGroupInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementGroupInput.Body = field(
         metadata={
             "name": "Body",
@@ -23533,6 +29030,16 @@ class PortTypeEchoElementGroupInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementGroupOutput:
@@ -23540,6 +29047,13 @@ class PortTypeEchoElementGroupOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementGroupOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementGroupOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23567,7 +29081,7 @@ class PortTypeEchoElementGroupOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23594,6 +29108,16 @@ class PortTypeEchoElementGroupOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMaxOccurs1Input:
@@ -23601,6 +29125,13 @@ class PortTypeEchoElementMaxOccurs1Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMaxOccurs1Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMaxOccurs1Input.Body = field(
         metadata={
             "name": "Body",
@@ -23618,6 +29149,16 @@ class PortTypeEchoElementMaxOccurs1Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMaxOccurs1Output:
@@ -23625,6 +29166,13 @@ class PortTypeEchoElementMaxOccurs1Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMaxOccurs1Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMaxOccurs1Output.Body = field(
         metadata={
             "name": "Body",
@@ -23652,7 +29200,7 @@ class PortTypeEchoElementMaxOccurs1Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23679,6 +29227,16 @@ class PortTypeEchoElementMaxOccurs1Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMaxOccursFiniteInput:
@@ -23686,6 +29244,13 @@ class PortTypeEchoElementMaxOccursFiniteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMaxOccursFiniteInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMaxOccursFiniteInput.Body = field(
         metadata={
             "name": "Body",
@@ -23703,6 +29268,16 @@ class PortTypeEchoElementMaxOccursFiniteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMaxOccursFiniteOutput:
@@ -23710,6 +29285,13 @@ class PortTypeEchoElementMaxOccursFiniteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMaxOccursFiniteOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMaxOccursFiniteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23741,7 +29323,7 @@ class PortTypeEchoElementMaxOccursFiniteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23768,6 +29350,16 @@ class PortTypeEchoElementMaxOccursFiniteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMaxOccursUnboundedInput:
@@ -23775,6 +29367,13 @@ class PortTypeEchoElementMaxOccursUnboundedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMaxOccursUnboundedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMaxOccursUnboundedInput.Body = field(
         metadata={
             "name": "Body",
@@ -23792,6 +29391,16 @@ class PortTypeEchoElementMaxOccursUnboundedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMaxOccursUnboundedOutput:
@@ -23799,6 +29408,13 @@ class PortTypeEchoElementMaxOccursUnboundedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMaxOccursUnboundedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMaxOccursUnboundedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23830,7 +29446,7 @@ class PortTypeEchoElementMaxOccursUnboundedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23857,6 +29473,16 @@ class PortTypeEchoElementMaxOccursUnboundedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs0MaxOccursFiniteInput:
@@ -23864,6 +29490,15 @@ class PortTypeEchoElementMinOccurs0MaxOccursFiniteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs0MaxOccursFiniteInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoElementMinOccurs0MaxOccursFiniteInput.Body = field(
         metadata={
             "name": "Body",
@@ -23881,6 +29516,16 @@ class PortTypeEchoElementMinOccurs0MaxOccursFiniteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs0MaxOccursFiniteOutput:
@@ -23888,6 +29533,15 @@ class PortTypeEchoElementMinOccurs0MaxOccursFiniteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoElementMinOccurs0MaxOccursFiniteOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs0MaxOccursFiniteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -23920,7 +29574,7 @@ class PortTypeEchoElementMinOccurs0MaxOccursFiniteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -23947,6 +29601,16 @@ class PortTypeEchoElementMinOccurs0MaxOccursFiniteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs0MaxOccursUnboundedInput:
@@ -23954,6 +29618,15 @@ class PortTypeEchoElementMinOccurs0MaxOccursUnboundedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoElementMinOccurs0MaxOccursUnboundedInput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs0MaxOccursUnboundedInput.Body = field(
         metadata={
             "name": "Body",
@@ -23971,6 +29644,16 @@ class PortTypeEchoElementMinOccurs0MaxOccursUnboundedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs0MaxOccursUnboundedOutput:
@@ -23978,6 +29661,15 @@ class PortTypeEchoElementMinOccurs0MaxOccursUnboundedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoElementMinOccurs0MaxOccursUnboundedOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs0MaxOccursUnboundedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24010,7 +29702,7 @@ class PortTypeEchoElementMinOccurs0MaxOccursUnboundedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24037,6 +29729,16 @@ class PortTypeEchoElementMinOccurs0MaxOccursUnboundedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs0Input:
@@ -24044,6 +29746,13 @@ class PortTypeEchoElementMinOccurs0Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs0Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs0Input.Body = field(
         metadata={
             "name": "Body",
@@ -24061,6 +29770,16 @@ class PortTypeEchoElementMinOccurs0Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs0Output:
@@ -24068,6 +29787,13 @@ class PortTypeEchoElementMinOccurs0Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs0Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs0Output.Body = field(
         metadata={
             "name": "Body",
@@ -24095,7 +29821,7 @@ class PortTypeEchoElementMinOccurs0Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24122,6 +29848,16 @@ class PortTypeEchoElementMinOccurs0Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs1MaxOccursUnboundedInput:
@@ -24129,6 +29865,15 @@ class PortTypeEchoElementMinOccurs1MaxOccursUnboundedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoElementMinOccurs1MaxOccursUnboundedInput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs1MaxOccursUnboundedInput.Body = field(
         metadata={
             "name": "Body",
@@ -24146,6 +29891,16 @@ class PortTypeEchoElementMinOccurs1MaxOccursUnboundedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs1MaxOccursUnboundedOutput:
@@ -24153,6 +29908,15 @@ class PortTypeEchoElementMinOccurs1MaxOccursUnboundedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoElementMinOccurs1MaxOccursUnboundedOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs1MaxOccursUnboundedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24185,7 +29949,7 @@ class PortTypeEchoElementMinOccurs1MaxOccursUnboundedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24212,6 +29976,16 @@ class PortTypeEchoElementMinOccurs1MaxOccursUnboundedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs1Input:
@@ -24219,6 +29993,13 @@ class PortTypeEchoElementMinOccurs1Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs1Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs1Input.Body = field(
         metadata={
             "name": "Body",
@@ -24236,6 +30017,16 @@ class PortTypeEchoElementMinOccurs1Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs1Output:
@@ -24243,6 +30034,13 @@ class PortTypeEchoElementMinOccurs1Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs1Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs1Output.Body = field(
         metadata={
             "name": "Body",
@@ -24270,7 +30068,7 @@ class PortTypeEchoElementMinOccurs1Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24297,6 +30095,16 @@ class PortTypeEchoElementMinOccurs1Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs2MaxOccurs2Input:
@@ -24304,6 +30112,13 @@ class PortTypeEchoElementMinOccurs2MaxOccurs2Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs2MaxOccurs2Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs2MaxOccurs2Input.Body = field(
         metadata={
             "name": "Body",
@@ -24321,6 +30136,16 @@ class PortTypeEchoElementMinOccurs2MaxOccurs2Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs2MaxOccurs2Output:
@@ -24328,6 +30153,15 @@ class PortTypeEchoElementMinOccurs2MaxOccurs2Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs2MaxOccurs2Output.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoElementMinOccurs2MaxOccurs2Output.Body = field(
         metadata={
             "name": "Body",
@@ -24359,7 +30193,7 @@ class PortTypeEchoElementMinOccurs2MaxOccurs2Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24386,6 +30220,16 @@ class PortTypeEchoElementMinOccurs2MaxOccurs2Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs2OrMoreInput:
@@ -24393,6 +30237,13 @@ class PortTypeEchoElementMinOccurs2OrMoreInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs2OrMoreInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs2OrMoreInput.Body = field(
         metadata={
             "name": "Body",
@@ -24410,6 +30261,16 @@ class PortTypeEchoElementMinOccurs2OrMoreInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccurs2OrMoreOutput:
@@ -24417,6 +30278,13 @@ class PortTypeEchoElementMinOccurs2OrMoreOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccurs2OrMoreOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccurs2OrMoreOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24448,7 +30316,7 @@ class PortTypeEchoElementMinOccurs2OrMoreOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24475,6 +30343,16 @@ class PortTypeEchoElementMinOccurs2OrMoreOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccursFiniteInput:
@@ -24482,6 +30360,13 @@ class PortTypeEchoElementMinOccursFiniteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccursFiniteInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccursFiniteInput.Body = field(
         metadata={
             "name": "Body",
@@ -24499,6 +30384,16 @@ class PortTypeEchoElementMinOccursFiniteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementMinOccursFiniteOutput:
@@ -24506,6 +30401,13 @@ class PortTypeEchoElementMinOccursFiniteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementMinOccursFiniteOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementMinOccursFiniteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24537,7 +30439,7 @@ class PortTypeEchoElementMinOccursFiniteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24564,6 +30466,16 @@ class PortTypeEchoElementMinOccursFiniteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoElementTypeDefaultNamespace:
     style = "document"
@@ -24580,6 +30492,13 @@ class PortTypeEchoExtendedSimpleContentInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSimpleContentInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSimpleContentInput.Body = field(
         metadata={
             "name": "Body",
@@ -24597,6 +30516,16 @@ class PortTypeEchoExtendedSimpleContentInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSimpleContentOutput:
@@ -24604,6 +30533,13 @@ class PortTypeEchoExtendedSimpleContentOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSimpleContentOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSimpleContentOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24633,7 +30569,7 @@ class PortTypeEchoExtendedSimpleContentOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24660,6 +30596,16 @@ class PortTypeEchoExtendedSimpleContentOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSimpleTypeInput:
@@ -24667,6 +30613,13 @@ class PortTypeEchoExtendedSimpleTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSimpleTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSimpleTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -24684,6 +30637,16 @@ class PortTypeEchoExtendedSimpleTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSimpleTypeOutput:
@@ -24691,6 +30654,13 @@ class PortTypeEchoExtendedSimpleTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSimpleTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSimpleTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24718,7 +30688,7 @@ class PortTypeEchoExtendedSimpleTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24745,6 +30715,16 @@ class PortTypeEchoExtendedSimpleTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoFloatAttributeInput:
@@ -24752,6 +30732,13 @@ class PortTypeEchoFloatAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoFloatAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoFloatAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -24769,6 +30756,16 @@ class PortTypeEchoFloatAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoFloatAttributeOutput:
@@ -24776,6 +30773,13 @@ class PortTypeEchoFloatAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoFloatAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoFloatAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24803,7 +30807,7 @@ class PortTypeEchoFloatAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24830,6 +30834,16 @@ class PortTypeEchoFloatAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoFloatElement:
     style = "document"
@@ -24848,6 +30862,13 @@ class PortTypeEchoFloatEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoFloatEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoFloatEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -24865,6 +30886,16 @@ class PortTypeEchoFloatEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoFloatEnumerationTypeOutput:
@@ -24872,6 +30903,13 @@ class PortTypeEchoFloatEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoFloatEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoFloatEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24901,7 +30939,7 @@ class PortTypeEchoFloatEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -24928,6 +30966,16 @@ class PortTypeEchoFloatEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoFloatSimpleTypePattern:
     style = "document"
@@ -24944,6 +30992,13 @@ class PortTypeEchoGdayAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGdayAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGdayAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -24961,6 +31016,16 @@ class PortTypeEchoGdayAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGdayAttributeOutput:
@@ -24968,6 +31033,13 @@ class PortTypeEchoGdayAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGdayAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGdayAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -24995,7 +31067,7 @@ class PortTypeEchoGdayAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25021,6 +31093,16 @@ class PortTypeEchoGdayAttributeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoGdayElement:
@@ -25049,6 +31131,13 @@ class PortTypeEchoGmonthAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -25066,6 +31155,16 @@ class PortTypeEchoGmonthAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthAttributeOutput:
@@ -25073,6 +31172,13 @@ class PortTypeEchoGmonthAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25100,7 +31206,7 @@ class PortTypeEchoGmonthAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25127,6 +31233,16 @@ class PortTypeEchoGmonthAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthDayAttributeInput:
@@ -25134,6 +31250,13 @@ class PortTypeEchoGmonthDayAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthDayAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthDayAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -25151,6 +31274,16 @@ class PortTypeEchoGmonthDayAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGmonthDayAttributeOutput:
@@ -25158,6 +31291,13 @@ class PortTypeEchoGmonthDayAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGmonthDayAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGmonthDayAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25185,7 +31325,7 @@ class PortTypeEchoGmonthDayAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25211,6 +31351,16 @@ class PortTypeEchoGmonthDayAttributeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoGmonthDayElement:
@@ -25255,6 +31405,13 @@ class PortTypeEchoGyearAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -25272,6 +31429,16 @@ class PortTypeEchoGyearAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearAttributeOutput:
@@ -25279,6 +31446,13 @@ class PortTypeEchoGyearAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25306,7 +31480,7 @@ class PortTypeEchoGyearAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25333,6 +31507,16 @@ class PortTypeEchoGyearAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoGyearElement:
     style = "document"
@@ -25351,6 +31535,13 @@ class PortTypeEchoGyearMonthAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearMonthAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearMonthAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -25368,6 +31559,16 @@ class PortTypeEchoGyearMonthAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGyearMonthAttributeOutput:
@@ -25375,6 +31576,13 @@ class PortTypeEchoGyearMonthAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGyearMonthAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGyearMonthAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25402,7 +31610,7 @@ class PortTypeEchoGyearMonthAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25428,6 +31636,16 @@ class PortTypeEchoGyearMonthAttributeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoGyearMonthElement:
@@ -25463,6 +31681,13 @@ class PortTypeEchoGlobalAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -25480,6 +31705,16 @@ class PortTypeEchoGlobalAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalAttributeOutput:
@@ -25487,6 +31722,13 @@ class PortTypeEchoGlobalAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25514,7 +31756,7 @@ class PortTypeEchoGlobalAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25541,6 +31783,16 @@ class PortTypeEchoGlobalAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalComplexTypeBlockInput:
@@ -25548,6 +31800,13 @@ class PortTypeEchoGlobalComplexTypeBlockInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalComplexTypeBlockInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalComplexTypeBlockInput.Body = field(
         metadata={
             "name": "Body",
@@ -25565,6 +31824,16 @@ class PortTypeEchoGlobalComplexTypeBlockInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalComplexTypeBlockOutput:
@@ -25572,6 +31841,13 @@ class PortTypeEchoGlobalComplexTypeBlockOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalComplexTypeBlockOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalComplexTypeBlockOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25603,7 +31879,7 @@ class PortTypeEchoGlobalComplexTypeBlockOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25630,6 +31906,16 @@ class PortTypeEchoGlobalComplexTypeBlockOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalComplexTypeEmptyExtensionInput:
@@ -25637,6 +31923,15 @@ class PortTypeEchoGlobalComplexTypeEmptyExtensionInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalComplexTypeEmptyExtensionInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoGlobalComplexTypeEmptyExtensionInput.Body = field(
         metadata={
             "name": "Body",
@@ -25654,6 +31949,16 @@ class PortTypeEchoGlobalComplexTypeEmptyExtensionInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalComplexTypeEmptyExtensionOutput:
@@ -25661,6 +31966,15 @@ class PortTypeEchoGlobalComplexTypeEmptyExtensionOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalComplexTypeEmptyExtensionOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoGlobalComplexTypeEmptyExtensionOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25692,7 +32006,7 @@ class PortTypeEchoGlobalComplexTypeEmptyExtensionOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25719,6 +32033,16 @@ class PortTypeEchoGlobalComplexTypeEmptyExtensionOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalComplexTypeInput:
@@ -25726,6 +32050,13 @@ class PortTypeEchoGlobalComplexTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalComplexTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalComplexTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -25743,6 +32074,16 @@ class PortTypeEchoGlobalComplexTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalComplexTypeOutput:
@@ -25750,6 +32091,13 @@ class PortTypeEchoGlobalComplexTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalComplexTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalComplexTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25777,7 +32125,7 @@ class PortTypeEchoGlobalComplexTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25803,6 +32151,16 @@ class PortTypeEchoGlobalComplexTypeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoGlobalElement:
@@ -25910,6 +32268,13 @@ class PortTypeEchoGlobalElementSimpleTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementSimpleTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementSimpleTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -25927,6 +32292,16 @@ class PortTypeEchoGlobalElementSimpleTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementSimpleTypeOutput:
@@ -25934,6 +32309,13 @@ class PortTypeEchoGlobalElementSimpleTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementSimpleTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementSimpleTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -25965,7 +32347,7 @@ class PortTypeEchoGlobalElementSimpleTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -25992,6 +32374,16 @@ class PortTypeEchoGlobalElementSimpleTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalSimpleTypeInput:
@@ -25999,6 +32391,13 @@ class PortTypeEchoGlobalSimpleTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalSimpleTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalSimpleTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26016,6 +32415,16 @@ class PortTypeEchoGlobalSimpleTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalSimpleTypeOutput:
@@ -26023,6 +32432,13 @@ class PortTypeEchoGlobalSimpleTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalSimpleTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalSimpleTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26050,7 +32466,7 @@ class PortTypeEchoGlobalSimpleTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26077,6 +32493,16 @@ class PortTypeEchoGlobalSimpleTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoHexBinaryAttributeInput:
@@ -26084,6 +32510,13 @@ class PortTypeEchoHexBinaryAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoHexBinaryAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoHexBinaryAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26101,6 +32534,16 @@ class PortTypeEchoHexBinaryAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoHexBinaryAttributeOutput:
@@ -26108,6 +32551,13 @@ class PortTypeEchoHexBinaryAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoHexBinaryAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoHexBinaryAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26135,7 +32585,7 @@ class PortTypeEchoHexBinaryAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26161,6 +32611,16 @@ class PortTypeEchoHexBinaryAttributeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoHexBinaryElement:
@@ -26238,6 +32698,13 @@ class PortTypeEchoIdInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdInput.Body = field(
         metadata={
             "name": "Body",
@@ -26255,6 +32722,16 @@ class PortTypeEchoIdInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIdOutput:
@@ -26262,6 +32739,13 @@ class PortTypeEchoIdOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIdOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIdOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26289,7 +32773,7 @@ class PortTypeEchoIdOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26316,6 +32800,16 @@ class PortTypeEchoIdOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoIdentifierName:
     style = "document"
@@ -26332,6 +32826,13 @@ class PortTypeEchoIntAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26349,6 +32850,16 @@ class PortTypeEchoIntAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntAttributeOutput:
@@ -26356,6 +32867,13 @@ class PortTypeEchoIntAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26383,7 +32901,7 @@ class PortTypeEchoIntAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26410,6 +32928,16 @@ class PortTypeEchoIntAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoIntElement:
     style = "document"
@@ -26428,6 +32956,13 @@ class PortTypeEchoIntEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26445,6 +32980,16 @@ class PortTypeEchoIntEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntEnumerationTypeOutput:
@@ -26452,6 +32997,13 @@ class PortTypeEchoIntEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26479,7 +33031,7 @@ class PortTypeEchoIntEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26506,6 +33058,16 @@ class PortTypeEchoIntEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoIntSimpleTypePattern:
     style = "document"
@@ -26522,6 +33084,13 @@ class PortTypeEchoIntegerAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntegerAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntegerAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26539,6 +33108,16 @@ class PortTypeEchoIntegerAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntegerAttributeOutput:
@@ -26546,6 +33125,13 @@ class PortTypeEchoIntegerAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntegerAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntegerAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26573,7 +33159,7 @@ class PortTypeEchoIntegerAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26600,6 +33186,16 @@ class PortTypeEchoIntegerAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoIntegerElement:
     style = "document"
@@ -26616,6 +33212,13 @@ class PortTypeEchoIntegerEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntegerEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntegerEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26633,6 +33236,16 @@ class PortTypeEchoIntegerEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoIntegerEnumerationTypeOutput:
@@ -26640,6 +33253,13 @@ class PortTypeEchoIntegerEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoIntegerEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoIntegerEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26671,7 +33291,7 @@ class PortTypeEchoIntegerEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26698,6 +33318,16 @@ class PortTypeEchoIntegerEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoIntegerSimpleTypePattern:
     style = "document"
@@ -26714,6 +33344,13 @@ class PortTypeEchoLanguageAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLanguageAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLanguageAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26731,6 +33368,16 @@ class PortTypeEchoLanguageAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLanguageAttributeOutput:
@@ -26738,6 +33385,13 @@ class PortTypeEchoLanguageAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLanguageAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLanguageAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26765,7 +33419,7 @@ class PortTypeEchoLanguageAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26792,6 +33446,16 @@ class PortTypeEchoLanguageAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoLanguageElement:
     style = "document"
@@ -26808,6 +33472,13 @@ class PortTypeEchoLanguageEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLanguageEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLanguageEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26825,6 +33496,16 @@ class PortTypeEchoLanguageEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLanguageEnumerationTypeOutput:
@@ -26832,6 +33513,13 @@ class PortTypeEchoLanguageEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLanguageEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLanguageEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26863,7 +33551,7 @@ class PortTypeEchoLanguageEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26890,6 +33578,16 @@ class PortTypeEchoLanguageEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoList:
     style = "document"
@@ -26908,6 +33606,13 @@ class PortTypeEchoLocalElementComplexTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLocalElementComplexTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLocalElementComplexTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -26925,6 +33630,16 @@ class PortTypeEchoLocalElementComplexTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLocalElementComplexTypeOutput:
@@ -26932,6 +33647,13 @@ class PortTypeEchoLocalElementComplexTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLocalElementComplexTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLocalElementComplexTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -26963,7 +33685,7 @@ class PortTypeEchoLocalElementComplexTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -26990,6 +33712,16 @@ class PortTypeEchoLocalElementComplexTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLongAttributeInput:
@@ -26997,6 +33729,13 @@ class PortTypeEchoLongAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLongAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLongAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -27014,6 +33753,16 @@ class PortTypeEchoLongAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLongAttributeOutput:
@@ -27021,6 +33770,13 @@ class PortTypeEchoLongAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLongAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLongAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -27048,7 +33804,7 @@ class PortTypeEchoLongAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27075,6 +33831,16 @@ class PortTypeEchoLongAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoLongElement:
     style = "document"
@@ -27093,6 +33859,13 @@ class PortTypeEchoLongEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLongEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLongEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -27110,6 +33883,16 @@ class PortTypeEchoLongEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLongEnumerationTypeOutput:
@@ -27117,6 +33900,13 @@ class PortTypeEchoLongEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLongEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLongEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -27144,7 +33934,7 @@ class PortTypeEchoLongEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27171,6 +33961,16 @@ class PortTypeEchoLongEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoLongSimpleTypePattern:
     style = "document"
@@ -27187,6 +33987,13 @@ class PortTypeEchoMaxOccurs1Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoMaxOccurs1Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoMaxOccurs1Input.Body = field(
         metadata={
             "name": "Body",
@@ -27204,6 +34011,16 @@ class PortTypeEchoMaxOccurs1Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoMaxOccurs1Output:
@@ -27211,6 +34028,13 @@ class PortTypeEchoMaxOccurs1Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoMaxOccurs1Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoMaxOccurs1Output.Body = field(
         metadata={
             "name": "Body",
@@ -27238,7 +34062,7 @@ class PortTypeEchoMaxOccurs1Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27265,6 +34089,16 @@ class PortTypeEchoMaxOccurs1Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoMinOccurs1Input:
@@ -27272,6 +34106,13 @@ class PortTypeEchoMinOccurs1Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoMinOccurs1Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoMinOccurs1Input.Body = field(
         metadata={
             "name": "Body",
@@ -27289,6 +34130,16 @@ class PortTypeEchoMinOccurs1Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoMinOccurs1Output:
@@ -27296,6 +34147,13 @@ class PortTypeEchoMinOccurs1Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoMinOccurs1Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoMinOccurs1Output.Body = field(
         metadata={
             "name": "Body",
@@ -27323,7 +34181,7 @@ class PortTypeEchoMinOccurs1Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27350,6 +34208,16 @@ class PortTypeEchoMinOccurs1Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoMixedComplexContentInput:
@@ -27357,6 +34225,13 @@ class PortTypeEchoMixedComplexContentInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoMixedComplexContentInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoMixedComplexContentInput.Body = field(
         metadata={
             "name": "Body",
@@ -27374,6 +34249,16 @@ class PortTypeEchoMixedComplexContentInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoMixedComplexContentOutput:
@@ -27381,6 +34266,13 @@ class PortTypeEchoMixedComplexContentOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoMixedComplexContentOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoMixedComplexContentOutput.Body = field(
         metadata={
             "name": "Body",
@@ -27408,7 +34300,7 @@ class PortTypeEchoMixedComplexContentOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27435,6 +34327,16 @@ class PortTypeEchoMixedComplexContentOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoMixedContentTypeInput:
@@ -27442,6 +34344,13 @@ class PortTypeEchoMixedContentTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoMixedContentTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoMixedContentTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -27459,6 +34368,16 @@ class PortTypeEchoMixedContentTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoMixedContentTypeOutput:
@@ -27466,6 +34385,13 @@ class PortTypeEchoMixedContentTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoMixedContentTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoMixedContentTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -27493,7 +34419,7 @@ class PortTypeEchoMixedContentTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27519,6 +34445,16 @@ class PortTypeEchoMixedContentTypeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoNcnameAttribute:
@@ -27563,6 +34499,13 @@ class PortTypeEchoNmtokenenumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokenenumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokenenumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -27580,6 +34523,16 @@ class PortTypeEchoNmtokenenumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNmtokenenumerationTypeOutput:
@@ -27587,6 +34540,13 @@ class PortTypeEchoNmtokenenumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNmtokenenumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNmtokenenumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -27618,7 +34578,7 @@ class PortTypeEchoNmtokenenumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27645,6 +34605,16 @@ class PortTypeEchoNmtokenenumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoNmtokensattribute:
     style = "document"
@@ -27670,6 +34640,13 @@ class PortTypeEchoNameAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNameAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNameAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -27687,6 +34664,16 @@ class PortTypeEchoNameAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNameAttributeOutput:
@@ -27694,6 +34681,13 @@ class PortTypeEchoNameAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNameAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNameAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -27721,7 +34715,7 @@ class PortTypeEchoNameAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27748,6 +34742,16 @@ class PortTypeEchoNameAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoNameElement:
     style = "document"
@@ -27766,6 +34770,13 @@ class PortTypeEchoNegativeIntegerAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNegativeIntegerAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNegativeIntegerAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -27783,6 +34794,16 @@ class PortTypeEchoNegativeIntegerAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNegativeIntegerAttributeOutput:
@@ -27790,6 +34811,13 @@ class PortTypeEchoNegativeIntegerAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNegativeIntegerAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNegativeIntegerAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -27821,7 +34849,7 @@ class PortTypeEchoNegativeIntegerAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27848,6 +34876,16 @@ class PortTypeEchoNegativeIntegerAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoNegativeIntegerElement:
     style = "document"
@@ -27864,6 +34902,13 @@ class PortTypeEchoNillableElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNillableElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNillableElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -27881,6 +34926,16 @@ class PortTypeEchoNillableElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNillableElementOutput:
@@ -27888,6 +34943,13 @@ class PortTypeEchoNillableElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNillableElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNillableElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -27915,7 +34977,7 @@ class PortTypeEchoNillableElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -27942,6 +35004,16 @@ class PortTypeEchoNillableElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNillableOptionalElementInput:
@@ -27949,6 +35021,13 @@ class PortTypeEchoNillableOptionalElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNillableOptionalElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNillableOptionalElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -27966,6 +35045,16 @@ class PortTypeEchoNillableOptionalElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNillableOptionalElementOutput:
@@ -27973,6 +35062,13 @@ class PortTypeEchoNillableOptionalElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNillableOptionalElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNillableOptionalElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28004,7 +35100,7 @@ class PortTypeEchoNillableOptionalElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28031,6 +35127,16 @@ class PortTypeEchoNillableOptionalElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoNonIdentifierName:
     style = "document"
@@ -28047,6 +35153,13 @@ class PortTypeEchoNonNegativeIntegerAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonNegativeIntegerAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonNegativeIntegerAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -28064,6 +35177,16 @@ class PortTypeEchoNonNegativeIntegerAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonNegativeIntegerAttributeOutput:
@@ -28071,6 +35194,15 @@ class PortTypeEchoNonNegativeIntegerAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonNegativeIntegerAttributeOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoNonNegativeIntegerAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28102,7 +35234,7 @@ class PortTypeEchoNonNegativeIntegerAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28129,6 +35261,16 @@ class PortTypeEchoNonNegativeIntegerAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoNonNegativeIntegerElement:
     style = "document"
@@ -28145,6 +35287,15 @@ class PortTypeEchoNonNegativeIntegerEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoNonNegativeIntegerEnumerationTypeInput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonNegativeIntegerEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -28162,6 +35313,16 @@ class PortTypeEchoNonNegativeIntegerEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonNegativeIntegerEnumerationTypeOutput:
@@ -28169,6 +35330,15 @@ class PortTypeEchoNonNegativeIntegerEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoNonNegativeIntegerEnumerationTypeOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonNegativeIntegerEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28201,7 +35371,7 @@ class PortTypeEchoNonNegativeIntegerEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28228,6 +35398,16 @@ class PortTypeEchoNonNegativeIntegerEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoNonNegativeIntegerSimpleTypePattern:
     style = "document"
@@ -28244,6 +35424,13 @@ class PortTypeEchoNonPositiveIntegerAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonPositiveIntegerAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNonPositiveIntegerAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -28261,6 +35448,16 @@ class PortTypeEchoNonPositiveIntegerAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNonPositiveIntegerAttributeOutput:
@@ -28268,6 +35465,15 @@ class PortTypeEchoNonPositiveIntegerAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNonPositiveIntegerAttributeOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoNonPositiveIntegerAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28299,7 +35505,7 @@ class PortTypeEchoNonPositiveIntegerAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28326,6 +35532,16 @@ class PortTypeEchoNonPositiveIntegerAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoNonPositiveIntegerElement:
     style = "document"
@@ -28342,6 +35558,13 @@ class PortTypeEchoNormalizedStringAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNormalizedStringAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNormalizedStringAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -28359,6 +35582,16 @@ class PortTypeEchoNormalizedStringAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNormalizedStringAttributeOutput:
@@ -28366,6 +35599,13 @@ class PortTypeEchoNormalizedStringAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNormalizedStringAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNormalizedStringAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28397,7 +35637,7 @@ class PortTypeEchoNormalizedStringAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28424,6 +35664,16 @@ class PortTypeEchoNormalizedStringAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoNormalizedStringElement:
     style = "document"
@@ -28440,6 +35690,13 @@ class PortTypeEchoNotMixedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNotMixedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNotMixedInput.Body = field(
         metadata={
             "name": "Body",
@@ -28457,6 +35714,16 @@ class PortTypeEchoNotMixedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNotMixedOutput:
@@ -28464,6 +35731,13 @@ class PortTypeEchoNotMixedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNotMixedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNotMixedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28491,7 +35765,7 @@ class PortTypeEchoNotMixedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28518,6 +35792,16 @@ class PortTypeEchoNotMixedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNotNillableElementInput:
@@ -28525,6 +35809,13 @@ class PortTypeEchoNotNillableElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNotNillableElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNotNillableElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -28542,6 +35833,16 @@ class PortTypeEchoNotNillableElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNotNillableElementOutput:
@@ -28549,6 +35850,13 @@ class PortTypeEchoNotNillableElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNotNillableElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNotNillableElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28576,7 +35884,7 @@ class PortTypeEchoNotNillableElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28603,6 +35911,16 @@ class PortTypeEchoNotNillableElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNullEnumerationTypeInput:
@@ -28610,6 +35928,13 @@ class PortTypeEchoNullEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNullEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNullEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -28627,6 +35952,16 @@ class PortTypeEchoNullEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNullEnumerationTypeOutput:
@@ -28634,6 +35969,13 @@ class PortTypeEchoNullEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNullEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNullEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28661,7 +36003,7 @@ class PortTypeEchoNullEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28688,6 +36030,16 @@ class PortTypeEchoNullEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoPositiveIntegerAttributeInput:
@@ -28695,6 +36047,13 @@ class PortTypeEchoPositiveIntegerAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPositiveIntegerAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoPositiveIntegerAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -28712,6 +36071,16 @@ class PortTypeEchoPositiveIntegerAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoPositiveIntegerAttributeOutput:
@@ -28719,6 +36088,13 @@ class PortTypeEchoPositiveIntegerAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPositiveIntegerAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoPositiveIntegerAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28750,7 +36126,7 @@ class PortTypeEchoPositiveIntegerAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28777,6 +36153,16 @@ class PortTypeEchoPositiveIntegerAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoPositiveIntegerElement:
     style = "document"
@@ -28793,6 +36179,15 @@ class PortTypeEchoPositiveIntegerEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPositiveIntegerEnumerationTypeInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoPositiveIntegerEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -28810,6 +36205,16 @@ class PortTypeEchoPositiveIntegerEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoPositiveIntegerEnumerationTypeOutput:
@@ -28817,6 +36222,15 @@ class PortTypeEchoPositiveIntegerEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPositiveIntegerEnumerationTypeOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoPositiveIntegerEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28848,7 +36262,7 @@ class PortTypeEchoPositiveIntegerEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28875,6 +36289,16 @@ class PortTypeEchoPositiveIntegerEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoPositiveIntegerSimpleTypePattern:
     style = "document"
@@ -28891,6 +36315,13 @@ class PortTypeEchoPrecisionDecimalInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPrecisionDecimalInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoPrecisionDecimalInput.Body = field(
         metadata={
             "name": "Body",
@@ -28908,6 +36339,16 @@ class PortTypeEchoPrecisionDecimalInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoPrecisionDecimalOutput:
@@ -28915,6 +36356,13 @@ class PortTypeEchoPrecisionDecimalOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoPrecisionDecimalOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoPrecisionDecimalOutput.Body = field(
         metadata={
             "name": "Body",
@@ -28942,7 +36390,7 @@ class PortTypeEchoPrecisionDecimalOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -28968,6 +36416,16 @@ class PortTypeEchoPrecisionDecimalOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoQnameAttribute:
@@ -29086,6 +36544,13 @@ class PortTypeEchoSequenceAnyStrictInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceAnyStrictInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceAnyStrictInput.Body = field(
         metadata={
             "name": "Body",
@@ -29103,6 +36568,16 @@ class PortTypeEchoSequenceAnyStrictInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceAnyStrictOutput:
@@ -29110,6 +36585,13 @@ class PortTypeEchoSequenceAnyStrictOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceAnyStrictOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceAnyStrictOutput.Body = field(
         metadata={
             "name": "Body",
@@ -29137,7 +36619,7 @@ class PortTypeEchoSequenceAnyStrictOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29164,6 +36646,16 @@ class PortTypeEchoSequenceAnyStrictOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceChoiceInput:
@@ -29171,6 +36663,13 @@ class PortTypeEchoSequenceChoiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceChoiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceChoiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -29188,6 +36687,16 @@ class PortTypeEchoSequenceChoiceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceChoiceOutput:
@@ -29195,6 +36704,13 @@ class PortTypeEchoSequenceChoiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceChoiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceChoiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -29222,7 +36738,7 @@ class PortTypeEchoSequenceChoiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29249,6 +36765,16 @@ class PortTypeEchoSequenceChoiceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceElementInput:
@@ -29256,6 +36782,13 @@ class PortTypeEchoSequenceElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -29273,6 +36806,16 @@ class PortTypeEchoSequenceElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceElementOutput:
@@ -29280,6 +36823,13 @@ class PortTypeEchoSequenceElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -29307,7 +36857,7 @@ class PortTypeEchoSequenceElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29334,6 +36884,16 @@ class PortTypeEchoSequenceElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMaxOccurs1Input:
@@ -29341,6 +36901,13 @@ class PortTypeEchoSequenceMaxOccurs1Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMaxOccurs1Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMaxOccurs1Input.Body = field(
         metadata={
             "name": "Body",
@@ -29358,6 +36925,16 @@ class PortTypeEchoSequenceMaxOccurs1Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMaxOccurs1Output:
@@ -29365,6 +36942,13 @@ class PortTypeEchoSequenceMaxOccurs1Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMaxOccurs1Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMaxOccurs1Output.Body = field(
         metadata={
             "name": "Body",
@@ -29392,7 +36976,7 @@ class PortTypeEchoSequenceMaxOccurs1Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29419,6 +37003,16 @@ class PortTypeEchoSequenceMaxOccurs1Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMaxOccursFiniteInput:
@@ -29426,6 +37020,13 @@ class PortTypeEchoSequenceMaxOccursFiniteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMaxOccursFiniteInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMaxOccursFiniteInput.Body = field(
         metadata={
             "name": "Body",
@@ -29443,6 +37044,16 @@ class PortTypeEchoSequenceMaxOccursFiniteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMaxOccursFiniteOutput:
@@ -29450,6 +37061,13 @@ class PortTypeEchoSequenceMaxOccursFiniteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMaxOccursFiniteOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMaxOccursFiniteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -29481,7 +37099,7 @@ class PortTypeEchoSequenceMaxOccursFiniteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29508,6 +37126,16 @@ class PortTypeEchoSequenceMaxOccursFiniteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMaxOccursUnboundedInput:
@@ -29515,6 +37143,13 @@ class PortTypeEchoSequenceMaxOccursUnboundedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMaxOccursUnboundedInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMaxOccursUnboundedInput.Body = field(
         metadata={
             "name": "Body",
@@ -29532,6 +37167,16 @@ class PortTypeEchoSequenceMaxOccursUnboundedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMaxOccursUnboundedOutput:
@@ -29539,6 +37184,13 @@ class PortTypeEchoSequenceMaxOccursUnboundedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMaxOccursUnboundedOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMaxOccursUnboundedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -29570,7 +37222,7 @@ class PortTypeEchoSequenceMaxOccursUnboundedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29597,6 +37249,16 @@ class PortTypeEchoSequenceMaxOccursUnboundedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedInput:
@@ -29604,6 +37266,15 @@ class PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedInput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedInput.Body = field(
         metadata={
             "name": "Body",
@@ -29621,6 +37292,16 @@ class PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedOutput:
@@ -29628,6 +37309,15 @@ class PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -29660,7 +37350,7 @@ class PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29687,6 +37377,16 @@ class PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccurs0Input:
@@ -29694,6 +37394,13 @@ class PortTypeEchoSequenceMinOccurs0Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMinOccurs0Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccurs0Input.Body = field(
         metadata={
             "name": "Body",
@@ -29711,6 +37418,16 @@ class PortTypeEchoSequenceMinOccurs0Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccurs0Output:
@@ -29718,6 +37435,13 @@ class PortTypeEchoSequenceMinOccurs0Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMinOccurs0Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccurs0Output.Body = field(
         metadata={
             "name": "Body",
@@ -29745,7 +37469,7 @@ class PortTypeEchoSequenceMinOccurs0Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29772,6 +37496,16 @@ class PortTypeEchoSequenceMinOccurs0Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedInput:
@@ -29779,6 +37513,15 @@ class PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedInput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedInput.Body = field(
         metadata={
             "name": "Body",
@@ -29796,6 +37539,16 @@ class PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedOutput:
@@ -29803,6 +37556,15 @@ class PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: (
+        PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedOutput.Header | None
+    ) = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedOutput.Body = field(
         metadata={
             "name": "Body",
@@ -29835,7 +37597,7 @@ class PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29862,6 +37624,16 @@ class PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccurs1Input:
@@ -29869,6 +37641,13 @@ class PortTypeEchoSequenceMinOccurs1Input:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMinOccurs1Input.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccurs1Input.Body = field(
         metadata={
             "name": "Body",
@@ -29886,6 +37665,16 @@ class PortTypeEchoSequenceMinOccurs1Input:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccurs1Output:
@@ -29893,6 +37682,13 @@ class PortTypeEchoSequenceMinOccurs1Output:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMinOccurs1Output.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccurs1Output.Body = field(
         metadata={
             "name": "Body",
@@ -29920,7 +37716,7 @@ class PortTypeEchoSequenceMinOccurs1Output:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -29947,6 +37743,16 @@ class PortTypeEchoSequenceMinOccurs1Output:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccursFiniteInput:
@@ -29954,6 +37760,13 @@ class PortTypeEchoSequenceMinOccursFiniteInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMinOccursFiniteInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccursFiniteInput.Body = field(
         metadata={
             "name": "Body",
@@ -29971,6 +37784,16 @@ class PortTypeEchoSequenceMinOccursFiniteInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceMinOccursFiniteOutput:
@@ -29978,6 +37801,13 @@ class PortTypeEchoSequenceMinOccursFiniteOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceMinOccursFiniteOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceMinOccursFiniteOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30009,7 +37839,7 @@ class PortTypeEchoSequenceMinOccursFiniteOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30036,6 +37866,16 @@ class PortTypeEchoSequenceMinOccursFiniteOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceSequenceElementInput:
@@ -30043,6 +37883,13 @@ class PortTypeEchoSequenceSequenceElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceSequenceElementInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceSequenceElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -30060,6 +37907,16 @@ class PortTypeEchoSequenceSequenceElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceSequenceElementOutput:
@@ -30067,6 +37924,13 @@ class PortTypeEchoSequenceSequenceElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceSequenceElementOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSequenceSequenceElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30098,7 +37962,7 @@ class PortTypeEchoSequenceSequenceElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30125,6 +37989,16 @@ class PortTypeEchoSequenceSequenceElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceSingleRepeatedElementInput:
@@ -30132,6 +38006,15 @@ class PortTypeEchoSequenceSingleRepeatedElementInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceSingleRepeatedElementInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoSequenceSingleRepeatedElementInput.Body = field(
         metadata={
             "name": "Body",
@@ -30149,6 +38032,16 @@ class PortTypeEchoSequenceSingleRepeatedElementInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSequenceSingleRepeatedElementOutput:
@@ -30156,6 +38049,15 @@ class PortTypeEchoSequenceSingleRepeatedElementOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSequenceSingleRepeatedElementOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoSequenceSingleRepeatedElementOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30187,7 +38089,7 @@ class PortTypeEchoSequenceSingleRepeatedElementOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30214,6 +38116,16 @@ class PortTypeEchoSequenceSingleRepeatedElementOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoShortAttributeInput:
@@ -30221,6 +38133,13 @@ class PortTypeEchoShortAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoShortAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoShortAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -30238,6 +38157,16 @@ class PortTypeEchoShortAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoShortAttributeOutput:
@@ -30245,6 +38174,13 @@ class PortTypeEchoShortAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoShortAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoShortAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30272,7 +38208,7 @@ class PortTypeEchoShortAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30299,6 +38235,16 @@ class PortTypeEchoShortAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoShortElement:
     style = "document"
@@ -30317,6 +38263,13 @@ class PortTypeEchoShortEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoShortEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoShortEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -30334,6 +38287,16 @@ class PortTypeEchoShortEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoShortEnumerationTypeOutput:
@@ -30341,6 +38304,13 @@ class PortTypeEchoShortEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoShortEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoShortEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30370,7 +38340,7 @@ class PortTypeEchoShortEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30397,6 +38367,16 @@ class PortTypeEchoShortEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoShortSimpleTypePattern:
     style = "document"
@@ -30413,6 +38393,13 @@ class PortTypeEchoSimpleContentAnyAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSimpleContentAnyAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSimpleContentAnyAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -30430,6 +38417,16 @@ class PortTypeEchoSimpleContentAnyAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSimpleContentAnyAttributeOutput:
@@ -30437,6 +38434,13 @@ class PortTypeEchoSimpleContentAnyAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSimpleContentAnyAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSimpleContentAnyAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30468,7 +38472,7 @@ class PortTypeEchoSimpleContentAnyAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30495,6 +38499,16 @@ class PortTypeEchoSimpleContentAnyAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSimpleTypeAttributesInput:
@@ -30502,6 +38516,13 @@ class PortTypeEchoSimpleTypeAttributesInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSimpleTypeAttributesInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSimpleTypeAttributesInput.Body = field(
         metadata={
             "name": "Body",
@@ -30519,6 +38540,16 @@ class PortTypeEchoSimpleTypeAttributesInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSimpleTypeAttributesOutput:
@@ -30526,6 +38557,13 @@ class PortTypeEchoSimpleTypeAttributesOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSimpleTypeAttributesOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSimpleTypeAttributesOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30555,7 +38593,7 @@ class PortTypeEchoSimpleTypeAttributesOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30582,6 +38620,16 @@ class PortTypeEchoSimpleTypeAttributesOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSimpleTypeEnumerationTypeInput:
@@ -30589,6 +38637,13 @@ class PortTypeEchoSimpleTypeEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSimpleTypeEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSimpleTypeEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -30606,6 +38661,16 @@ class PortTypeEchoSimpleTypeEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSimpleTypeEnumerationTypeOutput:
@@ -30613,6 +38678,13 @@ class PortTypeEchoSimpleTypeEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSimpleTypeEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSimpleTypeEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30644,7 +38716,7 @@ class PortTypeEchoSimpleTypeEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30671,6 +38743,16 @@ class PortTypeEchoSimpleTypeEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoSimpleTypeRenamed:
     style = "document"
@@ -30687,6 +38769,13 @@ class PortTypeEchoStringAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoStringAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoStringAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -30704,6 +38793,16 @@ class PortTypeEchoStringAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoStringAttributeOutput:
@@ -30711,6 +38810,13 @@ class PortTypeEchoStringAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoStringAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoStringAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30738,7 +38844,7 @@ class PortTypeEchoStringAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30765,6 +38871,16 @@ class PortTypeEchoStringAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoStringElement:
     style = "document"
@@ -30781,6 +38897,13 @@ class PortTypeEchoStringEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoStringEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoStringEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -30798,6 +38921,16 @@ class PortTypeEchoStringEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoStringEnumerationTypeOutput:
@@ -30805,6 +38938,13 @@ class PortTypeEchoStringEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoStringEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoStringEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30834,7 +38974,7 @@ class PortTypeEchoStringEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30861,6 +39001,16 @@ class PortTypeEchoStringEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoStringSimpleTypePattern:
     style = "document"
@@ -30877,6 +39027,13 @@ class PortTypeEchoSubstitutionGroupInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSubstitutionGroupInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSubstitutionGroupInput.Body = field(
         metadata={
             "name": "Body",
@@ -30894,6 +39051,16 @@ class PortTypeEchoSubstitutionGroupInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoSubstitutionGroupOutput:
@@ -30901,6 +39068,13 @@ class PortTypeEchoSubstitutionGroupOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoSubstitutionGroupOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoSubstitutionGroupOutput.Body = field(
         metadata={
             "name": "Body",
@@ -30928,7 +39102,7 @@ class PortTypeEchoSubstitutionGroupOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -30955,6 +39129,16 @@ class PortTypeEchoSubstitutionGroupOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTimeAttributeInput:
@@ -30962,6 +39146,13 @@ class PortTypeEchoTimeAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTimeAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTimeAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -30979,6 +39170,16 @@ class PortTypeEchoTimeAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTimeAttributeOutput:
@@ -30986,6 +39187,13 @@ class PortTypeEchoTimeAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTimeAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTimeAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31013,7 +39221,7 @@ class PortTypeEchoTimeAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31040,6 +39248,16 @@ class PortTypeEchoTimeAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoTimeElement:
     style = "document"
@@ -31058,6 +39276,13 @@ class PortTypeEchoTokenAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTokenAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTokenAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31075,6 +39300,16 @@ class PortTypeEchoTokenAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTokenAttributeOutput:
@@ -31082,6 +39317,13 @@ class PortTypeEchoTokenAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTokenAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTokenAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31109,7 +39351,7 @@ class PortTypeEchoTokenAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31136,6 +39378,16 @@ class PortTypeEchoTokenAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoTokenElement:
     style = "document"
@@ -31154,6 +39406,13 @@ class PortTypeEchoTokenEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTokenEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTokenEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31171,6 +39430,16 @@ class PortTypeEchoTokenEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTokenEnumerationTypeOutput:
@@ -31178,6 +39447,13 @@ class PortTypeEchoTokenEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTokenEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoTokenEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31207,7 +39483,7 @@ class PortTypeEchoTokenEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31233,6 +39509,16 @@ class PortTypeEchoTokenEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoTokenSimpleTypePattern:
@@ -31286,6 +39572,13 @@ class PortTypeEchoUniqueInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUniqueInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUniqueInput.Body = field(
         metadata={
             "name": "Body",
@@ -31303,6 +39596,16 @@ class PortTypeEchoUniqueInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUniqueOutput:
@@ -31310,6 +39613,13 @@ class PortTypeEchoUniqueOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUniqueOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUniqueOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31337,7 +39647,7 @@ class PortTypeEchoUniqueOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31364,6 +39674,16 @@ class PortTypeEchoUniqueOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedByteAttributeInput:
@@ -31371,6 +39691,13 @@ class PortTypeEchoUnsignedByteAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedByteAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedByteAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31388,6 +39715,16 @@ class PortTypeEchoUnsignedByteAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedByteAttributeOutput:
@@ -31395,6 +39732,13 @@ class PortTypeEchoUnsignedByteAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedByteAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedByteAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31424,7 +39768,7 @@ class PortTypeEchoUnsignedByteAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31451,6 +39795,16 @@ class PortTypeEchoUnsignedByteAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoUnsignedByteElement:
     style = "document"
@@ -31467,6 +39821,13 @@ class PortTypeEchoUnsignedIntAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedIntAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedIntAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31484,6 +39845,16 @@ class PortTypeEchoUnsignedIntAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedIntAttributeOutput:
@@ -31491,6 +39862,13 @@ class PortTypeEchoUnsignedIntAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedIntAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedIntAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31520,7 +39898,7 @@ class PortTypeEchoUnsignedIntAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31547,6 +39925,16 @@ class PortTypeEchoUnsignedIntAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoUnsignedIntElement:
     style = "document"
@@ -31563,6 +39951,13 @@ class PortTypeEchoUnsignedIntEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedIntEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedIntEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31580,6 +39975,16 @@ class PortTypeEchoUnsignedIntEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedIntEnumerationTypeOutput:
@@ -31587,6 +39992,13 @@ class PortTypeEchoUnsignedIntEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedIntEnumerationTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedIntEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31618,7 +40030,7 @@ class PortTypeEchoUnsignedIntEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31645,6 +40057,16 @@ class PortTypeEchoUnsignedIntEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoUnsignedIntSimpleTypePattern:
     style = "document"
@@ -31661,6 +40083,13 @@ class PortTypeEchoUnsignedLongAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedLongAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedLongAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31678,6 +40107,16 @@ class PortTypeEchoUnsignedLongAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedLongAttributeOutput:
@@ -31685,6 +40124,13 @@ class PortTypeEchoUnsignedLongAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedLongAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedLongAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31714,7 +40160,7 @@ class PortTypeEchoUnsignedLongAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31741,6 +40187,16 @@ class PortTypeEchoUnsignedLongAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoUnsignedLongElement:
     style = "document"
@@ -31757,6 +40213,13 @@ class PortTypeEchoUnsignedLongEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedLongEnumerationTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedLongEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31774,6 +40237,16 @@ class PortTypeEchoUnsignedLongEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedLongEnumerationTypeOutput:
@@ -31781,6 +40254,15 @@ class PortTypeEchoUnsignedLongEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedLongEnumerationTypeOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedLongEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31812,7 +40294,7 @@ class PortTypeEchoUnsignedLongEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31839,6 +40321,16 @@ class PortTypeEchoUnsignedLongEnumerationTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoUnsignedLongSimpleTypePattern:
     style = "document"
@@ -31855,6 +40347,13 @@ class PortTypeEchoUnsignedShortAttributeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedShortAttributeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedShortAttributeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31872,6 +40371,16 @@ class PortTypeEchoUnsignedShortAttributeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedShortAttributeOutput:
@@ -31879,6 +40388,13 @@ class PortTypeEchoUnsignedShortAttributeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedShortAttributeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoUnsignedShortAttributeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -31910,7 +40426,7 @@ class PortTypeEchoUnsignedShortAttributeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -31937,6 +40453,16 @@ class PortTypeEchoUnsignedShortAttributeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoUnsignedShortElement:
     style = "document"
@@ -31953,6 +40479,15 @@ class PortTypeEchoUnsignedShortEnumerationTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedShortEnumerationTypeInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedShortEnumerationTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -31970,6 +40505,16 @@ class PortTypeEchoUnsignedShortEnumerationTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoUnsignedShortEnumerationTypeOutput:
@@ -31977,6 +40522,15 @@ class PortTypeEchoUnsignedShortEnumerationTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoUnsignedShortEnumerationTypeOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoUnsignedShortEnumerationTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -32008,7 +40562,7 @@ class PortTypeEchoUnsignedShortEnumerationTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -32034,6 +40588,16 @@ class PortTypeEchoUnsignedShortEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoUnsignedShortSimpleTypePattern:
@@ -32639,6 +41203,15 @@ class PortTypeEchoComplexTypeAttributeExtensionInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeAttributeExtensionInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoComplexTypeAttributeExtensionInput.Body = field(
         metadata={
             "name": "Body",
@@ -32656,6 +41229,16 @@ class PortTypeEchoComplexTypeAttributeExtensionInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeAttributeExtensionOutput:
@@ -32663,6 +41246,15 @@ class PortTypeEchoComplexTypeAttributeExtensionOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeAttributeExtensionOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoComplexTypeAttributeExtensionOutput.Body = field(
         metadata={
             "name": "Body",
@@ -32694,7 +41286,7 @@ class PortTypeEchoComplexTypeAttributeExtensionOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -32720,6 +41312,16 @@ class PortTypeEchoComplexTypeAttributeExtensionOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoComplexTypeChoice:
@@ -32773,6 +41375,13 @@ class PortTypeEchoComplexTypeSequenceChoiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeSequenceChoiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeSequenceChoiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -32790,6 +41399,16 @@ class PortTypeEchoComplexTypeSequenceChoiceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeSequenceChoiceOutput:
@@ -32797,6 +41416,13 @@ class PortTypeEchoComplexTypeSequenceChoiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeSequenceChoiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoComplexTypeSequenceChoiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -32828,7 +41454,7 @@ class PortTypeEchoComplexTypeSequenceChoiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -32855,6 +41481,16 @@ class PortTypeEchoComplexTypeSequenceChoiceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeSequenceExtensionInput:
@@ -32862,6 +41498,15 @@ class PortTypeEchoComplexTypeSequenceExtensionInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeSequenceExtensionInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoComplexTypeSequenceExtensionInput.Body = field(
         metadata={
             "name": "Body",
@@ -32879,6 +41524,16 @@ class PortTypeEchoComplexTypeSequenceExtensionInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoComplexTypeSequenceExtensionOutput:
@@ -32886,6 +41541,15 @@ class PortTypeEchoComplexTypeSequenceExtensionOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoComplexTypeSequenceExtensionOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoComplexTypeSequenceExtensionOutput.Body = field(
         metadata={
             "name": "Body",
@@ -32917,7 +41581,7 @@ class PortTypeEchoComplexTypeSequenceExtensionOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -32943,6 +41607,16 @@ class PortTypeEchoComplexTypeSequenceExtensionOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoDateAttribute:
@@ -33151,6 +41825,13 @@ class PortTypeEchoElementReferenceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementReferenceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementReferenceInput.Body = field(
         metadata={
             "name": "Body",
@@ -33168,6 +41849,16 @@ class PortTypeEchoElementReferenceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementReferenceOutput:
@@ -33175,6 +41866,13 @@ class PortTypeEchoElementReferenceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementReferenceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementReferenceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33202,7 +41900,7 @@ class PortTypeEchoElementReferenceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33229,6 +41927,16 @@ class PortTypeEchoElementReferenceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementTypeReferenceInput:
@@ -33236,6 +41944,13 @@ class PortTypeEchoElementTypeReferenceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementTypeReferenceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementTypeReferenceInput.Body = field(
         metadata={
             "name": "Body",
@@ -33253,6 +41968,16 @@ class PortTypeEchoElementTypeReferenceInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoElementTypeReferenceOutput:
@@ -33260,6 +41985,13 @@ class PortTypeEchoElementTypeReferenceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoElementTypeReferenceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoElementTypeReferenceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33289,7 +42021,7 @@ class PortTypeEchoElementTypeReferenceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33316,6 +42048,16 @@ class PortTypeEchoElementTypeReferenceOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceLaxAnyInput:
@@ -33323,6 +42065,13 @@ class PortTypeEchoExtendedSequenceLaxAnyInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceLaxAnyInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceLaxAnyInput.Body = field(
         metadata={
             "name": "Body",
@@ -33340,6 +42089,16 @@ class PortTypeEchoExtendedSequenceLaxAnyInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceLaxAnyOutput:
@@ -33347,6 +42106,13 @@ class PortTypeEchoExtendedSequenceLaxAnyOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceLaxAnyOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceLaxAnyOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33378,7 +42144,7 @@ class PortTypeEchoExtendedSequenceLaxAnyOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33405,6 +42171,16 @@ class PortTypeEchoExtendedSequenceLaxAnyOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceLaxOtherInput:
@@ -33412,6 +42188,13 @@ class PortTypeEchoExtendedSequenceLaxOtherInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceLaxOtherInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceLaxOtherInput.Body = field(
         metadata={
             "name": "Body",
@@ -33429,6 +42212,16 @@ class PortTypeEchoExtendedSequenceLaxOtherInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceLaxOtherOutput:
@@ -33436,6 +42229,13 @@ class PortTypeEchoExtendedSequenceLaxOtherOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceLaxOtherOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceLaxOtherOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33467,7 +42267,7 @@ class PortTypeEchoExtendedSequenceLaxOtherOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33494,6 +42294,16 @@ class PortTypeEchoExtendedSequenceLaxOtherOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceLaxInput:
@@ -33501,6 +42311,13 @@ class PortTypeEchoExtendedSequenceLaxInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceLaxInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceLaxInput.Body = field(
         metadata={
             "name": "Body",
@@ -33518,6 +42335,16 @@ class PortTypeEchoExtendedSequenceLaxInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceLaxOutput:
@@ -33525,6 +42352,13 @@ class PortTypeEchoExtendedSequenceLaxOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceLaxOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceLaxOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33552,7 +42386,7 @@ class PortTypeEchoExtendedSequenceLaxOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33579,6 +42413,16 @@ class PortTypeEchoExtendedSequenceLaxOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceSkipAnyInput:
@@ -33586,6 +42430,13 @@ class PortTypeEchoExtendedSequenceSkipAnyInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceSkipAnyInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceSkipAnyInput.Body = field(
         metadata={
             "name": "Body",
@@ -33603,6 +42454,16 @@ class PortTypeEchoExtendedSequenceSkipAnyInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceSkipAnyOutput:
@@ -33610,6 +42471,13 @@ class PortTypeEchoExtendedSequenceSkipAnyOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceSkipAnyOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceSkipAnyOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33641,7 +42509,7 @@ class PortTypeEchoExtendedSequenceSkipAnyOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33668,6 +42536,16 @@ class PortTypeEchoExtendedSequenceSkipAnyOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceSkipOtherInput:
@@ -33675,6 +42553,13 @@ class PortTypeEchoExtendedSequenceSkipOtherInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceSkipOtherInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceSkipOtherInput.Body = field(
         metadata={
             "name": "Body",
@@ -33692,6 +42577,16 @@ class PortTypeEchoExtendedSequenceSkipOtherInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceSkipOtherOutput:
@@ -33699,6 +42594,13 @@ class PortTypeEchoExtendedSequenceSkipOtherOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceSkipOtherOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceSkipOtherOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33730,7 +42632,7 @@ class PortTypeEchoExtendedSequenceSkipOtherOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33757,6 +42659,16 @@ class PortTypeEchoExtendedSequenceSkipOtherOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceSkipInput:
@@ -33764,6 +42676,13 @@ class PortTypeEchoExtendedSequenceSkipInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceSkipInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceSkipInput.Body = field(
         metadata={
             "name": "Body",
@@ -33781,6 +42700,16 @@ class PortTypeEchoExtendedSequenceSkipInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceSkipOutput:
@@ -33788,6 +42717,13 @@ class PortTypeEchoExtendedSequenceSkipOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceSkipOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceSkipOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33817,7 +42753,7 @@ class PortTypeEchoExtendedSequenceSkipOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33844,6 +42780,16 @@ class PortTypeEchoExtendedSequenceSkipOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceStrictAnyInput:
@@ -33851,6 +42797,13 @@ class PortTypeEchoExtendedSequenceStrictAnyInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceStrictAnyInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceStrictAnyInput.Body = field(
         metadata={
             "name": "Body",
@@ -33868,6 +42821,16 @@ class PortTypeEchoExtendedSequenceStrictAnyInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceStrictAnyOutput:
@@ -33875,6 +42838,13 @@ class PortTypeEchoExtendedSequenceStrictAnyOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceStrictAnyOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceStrictAnyOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33906,7 +42876,7 @@ class PortTypeEchoExtendedSequenceStrictAnyOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -33933,6 +42903,16 @@ class PortTypeEchoExtendedSequenceStrictAnyOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceStrictOtherInput:
@@ -33940,6 +42920,13 @@ class PortTypeEchoExtendedSequenceStrictOtherInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceStrictOtherInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceStrictOtherInput.Body = field(
         metadata={
             "name": "Body",
@@ -33957,6 +42944,16 @@ class PortTypeEchoExtendedSequenceStrictOtherInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceStrictOtherOutput:
@@ -33964,6 +42961,15 @@ class PortTypeEchoExtendedSequenceStrictOtherOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceStrictOtherOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoExtendedSequenceStrictOtherOutput.Body = field(
         metadata={
             "name": "Body",
@@ -33995,7 +43001,7 @@ class PortTypeEchoExtendedSequenceStrictOtherOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -34022,6 +43028,16 @@ class PortTypeEchoExtendedSequenceStrictOtherOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceStrictInput:
@@ -34029,6 +43045,13 @@ class PortTypeEchoExtendedSequenceStrictInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceStrictInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceStrictInput.Body = field(
         metadata={
             "name": "Body",
@@ -34046,6 +43069,16 @@ class PortTypeEchoExtendedSequenceStrictInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoExtendedSequenceStrictOutput:
@@ -34053,6 +43086,13 @@ class PortTypeEchoExtendedSequenceStrictOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoExtendedSequenceStrictOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoExtendedSequenceStrictOutput.Body = field(
         metadata={
             "name": "Body",
@@ -34084,7 +43124,7 @@ class PortTypeEchoExtendedSequenceStrictOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -34110,6 +43150,16 @@ class PortTypeEchoExtendedSequenceStrictOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoExtendedSimpleContent:
@@ -34208,6 +43258,13 @@ class PortTypeEchoGlobalAttributeSimpleTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalAttributeSimpleTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalAttributeSimpleTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -34225,6 +43282,16 @@ class PortTypeEchoGlobalAttributeSimpleTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalAttributeSimpleTypeOutput:
@@ -34232,6 +43299,13 @@ class PortTypeEchoGlobalAttributeSimpleTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalAttributeSimpleTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalAttributeSimpleTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -34263,7 +43337,7 @@ class PortTypeEchoGlobalAttributeSimpleTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -34290,6 +43364,16 @@ class PortTypeEchoGlobalAttributeSimpleTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoGlobalComplexType:
     style = "document"
@@ -34306,6 +43390,13 @@ class PortTypeEchoGlobalComplexTypeAbstractInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalComplexTypeAbstractInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalComplexTypeAbstractInput.Body = field(
         metadata={
             "name": "Body",
@@ -34323,6 +43414,16 @@ class PortTypeEchoGlobalComplexTypeAbstractInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalComplexTypeAbstractOutput:
@@ -34330,6 +43431,13 @@ class PortTypeEchoGlobalComplexTypeAbstractOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalComplexTypeAbstractOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalComplexTypeAbstractOutput.Body = field(
         metadata={
             "name": "Body",
@@ -34361,7 +43469,7 @@ class PortTypeEchoGlobalComplexTypeAbstractOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -34387,6 +43495,16 @@ class PortTypeEchoGlobalComplexTypeAbstractOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoGlobalComplexTypeBlock:
@@ -34505,6 +43623,13 @@ class PortTypeEchoLocalAttributeSimpleTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLocalAttributeSimpleTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLocalAttributeSimpleTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -34522,6 +43647,16 @@ class PortTypeEchoLocalAttributeSimpleTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLocalAttributeSimpleTypeOutput:
@@ -34529,6 +43664,13 @@ class PortTypeEchoLocalAttributeSimpleTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLocalAttributeSimpleTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLocalAttributeSimpleTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -34560,7 +43702,7 @@ class PortTypeEchoLocalAttributeSimpleTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -34587,6 +43729,16 @@ class PortTypeEchoLocalAttributeSimpleTypeOutput:
                 },
             )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 class PortTypeEchoLocalElementComplexType:
     style = "document"
@@ -34603,6 +43755,13 @@ class PortTypeEchoLocalElementSimpleTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLocalElementSimpleTypeInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLocalElementSimpleTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -34620,6 +43779,16 @@ class PortTypeEchoLocalElementSimpleTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoLocalElementSimpleTypeOutput:
@@ -34627,6 +43796,13 @@ class PortTypeEchoLocalElementSimpleTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoLocalElementSimpleTypeOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoLocalElementSimpleTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -34658,7 +43834,7 @@ class PortTypeEchoLocalElementSimpleTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -34684,6 +43860,16 @@ class PortTypeEchoLocalElementSimpleTypeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoLongAttribute:
@@ -34777,6 +43963,13 @@ class PortTypeEchoNestedSequenceElementListInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNestedSequenceElementListInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNestedSequenceElementListInput.Body = field(
         metadata={
             "name": "Body",
@@ -34794,6 +43987,16 @@ class PortTypeEchoNestedSequenceElementListInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoNestedSequenceElementListOutput:
@@ -34801,6 +44004,13 @@ class PortTypeEchoNestedSequenceElementListOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoNestedSequenceElementListOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoNestedSequenceElementListOutput.Body = field(
         metadata={
             "name": "Body",
@@ -34832,7 +44042,7 @@ class PortTypeEchoNestedSequenceElementListOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -34858,6 +44068,16 @@ class PortTypeEchoNestedSequenceElementListOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoNillableElement:
@@ -35192,6 +44412,15 @@ class PortTypeEchoTypeSubstitutionUsingXsiTypeInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTypeSubstitutionUsingXsiTypeInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoTypeSubstitutionUsingXsiTypeInput.Body = field(
         metadata={
             "name": "Body",
@@ -35209,6 +44438,16 @@ class PortTypeEchoTypeSubstitutionUsingXsiTypeInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoTypeSubstitutionUsingXsiTypeOutput:
@@ -35216,6 +44455,15 @@ class PortTypeEchoTypeSubstitutionUsingXsiTypeOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoTypeSubstitutionUsingXsiTypeOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: PortTypeEchoTypeSubstitutionUsingXsiTypeOutput.Body = field(
         metadata={
             "name": "Body",
@@ -35247,7 +44495,7 @@ class PortTypeEchoTypeSubstitutionUsingXsiTypeOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -35273,6 +44521,16 @@ class PortTypeEchoTypeSubstitutionUsingXsiTypeOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoUnique:
@@ -35513,6 +44771,13 @@ class PortTypeEchoGlobalElementAbstractInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementAbstractInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementAbstractInput.Body = field(
         metadata={
             "name": "Body",
@@ -35530,6 +44795,16 @@ class PortTypeEchoGlobalElementAbstractInput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class PortTypeEchoGlobalElementAbstractOutput:
@@ -35537,6 +44812,13 @@ class PortTypeEchoGlobalElementAbstractOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: PortTypeEchoGlobalElementAbstractOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: PortTypeEchoGlobalElementAbstractOutput.Body = field(
         metadata={
             "name": "Body",
@@ -35566,7 +44848,7 @@ class PortTypeEchoGlobalElementAbstractOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -35592,6 +44874,16 @@ class PortTypeEchoGlobalElementAbstractOutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class PortTypeEchoLocalAttributeSimpleType:

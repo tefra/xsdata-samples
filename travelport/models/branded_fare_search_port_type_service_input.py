@@ -13,6 +13,13 @@ class BrandedFareSearchPortTypeServiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: BrandedFareSearchPortTypeServiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: BrandedFareSearchPortTypeServiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -28,4 +35,14 @@ class BrandedFareSearchPortTypeServiceInput:
                 "type": "Element",
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
         )

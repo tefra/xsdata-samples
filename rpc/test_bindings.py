@@ -9,7 +9,12 @@ here = Path(__file__).parent
 
 
 def canonicalize(path: Path) -> str:
-    return etree.canonicalize(from_file=path, strip_text=True, rewrite_prefixes=True)
+    return etree.canonicalize(
+        from_file=path,
+        strip_text=True,
+        rewrite_prefixes=True,
+        qname_aware_tags=["faultcode"],
+    )
 
 
 @pytest.mark.parametrize(

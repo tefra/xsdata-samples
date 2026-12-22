@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from travelport.models.error_info_2 import ErrorInfo2
 from travelport.models.profile_modify_field_rsp_1 import ProfileModifyFieldRsp1
@@ -14,6 +15,13 @@ class ProfileModifyFieldPortTypeServiceOutput1:
         name = "ProfileModifyFieldPortType_service_output"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: ProfileModifyFieldPortTypeServiceOutput1.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: ProfileModifyFieldPortTypeServiceOutput1.Body = field(
         metadata={
             "name": "Body",
@@ -43,7 +51,7 @@ class ProfileModifyFieldPortTypeServiceOutput1:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -83,3 +91,13 @@ class ProfileModifyFieldPortTypeServiceOutput1:
                         "namespace": "http://www.travelport.com/schema/uprofileCommon_v30_0",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )

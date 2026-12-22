@@ -2,7 +2,7 @@
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
   <soapenv:Body>
     <soapenv:Fault>
-      <faultcode>soap:Server</faultcode>
+      <faultcode>soapenv:Server</faultcode>
       <faultstring>NO AVAILABILITY FOR THIS REQUEST</faultstring>
       <detail>
         <ns1:ErrorInfo xmlns:ns1="http://www.travelport.com/schema/common_v52_0">

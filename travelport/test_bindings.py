@@ -70,4 +70,9 @@ def test_soap_bindings(xml_parser, xml_serializer, fixture, clazz, payloads):
 
 
 def canonicalize(path):
-    return etree.canonicalize(from_file=path, strip_text=True, rewrite_prefixes=True)
+    return etree.canonicalize(
+        from_file=path,
+        strip_text=True,
+        rewrite_prefixes=True,
+        qname_aware_tags=["faultcode"],
+    )

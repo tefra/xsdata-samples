@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from travelport.models.end_terminal_session_rsp import EndTerminalSessionRsp
 from travelport.models.error_info_4 import ErrorInfo4
@@ -14,6 +15,15 @@ class EndTerminalSessionServicePortTypeServiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: EndTerminalSessionServicePortTypeServiceOutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: EndTerminalSessionServicePortTypeServiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -43,7 +53,7 @@ class EndTerminalSessionServicePortTypeServiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -83,3 +93,13 @@ class EndTerminalSessionServicePortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v33_0",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )

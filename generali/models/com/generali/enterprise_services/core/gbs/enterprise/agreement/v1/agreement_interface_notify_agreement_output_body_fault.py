@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 __NAMESPACE__ = (
     "http://generali.com/enterprise-services/core/gbs/enterprise/agreement/v1"
@@ -12,7 +13,7 @@ class AgreementInterfaceNotifyAgreementOutputBodyFault:
     class Meta:
         global_type = False
 
-    faultcode: str = field(
+    faultcode: QName = field(
         metadata={
             "type": "Element",
             "namespace": "",

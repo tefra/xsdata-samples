@@ -58,6 +58,6 @@ class PlaceOrderResult:
     status: Status = field(
         metadata={
             "type": "Element",
-            "namespace": "##lazy",
+            "namespace": "",
         }
     )

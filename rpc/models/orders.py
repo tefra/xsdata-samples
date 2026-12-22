@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from rpc.models.interface import (
     CancelOrder,
@@ -21,6 +22,13 @@ class OrdersCancelOrderInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: OrdersCancelOrderInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: OrdersCancelOrderInput.Body = field(
         metadata={
             "name": "Body",
@@ -36,6 +44,16 @@ class OrdersCancelOrderInput:
                 "type": "Element",
                 "namespace": "urn:orders",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
         )
 
 
@@ -85,6 +103,13 @@ class OrdersPlaceOrderOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: OrdersPlaceOrderOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: OrdersPlaceOrderOutput.Body = field(
         metadata={
             "name": "Body",
@@ -112,7 +137,7 @@ class OrdersPlaceOrderOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -149,6 +174,16 @@ class OrdersPlaceOrderOutput:
                         "namespace": "urn:orders:types",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class OrdersCancelOrder:

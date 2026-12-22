@@ -15,7 +15,6 @@ single schema pattern and is a wsdl operation with one or more SOAP 1.1 messages
 - `NillableOptionalElement01` is an expected failure. An absent element and one with
   `xsi:nil` are both parsed as `None`, so an absent nillable element is written as
   `xsi:nil`
-- All messages have an empty `Header` that xsdata rejects, the test removes it
 
 ## Sources
 

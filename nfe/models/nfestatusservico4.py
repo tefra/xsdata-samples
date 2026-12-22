@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 __NAMESPACE__ = "http://www.portalfiscal.inf.br/nfe/wsdl/NFeStatusServico4"
 
@@ -44,6 +45,15 @@ class NFeStatusServico4Soap12nfeStatusServicoNFinput:
         name = "Envelope"
         namespace = "http://www.w3.org/2003/05/soap-envelope"
 
+    header: NFeStatusServico4Soap12nfeStatusServicoNFinput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: NFeStatusServico4Soap12nfeStatusServicoNFinput.Body = field(
         metadata={
             "name": "Body",
@@ -61,6 +71,16 @@ class NFeStatusServico4Soap12nfeStatusServicoNFinput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class NFeStatusServico4Soap12nfeStatusServicoNFoutput:
@@ -68,6 +88,15 @@ class NFeStatusServico4Soap12nfeStatusServicoNFoutput:
         name = "Envelope"
         namespace = "http://www.w3.org/2003/05/soap-envelope"
 
+    header: NFeStatusServico4Soap12nfeStatusServicoNFoutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: NFeStatusServico4Soap12nfeStatusServicoNFoutput.Body = field(
         metadata={
             "name": "Body",
@@ -134,7 +163,7 @@ class NFeStatusServico4Soap12nfeStatusServicoNFoutput:
 
             @dataclass(kw_only=True)
             class Code:
-                value: str = field(
+                value: QName = field(
                     metadata={
                         "name": "Value",
                         "type": "Element",
@@ -153,7 +182,7 @@ class NFeStatusServico4Soap12nfeStatusServicoNFoutput:
 
                 @dataclass(kw_only=True)
                 class Subcode:
-                    value: str = field(
+                    value: QName = field(
                         metadata={
                             "name": "Value",
                             "type": "Element",
@@ -170,6 +199,16 @@ class NFeStatusServico4Soap12nfeStatusServicoNFoutput:
                     },
                 )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class NFeStatusServico4SoapnfeStatusServicoNFinput:
@@ -177,6 +216,13 @@ class NFeStatusServico4SoapnfeStatusServicoNFinput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: NFeStatusServico4SoapnfeStatusServicoNFinput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: NFeStatusServico4SoapnfeStatusServicoNFinput.Body = field(
         metadata={
             "name": "Body",
@@ -194,6 +240,16 @@ class NFeStatusServico4SoapnfeStatusServicoNFinput:
             }
         )
 
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
+
 
 @dataclass(kw_only=True)
 class NFeStatusServico4SoapnfeStatusServicoNFoutput:
@@ -201,6 +257,15 @@ class NFeStatusServico4SoapnfeStatusServicoNFoutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: NFeStatusServico4SoapnfeStatusServicoNFoutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: NFeStatusServico4SoapnfeStatusServicoNFoutput.Body = field(
         metadata={
             "name": "Body",
@@ -231,7 +296,7 @@ class NFeStatusServico4SoapnfeStatusServicoNFoutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -257,6 +322,16 @@ class NFeStatusServico4SoapnfeStatusServicoNFoutput:
                     "namespace": "",
                 },
             )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
 
 class NFeStatusServico4Soap12nfeStatusServicoNF:
