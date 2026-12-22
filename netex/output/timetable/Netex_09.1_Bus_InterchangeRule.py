@@ -16,6 +16,7 @@ from netex.models.data_objects_rel_structure import DataObjectsRelStructure
 from netex.models.direction import Direction
 from netex.models.direction_ref import DirectionRef
 from netex.models.directions_in_frame_rel_structure import DirectionsInFrameRelStructure
+from netex.models.empty_type_2 import EmptyType2
 from netex.models.entity_in_version_structure import AvailabilityCondition
 from netex.models.entity_in_version_structure import ValidityConditionsRelStructure
 from netex.models.general_version_frame_structure import CompositeFrame
@@ -488,7 +489,7 @@ obj = PublicationDelivery(
                                         feeder_filter=InterchangeRuleParameterStructure(
                                             transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
                                             all_lines_or_lines_in_direction_refs_or_line_in_direction_ref=[
-                                                '',
+                                                EmptyType2.VALUE,
                                             ],
                                             maximum_interchange_window=XmlDuration("PT5M")
                                         )
@@ -581,7 +582,7 @@ obj = PublicationDelivery(
                                         distributor_filter=InterchangeRuleParameterStructure(
                                             transport_mode=AllVehicleModesOfTransportEnumeration.BUS,
                                             all_lines_or_lines_in_direction_refs_or_line_in_direction_ref=[
-                                                '',
+                                                EmptyType2.VALUE,
                                             ],
                                             maximum_interchange_window=XmlDuration("PT5M")
                                         )

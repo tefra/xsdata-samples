@@ -11,6 +11,7 @@ from netex.models.data_objects_rel_structure import DataObjectsRelStructure
 from netex.models.data_role_type_enumeration import DataRoleTypeEnumeration
 from netex.models.direction_type import DirectionType
 from netex.models.direction_type_enumeration import DirectionTypeEnumeration
+from netex.models.empty_type_2 import EmptyType2
 from netex.models.general_organisation import GeneralOrganisation
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
@@ -149,7 +150,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice='',
+                    choice=EmptyType2.VALUE,
                     choice_1=[
                         InfrastructureFrameRef(
                             value='REQUEST',

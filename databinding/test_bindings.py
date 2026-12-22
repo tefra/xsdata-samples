@@ -13,7 +13,6 @@ XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 
 known_failures = {
     "NillableOptionalElement01": "Absent nillable element is written as xsi:nil",
-    "NullEnumerationType01": "Empty string enumeration value is not parsed",
 }
 
 

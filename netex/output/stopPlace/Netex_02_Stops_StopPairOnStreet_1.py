@@ -11,6 +11,7 @@ from netex.models.codespaces_rel_structure import CodespacesRelStructure
 from netex.models.compass_bearing8_enumeration import CompassBearing8Enumeration
 from netex.models.covered_enumeration import CoveredEnumeration
 from netex.models.data_objects_rel_structure import DataObjectsRelStructure
+from netex.models.empty_type_2 import EmptyType2
 from netex.models.entity_in_version_structure import AvailabilityCondition
 from netex.models.entity_in_version_structure import ValidityConditionsRelStructure
 from netex.models.general_version_frame_structure import CompositeFrame
@@ -74,7 +75,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice='',
+                    choice=EmptyType2.VALUE,
                     choice_1=[
                         NetworkFilterByValueStructure(
                             object_references=ObjectFilterByValueStructure.ObjectReferences(

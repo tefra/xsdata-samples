@@ -25,6 +25,7 @@ from netex.models.destination_display_variant import DestinationDisplayVariant
 from netex.models.destination_display_variants_rel_structure import DestinationDisplayVariantsRelStructure
 from netex.models.destination_displays_in_frame_rel_structure import DestinationDisplaysInFrameRelStructure
 from netex.models.direction_type_enumeration import DirectionTypeEnumeration
+from netex.models.empty_type_2 import EmptyType2
 from netex.models.entity_in_version_structure import AvailabilityCondition
 from netex.models.entity_in_version_structure import DayType
 from netex.models.entity_in_version_structure import DayTypesRelStructure
@@ -594,7 +595,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     vias=ViasRelStructure(
                                                         none_or_via=[
-                                                            '',
+                                                            EmptyType2.VALUE,
                                                         ]
                                                     ),
                                                     change_of_destination_display=True,
