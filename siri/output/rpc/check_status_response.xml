@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+  <soapenv:Body>
+    <ns1:CheckStatusResponse xmlns:ns1="http://wsdl.siri.org.uk">
+      <CheckStatusAnswerInfo>
+        <ns2:ResponseTimestamp xmlns:ns2="http://www.siri.org.uk/siri">2001-12-17T09:30:47-05:00</ns2:ResponseTimestamp>
+      </CheckStatusAnswerInfo>
+      <Answer>
+        <ns2:Status xmlns:ns2="http://www.siri.org.uk/siri">true</ns2:Status>
+        <ns2:ValidUntil xmlns:ns2="http://www.siri.org.uk/siri">2004-12-17T19:30:47-05:00</ns2:ValidUntil>
+        <ns2:ShortestPossibleCycle xmlns:ns2="http://www.siri.org.uk/siri">PT2M</ns2:ShortestPossibleCycle>
+        <ns2:ServiceStartedTime xmlns:ns2="http://www.siri.org.uk/siri">2004-12-17T09:30:47-05:00</ns2:ServiceStartedTime>
+      </Answer>
+      <AnswerExtension/>
+    </ns1:CheckStatusResponse>
+  </soapenv:Body>
+</soapenv:Envelope>

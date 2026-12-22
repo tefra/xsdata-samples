@@ -13,3 +13,6 @@
 [submodule "tpdb/repo"]
 	path = tpdb/repo
 	url = git@github.com:TermCOMP/TPDB.git
+[submodule "siri/SIRI"]
+	path = siri/SIRI
+	url = https://github.com/TransmodelEcosystem/SIRI.git

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0">
+  <CapabilitiesRequest version="2.0">
+    <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    <RequestorRef>12345</RequestorRef>
+    <ProductionTimetableCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </ProductionTimetableCapabilitiesRequest>
+    <EstimatedTimetableCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </EstimatedTimetableCapabilitiesRequest>
+    <StopTimetableCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </StopTimetableCapabilitiesRequest>
+    <StopMonitoringCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </StopMonitoringCapabilitiesRequest>
+    <VehicleMonitoringCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </VehicleMonitoringCapabilitiesRequest>
+    <ConnectionTimetableCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </ConnectionTimetableCapabilitiesRequest>
+    <ConnectionMonitoringCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </ConnectionMonitoringCapabilitiesRequest>
+    <GeneralMessageCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </GeneralMessageCapabilitiesRequest>
+    <FacilityMonitoringCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </FacilityMonitoringCapabilitiesRequest>
+    <SituationExchangeCapabilitiesRequest version="2.0">
+      <RequestTimestamp>2001-12-17T09:30:47Z</RequestTimestamp>
+    </SituationExchangeCapabilitiesRequest>
+  </CapabilitiesRequest>
+</Siri>

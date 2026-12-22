@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://wsdl.siri.org.uk" xmlns:siri="http://www.siri.org.uk/siri">
+  <soap:Body>
+    <ws:GetVehicleMonitoringResponse>
+      <ServiceDeliveryInfo>
+        <siri:ResponseTimestamp>2004-12-17T09:30:47-05:00</siri:ResponseTimestamp>
+        <siri:ProducerRef>NADER</siri:ProducerRef>
+      </ServiceDeliveryInfo>
+      <Answer>
+        <siri:VehicleMonitoringDelivery version="2.0">
+          <siri:ResponseTimestamp>2004-12-17T09:30:47-05:00</siri:ResponseTimestamp>
+          <siri:SubscriberRef>NADER</siri:SubscriberRef>
+          <siri:SubscriptionRef>00047</siri:SubscriptionRef>
+          <siri:Status>true</siri:Status>
+          <siri:ValidUntil>2004-12-17T09:30:47-05:00</siri:ValidUntil>
+          <siri:ShortestPossibleCycle>P1Y2M3DT10H30M</siri:ShortestPossibleCycle>
+          <siri:VehicleActivity>
+            <siri:RecordedAtTime>2004-12-17T09:30:47-05:00</siri:RecordedAtTime>
+            <siri:ItemIdentifier>EV000123</siri:ItemIdentifier>
+            <siri:ValidUntilTime>2004-12-17T09:30:47-05:00</siri:ValidUntilTime>
+            <siri:VehicleMonitoringRef>ACT019456</siri:VehicleMonitoringRef>
+            <siri:ProgressBetweenStops>
+              <siri:LinkDistance>3.14</siri:LinkDistance>
+              <siri:Percentage>60.5</siri:Percentage>
+            </siri:ProgressBetweenStops>
+            <siri:MonitoredVehicleJourney>
+              <siri:LineRef>Line123</siri:LineRef>
+              <siri:DirectionRef>OUT</siri:DirectionRef>
+              <siri:FramedVehicleJourneyRef>
+                <siri:DataFrameRef>2004-12-17</siri:DataFrameRef>
+                <siri:DatedVehicleJourneyRef>987675</siri:DatedVehicleJourneyRef>
+              </siri:FramedVehicleJourneyRef>
+              <siri:PublishedLineName xml:lang="EN">123</siri:PublishedLineName>
+              <siri:OperatorRef>OP22</siri:OperatorRef>
+              <siri:ProductCategoryRef>PDCATEXPRESS</siri:ProductCategoryRef>
+              <siri:ServiceFeatureRef>SERVCCAT551</siri:ServiceFeatureRef>
+              <siri:OriginName xml:lang="EN">Highbury</siri:OriginName>
+              <siri:Via>
+                <siri:PlaceName xml:lang="EN">Kensall Green</siri:PlaceName>
+              </siri:Via>
+              <siri:Via>
+                <siri:PlaceName xml:lang="EN">Roman Road</siri:PlaceName>
+              </siri:Via>
+              <siri:DestinationRef>PLACE45</siri:DestinationRef>
+              <siri:DestinationName xml:lang="EN">Paradise Park</siri:DestinationName>
+              <siri:JourneyNote>Kensall Green</siri:JourneyNote>
+              <siri:Monitored>true</siri:Monitored>
+              <siri:InCongestion>false</siri:InCongestion>
+              <siri:VehicleLocation>
+                <siri:Longitude>180</siri:Longitude>
+                <siri:Latitude>90</siri:Latitude>
+              </siri:VehicleLocation>
+              <siri:Bearing>123</siri:Bearing>
+              <siri:ProgressRate>slowProgress</siri:ProgressRate>
+              <siri:Delay>PT2M</siri:Delay>
+              <siri:ProgressStatus>On time</siri:ProgressStatus>
+              <siri:TrainBlockPart>
+                <siri:NumberOfBlockParts>1</siri:NumberOfBlockParts>
+                <siri:TrainPartRef>3456</siri:TrainPartRef>
+                <siri:PositionOfTrainBlockPart>1</siri:PositionOfTrainBlockPart>
+              </siri:TrainBlockPart>
+              <siri:BlockRef>BLOCK765</siri:BlockRef>
+              <siri:CourseOfJourneyRef>RUN765</siri:CourseOfJourneyRef>
+              <siri:VehicleRef>VEH987654</siri:VehicleRef>
+              <siri:PreviousCalls>
+                <siri:PreviousCall>
+                  <siri:StopPointRef>HLT0011</siri:StopPointRef>
+                  <siri:VisitNumber>2</siri:VisitNumber>
+                  <siri:StopPointName xml:lang="EN">String</siri:StopPointName>
+                  <siri:VehicleAtStop>false</siri:VehicleAtStop>
+                  <siri:AimedDepartureTime>2004-12-17T09:32:43-05:00</siri:AimedDepartureTime>
+                  <siri:ActualDepartureTime>2004-12-17T09:32:43-05:00</siri:ActualDepartureTime>
+                </siri:PreviousCall>
+              </siri:PreviousCalls>
+              <siri:OnwardCalls>
+                <siri:OnwardCall>
+                  <siri:StopPointRef>HLTST012</siri:StopPointRef>
+                  <siri:VisitNumber>4</siri:VisitNumber>
+                  <siri:StopPointName xml:lang="EN">Church</siri:StopPointName>
+                  <siri:VehicleAtStop>false</siri:VehicleAtStop>
+                  <siri:AimedArrivalTime>2004-12-17T09:30:56-05:00</siri:AimedArrivalTime>
+                  <siri:ExpectedArrivalTime>2004-12-17T09:30:56-05:00</siri:ExpectedArrivalTime>
+                  <siri:AimedDepartureTime>2004-12-17T09:30:57-05:00</siri:AimedDepartureTime>
+                  <siri:ExpectedDepartureTime>2004-12-17T09:30:57-05:00</siri:ExpectedDepartureTime>
+                </siri:OnwardCall>
+              </siri:OnwardCalls>
+            </siri:MonitoredVehicleJourney>
+            <siri:VehicleActivityNote>hello vehicle</siri:VehicleActivityNote>
+          </siri:VehicleActivity>
+          <siri:VehicleActivity>
+            <siri:RecordedAtTime>2004-12-17T09:30:47-05:00</siri:RecordedAtTime>
+            <siri:ItemIdentifier>915468</siri:ItemIdentifier>
+            <siri:ValidUntilTime>2004-12-17T09:30:47-05:00</siri:ValidUntilTime>
+            <siri:VehicleMonitoringRef>MYACACT</siri:VehicleMonitoringRef>
+            <siri:ProgressBetweenStops>
+              <siri:LinkDistance>3.14</siri:LinkDistance>
+              <siri:Percentage>60.5</siri:Percentage>
+            </siri:ProgressBetweenStops>
+            <siri:MonitoredVehicleJourney>
+              <siri:LineRef>Line123</siri:LineRef>
+              <siri:FramedVehicleJourneyRef>
+                <siri:DataFrameRef>2004-12-17</siri:DataFrameRef>
+                <siri:DatedVehicleJourneyRef>Outbound</siri:DatedVehicleJourneyRef>
+              </siri:FramedVehicleJourneyRef>
+              <siri:Monitored>true</siri:Monitored>
+              <siri:VehicleLocation>
+                <siri:Longitude>180</siri:Longitude>
+                <siri:Latitude>90</siri:Latitude>
+              </siri:VehicleLocation>
+              <siri:Delay>PT2M</siri:Delay>
+              <siri:VehicleRef>VEH987659</siri:VehicleRef>
+              <siri:OnwardCalls>
+                <siri:OnwardCall>
+                  <siri:StopPointRef>HLTST012</siri:StopPointRef>
+                  <siri:StopPointName xml:lang="EN">Church</siri:StopPointName>
+                </siri:OnwardCall>
+              </siri:OnwardCalls>
+            </siri:MonitoredVehicleJourney>
+          </siri:VehicleActivity>
+          <siri:VehicleActivityCancellation>
+            <siri:RecordedAtTime>2004-12-17T09:30:47-05:00</siri:RecordedAtTime>
+            <siri:VehicleMonitoringRef>9876542</siri:VehicleMonitoringRef>
+            <siri:VehicleJourneyRef>
+              <siri:DataFrameRef>2001-12-17</siri:DataFrameRef>
+              <siri:DatedVehicleJourneyRef>09867</siri:DatedVehicleJourneyRef>
+            </siri:VehicleJourneyRef>
+            <siri:LineRef>Line123</siri:LineRef>
+            <siri:DirectionRef>Out</siri:DirectionRef>
+            <siri:Reason>Gone home</siri:Reason>
+          </siri:VehicleActivityCancellation>
+          <siri:VehicleActivityNote>hello delivery</siri:VehicleActivityNote>
+        </siri:VehicleMonitoringDelivery>
+      </Answer>
+      <AnswerExtension/>
+    </ws:GetVehicleMonitoringResponse>
+  </soap:Body>
+</soap:Envelope>

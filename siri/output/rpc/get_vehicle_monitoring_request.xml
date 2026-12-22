@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+  <soapenv:Body>
+    <ns1:GetVehicleMonitoring xmlns:ns1="http://wsdl.siri.org.uk">
+      <ServiceRequestInfo>
+        <ns2:ServiceRequestContext xmlns:ns2="http://www.siri.org.uk/siri">
+          <ns2:Language>en</ns2:Language>
+          <ns2:DataHorizon>P1Y2M3DT10H30M</ns2:DataHorizon>
+          <ns2:RequestTimeout>P1Y2M3DT10H30M</ns2:RequestTimeout>
+          <ns2:DeliveryMethod>direct</ns2:DeliveryMethod>
+          <ns2:MultipartDespatch>true</ns2:MultipartDespatch>
+          <ns2:ConfirmDelivery>false</ns2:ConfirmDelivery>
+        </ns2:ServiceRequestContext>
+        <ns2:RequestTimestamp xmlns:ns2="http://www.siri.org.uk/siri">2004-12-17T09:30:47-05:00</ns2:RequestTimestamp>
+        <ns2:RequestorRef xmlns:ns2="http://www.siri.org.uk/siri">NADER</ns2:RequestorRef>
+      </ServiceRequestInfo>
+      <Request version="2.0">
+        <ns2:RequestTimestamp xmlns:ns2="http://www.siri.org.uk/siri">2004-12-17T09:30:47-05:00</ns2:RequestTimestamp>
+        <ns2:VehicleMonitoringRef xmlns:ns2="http://www.siri.org.uk/siri">VEHPT55</ns2:VehicleMonitoringRef>
+        <ns2:VehicleRef xmlns:ns2="http://www.siri.org.uk/siri">VEH154</ns2:VehicleRef>
+        <ns2:DirectionRef xmlns:ns2="http://www.siri.org.uk/siri">Out</ns2:DirectionRef>
+        <ns2:VehicleMonitoringDetailLevel xmlns:ns2="http://www.siri.org.uk/siri">normal</ns2:VehicleMonitoringDetailLevel>
+        <ns2:IncludeSituations xmlns:ns2="http://www.siri.org.uk/siri">true</ns2:IncludeSituations>
+      </Request>
+      <RequestExtension/>
+    </ns1:GetVehicleMonitoring>
+  </soapenv:Body>
+</soapenv:Envelope>

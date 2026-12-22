@@ -1,0 +1,25 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+__NAMESPACE__ = "http://www.opengis.net/gml/3.2"
+
+
+@dataclass(kw_only=True)
+class MeasureListType:
+    """
+    gml:MeasureListType provides for a list of quantities.
+    """
+
+    value: list[float] = field(
+        default_factory=list,
+        metadata={
+            "tokens": True,
+        },
+    )
+    uom: str = field(
+        metadata={
+            "type": "Attribute",
+            "pattern": r"[^: \n\r\t]+",
+        }
+    )

@@ -33,6 +33,7 @@ jobs:
           - { name: "RPC", id: "rpc" }
           - { name: "Sabre", id: "sabre" }
           - { name: "Sdmx-ml", id: "sdmx-ml", skip_mypy: true }
+          - { name: "SIRI", id: "siri" }
           - { name: "SpaceX", id: "spacex" }
           - { name: "TPDB", id: "tpdb" }
           - { name: "Travelport", id: "travelport" }
