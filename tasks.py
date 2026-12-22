@@ -26,6 +26,7 @@ SUITES = {
     "bpmn": "bpmn/schemas/BPMN20.xsd",
     "common_types": "common_types/Common-Types/src/main/resources/schemas/nhinc/hl7",
     "crossref": "crossref/schema/schemas/crossref5.3.1.xsd",
+    "databinding": "databinding/schemas/examples.wsdl",
     "datexii": "datexii/schemas",
     "ewp": "ewp/schemas/ewp-specs-api-discovery/stable-v5/manifest.xsd",
     "generali": "generali/schemas -r --extensions xsd,wsdl",

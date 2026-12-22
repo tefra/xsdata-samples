@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://www.w3.org/2002/ws/databinding/examples/6/09/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://www.w3.org/2002/ws/databinding/patterns/6/09/" xmlns:wsdl11="http://schemas.xmlsoap.org/wsdl/" xmlns:soap11enc="http://schemas.xmlsoap.org/soap/encoding/">
+  <env:Body>
+    <ex:echoNestedSequenceElementList>
+      <ex:nestedSequenceElementList>
+        <ex:nestedItem>
+          <ex:item>item onexone</ex:item>
+          <ex:item>item onextwo</ex:item>
+          <ex:item>item onexthree</ex:item>
+          <ex:item>item onexfour</ex:item>
+        </ex:nestedItem>
+        <ex:nestedItem>
+          <ex:item>item twoxone</ex:item>
+          <ex:item>item twoxtwo</ex:item>
+          <ex:item>item twoxthree</ex:item>
+          <ex:item>item twoxfour</ex:item>
+        </ex:nestedItem>
+      </ex:nestedSequenceElementList>
+    </ex:echoNestedSequenceElementList>
+  </env:Body>
+</env:Envelope>
+

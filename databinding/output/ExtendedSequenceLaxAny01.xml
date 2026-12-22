@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ex="http://www.w3.org/2002/ws/databinding/examples/6/09/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:p="http://www.w3.org/2002/ws/databinding/patterns/6/09/" xmlns:wsdl11="http://schemas.xmlsoap.org/wsdl/" xmlns:soap11enc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:ex2="http://www.w3.example2">
+  <env:Body>
+    <ex:echoExtendedSequenceLaxAny>
+      <ex:extendedSequenceLaxAny>
+        <ex:firstElement>String</ex:firstElement>
+        <ex:lastElement>String</ex:lastElement>
+        <ex:extension>
+          <ex2:anyElement>Stuff</ex2:anyElement>
+        </ex:extension>
+      </ex:extendedSequenceLaxAny>
+    </ex:echoExtendedSequenceLaxAny>
+  </env:Body>
+</env:Envelope>
+
