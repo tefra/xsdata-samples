@@ -7,7 +7,7 @@ from travelport.models.profile_retrieve_bridge_branches_port_type_service_output
     ProfileRetrieveBridgeBranchesPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/uprofile_v37_0"
 
 
 class ProfileRetrieveBridgeBranchesPortTypeService:

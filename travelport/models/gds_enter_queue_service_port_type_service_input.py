@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from travelport.models.gds_enter_queue_req import GdsEnterQueueReq
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/gdsQueue_v52_0"
 
 
 @dataclass(kw_only=True)

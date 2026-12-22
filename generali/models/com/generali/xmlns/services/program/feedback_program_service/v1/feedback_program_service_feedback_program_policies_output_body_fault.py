@@ -1,0 +1,40 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+__NAMESPACE__ = (
+    "http://xmlns.generali.com/services/program/FeedbackProgramService/v1"
+)
+
+
+@dataclass(kw_only=True)
+class FeedbackProgramServiceFeedbackProgramPoliciesOutputBodyFault:
+    class Meta:
+        global_type = False
+
+    faultcode: str = field(
+        metadata={
+            "type": "Element",
+            "namespace": "",
+        }
+    )
+    faultstring: str = field(
+        metadata={
+            "type": "Element",
+            "namespace": "",
+        }
+    )
+    faultactor: str | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "",
+        },
+    )
+    detail: str | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "",
+        },
+    )

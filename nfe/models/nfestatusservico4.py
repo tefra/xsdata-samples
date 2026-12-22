@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+__NAMESPACE__ = "http://www.portalfiscal.inf.br/nfe/wsdl/NFeStatusServico4"
+
 
 @dataclass(kw_only=True)
 class NfeDadosMsg:
@@ -41,9 +43,6 @@ class NFeStatusServico4Soap12nfeStatusServicoNFinput:
     class Meta:
         name = "Envelope"
         namespace = "http://www.w3.org/2003/05/soap-envelope"
-        target_namespace = (
-            "http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeStatusServico"
-        )
 
     body: NFeStatusServico4Soap12nfeStatusServicoNFinput.Body = field(
         metadata={
@@ -68,9 +67,6 @@ class NFeStatusServico4Soap12nfeStatusServicoNFoutput:
     class Meta:
         name = "Envelope"
         namespace = "http://www.w3.org/2003/05/soap-envelope"
-        target_namespace = (
-            "http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeStatusServico"
-        )
 
     body: NFeStatusServico4Soap12nfeStatusServicoNFoutput.Body = field(
         metadata={
@@ -180,9 +176,6 @@ class NFeStatusServico4SoapnfeStatusServicoNFinput:
     class Meta:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
-        target_namespace = (
-            "http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeStatusServico"
-        )
 
     body: NFeStatusServico4SoapnfeStatusServicoNFinput.Body = field(
         metadata={
@@ -207,9 +200,6 @@ class NFeStatusServico4SoapnfeStatusServicoNFoutput:
     class Meta:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
-        target_namespace = (
-            "http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeStatusServico"
-        )
 
     body: NFeStatusServico4SoapnfeStatusServicoNFoutput.Body = field(
         metadata={

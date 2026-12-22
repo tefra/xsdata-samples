@@ -6,7 +6,7 @@ from travelport.models.vehicle_search_availability_req import (
     VehicleSearchAvailabilityReq,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/vehicle_v52_0"
 
 
 @dataclass(kw_only=True)

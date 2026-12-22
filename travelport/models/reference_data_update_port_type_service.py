@@ -7,7 +7,7 @@ from travelport.models.reference_data_update_port_type_service_output import (
     ReferenceDataUpdatePortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 class ReferenceDataUpdatePortTypeService:

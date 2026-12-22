@@ -7,7 +7,7 @@ from travelport.models.hotel_search_availability_rsp import (
     HotelSearchAvailabilityRsp,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/hotel_v52_0"
 
 
 @dataclass(kw_only=True)

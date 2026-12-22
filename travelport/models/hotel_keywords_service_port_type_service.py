@@ -7,7 +7,7 @@ from travelport.models.hotel_keywords_service_port_type_service_output import (
     HotelKeywordsServicePortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/hotel_v52_0"
 
 
 class HotelKeywordsServicePortTypeService:

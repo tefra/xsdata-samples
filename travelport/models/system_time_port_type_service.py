@@ -7,7 +7,7 @@ from travelport.models.system_time_port_type_service_output import (
     SystemTimePortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/system_v32_0"
 
 
 class SystemTimePortTypeService:

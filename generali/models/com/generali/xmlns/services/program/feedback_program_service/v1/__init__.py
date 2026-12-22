@@ -25,6 +25,24 @@ from generali.models.com.generali.xmlns.services.program.feedback_program_servic
 from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_policies_response import (
     FeedbackProgramPoliciesResponse,
 )
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies import (
+    FeedbackProgramServiceFeedbackProgramPolicies,
+)
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_input import (
+    FeedbackProgramServiceFeedbackProgramPoliciesInput,
+)
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_input_body import (
+    FeedbackProgramServiceFeedbackProgramPoliciesInputBody,
+)
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_output import (
+    FeedbackProgramServiceFeedbackProgramPoliciesOutput,
+)
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_output_body import (
+    FeedbackProgramServiceFeedbackProgramPoliciesOutputBody,
+)
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_output_body_fault import (
+    FeedbackProgramServiceFeedbackProgramPoliciesOutputBodyFault,
+)
 from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.local_policies import (
     LocalPolicies,
 )
@@ -108,6 +126,12 @@ __all__ = [
     "ErrorsType",
     "FeedbackProgramPolicies",
     "FeedbackProgramPoliciesResponse",
+    "FeedbackProgramServiceFeedbackProgramPolicies",
+    "FeedbackProgramServiceFeedbackProgramPoliciesInput",
+    "FeedbackProgramServiceFeedbackProgramPoliciesInputBody",
+    "FeedbackProgramServiceFeedbackProgramPoliciesOutput",
+    "FeedbackProgramServiceFeedbackProgramPoliciesOutputBody",
+    "FeedbackProgramServiceFeedbackProgramPoliciesOutputBodyFault",
     "LocalPolicies",
     "LocalPoliciesType",
     "LocalPoliciesTypeLocalPolicy",

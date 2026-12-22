@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from travelport.models.rail_seat_map_req import RailSeatMapReq
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/rail_v52_0"
 
 
 @dataclass(kw_only=True)

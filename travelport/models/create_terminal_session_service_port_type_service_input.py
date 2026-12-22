@@ -6,7 +6,7 @@ from travelport.models.create_terminal_session_req import (
     CreateTerminalSessionReq,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/terminal_v33_0"
 
 
 @dataclass(kw_only=True)

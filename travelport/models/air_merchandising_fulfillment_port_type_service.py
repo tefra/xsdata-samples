@@ -7,7 +7,7 @@ from travelport.models.air_merchandising_fulfillment_port_type_service_output im
     AirMerchandisingFulfillmentPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/universal_v52_0"
 
 
 class AirMerchandisingFulfillmentPortTypeService:

@@ -7,7 +7,7 @@ from travelport.models.booking_display_port_type_service_output import (
     BookingDisplayPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/sharedBooking_v52_0"
 
 
 class BookingDisplayPortTypeService:

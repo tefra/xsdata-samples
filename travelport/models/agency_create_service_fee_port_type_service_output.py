@@ -7,7 +7,7 @@ from travelport.models.agency_service_fee_create_rsp import (
 )
 from travelport.models.error_info_1 import ErrorInfo1
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 @dataclass(kw_only=True)

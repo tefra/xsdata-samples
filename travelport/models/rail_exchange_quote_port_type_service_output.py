@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from travelport.models.error_info_1 import ErrorInfo1
 from travelport.models.rail_exchange_quote_rsp import RailExchangeQuoteRsp
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/rail_v52_0"
 
 
 @dataclass(kw_only=True)

@@ -7,7 +7,7 @@ from travelport.models.rail_refund_port_type_service_output import (
     RailRefundPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/rail_v52_0"
 
 
 class RailRefundPortTypeService:

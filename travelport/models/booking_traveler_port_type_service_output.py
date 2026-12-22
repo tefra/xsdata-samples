@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from travelport.models.booking_traveler_rsp import BookingTravelerRsp
 from travelport.models.error_info_1 import ErrorInfo1
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/sharedBooking_v52_0"
 
 
 @dataclass(kw_only=True)

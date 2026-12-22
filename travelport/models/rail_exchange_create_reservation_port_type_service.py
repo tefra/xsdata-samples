@@ -7,7 +7,7 @@ from travelport.models.rail_exchange_create_reservation_port_type_service_output
     RailExchangeCreateReservationPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/rail_v52_0"
 
 
 class RailExchangeCreateReservationPortTypeService:

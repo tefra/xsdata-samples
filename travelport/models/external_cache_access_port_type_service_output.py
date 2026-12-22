@@ -2,10 +2,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from travelport.models.error_info_1 import ErrorInfo1
+from travelport.models.error_info_3 import ErrorInfo3
 from travelport.models.external_cache_access_rsp import ExternalCacheAccessRsp
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/system_v32_0"
 
 
 @dataclass(kw_only=True)
@@ -75,11 +75,11 @@ class ExternalCacheAccessPortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: ErrorInfo1 | None = field(
+                error_info: ErrorInfo3 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",
                         "type": "Element",
-                        "namespace": "http://www.travelport.com/schema/common_v52_0",
+                        "namespace": "http://www.travelport.com/schema/common_v32_0",
                     },
                 )

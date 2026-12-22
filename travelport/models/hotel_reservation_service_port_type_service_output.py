@@ -8,7 +8,7 @@ from travelport.models.hotel_create_reservation_rsp import (
 )
 from travelport.models.price_match_error import PriceMatchError
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/universal_v52_0"
 
 
 @dataclass(kw_only=True)

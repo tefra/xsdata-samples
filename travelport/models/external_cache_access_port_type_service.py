@@ -7,7 +7,7 @@ from travelport.models.external_cache_access_port_type_service_output import (
     ExternalCacheAccessPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/system_v32_0"
 
 
 class ExternalCacheAccessPortTypeService:

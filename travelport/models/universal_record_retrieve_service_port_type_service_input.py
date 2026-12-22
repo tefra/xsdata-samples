@@ -8,7 +8,7 @@ from travelport.models.universal_record_retrieve_req import (
     UniversalRecordRetrieveReq,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/universal_v52_0"
 
 
 @dataclass(kw_only=True)
