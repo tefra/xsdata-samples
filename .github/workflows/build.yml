@@ -46,7 +46,7 @@ jobs:
           - { name: "Voko", id: "voko" }
           - { name: "XCBL", id: "xcbl" }
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       # Only the suite's own submodule; some .gitmodules urls use ssh
       - name: Checkout suite submodules
         env:
