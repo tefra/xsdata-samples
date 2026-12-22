@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+  <soapenv:Body>
+    <soapenv:Fault>
+      <faultcode>soap:Client</faultcode>
+      <faultstring>Order rejected</faultstring>
+      <detail>
+        <ns1:OrderRejected xmlns:ns1="urn:orders:types">
+          <ns1:reason>Out of stock</ns1:reason>
+        </ns1:OrderRejected>
+      </detail>
+    </soapenv:Fault>
+  </soapenv:Body>
+</soapenv:Envelope>

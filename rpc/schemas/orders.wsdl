@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:a="urn:orders:interface" xmlns:m="urn:orders:messages" xmlns:tns="urn:orders" targetNamespace="urn:orders">
+  <import namespace="urn:orders:interface" location="interface.wsdl"/>
+  <import namespace="urn:orders:messages" location="messages.wsdl"/>
+  <binding name="OrdersBinding" type="a:Orders">
+    <soap:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <operation name="placeOrder">
+      <soap:operation soapAction="urn:orders#placeOrder"/>
+      <input>
+        <soap:header message="m:SessionHeader" part="session" use="literal"/>
+        <soap:body use="literal" namespace="urn:orders"/>
+      </input>
+      <output>
+        <soap:body use="literal" namespace="urn:orders"/>
+      </output>
+      <fault name="rejected">
+        <soap:fault name="rejected" use="literal"/>
+      </fault>
+    </operation>
+    <operation name="cancelOrder">
+      <soap:operation soapAction="urn:orders#cancelOrder"/>
+      <input>
+        <soap:body use="literal" namespace="urn:orders"/>
+      </input>
+    </operation>
+  </binding>
+  <service name="OrdersService">
+    <port name="OrdersPort" binding="tns:OrdersBinding">
+      <soap:address location="http://localhost/orders"/>
+    </port>
+  </service>
+</definitions>

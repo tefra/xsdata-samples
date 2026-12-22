@@ -35,6 +35,7 @@ SUITES = {
     "nfe": "nfe/schemas",
     "npo": "npo/schemas/rs.poms.omroep.nl/v1/schema/api_2013.xsd",
     "reqif": "reqif/schemas/reqif.xsd",
+    "rpc": "rpc/schemas",
     "sabre": "sabre/schemas",
     "sdmx_ml": "sdmx_ml/repo/schemas/ -r",
     "spacex": "spacex/launches.json",
