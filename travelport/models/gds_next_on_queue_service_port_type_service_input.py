@@ -13,6 +13,13 @@ class GdsNextOnQueueServicePortTypeServiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: GdsNextOnQueueServicePortTypeServiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: GdsNextOnQueueServicePortTypeServiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -28,4 +35,14 @@ class GdsNextOnQueueServicePortTypeServiceInput:
                 "type": "Element",
                 "namespace": "http://www.travelport.com/schema/gdsQueue_v52_0",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
         )

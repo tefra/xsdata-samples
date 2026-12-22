@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 __NAMESPACE__ = (
     "http://xmlns.generali.com/services/program/FeedbackProgramService/v1"
@@ -12,7 +13,7 @@ class FeedbackProgramServiceFeedbackProgramPoliciesOutputBodyFault:
     class Meta:
         global_type = False
 
-    faultcode: str = field(
+    faultcode: QName = field(
         metadata={
             "type": "Element",
             "namespace": "",

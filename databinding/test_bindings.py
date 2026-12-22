@@ -36,8 +36,6 @@ def load_messages():
         operation_name = etree.QName(operation).localname
         # The combined file omits the namespace of most operation elements
         operation.tag = f"{EX}{operation_name}"
-        # xsdata rejects headers that the wsdl doesn't declare, even empty ones
-        envelope.remove(envelope.find("{*}Header"))
 
         marks = []
         if operation_name not in input_types:

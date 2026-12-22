@@ -15,6 +15,13 @@ class ProfileModifyTemplatePortTypeServiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: ProfileModifyTemplatePortTypeServiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: ProfileModifyTemplatePortTypeServiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -30,4 +37,14 @@ class ProfileModifyTemplatePortTypeServiceInput:
                 "type": "Element",
                 "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
         )

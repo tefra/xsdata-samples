@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from travelport.models.create_agency_fee_mco_rsp import CreateAgencyFeeMcoRsp
 from travelport.models.error_info_1 import ErrorInfo1
@@ -14,6 +15,13 @@ class McoCreateAgencyFeePortTypeServiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: McoCreateAgencyFeePortTypeServiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: McoCreateAgencyFeePortTypeServiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -43,7 +51,7 @@ class McoCreateAgencyFeePortTypeServiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -83,3 +91,13 @@ class McoCreateAgencyFeePortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v52_0",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )

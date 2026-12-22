@@ -15,6 +15,15 @@ class CreateTerminalSessionServicePortTypeServiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: CreateTerminalSessionServicePortTypeServiceInput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
+    )
     body: CreateTerminalSessionServicePortTypeServiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -30,4 +39,14 @@ class CreateTerminalSessionServicePortTypeServiceInput:
                 "type": "Element",
                 "namespace": "http://www.travelport.com/schema/terminal_v33_0",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
         )

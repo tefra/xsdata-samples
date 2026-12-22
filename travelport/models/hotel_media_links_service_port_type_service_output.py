@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from travelport.models.error_info_1 import ErrorInfo1
 from travelport.models.hotel_media_links_rsp import HotelMediaLinksRsp
@@ -14,6 +15,13 @@ class HotelMediaLinksServicePortTypeServiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: HotelMediaLinksServicePortTypeServiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: HotelMediaLinksServicePortTypeServiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -43,7 +51,7 @@ class HotelMediaLinksServicePortTypeServiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -83,3 +91,13 @@ class HotelMediaLinksServicePortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v52_0",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )

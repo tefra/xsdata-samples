@@ -15,6 +15,13 @@ class AgencyCreateServiceFeePortTypeServiceInput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: AgencyCreateServiceFeePortTypeServiceInput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: AgencyCreateServiceFeePortTypeServiceInput.Body = field(
         metadata={
             "name": "Body",
@@ -30,4 +37,14 @@ class AgencyCreateServiceFeePortTypeServiceInput:
                 "type": "Element",
                 "namespace": "http://www.travelport.com/schema/util_v52_0",
             }
+        )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
         )

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from siri.models.error_condition_element import ErrorConditionElement
 from siri.models.lines_discovery_answer import LinesDiscoveryAnswer
@@ -14,6 +15,13 @@ class SiriProducerRpcPortLinesDiscoveryOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: SiriProducerRpcPortLinesDiscoveryOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: SiriProducerRpcPortLinesDiscoveryOutput.Body = field(
         metadata={
             "name": "Body",
@@ -43,7 +51,7 @@ class SiriProducerRpcPortLinesDiscoveryOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -83,3 +91,13 @@ class SiriProducerRpcPortLinesDiscoveryOutput:
                         "namespace": "http://www.siri.org.uk/siri",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )

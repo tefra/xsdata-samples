@@ -28,6 +28,9 @@ from generali.models.com.generali.xmlns.services.program.feedback_program_servic
 from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_input_body import (
     FeedbackProgramServiceFeedbackProgramPoliciesInputBody,
 )
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_input_header import (
+    FeedbackProgramServiceFeedbackProgramPoliciesInputHeader,
+)
 from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_output import (
     FeedbackProgramServiceFeedbackProgramPoliciesOutput,
 )
@@ -36,6 +39,9 @@ from generali.models.com.generali.xmlns.services.program.feedback_program_servic
 )
 from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_output_body_fault import (
     FeedbackProgramServiceFeedbackProgramPoliciesOutputBodyFault,
+)
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.feedback_program_service_feedback_program_policies_output_header import (
+    FeedbackProgramServiceFeedbackProgramPoliciesOutputHeader,
 )
 from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.local_policies import (
     LocalPolicies,
@@ -97,9 +103,11 @@ __all__ = [
     "FeedbackProgramServiceFeedbackProgramPolicies",
     "FeedbackProgramServiceFeedbackProgramPoliciesInput",
     "FeedbackProgramServiceFeedbackProgramPoliciesInputBody",
+    "FeedbackProgramServiceFeedbackProgramPoliciesInputHeader",
     "FeedbackProgramServiceFeedbackProgramPoliciesOutput",
     "FeedbackProgramServiceFeedbackProgramPoliciesOutputBody",
     "FeedbackProgramServiceFeedbackProgramPoliciesOutputBodyFault",
+    "FeedbackProgramServiceFeedbackProgramPoliciesOutputHeader",
     "LocalPolicies",
     "LocalPoliciesType",
     "LocalPoliciesTypeLocalPolicy",

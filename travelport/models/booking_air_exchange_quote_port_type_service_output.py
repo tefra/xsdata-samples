@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from travelport.models.booking_air_exchange_quote_rsp import (
     BookingAirExchangeQuoteRsp,
@@ -16,6 +17,13 @@ class BookingAirExchangeQuotePortTypeServiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: BookingAirExchangeQuotePortTypeServiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: BookingAirExchangeQuotePortTypeServiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -47,7 +55,7 @@ class BookingAirExchangeQuotePortTypeServiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -87,3 +95,13 @@ class BookingAirExchangeQuotePortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v52_0",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )

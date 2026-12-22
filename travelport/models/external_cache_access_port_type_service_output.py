@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 from travelport.models.error_info_3 import ErrorInfo3
 from travelport.models.external_cache_access_rsp import ExternalCacheAccessRsp
@@ -14,6 +15,13 @@ class ExternalCacheAccessPortTypeServiceOutput:
         name = "Envelope"
         namespace = "http://schemas.xmlsoap.org/soap/envelope/"
 
+    header: ExternalCacheAccessPortTypeServiceOutput.Header | None = field(
+        default=None,
+        metadata={
+            "name": "Header",
+            "type": "Element",
+        },
+    )
     body: ExternalCacheAccessPortTypeServiceOutput.Body = field(
         metadata={
             "name": "Body",
@@ -43,7 +51,7 @@ class ExternalCacheAccessPortTypeServiceOutput:
 
         @dataclass(kw_only=True)
         class Fault:
-            faultcode: str = field(
+            faultcode: QName = field(
                 metadata={
                     "type": "Element",
                     "namespace": "",
@@ -83,3 +91,13 @@ class ExternalCacheAccessPortTypeServiceOutput:
                         "namespace": "http://www.travelport.com/schema/common_v32_0",
                     },
                 )
+
+    @dataclass(kw_only=True)
+    class Header:
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )

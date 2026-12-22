@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from xml.etree.ElementTree import QName
 
 __NAMESPACE__ = "http://www.portalfiscal.inf.br/mdfe/wsdl/MDFeStatusServico"
 
@@ -201,7 +202,7 @@ class MDFeStatusServicoSoap12mdfeStatusServicoMDFoutput:
 
             @dataclass(kw_only=True)
             class Code:
-                value: str = field(
+                value: QName = field(
                     metadata={
                         "name": "Value",
                         "type": "Element",
@@ -220,7 +221,7 @@ class MDFeStatusServicoSoap12mdfeStatusServicoMDFoutput:
 
                 @dataclass(kw_only=True)
                 class Subcode:
-                    value: str = field(
+                    value: QName = field(
                         metadata={
                             "name": "Value",
                             "type": "Element",
