@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://wsdl.siri.org.uk" xmlns:siri="http://www.siri.org.uk/siri">
+  <soap:Body>
+    <ws:CheckStatusResponse>
+      <CheckStatusAnswerInfo>
+        <siri:ResponseTimestamp>2001-12-17T09:30:47-05:00</siri:ResponseTimestamp>
+      </CheckStatusAnswerInfo>
+      <Answer>
+        <siri:Status>true</siri:Status>
+        <siri:ValidUntil>2004-12-17T19:30:47-05:00</siri:ValidUntil>
+        <siri:ShortestPossibleCycle>PT2M</siri:ShortestPossibleCycle>
+        <siri:ServiceStartedTime>2004-12-17T09:30:47-05:00</siri:ServiceStartedTime>
+      </Answer>
+      <AnswerExtension/>
+    </ws:CheckStatusResponse>
+  </soap:Body>
+</soap:Envelope>

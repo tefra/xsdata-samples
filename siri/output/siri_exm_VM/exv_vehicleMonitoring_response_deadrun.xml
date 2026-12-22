@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Siri xmlns="http://www.siri.org.uk/siri" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ServiceDelivery>
+    <ResponseTimestamp>2026-07-22T09:09:26-05:00</ResponseTimestamp>
+    <ProducerRef>GT7</ProducerRef>
+    <VehicleMonitoringDelivery>
+      <ResponseTimestamp>2026-07-22T09:09:27-05:00</ResponseTimestamp>
+      <SubscriberRef>SAESUB</SubscriberRef>
+      <SubscriptionRef>00047</SubscriptionRef>
+      <Status>true</Status>
+      <VehicleActivity>
+        <RecordedAtTime>2026-07-22T09:20:27-05:00</RecordedAtTime>
+        <ValidUntilTime>2026-07-22T10:00:00-05:00</ValidUntilTime>
+        <VehicleMonitoringRef>Vehicle:123456:GT7</VehicleMonitoringRef>
+        <MonitoredVehicleJourney>
+          <LineRef>Line456</LineRef>
+          <FramedVehicleJourneyRef>
+            <DataFrameRef>2026-07-01</DataFrameRef>
+            <DatedVehicleJourneyRef>123456</DatedVehicleJourneyRef>
+          </FramedVehicleJourneyRef>
+          <PublishedLineName xml:lang="fr">Ligne 3 Metro</PublishedLineName>
+          <DirectionName>Direction Name</DirectionName>
+          <IsDeadRun>true</IsDeadRun>
+          <Monitored>true</Monitored>
+          <VehicleLocation>
+            <Longitude>1.234</Longitude>
+            <Latitude>5.678</Latitude>
+          </VehicleLocation>
+          <Bearing>234.0</Bearing>
+          <Occupancy>notAcceptingPassengers</Occupancy>
+        </MonitoredVehicleJourney>
+      </VehicleActivity>
+    </VehicleMonitoringDelivery>
+  </ServiceDelivery>
+</Siri>

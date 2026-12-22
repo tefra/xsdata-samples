@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://wsdl.siri.org.uk" xmlns:siri="http://www.siri.org.uk/siri">
+  <soap:Body>
+    <ws:GetStopMonitoring>
+      <ServiceRequestInfo>
+        <siri:ServiceRequestContext>
+          <siri:Language>en</siri:Language>
+          <siri:DataHorizon>P1Y2M3DT10H30M</siri:DataHorizon>
+          <siri:RequestTimeout>P1Y2M3DT10H30M</siri:RequestTimeout>
+          <siri:DeliveryMethod>direct</siri:DeliveryMethod>
+          <siri:MultipartDespatch>true</siri:MultipartDespatch>
+          <siri:ConfirmDelivery>false</siri:ConfirmDelivery>
+        </siri:ServiceRequestContext>
+        <siri:RequestTimestamp>2004-12-17T09:30:47-05:00</siri:RequestTimestamp>
+        <siri:AccountId>MONTECHRISTO</siri:AccountId>
+        <siri:AccountKey>2B|~2B</siri:AccountKey>
+        <siri:RequestorRef>NADER</siri:RequestorRef>
+      </ServiceRequestInfo>
+      <Request version="2.0">
+        <siri:RequestTimestamp>2004-12-17T09:30:47-05:00</siri:RequestTimestamp>
+        <siri:PreviewInterval>P10M</siri:PreviewInterval>
+        <siri:MonitoringRef>EH00001</siri:MonitoringRef>
+        <siri:OperatorRef>OPERATOR22</siri:OperatorRef>
+        <siri:LineRef>LINE77</siri:LineRef>
+        <siri:DirectionRef>OUTBOUND</siri:DirectionRef>
+        <siri:DestinationRef>PLACE98765</siri:DestinationRef>
+        <siri:StopVisitTypes>all</siri:StopVisitTypes>
+        <siri:IncludeTranslations>true</siri:IncludeTranslations>
+        <siri:MaximumStopVisits>7</siri:MaximumStopVisits>
+        <siri:MinimumStopVisitsPerLine>2</siri:MinimumStopVisitsPerLine>
+        <siri:MaximumTextLength>20</siri:MaximumTextLength>
+        <siri:StopMonitoringDetailLevel>calls</siri:StopMonitoringDetailLevel>
+        <siri:IncludeSituations>true</siri:IncludeSituations>
+      </Request>
+      <RequestExtension/>
+    </ws:GetStopMonitoring>
+  </soap:Body>
+</soap:Envelope>

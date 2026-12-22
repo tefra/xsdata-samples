@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+  <soapenv:Body>
+    <ns1:CheckStatus xmlns:ns1="http://wsdl.siri.org.uk">
+      <Request version="2.0">
+        <ns2:RequestTimestamp xmlns:ns2="http://www.siri.org.uk/siri">2004-12-17T09:30:47-05:00</ns2:RequestTimestamp>
+        <ns2:RequestorRef xmlns:ns2="http://www.siri.org.uk/siri">EREWHON</ns2:RequestorRef>
+      </Request>
+      <RequestExtension/>
+    </ns1:CheckStatus>
+  </soapenv:Body>
+</soapenv:Envelope>

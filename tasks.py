@@ -38,6 +38,7 @@ SUITES = {
     "rpc": "rpc/schemas",
     "sabre": "sabre/schemas",
     "sdmx_ml": "sdmx_ml/repo/schemas/ -r",
+    "siri": "siri/SIRI/xsd/siri_wsProducer.wsdl",
     "spacex": "spacex/launches.json",
     "tpdb": "tpdb/repo/xml/xtc.xsd",
     "travelport": "travelport/schemas -r",

@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+  <soapenv:Body>
+    <ns1:GetStopMonitoringResponse xmlns:ns1="http://wsdl.siri.org.uk">
+      <ServiceDeliveryInfo>
+        <ns2:ResponseTimestamp xmlns:ns2="http://www.siri.org.uk/siri">2004-12-17T09:30:46-05:00</ns2:ResponseTimestamp>
+        <ns2:ProducerRef xmlns:ns2="http://www.siri.org.uk/siri">KUBRICK</ns2:ProducerRef>
+      </ServiceDeliveryInfo>
+      <Answer>
+        <ns2:StopMonitoringDelivery xmlns:ns2="http://www.siri.org.uk/siri" version="2.0">
+          <ns2:ResponseTimestamp>2004-12-17T09:30:47-05:00</ns2:ResponseTimestamp>
+          <ns2:SubscriberRef>NADER</ns2:SubscriberRef>
+          <ns2:SubscriptionRef>2004-12-17T09:30:47-05:00</ns2:SubscriptionRef>
+          <ns2:Status>true</ns2:Status>
+          <ns2:ValidUntil>2004-12-17T09:30:47-05:00</ns2:ValidUntil>
+          <ns2:ShortestPossibleCycle>PT3M</ns2:ShortestPossibleCycle>
+          <ns2:MonitoringRef>HLTST011</ns2:MonitoringRef>
+          <ns2:MonitoringName xml:lang="EN">British Museum Stop A</ns2:MonitoringName>
+          <ns2:MonitoredStopVisit>
+            <ns2:RecordedAtTime>2004-12-17T09:25:46-05:00</ns2:RecordedAtTime>
+            <ns2:ItemIdentifier>SED9843214675432</ns2:ItemIdentifier>
+            <ns2:MonitoringRef>HLTST011</ns2:MonitoringRef>
+            <ns2:ClearDownRef>CLR7654</ns2:ClearDownRef>
+            <ns2:MonitoredVehicleJourney>
+              <ns2:LineRef>Line123</ns2:LineRef>
+              <ns2:DirectionRef>Out</ns2:DirectionRef>
+              <ns2:FramedVehicleJourneyRef>
+                <ns2:DataFrameRef>2004-12-17</ns2:DataFrameRef>
+                <ns2:DatedVehicleJourneyRef>Oubound</ns2:DatedVehicleJourneyRef>
+              </ns2:FramedVehicleJourneyRef>
+              <ns2:PublishedLineName xml:lang="EN">123</ns2:PublishedLineName>
+              <ns2:OperatorRef>OP22</ns2:OperatorRef>
+              <ns2:ProductCategoryRef>PDCATEXPRESS</ns2:ProductCategoryRef>
+              <ns2:ServiceFeatureRef>SERVCCAT551</ns2:ServiceFeatureRef>
+              <ns2:OriginRef>PLACE21</ns2:OriginRef>
+              <ns2:OriginName xml:lang="EN">Highbury</ns2:OriginName>
+              <ns2:Via>
+                <ns2:PlaceName xml:lang="EN">Kensall Green</ns2:PlaceName>
+              </ns2:Via>
+              <ns2:Via>
+                <ns2:PlaceName xml:lang="EN">Roman Road</ns2:PlaceName>
+              </ns2:Via>
+              <ns2:DestinationRef>PLACE45</ns2:DestinationRef>
+              <ns2:DestinationName xml:lang="EN">Paradise Park</ns2:DestinationName>
+              <ns2:VehicleJourneyName xml:lang="EN">Boris Special</ns2:VehicleJourneyName>
+              <ns2:JourneyNote>Kensall Green</ns2:JourneyNote>
+              <ns2:Monitored>true</ns2:Monitored>
+              <ns2:InCongestion>false</ns2:InCongestion>
+              <ns2:InPanic>false</ns2:InPanic>
+              <ns2:PredictionInaccurate>false</ns2:PredictionInaccurate>
+              <ns2:ConfidenceLevel>reliable</ns2:ConfidenceLevel>
+              <ns2:VehicleLocation>
+                <ns2:Longitude>180</ns2:Longitude>
+                <ns2:Latitude>90</ns2:Latitude>
+              </ns2:VehicleLocation>
+              <ns2:Bearing>23.0</ns2:Bearing>
+              <ns2:Velocity>22</ns2:Velocity>
+              <ns2:Occupancy>seatsAvailable</ns2:Occupancy>
+              <ns2:Delay>PT2M</ns2:Delay>
+              <ns2:ProgressStatus>Service running on time</ns2:ProgressStatus>
+              <ns2:TrainBlockPart>
+                <ns2:NumberOfBlockParts>1</ns2:NumberOfBlockParts>
+                <ns2:TrainPartRef>3456</ns2:TrainPartRef>
+                <ns2:PositionOfTrainBlockPart>1</ns2:PositionOfTrainBlockPart>
+              </ns2:TrainBlockPart>
+              <ns2:BlockRef>BLOCK765</ns2:BlockRef>
+              <ns2:CourseOfJourneyRef>RUN765</ns2:CourseOfJourneyRef>
+              <ns2:VehicleRef>VEH987654</ns2:VehicleRef>
+              <ns2:PreviousCalls>
+                <ns2:PreviousCall>
+                  <ns2:StopPointRef>HLT0010</ns2:StopPointRef>
+                  <ns2:VisitNumber>2</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">String</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:AimedDepartureTime>2004-12-17T09:32:43-05:00</ns2:AimedDepartureTime>
+                  <ns2:ActualDepartureTime>2004-12-17T09:32:43-05:00</ns2:ActualDepartureTime>
+                </ns2:PreviousCall>
+              </ns2:PreviousCalls>
+              <ns2:MonitoredCall>
+                <ns2:VisitNumber>14</ns2:VisitNumber>
+                <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                <ns2:VehicleLocationAtStop>
+                  <ns2:Longitude>180</ns2:Longitude>
+                  <ns2:Latitude>90</ns2:Latitude>
+                </ns2:VehicleLocationAtStop>
+                <ns2:AimedArrivalTime>2004-12-17T09:40:46-05:00</ns2:AimedArrivalTime>
+                <ns2:ExpectedArrivalTime>2004-12-17T09:40:46-05:00</ns2:ExpectedArrivalTime>
+                <ns2:AimedDepartureTime>2004-12-17T09:42:47-05:00</ns2:AimedDepartureTime>
+                <ns2:ExpectedDepartureTime>2004-12-17T09:40:47-05:00</ns2:ExpectedDepartureTime>
+                <ns2:DeparturePlatformName xml:lang="EN">Bay 5</ns2:DeparturePlatformName>
+              </ns2:MonitoredCall>
+              <ns2:OnwardCalls>
+                <ns2:OnwardCall>
+                  <ns2:StopPointRef>HLTST012</ns2:StopPointRef>
+                  <ns2:VisitNumber>4</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">Church</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:AimedArrivalTime>2004-12-17T09:30:56-05:00</ns2:AimedArrivalTime>
+                  <ns2:ExpectedArrivalTime>2004-12-17T09:30:56-05:00</ns2:ExpectedArrivalTime>
+                  <ns2:AimedDepartureTime>2004-12-17T09:30:57-05:00</ns2:AimedDepartureTime>
+                  <ns2:ExpectedDepartureTime>2004-12-17T09:30:57-05:00</ns2:ExpectedDepartureTime>
+                </ns2:OnwardCall>
+              </ns2:OnwardCalls>
+              <ns2:IsCompleteStopSequence>true</ns2:IsCompleteStopSequence>
+            </ns2:MonitoredVehicleJourney>
+            <ns2:StopVisitNote>Hello bus for line 123 !</ns2:StopVisitNote>
+          </ns2:MonitoredStopVisit>
+          <ns2:MonitoredStopVisit>
+            <ns2:RecordedAtTime>2004-12-17T09:25:46-06:00</ns2:RecordedAtTime>
+            <ns2:ItemIdentifier>SED9843214675434</ns2:ItemIdentifier>
+            <ns2:MonitoredVehicleJourney>
+              <ns2:LineRef>Line128</ns2:LineRef>
+              <ns2:DirectionRef>Inbound</ns2:DirectionRef>
+              <ns2:FramedVehicleJourneyRef>
+                <ns2:DataFrameRef>2004-12-17</ns2:DataFrameRef>
+                <ns2:DatedVehicleJourneyRef>ABC576</ns2:DatedVehicleJourneyRef>
+              </ns2:FramedVehicleJourneyRef>
+              <ns2:PublishedLineName xml:lang="EN">String</ns2:PublishedLineName>
+              <ns2:OperatorRef>OP22</ns2:OperatorRef>
+              <ns2:ProductCategoryRef>PDCATEXPRESS</ns2:ProductCategoryRef>
+              <ns2:ServiceFeatureRef>SERVCCAT551</ns2:ServiceFeatureRef>
+              <ns2:OriginRef>PLACE4675</ns2:OriginRef>
+              <ns2:OriginName xml:lang="EN">Chancery Lane</ns2:OriginName>
+              <ns2:Via>
+                <ns2:PlaceName xml:lang="EN">Picadilly Green</ns2:PlaceName>
+              </ns2:Via>
+              <ns2:DestinationRef>PLACE1245</ns2:DestinationRef>
+              <ns2:DestinationName xml:lang="EN">Paradise Park</ns2:DestinationName>
+              <ns2:JourneyNote>Kensall Green</ns2:JourneyNote>
+              <ns2:Monitored>true</ns2:Monitored>
+              <ns2:InCongestion>false</ns2:InCongestion>
+              <ns2:VehicleLocation>
+                <ns2:Longitude>180</ns2:Longitude>
+                <ns2:Latitude>90</ns2:Latitude>
+              </ns2:VehicleLocation>
+              <ns2:Delay>-PT2M</ns2:Delay>
+              <ns2:ProgressStatus>Running Early</ns2:ProgressStatus>
+              <ns2:BlockRef>BLOCK6765</ns2:BlockRef>
+              <ns2:CourseOfJourneyRef>RUN7865</ns2:CourseOfJourneyRef>
+              <ns2:VehicleRef>VEH9876555</ns2:VehicleRef>
+              <ns2:PreviousCalls>
+                <ns2:PreviousCall>
+                  <ns2:StopPointRef>HLT0107</ns2:StopPointRef>
+                  <ns2:VisitNumber>2</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">Library</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:ActualDepartureTime>2004-12-17T09:30:43-05:00</ns2:ActualDepartureTime>
+                </ns2:PreviousCall>
+                <ns2:PreviousCall>
+                  <ns2:StopPointRef>HLT0109</ns2:StopPointRef>
+                  <ns2:VisitNumber>7</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">Library</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:ActualDepartureTime>2004-12-17T09:32:44-05:00</ns2:ActualDepartureTime>
+                </ns2:PreviousCall>
+                <ns2:PreviousCall>
+                  <ns2:StopPointRef>HLT0110</ns2:StopPointRef>
+                  <ns2:VisitNumber>9</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">Library</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:ActualDepartureTime>2004-12-17T09:38:47-05:00</ns2:ActualDepartureTime>
+                </ns2:PreviousCall>
+              </ns2:PreviousCalls>
+              <ns2:MonitoredCall>
+                <ns2:VisitNumber>12</ns2:VisitNumber>
+                <ns2:VehicleAtStop>true</ns2:VehicleAtStop>
+                <ns2:VehicleLocationAtStop>
+                  <ns2:Longitude>180</ns2:Longitude>
+                  <ns2:Latitude>90</ns2:Latitude>
+                </ns2:VehicleLocationAtStop>
+                <ns2:ArrivalStatus>early</ns2:ArrivalStatus>
+                <ns2:AimedDepartureTime>2004-12-17T09:42:41-05:00</ns2:AimedDepartureTime>
+                <ns2:ActualDepartureTime>2004-12-17T09:40:41-05:00</ns2:ActualDepartureTime>
+                <ns2:DepartureStatus>onTime</ns2:DepartureStatus>
+              </ns2:MonitoredCall>
+              <ns2:OnwardCalls>
+                <ns2:OnwardCall>
+                  <ns2:StopPointRef>HLTST112</ns2:StopPointRef>
+                  <ns2:VisitNumber>12</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">Hospital</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:AimedArrivalTime>2004-12-17T09:55:47-05:00</ns2:AimedArrivalTime>
+                  <ns2:AimedDepartureTime>2004-12-17T09:56:47-05:00</ns2:AimedDepartureTime>
+                  <ns2:DepartureStatus>onTime</ns2:DepartureStatus>
+                </ns2:OnwardCall>
+                <ns2:OnwardCall>
+                  <ns2:StopPointRef>HLTST113</ns2:StopPointRef>
+                  <ns2:VisitNumber>13</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">Starbucks</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:AimedArrivalTime>2004-12-17T10:07:47-05:00</ns2:AimedArrivalTime>
+                  <ns2:AimedDepartureTime>2004-12-17T10:09:47-05:00</ns2:AimedDepartureTime>
+                </ns2:OnwardCall>
+                <ns2:OnwardCall>
+                  <ns2:StopPointRef>HLTST114</ns2:StopPointRef>
+                  <ns2:VisitNumber>14</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">Station</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:AimedArrivalTime>2004-12-17T10:12:47-05:00</ns2:AimedArrivalTime>
+                  <ns2:AimedDepartureTime>2004-12-17T10:33:47-05:00</ns2:AimedDepartureTime>
+                </ns2:OnwardCall>
+              </ns2:OnwardCalls>
+            </ns2:MonitoredVehicleJourney>
+            <ns2:StopVisitNote>Hello bus for line 123 !</ns2:StopVisitNote>
+          </ns2:MonitoredStopVisit>
+          <ns2:MonitoredStopVisitCancellation>
+            <ns2:RecordedAtTime>2004-12-17T09:30:47-05:00</ns2:RecordedAtTime>
+            <ns2:ItemRef>SED9843214675429</ns2:ItemRef>
+            <ns2:Reason>Arrived</ns2:Reason>
+          </ns2:MonitoredStopVisitCancellation>
+          <ns2:MonitoredStopVisitCancellation>
+            <ns2:RecordedAtTime>2004-12-17T09:30:47-05:00</ns2:RecordedAtTime>
+            <ns2:MonitoringRef>HLTST113</ns2:MonitoringRef>
+            <ns2:VisitNumber>2</ns2:VisitNumber>
+            <ns2:LineRef>Line123</ns2:LineRef>
+            <ns2:DirectionRef>Out</ns2:DirectionRef>
+            <ns2:VehicleJourneyRef>
+              <ns2:DataFrameRef>2004-12-17</ns2:DataFrameRef>
+              <ns2:DatedVehicleJourneyRef>0987656</ns2:DatedVehicleJourneyRef>
+            </ns2:VehicleJourneyRef>
+            <ns2:Reason>Arrived</ns2:Reason>
+          </ns2:MonitoredStopVisitCancellation>
+          <ns2:StopLineNotice>
+            <ns2:RecordedAtTime>2004-12-17T09:30:47-05:00</ns2:RecordedAtTime>
+            <ns2:ItemIdentifier>SED9843214675429</ns2:ItemIdentifier>
+            <ns2:MonitoringRef>HLTST011</ns2:MonitoringRef>
+            <ns2:LineRef>123</ns2:LineRef>
+            <ns2:DirectionRef>Out</ns2:DirectionRef>
+            <ns2:LineNote>What, will the line stretch out to the crack of doom?</ns2:LineNote>
+          </ns2:StopLineNotice>
+          <ns2:StopLineNoticeCancellation>
+            <ns2:RecordedAtTime>2004-12-17T09:30:47-05:00</ns2:RecordedAtTime>
+            <ns2:ItemRef>SED9843214675429</ns2:ItemRef>
+            <ns2:MonitoringRef>HLTST011</ns2:MonitoringRef>
+            <ns2:LineRef>123</ns2:LineRef>
+            <ns2:DirectionRef>Out</ns2:DirectionRef>
+          </ns2:StopLineNoticeCancellation>
+          <ns2:Note>Hello Stop</ns2:Note>
+        </ns2:StopMonitoringDelivery>
+      </Answer>
+      <AnswerExtension/>
+    </ns1:GetStopMonitoringResponse>
+  </soapenv:Body>
+</soapenv:Envelope>

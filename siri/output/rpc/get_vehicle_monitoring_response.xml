@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+  <soapenv:Body>
+    <ns1:GetVehicleMonitoringResponse xmlns:ns1="http://wsdl.siri.org.uk">
+      <ServiceDeliveryInfo>
+        <ns2:ResponseTimestamp xmlns:ns2="http://www.siri.org.uk/siri">2004-12-17T09:30:47-05:00</ns2:ResponseTimestamp>
+        <ns2:ProducerRef xmlns:ns2="http://www.siri.org.uk/siri">NADER</ns2:ProducerRef>
+      </ServiceDeliveryInfo>
+      <Answer>
+        <ns2:VehicleMonitoringDelivery xmlns:ns2="http://www.siri.org.uk/siri" version="2.0">
+          <ns2:ResponseTimestamp>2004-12-17T09:30:47-05:00</ns2:ResponseTimestamp>
+          <ns2:SubscriberRef>NADER</ns2:SubscriberRef>
+          <ns2:SubscriptionRef>00047</ns2:SubscriptionRef>
+          <ns2:Status>true</ns2:Status>
+          <ns2:ValidUntil>2004-12-17T09:30:47-05:00</ns2:ValidUntil>
+          <ns2:ShortestPossibleCycle>P1Y2M3DT10H30M</ns2:ShortestPossibleCycle>
+          <ns2:VehicleActivity>
+            <ns2:RecordedAtTime>2004-12-17T09:30:47-05:00</ns2:RecordedAtTime>
+            <ns2:ItemIdentifier>EV000123</ns2:ItemIdentifier>
+            <ns2:ValidUntilTime>2004-12-17T09:30:47-05:00</ns2:ValidUntilTime>
+            <ns2:VehicleMonitoringRef>ACT019456</ns2:VehicleMonitoringRef>
+            <ns2:ProgressBetweenStops>
+              <ns2:LinkDistance>3.14</ns2:LinkDistance>
+              <ns2:Percentage>60.5</ns2:Percentage>
+            </ns2:ProgressBetweenStops>
+            <ns2:MonitoredVehicleJourney>
+              <ns2:LineRef>Line123</ns2:LineRef>
+              <ns2:DirectionRef>OUT</ns2:DirectionRef>
+              <ns2:FramedVehicleJourneyRef>
+                <ns2:DataFrameRef>2004-12-17</ns2:DataFrameRef>
+                <ns2:DatedVehicleJourneyRef>987675</ns2:DatedVehicleJourneyRef>
+              </ns2:FramedVehicleJourneyRef>
+              <ns2:PublishedLineName xml:lang="EN">123</ns2:PublishedLineName>
+              <ns2:OperatorRef>OP22</ns2:OperatorRef>
+              <ns2:ProductCategoryRef>PDCATEXPRESS</ns2:ProductCategoryRef>
+              <ns2:ServiceFeatureRef>SERVCCAT551</ns2:ServiceFeatureRef>
+              <ns2:OriginName xml:lang="EN">Highbury</ns2:OriginName>
+              <ns2:Via>
+                <ns2:PlaceName xml:lang="EN">Kensall Green</ns2:PlaceName>
+              </ns2:Via>
+              <ns2:Via>
+                <ns2:PlaceName xml:lang="EN">Roman Road</ns2:PlaceName>
+              </ns2:Via>
+              <ns2:DestinationRef>PLACE45</ns2:DestinationRef>
+              <ns2:DestinationName xml:lang="EN">Paradise Park</ns2:DestinationName>
+              <ns2:JourneyNote>Kensall Green</ns2:JourneyNote>
+              <ns2:Monitored>true</ns2:Monitored>
+              <ns2:InCongestion>false</ns2:InCongestion>
+              <ns2:VehicleLocation>
+                <ns2:Longitude>180</ns2:Longitude>
+                <ns2:Latitude>90</ns2:Latitude>
+              </ns2:VehicleLocation>
+              <ns2:Bearing>123.0</ns2:Bearing>
+              <ns2:ProgressRate>slowProgress</ns2:ProgressRate>
+              <ns2:Delay>PT2M</ns2:Delay>
+              <ns2:ProgressStatus>On time</ns2:ProgressStatus>
+              <ns2:TrainBlockPart>
+                <ns2:NumberOfBlockParts>1</ns2:NumberOfBlockParts>
+                <ns2:TrainPartRef>3456</ns2:TrainPartRef>
+                <ns2:PositionOfTrainBlockPart>1</ns2:PositionOfTrainBlockPart>
+              </ns2:TrainBlockPart>
+              <ns2:BlockRef>BLOCK765</ns2:BlockRef>
+              <ns2:CourseOfJourneyRef>RUN765</ns2:CourseOfJourneyRef>
+              <ns2:VehicleRef>VEH987654</ns2:VehicleRef>
+              <ns2:PreviousCalls>
+                <ns2:PreviousCall>
+                  <ns2:StopPointRef>HLT0011</ns2:StopPointRef>
+                  <ns2:VisitNumber>2</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">String</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:AimedDepartureTime>2004-12-17T09:32:43-05:00</ns2:AimedDepartureTime>
+                  <ns2:ActualDepartureTime>2004-12-17T09:32:43-05:00</ns2:ActualDepartureTime>
+                </ns2:PreviousCall>
+              </ns2:PreviousCalls>
+              <ns2:OnwardCalls>
+                <ns2:OnwardCall>
+                  <ns2:StopPointRef>HLTST012</ns2:StopPointRef>
+                  <ns2:VisitNumber>4</ns2:VisitNumber>
+                  <ns2:StopPointName xml:lang="EN">Church</ns2:StopPointName>
+                  <ns2:VehicleAtStop>false</ns2:VehicleAtStop>
+                  <ns2:AimedArrivalTime>2004-12-17T09:30:56-05:00</ns2:AimedArrivalTime>
+                  <ns2:ExpectedArrivalTime>2004-12-17T09:30:56-05:00</ns2:ExpectedArrivalTime>
+                  <ns2:AimedDepartureTime>2004-12-17T09:30:57-05:00</ns2:AimedDepartureTime>
+                  <ns2:ExpectedDepartureTime>2004-12-17T09:30:57-05:00</ns2:ExpectedDepartureTime>
+                </ns2:OnwardCall>
+              </ns2:OnwardCalls>
+            </ns2:MonitoredVehicleJourney>
+            <ns2:VehicleActivityNote>hello vehicle</ns2:VehicleActivityNote>
+          </ns2:VehicleActivity>
+          <ns2:VehicleActivity>
+            <ns2:RecordedAtTime>2004-12-17T09:30:47-05:00</ns2:RecordedAtTime>
+            <ns2:ItemIdentifier>915468</ns2:ItemIdentifier>
+            <ns2:ValidUntilTime>2004-12-17T09:30:47-05:00</ns2:ValidUntilTime>
+            <ns2:VehicleMonitoringRef>MYACACT</ns2:VehicleMonitoringRef>
+            <ns2:ProgressBetweenStops>
+              <ns2:LinkDistance>3.14</ns2:LinkDistance>
+              <ns2:Percentage>60.5</ns2:Percentage>
+            </ns2:ProgressBetweenStops>
+            <ns2:MonitoredVehicleJourney>
+              <ns2:LineRef>Line123</ns2:LineRef>
+              <ns2:FramedVehicleJourneyRef>
+                <ns2:DataFrameRef>2004-12-17</ns2:DataFrameRef>
+                <ns2:DatedVehicleJourneyRef>Outbound</ns2:DatedVehicleJourneyRef>
+              </ns2:FramedVehicleJourneyRef>
+              <ns2:Monitored>true</ns2:Monitored>
+              <ns2:VehicleLocation>
+                <ns2:Longitude>180</ns2:Longitude>
+                <ns2:Latitude>90</ns2:Latitude>
+              </ns2:VehicleLocation>
+              <ns2:Delay>PT2M</ns2:Delay>
+              <ns2:VehicleRef>VEH987659</ns2:VehicleRef>
+              <ns2:OnwardCalls>
+                <ns2:OnwardCall>
+                  <ns2:StopPointRef>HLTST012</ns2:StopPointRef>
+                  <ns2:StopPointName xml:lang="EN">Church</ns2:StopPointName>
+                </ns2:OnwardCall>
+              </ns2:OnwardCalls>
+            </ns2:MonitoredVehicleJourney>
+          </ns2:VehicleActivity>
+          <ns2:VehicleActivityCancellation>
+            <ns2:RecordedAtTime>2004-12-17T09:30:47-05:00</ns2:RecordedAtTime>
+            <ns2:VehicleMonitoringRef>9876542</ns2:VehicleMonitoringRef>
+            <ns2:VehicleJourneyRef>
+              <ns2:DataFrameRef>2001-12-17</ns2:DataFrameRef>
+              <ns2:DatedVehicleJourneyRef>09867</ns2:DatedVehicleJourneyRef>
+            </ns2:VehicleJourneyRef>
+            <ns2:LineRef>Line123</ns2:LineRef>
+            <ns2:DirectionRef>Out</ns2:DirectionRef>
+            <ns2:Reason>Gone home</ns2:Reason>
+          </ns2:VehicleActivityCancellation>
+          <ns2:VehicleActivityNote>hello delivery</ns2:VehicleActivityNote>
+        </ns2:VehicleMonitoringDelivery>
+      </Answer>
+      <AnswerExtension/>
+    </ns1:GetVehicleMonitoringResponse>
+  </soapenv:Body>
+</soapenv:Envelope>
