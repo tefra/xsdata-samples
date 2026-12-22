@@ -7,7 +7,7 @@ from travelport.models.mco_void_port_type_service_output import (
     McoVoidPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 class McoVoidPortTypeService:

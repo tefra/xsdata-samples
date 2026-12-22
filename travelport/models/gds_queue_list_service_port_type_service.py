@@ -7,7 +7,7 @@ from travelport.models.gds_queue_list_service_port_type_service_output import (
     GdsQueueListServicePortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/gdsQueue_v52_0"
 
 
 class GdsQueueListServicePortTypeService:

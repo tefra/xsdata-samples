@@ -7,7 +7,7 @@ from travelport.models.profile_retrieve_parent_port_type_service_output import (
     ProfileRetrieveParentPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/sharedUprofile_v20_0"
 
 
 class ProfileRetrieveParentPortTypeService:

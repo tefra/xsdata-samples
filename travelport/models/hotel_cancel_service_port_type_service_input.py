@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from travelport.models.hotel_cancel_req import HotelCancelReq
 from travelport.models.supported_versions import SupportedVersions
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/universal_v52_0"
 
 
 @dataclass(kw_only=True)

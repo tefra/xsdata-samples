@@ -7,7 +7,7 @@ from travelport.models.vehicle_media_links_service_port_type_service_output impo
     VehicleMediaLinksServicePortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/vehicle_v52_0"
 
 
 class VehicleMediaLinksServicePortTypeService:

@@ -8,7 +8,7 @@ from travelport.models.air_create_reservation_rsp import (
 from travelport.models.availability_error_info import AvailabilityErrorInfo
 from travelport.models.error_info_1 import ErrorInfo1
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/universal_v52_0"
 
 
 @dataclass(kw_only=True)

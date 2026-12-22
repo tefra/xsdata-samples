@@ -1,9 +1,9 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
-from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.local_policy import (
-    LocalPolicy,
+from generali.models.com.generali.xmlns.services.program.feedback_program_service.v1.local_policies_type import (
+    LocalPoliciesType,
 )
 
 __NAMESPACE__ = (
@@ -12,13 +12,6 @@ __NAMESPACE__ = (
 
 
 @dataclass(kw_only=True)
-class LocalPolicies:
+class LocalPolicies(LocalPoliciesType):
     class Meta:
         namespace = "http://xmlns.generali.com/services/program/FeedbackProgramService/v1"
-
-    local_policy: LocalPolicy = field(
-        metadata={
-            "name": "LocalPolicy",
-            "type": "Element",
-        }
-    )

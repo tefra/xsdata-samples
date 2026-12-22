@@ -7,7 +7,7 @@ from travelport.models.branded_fare_search_port_type_service_output import (
     BrandedFareSearchPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 class BrandedFareSearchPortTypeService:

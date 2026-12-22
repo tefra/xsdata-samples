@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from travelport.models.hotel_super_shopper_req import HotelSuperShopperReq
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/hotel_v52_0"
 
 
 @dataclass(kw_only=True)

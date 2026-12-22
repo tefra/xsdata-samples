@@ -7,7 +7,7 @@ from travelport.models.uimeta_data_modify_port_type_service_output import (
     UimetaDataModifyPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/sharedUprofile_v20_0"
 
 
 class UimetaDataModifyPortTypeService:

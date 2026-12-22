@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from travelport.models.system_info_req import SystemInfoReq
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/system_v32_0"
 
 
 @dataclass(kw_only=True)

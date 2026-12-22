@@ -2,12 +2,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from travelport.models.error_info_1 import ErrorInfo1
+from travelport.models.error_info_5 import ErrorInfo5
 from travelport.models.profile_modify_template_rsp import (
     ProfileModifyTemplateRsp,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/uprofile_v37_0"
 
 
 @dataclass(kw_only=True)
@@ -77,11 +77,11 @@ class ProfileModifyTemplatePortTypeServiceOutput:
 
             @dataclass(kw_only=True)
             class Detail:
-                error_info: ErrorInfo1 | None = field(
+                error_info: ErrorInfo5 | None = field(
                     default=None,
                     metadata={
                         "name": "ErrorInfo",
                         "type": "Element",
-                        "namespace": "http://www.travelport.com/schema/common_v52_0",
+                        "namespace": "http://www.travelport.com/schema/common_v37_0",
                     },
                 )

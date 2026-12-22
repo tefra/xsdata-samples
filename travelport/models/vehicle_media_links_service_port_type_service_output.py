@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from travelport.models.error_info_1 import ErrorInfo1
 from travelport.models.vehicle_media_links_rsp import VehicleMediaLinksRsp
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/vehicle_v52_0"
 
 
 @dataclass(kw_only=True)

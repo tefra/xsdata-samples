@@ -7,7 +7,7 @@ from travelport.models.find_employees_on_flight_service_port_type_service_output
     FindEmployeesOnFlightServicePortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 class FindEmployeesOnFlightServicePortTypeService:

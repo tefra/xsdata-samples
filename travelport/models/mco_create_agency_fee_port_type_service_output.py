@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from travelport.models.create_agency_fee_mco_rsp import CreateAgencyFeeMcoRsp
 from travelport.models.error_info_1 import ErrorInfo1
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 @dataclass(kw_only=True)

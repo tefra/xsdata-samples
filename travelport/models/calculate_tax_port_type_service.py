@@ -7,7 +7,7 @@ from travelport.models.calculate_tax_port_type_service_output import (
     CalculateTaxPortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 class CalculateTaxPortTypeService:

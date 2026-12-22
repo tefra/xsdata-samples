@@ -1,0 +1,31 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from travelport.models.profile_create_field_req_2 import ProfileCreateFieldReq2
+
+__NAMESPACE__ = "http://www.travelport.com/service/uprofile_v37_0"
+
+
+@dataclass(kw_only=True)
+class ProfileCreateFieldPortTypeServiceInput2:
+    class Meta:
+        name = "ProfileCreateFieldPortType_service_input"
+        namespace = "http://schemas.xmlsoap.org/soap/envelope/"
+
+    body: ProfileCreateFieldPortTypeServiceInput2.Body = field(
+        metadata={
+            "name": "Body",
+            "type": "Element",
+        }
+    )
+
+    @dataclass(kw_only=True)
+    class Body:
+        profile_create_field_req: ProfileCreateFieldReq2 = field(
+            metadata={
+                "name": "ProfileCreateFieldReq",
+                "type": "Element",
+                "namespace": "http://www.travelport.com/schema/uprofile_v37_0",
+            }
+        )

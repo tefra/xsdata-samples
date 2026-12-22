@@ -6,7 +6,7 @@ from travelport.models.rail_availability_search_req import (
     RailAvailabilitySearchReq,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/rail_v52_0"
 
 
 @dataclass(kw_only=True)

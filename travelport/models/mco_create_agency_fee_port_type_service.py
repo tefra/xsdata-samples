@@ -7,7 +7,7 @@ from travelport.models.mco_create_agency_fee_port_type_service_output import (
     McoCreateAgencyFeePortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 class McoCreateAgencyFeePortTypeService:

@@ -6,7 +6,7 @@ from travelport.models.booking_retrieve_document_req import (
     BookingRetrieveDocumentReq,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/sharedBooking_v52_0"
 
 
 @dataclass(kw_only=True)

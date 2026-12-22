@@ -7,7 +7,7 @@ from travelport.models.profile_modify_template_port_type_service_output import (
     ProfileModifyTemplatePortTypeServiceOutput,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/uprofile_v37_0"
 
 
 class ProfileModifyTemplatePortTypeService:

@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from travelport.models.branded_fare_search_req import BrandedFareSearchReq
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 @dataclass(kw_only=True)

@@ -6,7 +6,7 @@ from travelport.models.agency_service_fee_create_req import (
     AgencyServiceFeeCreateReq,
 )
 
-__NAMESPACE__ = "http://www.travelport.com/service/air_v52_0"
+__NAMESPACE__ = "http://www.travelport.com/service/util_v52_0"
 
 
 @dataclass(kw_only=True)
