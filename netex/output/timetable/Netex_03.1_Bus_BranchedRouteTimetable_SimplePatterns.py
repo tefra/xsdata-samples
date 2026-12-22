@@ -24,6 +24,7 @@ from netex.models.direction_type import DirectionType
 from netex.models.direction_type_enumeration import DirectionTypeEnumeration
 from netex.models.direction_view import DirectionView
 from netex.models.directions_in_frame_rel_structure import DirectionsInFrameRelStructure
+from netex.models.empty_type_2 import EmptyType2
 from netex.models.entity_in_version_structure import AvailabilityCondition
 from netex.models.entity_in_version_structure import DayType
 from netex.models.entity_in_version_structure import DayTypesRelStructure
@@ -140,7 +141,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice='',
+                    choice=EmptyType2.VALUE,
                     choice_1=[
                         TimetableFrameRef(
                             value='REQUEST',
@@ -1192,7 +1193,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     vias=ViasRelStructure(
                                                         none_or_via=[
-                                                            '',
+                                                            EmptyType2.VALUE,
                                                         ]
                                                     ),
                                                     change_of_destination_display=True
@@ -1383,7 +1384,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     vias=ViasRelStructure(
                                                         none_or_via=[
-                                                            '',
+                                                            EmptyType2.VALUE,
                                                         ]
                                                     ),
                                                     change_of_destination_display=True
@@ -1574,7 +1575,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     vias=ViasRelStructure(
                                                         none_or_via=[
-                                                            '',
+                                                            EmptyType2.VALUE,
                                                         ]
                                                     ),
                                                     change_of_destination_display=True
@@ -1764,7 +1765,7 @@ obj = PublicationDelivery(
                                                     ),
                                                     vias=ViasRelStructure(
                                                         none_or_via=[
-                                                            '',
+                                                            EmptyType2.VALUE,
                                                         ]
                                                     ),
                                                     change_of_destination_display=True

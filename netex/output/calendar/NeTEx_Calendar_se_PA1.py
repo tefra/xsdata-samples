@@ -5,6 +5,7 @@ from netex.models.data_objects_rel_structure import DataObjectsRelStructure
 from netex.models.day_type_assignment import DayTypeAssignment
 from netex.models.day_type_assignments_rel_structure import DayTypeAssignmentsRelStructure
 from netex.models.day_type_ref import DayTypeRef
+from netex.models.empty_type_2 import EmptyType2
 from netex.models.entity_in_version_structure import DayType
 from netex.models.entity_in_version_structure import DayTypesRelStructure
 from netex.models.multilingual_string import MultilingualString
@@ -34,7 +35,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice='',
+                    choice=EmptyType2.VALUE,
                     choice_1=[
                         ServiceCalendarFrameRef(
                             value='',

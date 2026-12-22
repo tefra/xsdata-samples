@@ -10,10 +10,11 @@ single schema pattern and is a wsdl operation with one or more SOAP 1.1 messages
   `output`
 - Messages that are invalid against their own schema are skipped
 
-## Known failures
+## Known limitations
 
-- `NillableOptionalElement01`: an absent nillable element is written as `xsi:nil`
-- `NullEnumerationType01`: an enumeration with only an empty string is not parsed
+- `NillableOptionalElement01` is an expected failure. An absent element and one with
+  `xsi:nil` are both parsed as `None`, so an absent nillable element is written as
+  `xsi:nil`
 - All messages have an empty `Header` that xsdata rejects, the test removes it
 
 ## Sources

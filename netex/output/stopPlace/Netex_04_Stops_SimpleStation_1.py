@@ -41,6 +41,7 @@ from netex.models.day_types_in_frame_rel_structure import DayTypesInFrameRelStru
 from netex.models.destination_display_view import DestinationDisplayView
 from netex.models.destination_display_views_rel_structure import DestinationDisplayViewsRelStructure
 from netex.models.direction_of_use_enumeration import DirectionOfUseEnumeration
+from netex.models.empty_type_2 import EmptyType2
 from netex.models.entity_in_version_structure import AvailabilityCondition
 from netex.models.entity_in_version_structure import DayType
 from netex.models.entity_in_version_structure import DayTypesRelStructure
@@ -174,7 +175,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice='',
+                    choice=EmptyType2.VALUE,
                     choice_1=[
                         NetworkFilterByValueStructure(
                             places=NetworkFilterByValueStructure.Places(
