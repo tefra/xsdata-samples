@@ -130,9 +130,6 @@ async def run_suite_test(suite: str, output_format: str, dump_context: bool) -> 
 
 async def run_suite_mypy(suite: str) -> bool:
     """Run mypy for a single suite."""
-    if suite in ("generali", "sdmx_ml"):
-        return True
-
     prefix = get_prefix(suite)
 
     print(f"{prefix} Running mypy...", flush=True)
