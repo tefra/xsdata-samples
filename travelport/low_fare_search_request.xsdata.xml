@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+  <soapenv:Header>
+    <ns1:SessionContext xmlns:ns1="http://www.travelport.com/soa/common/security/SessionContext_v1">
+      <ns1:SessTok id="abc"/>
+    </ns1:SessionContext>
+  </soapenv:Header>
+  <soapenv:Body>
+    <ns1:LowFareSearchReq xmlns:ns1="http://www.travelport.com/schema/air_v52_0" TraceId="c0716df8-12f5-11ea-9d04-000c293dfa64" TargetBranch="P107695" CheckOBFees="All">
+      <ns2:BillingPointOfSaleInfo xmlns:ns2="http://www.travelport.com/schema/common_v52_0" OriginApplication="UAPI"/>
+      <ns1:SearchAirLeg>
+        <ns1:SearchOrigin>
+          <ns2:CityOrAirport xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="LON"/>
+        </ns1:SearchOrigin>
+        <ns1:SearchDestination>
+          <ns2:CityOrAirport xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="NYC"/>
+        </ns1:SearchDestination>
+        <ns1:SearchDepTime PreferredTime="2019-12-15"/>
+        <ns1:AirLegModifiers AllowDirectAccess="true"/>
+      </ns1:SearchAirLeg>
+      <ns1:AirSearchModifiers MaxSolutions="250">
+        <ns1:PreferredProviders>
+          <ns2:Provider xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="1P"/>
+        </ns1:PreferredProviders>
+      </ns1:AirSearchModifiers>
+      <ns2:SearchPassenger xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="ADT" Age="30"/>
+      <ns2:SearchPassenger xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="ADT" Age="30"/>
+      <ns2:SearchPassenger xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="ADT" Age="30"/>
+      <ns2:SearchPassenger xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="CNN" Age="7"/>
+      <ns2:SearchPassenger xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="CNN" Age="7"/>
+      <ns2:SearchPassenger xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Code="INF" Age="0"/>
+      <ns1:AirPricingModifiers CurrencyType="EUR" FaresIndicator="PublicAndPrivateFares" ETicketability="Yes" ReturnServices="true"/>
+      <ns2:FormOfPayment xmlns:ns2="http://www.travelport.com/schema/common_v52_0" Type="Credit">
+        <ns2:CreditCard Type="CA" Number="5234123412341234" ExpDate="2020-11" Name="Thug Life" CVV="123"/>
+      </ns2:FormOfPayment>
+    </ns1:LowFareSearchReq>
+  </soapenv:Body>
+</soapenv:Envelope>

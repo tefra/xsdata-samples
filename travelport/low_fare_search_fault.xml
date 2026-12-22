@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <soap:Fault>
+      <faultcode>soap:Server</faultcode>
+      <faultstring>NO AVAILABILITY FOR THIS REQUEST</faultstring>
+      <detail>
+        <ErrorInfo xmlns="http://www.travelport.com/schema/common_v52_0">
+          <Code>3037</Code>
+          <Service>AIRSVC</Service>
+          <Type>Business</Type>
+          <Description>No availability on chosen flights.</Description>
+          <TransactionId>0A07643A0A7611E1</TransactionId>
+        </ErrorInfo>
+      </detail>
+    </soap:Fault>
+  </soap:Body>
+</soap:Envelope>
