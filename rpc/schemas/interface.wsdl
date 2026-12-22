@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:a="urn:orders:messages" targetNamespace="urn:orders:interface">
+  <import namespace="urn:orders:messages" location="messages.wsdl"/>
+  <portType name="Orders">
+    <operation name="placeOrder">
+      <input message="a:PlaceOrder"/>
+      <output message="a:PlaceOrderResult"/>
+      <fault name="rejected" message="a:OrderRejectedFault"/>
+    </operation>
+    <operation name="cancelOrder">
+      <input message="a:CancelOrder"/>
+    </operation>
+  </portType>
+</definitions>

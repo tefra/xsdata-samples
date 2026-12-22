@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:a="urn:orders:types" targetNamespace="urn:orders:messages">
+  <types>
+    <xs:schema>
+      <xs:import namespace="urn:orders:types" schemaLocation="types.xsd"/>
+    </xs:schema>
+  </types>
+  <message name="PlaceOrder">
+    <part name="customer" type="xs:string"/>
+    <part name="order" type="a:Order"/>
+  </message>
+  <message name="PlaceOrderResult">
+    <part name="orderId" type="xs:int"/>
+    <part name="status" type="a:Status"/>
+  </message>
+  <message name="CancelOrder">
+    <part name="orderId" type="xs:int"/>
+  </message>
+  <message name="SessionHeader">
+    <part name="session" element="a:Session"/>
+  </message>
+  <message name="OrderRejectedFault">
+    <part name="fault" element="a:OrderRejected"/>
+  </message>
+</definitions>

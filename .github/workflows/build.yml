@@ -30,6 +30,7 @@ jobs:
           - { name: "NF-e", id: "nfe" }
           - { name: "NPO API", id: "npo" }
           - { name: "ReqIF", id: "reqif" }
+          - { name: "RPC", id: "rpc" }
           - { name: "Sabre", id: "sabre" }
           - { name: "Sdmx-ml", id: "sdmx-ml", skip_mypy: true }
           - { name: "SpaceX", id: "spacex" }

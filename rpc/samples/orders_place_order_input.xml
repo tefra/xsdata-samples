@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Header>
+    <t:Session xmlns:t="urn:orders:types">
+      <t:token>abc</t:token>
+    </t:Session>
+  </soap:Header>
+  <soap:Body>
+    <o:placeOrder xmlns:o="urn:orders">
+      <customer>Jane</customer>
+      <order xmlns:t="urn:orders:types">
+        <t:sku>A-1</t:sku>
+        <t:quantity>2</t:quantity>
+      </order>
+    </o:placeOrder>
+  </soap:Body>
+</soap:Envelope>

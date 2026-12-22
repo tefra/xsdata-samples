@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+  <soapenv:Body>
+    <ns1:placeOrderResponse xmlns:ns1="urn:orders">
+      <orderId>7</orderId>
+      <status>accepted</status>
+    </ns1:placeOrderResponse>
+  </soapenv:Body>
+</soapenv:Envelope>

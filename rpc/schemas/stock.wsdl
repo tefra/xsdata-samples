@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:tns="urn:stock" targetNamespace="urn:stock">
+  <message name="PlaceOrder">
+    <part name="sku" type="xs:string"/>
+    <part name="urgent" type="xs:boolean"/>
+  </message>
+  <message name="placeOrderResponse">
+    <part name="arrival" type="xs:date"/>
+  </message>
+  <portType name="Warehouse">
+    <operation name="placeOrder">
+      <input message="tns:PlaceOrder"/>
+      <output message="tns:placeOrderResponse"/>
+    </operation>
+  </portType>
+  <binding name="StockBinding" type="tns:Warehouse">
+    <soap:binding style="rpc" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <operation name="placeOrder">
+      <soap:operation soapAction="urn:stock#placeOrder"/>
+      <input>
+        <soap:body use="literal" namespace="urn:stock"/>
+      </input>
+      <output>
+        <soap:body use="literal" namespace="urn:stock"/>
+      </output>
+    </operation>
+  </binding>
+  <service name="StockService">
+    <port name="StockPort" binding="tns:StockBinding">
+      <soap:address location="http://localhost/stock"/>
+    </port>
+  </service>
+</definitions>
