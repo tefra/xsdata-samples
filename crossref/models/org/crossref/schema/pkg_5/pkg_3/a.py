@@ -27,10 +27,5 @@ class A:
             "type": "Wildcard",
             "namespace": "##any",
             "mixed": True,
-            "choices": (
-                {
-                    "type": str,
-                },
-            ),
         },
     )
