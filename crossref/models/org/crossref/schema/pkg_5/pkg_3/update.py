@@ -54,13 +54,5 @@ class Update:
             "type": "Wildcard",
             "namespace": "##any",
             "mixed": True,
-            "choices": (
-                {
-                    "type": str,
-                    "min_length": 6,
-                    "max_length": 2048,
-                    "pattern": r"10\.[0-9]{4,9}/.{1,200}",
-                },
-            ),
         },
     )
