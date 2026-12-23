@@ -35,90 +35,90 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         concept_schemes=ConceptSchemesType(
-            concept_scheme=[
+            concept_scheme=(
                 ConceptSchemeType(
                     id='CS_EXAMPLE',
                     urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.ConceptScheme=EXAMPLE:CS_EXAMPLE(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Example concepts'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Example concepts'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
-                    choice=[
+                    choice=(
                         Concept(
                             id='ACTIVITY',
                             urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).ACTIVITY',
-                            name=[
+                            name=(
                                 Name(
                                     value='Labour force activity'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='INDICATOR',
                             urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).INDICATOR',
-                            name=[
+                            name=(
                                 Name(
                                     value='Labour force indicator'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='AREA',
                             urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).AREA',
-                            name=[
+                            name=(
                                 Name(
                                     value='Geographical area'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
         data_structures=DataStructuresType(
-            data_structure=[
+            data_structure=(
                 DataStructureType(
                     id='DSD_GEO_EXAMPLE',
                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=EXAMPLE:DSD_GEO_EXAMPLE(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Geographic coordinates example'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
                     metadata_structure_components_or_data_structure_components=DataStructureComponents(
                         dimension_list=DimensionList(
                             urn='urn:sdmx:org.sdmx.infomodel.datastructure.DimensionDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).DimensionDescriptor',
-                            dimension=[
+                            dimension=(
                                 Dimension(
                                     id='INDICATOR',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=EXAMPLE:DSD_GEO_EXAMPLE(1.0).INDICATOR',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).INDICATOR',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=EXAMPLE:CL_INDICATOR(1.0)',
-                                        ]
+                                        )
                                     ),
                                     position=1
                                 ),
-                            ],
+                            ),
                             time_dimension=TimeDimension(
                                 urn='urn:sdmx:org.sdmx.infomodel.datastructure.TimeDimension=EXAMPLE:DSD_GEO_EXAMPLE(1.0).TIME_PERIOD',
                                 concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).TIME_PERIOD',
@@ -131,47 +131,47 @@ obj = Structure(
                         ),
                         attribute_list=AttributeList(
                             urn='urn:sdmx:org.sdmx.infomodel.datastructure.AttributeDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AttributeDescriptor',
-                            attribute_or_metadata_attribute_usage=[
+                            attribute_or_metadata_attribute_usage=(
                                 Attribute2(
                                     id='AREA',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=EXAMPLE:DSD_GEO_EXAMPLE(1.0).AREA',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).AREA',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 text_type=DataType.GEOSPATIAL_INFORMATION,
                                                 is_sequence=False
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
-                                    concept_role=[
+                                    concept_role=(
                                         'urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:SDMX_CONCEPT_ROLES(1+.0.0).GEO',
-                                    ],
+                                    ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='INDICATOR'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
-                            ]
+                            )
                         ),
                         measure_list=MeasureList(
                             urn='urn:sdmx:org.sdmx.infomodel.datastructure.MeasureDescriptor=EXAMPLE:DSD_GEO_EXAMPLE(1.0).MeasureDescriptor',
-                            measure=[
+                            measure=(
                                 Measure(
                                     id='OBS_VALUE',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Measure=EXAMPLE:DSD_GEO_EXAMPLE(1.0).OBS_VALUE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CROSS_DOMAIN_CONCEPTS(1.0).OBS_VALUE'
                                 ),
-                            ]
+                            )
                         )
                     )
                 ),
-            ]
+            )
         )
     )
 )

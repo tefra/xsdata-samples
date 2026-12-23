@@ -84,11 +84,11 @@ obj = RemittanceAdvice(
     issue_date=IssueDate(
         value=XmlDate(2005, 6, 22)
     ),
-    note=[
+    note=(
         Note(
             value='dummy as sample'
         ),
-    ],
+    ),
     total_debit_amount=TotalDebitAmount(
         value=Decimal('107.50'),
         currency_id='GBP'
@@ -101,7 +101,7 @@ obj = RemittanceAdvice(
         value=Decimal('107.50'),
         currency_id='GBP'
     ),
-    invoice_period=[
+    invoice_period=(
         InvoicePeriod(
             start_date=StartDate(
                 value=XmlDate(2005, 6, 1)
@@ -110,7 +110,7 @@ obj = RemittanceAdvice(
                 value=XmlDate(2005, 7, 1)
             )
         ),
-    ],
+    ),
     accounting_customer_party=AccountingCustomerParty(
         customer_assigned_account_id=CustomerAssignedAccountId(
             value='XFB01'
@@ -119,13 +119,13 @@ obj = RemittanceAdvice(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -145,20 +145,20 @@ obj = RemittanceAdvice(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -166,11 +166,11 @@ obj = RemittanceAdvice(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -180,7 +180,7 @@ obj = RemittanceAdvice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mr Fred Churchill'
@@ -202,13 +202,13 @@ obj = RemittanceAdvice(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -228,20 +228,20 @@ obj = RemittanceAdvice(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -249,11 +249,11 @@ obj = RemittanceAdvice(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -263,7 +263,7 @@ obj = RemittanceAdvice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -281,13 +281,13 @@ obj = RemittanceAdvice(
         )
     ),
     payee_party=PayeeParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consortial'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Busy Street'
@@ -307,20 +307,20 @@ obj = RemittanceAdvice(
             country_subentity=CountrySubentity(
                 value='Heremouthshire'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='The Roundabout'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Farthing Purchasing Consortium'
@@ -328,11 +328,11 @@ obj = RemittanceAdvice(
                 company_id=CompanyId(
                     value='175 269 2355'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='N/A'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='VAT'
@@ -342,7 +342,7 @@ obj = RemittanceAdvice(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mrs Bouquet'
@@ -411,13 +411,13 @@ obj = RemittanceAdvice(
                         country_subentity=CountrySubentity(
                             value='London\n'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='5th Floor'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -444,13 +444,13 @@ obj = RemittanceAdvice(
                     country_subentity=CountrySubentity(
                         value='Heremouthshire'
                     ),
-                    address_line=[
+                    address_line=(
                         AddressLine(
                             line=Line(
                                 value='West Wing'
                             )
                         ),
-                    ],
+                    ),
                     country=Country(
                         identification_code=IdentificationCode(
                             value='GB'
@@ -465,16 +465,16 @@ obj = RemittanceAdvice(
             )
         )
     ),
-    remittance_advice_line=[
+    remittance_advice_line=(
         RemittanceAdviceLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='please note that local offices will close for recess for the next three weeks - please send their invoices to central offices for that time'
                 ),
-            ],
+            ),
             debit_line_amount=DebitLineAmount(
                 value=Decimal('107.50'),
                 currency_id='GBP'
@@ -489,13 +489,13 @@ obj = RemittanceAdvice(
             ),
             originator_customer_party=OriginatorCustomerParty(
                 party=Party(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='The Terminus'
                             )
                         ),
-                    ],
+                    ),
                     postal_address=PostalAddress(
                         street_name=StreetName(
                             value='Avon Way'
@@ -515,20 +515,20 @@ obj = RemittanceAdvice(
                         country_subentity=CountrySubentity(
                             value='Avon'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='3rd Floor, Room 5'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
                             )
                         )
                     ),
-                    party_tax_scheme=[
+                    party_tax_scheme=(
                         PartyTaxScheme(
                             registration_name=RegistrationName(
                                 value='Bridgtow District Council'
@@ -536,11 +536,11 @@ obj = RemittanceAdvice(
                             company_id=CompanyId(
                                 value='12356478'
                             ),
-                            exemption_reason=[
+                            exemption_reason=(
                                 ExemptionReason(
                                     value='Local Authority'
                                 ),
-                            ],
+                            ),
                             tax_scheme=TaxScheme(
                                 id=Id(
                                     value='UK VAT'
@@ -550,7 +550,7 @@ obj = RemittanceAdvice(
                                 )
                             )
                         ),
-                    ],
+                    ),
                     contact=Contact(
                         name=Name(
                             value='S Massiah'
@@ -567,7 +567,7 @@ obj = RemittanceAdvice(
                     )
                 )
             ),
-            billing_reference=[
+            billing_reference=(
                 BillingReference(
                     invoice_document_reference=InvoiceDocumentReference(
                         id=Id(
@@ -581,7 +581,7 @@ obj = RemittanceAdvice(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

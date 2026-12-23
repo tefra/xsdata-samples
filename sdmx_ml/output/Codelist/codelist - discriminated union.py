@@ -45,96 +45,96 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         agency_schemes=AgencySchemesType(
-            agency_scheme=[
+            agency_scheme=(
                 AgencySchemeType(
                     urn='urn:sdmx:org.sdmx.infomodel.base.AgencyScheme=SDMX:AGENCIES(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='SDMX Agency Scheme'
                         ),
-                    ],
+                    ),
                     agency_id='SDMX',
-                    choice_1=[
+                    choice_1=(
                         Agency(
                             id='SDMX',
                             urn='urn:sdmx:org.sdmx.infomodel.base.Agency=SDMX:AGENCIES(1.0).SDMX',
-                            name=[
+                            name=(
                                 Name(
                                     value='SDMX'
                                 ),
-                            ],
-                            description=[
+                            ),
+                            description=(
                                 Description(
                                     value='SDMX is an initiative to foster standards for the exchange of statistical information. It is sponsored by the Bank for International Settlements (BIS), the European Central Bank (ECB), the Statistical Office of the European Union (Eurostat), the International Monetary Fund (IMF), the Organization for Economic Co-Operation and Development (OECD), the United Nations (UN) and the World Bank.'
                                 ),
-                            ],
-                            contact=[
+                            ),
+                            contact=(
                                 ContactType1(
-                                    name=[
+                                    name=(
                                         Name(
                                             value='SDMX Secretariat'
                                         ),
-                                    ],
-                                    department=[
+                                    ),
+                                    department=(
                                         TextType(
                                             value='SDMX Secretariat'
                                         ),
-                                    ],
-                                    role=[
+                                    ),
+                                    role=(
                                         TextType(
                                             value='Single entry point for external inquiries'
                                         ),
-                                    ],
-                                    choice=[
+                                    ),
+                                    choice=(
                                         ContactType1.Uri(
                                             value='http://sdmx.org'
                                         ),
                                         ContactType1.Email(
                                             value='secretariat@sdmx.org'
                                         ),
-                                    ]
+                                    )
                                 ),
-                            ]
+                            )
                         ),
                         Agency(
                             id='EXAMPLE',
                             urn='urn:sdmx:org.sdmx.infomodel.base.Agency=SDMX:AGENCIES(1.0).EXAMPLE',
-                            name=[
+                            name=(
                                 Name(
                                     value='Example Agency'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
         codelists=CodelistsType(
-            codelist=[
+            codelist=(
                 CodelistType(
                     id='CL_ACTIVITY',
                     urn='urn:sdmx:org.sdmx.infomodel.codelist.Codelist=EXAMPLE:CL_ACTIVITY(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Activity'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Activity'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
-                    codelist_extension=[
+                    codelist_extension=(
                         CodelistExtensionType(
                             codelist='urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_ACTIVITY_NACE2(1.0)',
                             prefix='NACE2_'
@@ -143,161 +143,161 @@ obj = Structure(
                             codelist='urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_ACTIVITY_ISIC4(1.0)',
                             prefix='ISIC4_'
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
         concept_schemes=ConceptSchemesType(
-            concept_scheme=[
+            concept_scheme=(
                 ConceptSchemeType(
                     id='CS_EXAMPLE',
                     urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.ConceptScheme=EXAMPLE:CS_EXAMPLE(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Example concepts'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Example concepts'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
-                    choice=[
+                    choice=(
                         Concept(
                             id='ACTIVITY',
                             urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).ACTIVITY',
-                            name=[
+                            name=(
                                 Name(
                                     value='Labour force activity'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='INDICATOR',
                             urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).INDICATOR',
-                            name=[
+                            name=(
                                 Name(
                                     value='Labour force indicator'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='TIME_PERIOD',
                             urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).TIME_PERIOD',
-                            name=[
+                            name=(
                                 Name(
                                     value='Time period or range'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='OBS_VALUE',
                             urn='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).OBS_VALUE',
-                            name=[
+                            name=(
                                 Name(
                                     value='Observation value'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
         data_constraints=DataConstraintsType(
-            data_constraint=[
+            data_constraint=(
                 DataConstraintType(
                     id='ISIC_CONSTRAINT',
                     urn='urn:sdmx:org.sdmx.infomodel.registry.DataConstraint=EXAMPLE:ISIC_CONSTRAINT(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='ISIC Constraint'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='ISIC Constraint'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
                     constraint_attachment=ConstraintAttachmentType(
-                        choice=[
+                        choice=(
                             ConstraintAttachmentType.Dataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=EXAMPLE:LABOUR_ISIC(1.0)'
                             ),
-                        ]
+                        )
                     ),
-                    cube_region=[
+                    cube_region=(
                         CubeRegionType(
-                            key_value=[
+                            key_value=(
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='ISIC4_%'
                                         ),
-                                    ],
+                                    ),
                                     id='ACTIVITY'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
                 DataConstraintType(
                     id='NACE_CONSTRAINT',
                     urn='urn:sdmx:org.sdmx.infomodel.registry.DataConstraint=EXAMPLE:NACE_CONSTRAINT(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='NACE Constraint'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='NACE Constraint'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
                     constraint_attachment=ConstraintAttachmentType(
-                        choice=[
+                        choice=(
                             ConstraintAttachmentType.Dataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=EXAMPLE:LABOUR_NACE(1.0)'
                             ),
-                        ]
+                        )
                     ),
-                    cube_region=[
+                    cube_region=(
                         CubeRegionType(
-                            key_value=[
+                            key_value=(
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='NACE2_%'
                                         ),
-                                    ],
+                                    ),
                                     id='ACTIVITY'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
         dataflows=DataflowsType(
-            dataflow=[
+            dataflow=(
                 DataflowType(
                     id='LABOUR_ISIC',
                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=EXAMPLE:LABOUR_ISIC(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Labour with ISIC4 activity coding'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Labour with ISIC4 activity coding'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
                     structure='urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=EXAMPLE:LABOUR(1.0.0)'
@@ -305,43 +305,43 @@ obj = Structure(
                 DataflowType(
                     id='LABOUR_NACE',
                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=EXAMPLE:LABOUR_NACE(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Labour with NACE2 activity coding'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Labour with NACE2 activity coding'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
                     structure='urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=EXAMPLE:LABOUR(1.0.0)'
                 ),
-            ]
+            )
         ),
         data_structures=DataStructuresType(
-            data_structure=[
+            data_structure=(
                 DataStructureType(
                     id='LABOUR',
                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=EXAMPLE:LABOUR(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Labour'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Labour statistics'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
                     metadata_structure_components_or_data_structure_components=DataStructureComponents(
                         dimension_list=DimensionList(
                             urn='urn:sdmx:org.sdmx.infomodel.datastructure.DimensionDescriptor=EXAMPLE:LABOUR(1.0).DimensionDescriptor',
-                            dimension=[
+                            dimension=(
                                 Dimension(
                                     id='INDICATOR',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=EXAMPLE:LABOUR(1.0).INDICATOR',
@@ -353,13 +353,13 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=EXAMPLE:LABOUR(1.0).ACTIVITY',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).ACTIVITY',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=EXAMPLE:CL_ACTIVITY(1.0)',
-                                        ]
+                                        )
                                     ),
                                     position=2
                                 ),
-                            ],
+                            ),
                             time_dimension=TimeDimension(
                                 urn='urn:sdmx:org.sdmx.infomodel.datastructure.TimeDimension=EXAMPLE:LABOUR(1.0).TIME_PERIOD',
                                 concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).TIME_PERIOD',
@@ -372,17 +372,17 @@ obj = Structure(
                         ),
                         measure_list=MeasureList(
                             urn='urn:sdmx:org.sdmx.infomodel.datastructure.MeasureDescriptor=EXAMPLE:LABOUR(1.0).MeasureDescriptor',
-                            measure=[
+                            measure=(
                                 Measure(
                                     id='OBS_VALUE',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Measure=EXAMPLE:LABOUR(1.0).OBS_VALUE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=EXAMPLE:CS_EXAMPLE(1.0).OBS_VALUE'
                                 ),
-                            ]
+                            )
                         )
                     )
                 ),
-            ]
+            )
         )
     )
 )

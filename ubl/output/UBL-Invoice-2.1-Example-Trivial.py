@@ -26,7 +26,7 @@ obj = Invoice(
     issue_date=IssueDate(
         value=XmlDate(2011, 9, 22)
     ),
-    invoice_period=[
+    invoice_period=(
         InvoicePeriod(
             start_date=StartDate(
                 value=XmlDate(2011, 8, 1)
@@ -35,27 +35,27 @@ obj = Invoice(
                 value=XmlDate(2011, 8, 31)
             )
         ),
-    ],
+    ),
     accounting_supplier_party=AccountingSupplierParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Custom Cotter Pins'
                     )
                 ),
-            ]
+            )
         )
     ),
     accounting_customer_party=AccountingCustomerParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='North American Veeblefetzer'
                     )
                 ),
-            ]
+            )
         )
     ),
     legal_monetary_total=LegalMonetaryTotal(
@@ -64,7 +64,7 @@ obj = Invoice(
             currency_id='CAD'
         )
     ),
-    invoice_line=[
+    invoice_line=(
         InvoiceLine(
             id=Id(
                 value='1'
@@ -74,12 +74,12 @@ obj = Invoice(
                 currency_id='CAD'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Cotter pin, MIL-SPEC'
                     ),
-                ]
+                )
             )
         ),
-    ]
+    )
 )

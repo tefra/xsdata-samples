@@ -124,12 +124,12 @@ obj = Invoice(
         list_id='UN/ECE 1001 Subset',
         list_agency_id='6'
     ),
-    note=[
+    note=(
         Note(
             value='Ordered in our booth at the convention.',
             language_id='en'
         ),
-    ],
+    ),
     tax_point_date=TaxPointDate(
         value=XmlDate(2009, 11, 30)
     ),
@@ -141,7 +141,7 @@ obj = Invoice(
     accounting_cost=AccountingCost(
         value='Project cost code 123'
     ),
-    invoice_period=[
+    invoice_period=(
         InvoicePeriod(
             start_date=StartDate(
                 value=XmlDate(2009, 11, 1)
@@ -150,13 +150,13 @@ obj = Invoice(
                 value=XmlDate(2009, 11, 30)
             )
         ),
-    ],
+    ),
     order_reference=OrderReference(
         id=Id(
             value='123'
         )
     ),
-    contract_document_reference=[
+    contract_document_reference=(
         ContractDocumentReference(
             id=Id(
                 value='Contract321'
@@ -165,8 +165,8 @@ obj = Invoice(
                 value='Framework agreement'
             )
         ),
-    ],
-    additional_document_reference=[
+    ),
+    additional_document_reference=(
         AdditionalDocumentReference(
             id=Id(
                 value='Doc1'
@@ -196,7 +196,7 @@ obj = Invoice(
                 )
             )
         ),
-    ],
+    ),
     accounting_supplier_party=AccountingSupplierParty(
         party=Party(
             endpoint_id=EndpointId(
@@ -204,21 +204,21 @@ obj = Invoice(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='Supp123',
                         scheme_id='ZZZ'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Salescompany ltd.'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1231412341324',
@@ -257,7 +257,7 @@ obj = Invoice(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='DK12345',
@@ -272,8 +272,8 @@ obj = Invoice(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='The Sellercompany Incorporated'
@@ -297,7 +297,7 @@ obj = Invoice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='4621230'
@@ -309,7 +309,7 @@ obj = Invoice(
                     value='antonio@salescompany.dk'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='Antonio'
@@ -324,7 +324,7 @@ obj = Invoice(
                         value='Sales manager'
                     )
                 ),
-            ]
+            )
         )
     ),
     accounting_customer_party=AccountingCustomerParty(
@@ -334,21 +334,21 @@ obj = Invoice(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='345KS5324',
                         scheme_id='ZZZ'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Buyercompany ltd'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1238764941386',
@@ -387,7 +387,7 @@ obj = Invoice(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='BE54321',
@@ -402,8 +402,8 @@ obj = Invoice(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='The buyercompany inc.'
@@ -427,7 +427,7 @@ obj = Invoice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='5121230'
@@ -439,7 +439,7 @@ obj = Invoice(
                     value='john@buyercompany.eu'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='John'
@@ -454,11 +454,11 @@ obj = Invoice(
                         value='Purchasing manager'
                     )
                 ),
-            ]
+            )
         )
     ),
     payee_party=PayeeParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='098740918237',
@@ -466,15 +466,15 @@ obj = Invoice(
                     scheme_agency_id='9'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Ebeneser Scrooge Inc.'
                 )
             ),
-        ],
-        party_legal_entity=[
+        ),
+        party_legal_entity=(
             PartyLegalEntity(
                 company_id=CompanyId(
                     value='6411982340',
@@ -482,9 +482,9 @@ obj = Invoice(
                     scheme_agency_id='ZZZ'
                 )
             ),
-        ]
+        )
     ),
-    delivery=[
+    delivery=(
         Delivery(
             actual_delivery_date=ActualDeliveryDate(
                 value=XmlDate(2009, 12, 15)
@@ -522,8 +522,8 @@ obj = Invoice(
                 )
             )
         ),
-    ],
-    payment_means=[
+    ),
+    payment_means=(
         PaymentMeans(
             payment_means_code=PaymentMeansCode(
                 value='31',
@@ -535,11 +535,11 @@ obj = Invoice(
             payment_channel_code=PaymentChannelCode(
                 value='IBAN'
             ),
-            payment_id=[
+            payment_id=(
                 PaymentId(
                     value='Payref1'
                 ),
-            ],
+            ),
             payee_financial_account=PayeeFinancialAccount(
                 id=Id(
                     value='DK1212341234123412'
@@ -553,26 +553,26 @@ obj = Invoice(
                 )
             )
         ),
-    ],
-    payment_terms=[
+    ),
+    payment_terms=(
         PaymentTerms(
-            note=[
+            note=(
                 Note(
                     value='Penalty percentage 10% from due date'
                 ),
-            ]
+            )
         ),
-    ],
-    allowance_charge=[
+    ),
+    allowance_charge=(
         AllowanceCharge(
             charge_indicator=ChargeIndicator(
                 value=True
             ),
-            allowance_charge_reason=[
+            allowance_charge_reason=(
                 AllowanceChargeReason(
                     value='Packing cost'
                 ),
-            ],
+            ),
             amount=Amount(
                 value=Decimal(100),
                 currency_id='EUR'
@@ -582,24 +582,24 @@ obj = Invoice(
             charge_indicator=ChargeIndicator(
                 value=False
             ),
-            allowance_charge_reason=[
+            allowance_charge_reason=(
                 AllowanceChargeReason(
                     value='Promotion discount'
                 ),
-            ],
+            ),
             amount=Amount(
                 value=Decimal(100),
                 currency_id='EUR'
             )
         ),
-    ],
-    tax_total=[
+    ),
+    tax_total=(
         TaxTotal(
             tax_amount=TaxAmount(
                 value=Decimal('292.20'),
                 currency_id='EUR'
             ),
-            tax_subtotal=[
+            tax_subtotal=(
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
                         value=Decimal('1460.5'),
@@ -677,11 +677,11 @@ obj = Invoice(
                             list_id='CWA 15577',
                             list_agency_id='ZZZ'
                         ),
-                        tax_exemption_reason=[
+                        tax_exemption_reason=(
                             TaxExemptionReason(
                                 value='Exempt New Means of Transport'
                             ),
-                        ],
+                        ),
                         tax_scheme=TaxScheme(
                             id=Id(
                                 value='VAT',
@@ -691,9 +691,9 @@ obj = Invoice(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ],
+    ),
     legal_monetary_total=LegalMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
             value=Decimal('1436.5'),
@@ -728,16 +728,16 @@ obj = Invoice(
             currency_id='EUR'
         )
     ),
-    invoice_line=[
+    invoice_line=(
         InvoiceLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='Scratch on box'
                 ),
-            ],
+            ),
             invoiced_quantity=InvoicedQuantity(
                 value=Decimal(1),
                 unit_code='C62'
@@ -749,23 +749,23 @@ obj = Invoice(
             accounting_cost=AccountingCost(
                 value='BookingCode001'
             ),
-            order_line_reference=[
+            order_line_reference=(
                 OrderLineReference(
                     line_id=LineId(
                         value='1'
                     )
                 ),
-            ],
-            allowance_charge=[
+            ),
+            allowance_charge=(
                 AllowanceCharge(
                     charge_indicator=ChargeIndicator(
                         value=False
                     ),
-                    allowance_charge_reason=[
+                    allowance_charge_reason=(
                         AllowanceChargeReason(
                             value='Damage'
                         ),
-                    ],
+                    ),
                     amount=Amount(
                         value=Decimal(12),
                         currency_id='EUR'
@@ -775,32 +775,32 @@ obj = Invoice(
                     charge_indicator=ChargeIndicator(
                         value=True
                     ),
-                    allowance_charge_reason=[
+                    allowance_charge_reason=(
                         AllowanceChargeReason(
                             value='Testing'
                         ),
-                    ],
+                    ),
                     amount=Amount(
                         value=Decimal(10),
                         currency_id='EUR'
                     )
                 ),
-            ],
-            tax_total=[
+            ),
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('254.6'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Processor: Intel Core 2 Duo SU9400 LV (1.4GHz). RAM:\n\t\t\t\t3MB. Screen 1440x900',
                         language_id='EN'
                     ),
-                ],
+                ),
                 name=Name(
                     value='Labtop computer'
                 ),
@@ -816,7 +816,7 @@ obj = Invoice(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344321',
@@ -831,8 +831,8 @@ obj = Invoice(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='S',
@@ -850,8 +850,8 @@ obj = Invoice(
                             )
                         )
                     ),
-                ],
-                additional_item_property=[
+                ),
+                additional_item_property=(
                     AdditionalItemProperty(
                         name=Name(
                             value='Color'
@@ -860,7 +860,7 @@ obj = Invoice(
                             value='black'
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -871,16 +871,16 @@ obj = Invoice(
                     value=Decimal(1),
                     unit_code='C62'
                 ),
-                allowance_charge=[
+                allowance_charge=(
                     AllowanceCharge(
                         charge_indicator=ChargeIndicator(
                             value=False
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Contract'
                             ),
-                        ],
+                        ),
                         multiplier_factor_numeric=MultiplierFactorNumeric(
                             value=Decimal('0.15')
                         ),
@@ -893,18 +893,18 @@ obj = Invoice(
                             currency_id='EUR'
                         )
                     ),
-                ]
+                )
             )
         ),
         InvoiceLine(
             id=Id(
                 value='2'
             ),
-            note=[
+            note=(
                 Note(
                     value='Cover is slightly damaged.'
                 ),
-            ],
+            ),
             invoiced_quantity=InvoicedQuantity(
                 value=Decimal(-1),
                 unit_code='C62'
@@ -913,21 +913,21 @@ obj = Invoice(
                 value=Decimal('-3.96'),
                 currency_id='EUR'
             ),
-            order_line_reference=[
+            order_line_reference=(
                 OrderLineReference(
                     line_id=LineId(
                         value='5'
                     )
                 ),
-            ],
-            tax_total=[
+            ),
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('-0.396'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Returned "Advanced computing" book'
@@ -944,7 +944,7 @@ obj = Invoice(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='32344324',
@@ -959,8 +959,8 @@ obj = Invoice(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='AA',
@@ -978,7 +978,7 @@ obj = Invoice(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -1003,21 +1003,21 @@ obj = Invoice(
                 value=Decimal('4.96'),
                 currency_id='EUR'
             ),
-            order_line_reference=[
+            order_line_reference=(
                 OrderLineReference(
                     line_id=LineId(
                         value='3'
                     )
                 ),
-            ],
-            tax_total=[
+            ),
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('0.496'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='"Computing for dummies" book'
@@ -1034,7 +1034,7 @@ obj = Invoice(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='32344324',
@@ -1049,8 +1049,8 @@ obj = Invoice(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='AA',
@@ -1068,7 +1068,7 @@ obj = Invoice(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -1079,16 +1079,16 @@ obj = Invoice(
                     value=Decimal(1),
                     unit_code='C62'
                 ),
-                allowance_charge=[
+                allowance_charge=(
                     AllowanceCharge(
                         charge_indicator=ChargeIndicator(
                             value=False
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Contract'
                             ),
-                        ],
+                        ),
                         multiplier_factor_numeric=MultiplierFactorNumeric(
                             value=Decimal('0.1')
                         ),
@@ -1101,7 +1101,7 @@ obj = Invoice(
                             currency_id='EUR'
                         )
                     ),
-                ]
+                )
             )
         ),
         InvoiceLine(
@@ -1116,21 +1116,21 @@ obj = Invoice(
                 value=Decimal(-25),
                 currency_id='EUR'
             ),
-            order_line_reference=[
+            order_line_reference=(
                 OrderLineReference(
                     line_id=LineId(
                         value='2'
                     )
                 ),
-            ],
-            tax_total=[
+            ),
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal(0),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Returned IBM 5150 desktop'
@@ -1147,7 +1147,7 @@ obj = Invoice(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344322',
@@ -1162,8 +1162,8 @@ obj = Invoice(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='E',
@@ -1181,7 +1181,7 @@ obj = Invoice(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -1209,21 +1209,21 @@ obj = Invoice(
             accounting_cost=AccountingCost(
                 value='BookingCode002'
             ),
-            order_line_reference=[
+            order_line_reference=(
                 OrderLineReference(
                     line_id=LineId(
                         value='4'
                     )
                 ),
-            ],
-            tax_total=[
+            ),
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('37.5'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Network cable'
@@ -1240,7 +1240,7 @@ obj = Invoice(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344325',
@@ -1255,8 +1255,8 @@ obj = Invoice(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='S',
@@ -1274,8 +1274,8 @@ obj = Invoice(
                             )
                         )
                     ),
-                ],
-                additional_item_property=[
+                ),
+                additional_item_property=(
                     AdditionalItemProperty(
                         name=Name(
                             value='Type'
@@ -1284,7 +1284,7 @@ obj = Invoice(
                             value='Cat5'
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -1297,5 +1297,5 @@ obj = Invoice(
                 )
             )
         ),
-    ]
+    )
 )

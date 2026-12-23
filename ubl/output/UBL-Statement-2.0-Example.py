@@ -88,11 +88,11 @@ obj = Statement(
     issue_date=IssueDate(
         value=XmlDate(2005, 8, 2)
     ),
-    note=[
+    note=(
         Note(
             value='please present invoice if this credit amount cannot be taken against a forthcoming payment'
         ),
-    ],
+    ),
     document_currency_code=DocumentCurrencyCode(
         value='GBP'
     ),
@@ -115,24 +115,24 @@ obj = Statement(
         end_date=EndDate(
             value=XmlDate(2005, 7, 31)
         ),
-        description=[
+        description=(
             Description(
                 value='July'
             ),
-        ]
+        )
     ),
     accounting_supplier_party=AccountingSupplierParty(
         customer_assigned_account_id=CustomerAssignedAccountId(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -152,20 +152,20 @@ obj = Statement(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -173,11 +173,11 @@ obj = Statement(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -187,7 +187,7 @@ obj = Statement(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -212,13 +212,13 @@ obj = Statement(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -238,20 +238,20 @@ obj = Statement(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -259,11 +259,11 @@ obj = Statement(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -273,7 +273,7 @@ obj = Statement(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mr Fred Churchill'
@@ -291,13 +291,13 @@ obj = Statement(
         )
     ),
     payee_party=PayeeParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consortial'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Busy Street'
@@ -317,20 +317,20 @@ obj = Statement(
             country_subentity=CountrySubentity(
                 value='Heremouthshire'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='The Roundabout'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Farthing Purchasing Consortium'
@@ -338,11 +338,11 @@ obj = Statement(
                 company_id=CompanyId(
                     value='175 269 2355'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='N/A'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='VAT'
@@ -352,7 +352,7 @@ obj = Statement(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mrs Bouquet'
@@ -368,7 +368,7 @@ obj = Statement(
             )
         )
     ),
-    payment_means=[
+    payment_means=(
         PaymentMeans(
             payment_means_code=PaymentMeansCode(
                 value='20'
@@ -422,13 +422,13 @@ obj = Statement(
                             country_subentity=CountrySubentity(
                                 value='London\n'
                             ),
-                            address_line=[
+                            address_line=(
                                 AddressLine(
                                     line=Line(
                                         value='5th Floor'
                                     )
                                 ),
-                            ],
+                            ),
                             country=Country(
                                 identification_code=IdentificationCode(
                                     value='GB'
@@ -455,13 +455,13 @@ obj = Statement(
                         country_subentity=CountrySubentity(
                             value='Heremouthshire'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='West Wing'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -476,26 +476,26 @@ obj = Statement(
                 )
             )
         ),
-    ],
-    payment_terms=[
+    ),
+    payment_terms=(
         PaymentTerms(
-            note=[
+            note=(
                 Note(
                     value='Payment due immediately'
                 ),
-            ]
+            )
         ),
-    ],
-    statement_line=[
+    ),
+    statement_line=(
         StatementLine(
             id=Id(
                 value='normalizedString'
             ),
-            note=[
+            note=(
                 Note(
                     value='String'
                 ),
-            ],
+            ),
             balance_brought_forward_indicator=BalanceBroughtForwardIndicator(
                 value=False
             ),
@@ -513,13 +513,13 @@ obj = Statement(
             ),
             originator_customer_party=OriginatorCustomerParty(
                 party=Party(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='The Terminus'
                             )
                         ),
-                    ],
+                    ),
                     postal_address=PostalAddress(
                         street_name=StreetName(
                             value='Avon Way'
@@ -539,20 +539,20 @@ obj = Statement(
                         country_subentity=CountrySubentity(
                             value='Avon'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='3rd Floor, Room 5'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
                             )
                         )
                     ),
-                    party_tax_scheme=[
+                    party_tax_scheme=(
                         PartyTaxScheme(
                             registration_name=RegistrationName(
                                 value='Bridgtow District Council'
@@ -560,11 +560,11 @@ obj = Statement(
                             company_id=CompanyId(
                                 value='12356478'
                             ),
-                            exemption_reason=[
+                            exemption_reason=(
                                 ExemptionReason(
                                     value='Local Authority'
                                 ),
-                            ],
+                            ),
                             tax_scheme=TaxScheme(
                                 id=Id(
                                     value='UK VAT'
@@ -574,7 +574,7 @@ obj = Statement(
                                 )
                             )
                         ),
-                    ],
+                    ),
                     contact=Contact(
                         name=Name(
                             value='S Massiah'
@@ -591,7 +591,7 @@ obj = Statement(
                     )
                 )
             ),
-            billing_reference=[
+            billing_reference=(
                 BillingReference(
                     credit_note_document_reference=CreditNoteDocumentReference(
                         id=Id(
@@ -605,7 +605,7 @@ obj = Statement(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

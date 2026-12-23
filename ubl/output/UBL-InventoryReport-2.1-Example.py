@@ -52,11 +52,11 @@ obj = InventoryReport(
     issue_date=IssueDate(
         value=XmlDate(2010, 4, 12)
     ),
-    note=[
+    note=(
         Note(
             value='Report about the quantities on stock.'
         ),
-    ],
+    ),
     document_currency_code=DocumentCurrencyCode(
         value='EUR',
         list_id='ISO 4217 Alpha'
@@ -74,13 +74,13 @@ obj = InventoryReport(
     ),
     retailer_customer_party=RetailerCustomerParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Beta Shop'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Via Emilia'
@@ -120,13 +120,13 @@ obj = InventoryReport(
         )
     ),
     inventory_reporting_party=InventoryReportingParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='Arancio Forniture spa'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value="Via Dell'Arcoveggio"
@@ -169,13 +169,13 @@ obj = InventoryReport(
     ),
     seller_supplier_party=SellerSupplierParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Arancio Forniture spa'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value="Via Dell'Arcoveggio"
@@ -214,7 +214,7 @@ obj = InventoryReport(
             )
         )
     ),
-    inventory_report_line=[
+    inventory_report_line=(
         InventoryReportLine(
             id=Id(
                 value='1'
@@ -228,11 +228,11 @@ obj = InventoryReport(
                 currency_id='EUR'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='shirt'
                     ),
-                ],
+                ),
                 buyers_item_identification=BuyersItemIdentification(
                     id=Id(
                         value='SH009'
@@ -258,11 +258,11 @@ obj = InventoryReport(
                 currency_id='EUR'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='trousers'
                     ),
-                ],
+                ),
                 buyers_item_identification=BuyersItemIdentification(
                     id=Id(
                         value='TH009'
@@ -288,11 +288,11 @@ obj = InventoryReport(
                 currency_id='EUR'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value="woman's dress"
                     ),
-                ],
+                ),
                 buyers_item_identification=BuyersItemIdentification(
                     id=Id(
                         value='DH019'
@@ -305,5 +305,5 @@ obj = InventoryReport(
                 )
             )
         ),
-    ]
+    )
 )

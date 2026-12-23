@@ -53,11 +53,11 @@ obj = StockAvailabilityReport(
     issue_date=IssueDate(
         value=XmlDate(2010, 4, 11)
     ),
-    note=[
+    note=(
         Note(
             value='Report about quantities of each item which are (or will be) available'
         ),
-    ],
+    ),
     inventory_period=InventoryPeriod(
         start_date=StartDate(
             value=XmlDate(2010, 4, 11)
@@ -71,13 +71,13 @@ obj = StockAvailabilityReport(
     ),
     seller_supplier_party=SellerSupplierParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Arancio Forniture spa'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value="Via Dell'Arcoveggio"
@@ -118,13 +118,13 @@ obj = StockAvailabilityReport(
     ),
     retailer_customer_party=RetailerCustomerParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Beta Shop'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Via Emilia'
@@ -164,13 +164,13 @@ obj = StockAvailabilityReport(
         )
     ),
     inventory_reporting_party=InventoryReportingParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='Beta Shop'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             floor=Floor(
                 value='2'
@@ -214,7 +214,7 @@ obj = StockAvailabilityReport(
             )
         )
     ),
-    stock_availability_report_line=[
+    stock_availability_report_line=(
         StockAvailabilityReportLine(
             id=Id(
                 value='1'
@@ -233,11 +233,11 @@ obj = StockAvailabilityReport(
                 list_uri='http://www.unece.org/trade/untdid/d09b/tred/tred7011.htm'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='T-shirt'
                     ),
-                ],
+                ),
                 buyers_item_identification=BuyersItemIdentification(
                     id=Id(
                         value='TT319'
@@ -268,11 +268,11 @@ obj = StockAvailabilityReport(
                 list_uri='http://www.unece.org/trade/untdid/d09b/tred/tred7011.htm'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='jersey'
                     ),
-                ],
+                ),
                 buyers_item_identification=BuyersItemIdentification(
                     id=Id(
                         value='TJ043'
@@ -300,11 +300,11 @@ obj = StockAvailabilityReport(
                 list_uri='http://www.unece.org/trade/untdid/d09b/tred/tred7011.htm'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='skirt'
                     ),
-                ],
+                ),
                 buyers_item_identification=BuyersItemIdentification(
                     id=Id(
                         value='TS893'
@@ -317,5 +317,5 @@ obj = StockAvailabilityReport(
                 )
             )
         ),
-    ]
+    )
 )

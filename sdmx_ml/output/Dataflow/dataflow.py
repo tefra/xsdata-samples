@@ -17,33 +17,33 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         dataflows=DataflowsType(
-            dataflow=[
+            dataflow=(
                 DataflowType(
                     id='EXR',
                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='ECB Exchange Rates'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value="ECB Exchange Rates - example of a 'non-country-specific' data source"
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='ECB',
                     structure='urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=ECB:EXR(1.0)'
                 ),
-            ]
+            )
         )
     )
 )

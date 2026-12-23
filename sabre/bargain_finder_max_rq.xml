@@ -3,7 +3,7 @@
   <POS>
     <Source PseudoCityCode="C9QH">
       <RequestorID Type="1" ID="1">
-        <CompanyName xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Code="TN" xsi:type="CompanyNamePrefType"/>
+        <CompanyName Code="TN"/>
       </RequestorID>
     </Source>
   </POS>

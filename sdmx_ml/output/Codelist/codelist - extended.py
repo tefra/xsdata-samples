@@ -20,128 +20,128 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         codelists=CodelistsType(
-            codelist=[
+            codelist=(
                 CodelistType(
                     id='CL_AGE',
                     urn='urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_AGE(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Age'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='This code list provides a set of building blocks to be used for creating simple or complex code identifiers relating to the concept of "age" as defined in the Cross-Domain Concepts and the Metadata Common Vocabulary, i.e. the length of time that a person has lived or a thing has existed. This code list was formally adopted on 7 February 2014. More information about and supporting material for this code list and SDMX code lists in general (e.g. list of generic codes for expressing general concepts like "Total", "Unknown", etc.; syntaxes for the creation of further codes; general guidelines for the creation of SDMX code lists) can be found at this address: https://sdmx.org/?page_id=4345.'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
                     structure_url='https://registry.sdmx.org/FusionRegistry/ws/rest/codelist/SDMX/CL_AGE/1.0',
-                    choice=[
+                    choice=(
                         Code(
                             id='Y',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=SDMX:CL_AGE(1.0).Y',
-                            name=[
+                            name=(
                                 Name(
                                     value='Year(s)'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='M',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=SDMX:CL_AGE(1.0).M',
-                            name=[
+                            name=(
                                 Name(
                                     value='Month(s)'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='W',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=SDMX:CL_AGE(1.0).W',
-                            name=[
+                            name=(
                                 Name(
                                     value='Week(s)'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='D',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=SDMX:CL_AGE(1.0).D',
-                            name=[
+                            name=(
                                 Name(
                                     value='Day(s)'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='H',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=SDMX:CL_AGE(1.0).H',
-                            name=[
+                            name=(
                                 Name(
                                     value='Hour(s)'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
                 CodelistType(
                     id='CL_EXTENDED_AGE',
                     urn='urn:sdmx:org.sdmx.infomodel.codelist.Codelist=EXAMPLE:CL_EXTENDED_AGE(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Age'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='An extension to the SDMX:CL_AGE Codelist adding finer-grained time identifiers for short-lived events and objects. Years are irrelevant in this use case, so the "Y" code is excluded from the extended codelist.'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
-                    choice=[
+                    choice=(
                         Code(
                             id='I',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=EXAMPLE:CL_EXTENDED_AGE(1.0).I',
-                            name=[
+                            name=(
                                 Name(
                                     value='Minutes(s)'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='S',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=EXAMPLE:CL_EXTENDED_AGE(1.0).S',
-                            name=[
+                            name=(
                                 Name(
                                     value='Seconds(s)'
                                 ),
-                            ]
+                            )
                         ),
-                    ],
-                    codelist_extension=[
+                    ),
+                    codelist_extension=(
                         CodelistExtensionType(
                             codelist='urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_AGE(1.0)',
                             inclusive_code_selection_or_exclusive_code_selection=CodelistExtensionType.ExclusiveCodeSelection(
-                                member_value=[
+                                member_value=(
                                     MemberValueType(
                                         value='Y'
                                     ),
-                                ]
+                                )
                             )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         )
     )
 )

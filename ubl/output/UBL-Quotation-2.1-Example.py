@@ -89,12 +89,12 @@ obj = Quotation(
     issue_time=IssueTime(
         value=XmlTime(11, 32, 26, 0, 0)
     ),
-    note=[
+    note=(
         Note(
             value='Bestilling af computere',
             language_id='da-dk'
         ),
-    ],
+    ),
     validity_period=ValidityPeriod(
         start_date=StartDate(
             value=XmlDate(2008, 5, 1)
@@ -123,21 +123,21 @@ obj = Quotation(
                 value='DK18296799',
                 scheme_id='DK:CVR'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='DK18296799',
                         scheme_id='DK:CVR'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Delcomputer A/S'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 address_format_code=AddressFormatCode(
                     value='StructuredDK',
@@ -162,7 +162,7 @@ obj = Quotation(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='DK18296799',
@@ -179,8 +179,8 @@ obj = Quotation(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='Delcomputer A/S'
@@ -190,7 +190,7 @@ obj = Quotation(
                         scheme_id='DK:CVR'
                     )
                 ),
-            ]
+            )
         )
     ),
     originator_customer_party=OriginatorCustomerParty(
@@ -200,7 +200,7 @@ obj = Quotation(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='5798000416604',
@@ -208,14 +208,14 @@ obj = Quotation(
                         scheme_agency_id='9'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Gentofte Kommune'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 address_format_code=AddressFormatCode(
                     value='StructuredDK',
@@ -240,7 +240,7 @@ obj = Quotation(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='DK12345678',
@@ -257,8 +257,8 @@ obj = Quotation(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='Gentofte Kommune'
@@ -268,7 +268,7 @@ obj = Quotation(
                         scheme_id='DK:CVR'
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 id=Id(
                     value='12345678'
@@ -279,7 +279,7 @@ obj = Quotation(
             )
         )
     ),
-    delivery=[
+    delivery=(
         Delivery(
             delivery_address=DeliveryAddress(
                 address_format_code=AddressFormatCode(
@@ -299,7 +299,7 @@ obj = Quotation(
                 postal_zone=PostalZone(
                     value='2920'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='IT-afdelingen'
@@ -310,7 +310,7 @@ obj = Quotation(
                             value='1. sal'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='DK'
@@ -332,13 +332,13 @@ obj = Quotation(
                 )
             )
         ),
-    ],
+    ),
     delivery_terms=DeliveryTerms(
-        special_terms=[
+        special_terms=(
             SpecialTerms(
                 value='1% reduktion i kontraktsummen pr. dags forsinkelse jf. SKI kontrakt'
             ),
-        ]
+        )
     ),
     quoted_monetary_total=QuotedMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
@@ -358,16 +358,16 @@ obj = Quotation(
             currency_id='DKK'
         )
     ),
-    quotation_line=[
+    quotation_line=(
         QuotationLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='Computer'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='DELL1052665'
@@ -395,11 +395,11 @@ obj = Quotation(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Stationær computer'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Dell PrecisionTM  T3400'
                     )
@@ -410,11 +410,11 @@ obj = Quotation(
             id=Id(
                 value='2'
             ),
-            note=[
+            note=(
                 Note(
                     value='Skærm'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='DELL2363463'
@@ -442,11 +442,11 @@ obj = Quotation(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Fladskærm'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='FP/BL 1908WFP'
                     )
@@ -457,11 +457,11 @@ obj = Quotation(
             id=Id(
                 value='3'
             ),
-            note=[
+            note=(
                 Note(
                     value='Mus'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='DELL2367452'
@@ -489,11 +489,11 @@ obj = Quotation(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Mus'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Dell Quietkey USB-tastatur, sort - Dansk (QWERTY)'
                     )
@@ -504,11 +504,11 @@ obj = Quotation(
             id=Id(
                 value='4'
             ),
-            note=[
+            note=(
                 Note(
                     value='Tastatur'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='DELL8436783'
@@ -536,16 +536,16 @@ obj = Quotation(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Tastatur'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Dell Quietkey USB-tastatur, sort - Dansk (QWERTY)'
                     )
                 )
             )
         ),
-    ]
+    )
 )

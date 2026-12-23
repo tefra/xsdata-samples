@@ -64,11 +64,11 @@ obj = OrderResponseSimple(
     issue_date=IssueDate(
         value=XmlDate(2005, 6, 20)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     accepted_indicator=AcceptedIndicator(
         value=True
     ),
@@ -91,13 +91,13 @@ obj = OrderResponseSimple(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -117,20 +117,20 @@ obj = OrderResponseSimple(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -138,11 +138,11 @@ obj = OrderResponseSimple(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -152,7 +152,7 @@ obj = OrderResponseSimple(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -177,13 +177,13 @@ obj = OrderResponseSimple(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -203,20 +203,20 @@ obj = OrderResponseSimple(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -224,11 +224,11 @@ obj = OrderResponseSimple(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -238,7 +238,7 @@ obj = OrderResponseSimple(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mr Fred Churchill'
@@ -257,13 +257,13 @@ obj = OrderResponseSimple(
     ),
     originator_customer_party=OriginatorCustomerParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='The Terminus'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -283,20 +283,20 @@ obj = OrderResponseSimple(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -304,11 +304,11 @@ obj = OrderResponseSimple(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -318,7 +318,7 @@ obj = OrderResponseSimple(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='S Massiah'

@@ -20,37 +20,37 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         metadata_constraints=MetadataConstraintsType(
-            metadata_constraint=[
+            metadata_constraint=(
                 MetadataConstraintType(
                     id='DEMO_CONSTRAINT',
                     urn='urn:sdmx:org.sdmx.infomodel.registry.MetadataConstraint=DEMO:DEMO_CONSTRAINT(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Allowed data constraints for the EXR dataflow.'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='DEMO',
                     constraint_attachment=ConstraintAttachmentType(
-                        choice=[
+                        choice=(
                             ConstraintAttachmentType.Metadataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.metadatastructure.Metadataflow=ECB:EXR(1.0)'
                             ),
-                        ]
+                        )
                     ),
-                    metadata_target_region=[
+                    metadata_target_region=(
                         MetadataTargetRegionType(
-                            component=[
+                            component=(
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='Allowed_Value_1'
                                         ),
@@ -60,22 +60,22 @@ obj = Structure(
                                         SimpleComponentValueType(
                                             value='Allowed_Value_3'
                                         ),
-                                    ],
+                                    ),
                                     id='METADATA_ATT1'
                                 ),
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='Allowed_SubValue_1'
                                         ),
-                                    ],
+                                    ),
                                     id='METADATA_ATT1.SUB_ATT1'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         )
     )
 )

@@ -18,112 +18,112 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         value_lists=ValueListsType(
-            value_list=[
+            value_list=(
                 ValueListType(
                     id='VL_CURRENCY_SYMBOL',
                     urn='urn:sdmx:org.sdmx.infomodel.codelist.ValueList=SDMX:VL_CURRENCY_SYMBOL(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Currency Symbol'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Enumerated list of currencies identified by symbol'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
-                    value_item=[
+                    value_item=(
                         ValueItemType(
-                            name=[
+                            name=(
                                 Name(
                                     value='USD'
                                 ),
-                            ],
-                            description=[
+                            ),
+                            description=(
                                 Description(
                                     value='US Dollar'
                                 ),
-                            ],
+                            ),
                             id='$'
                         ),
                         ValueItemType(
-                            name=[
+                            name=(
                                 Name(
                                     value='GBP'
                                 ),
-                            ],
-                            description=[
+                            ),
+                            description=(
                                 Description(
                                     value='UK Pound'
                                 ),
-                            ],
+                            ),
                             id='£'
                         ),
                         ValueItemType(
-                            name=[
+                            name=(
                                 Name(
                                     value='EUR'
                                 ),
-                            ],
-                            description=[
+                            ),
+                            description=(
                                 Description(
                                     value='Euro'
                                 ),
-                            ],
+                            ),
                             id='€'
                         ),
                         ValueItemType(
-                            name=[
+                            name=(
                                 Name(
                                     value='CNY'
                                 ),
-                            ],
-                            description=[
+                            ),
+                            description=(
                                 Description(
                                     value='China Yuan Renminbi'
                                 ),
-                            ],
+                            ),
                             id='¥'
                         ),
                         ValueItemType(
-                            name=[
+                            name=(
                                 Name(
                                     value='IRR'
                                 ),
-                            ],
-                            description=[
+                            ),
+                            description=(
                                 Description(
                                     value='Iran Rial'
                                 ),
-                            ],
+                            ),
                             id='﷼'
                         ),
                         ValueItemType(
-                            name=[
+                            name=(
                                 Name(
                                     value='JPY'
                                 ),
-                            ],
-                            description=[
+                            ),
+                            description=(
                                 Description(
                                     value='Japan Yen'
                                 ),
-                            ],
+                            ),
                             id='¥'
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         )
     )
 )

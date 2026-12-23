@@ -54,20 +54,20 @@ obj = OrderResponseSimple(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='SellerPartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Moderna Produkter AB'
                     )
                 ),
-            ]
+            )
         )
     ),
     buyer_customer_party=BuyerCustomerParty(
@@ -77,7 +77,7 @@ obj = OrderResponseSimple(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='7300070011115',
@@ -90,14 +90,14 @@ obj = OrderResponseSimple(
                         value='PartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Johnssons byggvaror'
                     )
                 ),
-            ]
+            )
         )
     )
 )

@@ -43,221 +43,221 @@ obj = Structure(
         sender=SenderType(
             id='SDMX'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='SDMX'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         codelists=CodelistsType(
-            codelist=[
+            codelist=(
                 CodelistType(
                     id='CL_AREA',
-                    name=[
+                    name=(
                         Name(
                             value='Area codelist'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
-                    choice=[
+                    choice=(
                         Code(
                             id='NA',
-                            name=[
+                            name=(
                                 Name(
                                     value='North America'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='US',
-                            name=[
+                            name=(
                                 Name(
                                     value='United States of America'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='MX',
-                            name=[
+                            name=(
                                 Name(
                                     value='Mexico'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='CA',
-                            name=[
+                            name=(
                                 Name(
                                     value='Canada'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='EU',
-                            name=[
+                            name=(
                                 Name(
                                     value='European Union'
                                 ),
-                            ]
+                            )
                         ),
-                    ],
+                    ),
                     is_partial=True
                 ),
                 CodelistType(
                     id='CL_INDICATOR',
-                    name=[
+                    name=(
                         Name(
                             value='Indicators Codelist'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
-                    choice=[
+                    choice=(
                         Code(
                             id='GDP',
-                            name=[
+                            name=(
                                 Name(
                                     value='Gross Domestic Product'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='POPULATION',
-                            name=[
+                            name=(
                                 Name(
                                     value='Population'
                                 ),
-                            ]
+                            )
                         ),
                         Code(
                             id='GDPPERCAPITA',
-                            name=[
+                            name=(
                                 Name(
                                     value='Gross Domestic Product per Capita'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
         concept_schemes=ConceptSchemesType(
-            concept_scheme=[
+            concept_scheme=(
                 ConceptSchemeType(
                     id='CONCEPTS3',
-                    name=[
+                    name=(
                         Name(
                             value='Concepts for DSDs #2.1'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
-                    choice=[
+                    choice=(
                         Concept(
                             id='GEO_AREA',
-                            name=[
+                            name=(
                                 Name(
                                     value='Geographical Area'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='COUNTRY',
-                            name=[
+                            name=(
                                 Name(
                                     value='Country'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='TIME_PERIOD',
-                            name=[
+                            name=(
                                 Name(
                                     value='Time Period'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='INDICATOR',
-                            name=[
+                            name=(
                                 Name(
                                     value='Measure Dimension'
                                 ),
-                            ]
+                            )
                         ),
                         Concept(
                             id='OBS_VALUE',
-                            name=[
+                            name=(
                                 Name(
                                     value='Observation Value'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
         dataflows=DataflowsType(
-            dataflow=[
+            dataflow=(
                 DataflowType(
                     id='DF31',
-                    name=[
+                    name=(
                         Name(
                             value='Dataflow #3.1'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
                     structure='urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=SDMX:DS31(1.0)'
                 ),
                 DataflowType(
                     id='DF3R1',
-                    name=[
+                    name=(
                         Name(
                             value='Dataflow for Result #3.1'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
                     structure='urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=SDMX:DS3R1(1.0)'
                 ),
-            ]
+            )
         ),
         data_structures=DataStructuresType(
-            data_structure=[
+            data_structure=(
                 DataStructureType(
                     id='DS31',
-                    name=[
+                    name=(
                         Name(
                             value='Data Structure #3.1'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
                     metadata_structure_components_or_data_structure_components=DataStructureComponents(
                         dimension_list=DimensionList(
-                            dimension=[
+                            dimension=(
                                 Dimension(
                                     id='COUNTRY',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS3(1.0).COUNTRY',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_AREA(1.0)',
-                                        ]
+                                        )
                                     )
                                 ),
                                 Dimension(
                                     id='INDICATOR',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS3(1.0).INDICATOR',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_INDICATOR(1.0)',
-                                        ]
+                                        )
                                     )
                                 ),
-                            ],
+                            ),
                             time_dimension=TimeDimension(
                                 concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS3(1.0).TIME_PERIOD',
                                 local_representation=TimeDimensionRepresentationType(
@@ -268,46 +268,46 @@ obj = Structure(
                             )
                         ),
                         measure_list=MeasureList(
-                            measure=[
+                            measure=(
                                 Measure(
                                     id='OBS_VALUE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS3(1.0).OBS_VALUE'
                                 ),
-                            ]
+                            )
                         )
                     )
                 ),
                 DataStructureType(
                     id='DS3R1',
-                    name=[
+                    name=(
                         Name(
                             value='Data Structure for Results #3.1'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
                     metadata_structure_components_or_data_structure_components=DataStructureComponents(
                         dimension_list=DimensionList(
-                            dimension=[
+                            dimension=(
                                 Dimension(
                                     id='GEO_AREA',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS3(1.0).GEO_AREA',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_AREA(1.0)',
-                                        ]
+                                        )
                                     )
                                 ),
                                 Dimension(
                                     id='INDICATOR',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS3(1.0).INDICATOR',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SDMX:CL_INDICATOR(1.0)',
-                                        ]
+                                        )
                                     )
                                 ),
-                            ],
+                            ),
                             time_dimension=TimeDimension(
                                 concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS3(1.0).TIME_PERIOD',
                                 local_representation=TimeDimensionRepresentationType(
@@ -318,149 +318,149 @@ obj = Structure(
                             )
                         ),
                         measure_list=MeasureList(
-                            measure=[
+                            measure=(
                                 Measure(
                                     id='OBS_VALUE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=SDMX:CONCEPTS3(1.0).OBS_VALUE'
                                 ),
-                            ]
+                            )
                         )
                     )
                 ),
-            ]
+            )
         ),
         transformation_schemes=TransformationSchemesType(
-            transformation_scheme=[
+            transformation_scheme=(
                 TransformationSchemeType(
                     id='TS3',
-                    name=[
+                    name=(
                         Name(
                             value='Transformation Scheme #3 – SDMX/VTL release sample'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
-                    choice=[
+                    choice=(
                         Transformation(
                             id='TS_A',
-                            name=[
+                            name=(
                                 Name(
                                     value='GDP per Capita for USA'
                                 ),
-                            ],
+                            ),
                             expression="'DF31/GDP.US' / 'DF31/POPULATION.US'",
                             result='DF3R1/GDPPERCAPITA.US',
                             is_persistent=True
                         ),
                         Transformation(
                             id='TS_B',
-                            name=[
+                            name=(
                                 Name(
                                     value='GDP per Capita for Canada'
                                 ),
-                            ],
+                            ),
                             expression="'DF31/GDP.CA' / 'DF31/POPULATION.CA'",
                             result='DF3R1/GDPPERCAPITA.CA',
                             is_persistent=True
                         ),
                         Transformation(
                             id='TS_C',
-                            name=[
+                            name=(
                                 Name(
                                     value='Population for North America'
                                 ),
-                            ],
+                            ),
                             expression="'DF31/POPULATION.US' + 'DF31/POPULATION.CA' + 'DF31/POPULATION.MX'",
                             result='DF3R1/POPULATION.NA',
                             is_persistent=True
                         ),
                         Transformation(
                             id='TS_D',
-                            name=[
+                            name=(
                                 Name(
                                     value='GDP for North America'
                                 ),
-                            ],
+                            ),
                             expression="'DF31/GDP.US' + 'DF31/GDP.CA' + 'DF31/GDP.MX'",
                             result='DF3R1/GDP.NA',
                             is_persistent=True
                         ),
                         Transformation(
                             id='TS_E',
-                            name=[
+                            name=(
                                 Name(
                                     value='GDP per Capita for North America'
                                 ),
-                            ],
+                            ),
                             expression="'DF31/GDP.NA' / 'DF31/POPULATION.NA'",
                             result='DF3R1/GDPPERCAPITA.NA',
                             is_persistent=True
                         ),
-                    ],
+                    ),
                     vtl_version='2.0',
                     vtl_mapping_scheme='urn:sdmx:org.sdmx.infomodel.transformation.VtlMappingScheme=SDMX:VTLMS3(1.0)'
                 ),
-            ]
+            )
         ),
         vtl_mapping_schemes=VtlMappingSchemesType(
-            vtl_mapping_scheme=[
+            vtl_mapping_scheme=(
                 VtlMappingSchemeType(
                     id='VTLMS3',
-                    name=[
+                    name=(
                         Name(
                             value='VTL Mapping Scheme #3'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='SDMX',
-                    choice=[
+                    choice=(
                         VtlMapping(
                             id='VTLM1',
-                            name=[
+                            name=(
                                 Name(
                                     value='VTL Mapping #1'
                                 ),
-                            ],
-                            choice_1=[
+                            ),
+                            choice_1=(
                                 VtlMappingType.Dataflow(
                                     value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=SDMX:DF3R1(1.0)'
                                 ),
                                 FromVtlMappingType(
                                     from_vtl_super_space=SpaceKeyType(
-                                        key=[
+                                        key=(
                                             'INDICATOR',
                                             'GEO_AREA',
-                                        ]
+                                        )
                                     )
                                 ),
-                            ],
+                            ),
                             alias='DF3R1'
                         ),
                         VtlMapping(
                             id='VTLM2',
-                            name=[
+                            name=(
                                 Name(
                                     value='VTL Mapping #2'
                                 ),
-                            ],
-                            choice_1=[
+                            ),
+                            choice_1=(
                                 VtlMappingType.Dataflow(
                                     value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=SDMX:D31(1.0)'
                                 ),
                                 ToVtlMappingType(
                                     to_vtl_sub_space=SpaceKeyType(
-                                        key=[
+                                        key=(
                                             'INDICATOR',
                                             'COUNTRY',
-                                        ]
+                                        )
                                     )
                                 ),
-                            ],
+                            ),
                             alias='DF31'
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         )
     )
 )

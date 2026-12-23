@@ -102,12 +102,12 @@ obj = DebitNote(
     issue_date=IssueDate(
         value=XmlDate(2009, 12, 15)
     ),
-    note=[
+    note=(
         Note(
             value='Ordered in our booth at the convention.',
             language_id='en'
         ),
-    ],
+    ),
     tax_point_date=TaxPointDate(
         value=XmlDate(2009, 11, 30)
     ),
@@ -119,7 +119,7 @@ obj = DebitNote(
     accounting_cost=AccountingCost(
         value='Project cost code 123'
     ),
-    invoice_period=[
+    invoice_period=(
         InvoicePeriod(
             start_date=StartDate(
                 value=XmlDate(2009, 11, 1)
@@ -128,13 +128,13 @@ obj = DebitNote(
                 value=XmlDate(2009, 11, 30)
             )
         ),
-    ],
+    ),
     order_reference=OrderReference(
         id=Id(
             value='123'
         )
     ),
-    contract_document_reference=[
+    contract_document_reference=(
         ContractDocumentReference(
             id=Id(
                 value='Contract321'
@@ -143,8 +143,8 @@ obj = DebitNote(
                 value='Framework agreement'
             )
         ),
-    ],
-    additional_document_reference=[
+    ),
+    additional_document_reference=(
         AdditionalDocumentReference(
             id=Id(
                 value='Doc1'
@@ -174,7 +174,7 @@ obj = DebitNote(
                 )
             )
         ),
-    ],
+    ),
     accounting_supplier_party=AccountingSupplierParty(
         party=Party(
             endpoint_id=EndpointId(
@@ -182,21 +182,21 @@ obj = DebitNote(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='Supp123',
                         scheme_id='ZZZ'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Salescompany ltd.'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1231412341324',
@@ -235,7 +235,7 @@ obj = DebitNote(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='DK12345',
@@ -250,8 +250,8 @@ obj = DebitNote(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='The Sellercompany Incorporated'
@@ -275,7 +275,7 @@ obj = DebitNote(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='4621230'
@@ -287,7 +287,7 @@ obj = DebitNote(
                     value='antonio@salescompany.dk'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='Antonio'
@@ -302,7 +302,7 @@ obj = DebitNote(
                         value='Sales manager'
                     )
                 ),
-            ]
+            )
         )
     ),
     accounting_customer_party=AccountingCustomerParty(
@@ -312,21 +312,21 @@ obj = DebitNote(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='345KS5324',
                         scheme_id='ZZZ'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Buyercompany ltd'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1238764941386',
@@ -365,7 +365,7 @@ obj = DebitNote(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='BE54321',
@@ -380,8 +380,8 @@ obj = DebitNote(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='The buyercompany inc.'
@@ -405,7 +405,7 @@ obj = DebitNote(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='5121230'
@@ -417,7 +417,7 @@ obj = DebitNote(
                     value='john@buyercompany.eu'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='John'
@@ -432,16 +432,16 @@ obj = DebitNote(
                         value='Purchasing manager'
                     )
                 ),
-            ]
+            )
         )
     ),
-    tax_total=[
+    tax_total=(
         TaxTotal(
             tax_amount=TaxAmount(
                 value=Decimal('292.20'),
                 currency_id='EUR'
             ),
-            tax_subtotal=[
+            tax_subtotal=(
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
                         value=Decimal('1460.5'),
@@ -519,11 +519,11 @@ obj = DebitNote(
                             list_id='CWA 15577',
                             list_agency_id='ZZZ'
                         ),
-                        tax_exemption_reason=[
+                        tax_exemption_reason=(
                             TaxExemptionReason(
                                 value='Exempt New Means of Transport'
                             ),
-                        ],
+                        ),
                         tax_scheme=TaxScheme(
                             id=Id(
                                 value='VAT',
@@ -533,9 +533,9 @@ obj = DebitNote(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ],
+    ),
     requested_monetary_total=RequestedMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
             value=Decimal('1436.5'),
@@ -570,16 +570,16 @@ obj = DebitNote(
             currency_id='EUR'
         )
     ),
-    debit_note_line=[
+    debit_note_line=(
         DebitNoteLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='Scratch on box'
                 ),
-            ],
+            ),
             debited_quantity=DebitedQuantity(
                 value=Decimal(1),
                 unit_code='C62'
@@ -591,21 +591,21 @@ obj = DebitNote(
             accounting_cost=AccountingCost(
                 value='BookingCode001'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('254.6'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Processor: Intel Core 2 Duo SU9400 LV (1.4GHz). RAM:\n\t\t\t\t3MB. Screen 1440x900',
                         language_id='EN'
                     ),
-                ],
+                ),
                 name=Name(
                     value='Labtop computer'
                 ),
@@ -621,7 +621,7 @@ obj = DebitNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344321',
@@ -636,8 +636,8 @@ obj = DebitNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='S',
@@ -655,8 +655,8 @@ obj = DebitNote(
                             )
                         )
                     ),
-                ],
-                additional_item_property=[
+                ),
+                additional_item_property=(
                     AdditionalItemProperty(
                         name=Name(
                             value='Color'
@@ -665,7 +665,7 @@ obj = DebitNote(
                             value='black'
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -676,16 +676,16 @@ obj = DebitNote(
                     value=Decimal(1),
                     unit_code='C62'
                 ),
-                allowance_charge=[
+                allowance_charge=(
                     AllowanceCharge(
                         charge_indicator=ChargeIndicator(
                             value=False
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Contract'
                             ),
-                        ],
+                        ),
                         multiplier_factor_numeric=MultiplierFactorNumeric(
                             value=Decimal('0.15')
                         ),
@@ -698,18 +698,18 @@ obj = DebitNote(
                             currency_id='EUR'
                         )
                     ),
-                ]
+                )
             )
         ),
         DebitNoteLine(
             id=Id(
                 value='2'
             ),
-            note=[
+            note=(
                 Note(
                     value='Cover is slightly damaged.'
                 ),
-            ],
+            ),
             debited_quantity=DebitedQuantity(
                 value=Decimal(-1),
                 unit_code='C62'
@@ -718,14 +718,14 @@ obj = DebitNote(
                 value=Decimal('-3.96'),
                 currency_id='EUR'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('-0.396'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Returned "Advanced computing" book'
@@ -742,7 +742,7 @@ obj = DebitNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='32344324',
@@ -757,8 +757,8 @@ obj = DebitNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='AA',
@@ -776,7 +776,7 @@ obj = DebitNote(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -801,14 +801,14 @@ obj = DebitNote(
                 value=Decimal('4.96'),
                 currency_id='EUR'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('0.496'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='"Computing for dummies" book'
@@ -825,7 +825,7 @@ obj = DebitNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='32344324',
@@ -840,8 +840,8 @@ obj = DebitNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='AA',
@@ -859,7 +859,7 @@ obj = DebitNote(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -870,16 +870,16 @@ obj = DebitNote(
                     value=Decimal(1),
                     unit_code='C62'
                 ),
-                allowance_charge=[
+                allowance_charge=(
                     AllowanceCharge(
                         charge_indicator=ChargeIndicator(
                             value=False
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Contract'
                             ),
-                        ],
+                        ),
                         multiplier_factor_numeric=MultiplierFactorNumeric(
                             value=Decimal('0.1')
                         ),
@@ -892,7 +892,7 @@ obj = DebitNote(
                             currency_id='EUR'
                         )
                     ),
-                ]
+                )
             )
         ),
         DebitNoteLine(
@@ -907,14 +907,14 @@ obj = DebitNote(
                 value=Decimal(-25),
                 currency_id='EUR'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal(0),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Returned IBM 5150 desktop'
@@ -931,7 +931,7 @@ obj = DebitNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344322',
@@ -946,8 +946,8 @@ obj = DebitNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='E',
@@ -965,7 +965,7 @@ obj = DebitNote(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -993,14 +993,14 @@ obj = DebitNote(
             accounting_cost=AccountingCost(
                 value='BookingCode002'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('37.5'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Network cable'
@@ -1017,7 +1017,7 @@ obj = DebitNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344325',
@@ -1032,8 +1032,8 @@ obj = DebitNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='S',
@@ -1051,8 +1051,8 @@ obj = DebitNote(
                             )
                         )
                     ),
-                ],
-                additional_item_property=[
+                ),
+                additional_item_property=(
                     AdditionalItemProperty(
                         name=Name(
                             value='Type'
@@ -1061,7 +1061,7 @@ obj = DebitNote(
                             value='Cat5'
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -1074,5 +1074,5 @@ obj = DebitNote(
                 )
             )
         ),
-    ]
+    )
 )

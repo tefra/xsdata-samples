@@ -50,20 +50,20 @@ obj = InstructionForReturns(
     issue_date=IssueDate(
         value=XmlDate(2010, 4, 10)
     ),
-    note=[
+    note=(
         Note(
             value='Instruction to return goods that are badly sent to you.'
         ),
-    ],
+    ),
     seller_supplier_party=SellerSupplierParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Arancio Forniture spa'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value="Via Dell'Arcoveggio"
@@ -104,13 +104,13 @@ obj = InstructionForReturns(
     ),
     retailer_customer_party=RetailerCustomerParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Beta Shop'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Via Emilia'
@@ -150,13 +150,13 @@ obj = InstructionForReturns(
         )
     ),
     manufacturer_party=ManufacturerParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='AZ Outsourcing srl'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Via Bolognese'
@@ -198,13 +198,13 @@ obj = InstructionForReturns(
         id=Id(
             value='51022'
         ),
-        consignment=[
+        consignment=(
             Consignment(
                 id=Id(
                     value='510'
                 )
             ),
-        ],
+        ),
         delivery=Delivery(
             delivery_address=DeliveryAddress(
                 street_name=StreetName(
@@ -254,7 +254,7 @@ obj = InstructionForReturns(
             )
         )
     ),
-    instruction_for_returns_line=[
+    instruction_for_returns_line=(
         InstructionForReturnsLine(
             id=Id(
                 value='1'
@@ -264,11 +264,11 @@ obj = InstructionForReturns(
                 unit_code='NAR'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Denim Jeans Jacket'
                     ),
-                ],
+                ),
                 name=Name(
                     value='Jeans Jacket man'
                 ),
@@ -293,11 +293,11 @@ obj = InstructionForReturns(
                 unit_code='NAR'
             ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Leather Jacket'
                     ),
-                ],
+                ),
                 name=Name(
                     value='Leather Jacket man'
                 ),
@@ -313,5 +313,5 @@ obj = InstructionForReturns(
                 )
             )
         ),
-    ]
+    )
 )

@@ -85,11 +85,11 @@ obj = RequestForQuotation(
     issue_time=IssueTime(
         value=XmlTime(11, 32, 26, 0, 0)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     catalogue_document_reference=CatalogueDocumentReference(
         id=Id(
             value='2005-9A'
@@ -100,13 +100,13 @@ obj = RequestForQuotation(
     ),
     originator_customer_party=OriginatorCustomerParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='The Terminus'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -126,20 +126,20 @@ obj = RequestForQuotation(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -147,11 +147,11 @@ obj = RequestForQuotation(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -161,7 +161,7 @@ obj = RequestForQuotation(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='S Massiah'
@@ -183,13 +183,13 @@ obj = RequestForQuotation(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -209,20 +209,20 @@ obj = RequestForQuotation(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -230,11 +230,11 @@ obj = RequestForQuotation(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -244,7 +244,7 @@ obj = RequestForQuotation(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -261,7 +261,7 @@ obj = RequestForQuotation(
             )
         )
     ),
-    delivery=[
+    delivery=(
         Delivery(
             delivery_address=DeliveryAddress(
                 street_name=StreetName(
@@ -282,13 +282,13 @@ obj = RequestForQuotation(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
@@ -310,16 +310,16 @@ obj = RequestForQuotation(
                 )
             )
         ),
-    ],
-    delivery_terms=[
+    ),
+    delivery_terms=(
         DeliveryTerms(
-            special_terms=[
+            special_terms=(
                 SpecialTerms(
                     value='1% deduction for late delivery as per contract'
                 ),
-            ]
+            )
         ),
-    ],
+    ),
     destination_country=DestinationCountry(
         identification_code=IdentificationCode(
             value='GB'
@@ -328,9 +328,9 @@ obj = RequestForQuotation(
             value='Great Britain'
         )
     ),
-    contract=[
+    contract=(
         Contract(
-            contract_document_reference=[
+            contract_document_reference=(
                 ContractDocumentReference(
                     id=Id(
                         value='GHJ76849'
@@ -339,19 +339,19 @@ obj = RequestForQuotation(
                         value=XmlDate(2002, 8, 13)
                     )
                 ),
-            ]
+            )
         ),
-    ],
-    request_for_quotation_line=[
+    ),
+    request_for_quotation_line=(
         RequestForQuotationLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='sample'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='1'
@@ -361,11 +361,11 @@ obj = RequestForQuotation(
                     unit_code='KGM'
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Acme beeswax'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='beeswax'
                     ),
@@ -382,5 +382,5 @@ obj = RequestForQuotation(
                 )
             )
         ),
-    ]
+    )
 )

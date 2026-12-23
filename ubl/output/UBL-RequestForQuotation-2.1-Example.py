@@ -85,11 +85,11 @@ obj = RequestForQuotation(
     submission_due_date=SubmissionDueDate(
         value=XmlDate(2008, 4, 24)
     ),
-    note=[
+    note=(
         Note(
             value='Bestilling af computere'
         ),
-    ],
+    ),
     pricing_currency_code=PricingCurrencyCode(
         value='DKK'
     ),
@@ -100,7 +100,7 @@ obj = RequestForQuotation(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='5798000416604',
@@ -108,14 +108,14 @@ obj = RequestForQuotation(
                         scheme_agency_id='9'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Gentofte Kommune'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 address_format_code=AddressFormatCode(
                     value='StructuredDK',
@@ -140,7 +140,7 @@ obj = RequestForQuotation(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='DK12345678',
@@ -157,8 +157,8 @@ obj = RequestForQuotation(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='Gentofte Kommune'
@@ -168,7 +168,7 @@ obj = RequestForQuotation(
                         scheme_id='DK:CVR'
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 id=Id(
                     value='12345678'
@@ -188,21 +188,21 @@ obj = RequestForQuotation(
                 value='DK18296799',
                 scheme_id='DK:CVR'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='DK18296799',
                         scheme_id='DK:CVR'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Delcomputer A/S'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 address_format_code=AddressFormatCode(
                     value='StructuredDK',
@@ -227,7 +227,7 @@ obj = RequestForQuotation(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='DK18296799',
@@ -244,8 +244,8 @@ obj = RequestForQuotation(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='Delcomputer A/S'
@@ -255,10 +255,10 @@ obj = RequestForQuotation(
                         scheme_id='DK:CVR'
                     )
                 ),
-            ]
+            )
         )
     ),
-    delivery=[
+    delivery=(
         Delivery(
             delivery_address=DeliveryAddress(
                 address_format_code=AddressFormatCode(
@@ -278,7 +278,7 @@ obj = RequestForQuotation(
                 postal_zone=PostalZone(
                     value='2920'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='1. sal'
@@ -289,7 +289,7 @@ obj = RequestForQuotation(
                             value='IT-afdelingen'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='DK'
@@ -311,19 +311,19 @@ obj = RequestForQuotation(
                 )
             )
         ),
-    ],
-    delivery_terms=[
+    ),
+    delivery_terms=(
         DeliveryTerms(
-            special_terms=[
+            special_terms=(
                 SpecialTerms(
                     value='1% reduktion i kontraktsummen pr. dags forsinkelse jf. SKI kontrakt'
                 ),
-            ]
+            )
         ),
-    ],
-    contract=[
+    ),
+    contract=(
         Contract(
-            contract_document_reference=[
+            contract_document_reference=(
                 ContractDocumentReference(
                     id=Id(
                         value='SKI123456'
@@ -332,19 +332,19 @@ obj = RequestForQuotation(
                         value=XmlDate(2006, 1, 1)
                     )
                 ),
-            ]
+            )
         ),
-    ],
-    request_for_quotation_line=[
+    ),
+    request_for_quotation_line=(
         RequestForQuotationLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='Computer'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='DELL1052665'
@@ -354,11 +354,11 @@ obj = RequestForQuotation(
                     unit_code='NIU'
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Stationær computer'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Dell PrecisionTM  T3400'
                     )
@@ -369,11 +369,11 @@ obj = RequestForQuotation(
             id=Id(
                 value='2'
             ),
-            note=[
+            note=(
                 Note(
                     value='Skærm'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='DELL2363463'
@@ -383,11 +383,11 @@ obj = RequestForQuotation(
                     unit_code='NIU'
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Fladskærm'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='FP/BL 1908WFP'
                     )
@@ -398,11 +398,11 @@ obj = RequestForQuotation(
             id=Id(
                 value='3'
             ),
-            note=[
+            note=(
                 Note(
                     value='Mus'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='DELL2367452'
@@ -412,11 +412,11 @@ obj = RequestForQuotation(
                     unit_code='NIU'
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Mus'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Dell Quietkey USB-tastatur, sort - Dansk (QWERTY)'
                     )
@@ -427,11 +427,11 @@ obj = RequestForQuotation(
             id=Id(
                 value='4'
             ),
-            note=[
+            note=(
                 Note(
                     value='Tastatur'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='DELL8436783'
@@ -441,16 +441,16 @@ obj = RequestForQuotation(
                     unit_code='NIU'
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Tastatur'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Dell Quietkey USB-tastatur, sort - Dansk (QWERTY)'
                     )
                 )
             )
         ),
-    ]
+    )
 )

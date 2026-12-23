@@ -126,7 +126,7 @@ obj = TransportExecutionPlan(
         value='Confirmed'
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827641',
@@ -134,14 +134,14 @@ obj = TransportExecutionPlan(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='NECOSS'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -155,7 +155,7 @@ obj = TransportExecutionPlan(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827000',
@@ -163,14 +163,14 @@ obj = TransportExecutionPlan(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consignor'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -184,7 +184,7 @@ obj = TransportExecutionPlan(
         )
     ),
     transport_user_party=TransportUserParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827000',
@@ -192,14 +192,14 @@ obj = TransportExecutionPlan(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consignor'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -213,7 +213,7 @@ obj = TransportExecutionPlan(
         )
     ),
     transport_service_provider_party=TransportServiceProviderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827641',
@@ -221,14 +221,14 @@ obj = TransportExecutionPlan(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='NECOSS'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -247,12 +247,12 @@ obj = TransportExecutionPlan(
         )
     ),
     transport_contract=TransportContract(
-        note=[
+        note=(
             Note(
                 value='Framework Agreement'
             ),
-        ],
-        contract_document_reference=[
+        ),
+        contract_document_reference=(
             ContractDocumentReference(
                 id=Id(
                     value='TC101'
@@ -266,15 +266,15 @@ obj = TransportExecutionPlan(
                 document_type=DocumentType(
                     value='Contract'
                 ),
-                document_description=[
+                document_description=(
                     DocumentDescription(
                         value='Framework Agreement between Consignor and NECOSS'
                     ),
-                ]
+                )
             ),
-        ]
+        )
     ),
-    transport_user_response_required_period=[
+    transport_user_response_required_period=(
         TransportUserResponseRequiredPeriod(
             end_date=EndDate(
                 value=XmlDate(2011, 9, 13)
@@ -283,16 +283,16 @@ obj = TransportExecutionPlan(
                 value=XmlTime(12, 0, 10, 0, 60)
             )
         ),
-    ],
+    ),
     main_transportation_service=MainTransportationService(
         transport_service_code=TransportServiceCode(
             value='3'
         ),
-        transportation_service_description=[
+        transportation_service_description=(
             TransportationServiceDescription(
                 value='Transport from Hamburg to Nurnberg'
             ),
-        ]
+        )
     ),
     service_end_time_period=ServiceEndTimePeriod(
         end_date=EndDate(
@@ -350,7 +350,7 @@ obj = TransportExecutionPlan(
         )
     ),
     transport_execution_terms=TransportExecutionTerms(
-        delivery_terms=[
+        delivery_terms=(
             DeliveryTerms(
                 id=Id(
                     value='EXW',
@@ -364,24 +364,24 @@ obj = TransportExecutionPlan(
                     )
                 )
             ),
-        ],
-        notification_requirement=[
+        ),
+        notification_requirement=(
             NotificationRequirement(
                 notification_type_code=NotificationTypeCode(
                     value='TIME_SCHEDULE_DEVIATIONS'
                 ),
-                notify_party=[
+                notify_party=(
                     NotifyParty(
                         endpoint_id=EndpointId(
                             value='www.consignee.de/statusnotifications/'
                         ),
-                        party_name=[
+                        party_name=(
                             PartyName(
                                 name=Name(
                                     value='Consignee'
                                 )
                             ),
-                        ],
+                        ),
                         contact=Contact(
                             electronic_mail=ElectronicMail(
                                 value='someName@consignee.de'
@@ -392,20 +392,20 @@ obj = TransportExecutionPlan(
                         endpoint_id=EndpointId(
                             value='www.consignor.cn/statusnotifications/'
                         ),
-                        party_name=[
+                        party_name=(
                             PartyName(
                                 name=Name(
                                     value='Consignor'
                                 )
                             ),
-                        ],
+                        ),
                         contact=Contact(
                             electronic_mail=ElectronicMail(
                                 value='someName@consignor.cn'
                             )
                         )
                     ),
-                ]
+                )
             ),
             NotificationRequirement(
                 notification_type_code=NotificationTypeCode(
@@ -415,18 +415,18 @@ obj = TransportExecutionPlan(
                     value=Decimal(10),
                     unit_code='MIN'
                 ),
-                notify_party=[
+                notify_party=(
                     NotifyParty(
                         endpoint_id=EndpointId(
                             value='www.consignee.com/statusnotifications/'
                         ),
-                        party_name=[
+                        party_name=(
                             PartyName(
                                 name=Name(
                                     value='Consignee'
                                 )
                             ),
-                        ],
+                        ),
                         contact=Contact(
                             electronic_mail=ElectronicMail(
                                 value='someName@consignee.de'
@@ -437,24 +437,24 @@ obj = TransportExecutionPlan(
                         endpoint_id=EndpointId(
                             value='www.consignor.cn/statusnotifications/'
                         ),
-                        party_name=[
+                        party_name=(
                             PartyName(
                                 name=Name(
                                     value='Consignor'
                                 )
                             ),
-                        ],
+                        ),
                         contact=Contact(
                             electronic_mail=ElectronicMail(
                                 value='someName@consignor.cn'
                             )
                         )
                     ),
-                ]
+                )
             ),
-        ]
+        )
     ),
-    consignment=[
+    consignment=(
         Consignment(
             id=Id(
                 value='CON_1'
@@ -481,7 +481,7 @@ obj = TransportExecutionPlan(
             total_transport_handling_unit_quantity=TotalTransportHandlingUnitQuantity(
                 value=Decimal(2)
             ),
-            consolidated_shipment=[
+            consolidated_shipment=(
                 ConsolidatedShipment(
                     id=Id(
                         value='GSIN_1'
@@ -492,7 +492,7 @@ obj = TransportExecutionPlan(
                         value='GSIN_2'
                     )
                 ),
-            ],
+            ),
             planned_pickup_transport_event=PlannedPickupTransportEvent(
                 location=Location(
                     address=Address(
@@ -517,7 +517,7 @@ obj = TransportExecutionPlan(
                         )
                     )
                 ),
-                period=[
+                period=(
                     Period(
                         start_date=StartDate(
                             value=XmlDate(2011, 10, 3)
@@ -532,7 +532,7 @@ obj = TransportExecutionPlan(
                             value=XmlTime(12, 30, 10, 0, 60)
                         )
                     ),
-                ]
+                )
             ),
             planned_delivery_transport_event=PlannedDeliveryTransportEvent(
                 location=Location(
@@ -553,7 +553,7 @@ obj = TransportExecutionPlan(
                         )
                     )
                 ),
-                period=[
+                period=(
                     Period(
                         start_date=StartDate(
                             value=XmlDate(2011, 10, 6)
@@ -568,10 +568,10 @@ obj = TransportExecutionPlan(
                             value=XmlTime(15, 30, 10, 0, 60)
                         )
                     ),
-                ]
+                )
             ),
             consignee_party=ConsigneeParty(
-                party_identification=[
+                party_identification=(
                     PartyIdentification(
                         id=Id(
                             value='4058673827123',
@@ -579,14 +579,14 @@ obj = TransportExecutionPlan(
                             scheme_agency_name='GS1'
                         )
                     ),
-                ],
-                party_name=[
+                ),
+                party_name=(
                     PartyName(
                         name=Name(
                             value='Consignee'
                         )
                     ),
-                ],
+                ),
                 contact=Contact(
                     name=Name(
                         value='SomeName'
@@ -600,7 +600,7 @@ obj = TransportExecutionPlan(
                 )
             ),
             consignor_party=ConsignorParty(
-                party_identification=[
+                party_identification=(
                     PartyIdentification(
                         id=Id(
                             value='4058673827000',
@@ -608,14 +608,14 @@ obj = TransportExecutionPlan(
                             scheme_agency_name='GS1'
                         )
                     ),
-                ],
-                party_name=[
+                ),
+                party_name=(
                     PartyName(
                         name=Name(
                             value='Consignor'
                         )
                     ),
-                ],
+                ),
                 postal_address=PostalAddress(
                     id=Id(
                         value='4058673827000',
@@ -645,7 +645,7 @@ obj = TransportExecutionPlan(
                     value='DE'
                 )
             ),
-            main_carriage_shipment_stage=[
+            main_carriage_shipment_stage=(
                 MainCarriageShipmentStage(
                     planned_departure_transport_event=PlannedDepartureTransportEvent(
                         location=Location(
@@ -671,7 +671,7 @@ obj = TransportExecutionPlan(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 3)
@@ -686,7 +686,7 @@ obj = TransportExecutionPlan(
                                     value=XmlTime(12, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     ),
                     planned_arrival_transport_event=PlannedArrivalTransportEvent(
                         location=Location(
@@ -707,7 +707,7 @@ obj = TransportExecutionPlan(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 6)
@@ -722,11 +722,11 @@ obj = TransportExecutionPlan(
                                     value=XmlTime(15, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     )
                 ),
-            ],
-            pre_carriage_shipment_stage=[
+            ),
+            pre_carriage_shipment_stage=(
                 PreCarriageShipmentStage(
                     transport_mode_code=TransportModeCode(
                         value='1'
@@ -734,15 +734,15 @@ obj = TransportExecutionPlan(
                     transport_means_type_code=TransportMeansTypeCode(
                         value='83'
                     ),
-                    carrier_party=[
+                    carrier_party=(
                         CarrierParty(
-                            party_name=[
+                            party_name=(
                                 PartyName(
                                     name=Name(
                                         value='MAERSK'
                                     )
                                 ),
-                            ],
+                            ),
                             contact=Contact(
                                 name=Name(
                                     value='SomeName'
@@ -755,7 +755,7 @@ obj = TransportExecutionPlan(
                                 )
                             )
                         ),
-                    ],
+                    ),
                     transport_means=TransportMeans(
                         journey_id=JourneyId(
                             value='M22'
@@ -763,11 +763,11 @@ obj = TransportExecutionPlan(
                         registration_nationality_id=RegistrationNationalityId(
                             value='DK'
                         ),
-                        registration_nationality=[
+                        registration_nationality=(
                             RegistrationNationality(
                                 value='Denmark'
                             ),
-                        ],
+                        ),
                         transport_means_type_code=TransportMeansTypeCode(
                             value='83'
                         ),
@@ -788,7 +788,7 @@ obj = TransportExecutionPlan(
                                 scheme_agency_name='UN'
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 9, 20)
@@ -803,7 +803,7 @@ obj = TransportExecutionPlan(
                                     value=XmlTime(12, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     ),
                     planned_arrival_transport_event=PlannedArrivalTransportEvent(
                         location=Location(
@@ -813,7 +813,7 @@ obj = TransportExecutionPlan(
                                 scheme_agency_name='UN'
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 1)
@@ -828,11 +828,11 @@ obj = TransportExecutionPlan(
                                     value=XmlTime(12, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     )
                 ),
-            ],
-            transport_handling_unit=[
+            ),
+            transport_handling_unit=(
                 TransportHandlingUnit(
                     id=Id(
                         value='CON_THU_1'
@@ -849,12 +849,12 @@ obj = TransportExecutionPlan(
                     total_package_quantity=TotalPackageQuantity(
                         value=Decimal(10)
                     ),
-                    shipping_marks=[
+                    shipping_marks=(
                         ShippingMarks(
                             value='General Cargo'
                         ),
-                    ],
-                    transport_equipment=[
+                    ),
+                    transport_equipment=(
                         TransportEquipment(
                             id=Id(
                                 value='CON_TE_1'
@@ -871,11 +871,11 @@ obj = TransportExecutionPlan(
                             refrigerated_indicator=RefrigeratedIndicator(
                                 value=False
                             ),
-                            description=[
+                            description=(
                                 Description(
                                     value='SomeDescription'
                                 ),
-                            ],
+                            ),
                             gross_weight_measure=GrossWeightMeasure(
                                 value=Decimal(25000),
                                 unit_code='KGM'
@@ -887,7 +887,7 @@ obj = TransportExecutionPlan(
                             power_indicator=PowerIndicator(
                                 value=False
                             ),
-                            measurement_dimension=[
+                            measurement_dimension=(
                                 MeasurementDimension(
                                     attribute_id=AttributeId(
                                         value='Length'
@@ -915,8 +915,8 @@ obj = TransportExecutionPlan(
                                         unit_code='MTR'
                                     )
                                 ),
-                            ],
-                            package=[
+                            ),
+                            package=(
                                 Package(
                                     id=Id(
                                         value='CON_P_1'
@@ -927,25 +927,25 @@ obj = TransportExecutionPlan(
                                     packaging_type_code=PackagingTypeCode(
                                         value='PL'
                                     ),
-                                    goods_item=[
+                                    goods_item=(
                                         GoodsItem(
-                                            item=[
+                                            item=(
                                                 Item(
-                                                    commodity_classification=[
+                                                    commodity_classification=(
                                                         CommodityClassification(
                                                             cargo_type_code=CargoTypeCode(
                                                                 value='12'
                                                             )
                                                         ),
-                                                    ]
+                                                    )
                                                 ),
-                                            ]
+                                            )
                                         ),
-                                    ]
+                                    )
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
                 TransportHandlingUnit(
                     id=Id(
@@ -963,12 +963,12 @@ obj = TransportExecutionPlan(
                     total_package_quantity=TotalPackageQuantity(
                         value=Decimal(10)
                     ),
-                    shipping_marks=[
+                    shipping_marks=(
                         ShippingMarks(
                             value='General Cargo'
                         ),
-                    ],
-                    transport_equipment=[
+                    ),
+                    transport_equipment=(
                         TransportEquipment(
                             id=Id(
                                 value='CON_TE_2'
@@ -985,11 +985,11 @@ obj = TransportExecutionPlan(
                             refrigerated_indicator=RefrigeratedIndicator(
                                 value=False
                             ),
-                            description=[
+                            description=(
                                 Description(
                                     value='SomeDescription'
                                 ),
-                            ],
+                            ),
                             gross_weight_measure=GrossWeightMeasure(
                                 value=Decimal(25000),
                                 unit_code='KGM'
@@ -1001,7 +1001,7 @@ obj = TransportExecutionPlan(
                             power_indicator=PowerIndicator(
                                 value=False
                             ),
-                            measurement_dimension=[
+                            measurement_dimension=(
                                 MeasurementDimension(
                                     attribute_id=AttributeId(
                                         value='Length'
@@ -1029,8 +1029,8 @@ obj = TransportExecutionPlan(
                                         unit_code='MTR'
                                     )
                                 ),
-                            ],
-                            package=[
+                            ),
+                            package=(
                                 Package(
                                     id=Id(
                                         value='CON_P_2'
@@ -1041,27 +1041,27 @@ obj = TransportExecutionPlan(
                                     packaging_type_code=PackagingTypeCode(
                                         value='PL'
                                     ),
-                                    goods_item=[
+                                    goods_item=(
                                         GoodsItem(
-                                            item=[
+                                            item=(
                                                 Item(
-                                                    commodity_classification=[
+                                                    commodity_classification=(
                                                         CommodityClassification(
                                                             cargo_type_code=CargoTypeCode(
                                                                 value='12'
                                                             )
                                                         ),
-                                                    ]
+                                                    )
                                                 ),
-                                            ]
+                                            )
                                         ),
-                                    ]
+                                    )
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

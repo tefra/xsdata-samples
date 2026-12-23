@@ -66,11 +66,11 @@ obj = OrderChange(
     sequence_number_id=SequenceNumberId(
         value='1'
     ),
-    note=[
+    note=(
         Note(
             value='Information text for the whole order change'
         ),
-    ],
+    ),
     order_reference=OrderReference(
         id=Id(
             value='34'
@@ -83,7 +83,7 @@ obj = OrderChange(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='7300070011115',
@@ -96,14 +96,14 @@ obj = OrderChange(
                         value='PartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Johnssons byggvaror'
                     )
                 ),
-            ]
+            )
         )
     ),
     seller_supplier_party=SellerSupplierParty(
@@ -113,29 +113,29 @@ obj = OrderChange(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='SellerPartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Moderna Produkter AB'
                     )
                 ),
-            ]
+            )
         )
     ),
-    order_line=[
+    order_line=(
         OrderLine(
-            note=[
+            note=(
                 Note(
                     value='Freetext note on line 1'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='1'
@@ -163,7 +163,7 @@ obj = OrderChange(
                 accounting_cost_code=AccountingCostCode(
                     value='ProjectID123'
                 ),
-                delivery=[
+                delivery=(
                     Delivery(
                         requested_delivery_period=RequestedDeliveryPeriod(
                             start_date=StartDate(
@@ -174,9 +174,9 @@ obj = OrderChange(
                             )
                         )
                     ),
-                ],
+                ),
                 originator_party=OriginatorParty(
-                    party_identification=[
+                    party_identification=(
                         PartyIdentification(
                             id=Id(
                                 value='EmployeeXXX',
@@ -184,14 +184,14 @@ obj = OrderChange(
                                 scheme_agency_id='ZZZ'
                             )
                         ),
-                    ],
-                    party_name=[
+                    ),
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='Josef K.'
                             )
                         ),
-                    ]
+                    )
                 ),
                 price=Price(
                     price_amount=PriceAmount(
@@ -204,11 +204,11 @@ obj = OrderChange(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Red paint'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Falu Rödfärg'
                     ),
@@ -224,7 +224,7 @@ obj = OrderChange(
                             scheme_agency_id='6'
                         )
                     ),
-                    additional_item_property=[
+                    additional_item_property=(
                         AdditionalItemProperty(
                             name=Name(
                                 value='Paint type'
@@ -241,9 +241,9 @@ obj = OrderChange(
                                 value='Water'
                             )
                         ),
-                    ]
+                    )
                 )
             )
         ),
-    ]
+    )
 )

@@ -194,13 +194,13 @@ obj = Waybill(
         currency_id='USD'
     ),
     consignor_party=ConsignorParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consortial'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Boston Road'
@@ -245,13 +245,13 @@ obj = Waybill(
         )
     ),
     carrier_party=CarrierParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='United Airfreight'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             id=Id(
                 value='Freight Bookings'
@@ -265,13 +265,13 @@ obj = Waybill(
         )
     ),
     freight_forwarder_party=FreightForwarderParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='One-Stop Forwarders'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             postbox=Postbox(
                 value='99043'
@@ -348,23 +348,23 @@ obj = Waybill(
             value=Decimal('1200.00'),
             currency_id='USD'
         ),
-        special_instructions=[
+        special_instructions=(
             SpecialInstructions(
                 value="Beeswax becomes liquid at 50'C"
             ),
-        ],
-        consignment=[
+        ),
+        consignment=(
             Consignment(
                 id=Id(
                     value='2005US12345678998765432112345678',
                     scheme_name='Unique Consignment Reference',
                     scheme_agency_name='WCO'
                 ),
-                tariff_description=[
+                tariff_description=(
                     TariffDescription(
                         value='Beeswax, other insect waxes and spermacetti'
                     ),
-                ],
+                ),
                 tariff_code=TariffCode(
                     value='15219000'
                 ),
@@ -372,13 +372,13 @@ obj = Waybill(
                     value=False
                 ),
                 consignee_party=ConsigneeParty(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='IYT Corporation'
                             )
                         ),
-                    ],
+                    ),
                     postal_address=PostalAddress(
                         street_name=StreetName(
                             value='Avon Way'
@@ -398,13 +398,13 @@ obj = Waybill(
                         country_subentity=CountrySubentity(
                             value='Avon'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='3rd Floor, Room 5'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -427,13 +427,13 @@ obj = Waybill(
                     )
                 ),
                 notify_party=NotifyParty(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='IYT Corporation'
                             )
                         ),
-                    ],
+                    ),
                     postal_address=PostalAddress(
                         street_name=StreetName(
                             value='Avon Way'
@@ -453,13 +453,13 @@ obj = Waybill(
                         country_subentity=CountrySubentity(
                             value='Avon'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='3rd Floor, Room 5'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -482,13 +482,13 @@ obj = Waybill(
                     )
                 ),
                 final_delivery_party=FinalDeliveryParty(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='The Terminus'
                             )
                         ),
-                    ],
+                    ),
                     postal_address=PostalAddress(
                         street_name=StreetName(
                             value='Avon Way'
@@ -508,13 +508,13 @@ obj = Waybill(
                         country_subentity=CountrySubentity(
                             value='Avon'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='3rd Floor, Room 5'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -570,7 +570,7 @@ obj = Waybill(
                             value=XmlTime(18, 0, 0, 0, 0)
                         )
                     ),
-                    contract_document_reference=[
+                    contract_document_reference=(
                         ContractDocumentReference(
                             id=Id(
                                 value='normalizedString'
@@ -590,14 +590,14 @@ obj = Waybill(
                             document_type=DocumentType(
                                 value='String'
                             ),
-                            xpath=[
+                            xpath=(
                                 Xpath(
                                     value='String'
                                 ),
                                 Xpath(
                                     value='String'
                                 ),
-                            ],
+                            ),
                             attachment=Attachment(
                                 embedded_document_binary_object=EmbeddedDocumentBinaryObject(
                                     value=b'R0lGODlhcgGSALMAAAQCAEMmCZtuMFQxDS8b',
@@ -638,14 +638,14 @@ obj = Waybill(
                             document_type=DocumentType(
                                 value='String'
                             ),
-                            xpath=[
+                            xpath=(
                                 Xpath(
                                     value='String'
                                 ),
                                 Xpath(
                                     value='String'
                                 ),
-                            ],
+                            ),
                             attachment=Attachment(
                                 embedded_document_binary_object=EmbeddedDocumentBinaryObject(
                                     value=b'R0lGODlhcgGSALMAAAQCAEMmCZtuMFQxDS8b',
@@ -667,7 +667,7 @@ obj = Waybill(
                                 )
                             )
                         ),
-                    ]
+                    )
                 ),
                 original_despatch_transportation_service=OriginalDespatchTransportationService(
                     transport_service_code=TransportServiceCode(
@@ -689,30 +689,30 @@ obj = Waybill(
                             scheme_id='UN/LOCODE',
                             scheme_agency_id='6'
                         ),
-                        description=[
+                        description=(
                             Description(
                                 value='Bristol'
                             ),
-                        ]
+                        )
                     )
                 ),
                 payment_terms=PaymentTerms(
-                    payment_means_id=[
+                    payment_means_id=(
                         PaymentMeansId(
                             value='Bankers Cheque'
                         ),
-                    ]
+                    )
                 ),
-                freight_allowance_charge=[
+                freight_allowance_charge=(
                     FreightAllowanceCharge(
                         charge_indicator=ChargeIndicator(
                             value=True
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Freight charges'
                             ),
-                        ],
+                        ),
                         sequence_numeric=SequenceNumeric(
                             value=Decimal(1)
                         ),
@@ -728,11 +728,11 @@ obj = Waybill(
                         allowance_charge_reason_code=AllowanceChargeReasonCode(
                             value='79'
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Sundry discount'
                             ),
-                        ],
+                        ),
                         multiplier_factor_numeric=MultiplierFactorNumeric(
                             value=Decimal('0.05')
                         ),
@@ -748,10 +748,10 @@ obj = Waybill(
                             currency_id='USD'
                         )
                     ),
-                ]
+                )
             ),
-        ],
-        goods_item=[
+        ),
+        goods_item=(
             GoodsItem(
                 id=Id(
                     value='1'
@@ -759,11 +759,11 @@ obj = Waybill(
                 sequence_number_id=SequenceNumberId(
                     value='1'
                 ),
-                description=[
+                description=(
                     Description(
                         value='Acme beeswax'
                     ),
-                ],
+                ),
                 hazardous_risk_indicator=HazardousRiskIndicator(
                     value=False
                 ),
@@ -819,13 +819,13 @@ obj = Waybill(
                 customs_tariff_quantity=CustomsTariffQuantity(
                     value=Decimal(1000)
                 ),
-                item=[
+                item=(
                     Item(
-                        description=[
+                        description=(
                             Description(
                                 value='Beeswax'
                             ),
-                        ],
+                        ),
                         name=Name(
                             value='Acme Beeswax'
                         ),
@@ -848,10 +848,10 @@ obj = Waybill(
                             )
                         )
                     ),
-                ]
+                )
             ),
-        ],
-        shipment_stage=[
+        ),
+        shipment_stage=(
             ShipmentStage(
                 id=Id(
                     value='1'
@@ -884,22 +884,22 @@ obj = Waybill(
                         value=XmlTime(16, 0, 0, 0, 0)
                     )
                 ),
-                carrier_party=[
+                carrier_party=(
                     CarrierParty(
-                        party_name=[
+                        party_name=(
                             PartyName(
                                 name=Name(
                                     value='Keep On Trucking'
                                 )
                             ),
-                        ],
+                        ),
                         contact=Contact(
                             telephone=Telephone(
                                 value='+1 36222 33847'
                             )
                         )
                     ),
-                ],
+                ),
                 transport_means=TransportMeans(
                     road_transport=RoadTransport(
                         license_plate_id=LicensePlateId(
@@ -934,15 +934,15 @@ obj = Waybill(
                         value=XmlTime(23, 20, 0, 0, 0)
                     )
                 ),
-                carrier_party=[
+                carrier_party=(
                     CarrierParty(
-                        party_name=[
+                        party_name=(
                             PartyName(
                                 name=Name(
                                     value='United Airfreight'
                                 )
                             ),
-                        ],
+                        ),
                         contact=Contact(
                             id=Id(
                                 value='Freight Bookings'
@@ -955,7 +955,7 @@ obj = Waybill(
                             )
                         )
                     ),
-                ],
+                ),
                 transport_means=TransportMeans(
                     journey_id=JourneyId(
                         value='UA 1234'
@@ -972,11 +972,11 @@ obj = Waybill(
                         scheme_id='UN/LOCODE',
                         scheme_agency_id='6'
                     ),
-                    description=[
+                    description=(
                         Description(
                             value='Boston Airport'
                         ),
-                    ]
+                    )
                 ),
                 unloading_port_location=UnloadingPortLocation(
                     id=Id(
@@ -984,11 +984,11 @@ obj = Waybill(
                         scheme_id='UN/LOCODE',
                         scheme_agency_id='6'
                     ),
-                    description=[
+                    description=(
                         Description(
                             value='Bristol Airport'
                         ),
-                    ]
+                    )
                 ),
                 transship_port_location=TransshipPortLocation(
                     id=Id(
@@ -996,14 +996,14 @@ obj = Waybill(
                         scheme_id='UN/LOCODE',
                         scheme_agency_id='6'
                     ),
-                    description=[
+                    description=(
                         Description(
                             value='Heathrow Apt/London'
                         ),
-                    ]
+                    )
                 )
             ),
-        ],
+        ),
         delivery=Delivery(
             quantity=Quantity(
                 value=Decimal(1)
@@ -1036,13 +1036,13 @@ obj = Waybill(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
@@ -1072,13 +1072,13 @@ obj = Waybill(
                 )
             ),
             delivery_party=DeliveryParty(
-                party_name=[
+                party_name=(
                     PartyName(
                         name=Name(
                             value='The Terminus'
                         )
                     ),
-                ],
+                ),
                 contact=Contact(
                     name=Name(
                         value='S Massiah'
@@ -1130,13 +1130,13 @@ obj = Waybill(
                     )
                 ),
                 despatch_party=DespatchParty(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='Consortial'
                             )
                         ),
-                    ]
+                    )
                 ),
                 contact=Contact(
                     name=Name(
@@ -1154,7 +1154,7 @@ obj = Waybill(
                 )
             )
         ),
-        transport_handling_unit=[
+        transport_handling_unit=(
             TransportHandlingUnit(
                 id=Id(
                     value='1'
@@ -1173,7 +1173,7 @@ obj = Waybill(
                 total_package_quantity=TotalPackageQuantity(
                     value=Decimal(10)
                 ),
-                actual_package=[
+                actual_package=(
                     ActualPackage(
                         quantity=Quantity(
                             value=Decimal(10)
@@ -1184,9 +1184,9 @@ obj = Waybill(
                             list_agency_id='6'
                         )
                     ),
-                ]
+                )
             ),
-        ],
+        ),
         origin_address=OriginAddress(
             street_name=StreetName(
                 value='Boston Road'
@@ -1221,11 +1221,11 @@ obj = Waybill(
                 scheme_id='UN/LOCODE',
                 scheme_agency_id='6'
             ),
-            description=[
+            description=(
                 Description(
                     value='Bristol'
                 ),
-            ]
+            )
         ),
         last_exit_port_location=LastExitPortLocation(
             id=Id(
@@ -1233,27 +1233,27 @@ obj = Waybill(
                 scheme_id='UN/LOCODE',
                 scheme_agency_id='6'
             ),
-            description=[
+            description=(
                 Description(
                     value='Boston'
                 ),
-            ]
+            )
         ),
         export_country=ExportCountry(
             identification_code=IdentificationCode(
                 value='US'
             )
         ),
-        freight_allowance_charge=[
+        freight_allowance_charge=(
             FreightAllowanceCharge(
                 charge_indicator=ChargeIndicator(
                     value=True
                 ),
-                allowance_charge_reason=[
+                allowance_charge_reason=(
                     AllowanceChargeReason(
                         value='Freight charges'
                     ),
-                ],
+                ),
                 sequence_numeric=SequenceNumeric(
                     value=Decimal(1)
                 ),
@@ -1269,11 +1269,11 @@ obj = Waybill(
                 allowance_charge_reason_code=AllowanceChargeReasonCode(
                     value='79'
                 ),
-                allowance_charge_reason=[
+                allowance_charge_reason=(
                     AllowanceChargeReason(
                         value='Sundry discount'
                     ),
-                ],
+                ),
                 multiplier_factor_numeric=MultiplierFactorNumeric(
                     value=Decimal('0.05')
                 ),
@@ -1289,9 +1289,9 @@ obj = Waybill(
                     currency_id='USD'
                 )
             ),
-        ]
+        )
     ),
-    document_reference=[
+    document_reference=(
         DocumentReference(
             id=Id(
                 value='AEG012345'
@@ -1320,8 +1320,8 @@ obj = Waybill(
                 value='Forwarding Instructions'
             )
         ),
-    ],
-    exchange_rate=[
+    ),
+    exchange_rate=(
         ExchangeRate(
             source_currency_code=SourceCurrencyCode(
                 value='USD'
@@ -1345,8 +1345,8 @@ obj = Waybill(
                 value=XmlDate(1967, 8, 13)
             )
         ),
-    ],
-    document_distribution=[
+    ),
+    document_distribution=(
         DocumentDistribution(
             print_qualifier=PrintQualifier(
                 value='Copies allowed'
@@ -1355,13 +1355,13 @@ obj = Waybill(
                 value=Decimal(5)
             ),
             party=Party(
-                party_name=[
+                party_name=(
                     PartyName(
                         name=Name(
                             value='Consortial'
                         )
                     ),
-                ],
+                ),
                 postal_address=PostalAddress(
                     street_name=StreetName(
                         value='Boston Road'
@@ -1414,13 +1414,13 @@ obj = Waybill(
                 value=Decimal(4)
             ),
             party=Party(
-                party_name=[
+                party_name=(
                     PartyName(
                         name=Name(
                             value='IYT Corporation'
                         )
                     ),
-                ],
+                ),
                 postal_address=PostalAddress(
                     street_name=StreetName(
                         value='Avon Way'
@@ -1440,13 +1440,13 @@ obj = Waybill(
                     country_subentity=CountrySubentity(
                         value='Avon'
                     ),
-                    address_line=[
+                    address_line=(
                         AddressLine(
                             line=Line(
                                 value='3rd Floor, Room 5'
                             )
                         ),
-                    ],
+                    ),
                     country=Country(
                         identification_code=IdentificationCode(
                             value='GB'
@@ -1469,5 +1469,5 @@ obj = Waybill(
                 )
             )
         ),
-    ]
+    )
 )

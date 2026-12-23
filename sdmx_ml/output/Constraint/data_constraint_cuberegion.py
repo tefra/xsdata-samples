@@ -21,37 +21,37 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         data_constraints=DataConstraintsType(
-            data_constraint=[
+            data_constraint=(
                 DataConstraintType(
                     id='EXR_CONSTRAINTS',
                     urn='urn:sdmx:org.sdmx.infomodel.registry.DataConstraint=ECB:EXR_CONSTRAINTS(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Allowed data constraints for the EXR dataflow.'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='ECB',
                     constraint_attachment=ConstraintAttachmentType(
-                        choice=[
+                        choice=(
                             ConstraintAttachmentType.Dataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)'
                             ),
-                        ]
+                        )
                     ),
-                    cube_region=[
+                    cube_region=(
                         CubeRegionType(
-                            key_value=[
+                            key_value=(
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='ATS',
                                             valid_from=XmlPeriod("2008")
@@ -241,11 +241,11 @@ obj = Structure(
                                         SimpleComponentValueType(
                                             value='BRL'
                                         ),
-                                    ],
+                                    ),
                                     id='CURRENCY_DENOM'
                                 ),
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='NRP0'
                                         ),
@@ -282,11 +282,11 @@ obj = Structure(
                                         SimpleComponentValueType(
                                             value='ERP0'
                                         ),
-                                    ],
+                                    ),
                                     id='EXR_TYPE'
                                 ),
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='P'
                                         ),
@@ -305,11 +305,11 @@ obj = Structure(
                                         SimpleComponentValueType(
                                             value='E'
                                         ),
-                                    ],
+                                    ),
                                     id='EXR_SUFFIX'
                                 ),
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='A'
                                         ),
@@ -325,11 +325,11 @@ obj = Structure(
                                         SimpleComponentValueType(
                                             value='M'
                                         ),
-                                    ],
+                                    ),
                                     id='FREQ'
                                 ),
                                 MemberSelectionType(
-                                    value_or_time_range=[
+                                    value_or_time_range=(
                                         SimpleComponentValueType(
                                             value='CHF'
                                         ),
@@ -492,14 +492,14 @@ obj = Structure(
                                         SimpleComponentValueType(
                                             value='BRL'
                                         ),
-                                    ],
+                                    ),
                                     id='CURRENCY'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         )
     )
 )

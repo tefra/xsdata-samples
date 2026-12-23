@@ -51,24 +51,24 @@ obj = ProductActivity(
     issue_date=IssueDate(
         value=XmlDate(2010, 4, 8)
     ),
-    note=[
+    note=(
         Note(
             value="Report about sales of goods in Beta Shop's shops located in Bologna."
         ),
-    ],
+    ),
     activity_period=ActivityPeriod(
         start_date=StartDate(
             value=XmlDate(2010, 4, 7)
         )
     ),
     sender_party=SenderParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='Beta Shop'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Via Emilia'
@@ -107,13 +107,13 @@ obj = ProductActivity(
         )
     ),
     receiver_party=ReceiverParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='Arancio Forniture spa'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             floor=Floor(
                 value='5'
@@ -160,7 +160,7 @@ obj = ProductActivity(
             )
         )
     ),
-    supply_chain_activity_data_line=[
+    supply_chain_activity_data_line=(
         SupplyChainActivityDataLine(
             id=Id(
                 value='1'
@@ -169,11 +169,11 @@ obj = ProductActivity(
                 value='SALES'
             ),
             activity_origin_location=ActivityOriginLocation(
-                description=[
+                description=(
                     Description(
                         value='Shop in the city center'
                     ),
-                ],
+                ),
                 address=Address(
                     street_name=StreetName(
                         value='Via Rizzoli'
@@ -197,18 +197,18 @@ obj = ProductActivity(
                     )
                 )
             ),
-            sales_item=[
+            sales_item=(
                 SalesItem(
                     quantity=Quantity(
                         value=Decimal(8),
                         unit_code='NAR'
                     ),
                     item=Item(
-                        description=[
+                        description=(
                             Description(
                                 value='shirt'
                             ),
-                        ],
+                        ),
                         buyers_item_identification=BuyersItemIdentification(
                             id=Id(
                                 value='SH009'
@@ -227,11 +227,11 @@ obj = ProductActivity(
                         unit_code='NAR'
                     ),
                     item=Item(
-                        description=[
+                        description=(
                             Description(
                                 value='trousers'
                             ),
-                        ],
+                        ),
                         buyers_item_identification=BuyersItemIdentification(
                             id=Id(
                                 value='TH009'
@@ -244,7 +244,7 @@ obj = ProductActivity(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

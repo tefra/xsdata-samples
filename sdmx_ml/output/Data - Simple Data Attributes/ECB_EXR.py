@@ -20,12 +20,12 @@ obj = StructureSpecificData(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='ANONYMOUS'
             ),
-        ],
-        structure=[
+        ),
+        structure=(
             StructureSpecificDataStructureType(
                 provision_agreement_or_structure_usage_or_structure=PayloadStructureType.StructureUsage(
                     value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)'
@@ -34,17 +34,17 @@ obj = StructureSpecificData(
                 namespace='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0):ObsLevelDim:TIME_PERIOD',
                 dimension_at_observation=ObsDimensionsCodeType.TIME_PERIOD
             ),
-        ],
+        ),
         data_set_action=ActionType.INFORMATION,
         extracted=XmlDateTime(2021, 3, 8, 22, 5, 13),
         reporting_begin=XmlDateTime(1999, 1, 1, 0, 0, 0),
         reporting_end=XmlDateTime(2019, 1, 1, 23, 59, 59)
     ),
-    data_set=[
+    data_set=(
         DataSetType(
-            choice=[
+            choice=(
                 SeriesType(
-                    obs=[
+                    obs=(
                         ObsType(
                             time_period=XmlPeriod("1999"),
                             local_attributes={
@@ -192,7 +192,7 @@ obj = StructureSpecificData(
                                 'OBS_STATUS': 'A',
                             }
                         ),
-                    ],
+                    ),
                     local_attributes={
                         'FREQ': 'A',
                         'CURRENCY': 'CAD',
@@ -210,7 +210,7 @@ obj = StructureSpecificData(
                     }
                 ),
                 SeriesType(
-                    obs=[
+                    obs=(
                         ObsType(
                             time_period=XmlPeriod("1999"),
                             local_attributes={
@@ -358,7 +358,7 @@ obj = StructureSpecificData(
                                 'OBS_STATUS': 'A',
                             }
                         ),
-                    ],
+                    ),
                     local_attributes={
                         'FREQ': 'A',
                         'CURRENCY': 'CAD',
@@ -376,7 +376,7 @@ obj = StructureSpecificData(
                     }
                 ),
                 SeriesType(
-                    obs=[
+                    obs=(
                         ObsType(
                             time_period=XmlPeriod("1999"),
                             local_attributes={
@@ -524,7 +524,7 @@ obj = StructureSpecificData(
                                 'OBS_STATUS': 'A',
                             }
                         ),
-                    ],
+                    ),
                     local_attributes={
                         'FREQ': 'A',
                         'CURRENCY': 'CHF',
@@ -542,7 +542,7 @@ obj = StructureSpecificData(
                     }
                 ),
                 SeriesType(
-                    obs=[
+                    obs=(
                         ObsType(
                             time_period=XmlPeriod("1999"),
                             local_attributes={
@@ -690,7 +690,7 @@ obj = StructureSpecificData(
                                 'OBS_STATUS': 'A',
                             }
                         ),
-                    ],
+                    ),
                     local_attributes={
                         'FREQ': 'A',
                         'CURRENCY': 'CHF',
@@ -708,7 +708,7 @@ obj = StructureSpecificData(
                     }
                 ),
                 SeriesType(
-                    obs=[
+                    obs=(
                         ObsType(
                             time_period=XmlPeriod("1999"),
                             local_attributes={
@@ -821,7 +821,7 @@ obj = StructureSpecificData(
                                 'OBS_STATUS': 'A',
                             }
                         ),
-                    ],
+                    ),
                     local_attributes={
                         'FREQ': 'A',
                         'CURRENCY': 'LTL',
@@ -839,7 +839,7 @@ obj = StructureSpecificData(
                     }
                 ),
                 SeriesType(
-                    obs=[
+                    obs=(
                         ObsType(
                             time_period=XmlPeriod("1999"),
                             local_attributes={
@@ -952,7 +952,7 @@ obj = StructureSpecificData(
                                 'OBS_STATUS': 'A',
                             }
                         ),
-                    ],
+                    ),
                     local_attributes={
                         'FREQ': 'A',
                         'CURRENCY': 'LTL',
@@ -969,8 +969,8 @@ obj = StructureSpecificData(
                         'UNIT_MULT': '0',
                     }
                 ),
-            ],
+            ),
             structure_ref='ECB_EXR_1_0'
         ),
-    ]
+    )
 )

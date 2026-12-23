@@ -84,11 +84,11 @@ obj = ExceptionCriteria(
     issue_date=IssueDate(
         value=XmlDate(2009, 12, 25)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     validity_period=ValidityPeriod(
         start_date=StartDate(
             value=XmlDate(2010, 3, 28)
@@ -98,20 +98,20 @@ obj = ExceptionCriteria(
         )
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='6903148000007'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consortial'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Busy Street'
@@ -131,20 +131,20 @@ obj = ExceptionCriteria(
             country_subentity=CountrySubentity(
                 value='Heremouthshire'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='The Roundabout'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Farthing Purchasing Consortium'
@@ -152,11 +152,11 @@ obj = ExceptionCriteria(
                 company_id=CompanyId(
                     value='175 269 2355'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='N/A'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='VAT'
@@ -166,7 +166,7 @@ obj = ExceptionCriteria(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mrs Bouquet'
@@ -183,20 +183,20 @@ obj = ExceptionCriteria(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='2203148000007'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='IYT Corporation'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Avon Way'
@@ -216,20 +216,20 @@ obj = ExceptionCriteria(
             country_subentity=CountrySubentity(
                 value='Avon'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='3rd Floor, Room 5'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Bridgtow District Council'
@@ -237,11 +237,11 @@ obj = ExceptionCriteria(
                 company_id=CompanyId(
                     value='12356478'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='Local Authority'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='UK VAT'
@@ -251,7 +251,7 @@ obj = ExceptionCriteria(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mr Fred Churchill'
@@ -269,27 +269,27 @@ obj = ExceptionCriteria(
     ),
     buyer_customer_party=BuyerCustomerParty(
         party=Party(
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='2203148000007'
                     )
                 ),
-            ]
+            )
         )
     ),
     seller_supplier_party=SellerSupplierParty(
         party=Party(
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='6903148000007'
                     )
                 ),
-            ]
+            )
         )
     ),
-    exception_criteria_line=[
+    exception_criteria_line=(
         ExceptionCriteriaLine(
             id=Id(
                 value='exceptionCriteriaLineID'
@@ -318,13 +318,13 @@ obj = ExceptionCriteria(
                     value=XmlDate(2010, 8, 29)
                 )
             ),
-            supply_item=[
+            supply_item=(
                 SupplyItem(
-                    description=[
+                    description=(
                         Description(
                             value='Acme beeswax'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='beeswax'
                     ),
@@ -344,7 +344,7 @@ obj = ExceptionCriteria(
                         )
                     )
                 ),
-            ]
+            )
         ),
         ExceptionCriteriaLine(
             id=Id(
@@ -374,7 +374,7 @@ obj = ExceptionCriteria(
                     value=XmlDate(2010, 5, 29)
                 )
             ),
-            supply_item=[
+            supply_item=(
                 SupplyItem(
                     standard_item_identification=StandardItemIdentification(
                         id=Id(
@@ -382,7 +382,7 @@ obj = ExceptionCriteria(
                         )
                     )
                 ),
-            ]
+            )
         ),
         ExceptionCriteriaLine(
             id=Id(
@@ -409,7 +409,7 @@ obj = ExceptionCriteria(
                     value=XmlDate(2010, 6, 29)
                 )
             ),
-            supply_item=[
+            supply_item=(
                 SupplyItem(
                     standard_item_identification=StandardItemIdentification(
                         id=Id(
@@ -417,7 +417,7 @@ obj = ExceptionCriteria(
                         )
                     )
                 ),
-            ],
+            ),
             forecast_exception_criterion_line=ForecastExceptionCriterionLine(
                 forecast_purpose_code=ForecastPurposeCode(
                     value='SALES_FORECAST'
@@ -461,7 +461,7 @@ obj = ExceptionCriteria(
                     value=XmlDate(2010, 6, 29)
                 )
             ),
-            supply_item=[
+            supply_item=(
                 SupplyItem(
                     standard_item_identification=StandardItemIdentification(
                         id=Id(
@@ -469,7 +469,7 @@ obj = ExceptionCriteria(
                         )
                     )
                 ),
-            ],
+            ),
             forecast_exception_criterion_line=ForecastExceptionCriterionLine(
                 forecast_purpose_code=ForecastPurposeCode(
                     value='SALES_FORECAST'
@@ -485,5 +485,5 @@ obj = ExceptionCriteria(
                 )
             )
         ),
-    ]
+    )
 )

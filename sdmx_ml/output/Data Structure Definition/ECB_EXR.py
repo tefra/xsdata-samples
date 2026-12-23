@@ -33,37 +33,37 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         data_structures=DataStructuresType(
-            data_structure=[
+            data_structure=(
                 DataStructureType(
                     id='ECB_EXR',
                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=ECB:ECB_EXR(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Exchange Rates'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='ECB',
                     metadata_structure_components_or_data_structure_components=DataStructureComponents(
                         dimension_list=DimensionList(
                             urn='urn:sdmx:org.sdmx.infomodel.datastructure.DimensionDescriptor=ECB:ECB_EXR(1.0).DimensionDescriptor',
-                            dimension=[
+                            dimension=(
                                 Dimension(
                                     id='FREQ',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=ECB:ECB_EXR(1.0).FREQ',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).FREQ',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_FREQ(1.0)',
-                                        ]
+                                        )
                                     ),
                                     position=1
                                 ),
@@ -72,9 +72,9 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=ECB:ECB_EXR(1.0).CURRENCY',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).CURRENCY',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_CURRENCY(1.0)',
-                                        ]
+                                        )
                                     ),
                                     position=2
                                 ),
@@ -83,9 +83,9 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=ECB:ECB_EXR(1.0).CURRENCY_DENOM',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).CURRENCY_DENOM',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_CURRENCY(1.0)',
-                                        ]
+                                        )
                                     ),
                                     position=3
                                 ),
@@ -94,9 +94,9 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=ECB:ECB_EXR(1.0).EXR_TYPE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).EXR_TYPE',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_EXR_TYPE(1.0)',
-                                        ]
+                                        )
                                     ),
                                     position=4
                                 ),
@@ -105,13 +105,13 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Dimension=ECB:ECB_EXR(1.0).EXR_SUFFIX',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).EXR_SUFFIX',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_EXR_SUFFIX(1.0)',
-                                        ]
+                                        )
                                     ),
                                     position=5
                                 ),
-                            ],
+                            ),
                             time_dimension=TimeDimension(
                                 urn='urn:sdmx:org.sdmx.infomodel.datastructure.TimeDimension=ECB:ECB_EXR(1.0).TIME_PERIOD',
                                 concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).TIME_PERIOD',
@@ -122,11 +122,11 @@ obj = Structure(
                                 )
                             )
                         ),
-                        group=[
+                        group=(
                             Group(
                                 id='Group',
                                 urn='urn:sdmx:org.sdmx.infomodel.datastructure.GroupDimensionDescriptor=ECB:ECB_EXR(1.0).Group',
-                                group_dimension=[
+                                group_dimension=(
                                     GroupDimension(
                                         dimension_reference='CURRENCY'
                                     ),
@@ -139,27 +139,27 @@ obj = Structure(
                                     GroupDimension(
                                         dimension_reference='EXR_SUFFIX'
                                     ),
-                                ]
+                                )
                             ),
-                        ],
+                        ),
                         attribute_list=AttributeList(
                             urn='urn:sdmx:org.sdmx.infomodel.datastructure.AttributeDescriptor=ECB:ECB_EXR(1.0).AttributeDescriptor',
-                            attribute_or_metadata_attribute_usage=[
+                            attribute_or_metadata_attribute_usage=(
                                 Attribute2(
                                     id='TIME_FORMAT',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).TIME_FORMAT',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).TIME_FORMAT',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 min_length=3,
                                                 max_length=3
                                             ),
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -175,7 +175,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     ),
                                     usage=UsageType.MANDATORY
                                 ),
@@ -184,17 +184,17 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_STATUS',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_STATUS',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_OBS_STATUS(1.0)',
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             AttributeRelationshipType.Observation(
 
                                             ),
-                                        ]
+                                        )
                                     ),
                                     usage=UsageType.MANDATORY
                                 ),
@@ -203,18 +203,18 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_CONF',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_CONF',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_OBS_CONF(1.0)',
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             AttributeRelationshipType.Observation(
 
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -222,20 +222,20 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_PRE_BREAK',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_PRE_BREAK',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=15
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             AttributeRelationshipType.Observation(
 
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -243,20 +243,20 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).OBS_COM',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_COM',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=1050
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             AttributeRelationshipType.Observation(
 
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -264,16 +264,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).BREAKS',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).BREAKS',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=350
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -289,7 +289,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -297,13 +297,13 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COLLECTION',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).COLLECTION',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_COLLECTION(1.0)',
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -319,7 +319,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     ),
                                     usage=UsageType.MANDATORY
                                 ),
@@ -328,14 +328,14 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COMPILING_ORG',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).COMPILING_ORG',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_ORGANISATION(1.0)',
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -351,7 +351,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -359,14 +359,14 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).DISS_ORG',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).DISS_ORG',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_ORGANISATION(1.0)',
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -382,7 +382,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -390,16 +390,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).DOM_SER_IDS',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).DOM_SER_IDS',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=70
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -415,7 +415,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -423,16 +423,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_ECB',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).PUBL_ECB',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=1050
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -448,7 +448,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -456,16 +456,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_MU',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).PUBL_MU',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=1050
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -481,7 +481,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -489,16 +489,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).PUBL_PUBLIC',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).PUBL_PUBLIC',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=1050
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -514,7 +514,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -522,16 +522,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).UNIT_INDEX_BASE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).UNIT_INDEX_BASE',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=35
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='FREQ'
                                             ),
@@ -547,7 +547,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -555,16 +555,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COMPILATION',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).COMPILATION',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=1050
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -577,7 +577,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -585,16 +585,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).COVERAGE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).COVERAGE',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=350
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -607,7 +607,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -615,13 +615,13 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).DECIMALS',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).DECIMALS',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_DECIMALS(1.0)',
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -634,7 +634,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     ),
                                     usage=UsageType.MANDATORY
                                 ),
@@ -643,15 +643,15 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).NAT_TITLE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).NAT_TITLE',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=350
                                             ),
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -664,7 +664,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -672,13 +672,13 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).SOURCE_AGENCY',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).SOURCE_AGENCY',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_ORGANISATION(1.0)',
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -691,7 +691,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -699,16 +699,16 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).SOURCE_PUB',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).SOURCE_PUB',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=350
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -721,7 +721,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -729,17 +729,17 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).TITLE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).TITLE',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=200,
                                                 is_multi_lingual=True
                                             ),
-                                        ],
+                                        ),
                                         min_occurs=0,
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -752,7 +752,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     )
                                 ),
                                 Attribute2(
@@ -760,15 +760,15 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).TITLE_COMPL',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).TITLE_COMPL',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             TextFormatType(
                                                 max_length=1050
                                             ),
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -781,7 +781,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     ),
                                     usage=UsageType.MANDATORY
                                 ),
@@ -790,13 +790,13 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).UNIT',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).UNIT',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_UNIT(1.0)',
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -809,7 +809,7 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     ),
                                     usage=UsageType.MANDATORY
                                 ),
@@ -818,13 +818,13 @@ obj = Structure(
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.DataAttribute=ECB:ECB_EXR(1.0).UNIT_MULT',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).UNIT_MULT',
                                     local_representation=RepresentationType(
-                                        text_format_or_enumeration_or_enumeration_format=[
+                                        text_format_or_enumeration_or_enumeration_format=(
                                             'urn:sdmx:org.sdmx.infomodel.codelist.Codelist=ECB:CL_UNIT_MULT(1.0)',
-                                        ],
+                                        ),
                                         max_occurs=1
                                     ),
                                     attribute_relationship=AttributeRelationshipType(
-                                        choice=[
+                                        choice=(
                                             OptionalLocalDimensionReferenceType(
                                                 value='CURRENCY'
                                             ),
@@ -837,26 +837,26 @@ obj = Structure(
                                             OptionalLocalDimensionReferenceType(
                                                 value='EXR_SUFFIX'
                                             ),
-                                        ]
+                                        )
                                     ),
                                     usage=UsageType.MANDATORY
                                 ),
-                            ]
+                            )
                         ),
                         measure_list=MeasureList(
                             urn='urn:sdmx:org.sdmx.infomodel.datastructure.MeasureDescriptor=ECB:ECB_EXR(1.0).MeasureDescriptor',
-                            measure=[
+                            measure=(
                                 Measure(
                                     id='OBS_VALUE',
                                     urn='urn:sdmx:org.sdmx.infomodel.datastructure.Measure=ECB:ECB_EXR(1.0).OBS_VALUE',
                                     concept_identity='urn:sdmx:org.sdmx.infomodel.conceptscheme.Concept=ECB:ECB_CONCEPTS(1.0).OBS_VALUE',
                                     usage=UsageType.MANDATORY
                                 ),
-                            ]
+                            )
                         )
                     )
                 ),
-            ]
+            )
         )
     )
 )

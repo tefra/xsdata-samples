@@ -31,11 +31,11 @@ obj = TransportationStatusRequest(
             value='TEP_1'
         )
     ),
-    consignment=[
+    consignment=(
         Consignment(
             id=Id(
                 value='CON_1'
             )
         ),
-    ]
+    )
 )

@@ -80,11 +80,11 @@ obj = ForecastRevision(
     issue_time=IssueTime(
         value=XmlTime(12, 0, 1, 0)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     sequence_number_id=SequenceNumberId(
         value='1'
     ),
@@ -103,20 +103,20 @@ obj = ForecastRevision(
         )
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='6903148000007'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consortial'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Busy Street'
@@ -136,20 +136,20 @@ obj = ForecastRevision(
             country_subentity=CountrySubentity(
                 value='Heremouthshire'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='The Roundabout'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Farthing Purchasing Consortium'
@@ -157,11 +157,11 @@ obj = ForecastRevision(
                 company_id=CompanyId(
                     value='175 269 2355'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='N/A'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='VAT'
@@ -171,7 +171,7 @@ obj = ForecastRevision(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mrs Bouquet'
@@ -188,20 +188,20 @@ obj = ForecastRevision(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='2203148000007'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='IYT Corporation'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Avon Way'
@@ -221,20 +221,20 @@ obj = ForecastRevision(
             country_subentity=CountrySubentity(
                 value='Avon'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='3rd Floor, Room 5'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Bridgtow District Council'
@@ -242,11 +242,11 @@ obj = ForecastRevision(
                 company_id=CompanyId(
                     value='12356478'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='Local Authority'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='UK VAT'
@@ -256,7 +256,7 @@ obj = ForecastRevision(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mr Fred Churchill'
@@ -274,27 +274,27 @@ obj = ForecastRevision(
     ),
     buyer_customer_party=BuyerCustomerParty(
         party=Party(
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='0012345000359'
                     )
                 ),
-            ]
+            )
         )
     ),
     seller_supplier_party=SellerSupplierParty(
         party=Party(
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='0012345000058'
                     )
                 ),
-            ]
+            )
         )
     ),
-    forecast_revision_line=[
+    forecast_revision_line=(
         ForecastRevisionLine(
             id=Id(
                 value=''
@@ -325,11 +325,11 @@ obj = ForecastRevision(
                     unit_code='KGM'
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Acme beeswax'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='beeswax'
                     ),
@@ -346,5 +346,5 @@ obj = ForecastRevision(
                 )
             )
         ),
-    ]
+    )
 )

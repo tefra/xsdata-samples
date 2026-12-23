@@ -92,23 +92,23 @@ obj = CreditNote(
     tax_point_date=TaxPointDate(
         value=XmlDate(2005, 6, 21)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     accounting_supplier_party=AccountingSupplierParty(
         customer_assigned_account_id=CustomerAssignedAccountId(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -128,20 +128,20 @@ obj = CreditNote(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -149,11 +149,11 @@ obj = CreditNote(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -163,7 +163,7 @@ obj = CreditNote(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -188,13 +188,13 @@ obj = CreditNote(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -214,20 +214,20 @@ obj = CreditNote(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -235,11 +235,11 @@ obj = CreditNote(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -249,7 +249,7 @@ obj = CreditNote(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mr Fred Churchill'
@@ -266,7 +266,7 @@ obj = CreditNote(
             )
         )
     ),
-    tax_total=[
+    tax_total=(
         TaxTotal(
             tax_amount=TaxAmount(
                 value=Decimal('17.50'),
@@ -275,7 +275,7 @@ obj = CreditNote(
             tax_evidence_indicator=TaxEvidenceIndicator(
                 value=True
             ),
-            tax_subtotal=[
+            tax_subtotal=(
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
                         value=Decimal('100.00'),
@@ -299,9 +299,9 @@ obj = CreditNote(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ],
+    ),
     legal_monetary_total=LegalMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
             value=Decimal('100.00'),
@@ -316,16 +316,16 @@ obj = CreditNote(
             currency_id='GBP'
         )
     ),
-    credit_note_line=[
+    credit_note_line=(
         CreditNoteLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='as agreed on phone, the invoice should have been cancelled earlier, apologies'
                 ),
-            ],
+            ),
             credited_quantity=CreditedQuantity(
                 value=Decimal(100),
                 unit_code='KGM'
@@ -337,19 +337,19 @@ obj = CreditNote(
             tax_point_date=TaxPointDate(
                 value=XmlDate(2005, 6, 21)
             ),
-            discrepancy_response=[
+            discrepancy_response=(
                 DiscrepancyResponse(
                     reference_id=ReferenceId(
                         value='A00095678'
                     ),
-                    description=[
+                    description=(
                         Description(
                             value='invoice cancelation'
                         ),
-                    ]
+                    )
                 ),
-            ],
-            billing_reference=[
+            ),
+            billing_reference=(
                 BillingReference(
                     invoice_document_reference=InvoiceDocumentReference(
                         id=Id(
@@ -363,8 +363,8 @@ obj = CreditNote(
                         )
                     )
                 ),
-            ],
-            tax_total=[
+            ),
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('17.50'),
@@ -373,7 +373,7 @@ obj = CreditNote(
                     tax_evidence_indicator=TaxEvidenceIndicator(
                         value=True
                     ),
-                    tax_subtotal=[
+                    tax_subtotal=(
                         TaxSubtotal(
                             taxable_amount=TaxableAmount(
                                 value=Decimal('100.00'),
@@ -397,15 +397,15 @@ obj = CreditNote(
                                 )
                             )
                         ),
-                    ]
+                    )
                 ),
-            ],
+            ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Acme beeswax'
                     ),
-                ],
+                ),
                 name=Name(
                     value='beeswax'
                 ),
@@ -419,7 +419,7 @@ obj = CreditNote(
                         value='17589683'
                     )
                 ),
-                item_instance=[
+                item_instance=(
                     ItemInstance(
                         lot_identification=LotIdentification(
                             lot_number_id=LotNumberId(
@@ -430,7 +430,7 @@ obj = CreditNote(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -443,5 +443,5 @@ obj = CreditNote(
                 )
             )
         ),
-    ]
+    )
 )
