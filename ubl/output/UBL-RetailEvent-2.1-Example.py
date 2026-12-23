@@ -94,22 +94,22 @@ obj = RetailEvent(
     issue_time=IssueTime(
         value=XmlTime(12, 0, 1, 0)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     retail_event_name=RetailEventName(
         value='ACME NEW BRANCH OPENNING'
     ),
     retail_event_status_code=RetailEventStatusCode(
         value='PLANNED'
     ),
-    description=[
+    description=(
         Description(
             value='ACME NEW BRANCH will be opened in Brusells on May 12, 2010'
         ),
-    ],
+    ),
     period=Period(
         start_date=StartDate(
             value=XmlDate(2010, 5, 12)
@@ -119,20 +119,20 @@ obj = RetailEvent(
         )
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='6903148000007'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consortial'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Busy Street'
@@ -152,20 +152,20 @@ obj = RetailEvent(
             country_subentity=CountrySubentity(
                 value='Heremouthshire'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='The Roundabout'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Farthing Purchasing Consortium'
@@ -173,11 +173,11 @@ obj = RetailEvent(
                 company_id=CompanyId(
                     value='175 269 2355'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='N/A'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='VAT'
@@ -187,7 +187,7 @@ obj = RetailEvent(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mrs Bouquet'
@@ -204,20 +204,20 @@ obj = RetailEvent(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='2203148000007'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='IYT Corporation'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Avon Way'
@@ -237,20 +237,20 @@ obj = RetailEvent(
             country_subentity=CountrySubentity(
                 value='Avon'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='3rd Floor, Room 5'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Bridgtow District Council'
@@ -258,11 +258,11 @@ obj = RetailEvent(
                 company_id=CompanyId(
                     value='12356478'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='Local Authority'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='UK VAT'
@@ -272,7 +272,7 @@ obj = RetailEvent(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mr Fred Churchill'
@@ -290,24 +290,24 @@ obj = RetailEvent(
     ),
     buyer_customer_party=BuyerCustomerParty(
         party=Party(
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='0012345000359'
                     )
                 ),
-            ]
+            )
         )
     ),
     seller_supplier_party=SellerSupplierParty(
         party=Party(
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='0012345000058'
                     )
                 ),
-            ]
+            )
         )
     ),
     promotional_event=PromotionalEvent(
@@ -320,12 +320,12 @@ obj = RetailEvent(
         latest_proposal_acceptance_date=LatestProposalAcceptanceDate(
             value=XmlDate(2010, 1, 6)
         ),
-        promotional_specification=[
+        promotional_specification=(
             PromotionalSpecification(
                 specification_id=SpecificationId(
                     value='ACME_STROP_0023823'
                 ),
-                promotional_event_line_item=[
+                promotional_event_line_item=(
                     PromotionalEventLineItem(
                         amount=Amount(
                             value=Decimal('100.0'),
@@ -340,7 +340,7 @@ obj = RetailEvent(
                                     value='ACME_BR_BE_0023'
                                 )
                             ),
-                            retail_planned_impact=[
+                            retail_planned_impact=(
                                 RetailPlannedImpact(
                                     amount=Amount(
                                         value=Decimal('0.0'),
@@ -361,13 +361,13 @@ obj = RetailEvent(
                                         )
                                     )
                                 ),
-                            ],
+                            ),
                             supply_item=SupplyItem(
-                                description=[
+                                description=(
                                     Description(
                                         value='Acme knitwear scarf'
                                     ),
-                                ],
+                                ),
                                 name=Name(
                                     value='scarf'
                                 ),
@@ -389,8 +389,8 @@ obj = RetailEvent(
                             )
                         )
                     ),
-                ],
-                event_tactic=[
+                ),
+                event_tactic=(
                     EventTactic(
                         event_tactic_enumeration=EventTacticEnumeration(
                             display_tactic_type_code=DisplayTacticTypeCode(
@@ -406,8 +406,8 @@ obj = RetailEvent(
                             )
                         )
                     ),
-                ]
+                )
             ),
-        ]
+        )
     )
 )

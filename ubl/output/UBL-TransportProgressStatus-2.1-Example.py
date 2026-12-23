@@ -58,7 +58,7 @@ obj = TransportProgressStatus(
         value=True
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673821325',
@@ -66,14 +66,14 @@ obj = TransportProgressStatus(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='ARRIVA'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -87,7 +87,7 @@ obj = TransportProgressStatus(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827641',
@@ -95,14 +95,14 @@ obj = TransportProgressStatus(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='NECOSS'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -116,7 +116,7 @@ obj = TransportProgressStatus(
         )
     ),
     source_issuer_party=SourceIssuerParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673821325',
@@ -124,14 +124,14 @@ obj = TransportProgressStatus(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='ARRIVA'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -166,7 +166,7 @@ obj = TransportProgressStatus(
             )
         )
     ),
-    transport_schedule=[
+    transport_schedule=(
         TransportSchedule(
             sequence_numeric=SequenceNumeric(
                 value=Decimal(1)
@@ -198,7 +198,7 @@ obj = TransportProgressStatus(
                 )
             ),
             estimated_arrival_transport_event=EstimatedArrivalTransportEvent(
-                period=[
+                period=(
                     Period(
                         start_date=StartDate(
                             value=XmlDate(2011, 10, 3)
@@ -213,8 +213,8 @@ obj = TransportProgressStatus(
                             value=XmlTime(18, 35, 10, 0, 60)
                         )
                     ),
-                ]
+                )
             )
         ),
-    ]
+    )
 )

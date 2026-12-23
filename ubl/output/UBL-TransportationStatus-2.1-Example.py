@@ -36,24 +36,24 @@ obj = TransportationStatus(
     transport_execution_status_code=TransportExecutionStatusCode(
         value='35'
     ),
-    consignment=[
+    consignment=(
         Consignment(
             id=Id(
                 value='CON_1'
             ),
-            transport_handling_unit=[
+            transport_handling_unit=(
                 TransportHandlingUnit(
                     id=Id(
                         value='CON_THU_1'
                     ),
-                    transport_equipment=[
+                    transport_equipment=(
                         TransportEquipment(
                             id=Id(
                                 value='CON_TE_1'
                             )
                         ),
-                    ],
-                    status=[
+                    ),
+                    status=(
                         Status(
                             condition_code=ConditionCode(
                                 value='4'
@@ -61,17 +61,17 @@ obj = TransportationStatus(
                             status_reason_code=StatusReasonCode(
                                 value='23'
                             ),
-                            status_reason=[
+                            status_reason=(
                                 StatusReason(
                                     value='Reefer container lost power - cargo of fish destroyed'
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
-    ],
+    ),
     transport_execution_plan_document_reference=TransportExecutionPlanDocumentReference(
         id=Id(
             value='TEP_1'

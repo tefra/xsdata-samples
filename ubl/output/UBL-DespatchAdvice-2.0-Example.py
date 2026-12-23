@@ -97,12 +97,12 @@ obj = DespatchAdvice(
     despatch_advice_type_code=DespatchAdviceTypeCode(
         value='delivery'
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
-    order_reference=[
+    ),
+    order_reference=(
         OrderReference(
             id=Id(
                 value='AEG012345'
@@ -117,19 +117,19 @@ obj = DespatchAdvice(
                 value=XmlDate(2005, 6, 20)
             )
         ),
-    ],
+    ),
     despatch_supplier_party=DespatchSupplierParty(
         customer_assigned_account_id=CustomerAssignedAccountId(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -149,20 +149,20 @@ obj = DespatchAdvice(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -170,11 +170,11 @@ obj = DespatchAdvice(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -184,7 +184,7 @@ obj = DespatchAdvice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -209,13 +209,13 @@ obj = DespatchAdvice(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -235,20 +235,20 @@ obj = DespatchAdvice(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -256,11 +256,11 @@ obj = DespatchAdvice(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -270,7 +270,7 @@ obj = DespatchAdvice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mr Fred Churchill'
@@ -291,13 +291,13 @@ obj = DespatchAdvice(
         id=Id(
             value='1'
         ),
-        consignment=[
+        consignment=(
             Consignment(
                 id=Id(
                     value='1'
                 )
             ),
-        ],
+        ),
         delivery=Delivery(
             delivery_address=DeliveryAddress(
                 street_name=StreetName(
@@ -318,13 +318,13 @@ obj = DespatchAdvice(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
@@ -347,16 +347,16 @@ obj = DespatchAdvice(
             )
         )
     ),
-    despatch_line=[
+    despatch_line=(
         DespatchLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='Mrs Green agreed to waive charge'
                 ),
-            ],
+            ),
             line_status_code=LineStatusCode(
                 value='NoStatus'
             ),
@@ -368,12 +368,12 @@ obj = DespatchAdvice(
                 value=Decimal(10),
                 unit_code='KGM'
             ),
-            backorder_reason=[
+            backorder_reason=(
                 BackorderReason(
                     value='lack of stock as explained on telephone today'
                 ),
-            ],
-            order_line_reference=[
+            ),
+            order_line_reference=(
                 OrderLineReference(
                     line_id=LineId(
                         value='1'
@@ -396,13 +396,13 @@ obj = DespatchAdvice(
                         )
                     )
                 ),
-            ],
+            ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Acme beeswax'
                     ),
-                ],
+                ),
                 name=Name(
                     value='beeswax'
                 ),
@@ -416,7 +416,7 @@ obj = DespatchAdvice(
                         value='17589683'
                     )
                 ),
-                item_instance=[
+                item_instance=(
                     ItemInstance(
                         lot_identification=LotIdentification(
                             lot_number_id=LotNumberId(
@@ -427,8 +427,8 @@ obj = DespatchAdvice(
                             )
                         )
                     ),
-                ]
+                )
             )
         ),
-    ]
+    )
 )

@@ -49,7 +49,7 @@ obj = TransportServiceDescriptionRequest(
         value=XmlTime(11, 1, 10, 0, 60)
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827000',
@@ -57,14 +57,14 @@ obj = TransportServiceDescriptionRequest(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consignor'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -78,7 +78,7 @@ obj = TransportServiceDescriptionRequest(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827641',
@@ -86,14 +86,14 @@ obj = TransportServiceDescriptionRequest(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='NECOSS'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -106,12 +106,12 @@ obj = TransportServiceDescriptionRequest(
             )
         )
     ),
-    transportation_service=[
+    transportation_service=(
         TransportationService(
             transport_service_code=TransportServiceCode(
                 value='3'
             ),
-            transport_equipment=[
+            transport_equipment=(
                 TransportEquipment(
                     id=Id(
                         value='1'
@@ -119,7 +119,7 @@ obj = TransportServiceDescriptionRequest(
                     transport_equipment_type_code=TransportEquipmentTypeCode(
                         value='CN'
                     ),
-                    measurement_dimension=[
+                    measurement_dimension=(
                         MeasurementDimension(
                             attribute_id=AttributeId(
                                 value='Length'
@@ -147,7 +147,7 @@ obj = TransportServiceDescriptionRequest(
                                 unit_code='MTR'
                             )
                         ),
-                    ]
+                    )
                 ),
                 TransportEquipment(
                     id=Id(
@@ -156,7 +156,7 @@ obj = TransportServiceDescriptionRequest(
                     transport_equipment_type_code=TransportEquipmentTypeCode(
                         value='CN'
                     ),
-                    measurement_dimension=[
+                    measurement_dimension=(
                         MeasurementDimension(
                             attribute_id=AttributeId(
                                 value='Length'
@@ -184,10 +184,10 @@ obj = TransportServiceDescriptionRequest(
                                 unit_code='MTR'
                             )
                         ),
-                    ]
+                    )
                 ),
-            ],
-            shipment_stage=[
+            ),
+            shipment_stage=(
                 ShipmentStage(
                     id=Id(
                         value='1'
@@ -213,7 +213,7 @@ obj = TransportServiceDescriptionRequest(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 3)
@@ -222,7 +222,7 @@ obj = TransportServiceDescriptionRequest(
                                     value=XmlDate(2011, 10, 3)
                                 )
                             ),
-                        ]
+                        )
                     ),
                     requested_arrival_transport_event=RequestedArrivalTransportEvent(
                         location=Location(
@@ -240,7 +240,7 @@ obj = TransportServiceDescriptionRequest(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 6)
@@ -249,10 +249,10 @@ obj = TransportServiceDescriptionRequest(
                                     value=XmlDate(2011, 10, 6)
                                 )
                             ),
-                        ]
+                        )
                     )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

@@ -39,18 +39,18 @@ obj = OrderCancellation(
     issue_time=IssueTime(
         value=XmlTime(12, 30, 0, 0)
     ),
-    cancellation_note=[
+    cancellation_note=(
         CancellationNote(
             value='With reference to phone call'
         ),
-    ],
-    order_reference=[
+    ),
+    order_reference=(
         OrderReference(
             id=Id(
                 value='34'
             )
         ),
-    ],
+    ),
     buyer_customer_party=BuyerCustomerParty(
         party=Party(
             endpoint_id=EndpointId(
@@ -58,7 +58,7 @@ obj = OrderCancellation(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='7300070011115',
@@ -71,14 +71,14 @@ obj = OrderCancellation(
                         value='PartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Johnssons byggvaror'
                     )
                 ),
-            ]
+            )
         )
     ),
     seller_supplier_party=SellerSupplierParty(
@@ -88,20 +88,20 @@ obj = OrderCancellation(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='SellerPartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Moderna Produkter AB'
                     )
                 ),
-            ]
+            )
         )
     )
 )

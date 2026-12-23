@@ -116,42 +116,42 @@ obj = Order(
     issue_time=IssueTime(
         value=XmlTime(12, 30, 0, 0)
     ),
-    note=[
+    note=(
         Note(
             value='Information text for the whole order'
         ),
-    ],
+    ),
     document_currency_code=DocumentCurrencyCode(
         value='SEK'
     ),
     accounting_cost_code=AccountingCostCode(
         value='Project123'
     ),
-    validity_period=[
+    validity_period=(
         ValidityPeriod(
             end_date=EndDate(
                 value=XmlDate(2010, 1, 31)
             )
         ),
-    ],
+    ),
     quotation_document_reference=QuotationDocumentReference(
         id=Id(
             value='QuoteID123'
         )
     ),
-    order_document_reference=[
+    order_document_reference=(
         OrderDocumentReference(
             id=Id(
                 value='RjectedOrderID123'
             )
         ),
-    ],
+    ),
     originator_document_reference=OriginatorDocumentReference(
         id=Id(
             value='MAFO'
         )
     ),
-    additional_document_reference=[
+    additional_document_reference=(
         AdditionalDocumentReference(
             id=Id(
                 value='Doc1'
@@ -181,8 +181,8 @@ obj = Order(
                 )
             )
         ),
-    ],
-    contract=[
+    ),
+    contract=(
         Contract(
             id=Id(
                 value='34322'
@@ -191,7 +191,7 @@ obj = Order(
                 value='FrameworkAgreementID123'
             )
         ),
-    ],
+    ),
     buyer_customer_party=BuyerCustomerParty(
         party=Party(
             endpoint_id=EndpointId(
@@ -199,7 +199,7 @@ obj = Order(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='7300070011115',
@@ -212,14 +212,14 @@ obj = Order(
                         value='PartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Johnssons byggvaror'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1234567890123',
@@ -256,7 +256,7 @@ obj = Order(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Herra Johnssons byggvaror AS'
@@ -282,8 +282,8 @@ obj = Order(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='Johnssons Byggvaror AB'
@@ -306,7 +306,7 @@ obj = Order(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='123456'
@@ -318,7 +318,7 @@ obj = Order(
                     value='pelle@johnsson.se'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='Pelle'
@@ -333,7 +333,7 @@ obj = Order(
                         value='Boss'
                     )
                 ),
-            ]
+            )
         ),
         delivery_contact=DeliveryContact(
             name=Name(
@@ -357,20 +357,20 @@ obj = Order(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='SellerPartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Moderna Produkter AB'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='0987654321123',
@@ -407,7 +407,7 @@ obj = Order(
                     )
                 )
             ),
-            party_legal_entity=[
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='Moderna Produkter AB'
@@ -430,7 +430,7 @@ obj = Order(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='34557'
@@ -442,7 +442,7 @@ obj = Order(
                     value='lars@moderna.se'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='Lars'
@@ -457,12 +457,12 @@ obj = Order(
                         value='Sales manager'
                     )
                 ),
-            ]
+            )
         )
     ),
     originator_customer_party=OriginatorCustomerParty(
         party=Party(
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='0987678321123',
@@ -470,14 +470,14 @@ obj = Order(
                         scheme_agency_id='9'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Moderna Produkter AB'
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='346788'
@@ -489,7 +489,7 @@ obj = Order(
                     value='sven@moderna.se'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='Sven'
@@ -504,10 +504,10 @@ obj = Order(
                         value='Stuffuser'
                     )
                 ),
-            ]
+            )
         )
     ),
-    delivery=[
+    delivery=(
         Delivery(
             delivery_location=DeliveryLocation(
                 address=Address(
@@ -556,7 +556,7 @@ obj = Order(
                 )
             ),
             delivery_party=DeliveryParty(
-                party_identification=[
+                party_identification=(
                     PartyIdentification(
                         id=Id(
                             value='67654328394567',
@@ -564,14 +564,14 @@ obj = Order(
                             scheme_agency_id='9'
                         )
                     ),
-                ],
-                party_name=[
+                ),
+                party_name=(
                     PartyName(
                         name=Name(
                             value='Swedish trucking'
                         )
                     ),
-                ],
+                ),
                 contact=Contact(
                     name=Name(
                         value='Per'
@@ -588,36 +588,36 @@ obj = Order(
                 )
             )
         ),
-    ],
-    delivery_terms=[
+    ),
+    delivery_terms=(
         DeliveryTerms(
             id=Id(
                 value='FOT',
                 scheme_id='IMCOTERM',
                 scheme_agency_id='6'
             ),
-            special_terms=[
+            special_terms=(
                 SpecialTerms(
                     value='CAD'
                 ),
-            ],
+            ),
             delivery_location=DeliveryLocation(
                 id=Id(
                     value='STO'
                 )
             )
         ),
-    ],
-    allowance_charge=[
+    ),
+    allowance_charge=(
         AllowanceCharge(
             charge_indicator=ChargeIndicator(
                 value=True
             ),
-            allowance_charge_reason=[
+            allowance_charge_reason=(
                 AllowanceChargeReason(
                     value='Transport documents'
                 ),
-            ],
+            ),
             amount=Amount(
                 value=Decimal(100),
                 currency_id='SEK'
@@ -627,25 +627,25 @@ obj = Order(
             charge_indicator=ChargeIndicator(
                 value=False
             ),
-            allowance_charge_reason=[
+            allowance_charge_reason=(
                 AllowanceChargeReason(
                     value='Total order value discount'
                 ),
-            ],
+            ),
             amount=Amount(
                 value=Decimal(100),
                 currency_id='SEK'
             )
         ),
-    ],
-    tax_total=[
+    ),
+    tax_total=(
         TaxTotal(
             tax_amount=TaxAmount(
                 value=Decimal(100),
                 currency_id='SEK'
             )
         ),
-    ],
+    ),
     anticipated_monetary_total=AnticipatedMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
             value=Decimal(6225),
@@ -664,13 +664,13 @@ obj = Order(
             currency_id='SEK'
         )
     ),
-    order_line=[
+    order_line=(
         OrderLine(
-            note=[
+            note=(
                 Note(
                     value='Freetext note on line 1'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='1'
@@ -693,7 +693,7 @@ obj = Order(
                 accounting_cost_code=AccountingCostCode(
                     value='ProjectID123'
                 ),
-                delivery=[
+                delivery=(
                     Delivery(
                         requested_delivery_period=RequestedDeliveryPeriod(
                             start_date=StartDate(
@@ -704,9 +704,9 @@ obj = Order(
                             )
                         )
                     ),
-                ],
+                ),
                 originator_party=OriginatorParty(
-                    party_identification=[
+                    party_identification=(
                         PartyIdentification(
                             id=Id(
                                 value='EmployeeXXX',
@@ -714,14 +714,14 @@ obj = Order(
                                 scheme_agency_id='ZZZ'
                             )
                         ),
-                    ],
-                    party_name=[
+                    ),
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='Josef K.'
                             )
                         ),
-                    ]
+                    )
                 ),
                 price=Price(
                     price_amount=PriceAmount(
@@ -734,11 +734,11 @@ obj = Order(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Red paint'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Falu Rödfärg'
                     ),
@@ -754,7 +754,7 @@ obj = Order(
                             scheme_agency_id='6'
                         )
                     ),
-                    additional_item_property=[
+                    additional_item_property=(
                         AdditionalItemProperty(
                             name=Name(
                                 value='Paint type'
@@ -771,16 +771,16 @@ obj = Order(
                                 value='Water'
                             )
                         ),
-                    ]
+                    )
                 )
             )
         ),
         OrderLine(
-            note=[
+            note=(
                 Note(
                     value='Freetext note on line 2'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='2'
@@ -803,7 +803,7 @@ obj = Order(
                 accounting_cost_code=AccountingCostCode(
                     value='ProjectID123'
                 ),
-                delivery=[
+                delivery=(
                     Delivery(
                         requested_delivery_period=RequestedDeliveryPeriod(
                             start_date=StartDate(
@@ -814,9 +814,9 @@ obj = Order(
                             )
                         )
                     ),
-                ],
+                ),
                 originator_party=OriginatorParty(
-                    party_identification=[
+                    party_identification=(
                         PartyIdentification(
                             id=Id(
                                 value='EmployeeXXX',
@@ -824,14 +824,14 @@ obj = Order(
                                 scheme_agency_id='ZZZ'
                             )
                         ),
-                    ],
-                    party_name=[
+                    ),
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='Josef K.'
                             )
                         ),
-                    ]
+                    )
                 ),
                 price=Price(
                     price_amount=PriceAmount(
@@ -844,11 +844,11 @@ obj = Order(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Very good pencils for red paint.'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Pensel 20 mm'
                     ),
@@ -864,7 +864,7 @@ obj = Order(
                             scheme_agency_id='6'
                         )
                     ),
-                    additional_item_property=[
+                    additional_item_property=(
                         AdditionalItemProperty(
                             name=Name(
                                 value='Hair color'
@@ -881,9 +881,9 @@ obj = Order(
                                 value='20mm'
                             )
                         ),
-                    ]
+                    )
                 )
             )
         ),
-    ]
+    )
 )

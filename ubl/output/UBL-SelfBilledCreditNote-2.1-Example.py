@@ -102,12 +102,12 @@ obj = SelfBilledCreditNote(
     issue_date=IssueDate(
         value=XmlDate(2009, 12, 15)
     ),
-    note=[
+    note=(
         Note(
             value='Ordered in our booth at the convention.',
             language_id='en'
         ),
-    ],
+    ),
     document_currency_code=DocumentCurrencyCode(
         value='EUR',
         list_id='ISO 4217 Alpha',
@@ -116,7 +116,7 @@ obj = SelfBilledCreditNote(
     accounting_cost=AccountingCost(
         value='Project cost code 123'
     ),
-    invoice_period=[
+    invoice_period=(
         InvoicePeriod(
             start_date=StartDate(
                 value=XmlDate(2009, 11, 1)
@@ -125,13 +125,13 @@ obj = SelfBilledCreditNote(
                 value=XmlDate(2009, 11, 30)
             )
         ),
-    ],
+    ),
     order_reference=OrderReference(
         id=Id(
             value='123'
         )
     ),
-    contract_document_reference=[
+    contract_document_reference=(
         ContractDocumentReference(
             id=Id(
                 value='Contract321'
@@ -140,8 +140,8 @@ obj = SelfBilledCreditNote(
                 value='Framework agreement'
             )
         ),
-    ],
-    additional_document_reference=[
+    ),
+    additional_document_reference=(
         AdditionalDocumentReference(
             id=Id(
                 value='Doc1'
@@ -171,7 +171,7 @@ obj = SelfBilledCreditNote(
                 )
             )
         ),
-    ],
+    ),
     accounting_customer_party=AccountingCustomerParty(
         party=Party(
             endpoint_id=EndpointId(
@@ -179,21 +179,21 @@ obj = SelfBilledCreditNote(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='345KS5324',
                         scheme_id='ZZZ'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Buyercompany ltd'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1238764941386',
@@ -232,7 +232,7 @@ obj = SelfBilledCreditNote(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='BE54321',
@@ -247,8 +247,8 @@ obj = SelfBilledCreditNote(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='The buyercompany inc.'
@@ -272,7 +272,7 @@ obj = SelfBilledCreditNote(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='5121230'
@@ -284,7 +284,7 @@ obj = SelfBilledCreditNote(
                     value='john@buyercompany.eu'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='John'
@@ -299,7 +299,7 @@ obj = SelfBilledCreditNote(
                         value='Purchasing manager'
                     )
                 ),
-            ]
+            )
         )
     ),
     accounting_supplier_party=AccountingSupplierParty(
@@ -309,21 +309,21 @@ obj = SelfBilledCreditNote(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='Supp123',
                         scheme_id='ZZZ'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Salescompany ltd.'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1231412341324',
@@ -362,7 +362,7 @@ obj = SelfBilledCreditNote(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='DK12345',
@@ -377,8 +377,8 @@ obj = SelfBilledCreditNote(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='The Sellercompany Incorporated'
@@ -402,7 +402,7 @@ obj = SelfBilledCreditNote(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='4621230'
@@ -414,7 +414,7 @@ obj = SelfBilledCreditNote(
                     value='antonio@salescompany.dk'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='Antonio'
@@ -429,11 +429,11 @@ obj = SelfBilledCreditNote(
                         value='Sales manager'
                     )
                 ),
-            ]
+            )
         )
     ),
     payee_party=PayeeParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='098740918237',
@@ -441,15 +441,15 @@ obj = SelfBilledCreditNote(
                     scheme_agency_id='9'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Ebeneser Scrooge Inc.'
                 )
             ),
-        ],
-        party_legal_entity=[
+        ),
+        party_legal_entity=(
             PartyLegalEntity(
                 company_id=CompanyId(
                     value='6411982340',
@@ -457,18 +457,18 @@ obj = SelfBilledCreditNote(
                     scheme_agency_id='ZZZ'
                 )
             ),
-        ]
+        )
     ),
-    allowance_charge=[
+    allowance_charge=(
         AllowanceCharge(
             charge_indicator=ChargeIndicator(
                 value=True
             ),
-            allowance_charge_reason=[
+            allowance_charge_reason=(
                 AllowanceChargeReason(
                     value='Packing cost'
                 ),
-            ],
+            ),
             amount=Amount(
                 value=Decimal(100),
                 currency_id='EUR'
@@ -478,24 +478,24 @@ obj = SelfBilledCreditNote(
             charge_indicator=ChargeIndicator(
                 value=False
             ),
-            allowance_charge_reason=[
+            allowance_charge_reason=(
                 AllowanceChargeReason(
                     value='Promotion discount'
                 ),
-            ],
+            ),
             amount=Amount(
                 value=Decimal(100),
                 currency_id='EUR'
             )
         ),
-    ],
-    tax_total=[
+    ),
+    tax_total=(
         TaxTotal(
             tax_amount=TaxAmount(
                 value=Decimal('292.20'),
                 currency_id='EUR'
             ),
-            tax_subtotal=[
+            tax_subtotal=(
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
                         value=Decimal('1460.5'),
@@ -573,11 +573,11 @@ obj = SelfBilledCreditNote(
                             list_id='CWA 15577',
                             list_agency_id='ZZZ'
                         ),
-                        tax_exemption_reason=[
+                        tax_exemption_reason=(
                             TaxExemptionReason(
                                 value='Exempt New Means of Transport'
                             ),
-                        ],
+                        ),
                         tax_scheme=TaxScheme(
                             id=Id(
                                 value='VAT',
@@ -587,9 +587,9 @@ obj = SelfBilledCreditNote(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ],
+    ),
     legal_monetary_total=LegalMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
             value=Decimal('1436.5'),
@@ -624,16 +624,16 @@ obj = SelfBilledCreditNote(
             currency_id='EUR'
         )
     ),
-    credit_note_line=[
+    credit_note_line=(
         CreditNoteLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='Scratch on box'
                 ),
-            ],
+            ),
             credited_quantity=CreditedQuantity(
                 value=Decimal(1),
                 unit_code='C62'
@@ -645,21 +645,21 @@ obj = SelfBilledCreditNote(
             accounting_cost=AccountingCost(
                 value='BookingCode001'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('254.6'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Processor: Intel Core 2 Duo SU9400 LV (1.4GHz). RAM:\n\t\t\t\t3MB. Screen 1440x900',
                         language_id='EN'
                     ),
-                ],
+                ),
                 name=Name(
                     value='Labtop computer'
                 ),
@@ -675,7 +675,7 @@ obj = SelfBilledCreditNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344321',
@@ -690,8 +690,8 @@ obj = SelfBilledCreditNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='S',
@@ -709,8 +709,8 @@ obj = SelfBilledCreditNote(
                             )
                         )
                     ),
-                ],
-                additional_item_property=[
+                ),
+                additional_item_property=(
                     AdditionalItemProperty(
                         name=Name(
                             value='Color'
@@ -719,7 +719,7 @@ obj = SelfBilledCreditNote(
                             value='black'
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -730,16 +730,16 @@ obj = SelfBilledCreditNote(
                     value=Decimal(1),
                     unit_code='C62'
                 ),
-                allowance_charge=[
+                allowance_charge=(
                     AllowanceCharge(
                         charge_indicator=ChargeIndicator(
                             value=False
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Contract'
                             ),
-                        ],
+                        ),
                         multiplier_factor_numeric=MultiplierFactorNumeric(
                             value=Decimal('0.15')
                         ),
@@ -752,18 +752,18 @@ obj = SelfBilledCreditNote(
                             currency_id='EUR'
                         )
                     ),
-                ]
+                )
             )
         ),
         CreditNoteLine(
             id=Id(
                 value='2'
             ),
-            note=[
+            note=(
                 Note(
                     value='Cover is slightly damaged.'
                 ),
-            ],
+            ),
             credited_quantity=CreditedQuantity(
                 value=Decimal(-1),
                 unit_code='C62'
@@ -772,14 +772,14 @@ obj = SelfBilledCreditNote(
                 value=Decimal('-3.96'),
                 currency_id='EUR'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('-0.396'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Returned "Advanced computing" book'
@@ -796,7 +796,7 @@ obj = SelfBilledCreditNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='32344324',
@@ -811,8 +811,8 @@ obj = SelfBilledCreditNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='AA',
@@ -830,7 +830,7 @@ obj = SelfBilledCreditNote(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -855,14 +855,14 @@ obj = SelfBilledCreditNote(
                 value=Decimal('4.96'),
                 currency_id='EUR'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('0.496'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='"Computing for dummies" book'
@@ -879,7 +879,7 @@ obj = SelfBilledCreditNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='32344324',
@@ -894,8 +894,8 @@ obj = SelfBilledCreditNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='AA',
@@ -913,7 +913,7 @@ obj = SelfBilledCreditNote(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -924,16 +924,16 @@ obj = SelfBilledCreditNote(
                     value=Decimal(1),
                     unit_code='C62'
                 ),
-                allowance_charge=[
+                allowance_charge=(
                     AllowanceCharge(
                         charge_indicator=ChargeIndicator(
                             value=False
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Contract'
                             ),
-                        ],
+                        ),
                         multiplier_factor_numeric=MultiplierFactorNumeric(
                             value=Decimal('0.1')
                         ),
@@ -946,7 +946,7 @@ obj = SelfBilledCreditNote(
                             currency_id='EUR'
                         )
                     ),
-                ]
+                )
             )
         ),
         CreditNoteLine(
@@ -961,14 +961,14 @@ obj = SelfBilledCreditNote(
                 value=Decimal(-25),
                 currency_id='EUR'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal(0),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Returned IBM 5150 desktop'
@@ -985,7 +985,7 @@ obj = SelfBilledCreditNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344322',
@@ -1000,8 +1000,8 @@ obj = SelfBilledCreditNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='E',
@@ -1019,7 +1019,7 @@ obj = SelfBilledCreditNote(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -1047,14 +1047,14 @@ obj = SelfBilledCreditNote(
             accounting_cost=AccountingCost(
                 value='BookingCode002'
             ),
-            tax_total=[
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('37.5'),
                         currency_id='EUR'
                     )
                 ),
-            ],
+            ),
             item=Item(
                 name=Name(
                     value='Network cable'
@@ -1071,7 +1071,7 @@ obj = SelfBilledCreditNote(
                         scheme_agency_id='9'
                     )
                 ),
-                commodity_classification=[
+                commodity_classification=(
                     CommodityClassification(
                         item_classification_code=ItemClassificationCode(
                             value='12344325',
@@ -1086,8 +1086,8 @@ obj = SelfBilledCreditNote(
                             list_agency_id='2'
                         )
                     ),
-                ],
-                classified_tax_category=[
+                ),
+                classified_tax_category=(
                     ClassifiedTaxCategory(
                         id=Id(
                             value='S',
@@ -1105,8 +1105,8 @@ obj = SelfBilledCreditNote(
                             )
                         )
                     ),
-                ],
-                additional_item_property=[
+                ),
+                additional_item_property=(
                     AdditionalItemProperty(
                         name=Name(
                             value='Type'
@@ -1115,7 +1115,7 @@ obj = SelfBilledCreditNote(
                             value='Cat5'
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -1128,5 +1128,5 @@ obj = SelfBilledCreditNote(
                 )
             )
         ),
-    ]
+    )
 )

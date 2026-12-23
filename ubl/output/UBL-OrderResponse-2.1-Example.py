@@ -44,21 +44,21 @@ obj = OrderResponse(
     issue_time=IssueTime(
         value=XmlTime(12, 30, 0, 0)
     ),
-    note=[
+    note=(
         Note(
             value='Information text for the whole order response'
         ),
-    ],
+    ),
     document_currency_code=DocumentCurrencyCode(
         value='SEK'
     ),
-    order_reference=[
+    order_reference=(
         OrderReference(
             id=Id(
                 value='34'
             )
         ),
-    ],
+    ),
     seller_supplier_party=SellerSupplierParty(
         party=Party(
             endpoint_id=EndpointId(
@@ -66,20 +66,20 @@ obj = OrderResponse(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='SellerPartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Moderna Produkter AB'
                     )
                 ),
-            ]
+            )
         )
     ),
     buyer_customer_party=BuyerCustomerParty(
@@ -89,7 +89,7 @@ obj = OrderResponse(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='7300070011115',
@@ -102,17 +102,17 @@ obj = OrderResponse(
                         value='PartyID123'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Johnssons byggvaror'
                     )
                 ),
-            ]
+            )
         )
     ),
-    order_line=[
+    order_line=(
         OrderLine(
             line_item=LineItem(
                 id=Id(
@@ -143,5 +143,5 @@ obj = OrderResponse(
                 )
             )
         ),
-    ]
+    )
 )

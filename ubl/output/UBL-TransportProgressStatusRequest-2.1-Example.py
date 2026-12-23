@@ -42,7 +42,7 @@ obj = TransportProgressStatusRequest(
         value=XmlTime(14, 30, 10, 0, 60)
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827641',
@@ -50,14 +50,14 @@ obj = TransportProgressStatusRequest(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='NECOSS'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -71,7 +71,7 @@ obj = TransportProgressStatusRequest(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673821325',
@@ -79,14 +79,14 @@ obj = TransportProgressStatusRequest(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='ARRIVA'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -115,7 +115,7 @@ obj = TransportProgressStatusRequest(
             )
         )
     ),
-    status_location=[
+    status_location=(
         StatusLocation(
             location_type_code=LocationTypeCode(
                 value='13'
@@ -139,5 +139,5 @@ obj = TransportProgressStatusRequest(
                 )
             )
         ),
-    ]
+    )
 )

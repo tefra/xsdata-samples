@@ -80,7 +80,7 @@ obj = GoodsItemItinerary(
         value='TEP_1'
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827641',
@@ -88,14 +88,14 @@ obj = GoodsItemItinerary(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='NECOSS'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -109,7 +109,7 @@ obj = GoodsItemItinerary(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='4058673827000',
@@ -117,14 +117,14 @@ obj = GoodsItemItinerary(
                     scheme_agency_name='GS1'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consignor'
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='SomeName'
@@ -137,12 +137,12 @@ obj = GoodsItemItinerary(
             )
         )
     ),
-    referenced_transport_equipment=[
+    referenced_transport_equipment=(
         ReferencedTransportEquipment(
             id=Id(
                 value='1'
             ),
-            transport_equipment_seal=[
+            transport_equipment_seal=(
                 TransportEquipmentSeal(
                     id=Id(
                         value='1_1'
@@ -151,8 +151,8 @@ obj = GoodsItemItinerary(
                         value='IN_RIGHT_CONDITION'
                     )
                 ),
-            ],
-            package=[
+            ),
+            package=(
                 Package(
                     quantity=Quantity(
                         value=Decimal(10)
@@ -160,29 +160,29 @@ obj = GoodsItemItinerary(
                     packaging_type_code=PackagingTypeCode(
                         value='PX'
                     ),
-                    goods_item=[
+                    goods_item=(
                         GoodsItem(
-                            item=[
+                            item=(
                                 Item(
-                                    commodity_classification=[
+                                    commodity_classification=(
                                         CommodityClassification(
                                             cargo_type_code=CargoTypeCode(
                                                 value='12'
                                             )
                                         ),
-                                    ]
+                                    )
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
         ReferencedTransportEquipment(
             id=Id(
                 value='2'
             ),
-            transport_equipment_seal=[
+            transport_equipment_seal=(
                 TransportEquipmentSeal(
                     id=Id(
                         value='2_1'
@@ -191,8 +191,8 @@ obj = GoodsItemItinerary(
                         value='IN_RIGHT_CONDITION'
                     )
                 ),
-            ],
-            package=[
+            ),
+            package=(
                 Package(
                     quantity=Quantity(
                         value=Decimal(10)
@@ -200,26 +200,26 @@ obj = GoodsItemItinerary(
                     packaging_type_code=PackagingTypeCode(
                         value='PX'
                     ),
-                    goods_item=[
+                    goods_item=(
                         GoodsItem(
-                            item=[
+                            item=(
                                 Item(
-                                    commodity_classification=[
+                                    commodity_classification=(
                                         CommodityClassification(
                                             cargo_type_code=CargoTypeCode(
                                                 value='12'
                                             )
                                         ),
-                                    ]
+                                    )
                                 ),
-                            ]
+                            )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
-    ],
-    transportation_segment=[
+    ),
+    transportation_segment=(
         TransportationSegment(
             sequence_numeric=SequenceNumeric(
                 value=Decimal(1)
@@ -231,14 +231,14 @@ obj = GoodsItemItinerary(
                 transport_service_code=TransportServiceCode(
                     value='3'
                 ),
-                transportation_service_description=[
+                transportation_service_description=(
                     TransportationServiceDescription(
                         value='Rail transport service from Hamburg to Bremen'
                     ),
-                ]
+                )
             ),
             transport_service_provider_party=TransportServiceProviderParty(
-                party_identification=[
+                party_identification=(
                     PartyIdentification(
                         id=Id(
                             value='4058673827100',
@@ -246,14 +246,14 @@ obj = GoodsItemItinerary(
                             scheme_agency_name='GS1'
                         )
                     ),
-                ],
-                party_name=[
+                ),
+                party_name=(
                     PartyName(
                         name=Name(
                             value='NTT'
                         )
                     ),
-                ],
+                ),
                 contact=Contact(
                     name=Name(
                         value='SomeName'
@@ -270,17 +270,17 @@ obj = GoodsItemItinerary(
                 id=Id(
                     value='NTT_1'
                 ),
-                transport_handling_unit=[
+                transport_handling_unit=(
                     TransportHandlingUnit(
                         id=Id(
                             value='NTT_THU_1'
                         ),
-                        transport_equipment=[
+                        transport_equipment=(
                             TransportEquipment(
                                 id=Id(
                                     value='NTT_THU_1'
                                 ),
-                                contained_in_transport_equipment=[
+                                contained_in_transport_equipment=(
                                     ContainedInTransportEquipment(
                                         id=Id(
                                             value='NTT_TE_1'
@@ -292,8 +292,8 @@ obj = GoodsItemItinerary(
                                             value='12345678914564'
                                         )
                                     ),
-                                ],
-                                package=[
+                                ),
+                                package=(
                                     Package(
                                         id=Id(
                                             value='CON_1'
@@ -302,20 +302,20 @@ obj = GoodsItemItinerary(
                                             value=Decimal(10)
                                         )
                                     ),
-                                ]
+                                )
                             ),
-                        ]
+                        )
                     ),
                     TransportHandlingUnit(
                         id=Id(
                             value='NTT_THU_2'
                         ),
-                        transport_equipment=[
+                        transport_equipment=(
                             TransportEquipment(
                                 id=Id(
                                     value='CON_2'
                                 ),
-                                contained_in_transport_equipment=[
+                                contained_in_transport_equipment=(
                                     ContainedInTransportEquipment(
                                         id=Id(
                                             value='NTT_TE_2'
@@ -327,8 +327,8 @@ obj = GoodsItemItinerary(
                                             value='12345678914565'
                                         )
                                     ),
-                                ],
-                                package=[
+                                ),
+                                package=(
                                     Package(
                                         id=Id(
                                             value='CON_2'
@@ -337,13 +337,13 @@ obj = GoodsItemItinerary(
                                             value=Decimal(10)
                                         )
                                     ),
-                                ]
+                                )
                             ),
-                        ]
+                        )
                     ),
-                ]
+                )
             ),
-            shipment_stage=[
+            shipment_stage=(
                 ShipmentStage(
                     id=Id(
                         value='1'
@@ -375,7 +375,7 @@ obj = GoodsItemItinerary(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 3)
@@ -390,7 +390,7 @@ obj = GoodsItemItinerary(
                                     value=XmlTime(12, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     ),
                     planned_arrival_transport_event=PlannedArrivalTransportEvent(
                         location=Location(
@@ -416,7 +416,7 @@ obj = GoodsItemItinerary(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 3)
@@ -431,10 +431,10 @@ obj = GoodsItemItinerary(
                                     value=XmlTime(21, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     )
                 ),
-            ]
+            )
         ),
         TransportationSegment(
             sequence_numeric=SequenceNumeric(
@@ -447,14 +447,14 @@ obj = GoodsItemItinerary(
                 transport_service_code=TransportServiceCode(
                     value='3'
                 ),
-                transportation_service_description=[
+                transportation_service_description=(
                     TransportationServiceDescription(
                         value='Rail transport service from Bremen to Nurnberg'
                     ),
-                ]
+                )
             ),
             transport_service_provider_party=TransportServiceProviderParty(
-                party_identification=[
+                party_identification=(
                     PartyIdentification(
                         id=Id(
                             value='4058673827641',
@@ -462,14 +462,14 @@ obj = GoodsItemItinerary(
                             scheme_agency_name='GS1'
                         )
                     ),
-                ],
-                party_name=[
+                ),
+                party_name=(
                     PartyName(
                         name=Name(
                             value='NECOSS'
                         )
                     ),
-                ],
+                ),
                 contact=Contact(
                     name=Name(
                         value='SomeName'
@@ -486,17 +486,17 @@ obj = GoodsItemItinerary(
                 id=Id(
                     value='CON_1'
                 ),
-                transport_handling_unit=[
+                transport_handling_unit=(
                     TransportHandlingUnit(
                         id=Id(
                             value='CON_THU_1'
                         ),
-                        transport_equipment=[
+                        transport_equipment=(
                             TransportEquipment(
                                 id=Id(
                                     value='CON_1'
                                 ),
-                                contained_in_transport_equipment=[
+                                contained_in_transport_equipment=(
                                     ContainedInTransportEquipment(
                                         id=Id(
                                             value='NEC_TE_1'
@@ -508,8 +508,8 @@ obj = GoodsItemItinerary(
                                             value='12345678914542'
                                         )
                                     ),
-                                ],
-                                package=[
+                                ),
+                                package=(
                                     Package(
                                         id=Id(
                                             value='CON_1'
@@ -518,20 +518,20 @@ obj = GoodsItemItinerary(
                                             value=Decimal(10)
                                         )
                                     ),
-                                ]
+                                )
                             ),
-                        ]
+                        )
                     ),
                     TransportHandlingUnit(
                         id=Id(
                             value='CON_THU_2'
                         ),
-                        transport_equipment=[
+                        transport_equipment=(
                             TransportEquipment(
                                 id=Id(
                                     value='CON_2'
                                 ),
-                                contained_in_transport_equipment=[
+                                contained_in_transport_equipment=(
                                     ContainedInTransportEquipment(
                                         id=Id(
                                             value='NEC_TE_2'
@@ -543,8 +543,8 @@ obj = GoodsItemItinerary(
                                             value='12345678914543'
                                         )
                                     ),
-                                ],
-                                package=[
+                                ),
+                                package=(
                                     Package(
                                         id=Id(
                                             value='CON_2'
@@ -553,13 +553,13 @@ obj = GoodsItemItinerary(
                                             value=Decimal(10)
                                         )
                                     ),
-                                ]
+                                )
                             ),
-                        ]
+                        )
                     ),
-                ]
+                )
             ),
-            shipment_stage=[
+            shipment_stage=(
                 ShipmentStage(
                     id=Id(
                         value='2'
@@ -588,7 +588,7 @@ obj = GoodsItemItinerary(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 4)
@@ -603,7 +603,7 @@ obj = GoodsItemItinerary(
                                     value=XmlTime(9, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     ),
                     planned_arrival_transport_event=PlannedArrivalTransportEvent(
                         location=Location(
@@ -624,7 +624,7 @@ obj = GoodsItemItinerary(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 4)
@@ -639,10 +639,10 @@ obj = GoodsItemItinerary(
                                     value=XmlTime(18, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     )
                 ),
-            ]
+            )
         ),
         TransportationSegment(
             sequence_numeric=SequenceNumeric(
@@ -655,14 +655,14 @@ obj = GoodsItemItinerary(
                 transport_service_code=TransportServiceCode(
                     value='3'
                 ),
-                transportation_service_description=[
+                transportation_service_description=(
                     TransportationServiceDescription(
                         value='Road transport service from Hamburg to Bremen'
                     ),
-                ]
+                )
             ),
             transport_service_provider_party=TransportServiceProviderParty(
-                party_identification=[
+                party_identification=(
                     PartyIdentification(
                         id=Id(
                             value='4058673827112',
@@ -670,14 +670,14 @@ obj = GoodsItemItinerary(
                             scheme_agency_name='GS1'
                         )
                     ),
-                ],
-                party_name=[
+                ),
+                party_name=(
                     PartyName(
                         name=Name(
                             value='EXT-HAL'
                         )
                     ),
-                ],
+                ),
                 contact=Contact(
                     name=Name(
                         value='SomeName'
@@ -694,17 +694,17 @@ obj = GoodsItemItinerary(
                 id=Id(
                     value='EXT_1'
                 ),
-                transport_handling_unit=[
+                transport_handling_unit=(
                     TransportHandlingUnit(
                         id=Id(
                             value='EXT_THU_1'
                         ),
-                        transport_equipment=[
+                        transport_equipment=(
                             TransportEquipment(
                                 id=Id(
                                     value='CON_1'
                                 ),
-                                contained_in_transport_equipment=[
+                                contained_in_transport_equipment=(
                                     ContainedInTransportEquipment(
                                         id=Id(
                                             value='EXT_TE_1'
@@ -716,8 +716,8 @@ obj = GoodsItemItinerary(
                                             value='12345678914111'
                                         )
                                     ),
-                                ],
-                                package=[
+                                ),
+                                package=(
                                     Package(
                                         id=Id(
                                             value='CON_1'
@@ -726,10 +726,10 @@ obj = GoodsItemItinerary(
                                             value=Decimal(10)
                                         )
                                     ),
-                                ]
+                                )
                             ),
-                        ],
-                        transport_means=[
+                        ),
+                        transport_means=(
                             TransportMeans(
                                 road_transport=RoadTransport(
                                     license_plate_id=LicensePlateId(
@@ -737,18 +737,18 @@ obj = GoodsItemItinerary(
                                     )
                                 )
                             ),
-                        ]
+                        )
                     ),
                     TransportHandlingUnit(
                         id=Id(
                             value='EXT_THU_2'
                         ),
-                        transport_equipment=[
+                        transport_equipment=(
                             TransportEquipment(
                                 id=Id(
                                     value='CON_2'
                                 ),
-                                contained_in_transport_equipment=[
+                                contained_in_transport_equipment=(
                                     ContainedInTransportEquipment(
                                         id=Id(
                                             value='EXT_TE_2'
@@ -760,8 +760,8 @@ obj = GoodsItemItinerary(
                                             value='12345678914112'
                                         )
                                     ),
-                                ],
-                                package=[
+                                ),
+                                package=(
                                     Package(
                                         id=Id(
                                             value='CON_2'
@@ -770,10 +770,10 @@ obj = GoodsItemItinerary(
                                             value=Decimal(10)
                                         )
                                     ),
-                                ]
+                                )
                             ),
-                        ],
-                        transport_means=[
+                        ),
+                        transport_means=(
                             TransportMeans(
                                 road_transport=RoadTransport(
                                     license_plate_id=LicensePlateId(
@@ -781,11 +781,11 @@ obj = GoodsItemItinerary(
                                     )
                                 )
                             ),
-                        ]
+                        )
                     ),
-                ]
+                )
             ),
-            shipment_stage=[
+            shipment_stage=(
                 ShipmentStage(
                     id=Id(
                         value='3'
@@ -809,7 +809,7 @@ obj = GoodsItemItinerary(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 6)
@@ -824,7 +824,7 @@ obj = GoodsItemItinerary(
                                     value=XmlTime(12, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     ),
                     planned_arrival_transport_event=PlannedArrivalTransportEvent(
                         location=Location(
@@ -842,7 +842,7 @@ obj = GoodsItemItinerary(
                                 )
                             )
                         ),
-                        period=[
+                        period=(
                             Period(
                                 start_date=StartDate(
                                     value=XmlDate(2011, 10, 6)
@@ -857,10 +857,10 @@ obj = GoodsItemItinerary(
                                     value=XmlTime(15, 30, 10, 0, 60)
                                 )
                             ),
-                        ]
+                        )
                     )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

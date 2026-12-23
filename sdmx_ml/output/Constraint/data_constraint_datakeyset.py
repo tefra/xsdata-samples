@@ -22,71 +22,71 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         data_constraints=DataConstraintsType(
-            data_constraint=[
+            data_constraint=(
                 DataConstraintType(
                     id='CN_SERIES_SDG_GLC',
                     urn='urn:sdmx:org.sdmx.infomodel.registry.DataConstraint=IAEG-SDGs:CN_SERIES_SDG_GLC(1.18)',
-                    name=[
+                    name=(
                         Name(
                             value='SDG Series Level content constraints sub example'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Sub-example of SDG Series Level content constraints for the Country Global Dataflow. They define which dimensions/codes are enabled for a set of series.'
                         ),
-                    ],
+                    ),
                     version='1.18',
                     agency_id='IAEG-SDGs',
                     constraint_attachment=ConstraintAttachmentType(
-                        choice=[
+                        choice=(
                             ConstraintAttachmentType.Dataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IAEG-SDGs:DF_SDG_GLC(1.18)'
                             ),
-                        ]
+                        )
                     ),
-                    data_key_set=[
+                    data_key_set=(
                         DataKeySetType(
-                            key=[
+                            key=(
                                 DataKeyType(
-                                    key_value=[
+                                    key_value=(
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='SI_POV_DAY1'
                                                 ),
                                                 SimpleComponentValueType(
                                                     value='SI_POV_EMP1'
                                                 ),
-                                            ],
+                                            ),
                                             id='SERIES'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='PT'
                                                 ),
-                                            ],
+                                            ),
                                             id='UNIT_MEASURE'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='0'
                                                 ),
-                                            ],
+                                            ),
                                             id='UNIT_MULT'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='_T'
                                                 ),
@@ -102,66 +102,66 @@ obj = Structure(
                                                 SimpleComponentValueType(
                                                     value='MS_NONEUMIGRANT'
                                                 ),
-                                            ],
+                                            ),
                                             id='COMPOSITE_BREAKDOWN'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='_T'
                                                 ),
-                                            ],
+                                            ),
                                             id='INCOME_WEALTH_QUANTILE'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='_T'
                                                 ),
-                                            ],
+                                            ),
                                             id='PRODUCT'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='_T'
                                                 ),
-                                            ],
+                                            ),
                                             id='ACTIVITY'
                                         ),
-                                    ]
+                                    )
                                 ),
                                 DataKeyType(
-                                    key_value=[
+                                    key_value=(
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='FB_BNK_ACCSS_ILF'
                                                 ),
                                                 SimpleComponentValueType(
                                                     value='FB_BNK_ACCSS_OLF'
                                                 ),
-                                            ],
+                                            ),
                                             id='SERIES'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='PT'
                                                 ),
-                                            ],
+                                            ),
                                             id='UNIT_MEASURE'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='0'
                                                 ),
-                                            ],
+                                            ),
                                             id='UNIT_MULT'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='Y15T24'
                                                 ),
@@ -171,11 +171,11 @@ obj = Structure(
                                                 SimpleComponentValueType(
                                                     value='Y_GE25'
                                                 ),
-                                            ],
+                                            ),
                                             id='AGE'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='_T'
                                                 ),
@@ -191,33 +191,33 @@ obj = Structure(
                                                 SimpleComponentValueType(
                                                     value='MS_NONEUMIGRANT'
                                                 ),
-                                            ],
+                                            ),
                                             id='COMPOSITE_BREAKDOWN'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='_T'
                                                 ),
-                                            ],
+                                            ),
                                             id='PRODUCT'
                                         ),
                                         MemberSelectionType(
-                                            value_or_time_range=[
+                                            value_or_time_range=(
                                                 SimpleComponentValueType(
                                                     value='_T'
                                                 ),
-                                            ],
+                                            ),
                                             id='ACTIVITY'
                                         ),
-                                    ]
+                                    )
                                 ),
-                            ],
+                            ),
                             is_included=True
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         )
     )
 )

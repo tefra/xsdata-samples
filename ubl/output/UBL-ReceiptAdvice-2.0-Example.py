@@ -87,12 +87,12 @@ obj = ReceiptAdvice(
     issue_date=IssueDate(
         value=XmlDate(2005, 6, 21)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
-    order_reference=[
+    ),
+    order_reference=(
         OrderReference(
             id=Id(
                 value='AEG012345'
@@ -107,8 +107,8 @@ obj = ReceiptAdvice(
                 value=XmlDate(2005, 6, 20)
             )
         ),
-    ],
-    despatch_document_reference=[
+    ),
+    despatch_document_reference=(
         DespatchDocumentReference(
             id=Id(
                 value='565899'
@@ -120,7 +120,7 @@ obj = ReceiptAdvice(
                 value=XmlDate(2005, 6, 20)
             )
         ),
-    ],
+    ),
     delivery_customer_party=DeliveryCustomerParty(
         customer_assigned_account_id=CustomerAssignedAccountId(
             value='XFB01'
@@ -129,13 +129,13 @@ obj = ReceiptAdvice(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -155,20 +155,20 @@ obj = ReceiptAdvice(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -176,11 +176,11 @@ obj = ReceiptAdvice(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -190,7 +190,7 @@ obj = ReceiptAdvice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mr Fred Churchill'
@@ -212,13 +212,13 @@ obj = ReceiptAdvice(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -238,20 +238,20 @@ obj = ReceiptAdvice(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -259,11 +259,11 @@ obj = ReceiptAdvice(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -273,7 +273,7 @@ obj = ReceiptAdvice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -294,13 +294,13 @@ obj = ReceiptAdvice(
         id=Id(
             value='1'
         ),
-        consignment=[
+        consignment=(
             Consignment(
                 id=Id(
                     value='1'
                 )
             ),
-        ],
+        ),
         delivery=Delivery(
             id=Id(
                 value='1'
@@ -331,16 +331,16 @@ obj = ReceiptAdvice(
             )
         )
     ),
-    receipt_line=[
+    receipt_line=(
         ReceiptLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='SAMPLE'
                 ),
-            ],
+            ),
             received_quantity=ReceivedQuantity(
                 value=Decimal(90),
                 unit_code='KGM'
@@ -349,13 +349,13 @@ obj = ReceiptAdvice(
                 value=Decimal(10),
                 unit_code='KGM'
             ),
-            item=[
+            item=(
                 Item(
-                    description=[
+                    description=(
                         Description(
                             value='Acme beeswax'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='beeswax'
                     ),
@@ -369,7 +369,7 @@ obj = ReceiptAdvice(
                             value='17589683'
                         )
                     ),
-                    item_instance=[
+                    item_instance=(
                         ItemInstance(
                             lot_identification=LotIdentification(
                                 lot_number_id=LotNumberId(
@@ -380,9 +380,9 @@ obj = ReceiptAdvice(
                                 )
                             )
                         ),
-                    ]
+                    )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

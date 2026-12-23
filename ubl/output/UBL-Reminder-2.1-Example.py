@@ -69,21 +69,21 @@ obj = Reminder(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='Supp123',
                         scheme_id='ZZZ'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Salescompany ltd.'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1231412341324',
@@ -122,7 +122,7 @@ obj = Reminder(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='DK12345',
@@ -137,8 +137,8 @@ obj = Reminder(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='The Sellercompany Incorporated'
@@ -162,7 +162,7 @@ obj = Reminder(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='4621230'
@@ -174,7 +174,7 @@ obj = Reminder(
                     value='antonio@salescompany.dk'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='Antonio'
@@ -189,7 +189,7 @@ obj = Reminder(
                         value='Sales manager'
                     )
                 ),
-            ]
+            )
         )
     ),
     accounting_customer_party=AccountingCustomerParty(
@@ -199,21 +199,21 @@ obj = Reminder(
                 scheme_id='GLN',
                 scheme_agency_id='9'
             ),
-            party_identification=[
+            party_identification=(
                 PartyIdentification(
                     id=Id(
                         value='345KS5324',
                         scheme_id='ZZZ'
                     )
                 ),
-            ],
-            party_name=[
+            ),
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Buyercompany ltd'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 id=Id(
                     value='1238764941386',
@@ -252,7 +252,7 @@ obj = Reminder(
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     company_id=CompanyId(
                         value='BE54321',
@@ -267,8 +267,8 @@ obj = Reminder(
                         )
                     )
                 ),
-            ],
-            party_legal_entity=[
+            ),
+            party_legal_entity=(
                 PartyLegalEntity(
                     registration_name=RegistrationName(
                         value='The buyercompany inc.'
@@ -292,7 +292,7 @@ obj = Reminder(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 telephone=Telephone(
                     value='5121230'
@@ -304,7 +304,7 @@ obj = Reminder(
                     value='john@buyercompany.eu'
                 )
             ),
-            person=[
+            person=(
                 Person(
                     first_name=FirstName(
                         value='John'
@@ -319,7 +319,7 @@ obj = Reminder(
                         value='Purchasing manager'
                     )
                 ),
-            ]
+            )
         )
     ),
     legal_monetary_total=LegalMonetaryTotal(
@@ -356,12 +356,12 @@ obj = Reminder(
             currency_id='EUR'
         )
     ),
-    reminder_line=[
+    reminder_line=(
         ReminderLine(
             id=Id(
                 value='1'
             ),
-            billing_reference=[
+            billing_reference=(
                 BillingReference(
                     invoice_document_reference=InvoiceDocumentReference(
                         id=Id(
@@ -369,7 +369,7 @@ obj = Reminder(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

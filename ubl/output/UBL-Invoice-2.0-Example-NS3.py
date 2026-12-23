@@ -117,11 +117,11 @@ obj = Invoice(
     invoice_type_code=InvoiceTypeCode(
         value='SalesInvoice'
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     tax_point_date=TaxPointDate(
         value=XmlDate(2005, 6, 21)
     ),
@@ -144,13 +144,13 @@ obj = Invoice(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -170,20 +170,20 @@ obj = Invoice(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -191,11 +191,11 @@ obj = Invoice(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -205,7 +205,7 @@ obj = Invoice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -230,13 +230,13 @@ obj = Invoice(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -256,20 +256,20 @@ obj = Invoice(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -277,11 +277,11 @@ obj = Invoice(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -291,7 +291,7 @@ obj = Invoice(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mr Fred Churchill'
@@ -308,7 +308,7 @@ obj = Invoice(
             )
         )
     ),
-    delivery=[
+    delivery=(
         Delivery(
             actual_delivery_date=ActualDeliveryDate(
                 value=XmlDate(2005, 6, 20)
@@ -335,13 +335,13 @@ obj = Invoice(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
@@ -349,8 +349,8 @@ obj = Invoice(
                 )
             )
         ),
-    ],
-    payment_means=[
+    ),
+    payment_means=(
         PaymentMeans(
             payment_means_code=PaymentMeansCode(
                 value='20'
@@ -404,13 +404,13 @@ obj = Invoice(
                             country_subentity=CountrySubentity(
                                 value='London\n'
                             ),
-                            address_line=[
+                            address_line=(
                                 AddressLine(
                                     line=Line(
                                         value='5th Floor'
                                     )
                                 ),
-                            ],
+                            ),
                             country=Country(
                                 identification_code=IdentificationCode(
                                     value='GB'
@@ -437,13 +437,13 @@ obj = Invoice(
                         country_subentity=CountrySubentity(
                             value='Heremouthshire'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='West Wing'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -458,17 +458,17 @@ obj = Invoice(
                 )
             )
         ),
-    ],
-    payment_terms=[
+    ),
+    payment_terms=(
         PaymentTerms(
-            note=[
+            note=(
                 Note(
                     value='Payable within 1 calendar month from the invoice date'
                 ),
-            ]
+            )
         ),
-    ],
-    allowance_charge=[
+    ),
+    allowance_charge=(
         AllowanceCharge(
             charge_indicator=ChargeIndicator(
                 value=False
@@ -484,8 +484,8 @@ obj = Invoice(
                 currency_id='GBP'
             )
         ),
-    ],
-    tax_total=[
+    ),
+    tax_total=(
         TaxTotal(
             tax_amount=TaxAmount(
                 value=Decimal('17.50'),
@@ -494,7 +494,7 @@ obj = Invoice(
             tax_evidence_indicator=TaxEvidenceIndicator(
                 value=True
             ),
-            tax_subtotal=[
+            tax_subtotal=(
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
                         value=Decimal('100.00'),
@@ -518,9 +518,9 @@ obj = Invoice(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ],
+    ),
     legal_monetary_total=LegalMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
             value=Decimal('100.00'),
@@ -539,7 +539,7 @@ obj = Invoice(
             currency_id='GBP'
         )
     ),
-    invoice_line=[
+    invoice_line=(
         InvoiceLine(
             id=Id(
                 value='A'
@@ -552,7 +552,7 @@ obj = Invoice(
                 value=Decimal('100.00'),
                 currency_id='GBP'
             ),
-            order_line_reference=[
+            order_line_reference=(
                 OrderLineReference(
                     line_id=LineId(
                         value='1'
@@ -578,8 +578,8 @@ obj = Invoice(
                         )
                     )
                 ),
-            ],
-            tax_total=[
+            ),
+            tax_total=(
                 TaxTotal(
                     tax_amount=TaxAmount(
                         value=Decimal('17.50'),
@@ -588,7 +588,7 @@ obj = Invoice(
                     tax_evidence_indicator=TaxEvidenceIndicator(
                         value=True
                     ),
-                    tax_subtotal=[
+                    tax_subtotal=(
                         TaxSubtotal(
                             taxable_amount=TaxableAmount(
                                 value=Decimal('100.00'),
@@ -615,15 +615,15 @@ obj = Invoice(
                                 )
                             )
                         ),
-                    ]
+                    )
                 ),
-            ],
+            ),
             item=Item(
-                description=[
+                description=(
                     Description(
                         value='Acme beeswax'
                     ),
-                ],
+                ),
                 name=Name(
                     value='beeswax'
                 ),
@@ -637,7 +637,7 @@ obj = Invoice(
                         value='17589683'
                     )
                 ),
-                item_instance=[
+                item_instance=(
                     ItemInstance(
                         lot_identification=LotIdentification(
                             lot_number_id=LotNumberId(
@@ -648,7 +648,7 @@ obj = Invoice(
                             )
                         )
                     ),
-                ]
+                )
             ),
             price=Price(
                 price_amount=PriceAmount(
@@ -661,5 +661,5 @@ obj = Invoice(
                 )
             )
         ),
-    ]
+    )
 )

@@ -23,12 +23,12 @@ obj = StructureSpecificData(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='ANONYMOUS'
             ),
-        ],
-        structure=[
+        ),
+        structure=(
             StructureSpecificDataStructureType(
                 provision_agreement_or_structure_usage_or_structure=PayloadStructureType.StructureUsage(
                     value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)'
@@ -37,21 +37,21 @@ obj = StructureSpecificData(
                 namespace='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0):ObsLevelDim:TIME_PERIOD',
                 dimension_at_observation=ObsDimensionsCodeType.TIME_PERIOD
             ),
-        ],
+        ),
         data_set_action=ActionType.INFORMATION,
         extracted=XmlDateTime(2021, 3, 8, 22, 5, 13),
         reporting_begin=XmlDateTime(1999, 1, 1, 0, 0, 0),
         reporting_end=XmlDateTime(2019, 1, 1, 23, 59, 59)
     ),
-    data_set=[
+    data_set=(
         DataSetType(
-            choice=[
+            choice=(
                 SeriesType(
-                    comp=[
+                    comp=(
                         CompType(
-                            value=[
+                            value=(
                                 ValueType(
-                                    content=[
+                                    content=(
                                         Text(
                                             value='Some English Text'
                                         ),
@@ -59,10 +59,10 @@ obj = StructureSpecificData(
                                             value='Quelques textes en anglais',
                                             lang='fr'
                                         ),
-                                    ]
+                                    )
                                 ),
                                 ValueType(
-                                    content=[
+                                    content=(
                                         Text(
                                             value='Additional English Text where lang defaults to en'
                                         ),
@@ -70,136 +70,136 @@ obj = StructureSpecificData(
                                             value='Texte anglais supplémentaire',
                                             lang='fr'
                                         ),
-                                    ]
+                                    )
                                 ),
-                            ],
+                            ),
                             id='TITLE'
                         ),
                         CompType(
-                            value=[
+                            value=(
                                 ValueType(
-                                    content=[
+                                    content=(
                                         '4F0',
-                                    ]
+                                    )
                                 ),
                                 ValueType(
-                                    content=[
+                                    content=(
                                         '4D0',
-                                    ]
+                                    )
                                 ),
                                 ValueType(
-                                    content=[
+                                    content=(
                                         'CZ2',
-                                    ]
+                                    )
                                 ),
-                            ],
+                            ),
                             id='SOURCE_AGENCY'
                         ),
                         CompType(
-                            value=[
+                            value=(
                                 ValueType(
-                                    content=[
+                                    content=(
                                         'First publication source',
-                                    ]
+                                    )
                                 ),
                                 ValueType(
-                                    content=[
+                                    content=(
                                         'Second publication source',
-                                    ]
+                                    )
                                 ),
-                            ],
+                            ),
                             id='SOURCE_PUB'
                         ),
-                    ],
-                    obs=[
+                    ),
+                    obs=(
                         ObsType(
-                            comp=[
+                            comp=(
                                 CompType(
-                                    value=[
+                                    value=(
                                         ValueType(
-                                            content=[
+                                            content=(
                                                 'A',
-                                            ]
+                                            )
                                         ),
                                         ValueType(
-                                            content=[
+                                            content=(
                                                 'F',
-                                            ]
+                                            )
                                         ),
-                                    ],
+                                    ),
                                     id='OBS_STATUS'
                                 ),
-                            ],
+                            ),
                             time_period=XmlPeriod("2017"),
                             local_attributes={
                                 'OBS_VALUE': '1.46472274509804',
                             }
                         ),
                         ObsType(
-                            comp=[
+                            comp=(
                                 CompType(
-                                    value=[
+                                    value=(
                                         ValueType(
-                                            content=[
+                                            content=(
                                                 'J',
-                                            ]
+                                            )
                                         ),
                                         ValueType(
-                                            content=[
+                                            content=(
                                                 'U',
-                                            ]
+                                            )
                                         ),
                                         ValueType(
-                                            content=[
+                                            content=(
                                                 'N',
-                                            ]
+                                            )
                                         ),
-                                    ],
+                                    ),
                                     id='OBS_STATUS'
                                 ),
-                            ],
+                            ),
                             time_period=XmlPeriod("2018"),
                             local_attributes={
                                 'OBS_VALUE': '1.529364705882353',
                             }
                         ),
                         ObsType(
-                            comp=[
+                            comp=(
                                 CompType(
-                                    value=[
+                                    value=(
                                         ValueType(
-                                            content=[
+                                            content=(
                                                 'A',
-                                            ]
+                                            )
                                         ),
-                                    ],
+                                    ),
                                     id='OBS_STATUS'
                                 ),
-                            ],
+                            ),
                             time_period=XmlPeriod("2019"),
                             local_attributes={
                                 'OBS_VALUE': '1.485477254901961',
                             }
                         ),
                         ObsType(
-                            comp=[
+                            comp=(
                                 CompType(
-                                    value=[
+                                    value=(
                                         ValueType(
-                                            content=[
+                                            content=(
                                                 '#N/A',
-                                            ]
+                                            )
                                         ),
-                                    ],
+                                    ),
                                     id='OBS_STATUS'
                                 ),
-                            ],
+                            ),
                             time_period=XmlPeriod("2020"),
                             local_attributes={
                                 'OBS_VALUE': '1.585477254901961',
                             }
                         ),
-                    ],
+                    ),
                     local_attributes={
                         'FREQ': 'A',
                         'CURRENCY': 'CAD',
@@ -214,8 +214,8 @@ obj = StructureSpecificData(
                         'UNIT_MULT': '0',
                     }
                 ),
-            ],
+            ),
             structure_ref='ECB_EXR_COMPLEX_ATTRIBUTES_1_0'
         ),
-    ]
+    )
 )

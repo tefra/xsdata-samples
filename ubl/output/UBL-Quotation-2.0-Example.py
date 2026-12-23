@@ -108,11 +108,11 @@ obj = Quotation(
     issue_date=IssueDate(
         value=XmlDate(2005, 6, 20)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     validity_period=ValidityPeriod(
         start_date=StartDate(
             value=XmlDate(2005, 6, 20)
@@ -137,13 +137,13 @@ obj = Quotation(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -163,20 +163,20 @@ obj = Quotation(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -184,11 +184,11 @@ obj = Quotation(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -198,7 +198,7 @@ obj = Quotation(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'
@@ -217,13 +217,13 @@ obj = Quotation(
     ),
     originator_customer_party=OriginatorCustomerParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='The Terminus'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -243,20 +243,20 @@ obj = Quotation(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -264,11 +264,11 @@ obj = Quotation(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -278,7 +278,7 @@ obj = Quotation(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='S Massiah'
@@ -295,7 +295,7 @@ obj = Quotation(
             )
         )
     ),
-    delivery=[
+    delivery=(
         Delivery(
             delivery_address=DeliveryAddress(
                 street_name=StreetName(
@@ -316,13 +316,13 @@ obj = Quotation(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
@@ -344,13 +344,13 @@ obj = Quotation(
                 )
             )
         ),
-    ],
+    ),
     delivery_terms=DeliveryTerms(
-        special_terms=[
+        special_terms=(
             SpecialTerms(
                 value='1% deduction for late delivery as per contract'
             ),
-        ]
+        )
     ),
     payment_means=PaymentMeans(
         payment_means_code=PaymentMeansCode(
@@ -402,13 +402,13 @@ obj = Quotation(
                         country_subentity=CountrySubentity(
                             value='London\n'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='5th Floor'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -435,13 +435,13 @@ obj = Quotation(
                     country_subentity=CountrySubentity(
                         value='Heremouthshire'
                     ),
-                    address_line=[
+                    address_line=(
                         AddressLine(
                             line=Line(
                                 value='West Wing'
                             )
                         ),
-                    ],
+                    ),
                     country=Country(
                         identification_code=IdentificationCode(
                             value='GB'
@@ -457,13 +457,13 @@ obj = Quotation(
         )
     ),
     transaction_conditions=TransactionConditions(
-        description=[
+        description=(
             Description(
                 value='order response required; payment is by BACS or by cheque'
             ),
-        ]
+        )
     ),
-    allowance_charge=[
+    allowance_charge=(
         AllowanceCharge(
             charge_indicator=ChargeIndicator(
                 value=False
@@ -479,7 +479,7 @@ obj = Quotation(
                 currency_id='GBP'
             )
         ),
-    ],
+    ),
     destination_country=DestinationCountry(
         identification_code=IdentificationCode(
             value='GB'
@@ -488,7 +488,7 @@ obj = Quotation(
             value='Great Britain'
         )
     ),
-    tax_total=[
+    tax_total=(
         TaxTotal(
             tax_amount=TaxAmount(
                 value=Decimal('17.50'),
@@ -497,7 +497,7 @@ obj = Quotation(
             tax_evidence_indicator=TaxEvidenceIndicator(
                 value=False
             ),
-            tax_subtotal=[
+            tax_subtotal=(
                 TaxSubtotal(
                     taxable_amount=TaxableAmount(
                         value=Decimal('100.00'),
@@ -521,9 +521,9 @@ obj = Quotation(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ],
+    ),
     quoted_monetary_total=QuotedMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
             value=Decimal('100.00'),
@@ -538,16 +538,16 @@ obj = Quotation(
             currency_id='GBP'
         )
     ),
-    quotation_line=[
+    quotation_line=(
         QuotationLine(
             id=Id(
                 value='1'
             ),
-            note=[
+            note=(
                 Note(
                     value='sample'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='1'
@@ -575,11 +575,11 @@ obj = Quotation(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Acme beeswax'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='beeswax'
                     ),
@@ -596,5 +596,5 @@ obj = Quotation(
                 )
             )
         ),
-    ]
+    )
 )

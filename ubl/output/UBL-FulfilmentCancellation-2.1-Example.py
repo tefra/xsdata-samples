@@ -54,17 +54,17 @@ obj = FulfilmentCancellation(
     issue_date=IssueDate(
         value=XmlDate(2005, 6, 22)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
-    cancellation_note=[
+    ),
+    cancellation_note=(
         CancellationNote(
             value="The quality check has detected that the beeswax doesn't become liquid at the\n        expected temperature."
         ),
-    ],
-    despatch_document_reference=[
+    ),
+    despatch_document_reference=(
         DespatchDocumentReference(
             id=Id(
                 value='565899'
@@ -76,8 +76,8 @@ obj = FulfilmentCancellation(
                 value=XmlDate(2005, 6, 20)
             )
         ),
-    ],
-    receipt_document_reference=[
+    ),
+    receipt_document_reference=(
         ReceiptDocumentReference(
             id=Id(
                 value='658398'
@@ -89,8 +89,8 @@ obj = FulfilmentCancellation(
                 value=XmlDate(2005, 6, 21)
             )
         ),
-    ],
-    order_reference=[
+    ),
+    order_reference=(
         OrderReference(
             id=Id(
                 value='AEG012345'
@@ -105,7 +105,7 @@ obj = FulfilmentCancellation(
                 value=XmlDate(2005, 6, 20)
             )
         ),
-    ],
+    ),
     buyer_customer_party=BuyerCustomerParty(
         customer_assigned_account_id=CustomerAssignedAccountId(
             value='XFB01'
@@ -114,13 +114,13 @@ obj = FulfilmentCancellation(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -140,20 +140,20 @@ obj = FulfilmentCancellation(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -161,11 +161,11 @@ obj = FulfilmentCancellation(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -175,7 +175,7 @@ obj = FulfilmentCancellation(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mr Fred Churchill'
@@ -197,13 +197,13 @@ obj = FulfilmentCancellation(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Busy Street'
@@ -223,20 +223,20 @@ obj = FulfilmentCancellation(
                 country_subentity=CountrySubentity(
                     value='Heremouthshire'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='The Roundabout'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Farthing Purchasing Consortium'
@@ -244,11 +244,11 @@ obj = FulfilmentCancellation(
                     company_id=CompanyId(
                         value='175 269 2355'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='N/A'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='VAT'
@@ -258,7 +258,7 @@ obj = FulfilmentCancellation(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='Mrs Bouquet'

@@ -98,13 +98,13 @@ obj = ForwardingInstructions(
         value=XmlTime(14, 20, 0, 0, 0)
     ),
     consignor_party=ConsignorParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consortial'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Boston Road'
@@ -149,13 +149,13 @@ obj = ForwardingInstructions(
         )
     ),
     freight_forwarder_party=FreightForwarderParty(
-        party_name=[
+        party_name=(
             PartyName(
                 name=Name(
                     value='One-Stop Forwarders'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             postbox=Postbox(
                 value='99043'
@@ -232,21 +232,21 @@ obj = ForwardingInstructions(
             value=Decimal('1200.00'),
             currency_id='USD'
         ),
-        special_instructions=[
+        special_instructions=(
             SpecialInstructions(
                 value="Beeswax becomes liquid at 50'C"
             ),
-        ],
-        consignment=[
+        ),
+        consignment=(
             Consignment(
                 id=Id(
                     value='CONS-0001'
                 ),
-                tariff_description=[
+                tariff_description=(
                     TariffDescription(
                         value='Beeswax, other insect waxes and spermacetti'
                     ),
-                ],
+                ),
                 tariff_code=TariffCode(
                     value='15219000'
                 ),
@@ -254,13 +254,13 @@ obj = ForwardingInstructions(
                     value=False
                 ),
                 consignee_party=ConsigneeParty(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='IYT Corporation'
                             )
                         ),
-                    ],
+                    ),
                     postal_address=PostalAddress(
                         street_name=StreetName(
                             value='Avon Way'
@@ -280,13 +280,13 @@ obj = ForwardingInstructions(
                         country_subentity=CountrySubentity(
                             value='Avon'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='3rd Floor, Room 5'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -309,13 +309,13 @@ obj = ForwardingInstructions(
                     )
                 ),
                 notify_party=NotifyParty(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='IYT Corporation'
                             )
                         ),
-                    ],
+                    ),
                     postal_address=PostalAddress(
                         street_name=StreetName(
                             value='Avon Way'
@@ -335,13 +335,13 @@ obj = ForwardingInstructions(
                         country_subentity=CountrySubentity(
                             value='Avon'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='3rd Floor, Room 5'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -364,13 +364,13 @@ obj = ForwardingInstructions(
                     )
                 ),
                 final_delivery_party=FinalDeliveryParty(
-                    party_name=[
+                    party_name=(
                         PartyName(
                             name=Name(
                                 value='The Terminus'
                             )
                         ),
-                    ],
+                    ),
                     postal_address=PostalAddress(
                         street_name=StreetName(
                             value='Avon Way'
@@ -390,13 +390,13 @@ obj = ForwardingInstructions(
                         country_subentity=CountrySubentity(
                             value='Avon'
                         ),
-                        address_line=[
+                        address_line=(
                             AddressLine(
                                 line=Line(
                                     value='3rd Floor, Room 5'
                                 )
                             ),
-                        ],
+                        ),
                         country=Country(
                             identification_code=IdentificationCode(
                                 value='GB'
@@ -438,23 +438,23 @@ obj = ForwardingInstructions(
                             scheme_id='UN/LOCODE',
                             scheme_agency_id='6'
                         ),
-                        description=[
+                        description=(
                             Description(
                                 value='Bristol'
                             ),
-                        ]
+                        )
                     )
                 ),
-                freight_allowance_charge=[
+                freight_allowance_charge=(
                     FreightAllowanceCharge(
                         charge_indicator=ChargeIndicator(
                             value=True
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Freight charges'
                             ),
-                        ],
+                        ),
                         sequence_numeric=SequenceNumeric(
                             value=Decimal(1)
                         ),
@@ -470,11 +470,11 @@ obj = ForwardingInstructions(
                         allowance_charge_reason_code=AllowanceChargeReasonCode(
                             value='79'
                         ),
-                        allowance_charge_reason=[
+                        allowance_charge_reason=(
                             AllowanceChargeReason(
                                 value='Sundry discount'
                             ),
-                        ],
+                        ),
                         multiplier_factor_numeric=MultiplierFactorNumeric(
                             value=Decimal('0.05')
                         ),
@@ -490,10 +490,10 @@ obj = ForwardingInstructions(
                             currency_id='USD'
                         )
                     ),
-                ]
+                )
             ),
-        ],
-        goods_item=[
+        ),
+        goods_item=(
             GoodsItem(
                 id=Id(
                     value='1'
@@ -501,11 +501,11 @@ obj = ForwardingInstructions(
                 sequence_number_id=SequenceNumberId(
                     value='1'
                 ),
-                description=[
+                description=(
                     Description(
                         value='Acme beeswax'
                     ),
-                ],
+                ),
                 hazardous_risk_indicator=HazardousRiskIndicator(
                     value=False
                 ),
@@ -561,13 +561,13 @@ obj = ForwardingInstructions(
                 customs_tariff_quantity=CustomsTariffQuantity(
                     value=Decimal(100)
                 ),
-                item=[
+                item=(
                     Item(
-                        description=[
+                        description=(
                             Description(
                                 value='Beeswax'
                             ),
-                        ],
+                        ),
                         name=Name(
                             value='Acme Beeswax'
                         ),
@@ -582,8 +582,8 @@ obj = ForwardingInstructions(
                             )
                         )
                     ),
-                ]
+                )
             ),
-        ]
+        )
     )
 )

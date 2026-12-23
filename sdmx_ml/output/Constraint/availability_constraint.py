@@ -20,27 +20,27 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         availability_constraints=AvailabilityConstraintsType(
-            availability_constraint=[
+            availability_constraint=(
                 AvailabilityConstraintType(
                     constraint_attachment=AvailabilityConstraintAttachmentType(
-                        choice=[
+                        choice=(
                             ConstraintAttachmentType.Dataflow(
                                 value='urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=ECB:EXR(1.0)'
                             ),
-                        ]
+                        )
                     ),
                     cube_region=CubeRegionType(
-                        key_value=[
+                        key_value=(
                             MemberSelectionType(
-                                value_or_time_range=[
+                                value_or_time_range=(
                                     SimpleComponentValueType(
                                         value='ATS'
                                     ),
@@ -227,11 +227,11 @@ obj = Structure(
                                     SimpleComponentValueType(
                                         value='BRL'
                                     ),
-                                ],
+                                ),
                                 id='CURRENCY_DENOM'
                             ),
                             MemberSelectionType(
-                                value_or_time_range=[
+                                value_or_time_range=(
                                     SimpleComponentValueType(
                                         value='NRP0'
                                     ),
@@ -268,11 +268,11 @@ obj = Structure(
                                     SimpleComponentValueType(
                                         value='ERP0'
                                     ),
-                                ],
+                                ),
                                 id='EXR_TYPE'
                             ),
                             MemberSelectionType(
-                                value_or_time_range=[
+                                value_or_time_range=(
                                     SimpleComponentValueType(
                                         value='P'
                                     ),
@@ -291,11 +291,11 @@ obj = Structure(
                                     SimpleComponentValueType(
                                         value='E'
                                     ),
-                                ],
+                                ),
                                 id='EXR_SUFFIX'
                             ),
                             MemberSelectionType(
-                                value_or_time_range=[
+                                value_or_time_range=(
                                     SimpleComponentValueType(
                                         value='A'
                                     ),
@@ -311,11 +311,11 @@ obj = Structure(
                                     SimpleComponentValueType(
                                         value='M'
                                     ),
-                                ],
+                                ),
                                 id='FREQ'
                             ),
                             MemberSelectionType(
-                                value_or_time_range=[
+                                value_or_time_range=(
                                     SimpleComponentValueType(
                                         value='CHF'
                                     ),
@@ -478,15 +478,15 @@ obj = Structure(
                                     SimpleComponentValueType(
                                         value='BRL'
                                     ),
-                                ],
+                                ),
                                 id='CURRENCY'
                             ),
-                        ]
+                        )
                     ),
                     series_count=164,
                     obs_count=3299680
                 ),
-            ]
+            )
         )
     )
 )

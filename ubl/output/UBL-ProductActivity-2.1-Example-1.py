@@ -73,11 +73,11 @@ obj = ProductActivity(
     issue_time=IssueTime(
         value=XmlTime(12, 0, 1, 0)
     ),
-    note=[
+    note=(
         Note(
             value='sample Document'
         ),
-    ],
+    ),
     activity_period=ActivityPeriod(
         start_date=StartDate(
             value=XmlDate(2005, 2, 26)
@@ -87,20 +87,20 @@ obj = ProductActivity(
         )
     ),
     sender_party=SenderParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='6903148000007'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='Consortial'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Busy Street'
@@ -120,20 +120,20 @@ obj = ProductActivity(
             country_subentity=CountrySubentity(
                 value='Heremouthshire'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='The Roundabout'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Farthing Purchasing Consortium'
@@ -141,11 +141,11 @@ obj = ProductActivity(
                 company_id=CompanyId(
                     value='175 269 2355'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='N/A'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='VAT'
@@ -155,7 +155,7 @@ obj = ProductActivity(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mrs Bouquet'
@@ -172,20 +172,20 @@ obj = ProductActivity(
         )
     ),
     receiver_party=ReceiverParty(
-        party_identification=[
+        party_identification=(
             PartyIdentification(
                 id=Id(
                     value='2203148000007'
                 )
             ),
-        ],
-        party_name=[
+        ),
+        party_name=(
             PartyName(
                 name=Name(
                     value='IYT Corporation'
                 )
             ),
-        ],
+        ),
         postal_address=PostalAddress(
             street_name=StreetName(
                 value='Avon Way'
@@ -205,20 +205,20 @@ obj = ProductActivity(
             country_subentity=CountrySubentity(
                 value='Avon'
             ),
-            address_line=[
+            address_line=(
                 AddressLine(
                     line=Line(
                         value='3rd Floor, Room 5'
                     )
                 ),
-            ],
+            ),
             country=Country(
                 identification_code=IdentificationCode(
                     value='GB'
                 )
             )
         ),
-        party_tax_scheme=[
+        party_tax_scheme=(
             PartyTaxScheme(
                 registration_name=RegistrationName(
                     value='Bridgtow District Council'
@@ -226,11 +226,11 @@ obj = ProductActivity(
                 company_id=CompanyId(
                     value='12356478'
                 ),
-                exemption_reason=[
+                exemption_reason=(
                     ExemptionReason(
                         value='Local Authority'
                     ),
-                ],
+                ),
                 tax_scheme=TaxScheme(
                     id=Id(
                         value='UK VAT'
@@ -240,7 +240,7 @@ obj = ProductActivity(
                     )
                 )
             ),
-        ],
+        ),
         contact=Contact(
             name=Name(
                 value='Mr Fred Churchill'
@@ -256,7 +256,7 @@ obj = ProductActivity(
             )
         )
     ),
-    supply_chain_activity_data_line=[
+    supply_chain_activity_data_line=(
         SupplyChainActivityDataLine(
             id=Id(
                 value='SCADL_SHIPMENT001'
@@ -266,24 +266,24 @@ obj = ProductActivity(
             ),
             buyer_customer_party=BuyerCustomerParty(
                 party=Party(
-                    party_identification=[
+                    party_identification=(
                         PartyIdentification(
                             id=Id(
                                 value='2203148000007'
                             )
                         ),
-                    ]
+                    )
                 )
             ),
             seller_supplier_party=SellerSupplierParty(
                 party=Party(
-                    party_identification=[
+                    party_identification=(
                         PartyIdentification(
                             id=Id(
                                 value='6903148000007'
                             )
                         ),
-                    ]
+                    )
                 )
             ),
             activity_origin_location=ActivityOriginLocation(
@@ -291,7 +291,7 @@ obj = ProductActivity(
                     value=''
                 )
             ),
-            sales_item=[
+            sales_item=(
                 SalesItem(
                     quantity=Quantity(
                         value=Decimal(20),
@@ -305,7 +305,7 @@ obj = ProductActivity(
                         )
                     )
                 ),
-            ]
+            )
         ),
-    ]
+    )
 )

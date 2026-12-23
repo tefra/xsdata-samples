@@ -18,65 +18,65 @@ obj = Structure(
         sender=SenderType(
             id='Unknown'
         ),
-        receiver=[
+        receiver=(
             PartyType(
                 id='not_supplied'
             ),
-        ]
+        )
     ),
     structures=StructuresType(
         geo_grid_codelists=GeoGridCodelistsType(
-            geo_grid_codelist=[
+            geo_grid_codelist=(
                 GeoGridCodelistType(
                     id='CL_GRID_LOCATION',
                     urn='urn:sdmx:org.sdmx.infomodel.codelist.Codelist=EXAMPLE:CL_GRID_LOCATION(1.0)',
-                    name=[
+                    name=(
                         Name(
                             value='Grid Location'
                         ),
-                    ],
-                    description=[
+                    ),
+                    description=(
                         Description(
                             value='Example GeoGrid Codelist. The grid system is defined at the code list level, with each code being assigned to a specific cell in the grid by defining its row and column in GeoCell.'
                         ),
-                    ],
+                    ),
                     version='1.0',
                     agency_id='EXAMPLE',
-                    choice=[
+                    choice=(
                         GeoGridCode(
                             id='L1',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=EXAMPLE:CL_GRID_LOCATION(1.0).L1',
-                            name=[
+                            name=(
                                 Name(
                                     value='Location 1'
                                 ),
-                            ],
+                            ),
                             geo_cell='\n\t\t\t\t\t\tGEO_COL, GEO_ROW: GEO_TAG\n                    '
                         ),
                         GeoGridCode(
                             id='L2',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=EXAMPLE:CL_GRID_LOCATION(1.0).L2',
-                            name=[
+                            name=(
                                 Name(
                                     value='Location 2'
                                 ),
-                            ],
+                            ),
                             geo_cell='\n\t\t\t\t\t\tGEO_COL, GEO_ROW: GEO_TAG\n                    '
                         ),
                         GeoGridCode(
                             id='L3',
                             urn='urn:sdmx:org.sdmx.infomodel.codelist.Code=EXAMPLE:CL_GRID_LOCATION(1.0).L3',
-                            name=[
+                            name=(
                                 Name(
                                     value='Location 3'
                                 ),
-                            ],
+                            ),
                             geo_cell='\n\t\t\t\t\t\tGEO_COL, GEO_ROW: GEO_TAG\n                    '
                         ),
-                    ],
+                    ),
                     grid_definition='\n                    CRS:REFERENCE_CORNER; X_COORDINATE, Y_COORDINATE; CELL_WIDTH, CELL_HEIGHT: GEO_STD\n                '
                 ),
-            ]
+            )
         )
     )
 )

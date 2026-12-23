@@ -89,11 +89,11 @@ obj = Order(
     issue_date=IssueDate(
         value=XmlDate(2005, 6, 20)
     ),
-    note=[
+    note=(
         Note(
             value='sample'
         ),
-    ],
+    ),
     buyer_customer_party=BuyerCustomerParty(
         customer_assigned_account_id=CustomerAssignedAccountId(
             value='XFB01'
@@ -102,13 +102,13 @@ obj = Order(
             value='GT00978567'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='IYT Corporation'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -128,13 +128,13 @@ obj = Order(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
@@ -162,13 +162,13 @@ obj = Order(
             value='CO001'
         ),
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='Consortial'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Boston Road'
@@ -215,13 +215,13 @@ obj = Order(
     ),
     originator_customer_party=OriginatorCustomerParty(
         party=Party(
-            party_name=[
+            party_name=(
                 PartyName(
                     name=Name(
                         value='The Terminus'
                     )
                 ),
-            ],
+            ),
             postal_address=PostalAddress(
                 street_name=StreetName(
                     value='Avon Way'
@@ -241,20 +241,20 @@ obj = Order(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
                     )
                 )
             ),
-            party_tax_scheme=[
+            party_tax_scheme=(
                 PartyTaxScheme(
                     registration_name=RegistrationName(
                         value='Bridgtow District Council'
@@ -262,11 +262,11 @@ obj = Order(
                     company_id=CompanyId(
                         value='12356478'
                     ),
-                    exemption_reason=[
+                    exemption_reason=(
                         ExemptionReason(
                             value='Local Authority'
                         ),
-                    ],
+                    ),
                     tax_scheme=TaxScheme(
                         id=Id(
                             value='UK VAT'
@@ -276,7 +276,7 @@ obj = Order(
                         )
                     )
                 ),
-            ],
+            ),
             contact=Contact(
                 name=Name(
                     value='S Massiah'
@@ -293,7 +293,7 @@ obj = Order(
             )
         )
     ),
-    delivery=[
+    delivery=(
         Delivery(
             delivery_address=DeliveryAddress(
                 street_name=StreetName(
@@ -314,13 +314,13 @@ obj = Order(
                 country_subentity=CountrySubentity(
                     value='Avon'
                 ),
-                address_line=[
+                address_line=(
                     AddressLine(
                         line=Line(
                             value='3rd Floor, Room 5'
                         )
                     ),
-                ],
+                ),
                 country=Country(
                     identification_code=IdentificationCode(
                         value='GB'
@@ -342,8 +342,8 @@ obj = Order(
                 )
             )
         ),
-    ],
-    delivery_terms=[
+    ),
+    delivery_terms=(
         DeliveryTerms(
             id=Id(
                 value='FOB Destination'
@@ -352,20 +352,20 @@ obj = Order(
                 id=Id(
                     value='GBFXT'
                 ),
-                description=[
+                description=(
                     Description(
                         value='Felixstowe'
                     ),
-                ]
+                )
             )
         ),
-    ],
+    ),
     transaction_conditions=TransactionConditions(
-        description=[
+        description=(
             Description(
                 value='Please advise when transport is booked.'
             ),
-        ]
+        )
     ),
     anticipated_monetary_total=AnticipatedMonetaryTotal(
         line_extension_amount=LineExtensionAmount(
@@ -377,13 +377,13 @@ obj = Order(
             currency_id='USD'
         )
     ),
-    order_line=[
+    order_line=(
         OrderLine(
-            note=[
+            note=(
                 Note(
                     value='this is an illustrative order line'
                 ),
-            ],
+            ),
             line_item=LineItem(
                 id=Id(
                     value='1'
@@ -413,11 +413,11 @@ obj = Order(
                     )
                 ),
                 item=Item(
-                    description=[
+                    description=(
                         Description(
                             value='Beeswax'
                         ),
-                    ],
+                    ),
                     name=Name(
                         value='Acme Beeswax'
                     ),
@@ -434,5 +434,5 @@ obj = Order(
                 )
             )
         ),
-    ]
+    )
 )
