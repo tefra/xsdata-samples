@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xs:schema
     xmlns:xs="http://www.w3.org/2001/XMLSchema"
-    xmlns:xml="http://www.w3.org/XML/1998/namespace"
     xmlns:ewp="https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd"
     xmlns:r="https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1"
     elementFormDefault="qualified"
 
-    targetNamespace="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v5"
-    xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v5"
+    targetNamespace="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v6"
+    xmlns="https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v6"
 >
     <xs:import
         schemaLocation="../../xml.xsd"
@@ -44,50 +43,36 @@
         </xs:annotation>
         <xs:complexType>
             <xs:sequence>
-                <xs:element ref="host" minOccurs="0" maxOccurs="unbounded">
-                    <xs:annotation>
-                        <xs:documentation>
-                            One v5 manifest file can describe multiple EWP Hosts (this is the primary
-                            difference between v4 and v5 of Discovery API).
-                        </xs:documentation>
-                    </xs:annotation>
-                </xs:element>
+                <xs:element ref="host" minOccurs="0" maxOccurs="1"/>
             </xs:sequence>
         </xs:complexType>
     </xs:element>
 
     <xs:element name="host">
-        <xs:annotation>
-            <xs:documentation>
-                Defines a single EWP Host.
-
-                EWP Host defines relationships between HEIs, APIs, server administrators and
-                client credentials. One EWP Host defines a single Cartesian product (a "join")
-                of all these sets. (E.g. if a client certificate X and a HEI Y is present in
-                the same host, then it means that server which signs its requests with X is
-                allowed to request resources visible to HEI Y. Similar statement is true for
-                every other pair of sets.)
-
-                Most partners will have exactly one `host` entry. However, in some cases you
-                might need to describe more than one. For example, when you server covers
-                two HEIs, but one of your APIs is available for only one of these two HEIs,
-                then it's impossible to describe such relationship with a single Cartesian
-                product. You will need to use a sum of at least two Cartesian products. (which
-                is expressed by two `host` entries).
-            </xs:documentation>
-        </xs:annotation>
         <xs:complexType>
             <xs:sequence>
-                <xs:element ref="ewp:admin-email" minOccurs="0" maxOccurs="unbounded">
+                <xs:element ref="ewp:admin-email" minOccurs="1" maxOccurs="unbounded">
                     <xs:annotation>
                         <xs:documentation>
-                            RECOMMENDED element. Address of a developer or server administrator who may be
+                            REQUIRED element. Address of a developer or server administrator who may be
                             contacted in case of problems (e.g. invalid Manifest file, invalid certificates,
                             server errors, etc.). Multiple addresses may be provided.
 
                             Please note, that additional `admin-email` elements can also be included inside
-                            specific APIs sections (this allows you to add extra admins to specific APIs
-                            without the need of creating extra `host` entries).
+                            specific APIs sections (this allows you to add extra admins to specific APIs).
+
+                            Please also note, that this address MUST NOT be associated
+                            with any person because of GDPR. You MUST use company aliases.
+                        </xs:documentation>
+                    </xs:annotation>
+                </xs:element>
+                <xs:element ref="ewp:admin-provider" minOccurs="1" maxOccurs="1">
+                    <xs:annotation>
+                        <xs:documentation>
+                            REQUIRED element. Name of the EWP host provider and optionally name
+                            of the system software in parentheses. Must be provided in English.
+
+                            E.g. "MUCI (USOS)", "Gent University (OASIS)", "Masaryk University (ISOIS)".
                         </xs:documentation>
                     </xs:annotation>
                 </xs:element>
@@ -106,6 +91,7 @@
                     <xs:annotation>
                         <xs:documentation>
                             A list of HEIs (Higher Education Institutions) that are covered by this host.
+                            **As of version 5.1.0 this list MUST consist of no more than one HEI**.
 
                             In conjunction with `apis-implemented`, enlisting a HEI here indicates that the
                             partner wants to receive specific HEI-related API queries regarding this HEI,
@@ -125,7 +111,7 @@
                     </xs:annotation>
                     <xs:complexType>
                         <xs:sequence>
-                            <xs:element ref="r:hei" minOccurs="0" maxOccurs="unbounded" />
+                            <xs:element ref="r:hei" minOccurs="0" maxOccurs="1" />
                         </xs:sequence>
                     </xs:complexType>
                 </xs:element>
@@ -148,19 +134,6 @@
                     </xs:annotation>
                     <xs:complexType>
                         <xs:sequence>
-                            <xs:element name="certificate" type="xs:base64Binary" minOccurs="0" maxOccurs="unbounded">
-                                <xs:annotation>
-                                    <xs:documentation>
-                                        Base64-encoded X.509 certificate used by the partner for TLS Client
-                                        Authentication, as described here:
-
-                                        https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-tlscert
-
-                                        If your private key is compromised, you MUST immediately remove all
-                                        certificates based on this key from your manifest.
-                                    </xs:documentation>
-                                </xs:annotation>
-                            </xs:element>
                             <xs:element name="rsa-public-key" type="xs:base64Binary" minOccurs="0" maxOccurs="unbounded">
                                 <xs:annotation>
                                     <xs:documentation>
@@ -171,6 +144,8 @@
 
                                         If your private key is compromised, you MUST immediately remove all
                                         public keys related to this key from your manifest.
+
+                                        **Public key MUST be unique in the whole EWP network**.
                                     </xs:documentation>
                                 </xs:annotation>
                             </xs:element>
@@ -185,8 +160,7 @@
                             authentication make use of these credentials.
 
                             As opposed to client authentication, the keys used in server authentication are
-                            bound to specific endpoints (URLs), **not HEIs**. (Remember, that some services
-                            in EWP are not necessarily bound to any HEI, or are bound to multiple HEIs.)
+                            bound to specific endpoints (URLs).
                             This means that - if you create multiple manifests - then each of your
                             endpoints MAY use a different key for signing its responses. However, in most
                             cases, you will want to use only a single key for all your APIs and endpoints.

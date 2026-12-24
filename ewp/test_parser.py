@@ -1,15 +1,16 @@
 import json
 from pathlib import Path
 
+import pytest
 from xsdata.formats.dataclass.serializers import DictFactory
 
-from ewp.models import Catalogue  # noqa
+from ewp.models import Catalogue, Manifest  # noqa
 
 cwd = Path(__file__).parent.absolute()
 
 
-def test_bindings(xml_parser, json_serializer):
-    fixture = "catalogue-example"
+@pytest.mark.parametrize("fixture", ["catalogue-example", "manifest-example"])
+def test_bindings(fixture, xml_parser, json_serializer):
     xml_fixture = cwd.joinpath(f"{fixture}.xml")
     json_fixture = cwd.joinpath(f"{fixture}.json")
 

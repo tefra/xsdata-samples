@@ -1,6 +1,7 @@
 from ewp.models.catalogue import (
     AdminEmail,
     AdminNotes,
+    AdminProvider,
     ApisImplemented,
     Catalogue,
     Empty,
@@ -22,6 +23,7 @@ from ewp.models.catalogue import (
 __all__ = [
     "AdminEmail",
     "AdminNotes",
+    "AdminProvider",
     "ApisImplemented",
     "Catalogue",
     "Empty",

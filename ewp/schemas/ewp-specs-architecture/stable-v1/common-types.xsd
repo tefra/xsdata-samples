@@ -294,7 +294,7 @@
         <xs:annotation>
             <xs:documentation>
                 EQF Level. In EWP it is typically used to represent study levels (also known as
-                study cycles), i.e. Bachelor is 6, Master is 7, and Doctorate is 8.
+                study cycles), i.e. Short is 5, Bachelor is 6, Master is 7, and Doctorate is 8.
                 Descriptions of all the levels can be found here:
                 https://en.wikipedia.org/wiki/European_Qualifications_Framework
             </xs:documentation>
@@ -316,6 +316,23 @@
         </xs:annotation>
         <xs:restriction base="xs:string">
             <xs:pattern value="[ABC][12]|NS"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="IscedFCode">
+        <xs:annotation>
+            <xs:documentation>
+                ISCED-F subject area code.
+
+                ISCED-F codes define fields of education and training at the secondary, post-secondary, and tertiary
+                levels of education. MUST be 4-digit code based on ISCED-F 2013 standards.
+
+                Details:
+                https://uis.unesco.org/sites/default/files/documents/isced-fields-of-education-and-training-2013-en.pdf
+            </xs:documentation>
+        </xs:annotation>
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[0-9]{4}"/>
         </xs:restriction>
     </xs:simpleType>
 
@@ -356,6 +373,18 @@
             <xs:documentation>
                 Address of a developer (or server administrator) who may be contacted in case of
                 problems.
+
+                This element was placed in the common-types namespace because it is being used
+                in multiple schemas throughout the EWP project (most notably, various sections
+                of the manifest file).
+            </xs:documentation>
+        </xs:annotation>
+    </xs:element>
+
+    <xs:element name="admin-provider" type="xs:string">
+        <xs:annotation>
+            <xs:documentation>
+                Name of the EWP host provider and optionally name of the system software in parentheses.
 
                 This element was placed in the common-types namespace because it is being used
                 in multiple schemas throughout the EWP project (most notably, various sections
@@ -444,7 +473,7 @@
                 In case of most APIs no such extra message is necessary, because HTTP 200 means
                 "success" in itself. However, in cases of some other APIs, the server is
                 allowed some more flexibility in how the request is being processed. This
-                element allows to developers to inform end users about irregularieties in this
+                element allows developers to inform end users about irregularities in this
                 process.
 
                 In places where we expect this element to appear, it will be referred to in a

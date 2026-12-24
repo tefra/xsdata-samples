@@ -134,6 +134,24 @@ class AdminEmail:
 
 
 @dataclass(kw_only=True)
+class AdminProvider:
+    """
+    Name of the EWP host provider and optionally name of the system
+    software in parentheses.
+
+    This element was placed in the common-types namespace because it is
+    being used in multiple schemas throughout the EWP project (most
+    notably, various sections of the manifest file).
+    """
+
+    class Meta:
+        name = "admin-provider"
+        namespace = "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd"
+
+    value: str = field()
+
+
+@dataclass(kw_only=True)
 class OtherHeiId:
     """
     :ivar value:
@@ -450,11 +468,11 @@ class SuccessUserMessage(MultilineStringWithOptionalLang):
     possible to display it). In case of most APIs no such extra message is
     necessary, because HTTP 200 means "success" in itself. However, in
     cases of some other APIs, the server is allowed some more flexibility
-    in how the request is being processed. This element allows to
-    developers to inform end users about irregularieties in this process.
-    In places where we expect this element to appear, it will be referred
-    to in a proper `response.xsd` file, along with some additional
-    explanations. Usually it will be used along with minOccurs="0" and
+    in how the request is being processed. This element allows developers
+    to inform end users about irregularities in this process. In places
+    where we expect this element to appear, it will be referred to in a
+    proper `response.xsd` file, along with some additional explanations.
+    Usually it will be used along with minOccurs="0" and
     maxOccurs="unbounded" attributes, in order to allow servers to provide
     the message in multiple languages. It is RECOMMENDED for the server to
     provide it at least in English.
@@ -468,50 +486,40 @@ class SuccessUserMessage(MultilineStringWithOptionalLang):
 @dataclass(kw_only=True)
 class Host:
     """
-    Defines a single EWP Host.
-
-    EWP Host defines relationships between HEIs, APIs, server
-    administrators and client credentials. One EWP Host defines a single
-    Cartesian product (a "join") of all these sets. (E.g. if a client
-    certificate X and a HEI Y is present in the same host, then it means
-    that server which signs its requests with X is allowed to request
-    resources visible to HEI Y. Similar statement is true for every other
-    pair of sets.) Most partners will have exactly one `host` entry.
-    However, in some cases you might need to describe more than one. For
-    example, when you server covers two HEIs, but one of your APIs is
-    available for only one of these two HEIs, then it's impossible to
-    describe such relationship with a single Cartesian product. You will
-    need to use a sum of at least two Cartesian products. (which is
-    expressed by two `host` entries).
-
-    :ivar admin_email: RECOMMENDED element. Address of a developer or
+    :ivar admin_email: REQUIRED element. Address of a developer or
         server administrator who may be contacted in case of problems
         (e.g. invalid Manifest file, invalid certificates, server
         errors, etc.). Multiple addresses may be provided. Please note,
         that additional `admin-email` elements can also be included
         inside specific APIs sections (this allows you to add extra
-        admins to specific APIs without the need of creating extra
-        `host` entries).
+        admins to specific APIs). Please also note, that this address
+        MUST NOT be associated with any person because of GDPR. You MUST
+        use company aliases.
+    :ivar admin_provider: REQUIRED element. Name of the EWP host
+        provider and optionally name of the system software in
+        parentheses. Must be provided in English. E.g. "MUCI (USOS)",
+        "Gent University (OASIS)", "Masaryk University (ISOIS)".
     :ivar admin_notes: Additional information provided by administrators
         and/or developers of this host for Registry maintainers and
         client developers. Must be provided in English. E.g. "This host
         is a DEMO server. We plan to keep it online for testing.".
     :ivar apis_implemented:
     :ivar institutions_covered: A list of HEIs (Higher Education
-        Institutions) that are covered by this host. In conjunction with
-        `apis-implemented`, enlisting a HEI here indicates that the
-        partner wants to receive specific HEI-related API queries
-        regarding this HEI, and that it will be able to understand them.
-        In conjunction with `client-credentials-in-use`, enlisting a HEI
-        here indicates that these credentials can be used to request
-        resources "in the name of" this HEI. Be advised, that the
-        Registry Service MAY ignore some (or all) of the items published
-        here, for example if it believes that this HEI does not *want*
-        to be covered by you. If, for some reason, your items are not
-        being imported, and you're not sure why, please contact the
-        Registry Service maintainers. You can also take a look at this
-        thread: https://github.com/erasmus-without-paper/ewp-specs-api-
-        discovery/issues/12
+        Institutions) that are covered by this host. **As of version
+        5.1.0 this list MUST consist of no more than one HEI**. In
+        conjunction with `apis-implemented`, enlisting a HEI here
+        indicates that the partner wants to receive specific HEI-related
+        API queries regarding this HEI, and that it will be able to
+        understand them. In conjunction with `client-credentials-in-
+        use`, enlisting a HEI here indicates that these credentials can
+        be used to request resources "in the name of" this HEI. Be
+        advised, that the Registry Service MAY ignore some (or all) of
+        the items published here, for example if it believes that this
+        HEI does not *want* to be covered by you. If, for some reason,
+        your items are not being imported, and you're not sure why,
+        please contact the Registry Service maintainers. You can also
+        take a look at this thread: https://github.com/erasmus-without-
+        paper/ewp-specs-api-discovery/issues/12
     :ivar client_credentials_in_use: The list of client credentials used
         by this host to make requests to other EWP hosts. You should
         have this element present if you intend to perform requests
@@ -527,22 +535,21 @@ class Host:
         other EWP hosts. Note, that only *some* methods of server
         authentication make use of these credentials. As opposed to
         client authentication, the keys used in server authentication
-        are bound to specific endpoints (URLs), **not HEIs**. (Remember,
-        that some services in EWP are not necessarily bound to any HEI,
-        or are bound to multiple HEIs.) This means that - if you create
-        multiple manifests - then each of your endpoints MAY use a
-        different key for signing its responses. However, in most cases,
-        you will want to use only a single key for all your APIs and
-        endpoints. Be advised, that the Registry Service MAY ignore some
-        (or all) of the credentials submitted here, for example if it
-        finds they do not meet proper security standards. If, for some
-        reason, your credentials are not being imported, and you're not
-        sure why, please contact the Registry Service administrators.
+        are bound to specific endpoints (URLs). This means that - if you
+        create multiple manifests - then each of your endpoints MAY use
+        a different key for signing its responses. However, in most
+        cases, you will want to use only a single key for all your APIs
+        and endpoints. Be advised, that the Registry Service MAY ignore
+        some (or all) of the credentials submitted here, for example if
+        it finds they do not meet proper security standards. If, for
+        some reason, your credentials are not being imported, and you're
+        not sure why, please contact the Registry Service
+        administrators.
     """
 
     class Meta:
         name = "host"
-        namespace = "https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v5"
+        namespace = "https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v6"
 
     admin_email: list[AdminEmail] = field(
         default_factory=list,
@@ -550,7 +557,15 @@ class Host:
             "name": "admin-email",
             "type": "Element",
             "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
+            "min_occurs": 1,
         },
+    )
+    admin_provider: AdminProvider = field(
+        metadata={
+            "name": "admin-provider",
+            "type": "Element",
+            "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
+        }
     )
     admin_notes: AdminNotes | None = field(
         default=None,
@@ -592,8 +607,8 @@ class Host:
 
     @dataclass(kw_only=True)
     class InstitutionsCovered:
-        hei: list[Hei] = field(
-            default_factory=list,
+        hei: Hei | None = field(
+            default=None,
             metadata={
                 "type": "Element",
                 "namespace": "https://github.com/erasmus-without-paper/ewp-specs-api-registry/tree/stable-v1",
@@ -603,27 +618,15 @@ class Host:
     @dataclass(kw_only=True)
     class ClientCredentialsInUse:
         """
-        :ivar certificate: Base64-encoded X.509 certificate used by the
-            partner for TLS Client Authentication, as described here:
-            https://github.com/erasmus-without-paper/ewp-specs-sec-
-            cliauth-tlscert If your private key is compromised, you MUST
-            immediately remove all certificates based on this key from
-            your manifest.
         :ivar rsa_public_key: Base64-encoded RSA public key used by the
             partner for HTTP Signature Client Authentication, as
             described here: https://github.com/erasmus-without-
             paper/ewp-specs-sec-cliauth-httpsig If your private key is
             compromised, you MUST immediately remove all public keys
-            related to this key from your manifest.
+            related to this key from your manifest. **Public key MUST be
+            unique in the whole EWP network**.
         """
 
-        certificate: list[bytes] = field(
-            default_factory=list,
-            metadata={
-                "type": "Element",
-                "format": "base64",
-            },
-        )
         rsa_public_key: list[bytes] = field(
             default_factory=list,
             metadata={
@@ -706,6 +709,7 @@ class Catalogue:
     class Host:
         """
         :ivar admin_email:
+        :ivar admin_provider:
         :ivar admin_notes:
         :ivar apis_implemented:
         :ivar institutions_covered: A list of HEIs (Higher Education
@@ -746,6 +750,14 @@ class Catalogue:
             default_factory=list,
             metadata={
                 "name": "admin-email",
+                "type": "Element",
+                "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
+            },
+        )
+        admin_provider: AdminProvider | None = field(
+            default=None,
+            metadata={
+                "name": "admin-provider",
                 "type": "Element",
                 "namespace": "https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd",
             },
@@ -989,18 +1001,14 @@ class Manifest:
 
     Manifest files describe a set of EWP Hosts. Manifest files are usually
     read by the EWP Registry Service only.
-
-    :ivar host: One v5 manifest file can describe multiple EWP Hosts
-        (this is the primary difference between v4 and v5 of Discovery
-        API).
     """
 
     class Meta:
         name = "manifest"
-        namespace = "https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v5"
+        namespace = "https://github.com/erasmus-without-paper/ewp-specs-api-discovery/tree/stable-v6"
 
-    host: list[Host] = field(
-        default_factory=list,
+    host: Host | None = field(
+        default=None,
         metadata={
             "type": "Element",
         },
