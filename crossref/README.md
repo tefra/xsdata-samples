@@ -5,11 +5,8 @@
 - Metadata deposit schema 5.5.0 with the official best practice examples
 - Complicated MathML schemas
 - Namespace-clusters
-
-## Known limitations
-
-- The schema uses XSD 1.1 assertions that lxml doesn't support, the outputs are not
-  validated against it
+- Validate the outputs with [xmlschema](https://github.com/sissaschool/xmlschema), the
+  schema uses XSD 1.1 assertions that lxml doesn't support
 
 ## Invoke Commands
 
