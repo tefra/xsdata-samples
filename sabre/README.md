@@ -1,6 +1,6 @@
 # Sabre: GDS
 
-## Bargain Finder Max [RQ/RS](https://developer.sabre.com/docs/rest_apis/air/search/bargain_finder_max)
+## Bargain Finder Max [RQ/RS](https://developer.sabre.com)
 
 - Auto generated models from schema definitions
 - Parsing test for response sample from xml -> python -> json
