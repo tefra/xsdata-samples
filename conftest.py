@@ -57,12 +57,12 @@ def pytest_sessionfinish(session, exitstatus):
         json.dump(_session_context_data, f, indent=4, sort_keys=True)
 
 
-@pytest.fixture
+@pytest.fixture(scope="session")
 def output_format(request):
     return request.config.getoption("--output-format")
 
 
-@pytest.fixture
+@pytest.fixture(scope="session")
 def xml_context(output_format, request):
     ctx = XmlContext(class_type=output_format)
     yield ctx
