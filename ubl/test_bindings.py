@@ -15,7 +15,7 @@ output = here.joinpath("output")
 schemas = here.joinpath("schemas/maindoc").resolve().glob("*")
 for sch in list(schemas):
     _, name, _ = sch.name.split("-")
-    for smp in samples.glob(f"UBL-{name}-*.xml"):
+    for smp in (*samples.glob(f"UBL-{name}-*.xml"), *samples.glob(f"My{name}.xml")):
         cases.append((str(sch), str(smp.name)))
         ids.append(smp.name)
 
